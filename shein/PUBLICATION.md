@@ -22,10 +22,10 @@ Les autres sources sont dans le commentaire épinglé.
 
 Vidéo indépendante, sans lien avec Shein. Voix off et musique générées avec ElevenLabs. Animations originales.
 
-#Shein #BlackFriday #Business
+#Shein #FastFashion #Business
 
 ## Tags
-shein, shein pas cher, comment shein vend si peu cher, shein france, loi fast fashion, shein amende, shein bourse, fast fashion, black friday, économie expliquée
+shein, shein pas cher, comment shein vend si peu cher, shein france, loi fast fashion, shein amende, shein bourse, fast fashion, ultra fast fashion, économie expliquée
 
 ## Commentaire à épingler
 Tu as déjà commandé sur Shein ? Tu continues ou tu as arrêté ? 👇
@@ -40,9 +40,15 @@ Autres sources :
 • Détail de la loi (Ouest-France) : https://www.ouest-france.fr/economie/consommation/ultra-fast-fashion-publicite-interdite-malus-que-contient-la-loi-contre-la-mode-ephemere-adoptee-par-le-parlement-5253c68c-7477-11f1-847f-0515a70d2189
 
 ## Shorts
-- Short 1 « Le secret des 100 pièces » (54 s) : samedi 28 novembre à 12 h. Vidéo associée : V04.
-- Short 2 « La France contre Shein » (45 s) : lundi 30 novembre à 12 h. Vidéo associée : V04.
+- Short 1 « Le secret des 100 pièces » (54 s) : samedi 19 décembre à 12 h. Vidéo associée : V04.
+- Short 2 « La France contre Shein » (45 s) : lundi 21 décembre à 12 h. Vidéo associée : V04.
 Titre conseillé : « Comment Shein vend aussi peu cher 🤯 #shorts » et « La France contre Shein ⚖️ #shorts ».
 
 ## Réglages
-Éducation · français · pas pour les enfants · sous-titres .srt · playlist « Comment ils gagnent leur argent » · écran de fin à partir de 05:02 (vidéo McDonald's + « Meilleure pour le spectateur » + S'abonner) · publication vendredi 27 novembre 2026 à 18 h.
+Éducation · français · pas pour les enfants · sous-titres .srt · playlist « Comment ils gagnent leur argent » · écran de fin à partir de 05:02 (vidéo McDonald's + « Meilleure pour le spectateur » + S'abonner) · publication vendredi 18 décembre 2026 à 18 h (décalée : la vidéo prévue le 27 novembre n'a pas été mise en ligne).
+
+## Vérification avant publication (15 décembre 2026)
+- Rien dans la voix off ne parle du Black Friday : la vidéo peut sortir telle quelle.
+- La phrase de fin (« Mardi, on se demande pourquoi Lidl… ») colle si V05 Lidl sort le mardi 22 décembre.
+- Faits revérifiés : refus de suspension confirmé en appel le 19 mars 2026 (LSA) ; pas d'événement majeur trouvé depuis la production qui rendrait la vidéo fausse.
+- « À partir de 2027, la publicité sera interdite » : toujours juste en décembre 2026.

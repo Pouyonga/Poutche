@@ -1,6 +1,6 @@
 # V04 : Shein : comment ils vendent si PEU CHER (et pourquoi la France veut les arrêter)
 
-**Sortie :** vendredi 27 novembre 2026 à 18 h (jour du Black Friday) · **Playlist :** Comment ils gagnent leur argent
+**Sortie :** vendredi 18 décembre 2026 à 18 h (initialement prévue le 27 novembre) · **Playlist :** Comment ils gagnent leur argent
 **Voix :** Nicolas (eleven_v4) · **Style :** premium (cahier style2/CAHIER_PREMIUM.md)
 
 ## 1. Ouverture à froid
