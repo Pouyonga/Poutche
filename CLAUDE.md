@@ -20,7 +20,7 @@ Rôle de Claude : agence complète (recherche, script, voix, montage, miniature,
 6. Miniature : `marque/miniature_shein.py` comme modèle (fichier de sortie : `<sujet>/miniature.png`).
 7. Shorts : `style2/short_shein.py` réutilise la voix existante, donc aucun crédit ElevenLabs.
 8. Publication : `<sujet>/PUBLICATION.md` (titre, description, tags, chapitres, commentaire épinglé, date).
-9. Kit : artifact https://claude.ai/artifact/2HrkJzmobQ9yckRkoTbXEi (source : `kit/kit.html`). Base de données : `videos/{id}` (+ `videos/{id}/stats` J1…) et `channel/main`. Les vidéos sont découpées en morceaux de 12 Mo publiés dans `fichiers/`.
+9. Kit : artifact https://claude.ai/artifact/2HrkJzmobQ9yckRkoTbXEi (source : `kit/kit.html`). Base de données : `videos/{id}` (+ `videos/{id}/stats` J1…) et `channel/main`. Les vidéos sont découpées en morceaux de 12 Mo publiés dans `fichiers/`. **Plafond 256 Mio par version : le kit est presque plein** (≈ 2 Mio libres après Lidl). Pour chaque nouvelle vidéo, retirer d'abord les fichiers d'une vidéo déjà publiée (paramètre `remove`) ; réencoder en `-preset slow -crf 23 -tune animation` (≈ 53 Mo pour 5:30).
 
 ## Vidéos faites
 | # | Sujet | Style | Date de publication |
@@ -29,6 +29,7 @@ Rôle de Claude : agence complète (recherche, script, voix, montage, miniature,
 | V02 | GTA 6 | 1 | 20 nov. |
 | V03 | McDonald's | 2 | 24 nov. |
 | V04 | Shein (+ 2 Shorts) | 2 premium | produite le 27 nov., **jamais mise en ligne** → sortie ven. 18 déc. 18 h |
+| V05 | Lidl (+ 1 Short) | 2 premium | produite le 16 déc. (5:32) → sortie mar. 22 déc. 18 h, Short jeu. 24 déc. 12 h |
 
 Stats J+1 de V01 : 23 vues, CTR 1,3 %, durée moyenne de visionnage 2:18 (34 %), 87 % du trafic vient des suggestions.
 
@@ -43,5 +44,5 @@ Stats 28 jours au 14 déc. : 77 vues, 2,3 h, +1 abonné. McDonald's (style 2) : 
 
 ## Prochaine étape
 1. Publier V04 Shein le vendredi 18 déc. (fiche à jour : `shein/PUBLICATION.md`) + Shorts 19 et 21 déc.
-2. V05 Lidl : script prêt à valider dans `lidl/SCRIPT.md`, sortie mardi 22 déc.
+2. V05 Lidl : produite (fiche `lidl/PUBLICATION.md`, kit à jour), sortie mardi 22 déc. 18 h + Short jeu. 24 déc. 12 h.
 3. Ensuite : écrire 3 scripts d'un coup (iPhone, youtubeur, low-cost) pour reconstituer l'avance.
