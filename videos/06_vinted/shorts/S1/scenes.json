@@ -1,0 +1,292 @@
+{
+ "format": [
+  1080,
+  1920
+ ],
+ "fondu": 0.25,
+ "scenes": [
+  {
+   "type": "video",
+   "start": 0,
+   "src": "../assets/v_tel.mp4",
+   "sat": 0.85,
+   "bri": 0.9,
+   "assombrir": 0.15,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s0",
+     "text": "Vendeur : 0 €",
+     "pos": [
+      540,
+      1120
+     ],
+     "size": 130,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "soustitres",
+     "at": 0,
+     "pos": [
+      540,
+      1330
+     ],
+     "size": 88,
+     "max": 16
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s2-0.15",
+   "src": "../assets/v_couple.mp4",
+   "sat": 0.85,
+   "bri": 0.9,
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s3",
+     "text": "Gratuit ?",
+     "pos": [
+      540,
+      1130
+     ],
+     "size": 170,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "soustitres",
+     "at": 0,
+     "pos": [
+      540,
+      1330
+     ],
+     "size": 88,
+     "max": 16
+    }
+   ],
+   "impact": true
+  },
+  {
+   "type": "video",
+   "start": "s4-0.1",
+   "src": "../assets/v_colis.mp4",
+   "sat": 0.85,
+   "bri": 0.9,
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s4/w:paie",
+     "text": "Quelqu’un paie.",
+     "pos": [
+      540,
+      420
+     ],
+     "size": 120,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "soustitres",
+     "at": 0,
+     "pos": [
+      540,
+      1330
+     ],
+     "size": 88,
+     "max": 16
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s5-0.1",
+   "src": "../assets/ph_siege_nuit.jpg",
+   "zoom": [
+    1.0,
+    1.35
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.505,
+     0.38
+    ]
+   ],
+   "assombrir": 0.15,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s5/w:encaisse",
+     "text": "à tous les coups",
+     "pos": [
+      540,
+      480
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "soustitres",
+     "at": 0,
+     "pos": [
+      540,
+      1330
+     ],
+     "size": 88,
+     "max": 16
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s6-0.1",
+   "src": "../assets/v_cadeau.mp4",
+   "sat": 0.85,
+   "bri": 0.9,
+   "assombrir": 0.5,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s7/w:cinq",
+     "text": "5 %",
+     "pos": [
+      540,
+      430
+     ],
+     "size": 210,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s7/w:soixante",
+     "text": "+ 0,70 €",
+     "pos": [
+      540,
+      650
+     ],
+     "size": 170,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "texte",
+     "at": "s8",
+     "text": "payé par l’acheteur",
+     "pos": [
+      540,
+      800
+     ],
+     "size": 72,
+     "weight": "bold",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": 0,
+     "text": "Source : centre d’aide Vinted (en général)",
+     "pos": [
+      540,
+      1500
+     ],
+     "size": 30,
+     "weight": "petit",
+     "color": "clair",
+     "son": "aucun"
+    },
+    {
+     "type": "soustitres",
+     "at": 0,
+     "pos": [
+      540,
+      1330
+     ],
+     "size": 88,
+     "max": 16
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s9-0.1",
+   "src": "../assets/doc_5e.png",
+   "fond": "../assets/ph_siege_nuit.jpg",
+   "largeur": 760,
+   "hauteur": 820,
+   "dy": -230,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s9/w:cinq",
+     "text": "5,00 €",
+     "pos": [
+      540,
+      185
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "blanc",
+     "out": "s10"
+    },
+    {
+     "type": "texte",
+     "at": "s10/w:cinq",
+     "text": "5,95 €",
+     "pos": [
+      540,
+      185
+     ],
+     "size": 130,
+     "weight": "black",
+     "color": "ambre",
+     "out": "s12-0.1"
+    },
+    {
+     "type": "texte",
+     "at": "s12",
+     "text": "+ 19 %",
+     "pos": [
+      540,
+      185
+     ],
+     "size": 150,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "texte",
+     "at": 0,
+     "text": "Capture : vinted.fr, décembre 2026",
+     "pos": [
+      540,
+      1500
+     ],
+     "size": 30,
+     "weight": "petit",
+     "color": "clair",
+     "son": "aucun"
+    },
+    {
+     "type": "soustitres",
+     "at": 0,
+     "pos": [
+      540,
+      1330
+     ],
+     "size": 88,
+     "max": 16
+    }
+   ],
+   "entourer": "s10"
+  }
+ ]
+}

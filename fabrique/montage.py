@@ -2,12 +2,12 @@
 # usage : python3 montage.py <dossier_video> [--apercu 4.9 12 30]   (aperçus PNG dans <dossier>/apercus/)
 #         python3 montage.py <dossier_video>                         (vidéo finale <dossier>/video.mp4)
 # Voir FICHE.md pour le format de scenes.json.
-import sys, os, json, subprocess, numpy as np, soundfile as sf
+import sys, os, re, json, subprocess, numpy as np, soundfile as sf
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance, ImageOps
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from temps import resolve
 D = sys.argv[1]; P = lambda *a: os.path.join(D, *a)
-W, H, FPS = 1920, 1080, 30
 TIM = json.load(open(P('timings.json'))); SPEC = json.load(open(P('scenes.json')))
+W, H = SPEC.get('format', [1920, 1080]); FPS = 30   # "format": [1080, 1920] pour un Short vertical
 DUR = sf.info(P('voice.wav')).duration; N = int(DUR * FPS)
 R = lambda ref: resolve(ref, TIM)
 FD = "/usr/share/fonts/opentype/inter/"
@@ -161,7 +161,7 @@ def el_citation(lay, e, t):
     for i, l in enumerate(lines): put(lay, l, (W / 2, 470 + i * 80), 'semibold', 62, 'blanc', 'mm', p, dy=(1 - p) * 20)
     if e.get('author'): put(lay, e['author'], (W / 2, 470 + len(lines) * 80 + 40), 'kicker', 30, 'gris', 'mm', ap(t, a + .4, o), 5)
 def el_source(lay, e, t):
-    put(lay, e['text'], (120, H - 60), 'petit', 24, (200, 198, 192), 'ls', .75, shadow=False)
+    put(lay, e['text'], (120, H - 56), 'petit', 28, (215, 213, 207), 'ls', .92, shadow=False)
 def el_tag(lay, e, t):
     put(lay, e.get('text', "IMAGE D'ILLUSTRATION"), (W - 60, 60), 'petit', 22, (220, 218, 212), 'rs', .6, 3, shadow=False)
 def el_final(lay, e, t):
@@ -173,9 +173,23 @@ def el_final(lay, e, t):
     x = W / 2 - (w1 + w2) / 2; y = e.get('y', H / 2 + 50)
     put(lay, e['avant'], (x, y), 'black', e.get('size', 96), 'blanc', 'lm', p, dy=(1 - p) * 24)
     put(lay, e['fin'], (x + w1, y), 'black', e.get('size', 96), 'ambre', 'lm', ap(t, R(e['at_fin'])))
+def el_soustitres(lay, e, t):
+    """mots affichés par petits groupes, calés sur la voix (Shorts)"""
+    for s in TIM:
+        if not (s['start'] - .05 <= t <= s['end'] + .35): continue
+        g, cur = [], []
+        for w in s['words']:
+            if re.sub(r'\W', '', w[2]) == '' and cur: cur[-1] = [cur[-1][0], w[1], cur[-1][2] + ' ' + w[2]]; continue
+            if cur and len(' '.join(x[2] for x in cur + [w])) > e.get('max', 17): g.append(cur); cur = []
+            cur = cur + [list(w)]
+        if cur: g.append(cur)
+        k = max((i for i, c in enumerate(g) if c[0][0] - .05 <= t), default=0); txt = ' '.join(x[2] for x in g[k])
+        sz = e.get('size', 92)
+        put(lay, txt, e.get('pos', [W // 2, int(H * .7)]), 'black', sz, e.get('color', 'blanc'), 'mm', eo(prog(t, g[k][0][0] - .05, g[k][0][0] + .08)))
+        return
 GRAD = Image.fromarray(np.tile((np.clip(1.25 - np.linspace(0, 1, W) * 1.7, 0, 1) * 235).astype(np.uint8), (H, 1)), 'L')
 EL = dict(texte=el_texte, compteur=el_compteur, bandeau=el_bandeau, etapes=el_etapes, stats=el_stats, barres=el_barres,
-          citation=el_citation, source=el_source, tag=el_tag, final=el_final)
+          citation=el_citation, source=el_source, tag=el_tag, final=el_final, soustitres=el_soustitres)
 
 # ---------- scènes ----------
 _docs = {}

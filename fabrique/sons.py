@@ -17,7 +17,7 @@ def evenements(spec, tim):
         if 'entourer' in sc: ev.append(('scratch', R(sc['entourer'])))   # coup de marqueur
         for e in sc.get('elements', []):
             k = e['type']; son = e.get('son')
-            if son == 'aucun' or k in ('source', 'tag'): continue
+            if son == 'aucun' or k in ('source', 'tag', 'soustitres'): continue
             if son: ev.append((son, R(e['at']))); continue
             if k == 'texte':
                 if e.get('weight') == 'kicker': continue   # petits titres : silencieux

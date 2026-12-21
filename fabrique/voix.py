@@ -1,7 +1,7 @@
 # Voix off ElevenLabs, paragraphe par paragraphe (vidéos longues), avec pauses et timings mot à mot.
 # usage : python3 voix.py <dossier_video>   (lit <dossier>/script.json, écrit voice.wav + timings.json)
 # script.json : {"voice_id": "...", "paragraphs": ["phrase. phrase.", ...], "pauses": [0.6, ...] (optionnel)}
-import json, sys, os, base64, io, subprocess, urllib.request, numpy as np, soundfile as sf
+import json, sys, os, time, http.client, base64, io, subprocess, urllib.request, numpy as np, soundfile as sf
 D = sys.argv[1]; cfg = json.load(open(os.path.join(D, 'script.json')))
 VOICE = cfg.get('voice_id', 'aQROLel5sQbj1vuIVi6B')   # « Nicolas Petit », narration FR
 MODEL = cfg.get('model_id', 'eleven_multilingual_v2')   # "eleven_v3" accepte des balises de jeu : [pause], [curious], [whispers]…
@@ -21,7 +21,12 @@ def tts(i, text):
         if i + 1 < len(paras): body["next_text"] = paras[i + 1][:400]
     r = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE}/with-timestamps?output_format=mp3_44100_192",
         data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "xi-api-key": "dummy"})
-    d = json.load(urllib.request.urlopen(r)); d['text'] = text; d['model'] = MODEL; d['voice'] = VOICE
+    for essai in range(4):   # coupures réseau : on réessaie
+        try: d = json.load(urllib.request.urlopen(r, timeout=90)); break
+        except (OSError, http.client.HTTPException):
+            if essai == 3: raise
+            time.sleep(2 ** essai)
+    d['text'] = text; d['model'] = MODEL; d['voice'] = VOICE
     json.dump(d, open(f, 'w')); return d
 
 def decode(b64):
@@ -30,6 +35,8 @@ def decode(b64):
     return np.frombuffer(p.stdout, np.float32)
 
 import re
+from concurrent.futures import ThreadPoolExecutor
+with ThreadPoolExecutor(4) as ex: list(ex.map(lambda x: tts(*x), enumerate(paras)))   # remplit le cache en parallèle
 LEAD = 0.6; out = [np.zeros(int(LEAD * SR), np.float32)]; cur = LEAD; sentences = []
 import re
 for i, text in enumerate(paras):

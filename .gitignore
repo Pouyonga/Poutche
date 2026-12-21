@@ -1,7 +1,8 @@
-*.mp4
-__pycache__/
-videos/*/*.wav
-videos/*/apercus/
-videos/*/sec/
 videos/*/video.mp4
-videos/*/*.log
+videos/*/*.wav
+videos/*/sec/
+videos/*/apercus/
+__pycache__/
+videos/**/*.mp4
+videos/**/*.wav
+videos/**/cache_voix/
