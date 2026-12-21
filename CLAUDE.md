@@ -6,8 +6,10 @@ Style visuel : documentaire sombre (photos réelles ou d'illustration, Ken Burns
 
 ## Comment travailler avec le créateur
 - Il veut passer le moins de temps possible. Pour chaque vidéo : donner DANS LE CHAT une liste courte (5 éléments max) d'images/vidéos réelles à chercher, avec des liens de recherche directs (ex. https://www.pexels.com/search/videos/warehouse%20store/). Il les joint dans le chat ; Claude fait tout le reste.
-- Tout le reste est généré : images d'illustration (Canva generate-image, puis create-design plein cadre + export JPG pour la pleine résolution), captures SEC, graphiques, voix, musique, montage, miniatures.
-- Livrer dans le chat (SendUserFile) : la vidéo MP4, les 3 miniatures, le titre, la description YouTube.
+- Tout le reste est fait ici : captures SEC, graphiques, voix, musique, montage, miniatures. **Pas de Canva IA** (le créateur ne paie pas Canva Pro, crédits épuisés) : les visuels viennent des rushes qu'il joint et des captures du rapport.
+- Déroulé : il dit « vidéo N ». Regarder l'état dans le catalogue ; si elle n'est pas faite, donner la liste à chercher en FIN de réponse (bien visible), puis fabriquer la vidéo et mettre à jour le catalogue.
+- Catalogue (artefact) : slug `16d74b74-6916-4691-af13-9bdd73d1fc61`, source `catalogue/index.html`.
+- Livrer dans le chat (SendUserFile) et dans le catalogue : la vidéo MP4, les 3 miniatures, le titre, la description YouTube.
 - Une session par vidéo (économie de crédits). Regrouper les questions.
 - Aucun chiffre sans source officielle vérifiée. Pas de logos ni de vraies personnes générés par IA ; tag « IMAGE D'ILLUSTRATION » sur les images IA.
 

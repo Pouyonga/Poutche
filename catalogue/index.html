@@ -1,0 +1,46 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Catalogue des vidéos</title>
+<meta name="claude:search" content="Catalogue numéroté des vidéos YouTube de la chaîne L'Envers du Business, avec l'état de chacune (faite, en cours, à faire). Pour la vidéo en cours, la liste des images et vidéos à chercher avec des liens directs. Les vidéos terminées s'y regardent.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101418);--ink:light-dark(#101418,#eef0f2);--mut:light-dark(#5b6670,#9aa5ae);--line:light-dark(#e3e6e9,#2a3038);--y:#ffd84a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+main{max-width:980px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:clamp(32px,6vw,48px);line-height:1.05;margin:0 0 8px;font-weight:800}
+h2{font-size:26px;margin:40px 0 12px;font-weight:800}
+p{margin:0 0 12px;color:var(--mut)}
+.now{background:var(--y);color:#101418;padding:20px 22px;margin:24px 0 8px}
+.now h2{margin:0 0 6px}.now p{color:#101418}
+ol.find{margin:12px 0 0;padding-left:22px}ol.find li{margin:8px 0;font-weight:600}
+ol.find a{color:#101418;font-weight:400;word-break:break-all}
+.list{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.list li{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:12px;align-items:baseline;padding:12px 0;border-bottom:1px solid var(--line)}
+.n{font-weight:800;font-size:20px}.t{font-weight:600}
+.s{font-size:13px;font-weight:700;padding:3px 10px;border-radius:99px;white-space:nowrap}
+.s.afaire{color:var(--mut);border:1px solid var(--line)}
+.s.cours{background:var(--y);color:#101418}
+.s.test{background:var(--line)}.s.fait{background:#101418;color:#fff}
+@media(max-width:600px){.list li{grid-template-columns:40px minmax(0,1fr)}.s{grid-column:2;justify-self:start}}
+</style></head><body><main>
+<h1>Catalogue des vidéos</h1>
+<p>Dis-moi « vidéo N » : je te dis où elle en est. Si elle n'est pas faite, je te donne la liste à chercher, puis je la fabrique et je la mets ici.</p>
+<section class="now"><h2>Vidéo 01, Costco : à toi de chercher</h2>
+<p>La voix off et les captures du rapport officiel sont prêtes. Il me manque ces 5 éléments : télécharge-les et joins-les dans le chat.</p>
+<ol class="find">
+<li>Intérieur d'un entrepôt, avec des allées et des palettes (vidéo)<br><a href="https://www.pexels.com/search/videos/warehouse%20store/">pexels.com/search/videos/warehouse store</a></li>
+<li>Un caddie rempli dans un magasin (vidéo)<br><a href="https://www.pexels.com/search/videos/shopping%20cart/">pexels.com/search/videos/shopping cart</a></li>
+<li>Un paiement par carte à une caisse (vidéo)<br><a href="https://www.pexels.com/search/videos/card%20payment%20checkout/">pexels.com/search/videos/card payment checkout</a></li>
+<li>Un grand parking vu du ciel (vidéo)<br><a href="https://www.pexels.com/search/videos/parking%20lot%20aerial/">pexels.com/search/videos/parking lot aerial</a></li>
+<li>Une photo réelle d'un entrepôt Costco avec son enseigne (note l'auteur)<br><a href="https://commons.wikimedia.org/w/index.php?search=Costco+warehouse&amp;title=Special:MediaSearch&amp;type=image">commons.wikimedia.org : Costco warehouse</a></li>
+</ol></section>
+<h2>Toutes les vidéos</h2>
+<ul class="list" id="list"></ul>
+</main>
+<script>{const V=[{"n": "00", "t": "McDonald's : le vrai business, c'est l'immobilier", "s": "test", "l": "Séquence test de 50 s (exemple)"}, {"n": "01", "t": "Costco gagne presque rien sur ce que tu achètes", "s": "cours", "l": "En cours : il manque tes 5 éléments"}, {"n": "02", "t": "Ryanair : comment un billet à 15 € peut être rentable", "s": "afaire", "l": "À faire"}, {"n": "03", "t": "Pourquoi Nike s'effondre", "s": "afaire", "l": "À faire"}, {"n": "04", "t": "Marques distributeurs : qui fabrique vraiment ce que tu achètes ?", "s": "afaire", "l": "À faire"}, {"n": "05", "t": "Pourquoi Starbucks est en réalité une banque", "s": "afaire", "l": "À faire"}, {"n": "06", "t": "L'étrange chute de Netflix en France", "s": "afaire", "l": "À faire"}, {"n": "07", "t": "IKEA : le parcours qui te fait dépenser 2 fois plus", "s": "afaire", "l": "À faire"}, {"n": "08", "t": "Lidl : pourquoi c'est VRAIMENT moins cher", "s": "afaire", "l": "À faire"}, {"n": "09", "t": "Que deviennent les marques qui étaient PARTOUT ?", "s": "afaire", "l": "À faire"}, {"n": "10", "t": "Pourquoi Amazon perd de l'argent sur Prime", "s": "afaire", "l": "À faire"}, {"n": "11", "t": "Shein : le secret des 100 pièces", "s": "afaire", "l": "À faire"}, {"n": "12", "t": "Spotify a mis 18 ans à gagner de l'argent", "s": "afaire", "l": "À faire"}, {"n": "13", "t": "Comment Apple gagne 1 milliard par semaine sans vendre d'iPhone", "s": "afaire", "l": "À faire"}, {"n": "14", "t": "L'étrange chute de Kasanova / Casa", "s": "afaire", "l": "À faire"}, {"n": "15", "t": "Pourquoi Coca-Cola ne fabrique presque rien", "s": "afaire", "l": "À faire"}, {"n": "16", "t": "Disney gagne plus avec les parcs qu'avec les films", "s": "afaire", "l": "À faire"}, {"n": "17", "t": "Tesla : la fin de la folie ?", "s": "afaire", "l": "À faire"}, {"n": "18", "t": "Comment Uber Eats et Deliveroo prennent 30 % de ton burger", "s": "afaire", "l": "À faire"}, {"n": "19", "t": "Pourquoi les imprimantes sont moins chères que leur encre", "s": "afaire", "l": "À faire"}, {"n": "20", "t": "Le vrai business de Decathlon", "s": "afaire", "l": "À faire"}, {"n": "21", "t": "Pourquoi les Chinois quittent les châteaux bordelais", "s": "afaire", "l": "À faire"}, {"n": "22", "t": "Ferrari gagne plus en limitant ses ventes", "s": "afaire", "l": "À faire"}, {"n": "23", "t": "Pourquoi Temu perd de l'argent sur chaque colis", "s": "afaire", "l": "À faire"}, {"n": "24", "t": "Comment Visa gagne sur chaque achat sans jamais prêter 1 €", "s": "afaire", "l": "À faire"}];
+const lab={fait:"Faite",cours:"En cours",afaire:"À faire",test:"Test"};
+const e=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.getElementById("list").innerHTML=V.map(v=>`<li><span class="n">${v.n}</span><span class="t">${e(v.t)}</span><span class="s ${v.s}" title="${e(v.l)}">${lab[v.s]}</span></li>`).join("");
+addEventListener("claude:export",ev=>ev.detail.setRows("#list",V.map(v=>({"N°":v.n,"Vidéo":v.t,"État":v.l}))));}</script>
+</body></html>
