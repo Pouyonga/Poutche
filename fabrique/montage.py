@@ -135,7 +135,7 @@ def el_stats(lay, e, t):
         a = R(it['at']);
         if t < a: continue
         cx = W / 2 + (i - (n - 1) / 2) * e.get('ecart', 760); p = eo(prog(t, a, a + 1.1))
-        el_compteur(lay, {'at': a, 'value': it['value'], 'suffix': it.get('suffix', ' %'), 'decimals': it.get('decimals', 0), 'pos': [cx, y], 'size': 170, 'duree': 1.1}, t)
+        el_compteur(lay, {'at': a, 'value': it['value'], 'prefix': it.get('prefix', ''), 'suffix': it.get('suffix', ' %'), 'decimals': it.get('decimals', 0), 'pos': [cx, y], 'size': 170, 'duree': 1.1}, t)
         put(lay, it['label'].upper(), (cx, y + 120), 'kicker', 34, 'ambre', 'mm', ap(t, a + .15), 6)
         if it.get('barre', True) and it.get('suffix', ' %').strip() == '%':
             bx = cx - 260; d.rounded_rectangle((bx, y + 180, bx + 520, y + 192), 6, fill=(255, 255, 255, 40))

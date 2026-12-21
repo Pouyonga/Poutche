@@ -1,0 +1,177 @@
+{
+ "fondu": 0.5,
+ "scenes": [
+  {"type": "video", "start": 0, "src": "assets/r3.mp4", "debut": 0, "assombrir": 0.45, "credit": "Vidéo : Pexels",
+   "elements": [
+    {"type": "compteur", "at": "s0+1.6", "value": 297, "suffix": " milliards $", "pos": [960, 470], "size": 140},
+    {"type": "texte", "at": "s0+2.6", "text": "DE MARCHANDISES VENDUES PAR COSTCO EN UN AN", "pos": [960, 580], "weight": "kicker", "size": 32, "color": "ambre", "track": 6},
+    {"type": "texte", "at": "s1", "text": "Pneus · téléviseurs · mayonnaise de 3 kg…", "pos": [960, 660], "weight": "medium", "size": 44, "color": "clair"},
+    {"type": "source", "text": "Source : Costco Wholesale Corporation, rapport annuel 2026 (formulaire 10-K, SEC) · Net sales : 297 247 M$"}
+   ]},
+  {"type": "fond", "start": "s2-0.3", "impact": true, "fond": "assets/f_entrepot.jpg",
+   "elements": [
+    {"type": "texte", "at": "s2", "text": "Sur chaque dollar dépensé…", "pos": [960, 420], "weight": "semibold", "size": 64, "color": "clair"},
+    {"type": "texte", "at": "s3+0.4", "text": "MOINS DE 2 CENTIMES", "pos": [960, 560], "weight": "black", "size": 120, "color": "ambre"},
+    {"type": "texte", "at": "s3+1", "text": "pour Costco, une fois les produits et les frais payés", "pos": [960, 670], "weight": "medium", "size": 40, "color": "gris"},
+    {"type": "source", "text": "Calcul d'après le 10-K 2026 : (297 247 − 264 279 − 27 190) / 297 247 = 1,9 %"}
+   ]},
+  {"type": "fond", "start": "s4-0.3", "fond": "assets/f_entrepot.jpg",
+   "elements": [
+    {"type": "stats", "y": 500, "ecart": 700, "items": [
+      {"at": "s4+0.8", "value": 9.2, "decimals": 1, "suffix": " Md$", "label": "de bénéfice net"},
+      {"at": "s5+0.3", "value": 14, "prefix": "+", "suffix": " %", "label": "en un an", "barre": false}]},
+    {"type": "source", "text": "Source : Costco, 10-K 2026 · Net income : 9 226 M$ (+14 %)"}
+   ]},
+  {"type": "video", "start": "s6-0.3", "impact": true, "src": "assets/r4.mp4", "debut": 0, "assombrir": 0.3, "credit": "Vidéo : Pexels",
+   "elements": [
+    {"type": "texte", "at": "s6", "text": "Alors, d'où vient l'argent ?", "pos": [960, 470], "weight": "bold", "size": 72},
+    {"type": "texte", "at": "s8", "text": "UNE PETITE CARTE EN PLASTIQUE.", "pos": [960, 590], "weight": "black", "size": 76, "color": "ambre"}
+   ]},
+  {"type": "video", "start": "s9-0.3", "src": "assets/r2.mp4", "debut": 0, "degrade_gauche": true, "credit": "Vidéo : Pexels",
+   "elements": [
+    {"type": "etapes", "dim_at": "s11", "items": [{"at": "s9+1.5", "text": "Acheter un produit"}, {"at": "s9+3.5", "text": "Le revendre plus cher"}, {"at": "s9+5.5", "text": "Garder la différence"}]},
+    {"type": "texte", "at": "s10", "text": "= LA MARGE", "pos": [130, 760], "anchor": "lm", "weight": "black", "size": 84, "color": "ambre"}
+   ]},
+  {"type": "photo", "start": "s11-0.2", "src": "assets/p_allee.jpg", "zoom": [1.0, 1.15], "assombrir": 0.35, "credit": "Vidéo : Pexels",
+   "elements": [
+    {"type": "texte", "at": "s11", "text": "Le cœur du métier de tous les supermarchés.", "pos": [960, 480], "weight": "semibold", "size": 56, "color": "clair"},
+    {"type": "texte", "at": "s13", "text": "Costco l'a retourné.", "pos": [960, 580], "weight": "black", "size": 80, "color": "ambre"}
+   ]},
+  {"type": "doc", "start": "s14-0.3", "impact": true, "src": "assets/doc_marge.png", "fond": "assets/f_entrepot.jpg", "entourer": "s14+2",
+   "elements": [
+    {"type": "texte", "at": "s15", "text": "11 centimes par dollar", "pos": [960, 940], "weight": "black", "size": 72, "color": "ambre"},
+    {"type": "source", "text": "Source : Costco, 10-K 2026 · Gross margin percentage : 11,09 %"}
+   ]},
+  {"type": "fond", "start": "s16-0.3", "fond": "assets/f_entrepot.jpg",
+   "elements": [
+    {"type": "barres", "at": "s16", "kicker": "SUR 1 DOLLAR DÉPENSÉ CHEZ COSTCO", "title": "Ce qui reste à Costco",
+     "items": [{"at": "s16+0.5", "value": 11.1, "label": "Après avoir payé les produits", "unit": " centimes", "color": "gris"},
+               {"at": "s17", "value": 1.9, "label": "Après salaires, entrepôts, électricité, camions…", "unit": " centimes"}]},
+    {"type": "source", "text": "Calcul d'après le 10-K 2026 : marge brute 11,09 % ; frais de fonctionnement 27 190 M$ ; reste 5 778 M$ = 1,9 % des ventes"}
+   ]},
+  {"type": "photo", "start": "s19-0.3", "src": "assets/p_caddie.jpg", "zoom": [1.05, 1.2], "assombrir": 0.4, "credit": "Vidéo : Pexels",
+   "elements": [
+    {"type": "texte", "at": "s19", "text": "Un caddie de 200 $", "pos": [960, 460], "weight": "bold", "size": 80},
+    {"type": "texte", "at": "s19+2.4", "text": "→ moins de 4 $ pour Costco", "pos": [960, 570], "weight": "black", "size": 80, "color": "ambre"}
+   ]},
+  {"type": "video", "start": "s21-0.3", "src": "assets/r3.mp4", "debut": 6, "assombrir": 0.4, "credit": "Vidéo : Pexels",
+   "elements": [
+    {"type": "texte", "at": "s23", "text": "ON PAIE POUR ENTRER.", "pos": [960, 540], "weight": "black", "size": 120, "color": "ambre"}
+   ]},
+  {"type": "video", "start": "s24-0.3", "impact": true, "src": "assets/r4.mp4", "debut": 0, "credit": "Vidéo : Pexels",
+   "elements": [
+    {"type": "bandeau", "at": "s25", "out": "s29-0.6", "kicker": "LA CARTE DE MEMBRE", "title": "65 $ par an aux États-Unis"}
+   ]},
+  {"type": "doc", "start": "s29-0.3", "impact": true, "src": "assets/doc_membres.png", "fond": "assets/f_entrepot.jpg", "entourer": "s29+0.8",
+   "elements": [
+    {"type": "texte", "at": "s29+0.8", "text": "84 millions de membres payants", "pos": [960, 170], "weight": "black", "size": 64, "color": "ambre"},
+    {"type": "texte", "at": "s30+0.5", "text": "150 millions de porteurs de carte", "pos": [960, 920], "weight": "bold", "size": 58},
+    {"type": "source", "text": "Source : Costco, 10-K 2026 · Paid members 84 100 ; Total cardholders 150 400 (en milliers)"}
+   ]},
+  {"type": "doc", "start": "s31-0.3", "impact": true, "src": "assets/doc_resultats.png", "fond": "assets/f_entrepot.jpg", "entourer": "s32+1.5",
+   "elements": [
+    {"type": "texte", "at": "s32+2", "text": "5,9 milliards $ de cotisations", "pos": [960, 960], "weight": "black", "size": 66, "color": "ambre"},
+    {"type": "source", "text": "Source : Costco, 10-K 2026 · Consolidated Statements of Income · en millions de dollars"}
+   ]},
+  {"type": "video", "start": "s34-0.3", "src": "assets/r4.mp4", "debut": 3, "degrade_gauche": true, "credit": "Vidéo : Pexels",
+   "elements": [
+    {"type": "texte", "at": "s34-0.2", "text": "Presque du bénéfice pur", "pos": [130, 200], "anchor": "lm", "weight": "kicker", "size": 34, "color": "ambre", "track": 4},
+    {"type": "etapes", "items": [{"at": "s35", "text": "Pas de stock"}, {"at": "s36", "text": "Pas de transport"}, {"at": "s37", "text": "Juste une carte"}]}
+   ]},
+  {"type": "fond", "start": "s38-0.3", "impact": true, "fond": "assets/f_entrepot.jpg",
+   "elements": [
+    {"type": "barres", "at": "s38", "kicker": "COSTCO, EXERCICE 2026", "title": "Produits contre cartes de membre",
+     "items": [{"at": "s39+1", "value": 5.778, "label": "Ventes de produits, une fois produits et frais payés", "unit": " Md$", "color": "gris"},
+               {"at": "s40+0.5", "value": 5.907, "label": "Cotisations des membres", "unit": " Md$"}]},
+    {"type": "texte", "at": "s42", "text": "Plus de la moitié du résultat d'exploitation", "pos": [960, 900], "weight": "bold", "size": 52, "color": "ambre"},
+    {"type": "source", "text": "Calcul d'après le 10-K 2026 : 297 247 − 264 279 − 27 190 = 5 778 M$ ; cotisations 5 907 M$ ; résultat d'exploitation 11 685 M$"}
+   ]},
+  {"type": "video", "start": "s44-0.3", "src": "assets/r1.mp4", "debut": 0, "assombrir": 0.35, "credit": "Vidéo : Pexels",
+   "elements": [
+    {"type": "texte", "at": "s44", "text": "Pourquoi payer pour entrer dans un magasin ?", "pos": [960, 470], "weight": "bold", "size": 64},
+    {"type": "texte", "at": "s45", "text": "LA LOGIQUE INVERSÉE", "pos": [960, 580], "weight": "black", "size": 90, "color": "ambre"}
+   ]},
+  {"type": "fond", "start": "s46-0.3", "fond": "assets/f_entrepot.jpg",
+   "elements": [
+    {"type": "etapes", "items": [{"at": "s46", "text": "L'argent vient des cartes"}, {"at": "s47", "text": "Des prix plus bas que tout le monde"}, {"at": "s48", "text": "La carte paraît rentabilisée"}, {"at": "s49", "text": "Les membres renouvellent"}]}
+   ]},
+  {"type": "doc", "start": "s50-0.3", "impact": true, "src": "assets/doc_renouv.png", "fond": "assets/f_entrepot.jpg", "entourer": "s51+0.5",
+   "elements": [
+    {"type": "texte", "at": "s51+1", "text": "92,3 % renouvellent (États-Unis et Canada)", "pos": [960, 950], "weight": "black", "size": 58, "color": "ambre"},
+    {"type": "source", "text": "Source : Costco, 10-K 2026 · renewal rate : 92,3 % (États-Unis et Canada), 89,8 % (monde)"}
+   ]},
+  {"type": "video", "start": "s55-0.3", "src": "assets/r2.mp4", "debut": 6, "assombrir": 0.5, "credit": "Vidéo : Pexels",
+   "elements": [
+    {"type": "texte", "at": "s55", "text": "LA CARTE EXECUTIVE", "pos": [960, 230], "weight": "kicker", "size": 36, "color": "ambre", "track": 6},
+    {"type": "stats", "y": 500, "ecart": 600, "items": [
+      {"at": "s56", "value": 2, "suffix": " %", "label": "rendus en bon d'achat", "barre": false},
+      {"at": "s57", "value": 42, "suffix": " M", "label": "de membres"},
+      {"at": "s58", "value": 75, "suffix": " %", "label": "des ventes"}]},
+    {"type": "source", "text": "Source : Costco, 10-K 2026 · Executive reward « generally 2% » ; 42 300 milliers de membres ; 75,2 % des ventes"}
+   ]},
+  {"type": "video", "start": "s61-0.3", "src": "assets/r3.mp4", "debut": 10, "assombrir": 0.35, "credit": "Vidéo : Pexels",
+   "elements": [
+    {"type": "texte", "at": "s61", "text": "Les deux autres secrets", "pos": [960, 540], "weight": "black", "size": 90}
+   ]},
+  {"type": "doc", "start": "s62-0.3", "impact": true, "src": "assets/doc_payer.png", "fond": "assets/f_entrepot.jpg", "entourer": "s64",
+   "elements": [
+    {"type": "texte", "at": "s64+0.3", "text": "« Nous vendons souvent la marchandise avant d'avoir à la payer. »", "pos": [960, 960], "weight": "semibold", "size": 44, "color": "ambre"},
+    {"type": "source", "text": "Source : Costco, 10-K 2026, Item 1 (Business)"}
+   ]},
+  {"type": "fond", "start": "s65-0.3", "fond": "assets/f_entrepot.jpg",
+   "elements": [
+    {"type": "etapes", "items": [{"at": "s65", "text": "Costco achète un téléviseur"}, {"at": "s66", "text": "Il a, disons, un mois pour le payer"}, {"at": "s67+1", "text": "Le téléviseur part en quelques jours"}, {"at": "s70", "text": "Le fournisseur finance le magasin"}]}
+   ]},
+  {"type": "video", "start": "s71-0.3", "impact": true, "src": "assets/r3.mp4", "debut": 3, "credit": "Vidéo : Pexels",
+   "elements": [
+    {"type": "bandeau", "at": "s71+1", "out": "s74-0.6", "kicker": "KIRKLAND SIGNATURE", "title": "La marque maison de Costco"}
+   ]},
+  {"type": "doc", "start": "s74-0.3", "src": "assets/doc_kirkland.png", "fond": "assets/f_entrepot.jpg", "entourer": "s75",
+   "elements": [
+    {"type": "texte", "at": "s76", "text": "Moins cher pour vous, plus rentable pour lui.", "pos": [960, 960], "weight": "black", "size": 56, "color": "ambre"},
+    {"type": "source", "text": "Source : Costco, 10-K 2026, Item 1 · Kirkland Signature « generally earn higher margins »"}
+   ]},
+  {"type": "video", "start": "s79-0.3", "impact": true, "src": "assets/r1.mp4", "debut": 10, "assombrir": 0.35, "credit": "Vidéo : Pexels",
+   "elements": [
+    {"type": "texte", "at": "s79", "text": "Un modèle invincible ?", "pos": [960, 480], "weight": "bold", "size": 80},
+    {"type": "texte", "at": "s80", "text": "Pas tout à fait.", "pos": [960, 590], "weight": "black", "size": 80, "color": "ambre"}
+   ]},
+  {"type": "video", "start": "s81-0.3", "src": "assets/r4.mp4", "debut": 1, "degrade_gauche": true, "credit": "Vidéo : Pexels",
+   "elements": [
+    {"type": "texte", "at": "s81+1", "text": "Tout repose sur une impression :", "pos": [130, 420], "anchor": "lm", "weight": "semibold", "size": 52, "color": "clair"},
+    {"type": "texte", "at": "s81+2.5", "text": "« j'économise »", "pos": [130, 520], "anchor": "lm", "weight": "black", "size": 84, "color": "ambre"},
+    {"type": "texte", "at": "s82+1", "text": "Prix ou cotisation trop hauts = danger", "pos": [130, 640], "anchor": "lm", "weight": "bold", "size": 52}
+   ]},
+  {"type": "video", "start": "s83-0.3", "src": "assets/r1.mp4", "debut": 18, "credit": "Vidéo : Pexels",
+   "elements": [
+    {"type": "bandeau", "at": "s83+1.5", "out": "s86-0.6", "kicker": "LE BESOIN D'ESPACE", "title": "Entrepôts géants, parkings immenses"}
+   ]},
+  {"type": "doc", "start": "s86-0.3", "impact": true, "src": "assets/doc_entrepots.png", "fond": "assets/f_entrepot.jpg", "entourer": "s86+0.8",
+   "elements": [
+    {"type": "texte", "at": "s87", "text": "647 aux États-Unis", "pos": [600, 170], "weight": "black", "size": 64},
+    {"type": "texte", "at": "s88", "text": "3 en France", "pos": [1340, 170], "weight": "black", "size": 64, "color": "ambre"},
+    {"type": "source", "text": "Source : Costco, 10-K 2026 · 939 entrepôts au 30 août 2026"}
+   ]},
+  {"type": "photo", "start": "s89-0.3", "src": "assets/p_allee.jpg", "zoom": [1.2, 1.0], "assombrir": 0.3, "credit": "Vidéo : Pexels",
+   "elements": [
+    {"type": "texte", "at": "s89+1", "text": "En France : des courses de proximité", "pos": [960, 470], "weight": "bold", "size": 64},
+    {"type": "texte", "at": "s90+1", "text": "Le client Costco : un coffre plein toutes les 2 semaines", "pos": [960, 570], "weight": "semibold", "size": 48, "color": "ambre"}
+   ]},
+  {"type": "video", "start": "s91-0.3", "src": "assets/r1.mp4", "debut": 22, "assombrir": 0.25, "credit": "Vidéo : Pexels", "elements": []},
+  {"type": "video", "start": "s93-0.3", "src": "assets/r4.mp4", "debut": 2, "assombrir": 0.3, "credit": "Vidéo : Pexels",
+   "elements": [
+    {"type": "texte", "at": "s93", "text": "La petite carte dans sa poche.", "pos": [960, 540], "weight": "black", "size": 84, "color": "ambre"}
+   ]},
+  {"type": "fond", "start": "s94-0.3", "impact": true, "fond": "assets/f_entrepot.jpg",
+   "elements": [
+    {"type": "texte", "at": "s94", "text": "Costco ne vend pas des produits.", "pos": [960, 440], "weight": "semibold", "size": 66, "color": "clair"},
+    {"type": "final", "at": "s95", "at_fin": "s95+0.7", "avant": "Il vend ", "fin": "le droit de les acheter.", "size": 84}
+   ]},
+  {"type": "fond", "start": "s96-0.2", "fond": "assets/f_entrepot.jpg",
+   "elements": [
+    {"type": "texte", "at": "s96", "text": "PROCHAINE VIDÉO", "pos": [960, 430], "weight": "kicker", "size": 34, "color": "ambre", "track": 8},
+    {"type": "texte", "at": "s96+0.6", "text": "Ryanair : un billet à 15 €… et rentable.", "pos": [960, 530], "weight": "bold", "size": 68},
+    {"type": "texte", "at": "s97+0.8", "text": "L'ENVERS DU BUSINESS", "pos": [960, 960], "weight": "kicker", "size": 30, "color": "gris", "track": 10}
+   ]}
+ ]
+}
