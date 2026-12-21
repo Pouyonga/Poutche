@@ -67,13 +67,16 @@ Exemple complet : `videos/00_exemple_mcdo/scenes.json`.
 
 ## 6. Musique, aperçus, rendu
 ```bash
-python3 ../../fabrique/musique.py .                              # mix.wav (-14 LUFS)
+python3 ../../fabrique/musique.py .                              # mix.wav (-14 LUFS), bruitages compris
 python3 ../../fabrique/montage.py . --apercu 5 30 90 200          # apercus/planche.png, à regarder avant le rendu
 python3 ../../fabrique/montage.py .                               # video.mp4 (à lancer en arrière-plan si plus de 2 min)
 ```
 
+Bruitages : posés tout seuls d'après `scenes.json` (voir l'en-tête de `sons.py`). Pour ajuster : `"son": "notif"` ou `"son": "aucun"` sur un élément, `"volume_bruitages": 0.8` à la racine.
+Le rendu utilise tous les cœurs (un tronçon par cœur, puis assemblage).
+
 ## 7. Miniatures (3 variantes pour le test A/B)
-`miniatures.json` (modèles `photo_texte`, `pas_ca`, `preuve` ; voir l'en-tête de `miniatures.py`), puis :
+`miniatures.json` (modèles `choc` (à préférer), `photo_texte`, `pas_ca`, `preuve` ; voir l'en-tête de `miniatures.py`), puis :
 ```bash
 python3 ../../fabrique/miniatures.py .
 ```

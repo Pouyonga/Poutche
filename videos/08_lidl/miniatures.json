@@ -1,33 +1,29 @@
 [
  {
-  "nom": "A_ses_usines",
-  "modele": "photo_texte",
-  "src": "assets/ph_magasin_large.jpg",
-  "zoom": 1.25,
-  "centre": [
-   0.32,
-   0.55
+  "nom": "A_83_pourcent",
+  "modele": "choc",
+  "src": "assets/ph_enseigne.jpg",
+  "cadre": [
+   0.17,
+   0.02,
+   0.72,
+   0.72
   ],
-  "ligne1": "SES USINES",
-  "ligne2": "LE VRAI SECRET",
-  "cercle": [
-   700,
-   140,
-   1240,
-   670
-  ]
+  "gros": "83 %",
+  "petit": "SA PROPRE MARQUE"
  },
  {
-  "nom": "B_benefice",
-  "modele": "photo_texte",
+  "nom": "B_il_cache",
+  "modele": "choc",
   "src": "assets/ph_enseigne.jpg",
-  "zoom": 1.0,
-  "centre": [
-   0.55,
-   0.45
+  "cadre": [
+   0.17,
+   0.02,
+   0.72,
+   0.72
   ],
-  "ligne1": "BÉNÉFICE ?",
-  "ligne2": "JAMAIS PUBLIÉ"
+  "gros": "IL CACHE\nQUOI ?",
+  "petit": "BÉNÉFICE NON PUBLIÉ"
  },
  {
   "nom": "C_preuve",

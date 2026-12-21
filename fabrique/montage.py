@@ -249,11 +249,20 @@ if __name__ == '__main__':
         sheet = Image.new('RGB', (1920, 540 * ((len(ims) + 1) // 2)))
         for k, im in enumerate(ims): sheet.paste(im, ((k % 2) * 960, (k // 2) * 540))
         sheet.save(P('apercus', 'planche.png')); print('aperçus :', P('apercus', 'planche.png')); sys.exit()
-    out = P('video.mp4')
-    p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-        '-i', P('mix.wav'), '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k',
-        '-shortest', '-movflags', '+faststart', out], stdin=subprocess.PIPE)
-    for k in range(N):
-        p.stdin.write(frame(k / FPS).tobytes())
-        if k % 300 == 0: print(f'{k}/{N} images ({k/FPS:.0f} s)', flush=True)
-    p.stdin.close(); p.wait(); print('vidéo :', out)
+    # rendu en parallèle : un processus par cœur, un tronçon chacun, puis assemblage avec le son
+    if '--troncon' in sys.argv:
+        j = sys.argv.index('--troncon'); k0, k1, out = int(sys.argv[j + 1]), int(sys.argv[j + 2]), sys.argv[j + 3]
+        p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
+            '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-threads', '2', out], stdin=subprocess.PIPE)
+        for k in range(k0, k1):
+            p.stdin.write(frame(k / FPS).tobytes())
+            if (k - k0) % 300 == 0: print(f'tronçon {k0} : {k - k0}/{k1 - k0}', flush=True)
+        p.stdin.close(); sys.exit(p.wait())
+    n = os.cpu_count() or 2; b = [N * i // n for i in range(n + 1)]; parts = [os.path.abspath(P(f'troncon_{i}.mp4')) for i in range(n)]
+    ps = [subprocess.Popen([sys.executable, os.path.abspath(__file__), D, '--troncon', str(b[i]), str(b[i + 1]), parts[i]]) for i in range(n)]
+    if any([p.wait() for p in ps]): sys.exit('échec du rendu')
+    liste = P('troncons.txt'); open(liste, 'w').write(''.join(f"file '{x}'\n" for x in parts))
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', liste, '-i', P('mix.wav'), '-c:v', 'copy',
+        '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', P('video.mp4')], check=True)
+    for x in parts + [liste]: os.remove(x)
+    print('vidéo :', P('video.mp4'))

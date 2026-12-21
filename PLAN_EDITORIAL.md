@@ -37,38 +37,39 @@ Conclusion : l'algorithme ne regarde pas ta taille. Il regarde le sujet et la mi
 4. **8:00 à 11:00, les limites et le revers** : ce qui peut casser le modèle.
 5. **11:00 à 12:00, la chute** : une phrase qui reste, puis l'annonce de la vidéo suivante.
 
-## 3. Calendrier : 1 vidéo longue par semaine, plus 2 Shorts tirés de chacune
+## 3. Calendrier : 2 vidéos longues par semaine (mardi et vendredi, 18 h)
 
-Tu publies le mardi ou le jeudi à 18 h. Ta vidéo McDo existe déjà : on lui refait miniature et titre avant de commencer.
+Si l'avance manque, on garde le mardi et on décale le reste. Ta vidéo McDo existe déjà : on lui refait miniature et titre avant de commencer.
 
 | # | Sortie | Format | Titre proposé | Miniature (2 à 4 mots) | Source principale |
 |---|---|---|---|---|---|
-| 1 | Sem. 1 | Caché | Costco gagne presque rien sur ce que tu achètes (le vrai business est ailleurs) | « LA CARTE » + carte de membre entourée | 10-K Costco 2026 (vérifié ✔) |
-| 2 | Sem. 2 | Caché | Ryanair : comment un billet à 15 € peut être rentable | « 15 € ?! » sur un avion | Rapport annuel Ryanair |
-| 3 | Sem. 3 | Chute | Pourquoi Nike s'effondre (et ce que personne n'a vu venir) | « LA FIN ? » sur une chaussure | 10-K Nike |
-| 4 | Sem. 4 | Caché | Marques distributeurs : qui fabrique vraiment ce que tu achètes ? | 2 boîtes identiques + « MÊME USINE ? » | Enquêtes publiques, sites des fabricants |
-| 5 | Sem. 5 | Pourquoi | Pourquoi Starbucks est en réalité une banque | « UNE BANQUE ? » | 10-K Starbucks (cartes prépayées) |
-| 6 | Sem. 6 | Chute | L'étrange chute de Netflix en France | « ILS PARTENT » | Rapports Netflix |
-| 7 | Sem. 7 | Caché | IKEA : le parcours qui te fait dépenser 2 fois plus | plan du magasin + flèche | Rapport annuel Ingka |
-| 8 | Sem. 8 | Caché | Lidl : pourquoi c'est VRAIMENT moins cher (version documentaire de ta vidéo) | 2 tickets de caisse | Rapports Schwarz Gruppe, presse |
-| 9 | Sem. 9 | Chute | Que deviennent les marques qui étaient PARTOUT ? (Kookaï, Pimkie, Camaïeu) | logos barrés | Tribunaux de commerce, presse |
-| 10 | Sem. 10 | Pourquoi | Pourquoi Amazon perd de l'argent sur Prime | « PERTE ? » | 10-K Amazon |
-| 11 | Sem. 11 | Caché | Shein : le secret des 100 pièces (version longue de ton Short) | « 100 PIÈCES » | Rapports, presse |
-| 12 | Sem. 12 | Caché | Spotify a mis 18 ans à gagner de l'argent : voici pourquoi | « 18 ANS » | Rapports Spotify (20-F) |
-| 13 | Sem. 13 | Caché | Comment Apple gagne 1 milliard par semaine sans vendre d'iPhone | « SANS IPHONE » | 10-K Apple (services) |
-| 14 | Sem. 14 | Chute | L'étrange chute de Kasanova / Casa (crise du déco discount) | « FAILLITE » | Presse, BODACC |
-| 15 | Sem. 15 | Pourquoi | Pourquoi Coca-Cola ne fabrique presque rien | « RIEN ? » | 10-K Coca-Cola |
-| 16 | Sem. 16 | Caché | Disney gagne plus avec les parcs qu'avec les films | « PAS LES FILMS » | 10-K Disney |
-| 17 | Sem. 17 | Chute | Tesla : la fin de la folie ? | « LA FIN ? » | 10-K Tesla |
-| 18 | Sem. 18 | Caché | Comment Uber Eats et Deliveroo prennent 30 % de ton burger | ticket coupé en 2 | Rapports, presse |
-| 19 | Sem. 19 | Pourquoi | Pourquoi les imprimantes sont moins chères que leur encre | « L'ARNAQUE ? » | 10-K HP |
-| 20 | Sem. 20 | Caché | Le vrai business de Decathlon (ses propres marques) | « SA MARQUE » | Rapports Decathlon |
-| 21 | Sem. 21 | Chute | Pourquoi les Chinois quittent les châteaux bordelais | « ILS PARTENT » | Presse |
-| 22 | Sem. 22 | Caché | Ferrari gagne plus en limitant ses ventes | « TROP CHER ? » | 20-F Ferrari |
-| 23 | Sem. 23 | Pourquoi | Pourquoi Temu perd de l'argent sur chaque colis | « PERTE » | Rapport PDD Holdings |
-| 24 | Sem. 24 | Caché | Comment Visa gagne sur chaque achat sans jamais prêter 1 € | « 0 RISQUE » | 10-K Visa |
+| 1 | mardi 29 décembre 2026 | Caché | Costco gagne presque rien sur ce que tu achètes (le vrai business est ailleurs) | « LA CARTE » + carte de membre entourée | 10-K Costco 2026 (vérifié ✔) |
+| 2 | vendredi 1er janvier 2027 | Caché | Ryanair : comment un billet à 15 € peut être rentable | « 15 € ?! » sur un avion | Rapport annuel Ryanair |
+| 3 | mardi 5 janvier 2027 | Chute | Pourquoi Nike s'effondre (et ce que personne n'a vu venir) | « LA FIN ? » sur une chaussure | 10-K Nike |
+| 4 | vendredi 8 janvier 2027 | Caché | Marques distributeurs : qui fabrique vraiment ce que tu achètes ? | 2 boîtes identiques + « MÊME USINE ? » | Enquêtes publiques, sites des fabricants |
+| 5 | mardi 12 janvier 2027 | Pourquoi | Pourquoi Starbucks est en réalité une banque | « UNE BANQUE ? » | 10-K Starbucks (cartes prépayées) |
+| 6 | vendredi 15 janvier 2027 | Chute | L'étrange chute de Netflix en France | « ILS PARTENT » | Rapports Netflix |
+| 7 | mardi 19 janvier 2027 | Caché | IKEA : le parcours qui te fait dépenser 2 fois plus | plan du magasin + flèche | Rapport annuel Ingka |
+| 8 | mardi 22 décembre 2026 | Caché | Lidl : pourquoi c'est VRAIMENT moins cher (version documentaire de ta vidéo) | 2 tickets de caisse | Rapports Schwarz Gruppe, presse |
+| 9 | vendredi 22 janvier 2027 | Chute | Que deviennent les marques qui étaient PARTOUT ? (Kookaï, Pimkie, Camaïeu) | logos barrés | Tribunaux de commerce, presse |
+| 10 | mardi 26 janvier 2027 | Pourquoi | Pourquoi Amazon perd de l'argent sur Prime | « PERTE ? » | 10-K Amazon |
+| 11 | vendredi 29 janvier 2027 | Caché | Shein : le secret des 100 pièces (version longue de ton Short) | « 100 PIÈCES » | Rapports, presse |
+| 12 | mardi 2 février 2027 | Caché | Spotify a mis 18 ans à gagner de l'argent : voici pourquoi | « 18 ANS » | Rapports Spotify (20-F) |
+| 13 | vendredi 5 février 2027 | Caché | Comment Apple gagne 1 milliard par semaine sans vendre d'iPhone | « SANS IPHONE » | 10-K Apple (services) |
+| 14 | mardi 9 février 2027 | Chute | L'étrange chute de Kasanova / Casa (crise du déco discount) | « FAILLITE » | Presse, BODACC |
+| 15 | vendredi 12 février 2027 | Pourquoi | Pourquoi Coca-Cola ne fabrique presque rien | « RIEN ? » | 10-K Coca-Cola |
+| 16 | mardi 16 février 2027 | Caché | Disney gagne plus avec les parcs qu'avec les films | « PAS LES FILMS » | 10-K Disney |
+| 17 | vendredi 19 février 2027 | Chute | Tesla : la fin de la folie ? | « LA FIN ? » | 10-K Tesla |
+| 18 | mardi 23 février 2027 | Caché | Comment Uber Eats et Deliveroo prennent 30 % de ton burger | ticket coupé en 2 | Rapports, presse |
+| 19 | vendredi 26 février 2027 | Pourquoi | Pourquoi les imprimantes sont moins chères que leur encre | « L'ARNAQUE ? » | 10-K HP |
+| 20 | mardi 2 mars 2027 | Caché | Le vrai business de Decathlon (ses propres marques) | « SA MARQUE » | Rapports Decathlon |
+| 21 | vendredi 5 mars 2027 | Chute | Pourquoi les Chinois quittent les châteaux bordelais | « ILS PARTENT » | Presse |
+| 22 | mardi 9 mars 2027 | Caché | Ferrari gagne plus en limitant ses ventes | « TROP CHER ? » | 20-F Ferrari |
+| 23 | vendredi 12 mars 2027 | Pourquoi | Pourquoi Temu perd de l'argent sur chaque colis | « PERTE » | Rapport PDD Holdings |
+| 24 | mardi 16 mars 2027 | Caché | Comment Visa gagne sur chaque achat sans jamais prêter 1 € | « 0 RISQUE » | 10-K Visa |
+| 25 | vendredi 25 décembre 2026 | Spécial Noël | Vinted : qui gagne VRAIMENT quand tu revends ton cadeau de Noël ? | « DÉJÀ REVENDU » sur un cadeau ouvert | Résultats officiels Vinted 2025 (company.vinted.com) |
 
-**Attention :** les titres de la semaine 2 à la semaine 24 sont des hypothèses. Chaque angle sera vérifié dans les documents avant l'écriture du script, et le titre ajusté si les chiffres disent autre chose.
+**Attention :** les titres des vidéos 2 à 24 sont des hypothèses. Chaque angle sera vérifié dans les documents avant l'écriture du script, et le titre ajusté si les chiffres disent autre chose.
 
 **Règle d'or :** aucun chiffre ne passe dans une vidéo sans être vérifié dans un document officiel. Je vérifie, tu valides. Les sujets dont la source est un 10-K (rapport annuel américain) peuvent être vérifiés directement depuis ce serveur.
 
