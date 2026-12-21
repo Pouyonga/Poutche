@@ -48,7 +48,7 @@ Un sujet de saison sort quelques jours avant sa date, avec un titre qui reste va
 |---|---|---|---|---|
 | V06 | 2026-12-25 | Vinted : qui gagne VRAIMENT quand tu revends ton cadeau de Noël ? | Noël | Prête |
 | V07 | 2026-12-29 | Costco gagne presque rien sur ce que tu achètes |  | Programmée |
-| V08 | 2027-01-01 | Basic-Fit : le business des abonnés qui ne viennent pas | Bonnes résolutions | À faire |
+| V08 | 2027-01-01 | Basic-Fit : le business des abonnés qui ne viennent pas | Bonnes résolutions | Programmée |
 | V09 | 2027-01-05 | Soldes : qui gagne VRAIMENT de l'argent ? | Soldes d'hiver, le 6 janvier | À faire |
 | V10 | 2027-01-08 | Pourquoi Nike s'effondre |  | À faire |
 | V11 | 2027-01-12 | Ton compte est gratuit ? Voici comment ta banque gagne de l'argent |  | À faire |
