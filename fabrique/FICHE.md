@@ -88,3 +88,6 @@ Règles : une vraie photo, 2 à 4 mots, un seul élément graphique (cercle, cro
 ## 8. Livrer dans le chat
 `video.mp4`, les 3 miniatures, le titre (+ un titre de secours pour le test A/B) et une description YouTube (3 lignes, les sources, des chapitres horodatés tirés de timings.json).
 Les MP4 ne vont pas dans git (trop lourds) ; tout le reste oui.
+
+### Mettre une vidéo dans le Kit
+Les fichiers du Kit (`fichiers/…`) sont pleins : 256 Mio maximum par version. Mettre les nouvelles vidéos en « assets » (`upload_asset`, 5 morceaux de 12 000 000 octets par appel) et écrire `/_blob/<id>` comme `path` dans la fiche `videos/<nom>`. Exemple : la fiche `videos/vinted`.
