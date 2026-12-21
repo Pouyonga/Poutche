@@ -53,6 +53,8 @@ Types de scène (chaque scène dure jusqu'au `start` de la suivante, avec un fon
 | `doc` | `src` (capture), `fond` (image floutée), `entourer` (temps), `monter` (temps) + `monter_px`, `dy`, `largeur` |
 | `fond` | `fond` : image floutée sombre, pour les graphiques |
 
+À la racine : `"marque": "vinted"` (couleur d'accent, liste `MARQUES` dans `montage.py`) ou `"accent": [r, v, b]`. La couleur `ambre` désigne toujours l'accent.
+
 Options sur toutes les scènes : `"impact": true` (son grave à la transition), `"sujet": "siege"` (compte ensemble, dans `controle.py`, plusieurs photos du même sujet).
 
 Éléments (`"elements": [...]`) :
@@ -93,7 +95,7 @@ python3 ../../fabrique/miniatures.py .
 Règles : une vraie photo, 2 à 4 mots, un seul élément graphique (cercle, croix, flèche), et un texte qui ne répète jamais le titre.
 
 ## 8. Livrer dans le chat
-`video.mp4`, les 3 miniatures, le titre (+ un titre de secours pour le test A/B) et une description YouTube (3 lignes, les sources, des chapitres horodatés tirés de timings.json).
+`video.mp4`, les 3 miniatures, `sous_titres.srt`, un seul titre et une description YouTube (3 lignes, les sources, des chapitres horodatés tirés de timings.json).
 Les MP4 ne vont pas dans git (trop lourds) ; tout le reste oui.
 
 ### Mettre une vidéo dans le Kit

@@ -6,19 +6,26 @@ import sys, os, re, json, subprocess, numpy as np, soundfile as sf
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance, ImageOps
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from temps import resolve
 D = sys.argv[1]; P = lambda *a: os.path.join(D, *a)
-TIM = json.load(open(P('timings.json'))); SPEC = json.load(open(P('scenes.json')))
+TIM = json.load(open(P('timings.json'))); SPEC = json.loads(open(P('scenes.json')).read().replace('\u202f', '\u00a0').replace('\\u202f', '\u00a0'))
 W, H = SPEC.get('format', [1920, 1080]); FPS = 30   # "format": [1080, 1920] pour un Short vertical
 DUR = sf.info(P('voice.wav')).duration; N = int(DUR * FPS)
 R = lambda ref: resolve(ref, TIM)
-FD = "/usr/share/fonts/opentype/inter/"
-FONTS = {'black': 'InterDisplay-Black.otf', 'bold': 'InterDisplay-Bold.otf', 'semibold': 'InterDisplay-SemiBold.otf',
-         'medium': 'InterDisplay-Medium.otf', 'kicker': 'Inter-SemiBold.otf', 'petit': 'Inter-Medium.otf'}
+FD = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'polices', '')   # Poppins : police officielle de la chaîne
+FONTS = {'black': 'Poppins-Black.ttf', 'bold': 'Poppins-Bold.ttf', 'semibold': 'Poppins-SemiBold.ttf',
+         'medium': 'Poppins-Medium.ttf', 'kicker': 'Poppins-SemiBold.ttf', 'petit': 'Poppins-Medium.ttf'}
+SECOURS = '/usr/share/fonts/opentype/inter/InterDisplay-Bold.otf'
+ECH = .92   # Poppins est plus large que l'ancienne police : même encombrement à l'écran, les anciens montages restent valables
 _fc = {}
 def F(w, s):
     k = (w, s)
-    if k not in _fc: _fc[k] = ImageFont.truetype(FD + FONTS[w], s)
+    if k not in _fc: _fc[k] = ImageFont.truetype(FD + FONTS[w], max(1, round(s * ECH)))
     return _fc[k]
 COL = {'blanc': (244, 242, 238), 'ambre': (232, 176, 75), 'gris': (160, 158, 152), 'clair': (225, 222, 215), 'rouge': (226, 60, 50)}
+# Couleur d'accent du sujet : "marque": "vinted" ou "accent": [r, v, b] à la racine de scenes.json. Elle remplace l'ambre partout ("ambre" = accent).
+# Toujours une teinte claire et lisible sur fond noir, proche de la marque ; le reste (fond sombre, texte blanc) ne change jamais.
+MARQUES = {'vinted': (45, 190, 190), 'basicfit': (255, 128, 32), 'lidl': (255, 214, 10), 'costco': (240, 72, 78)}
+if SPEC.get('marque') and SPEC['marque'] not in MARQUES: sys.exit(f"marque inconnue : {SPEC['marque']} (l'ajouter à MARQUES ou utiliser \"accent\")")
+COL['ambre'] = tuple(SPEC.get('accent') or MARQUES.get(SPEC.get('marque'), COL['ambre']))
 C = lambda c: COL.get(c, c) if isinstance(c, str) else tuple(c)
 def clamp(x, a=0., b=1.): return max(a, min(b, x))
 def prog(t, a, b): return clamp((t - a) / (b - a)) if b > a else float(t >= a)
@@ -75,14 +82,16 @@ _spr = {}
 def sprite(text, w, size, col, track=0, shadow=True):
     k = (text, w, size, col, track, shadow)
     if k in _spr: return _spr[k]
-    f = F(w, size); d0 = ImageDraw.Draw(Image.new('L', (1, 1)))
-    tw = sum(d0.textlength(c, font=f) + track for c in text) - track if track else d0.textlength(text, font=f)
+    f = F(w, size); fs = ImageFont.truetype(SECOURS, max(1, round(size * ECH))); d0 = ImageDraw.Draw(Image.new('L', (1, 1)))
+    fl = lambda c: fs if c in '→←↑↓✓✗' else f   # signes absents de Poppins
+    if any(fl(c) is fs for c in text) and not track: track = .01   # dessin lettre par lettre
+    tw = sum(d0.textlength(c, font=fl(c)) + track for c in text) - track if track else d0.textlength(text, font=f)
     asc, desc = f.getmetrics(); pad = 30
     im = Image.new('RGBA', (int(tw) + 2 * pad, asc + desc + 2 * pad), (0, 0, 0, 0))
     def draw(dd, fill, dx=0, dy=0):
         x = pad + dx
         if track:
-            for c in text: dd.text((x, pad + dy), c, font=f, fill=fill); x += dd.textlength(c, font=f) + track
+            for c in text: dd.text((x, pad + dy + (asc if fl(c) is fs else 0)), c, font=fl(c), fill=fill, anchor='ls' if fl(c) is fs else 'la'); x += dd.textlength(c, font=fl(c)) + track
         else: dd.text((x, pad + dy), text, font=f, fill=fill)
     if shadow:
         sh = Image.new('RGBA', im.size, (0, 0, 0, 0)); draw(ImageDraw.Draw(sh), (0, 0, 0, 180), 2, 3)
@@ -95,7 +104,7 @@ def put(lay, text, xy, w='bold', size=60, col='blanc', anchor='lm', alpha=1., tr
     tw = im.width - 2 * pad; th = im.height - 2 * pad
     x, y = xy; y += dy
     x -= {'l': 0, 'm': tw / 2, 'r': tw}[anchor[0]]
-    y -= {'t': 0, 'm': asc * .62, 'b': asc, 's': asc}[anchor[1]]
+    y -= {'t': 0, 'm': asc * .665, 'b': asc, 's': asc}[anchor[1]]
     if alpha < 1:
         im = im.copy(); a = im.getchannel('A').point(lambda v: int(v * alpha)); im.putalpha(a)
     lay.alpha_composite(im, (int(x - pad), int(y - pad))); return tw
@@ -206,7 +215,7 @@ def el_tableau(lay, e, t):
     for i, l in enumerate(e['lignes']):
         a = R(l['at']); p = ap(t, a); yy0 = y + i * hl
         if p <= 0: continue
-        fond = (232, 176, 75, int(46 * p)) if l.get('fort') else (255, 255, 255, int((16 if i % 2 else 26) * p))
+        fond = COL['ambre'] + (int(46 * p),) if l.get('fort') else (255, 255, 255, int((16 if i % 2 else 26) * p))
         lay.paste(Image.new('RGBA', (int(x1 - x0), hl - 8), fond), (int(x0), int(yy0)))
         if l.get('fort'): d.rectangle((x0, yy0, x0 + 6, yy0 + hl - 9), fill=COL['ambre'] + (int(255 * p),))
         for j, c in enumerate(l['cells']):

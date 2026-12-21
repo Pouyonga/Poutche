@@ -2,7 +2,7 @@
 
 Chaîne YouTube francophone d'analyse business : les modèles économiques cachés des grandes marques.
 Signature : « On vous montre la preuve » (rapport annuel officiel montré à l'écran, surligné).
-Style visuel : documentaire sombre (photos réelles ou d'illustration, Ken Burns, grain, ambre). Jamais d'animations « dessinées » ni de style vectoriel/emoji : le créateur les rejette.
+Style visuel : documentaire sombre (photos réelles ou d'illustration, Ken Burns, grain). Police Poppins partout dans les vidéos ; une couleur d'accent par marque (`"marque"` dans `scenes.json`), ambre par défaut ; fond sombre et texte blanc fixes. Les miniatures gardent Anton. Jamais d'animations « dessinées » ni de style vectoriel/emoji : le créateur les rejette.
 
 ## Comment travailler avec le créateur
 - Il veut passer le moins de temps possible. Pour chaque vidéo : donner DANS LE CHAT une liste courte (5 éléments max) d'images/vidéos réelles à chercher, avec des liens de recherche directs (ex. https://www.pexels.com/search/videos/warehouse%20store/). Il les joint dans le chat ; Claude fait tout le reste. **Donner cette liste AVANT de fabriquer, puis attendre les images : jamais de rendu sans elles.** Vérifier que les liens et les images conviennent aussi à la miniature.
@@ -13,6 +13,9 @@ Style visuel : documentaire sombre (photos réelles ou d'illustration, Ken Burns
 - **Bruitages sobres** (`fabrique/sons.py`, posés par `musique.py`) : seulement sur les moments forts (chiffre clé, preuve entourée, début de chapitre), jamais à chaque apparition.
 - **Pas d'images répétées** : une photo 2 fois maximum, une vidéo 3 fois (à un autre moment du clip), 8 % du temps maximum. Pareil pour la marque ou son siège, tous angles confondus. S'il manque des images : tableau, courbe, répartition, document ou article, jamais la même photo.
 - **Montrer les preuves** : chaque source citée par la voix (article, communiqué, rapport) est montrée à l'écran avec la phrase surlignée (`fabrique/capture_web.js`), pas seulement écrite en bas. Au moins 20 % du temps.
+- **Un seul titre par vidéo** : jamais plusieurs titres à tester. Vouvoiement partout (titre, voix, textes).
+- **Accroche** : la preuve la plus forte à l'écran dans les 10 premières secondes. Dans chaque vidéo, un moment « La preuve » toujours présenté de la même façon.
+- **Durée** : viser 8 à 12 minutes si le sujet le permet, sans remplissage. Fournir les sous-titres (`sous_titres.srt`) à importer dans YouTube Studio ; ne pas les incruster.
 - **Avant tout rendu** : `fabrique/controle.py` doit passer.
 - **Fin de vidéo** : annoncer la vidéo suivante en une seule phrase, isolée dans le dernier paragraphe (pour pouvoir la couper), après avoir vérifié dans le calendrier quelle vidéo sort juste après.
 - Miniatures : modèle à suivre = `miniatures/generer.js` (Anton jaune/blanc, bandeau rouge, photo plein cadre, coin bas droit libre). Vraie photo lumineuse, un sujet énorme, 2 à 4 mots, texte qui ne chevauche jamais le sujet (modèle `choc`). Les vérifier en petit (taille téléphone).
