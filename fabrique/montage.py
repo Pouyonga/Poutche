@@ -160,7 +160,15 @@ def el_citation(lay, e, t):
     lines = e['text'].split('\n')
     for i, l in enumerate(lines): put(lay, l, (W / 2, 470 + i * 80), 'semibold', 62, 'blanc', 'mm', p, dy=(1 - p) * 20)
     if e.get('author'): put(lay, e['author'], (W / 2, 470 + len(lines) * 80 + 40), 'kicker', 30, 'gris', 'mm', ap(t, a + .4, o), 5)
+def el_cartouche(lay, e, t):
+    """texte ambre sur bande noire : lisible par-dessus un document"""
+    a = R(e['at']); o = R(e['out']) if 'out' in e else None; p = ap(t, a, o)
+    if p <= 0: return
+    x, y = e.get('pos', [960, 900]); sz = e.get('size', 64); w = F('black', sz).getlength(e['text']) / 2 + 44; h = sz * .85; dy = (1 - p) * 24
+    ImageDraw.Draw(lay).rounded_rectangle((x - w, y - h + dy, x + w, y + h + dy), 10, fill=(12, 12, 14, int(238 * p)))
+    put(lay, e['text'], (x, y), 'black', sz, e.get('color', 'ambre'), 'mm', p, dy=dy, shadow=False)
 def el_source(lay, e, t):
+    w = F('petit', 28).getlength(e['text']); ImageDraw.Draw(lay).rounded_rectangle((104, H - 92, 136 + w, H - 42), 6, fill=(12, 12, 14, 170))   # lisible aussi sur un document
     put(lay, e['text'], (120, H - 56), 'petit', 28, (215, 213, 207), 'ls', .92, shadow=False)
 def el_tag(lay, e, t):
     put(lay, e.get('text', "IMAGE D'ILLUSTRATION"), (W - 60, 60), 'petit', 22, (220, 218, 212), 'rs', .6, 3, shadow=False)
@@ -189,16 +197,16 @@ def el_soustitres(lay, e, t):
         return
 GRAD = Image.fromarray(np.tile((np.clip(1.25 - np.linspace(0, 1, W) * 1.7, 0, 1) * 235).astype(np.uint8), (H, 1)), 'L')
 EL = dict(texte=el_texte, compteur=el_compteur, bandeau=el_bandeau, etapes=el_etapes, stats=el_stats, barres=el_barres,
-          citation=el_citation, source=el_source, tag=el_tag, final=el_final, soustitres=el_soustitres)
+          citation=el_citation, source=el_source, tag=el_tag, final=el_final, soustitres=el_soustitres, cartouche=el_cartouche)
 
 # ---------- scènes ----------
 _docs = {}
-def doc_card(src, maxw, maxh=520):
-    k = (src, maxw, maxh)
+def doc_card(src, maxw, maxh=520, net=1):   # net : résolution multipliée (texte net quand on zoome)
+    maxw, maxh, m = int(maxw * net), int(maxh * net), int(34 * net); k = (src, maxw, maxh)
     if k not in _docs:
         d = Image.open(P(src)).convert('RGB'); s = maxw / d.width; d = d.resize((maxw, int(d.height * s)), Image.LANCZOS)
         if d.height > maxh: s2 = maxh / d.height; d = d.resize((int(d.width * s2), maxh), Image.LANCZOS)
-        card = Image.new('RGB', (d.width + 68, d.height + 68), (250, 248, 243)); card.paste(d, (34, 34))
+        card = Image.new('RGB', (d.width + 2 * m, d.height + 2 * m), (250, 248, 243)); card.paste(d, (m, m))
         meta = json.load(open(P(src[:-4] + '.json'))) if os.path.exists(P(src[:-4] + '.json')) else {}
         _docs[k] = (card, meta.get('hl'))
     return _docs[k]
@@ -218,11 +226,11 @@ def scene_frame(sc, t, a, b):
     if sc.get('assombrir'): img = Image.blend(img, BLACK, sc['assombrir'])
     if sc.get('degrade_gauche'): img = Image.composite(BLACK, img, GRAD.point(lambda v: int(v * eo(prog(t, a + .2, a + .8)))))
     if typ == 'doc':
-        card, hl = doc_card(sc['src'], sc.get('largeur', 1500), sc.get('hauteur', 520))
+        card, hl = doc_card(sc['src'], sc.get('largeur', 1500), sc.get('hauteur', 520), net := max(1, min(3, sc.get('zoom_hl', 1))))
         p = eio(prog(t, a, b)); s = 1 + .06 * p
         q = eio(prog(t, R(sc['entourer']) - .1, R(sc['entourer']) + .9)) if (hl and 'entourer' in sc and sc.get('zoom_hl')) else 0
         s *= 1 + (sc.get('zoom_hl', 1) - 1) * q   # zoom sur la ligne surlignée (lisible sur téléphone)
-        cw, ch = int(card.width * s), int(card.height * s)
+        cw, ch = int(card.width * s / net), int(card.height * s / net)
         apr = ap(t, a + .1, d=.6); up = eio(prog(t, R(sc['monter']), R(sc['monter']) + .7)) * sc.get('monter_px', 300) if 'monter' in sc else 0
         y = int(H / 2 - ch / 2 + sc.get('dy', 0) - up + (1 - apr) * 40); x = int(W / 2 - cw / 2)
         if q:
@@ -230,7 +238,11 @@ def scene_frame(sc, t, a, b):
             x = int(x + (W / 2 - hx - x) * q); y = int(y + (H / 2 + sc.get('dy_hl', 0) - hy - y) * q)
         sh = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ImageDraw.Draw(sh).rectangle((x + 10, y + 16, x + cw + 10, y + ch + 22), fill=(0, 0, 0, int(170 * apr)))
         lay.alpha_composite(sh.filter(ImageFilter.GaussianBlur(18)))
-        cl = card.resize((cw, ch), Image.BILINEAR).convert('RGBA'); cl.putalpha(int(255 * apr)); lay.alpha_composite(cl, (x, y))
+        vx0, vy0, vx1, vy1 = max(0, x), max(0, y), min(W, x + cw), min(H, y + ch)   # on ne calcule que la partie visible
+        if vx1 > vx0 and vy1 > vy0:
+            fx, fy = card.width / cw, card.height / ch
+            cl = card.resize((vx1 - vx0, vy1 - vy0), Image.BICUBIC, box=((vx0 - x) * fx, (vy0 - y) * fy, (vx1 - x) * fx, (vy1 - y) * fy), reducing_gap=2.0).convert('RGBA')
+            cl.putalpha(int(255 * apr)); lay.alpha_composite(cl, (vx0, vy0))
         if hl and 'entourer' in sc:
             pe = ap(t, R(sc['entourer']), d=.4); inner_h = ch - 68 * s
             ry = y + 34 * s + hl['y'] * inner_h; rh = hl['h'] * inner_h

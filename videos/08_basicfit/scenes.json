@@ -1,0 +1,3660 @@
+{
+ "fondu": 0.4,
+ "scenes": [
+  {
+   "type": "photo",
+   "start": 0,
+   "src": "assets/facade_orange.jpg",
+   "assombrir": 0.28,
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "centre": [
+    [
+     0.5,
+     0.4
+    ],
+    [
+     0.5,
+     0.3
+    ]
+   ],
+   "credit": "Photo : Basic-Fit",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s0",
+     "text": "1ER JANVIER",
+     "pos": [
+      960,
+      800
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s2",
+     "text": "« Cette année, je me mets au sport. »",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s3-0.2",
+   "src": "assets/salle_homme.mp4",
+   "debut": 0,
+   "assombrir": 0.2,
+   "sat": 0.82,
+   "bri": 0.9,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s5/w:une",
+     "text": "Une fois,",
+     "pos": [
+      560,
+      860
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s5/w:deux",
+     "text": "deux fois,",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s5/w:trois",
+     "text": "trois fois…",
+     "pos": [
+      1380,
+      860
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s6-0.2",
+   "src": "assets/salle_vide.mp4",
+   "debut": 0,
+   "assombrir": 0.35,
+   "sat": 0.82,
+   "bri": 0.9,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s6",
+     "text": "… et puis plus du tout.",
+     "pos": [
+      960,
+      880
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s7-0.2",
+   "src": "assets/canape_jambes.mp4",
+   "debut": 0,
+   "assombrir": 0.25,
+   "sat": 0.82,
+   "bri": 0.9,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s7/w:lui",
+     "text": "L’abonnement, lui, continue.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "ambre",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s8-0.2",
+   "src": "assets/doc_dormants.png",
+   "fond": "assets/facade_orange.jpg",
+   "hauteur": 800,
+   "largeur": 1600,
+   "dy": -50,
+   "entourer": "s10-0.6",
+   "impact": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s10",
+     "text": "LES ABONNÉS DORMANTS",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 72
+    },
+    {
+     "type": "source",
+     "text": "Source : Basic-Fit, présentation aux investisseurs, octobre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s11-0.2",
+   "src": "assets/machine_vide.mp4",
+   "debut": 0,
+   "assombrir": 0.55,
+   "sat": 0.82,
+   "bri": 0.9,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s11",
+     "text": "Combien sont-ils ?",
+     "pos": [
+      960,
+      400
+     ],
+     "size": 72,
+     "weight": "bold",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s12",
+     "text": "Combien rapportent-ils ?",
+     "pos": [
+      960,
+      520
+     ],
+     "size": 72,
+     "weight": "bold",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s13",
+     "text": "Tout le modèle repose sur eux ?",
+     "pos": [
+      960,
+      640
+     ],
+     "size": 72,
+     "weight": "bold",
+     "color": "blanc",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s14-0.2",
+   "src": "assets/facade_nl.jpg",
+   "assombrir": 0.25,
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.42,
+     0.35
+    ]
+   ],
+   "credit": "Photo : Basic-Fit",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s14",
+     "text": "On a ouvert les comptes.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s16-0.3",
+   "src": "assets/moos.jpg",
+   "assombrir": 0.1,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "centre": [
+    [
+     0.4,
+     0.45
+    ],
+    [
+     0.35,
+     0.4
+    ]
+   ],
+   "credit": "Photo : Basic-Fit",
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s16",
+     "text": "ANCIEN JOUEUR DE TENNIS",
+     "pos": [
+      1330,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s17",
+     "text": "René Moos",
+     "pos": [
+      1330,
+      540
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s17+0.4",
+     "text": "patron de Basic-Fit",
+     "pos": [
+      1330,
+      650
+     ],
+     "size": 56,
+     "weight": "bold",
+     "color": "clair",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s18-0.2",
+   "src": "assets/bf_espace.jpg",
+   "assombrir": 0.5,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "credit": "Photo : Basic-Fit",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s18",
+     "text": "1984",
+     "pos": [
+      960,
+      400
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s18/w:gérer",
+     "text": "Des clubs de tennis",
+     "pos": [
+      960,
+      500
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s19",
+     "text": "+ des salles de sport",
+     "pos": [
+      960,
+      620
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "ambre",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s20-0.2",
+   "src": "assets/facade_parking.jpg",
+   "assombrir": 0.35,
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.62,
+     0.4
+    ]
+   ],
+   "credit": "Photo : Basic-Fit",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s20",
+     "text": "2010",
+     "pos": [
+      960,
+      760
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s21",
+     "text": "28 clubs",
+     "pos": [
+      960,
+      870
+     ],
+     "size": 120,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s23-0.2",
+   "fond": "assets/facade_nl.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s23",
+     "text": "AUJOURD’HUI, LE GROUPE",
+     "pos": [
+      960,
+      220
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "mm"
+    },
+    {
+     "type": "stats",
+     "y": 480,
+     "items": [
+      {
+       "at": "s23/w:compte",
+       "value": 2246,
+       "suffix": "",
+       "label": "clubs en Europe",
+       "barre": false
+      },
+      {
+       "at": "s23/w:millions",
+       "value": 6.25,
+       "decimals": 2,
+       "suffix": " M",
+       "label": "d’abonnements",
+       "barre": false
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "at": "s24",
+     "text": "France : 902 clubs, n°1 du groupe",
+     "pos": [
+      960,
+      830
+     ],
+     "size": 68,
+     "weight": "bold",
+     "color": "ambre",
+     "anchor": "mm"
+    },
+    {
+     "type": "source",
+     "text": "Source : Basic-Fit, présentation aux investisseurs, octobre 2026 (clubs par pays au 30 juin 2026)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s25-0.2",
+   "src": "assets/doc_4sem.png",
+   "fond": "assets/facade_orange.jpg",
+   "hauteur": 560,
+   "largeur": 1650,
+   "dy": -90,
+   "entourer": "s25/w:vingtcinq",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s25/w:vingtcinq",
+     "text": "À partir de 24,99 €",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 72
+    },
+    {
+     "type": "source",
+     "text": "Capture : basic-fit.com/fr-fr, 21 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s27-0.2",
+   "src": "assets/bf_racks.jpg",
+   "assombrir": 0.58,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "credit": "Photo : Basic-Fit",
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s27",
+     "text": "SECRET N°1",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s27+0.5",
+     "text": "La salle qui ne se remplit jamais",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 104,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s28-0.2",
+   "src": "assets/doc_club.png",
+   "fond": "assets/facade_orange.jpg",
+   "hauteur": 800,
+   "largeur": 1600,
+   "dy": -50,
+   "entourer": "s28/w:mille",
+   "impact": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s28/w:mille",
+     "text": "3 035 abonnés par salle, en moyenne",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 64
+    },
+    {
+     "type": "source",
+     "text": "Source : Basic-Fit, présentation aux investisseurs, octobre 2026"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s30-0.2",
+   "src": "assets/facade_parking.jpg",
+   "assombrir": 0.35,
+   "zoom": [
+    1.3,
+    1.1
+   ],
+   "centre": [
+    [
+     0.6,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "credit": "Photo : Basic-Fit",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s30",
+     "text": "3 000 personnes = une petite ville",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s31-0.2",
+   "src": "assets/salle_vide.mp4",
+   "debut": 7,
+   "assombrir": 0.25,
+   "sat": 0.82,
+   "bri": 0.9,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s32",
+     "text": "Moi non plus.",
+     "pos": [
+      960,
+      880
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "ambre",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s33-0.2",
+   "src": "assets/doc_visites.png",
+   "fond": "assets/facade_orange.jpg",
+   "largeur": 1450,
+   "hauteur": 420,
+   "dy": -110,
+   "entourer": "s34",
+   "impact": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s34/w:une",
+     "text": "1,2 visite par semaine",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80
+    },
+    {
+     "type": "source",
+     "text": "Source : Basic-Fit, rapport annuel 2025, p. 64 (clubs Basic-Fit)"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s35-0.2",
+   "fond": "assets/bf_racks.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s36",
+     "text": "3 035 abonnés",
+     "pos": [
+      960,
+      300
+     ],
+     "size": 76,
+     "weight": "bold",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s36/w:virgule",
+     "text": "× 1,2 visite par semaine",
+     "pos": [
+      960,
+      420
+     ],
+     "size": 76,
+     "weight": "bold",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s36/w:semaine",
+     "text": "÷ 7 jours",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 76,
+     "weight": "bold",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "compteur",
+     "at": "s36/w:environ",
+     "value": 520,
+     "prefix": "≈ ",
+     "suffix": " passages par jour",
+     "pos": [
+      960,
+      740
+     ],
+     "size": 120,
+     "color": "ambre"
+    },
+    {
+     "type": "source",
+     "text": "Source : Basic-Fit (rapport 2025, présentation d’octobre 2026) · Calcul : L’Envers du Business"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s37-0.2",
+   "src": "assets/app_affluence.jpg",
+   "assombrir": 0,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "credit": "Visuel : application Basic-Fit",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s37",
+     "text": "DANS L’APPLI BASIC-FIT",
+     "pos": [
+      1390,
+      380
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s37+0.3",
+     "text": "L’affluence, heure",
+     "pos": [
+      1390,
+      480
+     ],
+     "size": 64,
+     "weight": "bold",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s37+0.6",
+     "text": "par heure",
+     "pos": [
+      1390,
+      560
+     ],
+     "size": 64,
+     "weight": "bold",
+     "color": "blanc",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s38-0.2",
+   "src": "assets/salle_vide.mp4",
+   "debut": 3,
+   "assombrir": 0.45,
+   "sat": 0.82,
+   "bri": 0.9,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s38/w:huit",
+     "text": "Plus de 8 abonnés sur 10",
+     "pos": [
+      960,
+      800
+     ],
+     "size": 92,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s38/w:viennent-0.3",
+     "text": "ne viennent pas ce jour-là.",
+     "pos": [
+      960,
+      905
+     ],
+     "size": 72,
+     "weight": "bold",
+     "color": "ambre",
+     "anchor": "mm"
+    },
+    {
+     "type": "source",
+     "text": "Calcul : 520 passages pour 3 035 abonnés, en comptant une visite par personne"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s39-0.2",
+   "src": "assets/machine_vide.mp4",
+   "debut": 0,
+   "assombrir": 0.15,
+   "sat": 0.82,
+   "bri": 0.9,
+   "elements": []
+  },
+  {
+   "type": "fond",
+   "start": "s40-0.2",
+   "fond": "assets/bf_velo.jpg",
+   "elements": [
+    {
+     "type": "barres",
+     "at": "s40",
+     "kicker": "PASSAGES PAR JOUR, POUR UNE SALLE MOYENNE",
+     "title": "Et si tout le monde tenait sa résolution ?",
+     "items": [
+      {
+       "at": "s40+0.8",
+       "value": 520,
+       "decimals": 0,
+       "label": "Aujourd’hui : 1,2 visite par semaine",
+       "color": "gris"
+      },
+      {
+       "at": "s41",
+       "value": 1300,
+       "decimals": 0,
+       "label": "Si chacun venait 3 fois par semaine"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business, d’après les chiffres de Basic-Fit"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s42-0.2",
+   "src": "assets/elliptique.mp4",
+   "debut": 0,
+   "assombrir": 0.3,
+   "sat": 0.82,
+   "bri": 0.9,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s42",
+     "text": "Même salle.",
+     "pos": [
+      960,
+      820
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s43",
+     "text": "Mêmes machines.",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s44-0.2",
+   "src": "assets/canape_journal.mp4",
+   "debut": 1,
+   "assombrir": 0.4,
+   "sat": 0.82,
+   "bri": 0.9,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s44/w:buffet",
+     "text": "Le buffet à volonté",
+     "pos": [
+      960,
+      790
+     ],
+     "size": 92,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s45/w:presque",
+     "text": "où presque personne ne mange à volonté.",
+     "pos": [
+      960,
+      895
+     ],
+     "size": 60,
+     "weight": "bold",
+     "color": "ambre",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s46-0.2",
+   "src": "assets/bf_espace.jpg",
+   "assombrir": 0.58,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "credit": "Photo : Basic-Fit",
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s46",
+     "text": "SECRET N°2",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s46+0.5",
+     "text": "L’abonné qui ne coûte rien",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 104,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s47-0.2",
+   "src": "assets/bf_racks.jpg",
+   "assombrir": 0.55,
+   "zoom": [
+    1.15,
+    1.0
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "credit": "Photo : Basic-Fit",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s48",
+     "text": "OUVRIR UN CLUB",
+     "pos": [
+      960,
+      400
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "mm"
+    },
+    {
+     "type": "compteur",
+     "at": "s48/w:million-0.4",
+     "value": 1.33,
+     "decimals": 2,
+     "suffix": " M€",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 170
+    },
+    {
+     "type": "source",
+     "text": "Source : Basic-Fit, rapport annuel 2025, p. 25 (investissement initial moyen d’un club ouvert en 2025)"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s49-0.2",
+   "src": "assets/bf_relax.jpg",
+   "assombrir": 0.4,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "credit": "Photo : Basic-Fit",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s49/w:loyer",
+     "text": "Loyer",
+     "pos": [
+      480,
+      850
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s49/w:lélectricité",
+     "text": "Électricité",
+     "pos": [
+      960,
+      850
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s49/w:machines",
+     "text": "Machines",
+     "pos": [
+      1440,
+      850
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s50-0.2",
+   "src": "assets/doc_staff.png",
+   "fond": "assets/facade_orange.jpg",
+   "largeur": 1500,
+   "hauteur": 420,
+   "dy": -110,
+   "entourer": "s51",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s51/w:trois",
+     "text": "≈ 3 temps pleins par club",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 72
+    },
+    {
+     "type": "source",
+     "text": "Source : Basic-Fit, rapport annuel 2025, p. 18"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s52-0.2",
+   "src": "assets/salle_homme.mp4",
+   "debut": 5,
+   "assombrir": 0.35,
+   "sat": 0.82,
+   "bri": 0.9,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s52/w:vide",
+     "text": "Vide ou pleine,",
+     "pos": [
+      960,
+      800
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s52/w:facture",
+     "text": "même facture.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "ambre",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s53-0.2",
+   "src": "assets/doc_1500.png",
+   "fond": "assets/facade_orange.jpg",
+   "hauteur": 780,
+   "largeur": 1500,
+   "dy": -50,
+   "entourer": "s54/w:commence",
+   "zoom_hl": 1.7,
+   "dy_hl": -90,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s54/w:mille",
+     "text": "À l’équilibre dès 1 500 abonnés",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 64
+    },
+    {
+     "type": "source",
+     "text": "Source : Basic-Fit, présentation aux investisseurs, octobre 2026 (« cash flow breakeven »)"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s55-0.2",
+   "src": "assets/facade_nl.jpg",
+   "assombrir": 0.6,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "credit": "Photo : Basic-Fit",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s55",
+     "text": "Et après ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 120,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s56-0.2",
+   "src": "assets/doc_zero.png",
+   "fond": "assets/facade_orange.jpg",
+   "hauteur": 820,
+   "largeur": 1700,
+   "dy": -30,
+   "impact": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Basic-Fit, présentation aux investisseurs, octobre 2026, p. 31"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s58-0.2",
+   "src": "assets/doc_zero.png",
+   "fond": "assets/facade_orange.jpg",
+   "hauteur": 820,
+   "largeur": 1700,
+   "dy": -30,
+   "entourer": "s58+0.3",
+   "zoom_hl": 2.6,
+   "dy_hl": -120,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s58/w:zéro",
+     "text": "ZÉRO COÛT SUPPLÉMENTAIRE",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76
+    },
+    {
+     "type": "source",
+     "text": "Source : Basic-Fit, présentation aux investisseurs, octobre 2026, p. 31"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s59-0.2",
+   "src": "assets/doc_zero2.png",
+   "fond": "assets/facade_orange.jpg",
+   "hauteur": 820,
+   "largeur": 1700,
+   "dy": -30,
+   "entourer": "s59+0.4",
+   "zoom_hl": 3,
+   "dy_hl": -90,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s59/w:largent",
+     "text": "« de l’argent pur, à un coût marginal proche de zéro »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 52
+    },
+    {
+     "type": "source",
+     "text": "Source : Basic-Fit, présentation aux investisseurs, octobre 2026, p. 31 (traduit de l’anglais)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s60-0.2",
+   "src": "assets/doc_150.png",
+   "fond": "assets/facade_orange.jpg",
+   "largeur": 1700,
+   "hauteur": 420,
+   "dy": 30,
+   "entourer": "s63/w:plus",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s60",
+     "text": "300 €",
+     "pos": [
+      400,
+      300
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s61",
+     "text": "× 300 abonnés",
+     "pos": [
+      900,
+      300
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s62",
+     "text": "× 1 700 clubs",
+     "pos": [
+      1480,
+      300
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s63/w:plus",
+     "text": "= plus de 150 millions d’euros",
+     "pos": [
+      960,
+      840
+     ],
+     "size": 96,
+     "weight": "black",
+     "color": "ambre",
+     "anchor": "mm"
+    },
+    {
+     "type": "source",
+     "text": "Source : Basic-Fit, présentation aux investisseurs, octobre 2026, p. 31 (résultat brut d’exploitation attendu)"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s64-0.2",
+   "src": "assets/bf_espace.jpg",
+   "assombrir": 0.35,
+   "zoom": [
+    1.2,
+    1.0
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "credit": "Photo : Basic-Fit",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s64",
+     "text": "Sans pousser un seul mur.",
+     "pos": [
+      960,
+      880
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s65-0.2",
+   "src": "assets/facade_orange.jpg",
+   "assombrir": 0.58,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "credit": "Photo : Basic-Fit",
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s65",
+     "text": "SECRET N°3",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s65+0.5",
+     "text": "Les dormants",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 104,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s66-0.2",
+   "src": "assets/doc_dormants_def.png",
+   "fond": "assets/facade_orange.jpg",
+   "hauteur": 820,
+   "largeur": 1700,
+   "dy": -20,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Basic-Fit, présentation aux investisseurs, octobre 2026, p. 8"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s67-0.2",
+   "src": "assets/doc_dormants_def.png",
+   "fond": "assets/facade_orange.jpg",
+   "hauteur": 820,
+   "largeur": 1700,
+   "dy": -20,
+   "entourer": "s67+0.6",
+   "zoom_hl": 2.7,
+   "dy_hl": -120,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s67/w:pied",
+     "text": "Pas venu depuis plus de 6 mois",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 72
+    },
+    {
+     "type": "source",
+     "text": "Source : Basic-Fit, présentation aux investisseurs, octobre 2026, p. 8"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s68-0.2",
+   "src": "assets/canape_jambes.mp4",
+   "debut": 1,
+   "assombrir": 0.35,
+   "sat": 0.82,
+   "bri": 0.9,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s68",
+     "text": "6 mois.",
+     "pos": [
+      960,
+      780
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s69",
+     "text": "Et qui paie toujours.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "ambre",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s70-0.2",
+   "src": "assets/doc_dormants.png",
+   "fond": "assets/facade_orange.jpg",
+   "hauteur": 820,
+   "largeur": 1700,
+   "dy": -20,
+   "entourer": "s70+0.8",
+   "zoom_hl": 1.9,
+   "dy_hl": -90,
+   "impact": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s71",
+     "text": "11,1 %  =  1 abonné sur 9",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 80
+    },
+    {
+     "type": "source",
+     "text": "Source : Basic-Fit, présentation aux investisseurs, octobre 2026, p. 8"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s73-0.2",
+   "fond": "assets/facade_parking.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s73",
+     "text": "11,1 % DE 5,19 MILLIONS D’ABONNÉS",
+     "pos": [
+      960,
+      330
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "mm"
+    },
+    {
+     "type": "compteur",
+     "at": "s73/w:environ",
+     "value": 575000,
+     "prefix": "≈ ",
+     "suffix": " personnes",
+     "pos": [
+      960,
+      500
+     ],
+     "size": 150
+    },
+    {
+     "type": "texte",
+     "at": "s74",
+     "text": "Plus que la ville de Lyon",
+     "pos": [
+      960,
+      680
+     ],
+     "size": 72,
+     "weight": "bold",
+     "color": "ambre",
+     "anchor": "mm"
+    },
+    {
+     "type": "source",
+     "text": "Source : Basic-Fit, octobre 2026 ; population de Lyon : Insee · Calcul : L’Envers du Business"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s75-0.2",
+   "src": "assets/salle_vide.mp4",
+   "debut": 9,
+   "assombrir": 0.55,
+   "sat": 0.82,
+   "bri": 0.9,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s75",
+     "text": "Combien ça rapporte ?",
+     "pos": [
+      960,
+      480
+     ],
+     "size": 96,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s76",
+     "text": "Basic-Fit ne le dit pas.",
+     "pos": [
+      960,
+      610
+     ],
+     "size": 64,
+     "weight": "semibold",
+     "color": "clair",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s77-0.2",
+   "fond": "assets/bf_racks.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s77/w:chiffre",
+     "text": "575 000 dormants",
+     "pos": [
+      960,
+      310
+     ],
+     "size": 76,
+     "weight": "bold",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s77/w:trois",
+     "text": "× 300 € par an",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 76,
+     "weight": "bold",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "compteur",
+     "at": "s78/w:cent",
+     "value": 170,
+     "prefix": "≈ ",
+     "suffix": " M€ par an",
+     "pos": [
+      960,
+      640
+     ],
+     "size": 160,
+     "color": "ambre"
+    },
+    {
+     "type": "texte",
+     "at": "s79",
+     "text": "Ordre de grandeur, pas un chiffre officiel",
+     "pos": [
+      960,
+      800
+     ],
+     "size": 46,
+     "weight": "semibold",
+     "color": "clair",
+     "anchor": "mm"
+    },
+    {
+     "type": "source",
+     "text": "300 € par an : tarif moyen retenu par Basic-Fit (octobre 2026) · Calcul : L’Envers du Business"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s80-0.2",
+   "src": "assets/doc_net.png",
+   "fond": "assets/facade_orange.jpg",
+   "hauteur": 760,
+   "largeur": 1300,
+   "dy": -105,
+   "entourer": "s80/w:bénéfice",
+   "impact": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s81",
+     "text": "Bénéfice net 2025 : 14,3 M€",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 64
+    },
+    {
+     "type": "source",
+     "text": "Source : Basic-Fit, rapport annuel 2025, p. 20 (en millions d’euros)"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s82-0.2",
+   "fond": "assets/bf_homme.jpg",
+   "elements": [
+    {
+     "type": "barres",
+     "at": "s82",
+     "kicker": "EN MILLIONS D’EUROS PAR AN",
+     "title": "Douze fois le bénéfice",
+     "items": [
+      {
+       "at": "s82+0.3",
+       "value": 170,
+       "decimals": 0,
+       "unit": " M€",
+       "label": "Ce que paieraient les dormants (estimation)"
+      },
+      {
+       "at": "s82/w:bénéfice",
+       "value": 14.3,
+       "decimals": 1,
+       "unit": " M€",
+       "label": "Bénéfice net de Basic-Fit en 2025",
+       "color": "gris"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Basic-Fit, rapport annuel 2025 et présentation d’octobre 2026 · Calcul : L’Envers du Business"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s83-0.2",
+   "src": "assets/bf_velo.jpg",
+   "assombrir": 0.35,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.35
+    ],
+    [
+     0.5,
+     0.3
+    ]
+   ],
+   "credit": "Photo : Basic-Fit",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s84",
+     "text": "Tous paient les mêmes murs.",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s85-0.2",
+   "src": "assets/salle_vide.mp4",
+   "debut": 5,
+   "assombrir": 0.55,
+   "sat": 0.82,
+   "bri": 0.9,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s85/w:partaient",
+     "text": "S’ils partaient tous…",
+     "pos": [
+      960,
+      480
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s86",
+     "text": "… le bénéfice de l’an dernier aurait disparu.",
+     "pos": [
+      960,
+      610
+     ],
+     "size": 64,
+     "weight": "bold",
+     "color": "ambre",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s87-0.2",
+   "src": "assets/canape_journal.mp4",
+   "debut": 0,
+   "assombrir": 0.35,
+   "sat": 0.82,
+   "bri": 0.9,
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s87",
+     "text": "Pourquoi on continue à payer ?",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s88-0.2",
+   "src": "assets/doc_etude.png",
+   "fond": "assets/facade_orange.jpg",
+   "hauteur": 760,
+   "largeur": 1500,
+   "dy": -60,
+   "entourer": "s89",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s89/w:payer",
+     "text": "« Payer pour ne pas aller à la salle »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 60
+    },
+    {
+     "type": "source",
+     "text": "Source : S. DellaVigna et U. Malmendier, American Economic Review, juin 2006"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s90-0.2",
+   "fond": "assets/bf_femme.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s90",
+     "text": "ABONNEMENT AU MOIS : 4,3 VISITES PAR MOIS",
+     "pos": [
+      960,
+      250
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "mm"
+    },
+    {
+     "type": "stats",
+     "y": 500,
+     "items": [
+      {
+       "at": "s91/w:dixsept",
+       "value": 17,
+       "prefix": "+ de ",
+       "suffix": " $",
+       "label": "la séance avec l’abonnement",
+       "barre": false
+      },
+      {
+       "at": "s92",
+       "value": 10,
+       "suffix": " $",
+       "label": "la séance avec un carnet",
+       "barre": false
+      }
+     ],
+     "ecart": 860
+    },
+    {
+     "type": "source",
+     "text": "Source : DellaVigna et Malmendier, 2006 · clubs de sport américains"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s93-0.2",
+   "src": "assets/elliptique.mp4",
+   "debut": 4,
+   "assombrir": 0.45,
+   "sat": 0.82,
+   "bri": 0.9,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s93",
+     "text": "8 abonnés sur 10",
+     "pos": [
+      960,
+      800
+     ],
+     "size": 96,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s93/w:payant",
+     "text": "auraient économisé en payant à la séance.",
+     "pos": [
+      960,
+      905
+     ],
+     "size": 56,
+     "weight": "bold",
+     "color": "ambre",
+     "anchor": "mm"
+    },
+    {
+     "type": "source",
+     "text": "Source : DellaVigna et Malmendier, 2006 (6 premiers mois, contrats mensuels)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s94-0.2",
+   "src": "assets/salle_vide.mp4",
+   "debut": 0,
+   "assombrir": 0.55,
+   "sat": 0.82,
+   "bri": 0.9,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s94",
+     "text": "ENTRE LA DERNIÈRE SÉANCE ET LA RÉSILIATION",
+     "pos": [
+      960,
+      400
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s94/w:plus",
+     "text": "Plus de 2 mois",
+     "pos": [
+      960,
+      530
+     ],
+     "size": 120,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s96",
+     "text": "payés pour rien.",
+     "pos": [
+      960,
+      660
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "ambre",
+     "anchor": "mm"
+    },
+    {
+     "type": "source",
+     "text": "Source : DellaVigna et Malmendier, 2006 (2,31 mois en moyenne)"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s97-0.2",
+   "src": "assets/bf_homme.jpg",
+   "assombrir": 0.4,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.35
+    ],
+    [
+     0.5,
+     0.25
+    ]
+   ],
+   "credit": "Photo : Basic-Fit",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s97/w:lexcès",
+     "text": "L’excès de confiance",
+     "pos": [
+      960,
+      880
+     ],
+     "size": 92,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s98-0.2",
+   "src": "assets/bf_femme.jpg",
+   "assombrir": 0.4,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.35
+    ],
+    [
+     0.5,
+     0.25
+    ]
+   ],
+   "credit": "Photo : Basic-Fit",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s98",
+     "text": "On n’achète pas une salle de sport.",
+     "pos": [
+      960,
+      790
+     ],
+     "size": 64,
+     "weight": "bold",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s99",
+     "text": "On achète la personne qu’on espère devenir.",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 64,
+     "weight": "black",
+     "color": "ambre",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s100-0.2",
+   "src": "assets/facade_orange.jpg",
+   "assombrir": 0.55,
+   "zoom": [
+    1.3,
+    1.1
+   ],
+   "centre": [
+    [
+     0.5,
+     0.2
+    ],
+    [
+     0.5,
+     0.3
+    ]
+   ],
+   "credit": "Photo : Basic-Fit",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s101/w:coupable",
+     "text": "Coupable ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 130,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s102-0.2",
+   "src": "assets/canape_jambes.mp4",
+   "debut": 0,
+   "assombrir": 0.3,
+   "sat": 0.82,
+   "bri": 0.9,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s103",
+     "text": "C’est plus compliqué que ça.",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "ambre",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s104-0.2",
+   "src": "assets/doc_dormants.png",
+   "fond": "assets/facade_orange.jpg",
+   "hauteur": 820,
+   "largeur": 1700,
+   "dy": -20,
+   "entourer": "s104+1",
+   "zoom_hl": 1.9,
+   "dy_hl": -90,
+   "impact": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s105/w:quatorze",
+     "text": "14,9 %  début 2024",
+     "pos": [
+      560,
+      925
+     ],
+     "size": 72
+    },
+    {
+     "type": "cartouche",
+     "at": "s106/w:onze",
+     "text": "11,1 %  aujourd’hui",
+     "pos": [
+      1370,
+      925
+     ],
+     "size": 72
+    },
+    {
+     "type": "source",
+     "text": "Source : Basic-Fit, présentation aux investisseurs, octobre 2026, p. 8"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s107-0.2",
+   "src": "assets/bf_corde.jpg",
+   "assombrir": 0.35,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.3
+    ],
+    [
+     0.5,
+     0.22
+    ]
+   ],
+   "credit": "Photo : Basic-Fit",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s107",
+     "text": "Et Basic-Fit s’en félicite.",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s108-0.2",
+   "src": "assets/machine_vide.mp4",
+   "debut": 0,
+   "assombrir": 0.55,
+   "sat": 0.82,
+   "bri": 0.9,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s108",
+     "text": "Se réjouir de perdre des clients",
+     "pos": [
+      960,
+      480
+     ],
+     "size": 72,
+     "weight": "bold",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s108/w:paient",
+     "text": "qui paient sans rien coûter ?",
+     "pos": [
+      960,
+      590
+     ],
+     "size": 72,
+     "weight": "bold",
+     "color": "ambre",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s109-0.2",
+   "src": "assets/canape_journal.mp4",
+   "debut": 3,
+   "assombrir": 0.38,
+   "sat": 0.82,
+   "bri": 0.9,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s109/w:ouvre",
+     "text": "Un dormant ouvre son relevé…",
+     "pos": [
+      960,
+      800
+     ],
+     "size": 68,
+     "weight": "bold",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s110",
+     "text": "… et s’en va.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "ambre",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s111-0.2",
+   "src": "assets/app_badges.jpg",
+   "assombrir": 0,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "credit": "Visuel : application Basic-Fit",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s111",
+     "text": "UN ABONNÉ QUI VIENT",
+     "pos": [
+      1390,
+      420
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s111/w:reste",
+     "text": "reste.",
+     "pos": [
+      1390,
+      540
+     ],
+     "size": 130,
+     "weight": "black",
+     "color": "ambre",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s112-0.2",
+   "src": "assets/doc_retention.png",
+   "fond": "assets/facade_orange.jpg",
+   "largeur": 1550,
+   "hauteur": 460,
+   "dy": -110,
+   "entourer": "s112/w:garder",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s112/w:clé",
+     "text": "La clé : le faire venir régulièrement",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 64
+    },
+    {
+     "type": "source",
+     "text": "Source : Basic-Fit, rapport annuel 2025, p. 22"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s113-0.2",
+   "fond": "assets/bf_squat.jpg",
+   "elements": [
+    {
+     "type": "stats",
+     "y": 470,
+     "items": [
+      {
+       "at": "s113/w:vingtquatre",
+       "value": 24,
+       "suffix": " mois",
+       "label": "durée moyenne",
+       "barre": false
+      },
+      {
+       "at": "s114/w:environ",
+       "value": 600,
+       "prefix": "≈ ",
+       "suffix": " €",
+       "label": "par abonné",
+       "barre": false
+      }
+     ],
+     "ecart": 860
+    },
+    {
+     "type": "texte",
+     "at": "s115",
+     "text": "Chaque mois gagné compte.",
+     "pos": [
+      960,
+      810
+     ],
+     "size": 64,
+     "weight": "bold",
+     "color": "ambre",
+     "anchor": "mm"
+    },
+    {
+     "type": "source",
+     "text": "Source : Basic-Fit, rapport annuel 2025 ; revenu moyen de 25,64 € par mois (octobre 2026) · Calcul : L’Envers du Business"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s116-0.2",
+   "src": "assets/canape_jambes.mp4",
+   "debut": 2,
+   "assombrir": 0.35,
+   "sat": 0.82,
+   "bri": 0.9,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s116",
+     "text": "Pas celui qui ne vient jamais.",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 68,
+     "weight": "bold",
+     "color": "blanc",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s117-0.2",
+   "src": "assets/bf_squat.jpg",
+   "assombrir": 0.35,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.3
+    ],
+    [
+     0.5,
+     0.22
+    ]
+   ],
+   "credit": "Photo : Basic-Fit",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s117",
+     "text": "Ni celui qui vient tous les jours.",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 68,
+     "weight": "bold",
+     "color": "blanc",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s118-0.2",
+   "src": "assets/salle_homme.mp4",
+   "debut": 2,
+   "assombrir": 0.5,
+   "sat": 0.82,
+   "bri": 0.9,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s118",
+     "text": "Celui qui vient juste assez",
+     "pos": [
+      960,
+      480
+     ],
+     "size": 88,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s119",
+     "text": "pour ne pas résilier.",
+     "pos": [
+      960,
+      600
+     ],
+     "size": 88,
+     "weight": "black",
+     "color": "ambre",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s120-0.2",
+   "src": "assets/doc_dormants.png",
+   "fond": "assets/facade_orange.jpg",
+   "hauteur": 800,
+   "largeur": 1600,
+   "dy": -50,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s121/w:trente",
+     "text": "Résilier : 30 secondes dans l’appli",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : Basic-Fit, présentation aux investisseurs, octobre 2026, p. 8 ; René Moos, conférence du 21 octobre 2026"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s122-0.2",
+   "src": "assets/moos.jpg",
+   "assombrir": 0.1,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "centre": [
+    [
+     0.3,
+     0.4
+    ],
+    [
+     0.4,
+     0.45
+    ]
+   ],
+   "credit": "Photo : Basic-Fit",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s122/w:exprès",
+     "text": "Fait exprès,",
+     "pos": [
+      1330,
+      500
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s122/w:créer",
+     "text": "pour la confiance",
+     "pos": [
+      1330,
+      610
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "ambre",
+     "anchor": "mm"
+    },
+    {
+     "type": "source",
+     "text": "Source : René Moos, conférence du 21 octobre 2026"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s123-0.2",
+   "fond": "assets/bf_femme.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s124",
+     "text": "EN FRANCE, DEPUIS JUIN 2023",
+     "pos": [
+      960,
+      420
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s124/w:loi",
+     "text": "La loi impose",
+     "pos": [
+      960,
+      530
+     ],
+     "size": 88,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s124/w:résiliation",
+     "text": "la résiliation en ligne.",
+     "pos": [
+      960,
+      640
+     ],
+     "size": 88,
+     "weight": "black",
+     "color": "ambre",
+     "anchor": "mm"
+    },
+    {
+     "type": "source",
+     "text": "Source : loi du 16 août 2022, décret du 31 mai 2023 (Institut national de la consommation)"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s125-0.2",
+   "fond": "assets/facade_entree.jpg",
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s125",
+     "text": "2023 · DIRECTION DÉPARTEMENTALE DU NORD",
+     "pos": [
+      960,
+      330
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "mm"
+    },
+    {
+     "type": "compteur",
+     "at": "s125/w:soixantehuit",
+     "value": 68500,
+     "suffix": " €",
+     "pos": [
+      960,
+      490
+     ],
+     "size": 170
+    },
+    {
+     "type": "texte",
+     "at": "s125/w:amende+0.2",
+     "text": "d’amende annoncée contre Basic-Fit",
+     "pos": [
+      960,
+      640
+     ],
+     "size": 60,
+     "weight": "bold",
+     "color": "blanc",
+     "anchor": "mm",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s126/w:informés",
+     "text": "Clients mal informés sur la résiliation",
+     "pos": [
+      960,
+      780
+     ],
+     "size": 56,
+     "weight": "bold",
+     "color": "ambre",
+     "anchor": "mm"
+    },
+    {
+     "type": "source",
+     "text": "Sources : Économie Matin, 18 juillet 2023 ; Gouache Avocats · clubs du département du Nord"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s127-0.2",
+   "src": "assets/salle_homme.mp4",
+   "debut": 7,
+   "assombrir": 0.55,
+   "sat": 0.82,
+   "bri": 0.9,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s127",
+     "text": "30 secondes pour cliquer",
+     "pos": [
+      960,
+      480
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s127/w:partir-0.8",
+     "text": "≠ 30 secondes pour partir",
+     "pos": [
+      960,
+      600
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "ambre",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s128-0.2",
+   "src": "assets/doc_52.png",
+   "fond": "assets/facade_orange.jpg",
+   "hauteur": 820,
+   "largeur": 1650,
+   "dy": -30,
+   "entourer": "s129",
+   "zoom_hl": 1.35,
+   "dy_hl": -60,
+   "impact": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s129",
+     "text": "52 SEMAINES OBLIGATOIRES",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76
+    },
+    {
+     "type": "source",
+     "text": "Capture : basic-fit.com/fr-fr, 21 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s130-0.2",
+   "src": "assets/doc_4sem.png",
+   "fond": "assets/facade_orange.jpg",
+   "hauteur": 560,
+   "largeur": 1650,
+   "dy": -90,
+   "entourer": "s131",
+   "zoom_hl": 1.9,
+   "dy_hl": -130,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s132/w:quatre",
+     "text": "Pas par mois : toutes les 4 semaines",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Capture : basic-fit.com/fr-fr, 21 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s134-0.2",
+   "fond": "assets/facade_parking.jpg",
+   "elements": [
+    {
+     "type": "stats",
+     "y": 430,
+     "items": [
+      {
+       "at": "s134/w:douze",
+       "value": 12,
+       "suffix": "",
+       "label": "mois dans l’année",
+       "barre": false
+      },
+      {
+       "at": "s135/w:treize",
+       "value": 13,
+       "suffix": "",
+       "label": "paiements dans l’année",
+       "barre": false
+      }
+     ],
+     "ecart": 860
+    },
+    {
+     "type": "texte",
+     "at": "s137/w:trois",
+     "text": "13 × 24,99 € + 19,99 € = 344,86 €",
+     "pos": [
+      960,
+      780
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "ambre",
+     "anchor": "mm"
+    },
+    {
+     "type": "source",
+     "text": "Tarif Comfort et frais d’inscription : basic-fit.com, 21 décembre 2026, hors promotion · Calcul : L’Envers du Business"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s138-0.2",
+   "src": "assets/doc_gel.png",
+   "fond": "assets/facade_orange.jpg",
+   "hauteur": 640,
+   "largeur": 1700,
+   "dy": -70,
+   "entourer": "s138/w:pause",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s139/w:barré",
+     "text": "Pause : barrée à 24,99 €",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 64,
+     "out": "s140-0.1"
+    },
+    {
+     "type": "cartouche",
+     "at": "s140",
+     "text": "Incluse seulement à 34,99 €",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 64
+    },
+    {
+     "type": "source",
+     "text": "Capture : basic-fit.com/fr-fr, 21 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s141-0.2",
+   "src": "assets/facade_nl.jpg",
+   "assombrir": 0.35,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "credit": "Photo : Basic-Fit",
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s141",
+     "text": "Basic-Fit se gave ?",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 96,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s143-0.2",
+   "fond": "assets/facade_nl.jpg",
+   "elements": [
+    {
+     "type": "barres",
+     "at": "s143",
+     "kicker": "BASIC-FIT EN 2025",
+     "title": "1 € de bénéfice pour 100 € encaissés",
+     "items": [
+      {
+       "at": "s143+0.4",
+       "value": 1420.5,
+       "decimals": 0,
+       "unit": " M€",
+       "label": "Chiffre d’affaires",
+       "color": "gris"
+      },
+      {
+       "at": "s144",
+       "value": 14.3,
+       "decimals": 1,
+       "unit": " M€",
+       "label": "Bénéfice net"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Basic-Fit, rapport annuel 2025, p. 20"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s146-0.2",
+   "src": "assets/bf_racks.jpg",
+   "assombrir": 0.38,
+   "zoom": [
+    1.2,
+    1.0
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "credit": "Photo : Basic-Fit",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s147/w:salles",
+     "text": "Salles",
+     "pos": [
+      480,
+      850
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s147/w:loyers",
+     "text": "Loyers",
+     "pos": [
+      960,
+      850
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s147/w:machines",
+     "text": "Machines",
+     "pos": [
+      1440,
+      850
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s148-0.2",
+   "src": "assets/facade_nl.jpg",
+   "assombrir": 0.62,
+   "zoom": [
+    1.3,
+    1.1
+   ],
+   "centre": [
+    [
+     0.45,
+     0.3
+    ],
+    [
+     0.5,
+     0.4
+    ]
+   ],
+   "credit": "Photo : Basic-Fit",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s148",
+     "text": "DETTE NETTE, FIN 2025",
+     "pos": [
+      960,
+      380
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "mm"
+    },
+    {
+     "type": "compteur",
+     "at": "s148/w:dette",
+     "value": 1.1,
+     "decimals": 1,
+     "suffix": " milliard €",
+     "pos": [
+      960,
+      520
+     ],
+     "size": 150
+    },
+    {
+     "type": "texte",
+     "at": "s148/w:racheter",
+     "text": "Clever Fit racheté en novembre 2025",
+     "pos": [
+      960,
+      690
+     ],
+     "size": 56,
+     "weight": "bold",
+     "color": "clair",
+     "anchor": "mm"
+    },
+    {
+     "type": "source",
+     "text": "Source : Basic-Fit, rapport annuel 2025 (hors loyers)"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s149-0.2",
+   "src": "assets/facade_orange.jpg",
+   "assombrir": 0.35,
+   "zoom": [
+    1.2,
+    1.05
+   ],
+   "centre": [
+    [
+     0.5,
+     0.3
+    ],
+    [
+     0.5,
+     0.4
+    ]
+   ],
+   "credit": "Photo : Basic-Fit",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s149",
+     "text": "NOTRE LECTURE",
+     "pos": [
+      960,
+      780
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s150",
+     "text": "Pas une arnaque.",
+     "pos": [
+      960,
+      880
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s151-0.2",
+   "src": "assets/elliptique.mp4",
+   "debut": 0,
+   "assombrir": 0.32,
+   "sat": 0.82,
+   "bri": 0.9,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s151/w:si",
+     "text": "Si vous y allez : une bonne affaire.",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 68,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s152-0.2",
+   "src": "assets/canape_jambes.mp4",
+   "debut": 1,
+   "assombrir": 0.38,
+   "sat": 0.82,
+   "bri": 0.9,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s152",
+     "text": "Bonne pour vous…",
+     "pos": [
+      960,
+      780
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s153",
+     "text": "parce que mauvaise pour votre voisin.",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 64,
+     "weight": "black",
+     "color": "ambre",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s154-0.2",
+   "src": "assets/bf_sac.jpg",
+   "assombrir": 0.58,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.6
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "credit": "Photo : Basic-Fit",
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s154/w:trois",
+     "text": "3 choses à savoir",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 120,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s154+0.3",
+     "text": "AVANT DE SIGNER",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "anchor": "mm",
+     "track": 6
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s155-0.2",
+   "fond": "assets/bf_corde.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s155",
+     "text": "N°1 · DIVISEZ",
+     "pos": [
+      960,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "mm"
+    },
+    {
+     "type": "stats",
+     "y": 480,
+     "items": [
+      {
+       "at": "s156/w:six-0.4",
+       "value": 6.25,
+       "decimals": 2,
+       "suffix": " €",
+       "label": "1 séance par semaine",
+       "barre": false
+      },
+      {
+       "at": "s157/w:vingtsept-0.4",
+       "value": 27,
+       "suffix": " €",
+       "label": "1 séance par mois",
+       "barre": false
+      }
+     ],
+     "ecart": 860
+    },
+    {
+     "type": "source",
+     "text": "Tarif Comfort (24,99 € toutes les 4 semaines), hors frais d’inscription · Calcul : L’Envers du Business"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s158-0.2",
+   "src": "assets/doc_52.png",
+   "fond": "assets/facade_orange.jpg",
+   "hauteur": 760,
+   "largeur": 1500,
+   "dy": -90,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s159/w:dix",
+     "text": "Flex : + 9,99 € toutes les 4 semaines",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 62,
+     "out": "s160-0.1"
+    },
+    {
+     "type": "cartouche",
+     "at": "s160/w:moins",
+     "text": "Moins cher si vous arrêtez avant ≈ 8 mois",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Capture : basic-fit.com/fr-fr, 21 décembre 2026 · Calcul : L’Envers du Business (hors frais d’inscription)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s161-0.2",
+   "src": "assets/canape_journal.mp4",
+   "debut": 5,
+   "assombrir": 0.42,
+   "sat": 0.82,
+   "bri": 0.9,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s161",
+     "text": "N°3 · UNE ALERTE DANS LE TÉLÉPHONE",
+     "pos": [
+      960,
+      760
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s161/w:mois-0.3",
+     "text": "1 mois avant la fin des 52 semaines",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 68,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s164-0.2",
+   "src": "assets/facade_orange.jpg",
+   "assombrir": 0.58,
+   "zoom": [
+    1.0,
+    1.25
+   ],
+   "centre": [
+    [
+     0.5,
+     0.4
+    ],
+    [
+     0.5,
+     0.25
+    ]
+   ],
+   "credit": "Photo : Basic-Fit",
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s164",
+     "text": "Basic-Fit ne vend pas du sport.",
+     "pos": [
+      960,
+      460
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s165",
+     "text": "Il vend un accès.",
+     "pos": [
+      960,
+      580
+     ],
+     "size": 96,
+     "weight": "black",
+     "color": "ambre",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s166",
+     "text": "Le sport, c’est vous.",
+     "pos": [
+      960,
+      710
+     ],
+     "size": 64,
+     "weight": "bold",
+     "color": "clair",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s167-0.2",
+   "src": "assets/machine_vide.mp4",
+   "debut": 0,
+   "assombrir": 0.35,
+   "sat": 0.82,
+   "bri": 0.9,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s167/w:votre",
+     "text": "Votre dernière séance, c’était quand ?",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 68,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s168-0.2",
+   "src": "assets/facade_parking.jpg",
+   "assombrir": 0.6,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "credit": "Photo : Basic-Fit",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s168",
+     "text": "Abonnez-vous",
+     "pos": [
+      960,
+      460
+     ],
+     "size": 120,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s169",
+     "text": "C’est gratuit, et on a le droit de dormir.",
+     "pos": [
+      960,
+      590
+     ],
+     "size": 56,
+     "weight": "bold",
+     "color": "clair",
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s170-0.2",
+   "src": "assets/bf_espace.jpg",
+   "assombrir": 0.62,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "credit": "",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s170",
+     "text": "LA PROCHAINE FOIS",
+     "pos": [
+      960,
+      400
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s170/w:soldes",
+     "text": "Les soldes",
+     "pos": [
+      960,
+      520
+     ],
+     "size": 130,
+     "weight": "black",
+     "color": "blanc",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s171/w:qui",
+     "text": "Qui gagne vraiment de l’argent ?",
+     "pos": [
+      960,
+      670
+     ],
+     "size": 64,
+     "weight": "bold",
+     "color": "ambre",
+     "anchor": "mm"
+    },
+    {
+     "type": "texte",
+     "at": "s171:fin-0.4",
+     "text": "L’ENVERS DU BUSINESS",
+     "pos": [
+      960,
+      960
+     ],
+     "size": 30,
+     "weight": "kicker",
+     "color": "gris",
+     "anchor": "mm",
+     "track": 10
+    }
+   ]
+  }
+ ]
+}
