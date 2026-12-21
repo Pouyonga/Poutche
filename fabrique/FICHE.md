@@ -1,0 +1,84 @@
+# Fiche : fabriquer une vidéo de A à Z
+
+Durée de fabrication : environ 5 min de rendu par minute de vidéo (1080p). Une vidéo de 8 min prend donc environ 40 min, à lancer en arrière-plan.
+
+## 0. Préparer
+```bash
+pip install -q soundfile scipy
+mkdir -p videos/NN_sujet/assets && cd videos/NN_sujet
+```
+
+## 1. Recherche et vérification (rapport officiel)
+```bash
+python3 ../../fabrique/sec.py telecharger COST sec                         # 10-K ou 20-F le plus récent
+python3 ../../fabrique/sec.py chercher sec "Membership fees \\$" "renewal rate"
+```
+Hors SEC (entreprise européenne) : rapport annuel PDF sur le site investisseurs, à lire avec l'outil PDF.
+Noter chaque chiffre avec sa ligne exacte dans `SCRIPT.md`.
+
+## 2. Script
+`script.json` :
+```json
+{"voice_id": "aQROLel5sQbj1vuIVi6B", "paragraphs": ["Accroche…", "Paragraphe 2…"], "pauses": [0.7, 0.5]}
+```
+Écrire les nombres en toutes lettres quand la prononciation compte (« dix milliards »). Un paragraphe correspond à une respiration ; viser 1 000 à 1 500 mots.
+
+## 3. Voix
+```bash
+python3 ../../fabrique/voix.py .      # voice.wav + timings.json, et affiche la liste des phrases s0, s1, …
+```
+Le cache (`cache_voix/`) évite de repayer ElevenLabs si on relance sans changer le texte.
+
+## 4. Visuels
+- **Captures du rapport :**
+  - `python3 ../../fabrique/sec.py capture sec assets/doc_X.png tableau "Titre du tableau" "Début de la ligne"`
+  - `python3 ../../fabrique/sec.py capture sec assets/doc_Y.png phrase "phrase exacte"`
+- **Images d'illustration (Canva) :**
+  1. `generate-image` en 16:9, sans logo ni texte.
+  2. `create-design` avec les media ids : une image plein cadre par page.
+  3. `export-design` en JPG, puis curl vers `assets/`.
+- **Rushes réels :** le créateur les joint dans le chat. Les copier dans `assets/`.
+
+## 5. Montage : `scenes.json`
+Références de temps : `12.5` (en secondes), `"s3"` (début de la phrase 3), `"s3:fin"`, `"w:loyers"` (un mot), `"w:loyers#2"` (2e occurrence), `"s3/w:loyers"` (mot cherché à partir de la phrase 3), avec un décalage possible : `"s3-0.3"`.
+
+Types de scène (chaque scène dure jusqu'au `start` de la suivante, avec un fondu de 0,5 s) :
+| type | clés |
+|---|---|
+| `photo` | `src`, `zoom`:[début,fin], `centre`:[[x,y],[x,y]] (fractions), `bw`, `sat`, `warm`, `con`, `bri`, `assombrir`, `degrade_gauche`, `illustration`, `credit` |
+| `video` | `src` (mp4), `debut` (s), mêmes réglages couleur, `credit` |
+| `doc` | `src` (capture), `fond` (image floutée), `entourer` (temps), `monter` (temps) + `monter_px`, `dy`, `largeur` |
+| `fond` | `fond` : image floutée sombre, pour les graphiques |
+
+Option sur toutes les scènes : `"impact": true` (son grave à la transition).
+
+Éléments (`"elements": [...]`) :
+- `texte` : `at`, `out`, `text`, `pos`, `size`, `weight` (black, bold, semibold, medium, kicker), `color` (blanc, ambre, gris, clair), `anchor`, `track`
+- `compteur` : `at`, `value`, `decimals`, `prefix`, `suffix`, `pos`, `size`
+- `bandeau` : `at`, `out`, `kicker`, `title` (bandeau bas : nom et date)
+- `etapes` : `items`:[{`at`,`text`}], `dim_at`
+- `stats` : `items`:[{`at`,`value`,`label`,`suffix`}], `y`
+- `barres` : `at`, `kicker`, `title`, `items`:[{`at`,`value`,`label`,`unit`,`color`}]
+- `citation` : `at`, `out`, `text` (\n pour aller à la ligne), `author`
+- `final` : `at`, `avant`, `at_fin`, `fin` (phrase en blanc + ambre)
+- `source` : `text` (bas gauche, obligatoire sur chaque chiffre)
+
+Exemple complet : `videos/00_exemple_mcdo/scenes.json`.
+
+## 6. Musique, aperçus, rendu
+```bash
+python3 ../../fabrique/musique.py .                              # mix.wav (-14 LUFS)
+python3 ../../fabrique/montage.py . --apercu 5 30 90 200          # apercus/planche.png, à regarder avant le rendu
+python3 ../../fabrique/montage.py .                               # video.mp4 (à lancer en arrière-plan si plus de 2 min)
+```
+
+## 7. Miniatures (3 variantes pour le test A/B)
+`miniatures.json` (modèles `photo_texte`, `pas_ca`, `preuve` ; voir l'en-tête de `miniatures.py`), puis :
+```bash
+python3 ../../fabrique/miniatures.py .
+```
+Règles : une vraie photo, 2 à 4 mots, un seul élément graphique (cercle, croix, flèche), et un texte qui ne répète jamais le titre.
+
+## 8. Livrer dans le chat
+`video.mp4`, les 3 miniatures, le titre (+ un titre de secours pour le test A/B) et une description YouTube (3 lignes, les sources, des chapitres horodatés tirés de timings.json).
+Les MP4 ne vont pas dans git (trop lourds) ; tout le reste oui.

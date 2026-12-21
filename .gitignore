@@ -1,0 +1,5 @@
+videos/*/video.mp4
+videos/*/*.wav
+videos/*/sec/
+videos/*/apercus/
+__pycache__/

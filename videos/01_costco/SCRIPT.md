@@ -167,25 +167,12 @@ Dans la prochaine vidéo : comment Ryanair arrive à vous vendre un billet à qu
 
 ---
 
-## SÉQUENCES À ALLER CHERCHER (≈ 25 min de ton temps)
+## IMAGES RÉELLES À DEMANDER DANS LE CHAT (5 maximum)
 
-Télécharge-les dans un dossier `videos/01_costco/rushes/`, nommées comme indiqué. Tout est gratuit et libre de droits (Pexels et Pixabay : licence gratuite, usage commercial autorisé, sans attribution obligatoire).
+Tout le reste sera généré (illustrations, captures du 10-K, graphiques).
 
-| Fichier | Où chercher | Mots-clés à taper | Pour quel passage |
-|---|---|---|---|
-| `01_entrepot.mp4` | pexels.com/videos | warehouse store aisle | Accroche |
-| `02_caddie.mp4` | pexels.com/videos | shopping cart warehouse | Accroche, chute |
-| `03_parking.mp4` | pexels.com/videos | big box store parking aerial | Limites (parkings géants) |
-| `04_caisse.mp4` | pexels.com/videos | supermarket checkout payment card | Acte 1 (la carte) |
-| `05_carte.mp4` | pexels.com/videos | membership card wallet | Acte 1 |
-| `06_rayons.mp4` | pexels.com/videos | pallets store shelves | Acte 2 |
-| `07_tv.mp4` | pexels.com/videos | television store display | Acte 3 (vendre avant de payer) |
-| `08_camion.mp4` | pexels.com/videos | delivery truck loading dock | Acte 3 (fournisseur) |
-| `09_noix.mp4` | pexels.com/videos | bulk nuts / olive oil bottles | Acte 3 (Kirkland) |
-| `10_supermarche_fr.mp4` | pexels.com/videos | small grocery store France / épicerie | Limites (le Français) |
-| `11_ville_fr.mp4` | pexels.com/videos | paris street market | Limites |
-| `12_banlieue_us.mp4` | pexels.com/videos | american suburb aerial | Limites (espace) |
-
-**Facultatif mais très fort :** 2 ou 3 photos réelles d'un entrepôt Costco, prises sur Wikimedia Commons (cherche « Costco warehouse »). Note le nom de l'auteur et la licence affichés sur la page : je les mettrai en crédit à l'écran.
-
-**Documents :** rien à faire de ton côté. Je capture moi-même les passages du rapport 10-K et je les surligne.
+1. **L'intérieur d'un entrepôt Costco** (allées, palettes) : https://www.pexels.com/search/videos/warehouse%20store/
+2. **Un caddie rempli dans un entrepôt** : https://www.pexels.com/search/videos/shopping%20cart/
+3. **Un paiement par carte à une caisse** : https://www.pexels.com/search/videos/card%20payment%20checkout/
+4. **Un grand parking de centre commercial vu du ciel** : https://www.pexels.com/search/videos/parking%20lot%20aerial/
+5. **Une photo réelle de l'enseigne Costco** : https://commons.wikimedia.org/w/index.php?search=Costco+warehouse&title=Special:MediaSearch&type=image (noter l'auteur et la licence pour le crédit)

@@ -1,0 +1,253 @@
+# Moteur de montage « documentaire » : 1920x1080, 30 i/s, piloté par <dossier>/scenes.json.
+# usage : python3 montage.py <dossier_video> [--apercu 4.9 12 30]   (aperçus PNG dans <dossier>/apercus/)
+#         python3 montage.py <dossier_video>                         (vidéo finale <dossier>/video.mp4)
+# Voir FICHE.md pour le format de scenes.json.
+import sys, os, json, subprocess, numpy as np, soundfile as sf
+from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance, ImageOps
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from temps import resolve
+D = sys.argv[1]; P = lambda *a: os.path.join(D, *a)
+W, H, FPS = 1920, 1080, 30
+TIM = json.load(open(P('timings.json'))); SPEC = json.load(open(P('scenes.json')))
+DUR = sf.info(P('voice.wav')).duration; N = int(DUR * FPS)
+R = lambda ref: resolve(ref, TIM)
+FD = "/usr/share/fonts/opentype/inter/"
+FONTS = {'black': 'InterDisplay-Black.otf', 'bold': 'InterDisplay-Bold.otf', 'semibold': 'InterDisplay-SemiBold.otf',
+         'medium': 'InterDisplay-Medium.otf', 'kicker': 'Inter-SemiBold.otf', 'petit': 'Inter-Medium.otf'}
+_fc = {}
+def F(w, s):
+    k = (w, s)
+    if k not in _fc: _fc[k] = ImageFont.truetype(FD + FONTS[w], s)
+    return _fc[k]
+COL = {'blanc': (244, 242, 238), 'ambre': (232, 176, 75), 'gris': (160, 158, 152), 'clair': (225, 222, 215), 'rouge': (226, 60, 50)}
+C = lambda c: COL.get(c, c) if isinstance(c, str) else tuple(c)
+def clamp(x, a=0., b=1.): return max(a, min(b, x))
+def prog(t, a, b): return clamp((t - a) / (b - a)) if b > a else float(t >= a)
+def eo(x): return 1 - (1 - x) ** 3
+def eio(x): return 4 * x ** 3 if x < .5 else 1 - (-2 * x + 2) ** 3 / 2
+BLACK = Image.new('RGB', (W, H))
+
+# ---------- images ----------
+def grade(im, sat=.8, con=1.08, bri=.92, warm=0., bw=False):
+    im = im.convert('RGB')
+    if bw: im = ImageOps.grayscale(im).convert('RGB')
+    im = ImageEnhance.Brightness(ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(sat)).enhance(con)).enhance(bri)
+    a = np.asarray(im).astype(np.float32); l = a.mean(2, keepdims=True) / 255
+    a += (1 - l) * np.array([-6, 2, 8]) + l * np.array([8 + warm, 3, -6])
+    return Image.fromarray(a.clip(0, 255).astype(np.uint8))
+def cover(im, w, h):
+    s = max(w / im.width, h / im.height); im = im.resize((int(im.width * s + .5), int(im.height * s + .5)), Image.LANCZOS)
+    x = (im.width - w) // 2; y = (im.height - h) // 2; return im.crop((x, y, x + w, y + h))
+SCL = 1.3
+_img = {}
+def photo(src, **g):
+    k = (src, json.dumps(g, sort_keys=True))
+    if k not in _img: _img[k] = cover(grade(Image.open(P(src)), **g), int(W * SCL), int(H * SCL))
+    return _img[k]
+_blur = {}
+def blurbg(src=None):
+    if src not in _blur:
+        im = Image.open(P(src)) if src else Image.new('RGB', (W, H), (20, 20, 24))
+        _blur[src] = cover(grade(im, sat=.3, bri=.35), W, H).filter(ImageFilter.GaussianBlur(28))
+    return _blur[src]
+def kb(img, t, a, b, z0, z1, c0, c1):
+    p = eio(prog(t, a, b)); z = z0 + (z1 - z0) * p; cx = c0[0] + (c1[0] - c0[0]) * p; cy = c0[1] + (c1[1] - c0[1]) * p
+    bw, bh = img.size; cw, ch = bw / z, bh / z
+    x0 = clamp(cx * bw - cw / 2, 0, bw - cw); y0 = clamp(cy * bh - ch / 2, 0, bh - ch)
+    return img.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + cw, y0 + ch))
+class Video:
+    def __init__(s, src, off=0., g=None): s.src, s.off, s.g, s.p, s.i = P(src), off, g or {}, None, -1
+    def _open(s):
+        if s.p: s.p.kill()
+        s.p = subprocess.Popen(['ffmpeg', '-loglevel', 'error', '-ss', str(s.off), '-stream_loop', '-1', '-i', s.src, '-vf',
+            f'scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'],
+            stdout=subprocess.PIPE, stderr=subprocess.DEVNULL); s.i = -1
+    def frame(s, k):
+        if s.p is None or k <= s.i: s._open()
+        while s.i < k:
+            buf = s.p.stdout.read(W * H * 3); s.i += 1
+            if len(buf) < W * H * 3: s._open(); continue
+            s.last = buf
+        im = Image.frombytes('RGB', (W, H), s.last)
+        return grade(im, **s.g) if s.g else im
+
+# ---------- texte (sprites en cache) ----------
+_spr = {}
+def sprite(text, w, size, col, track=0, shadow=True):
+    k = (text, w, size, col, track, shadow)
+    if k in _spr: return _spr[k]
+    f = F(w, size); d0 = ImageDraw.Draw(Image.new('L', (1, 1)))
+    tw = sum(d0.textlength(c, font=f) + track for c in text) - track if track else d0.textlength(text, font=f)
+    asc, desc = f.getmetrics(); pad = 30
+    im = Image.new('RGBA', (int(tw) + 2 * pad, asc + desc + 2 * pad), (0, 0, 0, 0))
+    def draw(dd, fill, dx=0, dy=0):
+        x = pad + dx
+        if track:
+            for c in text: dd.text((x, pad + dy), c, font=f, fill=fill); x += dd.textlength(c, font=f) + track
+        else: dd.text((x, pad + dy), text, font=f, fill=fill)
+    if shadow:
+        sh = Image.new('RGBA', im.size, (0, 0, 0, 0)); draw(ImageDraw.Draw(sh), (0, 0, 0, 180), 2, 3)
+        im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(6)))
+    draw(ImageDraw.Draw(im), col + (255,))
+    _spr[k] = (im, pad, asc); return _spr[k]
+def put(lay, text, xy, w='bold', size=60, col='blanc', anchor='lm', alpha=1., track=0, dy=0, shadow=True):
+    if alpha <= 0 or not text: return 0
+    im, pad, asc = sprite(text, w, size, C(col), track, shadow)
+    tw = im.width - 2 * pad; th = im.height - 2 * pad
+    x, y = xy; y += dy
+    x -= {'l': 0, 'm': tw / 2, 'r': tw}[anchor[0]]
+    y -= {'t': 0, 'm': asc * .62, 'b': asc, 's': asc}[anchor[1]]
+    if alpha < 1:
+        im = im.copy(); a = im.getchannel('A').point(lambda v: int(v * alpha)); im.putalpha(a)
+    lay.alpha_composite(im, (int(x - pad), int(y - pad))); return tw
+def ap(t, a, out=None, d=.45):
+    v = eo(prog(t, a, a + d))
+    if out is not None: v *= 1 - prog(t, out, out + .35)
+    return v
+
+# ---------- éléments ----------
+def el_texte(lay, e, t):
+    a = R(e['at']); o = R(e['out']) if 'out' in e else None; p = ap(t, a, o)
+    put(lay, e['text'], e.get('pos', [960, 540]), e.get('weight', 'bold'), e.get('size', 60), e.get('color', 'blanc'),
+        e.get('anchor', 'mm'), p, e.get('track', 0), (1 - p) * 24)
+def el_compteur(lay, e, t):
+    a = R(e['at']); o = R(e['out']) if 'out' in e else None; p = ap(t, a, o)
+    if p <= 0: return
+    v = e['value'] * eo(prog(t, a, a + e.get('duree', 1.3))); dec = e.get('decimals', 0)
+    s = e.get('prefix', '') + f"{v:,.{dec}f}".replace(',', ' ').replace('.', ',') + e.get('suffix', '')
+    pos = e.get('pos', [960, 500]); f = F('black', e.get('size', 150)); d = ImageDraw.Draw(lay)
+    d.text((pos[0] + 3, pos[1] + 4), s, font=f, fill=(0, 0, 0, int(150 * p)), anchor=e.get('anchor', 'mm'))
+    d.text((pos[0], pos[1] + (1 - p) * 24), s, font=f, fill=C(e.get('color', 'blanc')) + (int(255 * p),), anchor=e.get('anchor', 'mm'))
+def el_bandeau(lay, e, t):
+    a = R(e['at']); o = R(e['out']) if 'out' in e else None; p = ap(t, a, o, .6)
+    if p <= 0: return
+    x, y = 120, H - 230; ImageDraw.Draw(lay).rectangle((x, y, x + 6, y + 118), fill=COL['ambre'] + (int(255 * p),))
+    put(lay, e.get('kicker', ''), (x + 34, y + 22), 'kicker', 30, 'ambre', 'lm', ap(t, a + .05, o), 6)
+    put(lay, e['title'], (x + 34, y + 82), 'bold', 54, 'blanc', 'lm', ap(t, a + .2, o))
+def el_etapes(lay, e, t):
+    dimt = R(e['dim_at']) if 'dim_at' in e else 1e9; fade = 1 - .45 * prog(t, dimt, dimt + .4)
+    for i, it in enumerate(e['items']):
+        a = R(it['at']); p = ap(t, a); y = e.get('y', 280) + i * 130
+        put(lay, it.get('n', f"{i+1:02d}"), (130, y), 'black', 64, 'ambre', 'lm', p * fade)
+        put(lay, it['text'], (250, y), 'bold', 58, 'blanc', 'lm', p * fade)
+def el_stats(lay, e, t):
+    items = e['items']; n = len(items); d = ImageDraw.Draw(lay); y = e.get('y', 600)
+    for i, it in enumerate(items):
+        a = R(it['at']);
+        if t < a: continue
+        cx = W / 2 + (i - (n - 1) / 2) * e.get('ecart', 760); p = eo(prog(t, a, a + 1.1))
+        el_compteur(lay, {'at': a, 'value': it['value'], 'suffix': it.get('suffix', ' %'), 'decimals': it.get('decimals', 0), 'pos': [cx, y], 'size': 170, 'duree': 1.1}, t)
+        put(lay, it['label'].upper(), (cx, y + 120), 'kicker', 34, 'ambre', 'mm', ap(t, a + .15), 6)
+        if it.get('barre', True) and it.get('suffix', ' %').strip() == '%':
+            bx = cx - 260; d.rounded_rectangle((bx, y + 180, bx + 520, y + 192), 6, fill=(255, 255, 255, 40))
+            d.rounded_rectangle((bx, y + 180, bx + int(520 * it['value'] / 100 * p), y + 192), 6, fill=COL['ambre'] + (255,))
+def el_barres(lay, e, t):
+    d = ImageDraw.Draw(lay); a0 = R(e['at']) if 'at' in e else 0
+    put(lay, e.get('kicker', ''), (160, 200), 'kicker', 34, 'ambre', 'lm', ap(t, a0), 6)
+    put(lay, e.get('title', ''), (160, 262), 'bold', 56, 'blanc', 'lm', ap(t, a0 + .2))
+    mx = max(it['value'] for it in e['items']); MAXW = e.get('largeur', 1250)
+    for i, it in enumerate(e['items']):
+        a = R(it['at'])
+        if t < a: continue
+        y = e.get('y', 470) + i * 200; p = eo(prog(t, a, a + 1.2)); wv = int(MAXW * it['value'] / mx * p)
+        put(lay, it['label'], (160, y - 40), 'semibold', 40, 'clair', 'lm', ap(t, a))
+        d.rectangle((160, y, 160 + max(wv, 1), y + 90), fill=C(it.get('color', 'ambre')) + (255,))
+        dec = it.get('decimals', 1); s = f"{it['value']*p:,.{dec}f}".replace(',', ' ').replace('.', ',') + it.get('unit', '')
+        f = F('black', 64); d.text((160 + wv + 30, y + 45), s, font=f, fill=COL['blanc'] + (int(255 * ap(t, a + .3)),), anchor='lm')
+def el_citation(lay, e, t):
+    a = R(e['at']); o = R(e['out']) if 'out' in e else None; p = ap(t, a, o, .7)
+    if p <= 0: return
+    put(lay, '«', (W / 2, 330), 'black', 160, 'ambre', 'mm', p)
+    lines = e['text'].split('\n')
+    for i, l in enumerate(lines): put(lay, l, (W / 2, 470 + i * 80), 'semibold', 62, 'blanc', 'mm', p, dy=(1 - p) * 20)
+    if e.get('author'): put(lay, e['author'], (W / 2, 470 + len(lines) * 80 + 40), 'kicker', 30, 'gris', 'mm', ap(t, a + .4, o), 5)
+def el_source(lay, e, t):
+    put(lay, e['text'], (120, H - 60), 'petit', 24, (200, 198, 192), 'ls', .75, shadow=False)
+def el_tag(lay, e, t):
+    put(lay, e.get('text', "IMAGE D'ILLUSTRATION"), (W - 60, 60), 'petit', 22, (220, 218, 212), 'rs', .6, 3, shadow=False)
+def el_final(lay, e, t):
+    """une phrase en deux couleurs : 'avant' en blanc, 'fin' en ambre (apparaît à 'at_fin')"""
+    a = R(e['at']); p = ap(t, a)
+    if p <= 0: return
+    w1 = sprite(e['avant'], 'black', e.get('size', 96), COL['blanc'])[0].width - 60
+    w2 = sprite(e['fin'], 'black', e.get('size', 96), COL['ambre'])[0].width - 60
+    x = W / 2 - (w1 + w2) / 2; y = e.get('y', H / 2 + 50)
+    put(lay, e['avant'], (x, y), 'black', e.get('size', 96), 'blanc', 'lm', p, dy=(1 - p) * 24)
+    put(lay, e['fin'], (x + w1, y), 'black', e.get('size', 96), 'ambre', 'lm', ap(t, R(e['at_fin'])))
+GRAD = Image.fromarray(np.tile((np.clip(1.25 - np.linspace(0, 1, W) * 1.7, 0, 1) * 235).astype(np.uint8), (H, 1)), 'L')
+EL = dict(texte=el_texte, compteur=el_compteur, bandeau=el_bandeau, etapes=el_etapes, stats=el_stats, barres=el_barres,
+          citation=el_citation, source=el_source, tag=el_tag, final=el_final)
+
+# ---------- scènes ----------
+_docs = {}
+def doc_card(src, maxw):
+    k = (src, maxw)
+    if k not in _docs:
+        d = Image.open(P(src)).convert('RGB'); s = maxw / d.width; d = d.resize((maxw, int(d.height * s)), Image.LANCZOS)
+        if d.height > 520: s2 = 520 / d.height; d = d.resize((int(d.width * s2), 520), Image.LANCZOS)
+        card = Image.new('RGB', (d.width + 68, d.height + 68), (250, 248, 243)); card.paste(d, (34, 34))
+        meta = json.load(open(P(src[:-4] + '.json'))) if os.path.exists(P(src[:-4] + '.json')) else {}
+        _docs[k] = (card, meta.get('hl'))
+    return _docs[k]
+_vids = {}
+def scene_frame(sc, t, a, b):
+    typ = sc.get('type', 'photo'); lay = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    g = {k: sc[k] for k in ('sat', 'con', 'bri', 'warm', 'bw') if k in sc}
+    if typ == 'photo':
+        z = sc.get('zoom', [1.0, 1.15]); c = sc.get('centre', [[.5, .5], [.5, .5]])
+        img = kb(photo(sc['src'], **g), t, a, b + .5, z[0], z[1], c[0], c[1])
+    elif typ == 'video':
+        k = id(sc)
+        if k not in _vids: _vids[k] = Video(sc['src'], sc.get('debut', 0), g)
+        img = _vids[k].frame(max(0, int((t - a) * FPS)))
+    else:
+        img = blurbg(sc.get('fond')).copy()
+    if sc.get('assombrir'): img = Image.blend(img, BLACK, sc['assombrir'])
+    if sc.get('degrade_gauche'): img = Image.composite(BLACK, img, GRAD.point(lambda v: int(v * eo(prog(t, a + .2, a + .8)))))
+    if typ == 'doc':
+        card, hl = doc_card(sc['src'], sc.get('largeur', 1500))
+        p = eio(prog(t, a, b)); s = 1 + .06 * p; cw, ch = int(card.width * s), int(card.height * s)
+        apr = ap(t, a + .1, d=.6); up = eio(prog(t, R(sc['monter']), R(sc['monter']) + .7)) * sc.get('monter_px', 300) if 'monter' in sc else 0
+        y = int(H / 2 - ch / 2 + sc.get('dy', 0) - up + (1 - apr) * 40); x = int(W / 2 - cw / 2)
+        sh = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ImageDraw.Draw(sh).rectangle((x + 10, y + 16, x + cw + 10, y + ch + 22), fill=(0, 0, 0, int(170 * apr)))
+        lay.alpha_composite(sh.filter(ImageFilter.GaussianBlur(18)))
+        cl = card.resize((cw, ch), Image.BILINEAR).convert('RGBA'); cl.putalpha(int(255 * apr)); lay.alpha_composite(cl, (x, y))
+        if hl and 'entourer' in sc:
+            pe = ap(t, R(sc['entourer']), d=.4); inner_h = ch - 68 * s
+            ry = y + 34 * s + hl['y'] * inner_h; rh = hl['h'] * inner_h
+            rx = x + 34 * s + hl['x'] * (cw - 68 * s); rw = hl['w'] * (cw - 68 * s)
+            ImageDraw.Draw(lay).rounded_rectangle((rx - 14, ry - 8, rx + rw + 14, ry + rh + 8), 6, outline=COL['ambre'] + (int(255 * pe),), width=5)
+    if sc.get('illustration'): el_tag(lay, {}, t)
+    if sc.get('credit'): put(lay, sc['credit'], (W - 60, H - 40), 'petit', 20, (210, 208, 202), 'rs', .7, shadow=False)
+    for e in sc.get('elements', []): EL[e['type']](lay, e, t)
+    img = img.convert('RGBA'); img.alpha_composite(lay); return img.convert('RGB')
+
+SC = SPEC['scenes']; ST = [R(s['start']) for s in SC] + [DUR + 1]; ST[0] = 0.0
+XF = SPEC.get('fondu', .5)
+yy, xx = np.mgrid[0:H, 0:W]; rr = np.sqrt(((xx - W / 2) / (W / 2)) ** 2 + ((yy - H / 2) / (H / 2)) ** 2)
+VIG = Image.fromarray((np.clip((rr - .55) / .9, 0, 1) ** 1.6 * 200).astype(np.uint8), 'L')
+rng = np.random.default_rng(1)
+GRAIN = [Image.fromarray((128 + rng.normal(0, 22, (H // 2, W // 2))).clip(0, 255).astype(np.uint8), 'L').resize((W, H)).convert('RGB') for _ in range(6)]
+def frame(t):
+    i = max(k for k in range(len(SC)) if ST[k] <= t)
+    im = scene_frame(SC[i], t, ST[i], ST[i + 1])
+    if i > 0 and t < ST[i] + XF: im = Image.blend(scene_frame(SC[i - 1], t, ST[i - 1], ST[i]), im, eio((t - ST[i]) / XF))
+    im = Image.composite(BLACK, im, VIG); im = Image.blend(im, GRAIN[int(t * FPS) % 6], .06)
+    f = min(prog(t, 0, .6), 1 - prog(t, DUR - 1.4, DUR - .2))
+    return Image.blend(BLACK, im, clamp(f)) if f < 1 else im
+
+if __name__ == '__main__':
+    if '--apercu' in sys.argv:
+        os.makedirs(P('apercus'), exist_ok=True); ts = [float(x) for x in sys.argv[sys.argv.index('--apercu') + 1:]]
+        ims = []
+        for t in ts: im = frame(t); im.save(P('apercus', f'{t:06.2f}.png')); ims.append(im.resize((960, 540)))
+        sheet = Image.new('RGB', (1920, 540 * ((len(ims) + 1) // 2)))
+        for k, im in enumerate(ims): sheet.paste(im, ((k % 2) * 960, (k // 2) * 540))
+        sheet.save(P('apercus', 'planche.png')); print('aperçus :', P('apercus', 'planche.png')); sys.exit()
+    out = P('video.mp4')
+    p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
+        '-i', P('mix.wav'), '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k',
+        '-shortest', '-movflags', '+faststart', out], stdin=subprocess.PIPE)
+    for k in range(N):
+        p.stdin.write(frame(k / FPS).tobytes())
+        if k % 300 == 0: print(f'{k}/{N} images ({k/FPS:.0f} s)', flush=True)
+    p.stdin.close(); p.wait(); print('vidéo :', out)

@@ -1,0 +1,5 @@
+[
+ {"nom": "A_10_milliards", "modele": "photo_texte", "src": "assets/p1.jpg", "zoom": 1.3, "centre": [0.30, 0.30], "ligne1": "10 MILLIARDS", "ligne2": "DE LOYERS", "cercle": [700, 10, 1270, 440]},
+ {"nom": "B_pas_ca", "modele": "pas_ca", "gauche": "assets/burger.jpg", "droite": "assets/p1.jpg", "zoom_droite": 1.5, "centre_droite": [0.47, 0.27], "cercle": [760, 90, 1220, 450]},
+ {"nom": "C_preuve", "modele": "preuve", "capture": "assets/doc_loyers.png", "colonnes": [[80, 620], [1780, 2070]], "bandeau": "McDO = IMMOBILIER"}
+]

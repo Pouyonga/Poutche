@@ -1,0 +1,47 @@
+{
+ "fondu": 0.5,
+ "scenes": [
+  {"type": "photo", "start": 0, "src": "assets/p1.jpg", "illustration": true, "zoom": [1.0, 1.18], "centre": [[0.48,0.32],[0.47,0.30]], "assombrir": 0.35,
+   "elements": [
+    {"type": "compteur", "at": "w:dix", "value": 10.4, "decimals": 1, "suffix": " milliards $", "pos": [960, 500], "size": 150},
+    {"type": "texte", "at": "w:milliards+0.5", "text": "ENCAISSÉS PAR McDONALD'S EN 2025", "pos": [960, 610], "weight": "kicker", "size": 32, "color": "ambre", "track": 6},
+    {"type": "texte", "at": "s1", "text": "… sans vendre un seul burger.", "pos": [960, 680], "weight": "medium", "size": 44, "color": "clair"}
+   ]},
+  {"type": "doc", "start": "s2-0.3", "impact": true, "src": "assets/doc_loyers.png", "fond": "assets/p1.jpg", "entourer": "s4",
+   "elements": [
+    {"type": "texte", "at": "s2", "text": "Pas de publicité.", "pos": [700, 230], "weight": "semibold", "size": 52},
+    {"type": "texte", "at": "s3", "text": "Pas de frites.", "pos": [1220, 230], "weight": "semibold", "size": 52},
+    {"type": "texte", "at": "s4", "text": "DES LOYERS.", "pos": [960, 880], "weight": "black", "size": 92, "color": "ambre"},
+    {"type": "source", "text": "Source : McDonald's Corporation, rapport annuel 2025 (formulaire 10-K, SEC) · en millions de dollars"}
+   ]},
+  {"type": "photo", "start": "s5-0.3", "impact": true, "src": "assets/p2.jpg", "illustration": true, "sat": 0.7, "warm": 6, "con": 1.02,
+   "zoom": [1.12, 1.22], "centre": [[0.40,0.42],[0.52,0.44]], "assombrir": 0.12,
+   "elements": [{"type": "bandeau", "at": "s5+0.2", "out": "s7-0.6", "kicker": "ANNÉES 1950", "title": "Ray Kroc vend des franchises McDonald's"}]},
+  {"type": "photo", "start": "s7-0.2", "src": "assets/p3.jpg", "illustration": true, "sat": 0.85, "zoom": [1.05, 1.25], "centre": [[0.5,0.5],[0.42,0.6]],
+   "elements": [{"type": "bandeau", "at": "w:harry", "out": "s8-0.4", "kicker": "HARRY SONNEBORN", "title": "Le bras droit financier de Ray Kroc"}]},
+  {"type": "photo", "start": "s8-0.2", "src": "assets/p4.jpg", "illustration": true, "bw": true, "con": 1.12, "zoom": [1.02, 1.18], "centre": [[0.55,0.5],[0.62,0.48]], "degrade_gauche": true,
+   "elements": [
+    {"type": "etapes", "dim_at": "s11-0.1", "items": [{"at": "w:achète", "text": "Acheter le terrain"}, {"at": "s9", "text": "Construire le restaurant"}, {"at": "w:loue", "text": "Le louer au franchisé"}]},
+    {"type": "texte", "at": "w:loyer#2", "text": "Un loyer minimum", "pos": [130, 760], "anchor": "lm", "weight": "black", "size": 70},
+    {"type": "texte", "at": "s12", "text": "que le restaurant marche… ou pas.", "pos": [130, 850], "anchor": "lm", "weight": "medium", "size": 46, "color": "clair"}
+   ]},
+  {"type": "doc", "start": "s13-0.4", "impact": true, "src": "assets/doc_terrains.png", "fond": "assets/p1.jpg", "dy": -40, "monter": "w:cinquante-six-0.6", "monter_px": 260, "entourer": "s13+0.6",
+   "elements": [
+    {"type": "stats", "y": 640, "items": [{"at": "w:cinquante-six", "value": 56, "label": "des terrains"}, {"at": "w:quatre-vingts", "value": 80, "label": "des bâtiments"}]},
+    {"type": "source", "text": "Source : McDonald's Corporation, rapport annuel 2025 (formulaire 10-K, SEC)"}
+   ]},
+  {"type": "fond", "start": "s14-0.4", "impact": true, "fond": "assets/p1.jpg",
+   "elements": [
+    {"type": "barres", "at": "s14", "kicker": "MCDONALD'S EN 2025", "title": "Ce qu'il gagne en loyers vs ce qu'il vend lui-même",
+     "items": [{"at": "w:loyers#2", "value": 10.442, "label": "Loyers payés par les franchisés", "unit": " Md$"},
+               {"at": "w:ventes", "value": 9.690, "label": "Ventes de ses propres restaurants", "unit": " Md$", "color": "gris"}]},
+    {"type": "source", "text": "Source : McDonald's Corporation, rapport annuel 2025 (10-K, SEC) · Rents vs Sales by Company-owned and operated restaurants"}
+   ]},
+  {"type": "photo", "start": "s15-0.4", "impact": true, "src": "assets/p1.jpg", "zoom": [1.25, 1.0], "centre": [[0.47,0.30],[0.5,0.5]], "assombrir": 0.35,
+   "elements": [
+    {"type": "texte", "at": "s15", "text": "Les burgers : la vitrine.", "pos": [960, 460], "weight": "semibold", "size": 70, "color": "clair"},
+    {"type": "final", "at": "s16", "at_fin": "w:terrain#2", "avant": "Le vrai business : ", "fin": "le terrain."},
+    {"type": "texte", "at": "s17+1.2", "text": "L'ENVERS DU BUSINESS", "pos": [960, 960], "weight": "kicker", "size": 30, "color": "gris", "track": 10}
+   ]}
+ ]
+}
