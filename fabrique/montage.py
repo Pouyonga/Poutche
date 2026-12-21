@@ -2,12 +2,12 @@
 # usage : python3 montage.py <dossier_video> [--apercu 4.9 12 30]   (aperçus PNG dans <dossier>/apercus/)
 #         python3 montage.py <dossier_video>                         (vidéo finale <dossier>/video.mp4)
 # Voir FICHE.md pour le format de scenes.json.
-import sys, os, json, subprocess, numpy as np, soundfile as sf
+import sys, os, re, json, subprocess, numpy as np, soundfile as sf
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance, ImageOps
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from temps import resolve
 D = sys.argv[1]; P = lambda *a: os.path.join(D, *a)
-W, H, FPS = 1920, 1080, 30
 TIM = json.load(open(P('timings.json'))); SPEC = json.load(open(P('scenes.json')))
+W, H = SPEC.get('format', [1920, 1080]); FPS = 30   # "format": [1080, 1920] pour un Short vertical
 DUR = sf.info(P('voice.wav')).duration; N = int(DUR * FPS)
 R = lambda ref: resolve(ref, TIM)
 FD = "/usr/share/fonts/opentype/inter/"
@@ -135,7 +135,7 @@ def el_stats(lay, e, t):
         a = R(it['at']);
         if t < a: continue
         cx = W / 2 + (i - (n - 1) / 2) * e.get('ecart', 760); p = eo(prog(t, a, a + 1.1))
-        el_compteur(lay, {'at': a, 'value': it['value'], 'suffix': it.get('suffix', ' %'), 'decimals': it.get('decimals', 0), 'pos': [cx, y], 'size': 170, 'duree': 1.1}, t)
+        el_compteur(lay, {'at': a, 'value': it['value'], 'prefix': it.get('prefix', ''), 'suffix': it.get('suffix', ' %'), 'decimals': it.get('decimals', 0), 'pos': [cx, y], 'size': 170, 'duree': 1.1}, t)
         put(lay, it['label'].upper(), (cx, y + 120), 'kicker', 34, 'ambre', 'mm', ap(t, a + .15), 6)
         if it.get('barre', True) and it.get('suffix', ' %').strip() == '%':
             bx = cx - 260; d.rounded_rectangle((bx, y + 180, bx + 520, y + 192), 6, fill=(255, 255, 255, 40))
@@ -161,7 +161,7 @@ def el_citation(lay, e, t):
     for i, l in enumerate(lines): put(lay, l, (W / 2, 470 + i * 80), 'semibold', 62, 'blanc', 'mm', p, dy=(1 - p) * 20)
     if e.get('author'): put(lay, e['author'], (W / 2, 470 + len(lines) * 80 + 40), 'kicker', 30, 'gris', 'mm', ap(t, a + .4, o), 5)
 def el_source(lay, e, t):
-    put(lay, e['text'], (120, H - 60), 'petit', 24, (200, 198, 192), 'ls', .75, shadow=False)
+    put(lay, e['text'], (120, H - 56), 'petit', 28, (215, 213, 207), 'ls', .92, shadow=False)
 def el_tag(lay, e, t):
     put(lay, e.get('text', "IMAGE D'ILLUSTRATION"), (W - 60, 60), 'petit', 22, (220, 218, 212), 'rs', .6, 3, shadow=False)
 def el_final(lay, e, t):
@@ -173,17 +173,31 @@ def el_final(lay, e, t):
     x = W / 2 - (w1 + w2) / 2; y = e.get('y', H / 2 + 50)
     put(lay, e['avant'], (x, y), 'black', e.get('size', 96), 'blanc', 'lm', p, dy=(1 - p) * 24)
     put(lay, e['fin'], (x + w1, y), 'black', e.get('size', 96), 'ambre', 'lm', ap(t, R(e['at_fin'])))
+def el_soustitres(lay, e, t):
+    """mots affichés par petits groupes, calés sur la voix (Shorts)"""
+    for s in TIM:
+        if not (s['start'] - .05 <= t <= s['end'] + .35): continue
+        g, cur = [], []
+        for w in s['words']:
+            if re.sub(r'\W', '', w[2]) == '' and cur: cur[-1] = [cur[-1][0], w[1], cur[-1][2] + ' ' + w[2]]; continue
+            if cur and len(' '.join(x[2] for x in cur + [w])) > e.get('max', 17): g.append(cur); cur = []
+            cur = cur + [list(w)]
+        if cur: g.append(cur)
+        k = max((i for i, c in enumerate(g) if c[0][0] - .05 <= t), default=0); txt = ' '.join(x[2] for x in g[k])
+        sz = e.get('size', 92)
+        put(lay, txt, e.get('pos', [W // 2, int(H * .7)]), 'black', sz, e.get('color', 'blanc'), 'mm', eo(prog(t, g[k][0][0] - .05, g[k][0][0] + .08)))
+        return
 GRAD = Image.fromarray(np.tile((np.clip(1.25 - np.linspace(0, 1, W) * 1.7, 0, 1) * 235).astype(np.uint8), (H, 1)), 'L')
 EL = dict(texte=el_texte, compteur=el_compteur, bandeau=el_bandeau, etapes=el_etapes, stats=el_stats, barres=el_barres,
-          citation=el_citation, source=el_source, tag=el_tag, final=el_final)
+          citation=el_citation, source=el_source, tag=el_tag, final=el_final, soustitres=el_soustitres)
 
 # ---------- scènes ----------
 _docs = {}
-def doc_card(src, maxw):
-    k = (src, maxw)
+def doc_card(src, maxw, maxh=520):
+    k = (src, maxw, maxh)
     if k not in _docs:
         d = Image.open(P(src)).convert('RGB'); s = maxw / d.width; d = d.resize((maxw, int(d.height * s)), Image.LANCZOS)
-        if d.height > 520: s2 = 520 / d.height; d = d.resize((int(d.width * s2), 520), Image.LANCZOS)
+        if d.height > maxh: s2 = maxh / d.height; d = d.resize((int(d.width * s2), maxh), Image.LANCZOS)
         card = Image.new('RGB', (d.width + 68, d.height + 68), (250, 248, 243)); card.paste(d, (34, 34))
         meta = json.load(open(P(src[:-4] + '.json'))) if os.path.exists(P(src[:-4] + '.json')) else {}
         _docs[k] = (card, meta.get('hl'))
@@ -204,10 +218,16 @@ def scene_frame(sc, t, a, b):
     if sc.get('assombrir'): img = Image.blend(img, BLACK, sc['assombrir'])
     if sc.get('degrade_gauche'): img = Image.composite(BLACK, img, GRAD.point(lambda v: int(v * eo(prog(t, a + .2, a + .8)))))
     if typ == 'doc':
-        card, hl = doc_card(sc['src'], sc.get('largeur', 1500))
-        p = eio(prog(t, a, b)); s = 1 + .06 * p; cw, ch = int(card.width * s), int(card.height * s)
+        card, hl = doc_card(sc['src'], sc.get('largeur', 1500), sc.get('hauteur', 520))
+        p = eio(prog(t, a, b)); s = 1 + .06 * p
+        q = eio(prog(t, R(sc['entourer']) - .1, R(sc['entourer']) + .9)) if (hl and 'entourer' in sc and sc.get('zoom_hl')) else 0
+        s *= 1 + (sc.get('zoom_hl', 1) - 1) * q   # zoom sur la ligne surlignée (lisible sur téléphone)
+        cw, ch = int(card.width * s), int(card.height * s)
         apr = ap(t, a + .1, d=.6); up = eio(prog(t, R(sc['monter']), R(sc['monter']) + .7)) * sc.get('monter_px', 300) if 'monter' in sc else 0
         y = int(H / 2 - ch / 2 + sc.get('dy', 0) - up + (1 - apr) * 40); x = int(W / 2 - cw / 2)
+        if q:
+            hx = 34 * s + (hl['x'] + hl['w'] / 2) * (cw - 68 * s); hy = 34 * s + (hl['y'] + hl['h'] / 2) * (ch - 68 * s)
+            x = int(x + (W / 2 - hx - x) * q); y = int(y + (H / 2 + sc.get('dy_hl', 0) - hy - y) * q)
         sh = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ImageDraw.Draw(sh).rectangle((x + 10, y + 16, x + cw + 10, y + ch + 22), fill=(0, 0, 0, int(170 * apr)))
         lay.alpha_composite(sh.filter(ImageFilter.GaussianBlur(18)))
         cl = card.resize((cw, ch), Image.BILINEAR).convert('RGBA'); cl.putalpha(int(255 * apr)); lay.alpha_composite(cl, (x, y))
@@ -243,11 +263,20 @@ if __name__ == '__main__':
         sheet = Image.new('RGB', (1920, 540 * ((len(ims) + 1) // 2)))
         for k, im in enumerate(ims): sheet.paste(im, ((k % 2) * 960, (k // 2) * 540))
         sheet.save(P('apercus', 'planche.png')); print('aperçus :', P('apercus', 'planche.png')); sys.exit()
-    out = P('video.mp4')
-    p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-        '-i', P('mix.wav'), '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k',
-        '-shortest', '-movflags', '+faststart', out], stdin=subprocess.PIPE)
-    for k in range(N):
-        p.stdin.write(frame(k / FPS).tobytes())
-        if k % 300 == 0: print(f'{k}/{N} images ({k/FPS:.0f} s)', flush=True)
-    p.stdin.close(); p.wait(); print('vidéo :', out)
+    # rendu en parallèle : un processus par cœur, un tronçon chacun, puis assemblage avec le son
+    if '--troncon' in sys.argv:
+        j = sys.argv.index('--troncon'); k0, k1, out = int(sys.argv[j + 1]), int(sys.argv[j + 2]), sys.argv[j + 3]
+        p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
+            '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-threads', '2', out], stdin=subprocess.PIPE)
+        for k in range(k0, k1):
+            p.stdin.write(frame(k / FPS).tobytes())
+            if (k - k0) % 300 == 0: print(f'tronçon {k0} : {k - k0}/{k1 - k0}', flush=True)
+        p.stdin.close(); sys.exit(p.wait())
+    n = os.cpu_count() or 2; b = [N * i // n for i in range(n + 1)]; parts = [os.path.abspath(P(f'troncon_{i}.mp4')) for i in range(n)]
+    ps = [subprocess.Popen([sys.executable, os.path.abspath(__file__), D, '--troncon', str(b[i]), str(b[i + 1]), parts[i]]) for i in range(n)]
+    if any([p.wait() for p in ps]): sys.exit('échec du rendu')
+    liste = P('troncons.txt'); open(liste, 'w').write(''.join(f"file '{x}'\n" for x in parts))
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', liste, '-i', P('mix.wav'), '-c:v', 'copy',
+        '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', P('video.mp4')], check=True)
+    for x in parts + [liste]: os.remove(x)
+    print('vidéo :', P('video.mp4'))

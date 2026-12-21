@@ -4,8 +4,9 @@
 #  "photo_texte" : {"src", "zoom", "centre":[x,y], "ligne1", "ligne2", "cercle":[x0,y0,x1,y1]}   gros texte jaune + bandeau rouge
 #  "pas_ca"      : {"gauche", "droite", "zoom_droite", "centre_droite":[x,y], "texte_gauche", "texte_droite", "cercle":[...]}
 #  "preuve"      : {"capture", "colonnes":[[x0,x1],[x0,x1]] (pixels de la capture), "titre", "bandeau"}
+#  "choc"        : {"src", "cadre":[x0,y0,x1,y1] (fractions de la photo : le sujet), "gros", "petit", "taille"}   sujet net à droite, texte énorme à gauche, sans chevauchement
 import sys, os, json, numpy as np
-from PIL import Image, ImageDraw, ImageFont, ImageEnhance
+from PIL import Image, ImageDraw, ImageFont, ImageEnhance, ImageFilter
 D = sys.argv[1]; P = lambda *a: os.path.join(D, *a); W, H = 1280, 720
 BLK = lambda s: ImageFont.truetype("/usr/share/fonts/opentype/inter/InterDisplay-Black.otf", s)
 YEL, RED, WHITE = (255, 214, 0), (230, 30, 35), (255, 255, 255)
@@ -34,6 +35,16 @@ for m in json.load(open(P('miniatures.json'))):
         if m.get('cercle'): d.ellipse(m['cercle'], outline=RED, width=12)
         s1 = fit(d, m['ligne1'], 112, 760); txt(d, (50, 330), m['ligne1'], s1, YEL)
         if m.get('ligne2'): band(d, (50, 330 + s1 + 30), m['ligne2'], fit(d, m['ligne2'], 96, 700))
+    elif k == 'choc':
+        src = Image.open(P(m['src'])).convert('RGB'); a, b, c2, e = m['cadre']
+        suj = src.crop((int(a * src.width), int(b * src.height), int(c2 * src.width), int(e * src.height)))
+        z = max(720 / suj.width, H / suj.height); suj = suj.resize((int(suj.width * z), int(suj.height * z)), Image.LANCZOS)
+        ox, oy = (suj.width - 720) // 2, (suj.height - H) // 2; suj = pop(suj.crop((ox, oy, ox + 720, oy + H)))
+        im = ImageEnhance.Brightness(cover(m['src'], 1.3).filter(ImageFilter.GaussianBlur(40))).enhance(.3)
+        ma = np.tile(np.clip(np.arange(720) / 130, 0, 1), (H, 1)); im.paste(suj, (W - 720, 0), Image.fromarray((ma * 255).astype(np.uint8), 'L')); d = ImageDraw.Draw(im)
+        lig = m['gros'].split('\n'); s1 = min(fit(d, l, m.get('taille', 210), 590) for l in lig); y = 330 - len(lig) * s1 * .5
+        for l in lig: txt(d, (40, y), l, s1, YEL); y += s1 * 1.02
+        band(d, (40, y + 30), m['petit'], fit(d, m['petit'], 84, 560))
     elif k == 'pas_ca':
         L = cover(m['gauche'], 1.0, .5, .5, W // 2, H); L = ImageEnhance.Color(L).enhance(.75)
         c = m.get('centre_droite', [.5, .5]); Rr = pop(cover(m['droite'], m.get('zoom_droite', 1.5), c[0], c[1], W // 2, H))

@@ -1,11 +1,12 @@
 # Musique d'ambiance documentaire (originale, générée) + mixage avec la voix (ducking, -14 LUFS).
+# + bruitages synchronisés avec l'image (voir sons.py).
 # usage : python3 musique.py <dossier_video>   (lit voice.wav, timings.json, scenes.json ; écrit mix.wav)
 import sys, os, json, subprocess, numpy as np, soundfile as sf
 from scipy import signal
 D = sys.argv[1]; SR = 44100
 v, _ = sf.read(os.path.join(D, 'voice.wav'), dtype='float32'); N = len(v); DUR = N / SR
 TIM = json.load(open(os.path.join(D, 'timings.json')))
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from temps import resolve
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from temps import resolve; import sons
 SC = json.load(open(os.path.join(D, 'scenes.json')))
 rng = np.random.default_rng(3); tt = np.arange(N) / SR
 def lp(x, f, o=2): return signal.sosfilt(signal.butter(o, f, 'low', fs=SR, output='sos'), x, axis=0)
@@ -48,6 +49,7 @@ mus = pad + np.stack([pulse + piano * .6 + pw * .5 + imp] * 2, 1); mus[:, 0] += 
 mus *= (np.minimum(1, tt / 1.0) * np.clip((DUR - tt) / 2.5, 0, 1))[:, None]; mus = hp(mus, 30); mus /= np.abs(mus).max()
 envv = lp(np.convolve(np.abs(v), np.ones(int(.08 * SR)) / (.08 * SR), 'same'), 4); duck = 1 - .45 * np.clip(envv / .05, 0, 1)
 mix = mus * .28 * duck[:, None] + np.stack([v, v], 1)
+mix += sons.piste(SC, TIM, N, SR)
 sf.write(os.path.join(D, 'mix_pre.wav'), mix.astype(np.float32), SR)
 subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', os.path.join(D, 'mix_pre.wav'), '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '48000', os.path.join(D, 'mix.wav')], check=True)
 print(f'mix : {DUR:.1f} s')
