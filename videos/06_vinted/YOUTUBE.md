@@ -46,7 +46,3 @@ Autres sources :
 • Remboursement de l'acheteur : https://www.vinted.fr/help/550
 • Origine de Vinted : https://en.wikipedia.org/wiki/Vinted
 Calculs : 1,1 Md€ ÷ 10,8 Md€ ≈ 10 % ; 62 M€ ÷ 10,8 Md€ ≈ 0,57 %.
-
-## Shorts
-1. « Vinted est gratuit ? Pas pour tout le monde. » : samedi 26 déc., 12 h
-2. « Sur 100 €, Vinted garde… » : dimanche 27 déc., 12 h

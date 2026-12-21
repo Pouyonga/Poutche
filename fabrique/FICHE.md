@@ -75,7 +75,7 @@ python3 ../../fabrique/montage.py .                               # video.mp4 (�
 Bruitages : posés tout seuls d'après `scenes.json` (voir l'en-tête de `sons.py`). Pour ajuster : `"son": "notif"` ou `"son": "aucun"` sur un élément, `"volume_bruitages": 0.8` à la racine.
 Le rendu utilise tous les cœurs (un tronçon par cœur, puis assemblage).
 
-### Shorts verticaux
+### Format vertical (plus utilisé : pas de Shorts sur la chaîne)
 `"format": [1080, 1920]` à la racine de `scenes.json` + élément `{"type": "soustitres", "at": 0}` (mots calés sur la voix). Exemple complet : `videos/06_vinted/shorts/faire.py`.
 
 ## 7. Miniatures (3 variantes pour le test A/B)

@@ -38,7 +38,7 @@ Conclusion : l'algorithme ne regarde pas ta taille. Il regarde le sujet et la mi
 4. **8:00 à 11:00, les limites et le revers** : ce qui peut casser le modèle.
 5. **11:00 à 12:00, la chute** : une phrase qui reste, puis l'annonce de la vidéo suivante.
 
-## 3. Calendrier : mardi et vendredi à 18 h, plus les Shorts
+## 3. Calendrier : mardi et vendredi à 18 h
 
 Validé par le créateur le 21 décembre 2026. La version de référence est dans l'artefact « Kit L'Envers du Business » (document `channel/plan` de sa base) : c'est la seule page à tenir à jour, l'ancien catalogue n'est plus utilisé. V01 à V05 (Black Friday, GTA 6, McDonald's, Shein, Lidl) ont déjà leur fiche.
 
@@ -51,12 +51,12 @@ Un sujet de saison sort quelques jours avant sa date, avec un titre qui reste va
 | V08 | 2027-01-01 | Basic-Fit : le business des abonnés qui ne viennent pas | Bonnes résolutions | À faire |
 | V09 | 2027-01-05 | Soldes : qui gagne VRAIMENT de l'argent ? | Soldes d'hiver, le 6 janvier | À faire |
 | V10 | 2027-01-08 | Pourquoi Nike s'effondre |  | À faire |
-| V11 | 2027-01-12 | Marques distributeurs : qui fabrique vraiment ce que tu achètes ? |  | À faire |
+| V11 | 2027-01-12 | Ton compte est gratuit ? Voici comment ta banque gagne de l'argent |  | À faire |
 | V12 | 2027-01-15 | Pourquoi Starbucks est en réalité une banque |  | À faire |
 | V13 | 2027-01-19 | IKEA : le parcours qui te fait dépenser 2 fois plus |  | À faire |
 | V14 | 2027-01-22 | L'étrange chute de Netflix en France |  | À faire |
 | V15 | 2027-01-26 | Que deviennent les marques qui étaient PARTOUT ? |  | À faire |
-| V16 | 2027-01-29 | Pourquoi Amazon perd de l'argent sur Prime |  | À faire |
+| V16 | 2027-01-29 | Marques distributeurs : qui fabrique vraiment ce que tu achètes ? |  | À faire |
 | V17 | 2027-02-02 | Stations de ski : où part ton forfait ? | Vacances d'hiver, dès le 6 février | À faire |
 | V18 | 2027-02-05 | Le business caché des roses | Saint-Valentin | À faire |
 | V19 | 2027-02-09 | Parfums : ce que tu paies vraiment | Saint-Valentin | À faire |
@@ -75,6 +75,7 @@ Un sujet de saison sort quelques jours avant sa date, avec un titre qui reste va
 | V32 | 2027-03-26 | Pourquoi Temu perd de l'argent sur chaque colis |  | À faire |
 | V33 | 2027-03-30 | Ryanair : comment un billet à 15 € peut être rentable | Vacances de printemps, dès le 3 avril | À faire |
 | V34 | 2027-04-02 | Comment Visa gagne sur chaque achat sans jamais prêter 1 € |  | À faire |
+| V35 | 2027-04-06 | Pourquoi Amazon perd de l'argent sur Prime |  | À faire |
 |  | 2027-05-21 | Interflora : à qui profite ton bouquet ? | Fête des mères, le 30 mai | À faire |
 |  | 2027-06-15 | Campings : pourquoi c'est devenu si cher | Été | À faire |
 |  | 2027-06-18 | Disney et Parc Astérix : le vrai business des parcs | Été | À faire |
@@ -86,11 +87,9 @@ Un sujet de saison sort quelques jours avant sa date, avec un titre qui reste va
 
 **Règle d'or :** aucun chiffre ne passe dans une vidéo sans être vérifié dans un document officiel. Je vérifie, tu valides. Les sujets dont la source est un 10-K (rapport annuel américain) peuvent être vérifiés directement depuis ce serveur.
 
-## 4. Les Shorts (2 par vidéo longue)
+## 4. Pas de Shorts
 
-- **Short 1** : le chiffre choc de l'accroche, en 30 à 40 s, avec un lien vers la vidéo longue.
-- **Short 2** : le moment le plus surprenant de l'acte 2.
-- Ces Shorts ne servent pas à la monétisation. Ils servent à amener des abonnés vers les vidéos longues.
+Décision du créateur, 21 décembre 2026 : plus de Shorts sur L'Envers du Business. Sur son autre chaîne, 62 Shorts ont fait 29 605 vues et 6 vidéos longues 14 vues : les Shorts n'amènent pas de spectateurs vers les longues, et leurs heures ne comptent pas pour la monétisation.
 
 ## 5. Ton rôle, mon rôle
 
