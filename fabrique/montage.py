@@ -195,9 +195,60 @@ def el_soustitres(lay, e, t):
         sz = e.get('size', 92)
         put(lay, txt, e.get('pos', [W // 2, int(H * .7)]), 'black', sz, e.get('color', 'blanc'), 'mm', eo(prog(t, g[k][0][0] - .05, g[k][0][0] + .08)))
         return
+def el_tableau(lay, e, t):
+    """tableau comparatif : les lignes arrivent une à une, "fort": true met la ligne en ambre"""
+    d = ImageDraw.Draw(lay); a0 = R(e['at']); x0, x1 = e.get('x', [160, W - 160]); y = e.get('y', 400); hl = e.get('hauteur', 104)
+    put(lay, e.get('kicker', ''), (x0, 190), 'kicker', 32, 'ambre', 'lm', ap(t, a0), 6)
+    put(lay, e.get('title', ''), (x0, 252), 'bold', 54, 'blanc', 'lm', ap(t, a0 + .15))
+    n = len(e['colonnes']); w0 = e.get('premiere', .4) * (x1 - x0)
+    def bord(j): return x0 + 24 if j == 0 else x0 + w0 + (x1 - x0 - w0) * j / (n - 1) - 24   # 1re colonne à gauche, chiffres alignés à droite
+    for j, c in enumerate(e['colonnes']): put(lay, c, (bord(j), y - 34), 'kicker', 30, 'gris', 'lm' if j == 0 else 'rm', ap(t, a0 + .3), 2)
+    for i, l in enumerate(e['lignes']):
+        a = R(l['at']); p = ap(t, a); yy0 = y + i * hl
+        if p <= 0: continue
+        fond = (232, 176, 75, int(46 * p)) if l.get('fort') else (255, 255, 255, int((16 if i % 2 else 26) * p))
+        lay.paste(Image.new('RGBA', (int(x1 - x0), hl - 8), fond), (int(x0), int(yy0)))
+        if l.get('fort'): d.rectangle((x0, yy0, x0 + 6, yy0 + hl - 9), fill=COL['ambre'] + (int(255 * p),))
+        for j, c in enumerate(l['cells']):
+            put(lay, str(c), (bord(j), yy0 + hl / 2 - 2), 'semibold' if j == 0 else 'black', 42, 'ambre' if l.get('fort') and j else 'blanc', 'lm' if j == 0 else 'rm', p, dy=(1 - p) * 14)
+def el_courbe(lay, e, t):
+    """courbe qui se trace dans le temps ; points : [{"label": "2021", "value": 245}, ...], l'axe part de zéro"""
+    a = R(e['at']); p = eio(prog(t, a + .4, a + .4 + e.get('duree', 3.0))); al = ap(t, a)
+    if al <= 0: return
+    d = ImageDraw.Draw(lay); x0, y0, x1, y1 = e.get('cadre', [200, 400, W - 260, 850]); pts = e['points']; n = len(pts); dec = e.get('decimals', 0)
+    put(lay, e.get('kicker', ''), (160, 190), 'kicker', 32, 'ambre', 'lm', al, 6); put(lay, e.get('title', ''), (160, 252), 'bold', 54, 'blanc', 'lm', ap(t, a + .15))
+    lo = min(0, min(q['value'] for q in pts)); hi = max(0, max(q['value'] for q in pts)); Y = lambda v: y1 - (v - lo) / ((hi - lo) or 1) * (y1 - y0)
+    d.line((x0 - 20, Y(0), x1 + 20, Y(0)), fill=(255, 255, 255, int(90 * al)), width=2)
+    xy = [(x0 + (x1 - x0) * i / (n - 1), Y(q['value'])) for i, q in enumerate(pts)]; pos = p * (n - 1); k = int(pos)
+    tr = xy[:k + 1]
+    if k < n - 1: f = pos - k; tr = tr + [(xy[k][0] + (xy[k + 1][0] - xy[k][0]) * f, xy[k][1] + (xy[k + 1][1] - xy[k][1]) * f)]
+    if len(tr) > 1 and p > 0:
+        aire = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ImageDraw.Draw(aire).polygon(tr + [(tr[-1][0], Y(0)), (tr[0][0], Y(0))], fill=COL['ambre'] + (38,)); lay.alpha_composite(aire)
+        d.line(tr, fill=COL['ambre'] + (255,), width=7, joint='curve')
+    for i, q in enumerate(pts):
+        put(lay, q['label'], (xy[i][0], y1 + 50), 'medium', 32, 'gris', 'mm', al)
+        v = clamp((pos - i) * 4 + 1) if p > 0 else 0
+        if v <= 0: continue
+        r = 10; d.ellipse((xy[i][0] - r, xy[i][1] - r, xy[i][0] + r, xy[i][1] + r), fill=COL['blanc'] + (int(255 * v),))
+        put(lay, f"{q['value']:,.{dec}f}".replace(',', ' ').replace('.', ',') + e.get('unit', ''), (xy[i][0], xy[i][1] - (48 if q['value'] >= 0 else -48)), 'black', 40, 'ambre' if i == n - 1 else 'blanc', 'mm', v)
+def el_repartition(lay, e, t):
+    """une somme découpée en parts (« où vont tes 100 € ») : chaque part apparaît quand la voix la cite"""
+    d = ImageDraw.Draw(lay); a0 = R(e['at']); x0, x1 = 160, W - 160; y = e.get('y', 480); h = 150; tot = e.get('total', sum(i['value'] for i in e['items'])); dec = e.get('decimals', 0)
+    put(lay, e.get('kicker', ''), (x0, 190), 'kicker', 32, 'ambre', 'lm', ap(t, a0), 6); put(lay, e.get('title', ''), (x0, 252), 'bold', 54, 'blanc', 'lm', ap(t, a0 + .15))
+    lay.paste(Image.new('RGBA', (x1 - x0, h), (255, 255, 255, int(28 * ap(t, a0)))), (x0, y)); x = x0; pal = ['ambre', (176, 172, 163), (122, 119, 112), (84, 82, 78)]
+    for i, it in enumerate(e['items']):
+        a = R(it['at']); w = (x1 - x0) * it['value'] / tot; p = eo(prog(t, a, a + .9)); c = C(it.get('color', pal[i % 4])); al = ap(t, a + .2)
+        if p > 0: d.rectangle((x, y, x + max(2, w * p - 4), y + h), fill=c + (255,))
+        ly = y + h + 80 + i * 72   # légende en liste : lisible même quand une part est minuscule
+        if al > 0:
+            d.rectangle((x0, ly - 16, x0 + 32, ly + 16), fill=c + (int(255 * al),))
+            put(lay, it['label'], (x0 + 60, ly), 'semibold', 40, 'blanc', 'lm', al)
+            put(lay, f"{it['value']:,.{dec}f}".replace(',', ' ').replace('.', ',') + e.get('unit', ' €'), (x1, ly), 'black', 44, 'ambre' if i == 0 else 'blanc', 'rm', al)
+        x += w
 GRAD = Image.fromarray(np.tile((np.clip(1.25 - np.linspace(0, 1, W) * 1.7, 0, 1) * 235).astype(np.uint8), (H, 1)), 'L')
 EL = dict(texte=el_texte, compteur=el_compteur, bandeau=el_bandeau, etapes=el_etapes, stats=el_stats, barres=el_barres,
-          citation=el_citation, source=el_source, tag=el_tag, final=el_final, soustitres=el_soustitres, cartouche=el_cartouche)
+          citation=el_citation, source=el_source, tag=el_tag, final=el_final, soustitres=el_soustitres, cartouche=el_cartouche,
+          tableau=el_tableau, courbe=el_courbe, repartition=el_repartition)
 
 # ---------- scènes ----------
 _docs = {}

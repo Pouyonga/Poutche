@@ -33,6 +33,9 @@ Le cache (`cache_voix/`) évite de repayer ElevenLabs si on relance sans changer
 - **Captures du rapport :**
   - `python3 ../../fabrique/sec.py capture sec assets/doc_X.png tableau "Titre du tableau" "Début de la ligne"`
   - `python3 ../../fabrique/sec.py capture sec assets/doc_Y.png phrase "phrase exacte"`
+- **Articles et communiqués** (à faire pour chaque source citée par la voix) :
+  `node ../../fabrique/capture_web.js "https://…" assets/doc_presse.png "phrase exacte" "Journal du Net, 15 juillet 2019"`
+  Le titre et la phrase viennent de la page, la mise en page est la nôtre. À utiliser dans une scène `doc` avec `entourer`. Site qui bloque les robots (ex. company.vinted.com) : demander une capture d'écran au créateur dans la liste à chercher.
 - **Images d'illustration (Canva) :**
   1. `generate-image` en 16:9, sans logo ni texte.
   2. `create-design` avec les media ids : une image plein cadre par page.
@@ -50,7 +53,7 @@ Types de scène (chaque scène dure jusqu'au `start` de la suivante, avec un fon
 | `doc` | `src` (capture), `fond` (image floutée), `entourer` (temps), `monter` (temps) + `monter_px`, `dy`, `largeur` |
 | `fond` | `fond` : image floutée sombre, pour les graphiques |
 
-Option sur toutes les scènes : `"impact": true` (son grave à la transition).
+Options sur toutes les scènes : `"impact": true` (son grave à la transition), `"sujet": "siege"` (compte ensemble, dans `controle.py`, plusieurs photos du même sujet).
 
 Éléments (`"elements": [...]`) :
 - `texte` : `at`, `out`, `text`, `pos`, `size`, `weight` (black, bold, semibold, medium, kicker), `color` (blanc, ambre, gris, clair), `anchor`, `track`
@@ -59,20 +62,24 @@ Option sur toutes les scènes : `"impact": true` (son grave à la transition).
 - `etapes` : `items`:[{`at`,`text`}], `dim_at`
 - `stats` : `items`:[{`at`,`value`,`label`,`suffix`}], `y`
 - `barres` : `at`, `kicker`, `title`, `items`:[{`at`,`value`,`label`,`unit`,`color`}]
+- `tableau` : `at`, `kicker`, `title`, `colonnes`:[…], `lignes`:[{`at`,`cells`:[…],`fort`}] (4 lignes maximum ; `fort` = ligne en ambre)
+- `courbe` : `at`, `duree`, `kicker`, `title`, `unit`, `decimals`, `points`:[{`label`,`value`}] (se trace toute seule ; 3 points ou plus, sinon `barres`)
+- `repartition` : `at`, `kicker`, `title`, `unit`, `decimals`, `items`:[{`at`,`value`,`label`}] (« où vont tes 100 € » ; 4 parts maximum)
 - `citation` : `at`, `out`, `text` (\n pour aller à la ligne), `author`
 - `final` : `at`, `avant`, `at_fin`, `fin` (phrase en blanc + ambre)
 - `source` : `text` (bas gauche, obligatoire sur chaque chiffre)
 
 Exemple complet : `videos/00_exemple_mcdo/scenes.json`.
 
-## 6. Musique, aperçus, rendu
+## 6. Contrôle, musique, aperçus, rendu
 ```bash
+python3 ../../fabrique/controle.py .                             # répétitions, preuves, bruitages : corriger jusqu'à « tout est bon »
 python3 ../../fabrique/musique.py .                              # mix.wav (-14 LUFS), bruitages compris
 python3 ../../fabrique/montage.py . --apercu 5 30 90 200          # apercus/planche.png, à regarder avant le rendu
 python3 ../../fabrique/montage.py .                               # video.mp4 (à lancer en arrière-plan si plus de 2 min)
 ```
 
-Bruitages : posés tout seuls d'après `scenes.json` (voir l'en-tête de `sons.py`). Pour ajuster : `"son": "notif"` ou `"son": "aucun"` sur un élément, `"volume_bruitages": 0.8` à la racine.
+Bruitages : posés tout seuls et sobrement d'après `scenes.json` (voir l'en-tête de `sons.py`) : un toutes les 6 s au maximum. Pour ajuster : `"son": "pop"` ou `"son": "aucun"` sur un élément, `"volume_bruitages": 0.8` à la racine.
 Le rendu utilise tous les cœurs (un tronçon par cœur, puis assemblage).
 
 ### Format vertical (plus utilisé : pas de Shorts sur la chaîne)

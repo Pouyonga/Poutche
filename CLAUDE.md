@@ -10,7 +10,11 @@ Style visuel : documentaire sombre (photos réelles ou d'illustration, Ken Burns
 - Déroulé : il dit « vidéo N ». Regarder l'état dans le catalogue ; si elle n'est pas faite, donner la liste à chercher en FIN de réponse (bien visible), puis fabriquer la vidéo et mettre à jour le catalogue.
 - Catalogue (artefact) : slug `16d74b74-6916-4691-af13-9bdd73d1fc61`, source `catalogue/index.html`.
 - Livrer dans le chat (SendUserFile) et dans le catalogue : la vidéo MP4, les 3 miniatures, le titre, la description YouTube.
-- **Bruitages obligatoires** (`fabrique/sons.py`, posés automatiquement par `musique.py`) : whoosh, pop, impact, ching, marqueur à chaque apparition.
+- **Bruitages sobres** (`fabrique/sons.py`, posés par `musique.py`) : seulement sur les moments forts (chiffre clé, preuve entourée, début de chapitre), jamais à chaque apparition.
+- **Pas d'images répétées** : une photo 2 fois maximum, une vidéo 3 fois (à un autre moment du clip), 8 % du temps maximum. Pareil pour la marque ou son siège, tous angles confondus. S'il manque des images : tableau, courbe, répartition, document ou article, jamais la même photo.
+- **Montrer les preuves** : chaque source citée par la voix (article, communiqué, rapport) est montrée à l'écran avec la phrase surlignée (`fabrique/capture_web.js`), pas seulement écrite en bas. Au moins 20 % du temps.
+- **Avant tout rendu** : `fabrique/controle.py` doit passer.
+- **Fin de vidéo** : annoncer la vidéo suivante en une seule phrase, isolée dans le dernier paragraphe (pour pouvoir la couper), après avoir vérifié dans le calendrier quelle vidéo sort juste après.
 - Miniatures : modèle à suivre = `miniatures/generer.js` (Anton jaune/blanc, bandeau rouge, photo plein cadre, coin bas droit libre). Vraie photo lumineuse, un sujet énorme, 2 à 4 mots, texte qui ne chevauche jamais le sujet (modèle `choc`). Les vérifier en petit (taille téléphone).
 - Catalogue (artifact « Catalogue des vidéos ») : toujours afficher la date de publication à côté du titre. Rythme : mardi et vendredi, 18 h.
 - Une session par vidéo (économie de crédits). Regrouper les questions.
