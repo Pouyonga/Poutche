@@ -7,9 +7,9 @@ Style visuel : documentaire sombre (photos réelles ou d'illustration, Ken Burns
 ## Comment travailler avec le créateur
 - Il veut passer le moins de temps possible. Pour chaque vidéo : donner DANS LE CHAT une liste courte (5 éléments max) d'images/vidéos réelles à chercher, avec des liens de recherche directs (ex. https://www.pexels.com/search/videos/warehouse%20store/). Il les joint dans le chat ; Claude fait tout le reste. **Donner cette liste AVANT de fabriquer, puis attendre les images : jamais de rendu sans elles.** Vérifier que les liens et les images conviennent aussi à la miniature.
 - Tout le reste est fait ici : captures SEC, graphiques, voix, musique, montage, miniatures. **Pas de Canva IA** (le créateur ne paie pas Canva Pro, crédits épuisés) : les visuels viennent des rushes qu'il joint et des captures du rapport.
-- Déroulé : il dit « vidéo N ». Regarder l'état dans le catalogue ; si elle n'est pas faite, donner la liste à chercher en FIN de réponse (bien visible), puis fabriquer la vidéo et mettre à jour le catalogue.
-- Catalogue (artefact) : slug `16d74b74-6916-4691-af13-9bdd73d1fc61`, source `catalogue/index.html`.
-- Livrer dans le chat (SendUserFile) et dans le catalogue : la vidéo MP4, les 3 miniatures, le titre, la description YouTube.
+- Déroulé : il dit « vidéo N ». Regarder l'état dans le Kit ; si elle n'est pas faite, donner la liste à chercher en FIN de réponse (bien visible), puis fabriquer la vidéo et mettre à jour le Kit.
+- **Kit** (seule page à tenir à jour, l'ancien catalogue n'est plus utilisé) : artefact « Kit L'Envers du Business », https://claude.ai/artifact/2HrkJzmobQ9yckRkoTbXEi ; une fiche `videos/<nom>` par vidéo et le calendrier `channel/plan` (voir `fabrique/FICHE.md`).
+- Livrer dans le chat (SendUserFile) et dans le Kit : la vidéo MP4, les 3 miniatures, le titre, la description YouTube.
 - **Bruitages sobres** (`fabrique/sons.py`, posés par `musique.py`) : seulement sur les moments forts (chiffre clé, preuve entourée, début de chapitre), jamais à chaque apparition.
 - **Pas d'images répétées** : une photo 2 fois maximum, une vidéo 3 fois (à un autre moment du clip), 8 % du temps maximum. Pareil pour la marque ou son siège, tous angles confondus. S'il manque des images : tableau, courbe, répartition, document ou article, jamais la même photo.
 - **Montrer les preuves** : chaque source citée par la voix (article, communiqué, rapport) est montrée à l'écran avec la phrase surlignée (`fabrique/capture_web.js`), pas seulement écrite en bas. Au moins 20 % du temps.
@@ -17,9 +17,10 @@ Style visuel : documentaire sombre (photos réelles ou d'illustration, Ken Burns
 - **Accroche** : la preuve la plus forte à l'écran dans les 10 premières secondes. Dans chaque vidéo, un moment « La preuve » toujours présenté de la même façon.
 - **Durée** : viser 8 à 12 minutes si le sujet le permet, sans remplissage. Fournir les sous-titres (`sous_titres.srt`) à importer dans YouTube Studio ; ne pas les incruster.
 - **Avant tout rendu** : `fabrique/controle.py` doit passer.
+- **Une seule passe par vidéo** : tout vérifier sur les aperçus avant le rendu. Une fois livrée, une vidéo n'est refaite que pour un chiffre faux ou un vrai problème technique ; un détail de finition se note pour la suivante.
 - **Fin de vidéo** : annoncer la vidéo suivante en une seule phrase, isolée dans le dernier paragraphe (pour pouvoir la couper), après avoir vérifié dans le calendrier quelle vidéo sort juste après.
 - Miniatures : modèle à suivre = `miniatures/generer.js` (Anton jaune/blanc, bandeau rouge, photo plein cadre, coin bas droit libre). Vraie photo lumineuse, un sujet énorme, 2 à 4 mots, texte qui ne chevauche jamais le sujet (modèle `choc`). Les vérifier en petit (taille téléphone).
-- Catalogue (artifact « Catalogue des vidéos ») : toujours afficher la date de publication à côté du titre. Rythme : mardi et vendredi, 18 h.
+- Toujours afficher la date de publication à côté du titre. Rythme : mardi et vendredi, 18 h.
 - Une session par vidéo (économie de crédits). Regrouper les questions.
 - Aucun chiffre sans source officielle vérifiée. Pas de logos ni de vraies personnes générés par IA ; tag « IMAGE D'ILLUSTRATION » sur les images IA.
 
