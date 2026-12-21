@@ -21,7 +21,7 @@ const [htm,out,mode,a,b]=process.argv.slice(2);
    if(!el) return 'phrase introuvable';
    const w=document.createElement('div'); w.id='cap'; w.style.cssText='background:#fff;padding:28px 36px;width:700px;zoom:1.6';
    const c=el.cloneNode(true); c.style.cssText+=';font-size:20px;line-height:1.55';
-   c.innerHTML=c.innerHTML.replace(new RegExp('('+esc(a)+')'),'<mark id="hl" style="background:#fff3a0">$1</mark>');
+   c.innerHTML=c.innerHTML.replace(new RegExp('('+esc(a).replace(/ /g,'(?:\\s|&nbsp;|<[^>]+>)+')+')'),'<mark id="hl" style="background:#fff3a0">$1</mark>');
    w.appendChild(c); document.body.innerHTML=''; document.body.style.margin='0'; document.body.appendChild(w); return 'ok';
   }},[mode,a,b]);
  if(ok!=='ok'){ console.error(ok); process.exit(1); }
