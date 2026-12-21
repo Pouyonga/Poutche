@@ -1,0 +1,1538 @@
+{
+ "fondu": 0.5,
+ "scenes": [
+  {
+   "type": "photo",
+   "start": 0,
+   "src": "assets/ph_magasin_large.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.6,
+     0.5
+    ],
+    [
+     0.62,
+     0.45
+    ]
+   ],
+   "assombrir": 0.4,
+   "credit": "Photo : Lidl France, rapport de développement durable",
+   "elements": [
+    {
+     "type": "compteur",
+     "at": "s1",
+     "value": 140.2,
+     "decimals": 1,
+     "suffix": " milliards €",
+     "pos": [
+      960,
+      500
+     ],
+     "size": 140
+    },
+    {
+     "type": "texte",
+     "at": "s1+0.8",
+     "text": "VENTES DES MAGASINS LIDL · EXERCICE 2025",
+     "pos": [
+      960,
+      610
+     ],
+     "size": 32,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "source",
+     "text": "Source : Schwarz Gruppe, « Geschäftsjahreszahlen 2025 » (exercice clos le 28 février 2026)"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s3-0.2",
+   "src": "assets/ph_enseigne.jpg",
+   "zoom": [
+    1.05,
+    1.25
+   ],
+   "centre": [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.5,
+     0.4
+    ]
+   ],
+   "assombrir": 0.25,
+   "credit": "Photo : Lidl France, rapport de développement durable",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "w:lait",
+     "text": "Du lait.",
+     "pos": [
+      380,
+      860
+     ],
+     "size": 54,
+     "weight": "semibold",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "w:pain",
+     "text": "Du pain.",
+     "pos": [
+      760,
+      860
+     ],
+     "size": 54,
+     "weight": "semibold",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "w:pâtes",
+     "text": "Des pâtes.",
+     "pos": [
+      1140,
+      860
+     ],
+     "size": 54,
+     "weight": "semibold",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "w:perceuses",
+     "text": "Des perceuses.",
+     "pos": [
+      1560,
+      860
+     ],
+     "size": 54,
+     "weight": "semibold",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s4-0.2",
+   "impact": true,
+   "fond": "assets/ph_magasin_large.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s4",
+     "text": "BÉNÉFICE DE LIDL EN 2025",
+     "pos": [
+      960,
+      420
+     ],
+     "size": 32,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s4+0.6",
+     "text": "?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 200,
+     "weight": "black",
+     "color": "ambre",
+     "out": "s6-0.1"
+    },
+    {
+     "type": "texte",
+     "at": "s6",
+     "text": "NON PUBLIÉ",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 120,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s7-0.2",
+   "src": "assets/ph_magasin_arbres.jpg",
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.75,
+     0.45
+    ]
+   ],
+   "assombrir": 0.3,
+   "credit": "Photo : Lidl France, rapport de développement durable",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s8",
+     "text": "La vraie raison…",
+     "pos": [
+      960,
+      820
+     ],
+     "size": 64,
+     "weight": "semibold",
+     "color": "clair"
+    },
+    {
+     "type": "texte",
+     "at": "s9",
+     "text": "… ne se voit pas en rayon.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 64,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s10-0.2",
+   "fond": "assets/ph_enseigne.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s10",
+     "text": "CE QU'ON ENTEND TOUJOURS",
+     "pos": [
+      160,
+      200
+     ],
+     "size": 32,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "dim_at": "s14",
+     "items": [
+      {
+       "at": "s11",
+       "text": "« Les produits sont moins bons »"
+      },
+      {
+       "at": "s12",
+       "text": "« Les magasins sont moches »"
+      },
+      {
+       "at": "s13",
+       "text": "« Les cartons sont posés en rayon »"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s15-0.2",
+   "src": "assets/ph_totem.jpg",
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "centre": [
+    [
+     0.4,
+     0.4
+    ],
+    [
+     0.42,
+     0.3
+    ]
+   ],
+   "assombrir": 0.3,
+   "credit": "Photo : Lidl France, rapport de développement durable",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s15+1.5",
+     "text": "Comment devient-on un géant du discount ?",
+     "pos": [
+      960,
+      880
+     ],
+     "size": 56,
+     "weight": "semibold",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s16-0.2",
+   "src": "assets/ph_magasin_facade.jpg",
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "centre": [
+    [
+     0.5,
+     0.4
+    ],
+    [
+     0.45,
+     0.45
+    ]
+   ],
+   "assombrir": 0.2,
+   "credit": "Photo : Lidl France, rapport de développement durable",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s17",
+     "out": "s18-0.3",
+     "kicker": "NECKARSULM, ALLEMAGNE",
+     "title": "Siège de la Schwarz Gruppe, propriétaire de Lidl"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s18-0.3",
+   "src": "assets/doc_titre.png",
+   "fond": "assets/ph_magasin_large.jpg",
+   "entourer": "s19",
+   "zoom_hl": 1.25,
+   "hauteur": 620,
+   "largeur": 1600,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Schwarz Gruppe, « Geschäftsjahreszahlen 2025 » (exercice clos le 28 février 2026)"
+    }
+   ],
+   "impact": true
+  },
+  {
+   "type": "fond",
+   "start": "s21-0.2",
+   "impact": true,
+   "fond": "assets/ph_magasin_arbres.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s21-0.2",
+     "text": "SECRET N°1",
+     "pos": [
+      960,
+      450
+     ],
+     "size": 32,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s21+0.3",
+     "text": "Ce que Lidl ne vend pas",
+     "pos": [
+      960,
+      550
+     ],
+     "size": 96,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s22-0.2",
+   "src": "assets/doc_refs.png",
+   "fond": "assets/ph_enseigne.jpg",
+   "entourer": "s22/w:trois",
+   "zoom_hl": 1.35,
+   "hauteur": 700,
+   "largeur": 1600,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Lidl France, rapport de développement durable (chiffres 2024)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s23-0.2",
+   "src": "assets/doc_marques.png",
+   "fond": "assets/ph_enseigne.jpg",
+   "entourer": "s24",
+   "zoom_hl": 1.4,
+   "hauteur": 700,
+   "largeur": 1600,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s25",
+     "text": "Des marques qui n'appartiennent qu'à Lidl",
+     "pos": [
+      960,
+      980
+     ],
+     "size": 46,
+     "weight": "semibold",
+     "color": "clair"
+    },
+    {
+     "type": "source",
+     "text": "Source : Lidl France, rapport de développement durable (chiffres 2024)"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s26-0.2",
+   "fond": "assets/ph_magasin_large.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s26",
+     "text": "HYPERMARCHÉ",
+     "pos": [
+      560,
+      430
+     ],
+     "size": 32,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s26+0.3",
+     "text": "Plusieurs marques",
+     "pos": [
+      560,
+      520
+     ],
+     "size": 64,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s27",
+     "text": "LIDL",
+     "pos": [
+      1360,
+      430
+     ],
+     "size": 32,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s27+0.3",
+     "text": "Une seule",
+     "pos": [
+      1360,
+      520
+     ],
+     "size": 64,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "texte",
+     "at": "s28",
+     "text": "La sienne.",
+     "pos": [
+      1360,
+      610
+     ],
+     "size": 56,
+     "weight": "semibold",
+     "color": "clair"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s29-0.2",
+   "fond": "assets/ph_magasin_arbres.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s29",
+     "text": "POURQUOI ÇA CHANGE TOUT",
+     "pos": [
+      160,
+      200
+     ],
+     "size": 32,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "items": [
+      {
+       "at": "s30",
+       "text": "Moins de produits"
+      },
+      {
+       "at": "s30/w:volumes",
+       "text": "Des volumes énormes par produit"
+      },
+      {
+       "at": "s31",
+       "text": "Un prix d'achat plus bas"
+      },
+      {
+       "at": "s32/w:publicité",
+       "text": "Pas de pub télé pour chaque marque"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s33-0.2",
+   "src": "assets/ph_magasin_facade.jpg",
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.55,
+     0.4
+    ]
+   ],
+   "assombrir": 0.35,
+   "credit": "Photo : Lidl France, rapport de développement durable",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s35",
+     "text": "Lidl ne se contente pas de les acheter.",
+     "pos": [
+      960,
+      880
+     ],
+     "size": 58,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s36-0.2",
+   "impact": true,
+   "fond": "assets/ph_magasin_large.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s36-0.2",
+     "text": "SECRET N°2",
+     "pos": [
+      960,
+      450
+     ],
+     "size": 32,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s36+0.3",
+     "text": "Lidl fabrique lui-même",
+     "pos": [
+      960,
+      550
+     ],
+     "size": 96,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s37-0.2",
+   "src": "assets/doc_production.png",
+   "fond": "assets/ph_magasin_arbres.jpg",
+   "entourer": "s37+2.4",
+   "zoom_hl": 1.45,
+   "hauteur": 660,
+   "largeur": 1600,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Schwarz Gruppe, brochure « Nachhaltiges Wirtschaften, facts and figures », exercice 2025"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s38-0.2",
+   "fond": "assets/ph_magasin_arbres.jpg",
+   "elements": [
+    {
+     "type": "stats",
+     "y": 540,
+     "items": [
+      {
+       "at": "s38",
+       "value": 6500,
+       "label": "salariés",
+       "suffix": ""
+      },
+      {
+       "at": "s39",
+       "value": 19,
+       "label": "usines",
+       "suffix": ""
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Schwarz Gruppe, brochure « Nachhaltiges Wirtschaften, facts and figures », exercice 2025"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s40-0.2",
+   "fond": "assets/ph_enseigne.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s40",
+     "text": "CE QUE FABRIQUENT SES USINES",
+     "pos": [
+      160,
+      200
+     ],
+     "size": 32,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "items": [
+      {
+       "at": "s40/w:minérale",
+       "text": "Eau minérale, sodas"
+      },
+      {
+       "at": "s40/w:pain",
+       "text": "Pain"
+      },
+      {
+       "at": "s40/w:chocolat",
+       "text": "Chocolat, noix"
+      },
+      {
+       "at": "s40/w:café",
+       "text": "Café, confiture"
+      },
+      {
+       "at": "s40/w:pâtes",
+       "text": "Pâtes, glaces"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Schwarz Gruppe, brochure « Nachhaltiges Wirtschaften, facts and figures », exercice 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s41-0.2",
+   "src": "assets/doc_prod57.png",
+   "fond": "assets/ph_magasin_large.jpg",
+   "entourer": "s41/w:cinq",
+   "zoom_hl": 1.5,
+   "hauteur": 560,
+   "largeur": 1600,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s41/w:milliards",
+     "text": "Chiffre d'affaires des usines du groupe",
+     "pos": [
+      960,
+      960
+     ],
+     "size": 44,
+     "weight": "semibold",
+     "color": "clair"
+    },
+    {
+     "type": "source",
+     "text": "Source : Schwarz Gruppe, « Geschäftsjahreszahlen 2025 » (exercice clos le 28 février 2026)"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s42-0.2",
+   "fond": "assets/ph_magasin_arbres.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s42",
+     "text": "SUPERMARCHÉ CLASSIQUE",
+     "pos": [
+      560,
+      400
+     ],
+     "size": 32,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s42+0.4",
+     "text": "Il paie le fabricant",
+     "pos": [
+      560,
+      490
+     ],
+     "size": 52,
+     "weight": "bold",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s42/w:marge",
+     "text": "Le fabricant garde sa marge",
+     "pos": [
+      560,
+      570
+     ],
+     "size": 44,
+     "weight": "semibold",
+     "color": "gris"
+    },
+    {
+     "type": "texte",
+     "at": "s43",
+     "text": "LIDL",
+     "pos": [
+      1360,
+      400
+     ],
+     "size": 32,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s43+0.4",
+     "text": "Sa propre usine",
+     "pos": [
+      1360,
+      490
+     ],
+     "size": 52,
+     "weight": "bold",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s44",
+     "text": "La marge reste dans le groupe",
+     "pos": [
+      1360,
+      570
+     ],
+     "size": 44,
+     "weight": "bold",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s45-0.2",
+   "src": "assets/ph_magasin_arbres.jpg",
+   "zoom": [
+    1.15,
+    1.0
+   ],
+   "centre": [
+    [
+     0.75,
+     0.4
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.3,
+   "credit": "Photo : Lidl France, rapport de développement durable",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s45",
+     "text": "→ des prix plus bas en rayon",
+     "pos": [
+      960,
+      880
+     ],
+     "size": 58,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s47-0.2",
+   "impact": true,
+   "fond": "assets/ph_enseigne.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s47-0.2",
+     "text": "SECRET N°3",
+     "pos": [
+      960,
+      450
+     ],
+     "size": 32,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s47+0.3",
+     "text": "Le cercle fermé",
+     "pos": [
+      960,
+      550
+     ],
+     "size": 96,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s48-0.2",
+   "src": "assets/doc_ecosysteme.png",
+   "fond": "assets/ph_enseigne.jpg",
+   "entourer": "s49",
+   "zoom_hl": 1.3,
+   "hauteur": 640,
+   "largeur": 1600,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Schwarz Gruppe, brochure « Nachhaltiges Wirtschaften, facts and figures », exercice 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s50-0.2",
+   "src": "assets/doc_prezero.png",
+   "fond": "assets/ph_magasin_large.jpg",
+   "entourer": "s51+0.4",
+   "zoom_hl": 1.45,
+   "hauteur": 680,
+   "largeur": 1600,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s50",
+     "text": "PREZERO : LE RECYCLAGE DU GROUPE",
+     "pos": [
+      960,
+      90
+     ],
+     "size": 32,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "source",
+     "text": "Source : Schwarz Gruppe, brochure « Nachhaltiges Wirtschaften, facts and figures », exercice 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s52-0.2",
+   "src": "assets/doc_pet.png",
+   "fond": "assets/ph_magasin_arbres.jpg",
+   "entourer": "s52/w:cent",
+   "zoom_hl": 1.4,
+   "hauteur": 680,
+   "largeur": 1600,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Schwarz Gruppe, brochure « Nachhaltiges Wirtschaften, facts and figures », exercice 2025"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s53-0.2",
+   "fond": "assets/ph_magasin_large.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s53",
+     "text": "LA BOUTEILLE D'EAU",
+     "pos": [
+      160,
+      200
+     ],
+     "size": 32,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "items": [
+      {
+       "at": "s53",
+       "text": "Fabriquée dans une usine du groupe"
+      },
+      {
+       "at": "s54",
+       "text": "Vendue dans un magasin du groupe"
+      },
+      {
+       "at": "s55",
+       "text": "Recyclée par une entreprise du groupe"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s56-0.2",
+   "src": "assets/doc_digits.png",
+   "fond": "assets/ph_enseigne.jpg",
+   "entourer": "s57+0.6",
+   "zoom_hl": 1.45,
+   "hauteur": 660,
+   "largeur": 1600,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s56",
+     "text": "MÊME L'INFORMATIQUE",
+     "pos": [
+      960,
+      90
+     ],
+     "size": 32,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "source",
+     "text": "Source : Schwarz Gruppe, brochure « Nachhaltiges Wirtschaften, facts and figures », exercice 2025"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s58-0.2",
+   "fond": "assets/ph_magasin_arbres.jpg",
+   "elements": [
+    {
+     "type": "citation",
+     "at": "s58",
+     "text": "Ce qu'un concurrent paie à d'autres,\nle groupe essaie de le faire lui-même."
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s59-0.2",
+   "src": "assets/ph_magasin_large.jpg",
+   "zoom": [
+    1.2,
+    1.05
+   ],
+   "centre": [
+    [
+     0.3,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.5,
+   "credit": "Photo : Lidl France, rapport de développement durable",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s59",
+     "text": "La dernière raison",
+     "pos": [
+      960,
+      500
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s60",
+     "text": "la plus discrète",
+     "pos": [
+      960,
+      600
+     ],
+     "size": 56,
+     "weight": "semibold",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s61-0.2",
+   "impact": true,
+   "fond": "assets/ph_enseigne.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s61",
+     "text": "PAS EN BOURSE",
+     "pos": [
+      960,
+      470
+     ],
+     "size": 120,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "texte",
+     "at": "s62",
+     "text": "Pas d'actionnaires à satisfaire chaque trimestre",
+     "pos": [
+      960,
+      600
+     ],
+     "size": 48,
+     "weight": "semibold",
+     "color": "clair"
+    },
+    {
+     "type": "texte",
+     "at": "s63",
+     "text": "→ bénéfice jamais publié",
+     "pos": [
+      960,
+      680
+     ],
+     "size": 48,
+     "weight": "semibold",
+     "color": "gris"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s64-0.2",
+   "fond": "assets/ph_magasin_large.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s64",
+     "text": "INVESTIS PAR LE GROUPE SUR UN AN",
+     "pos": [
+      960,
+      620
+     ],
+     "size": 32,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "compteur",
+     "at": "s64/w:neuf",
+     "value": 9,
+     "suffix": " milliards €",
+     "pos": [
+      960,
+      500
+     ],
+     "size": 150
+    },
+    {
+     "type": "source",
+     "text": "Source : Schwarz Gruppe, brochure « Nachhaltiges Wirtschaften, facts and figures », exercice 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s65-0.2",
+   "src": "assets/doc_filiales.png",
+   "fond": "assets/ph_magasin_arbres.jpg",
+   "entourer": "s66",
+   "zoom_hl": 1.5,
+   "hauteur": 500,
+   "largeur": 1600,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s66/w:trente-trois",
+     "text": "dans 33 pays",
+     "pos": [
+      960,
+      960
+     ],
+     "size": 52,
+     "weight": "bold",
+     "color": "ambre"
+    },
+    {
+     "type": "source",
+     "text": "Source : Schwarz Gruppe, « Geschäftsjahreszahlen 2025 » (exercice clos le 28 février 2026)"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s67-0.2",
+   "impact": true,
+   "fond": "assets/ph_enseigne.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s67",
+     "text": "Un modèle invincible ?",
+     "pos": [
+      960,
+      480
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s68",
+     "text": "Pas vraiment.",
+     "pos": [
+      960,
+      600
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s69-0.2",
+   "fond": "assets/ph_magasin_arbres.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s69",
+     "text": "LES LIMITES",
+     "pos": [
+      160,
+      200
+     ],
+     "size": 32,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "items": [
+      {
+       "at": "s69",
+       "text": "Il faut des volumes gigantesques"
+      },
+      {
+       "at": "s70",
+       "text": "Moins de clients = usines moins rentables"
+      },
+      {
+       "at": "s71/w:internet",
+       "text": "Point faible : internet"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s72-0.2",
+   "src": "assets/doc_online.png",
+   "fond": "assets/ph_magasin_large.jpg",
+   "entourer": "s72/w:un",
+   "zoom_hl": 1.5,
+   "hauteur": 500,
+   "largeur": 1600,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Schwarz Gruppe, « Geschäftsjahreszahlen 2025 » (exercice clos le 28 février 2026)"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s73-0.2",
+   "fond": "assets/ph_magasin_large.jpg",
+   "elements": [
+    {
+     "type": "barres",
+     "at": "s73",
+     "kicker": "LIDL + KAUFLAND, EXERCICE 2025",
+     "title": "Ventes en magasin vs ventes en ligne",
+     "items": [
+      {
+       "at": "s73",
+       "value": 176.9,
+       "label": "Ventes des magasins",
+       "unit": " Md€"
+      },
+      {
+       "at": "s73+0.8",
+       "value": 1.7,
+       "label": "Ventes en ligne",
+       "unit": " Md€",
+       "color": "ambre"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Schwarz Gruppe, « Geschäftsjahreszahlen 2025 » (exercice clos le 28 février 2026) · calcul : 140,2 + 36,7"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s75-0.2",
+   "src": "assets/ph_totem.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.4,
+     0.35
+    ]
+   ],
+   "assombrir": 0.4,
+   "credit": "Photo : Lidl France, rapport de développement durable",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s75",
+     "text": "LE REVERS DES MARQUES PROPRES",
+     "pos": [
+      960,
+      760
+     ],
+     "size": 32,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s75/w:choix",
+     "text": "Un choix plus étroit",
+     "pos": [
+      960,
+      840
+     ],
+     "size": 52,
+     "weight": "bold",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s75/w:fournisseurs",
+     "text": "Des fournisseurs dépendants d'un seul client",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 44,
+     "weight": "semibold",
+     "color": "clair"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s76-0.2",
+   "src": "assets/ph_magasin_facade.jpg",
+   "zoom": [
+    1.25,
+    1.0
+   ],
+   "centre": [
+    [
+     0.45,
+     0.4
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.5,
+   "credit": "Photo : Lidl France, rapport de développement durable",
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s76",
+     "text": "Pourquoi Lidl est vraiment moins cher ?",
+     "pos": [
+      960,
+      420
+     ],
+     "size": 60,
+     "weight": "bold",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s77",
+     "text": "Pas des produits au rabais.",
+     "pos": [
+      960,
+      520
+     ],
+     "size": 54,
+     "weight": "semibold",
+     "color": "gris"
+    },
+    {
+     "type": "final",
+     "at": "s78",
+     "at_fin": "s78/w:acheter",
+     "avant": "Il possède ",
+     "fin": "ce que les autres achètent.",
+     "size": 72,
+     "y": 650
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s79-0.2",
+   "fond": "assets/ph_enseigne.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s79",
+     "text": "Lidl n'est pas un supermarché.",
+     "pos": [
+      960,
+      400
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s80",
+     "text": "C'est la vitrine d'un groupe qui",
+     "pos": [
+      960,
+      500
+     ],
+     "size": 50,
+     "weight": "semibold",
+     "color": "clair"
+    },
+    {
+     "type": "texte",
+     "at": "s80/w:fabrique",
+     "text": "fabrique",
+     "pos": [
+      560,
+      610
+     ],
+     "size": 62,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s80/w:transporte",
+     "text": "transporte",
+     "pos": [
+      900,
+      610
+     ],
+     "size": 62,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s80/w:vend",
+     "text": "vend",
+     "pos": [
+      1200,
+      610
+     ],
+     "size": 62,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s81",
+     "text": "et recycle.",
+     "pos": [
+      1460,
+      610
+     ],
+     "size": 62,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s82-0.2",
+   "src": "assets/ph_magasin_large.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.6,
+     0.45
+    ]
+   ],
+   "assombrir": 0.55,
+   "credit": "Photo : Lidl France, rapport de développement durable",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s82",
+     "text": "PROCHAINE VIDÉO",
+     "pos": [
+      960,
+      440
+     ],
+     "size": 32,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s82+0.5",
+     "text": "Les marques qui étaient PARTOUT",
+     "pos": [
+      960,
+      530
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s83",
+     "text": "Abonne-toi pour ne pas la rater",
+     "pos": [
+      960,
+      640
+     ],
+     "size": 46,
+     "weight": "semibold",
+     "color": "ambre"
+    }
+   ]
+  }
+ ]
+}

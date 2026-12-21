@@ -1,0 +1,49 @@
+[
+ {
+  "nom": "A_ses_usines",
+  "modele": "photo_texte",
+  "src": "assets/ph_magasin_large.jpg",
+  "zoom": 1.25,
+  "centre": [
+   0.32,
+   0.55
+  ],
+  "ligne1": "SES USINES",
+  "ligne2": "LE VRAI SECRET",
+  "cercle": [
+   700,
+   140,
+   1240,
+   670
+  ]
+ },
+ {
+  "nom": "B_benefice",
+  "modele": "photo_texte",
+  "src": "assets/ph_enseigne.jpg",
+  "zoom": 1.0,
+  "centre": [
+   0.55,
+   0.45
+  ],
+  "ligne1": "BÉNÉFICE ?",
+  "ligne2": "JAMAIS PUBLIÉ"
+ },
+ {
+  "nom": "C_preuve",
+  "modele": "preuve",
+  "capture": "assets/doc_marques.png",
+  "colonnes": [
+   [
+    0,
+    560
+   ],
+   [
+    580,
+    1034
+   ]
+  ],
+  "titre": "LA PREUVE",
+  "bandeau": "83 % : SA PROPRE MARQUE"
+ }
+]

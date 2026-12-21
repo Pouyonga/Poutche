@@ -179,11 +179,11 @@ EL = dict(texte=el_texte, compteur=el_compteur, bandeau=el_bandeau, etapes=el_et
 
 # ---------- scènes ----------
 _docs = {}
-def doc_card(src, maxw):
-    k = (src, maxw)
+def doc_card(src, maxw, maxh=520):
+    k = (src, maxw, maxh)
     if k not in _docs:
         d = Image.open(P(src)).convert('RGB'); s = maxw / d.width; d = d.resize((maxw, int(d.height * s)), Image.LANCZOS)
-        if d.height > 520: s2 = 520 / d.height; d = d.resize((int(d.width * s2), 520), Image.LANCZOS)
+        if d.height > maxh: s2 = maxh / d.height; d = d.resize((int(d.width * s2), maxh), Image.LANCZOS)
         card = Image.new('RGB', (d.width + 68, d.height + 68), (250, 248, 243)); card.paste(d, (34, 34))
         meta = json.load(open(P(src[:-4] + '.json'))) if os.path.exists(P(src[:-4] + '.json')) else {}
         _docs[k] = (card, meta.get('hl'))
@@ -204,10 +204,16 @@ def scene_frame(sc, t, a, b):
     if sc.get('assombrir'): img = Image.blend(img, BLACK, sc['assombrir'])
     if sc.get('degrade_gauche'): img = Image.composite(BLACK, img, GRAD.point(lambda v: int(v * eo(prog(t, a + .2, a + .8)))))
     if typ == 'doc':
-        card, hl = doc_card(sc['src'], sc.get('largeur', 1500))
-        p = eio(prog(t, a, b)); s = 1 + .06 * p; cw, ch = int(card.width * s), int(card.height * s)
+        card, hl = doc_card(sc['src'], sc.get('largeur', 1500), sc.get('hauteur', 520))
+        p = eio(prog(t, a, b)); s = 1 + .06 * p
+        q = eio(prog(t, R(sc['entourer']) - .1, R(sc['entourer']) + .9)) if (hl and 'entourer' in sc and sc.get('zoom_hl')) else 0
+        s *= 1 + (sc.get('zoom_hl', 1) - 1) * q   # zoom sur la ligne surlignée (lisible sur téléphone)
+        cw, ch = int(card.width * s), int(card.height * s)
         apr = ap(t, a + .1, d=.6); up = eio(prog(t, R(sc['monter']), R(sc['monter']) + .7)) * sc.get('monter_px', 300) if 'monter' in sc else 0
         y = int(H / 2 - ch / 2 + sc.get('dy', 0) - up + (1 - apr) * 40); x = int(W / 2 - cw / 2)
+        if q:
+            hx = 34 * s + (hl['x'] + hl['w'] / 2) * (cw - 68 * s); hy = 34 * s + (hl['y'] + hl['h'] / 2) * (ch - 68 * s)
+            x = int(x + (W / 2 - hx - x) * q); y = int(y + (H / 2 + sc.get('dy_hl', 0) - hy - y) * q)
         sh = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ImageDraw.Draw(sh).rectangle((x + 10, y + 16, x + cw + 10, y + ch + 22), fill=(0, 0, 0, int(170 * apr)))
         lay.alpha_composite(sh.filter(ImageFilter.GaussianBlur(18)))
         cl = card.resize((cw, ch), Image.BILINEAR).convert('RGBA'); cl.putalpha(int(255 * apr)); lay.alpha_composite(cl, (x, y))
