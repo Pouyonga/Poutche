@@ -1,0 +1,33 @@
+// Miniatures 1280x720 : photo pleine largeur + texte énorme. usage : node miniatures/generer.js [filtre]
+// Le coin bas droit reste libre (YouTube y affiche la durée).
+const {chromium}=require('playwright'),fs=require('fs'),path=require('path');
+const D=__dirname,b=f=>`data:image/jpeg;base64,${fs.readFileSync(path.join(D,'sources',f)).toString('base64')}`;
+// photo : fichier, largeur affichée, décalage x/y, réglages ; ombre : côté assombri ; t : lignes de texte [texte, taille, classe]
+const P=(f,w,x,y,s='saturate(1.3) contrast(1.12) brightness(1.08)')=>`<img src="${b(f)}" style="position:absolute;width:${w}px;left:${x}px;top:${y}px;filter:${s}">`;
+const O=c=>`<div style="position:absolute;inset:0;background:${c}"></div>`;
+const T=(x,y,l,r=0)=>`<div style="position:absolute;left:${x}px;top:${y}px;transform:rotate(${r}deg);transform-origin:0 0">${l.map(([t,s,c='j'])=>`<div class="${c}" style="font-size:${s}px">${t}</div>`).join('')}</div>`;
+const G='linear-gradient(90deg,rgba(0,0,0,.88) 0,rgba(0,0,0,.6) 38%,transparent 62%)',B='linear-gradient(0deg,rgba(0,0,0,.92) 0,rgba(0,0,0,.65) 35%,transparent 62%)';
+const croix=(x,y,w,h)=>`<svg style="position:absolute;left:${x}px;top:${y}px;filter:drop-shadow(0 6px 10px #000)" width="${w}" height="${h}" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M6 6L94 94M94 6L6 94" stroke="#f01820" stroke-width="13" stroke-linecap="round"/></svg>`;
+const cercle=(x,y,w,h)=>`<div style="position:absolute;left:${x}px;top:${y}px;width:${w}px;height:${h}px;border:14px solid #f01820;border-radius:50%;box-shadow:0 4px 16px #000a"></div>`;
+const M={
+ costco_A_payer:P('costco_soir.jpg',2150,-365,-255)+O(B)+T(45,320,[['PAYER POUR',140,'b'],['ENTRER ?!',185]]),
+ costco_B_centimes:`<div style="position:absolute;inset:0;-webkit-mask-image:linear-gradient(#000 45%,transparent 66%)">${P('costco_logo.jpg',2100,-420,-370)}</div>`+O(B)+T(45,365,[['2 CENTIMES',205],['DE MARGE PAR DOLLAR',74,'r']]),
+ costco_C_cartes:P('costco_soir.jpg',2150,-365,-255)+O(B)+T(45,365,[['5,9 MILLIARDS $',185],['JUSTE AVEC UNE CARTE',74,'r']]),
+ shein_A_milliards:P('shein_colis.jpg',1300,-10,-75)+O('linear-gradient(0deg,#000 0,#000 8%,rgba(0,0,0,.6) 34%,transparent 52%)')+T(45,385,[['41,8 MILLIARDS $',178],['AVEC ÇA ?!',84,'r']]),
+ shein_B_100:P('shein_colis.jpg',1300,-170,0)+O('linear-gradient(270deg,#000 0,#000 12%,rgba(0,0,0,.6) 38%,transparent 60%)')+T(810,60,[['100',300],['PIÈCES',150,'b'],['LE SECRET',74,'r']]),
+ gta_A_rembourse:P('gta_couple.jpg',1420,-30,-40)+O('linear-gradient(90deg,rgba(20,0,40,.85) 0,rgba(20,0,40,.5) 36%,transparent 52%)')+T(40,130,[['DÉJÀ',185,'b'],['RENTABLE ?',138],['AVANT SA SORTIE',68,'r']]),
+ gta_B_casse:P('gta_couple.jpg',1700,-320,-40,'blur(16px) brightness(.45)')+`<div style="position:absolute;right:0;top:0;width:720px;height:720px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 16%)">${P('gta_masques.jpg',800,-40,-15)}</div>`+T(40,120,[['+1',290],['MILLIARD $',142,'b'],['EN PRÉCOMMANDES',66,'r']]),
+ mcdo_A_pas_ca:`<div style="position:absolute;left:0;top:0;width:634px;height:720px;overflow:hidden">${P('burger.jpg',1180,-290,-20,'saturate(1.2) brightness(1.15)')}</div><div style="position:absolute;left:646px;top:0;width:634px;height:720px;overflow:hidden">${P('mcdo_resto.jpg',2350,-225,-375)}</div>`+`<div style="position:absolute;left:634px;top:0;width:12px;height:720px;background:#fff"></div>`+croix(100,70,430,420)+O('linear-gradient(0deg,rgba(0,0,0,.85) 0,transparent 40%)')+T(135,515,[['PAS ÇA',138,'b']])+T(840,515,[['ÇA !',138]]),
+ mcdo_B_loyer:P('mcdo_resto.jpg',1900,-270,-305)+O(B)+T(45,365,[['10 MILLIARDS $',190],['DE LOYERS',96,'r']]),
+ blackfriday_A_pas_toi:P('bf_vitrine.jpg',1700,0,-215)+O('linear-gradient(270deg,rgba(0,0,0,.55),transparent 60%)')+T(640,90,[['QUI GAGNE ?',98,'r']])+'<!--bas-->'+T(640,215,[['PAS TOI',210]]),
+ blackfriday_B_un_sur_trois:P('bf_vitrine.jpg',2600,-650,-1005)+O('linear-gradient(0deg,rgba(0,0,0,.92) 0,rgba(0,0,0,.65) 40%,transparent 66%)')+T(45,395,[['1 PROMO SUR 3',165],['EST FAUSSE',92,'r']]),
+};
+(async()=>{const br=await chromium.launch(),p=await br.newPage({viewport:{width:1280,height:720}});const font=fs.readFileSync(D+'/polices/Anton-Regular.ttf').toString('base64');
+fs.mkdirSync(D+'/finales',{recursive:true});
+for(const [n,h] of Object.entries(M)){if(process.argv[2]&&!n.includes(process.argv[2]))continue;
+await p.setContent(`<style>@font-face{font-family:A;src:url(data:font/ttf;base64,${font})}*{margin:0;box-sizing:border-box}body{width:1280px;height:720px;overflow:hidden;position:relative;background:#000;font-family:A;white-space:nowrap}
+.j,.b{line-height:1.08;-webkit-text-stroke:14px #000;paint-order:stroke fill;filter:drop-shadow(0 6px 8px #000c)}.j{color:#ffde00}.b{color:#fff}.r{display:table;background:#e8141c;color:#fff;line-height:1.1;padding:4px 20px 8px;margin-top:14px;box-shadow:0 6px 14px #0009}</style>${h}`);
+await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(80);
+const w=await p.evaluate(()=>[...document.querySelectorAll('.j,.b,.r')].map(e=>{const r=document.createRange();r.selectNodeContents(e);const q=r.getBoundingClientRect();return [e.textContent,Math.round(q.right),Math.round(q.bottom)]}).filter(a=>a[1]>1250||a[2]>715));
+if(w.length)console.log(n,'déborde',JSON.stringify(w));
+await p.screenshot({path:`${D}/finales/${n}.jpg`,type:'jpeg',quality:93})}await br.close()})();

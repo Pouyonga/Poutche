@@ -11,7 +11,7 @@ Style visuel : documentaire sombre (photos réelles ou d'illustration, Ken Burns
 - Catalogue (artefact) : slug `16d74b74-6916-4691-af13-9bdd73d1fc61`, source `catalogue/index.html`.
 - Livrer dans le chat (SendUserFile) et dans le catalogue : la vidéo MP4, les 3 miniatures, le titre, la description YouTube.
 - **Bruitages obligatoires** (`fabrique/sons.py`, posés automatiquement par `musique.py`) : whoosh, pop, impact, ching, marqueur à chaque apparition.
-- Miniatures : vraie photo lumineuse, un sujet énorme, 2 à 4 mots, texte qui ne chevauche jamais le sujet (modèle `choc`). Les vérifier en petit (taille téléphone).
+- Miniatures : modèle à suivre = `miniatures/generer.js` (Anton jaune/blanc, bandeau rouge, photo plein cadre, coin bas droit libre). Vraie photo lumineuse, un sujet énorme, 2 à 4 mots, texte qui ne chevauche jamais le sujet (modèle `choc`). Les vérifier en petit (taille téléphone).
 - Catalogue (artifact « Catalogue des vidéos ») : toujours afficher la date de publication à côté du titre. Rythme : mardi et vendredi, 18 h.
 - Une session par vidéo (économie de crédits). Regrouper les questions.
 - Aucun chiffre sans source officielle vérifiée. Pas de logos ni de vraies personnes générés par IA ; tag « IMAGE D'ILLUSTRATION » sur les images IA.
