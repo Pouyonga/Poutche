@@ -28,7 +28,7 @@ def vig(i,f=.55):
 JA,NO,RO,BL=(255,214,0),(12,12,14),(222,28,34),(255,255,255)
 N=Image.open('../assets/ph_siege_nuit.jpg'); d=N.crop((760,575,1260,765)); mm=Image.new('L',d.size,0); ImageDraw.Draw(mm).rectangle((25,20,475,170),fill=255); N.paste(d,(760,395),mm.filter(ImageFilter.GaussianBlur(12))); N.save('/tmp/nuit_sans.png')   # on efface l'enseigne d'origine
 A=cadre('/tmp/nuit_sans.png',(560,310,1460,816),1.35,1.25); A=neon(vig(A),640,215,1010)
-A=bande(A,'GRATUIT ?',JA,NO); A.save('V06-miniature-A.jpg',quality=94)
+A=bande(A,'1,1 MILLIARD €',JA,NO); A.save('V06-miniature-A.jpg',quality=94)
 B=cadre('../assets/7.jpg',(60,560,1960,1629),.72,1.2,1.15); B=neon(vig(B,.6),640,190,900)
 B=bande(B,'QUI ENCAISSE ?',RO,BL); B.save('V06-miniature-B.jpg',quality=94)
 import os

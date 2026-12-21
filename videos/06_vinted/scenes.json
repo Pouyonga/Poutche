@@ -1,2754 +1,2583 @@
 {
- "fondu": 0.4,
- "scenes": [
-  {
-   "type": "video",
-   "start": 0,
-   "src": "assets/clip2.mp4",
-   "debut": 0,
-   "sat": 0.82,
-   "bri": 0.88,
-   "assombrir": 0.1,
-   "elements": []
-  },
-  {
-   "type": "video",
-   "start": "s3-0.15",
-   "src": "assets/c2_homme.mp4",
-   "debut": 2,
-   "sat": 0.82,
-   "bri": 0.88,
-   "assombrir": 0.25,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s3",
-     "text": "Et on déteste.",
-     "pos": [
-      1330,
-      860
-     ],
-     "size": 130,
-     "weight": "black",
-     "color": "blanc"
-    }
-   ],
-   "impact": true
-  },
-  {
-   "type": "video",
-   "start": "s4-0.2",
-   "src": "assets/clip7.mp4",
-   "debut": 2,
-   "sat": 0.82,
-   "bri": 0.88,
-   "assombrir": 0.6,
-   "elements": [
-    {
-     "type": "stats",
-     "y": 740,
-     "items": [
-      {
-       "at": "s4+1.2",
-       "value": 62,
-       "label": "ont fait semblant"
-      },
-      {
-       "at": "s5+0.3",
-       "value": 46,
-       "label": "ont revendu ou réoffert"
-      }
-     ]
-    },
-    {
-     "type": "source",
-     "text": "Baromètre Kantar pour eBay, décembre 2026 (Français de 16 à 64 ans)"
-    }
-   ]
-  },
-  {
-   "type": "video",
-   "start": "s6-0.2",
-   "src": "assets/c1_tel.mp4",
-   "debut": 1,
-   "sat": 0.82,
-   "bri": 0.88,
-   "assombrir": 0.1,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s6/w:photo",
-     "text": "Une photo…",
-     "pos": [
-      1380,
-      380
-     ],
-     "size": 72,
-     "weight": "bold",
-     "color": "blanc"
-    },
-    {
-     "type": "texte",
-     "at": "s6/w:Vinted",
-     "text": "… et hop.",
-     "pos": [
-      1380,
-      480
-     ],
-     "size": 72,
-     "weight": "bold",
-     "color": "ambre"
-    }
-   ]
-  },
-  {
-   "type": "doc",
-   "start": "s7-0.2",
-   "src": "assets/doc_accueil.png",
-   "fond": "assets/ph_c1.jpg",
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s7",
-     "text": "Frais pour le vendeur : 0 €",
-     "pos": [
-      960,
-      925
-     ],
-     "size": 76,
-     "weight": "black",
-     "color": "ambre"
-    },
-    {
-     "type": "source",
-     "text": "Capture : vinted.fr, décembre 2026"
-    }
-   ],
-   "hauteur": 660,
-   "largeur": 1600,
-   "dy": -110,
-   "entourer": "s8"
-  },
-  {
-   "type": "photo",
-   "start": "s9-0.2",
-   "src": "assets/ph_siege_nuit.jpg",
-   "zoom": [
-    1.0,
-    1.5
-   ],
-   "centre": [
-    [
-     0.5,
-     0.5
-    ],
-    [
-     0.505,
-     0.4
-    ]
-   ],
-   "assombrir": 0.25,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s9",
-     "text": "Gratuit…",
-     "pos": [
-      700,
-      840
-     ],
-     "size": 92,
-     "weight": "black",
-     "color": "blanc",
-     "out": "s12-0.2"
-    },
-    {
-     "type": "texte",
-     "at": "s10",
-     "text": "pour vous.",
-     "pos": [
-      1180,
-      840
-     ],
-     "size": 92,
-     "weight": "black",
-     "color": "ambre",
-     "out": "s12-0.2"
-    },
-    {
-     "type": "texte",
-     "at": "s12",
-     "text": "Une seule entreprise",
-     "pos": [
-      960,
-      790
-     ],
-     "size": 84,
-     "weight": "black",
-     "color": "blanc"
-    },
-    {
-     "type": "texte",
-     "at": "s12/w:encaisse",
-     "text": "encaisse à tous les coups.",
-     "pos": [
-      960,
-      900
-     ],
-     "size": 84,
-     "weight": "black",
-     "color": "ambre"
-    }
-   ],
-   "credit": "Photo : Vinted",
-   "impact": true
-  },
-  {
-   "type": "fond",
-   "start": "s13-0.2",
-   "fond": "assets/ph_c1.jpg",
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s13",
-     "text": "VENDU SUR VINTED EN 2025",
-     "pos": [
-      960,
-      360
-     ],
-     "size": 32,
-     "weight": "kicker",
-     "color": "ambre",
-     "track": 6
-    },
-    {
-     "type": "compteur",
-     "at": "s13/w:dix",
-     "value": 10.8,
-     "decimals": 1,
-     "prefix": "",
-     "suffix": " milliards €",
-     "pos": [
-      960,
-      510
-     ],
-     "size": 170,
-     "color": "blanc"
-    },
-    {
-     "type": "source",
-     "text": "Source : Vinted, « Financial results 2025 », communiqué du 9 avril 2026"
-    }
-   ]
-  },
-  {
-   "type": "photo",
-   "start": "s14-0.2",
-   "src": "assets/ph_siege.jpg",
-   "zoom": [
-    1.0,
-    1.35
-   ],
-   "centre": [
-    [
-     0.5,
-     0.5
-    ],
-    [
-     0.5,
-     0.42
-    ]
-   ],
-   "assombrir": 0.45,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s14",
-     "text": "Combien Vinted a gardé ?",
-     "pos": [
-      960,
-      830
-     ],
-     "size": 84,
-     "weight": "black",
-     "color": "blanc"
-    },
-    {
-     "type": "texte",
-     "at": "s15",
-     "text": "On a lu les chiffres officiels.",
-     "pos": [
-      960,
-      930
-     ],
-     "size": 54,
-     "weight": "semibold",
-     "color": "clair"
-    }
-   ],
-   "credit": "Photo : Vinted"
-  },
-  {
-   "type": "video",
-   "start": "s17-0.4",
-   "src": "assets/clip3.mp4",
-   "debut": 0,
-   "sat": 0.82,
-   "bri": 0.88,
-   "assombrir": 0.2,
-   "elements": [
-    {
-     "type": "bandeau",
-     "at": "s18",
-     "kicker": "2008 · VILNIUS, LITUANIE",
-     "title": "Trop de vêtements, un déménagement"
-    }
-   ]
-  },
-  {
-   "type": "video",
-   "start": "s20-0.2",
-   "src": "assets/c3_cartons.mp4",
-   "debut": 5,
-   "sat": 0.82,
-   "bri": 0.88,
-   "assombrir": 0.15,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s20",
-     "text": "Un site pour les vendre",
-     "pos": [
-      960,
-      900
-     ],
-     "size": 72,
-     "weight": "bold",
-     "color": "blanc"
-    }
-   ]
-  },
-  {
-   "type": "photo",
-   "start": "s21-0.2",
-   "src": "assets/ph_siege.jpg",
-   "zoom": [
-    2.2,
-    2.7
-   ],
-   "centre": [
-    [
-     0.505,
-     0.37
-    ],
-    [
-     0.505,
-     0.37
-    ]
-   ],
-   "assombrir": 0.05,
-   "elements": [],
-   "credit": "Photo : Vinted"
-  },
-  {
-   "type": "fond",
-   "start": "s22-0.2",
-   "fond": "assets/ph_c1.jpg",
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s22",
-     "text": "VENTES DE MODE EN FRANCE, EN VOLUME · DÉBUT 2025",
-     "pos": [
-      130,
-      250
-     ],
-     "size": 32,
-     "weight": "kicker",
-     "color": "ambre",
-     "track": 6,
-     "anchor": "lm"
-    },
-    {
-     "type": "etapes",
-     "y": 420,
-     "items": [
-      {
-       "at": "s22/w:numéro",
-       "text": "Vinted"
-      },
-      {
-       "at": "s23",
-       "text": "Amazon"
-      },
-      {
-       "at": "s24",
-       "text": "Kiabi"
-      }
-     ]
-    },
-    {
-     "type": "source",
-     "text": "Source : Institut français de la mode (IFM), via FashionUnited, 15 mai 2025"
-    }
-   ]
-  },
-  {
-   "type": "video",
-   "start": "s25-0.2",
-   "src": "assets/c8_serre.mp4",
-   "debut": 0,
-   "sat": 0.82,
-   "bri": 0.88,
-   "assombrir": 0.4,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s25",
-     "text": "Et pourtant…",
-     "pos": [
-      1420,
-      470
-     ],
-     "size": 64,
-     "weight": "semibold",
-     "color": "clair"
-    },
-    {
-     "type": "texte",
-     "at": "s26/w:failli",
-     "text": "Vinted a failli",
-     "pos": [
-      1420,
-      570
-     ],
-     "size": 84,
-     "weight": "black",
-     "color": "blanc"
-    },
-    {
-     "type": "texte",
-     "at": "s26/w:disparaître",
-     "text": "disparaître.",
-     "pos": [
-      1420,
-      665
-     ],
-     "size": 84,
-     "weight": "black",
-     "color": "ambre"
-    }
-   ]
-  },
-  {
-   "type": "photo",
-   "start": "s27-0.2",
-   "src": "assets/ph_siege_nuit.jpg",
-   "zoom": [
-    1.35,
-    1.6
-   ],
-   "centre": [
-    [
-     0.505,
-     0.37
-    ],
-    [
-     0.505,
-     0.37
-    ]
-   ],
-   "assombrir": 0.4,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s27",
-     "text": "SECRET N°1",
-     "pos": [
-      960,
-      690
-     ],
-     "size": 32,
-     "weight": "kicker",
-     "color": "ambre",
-     "track": 6
-    },
-    {
-     "type": "texte",
-     "at": "s27+0.4",
-     "text": "Les neuf mois",
-     "pos": [
-      960,
-      810
-     ],
-     "size": 110,
-     "weight": "black",
-     "color": "blanc"
-    }
-   ],
-   "credit": "Photo : Vinted",
-   "impact": true
-  },
-  {
-   "type": "photo",
-   "start": "s28-0.2",
-   "src": "assets/ph_siege.jpg",
-   "zoom": [
-    1.15,
-    1.4
-   ],
-   "centre": [
-    [
-     0.5,
-     0.65
-    ],
-    [
-     0.47,
-     0.62
-    ]
-   ],
-   "assombrir": 0.2,
-   "elements": [
-    {
-     "type": "bandeau",
-     "at": "s28+0.4",
-     "kicker": "MAI 2016",
-     "title": "Thomas Plantenga prend la tête de Vinted"
-    }
-   ],
-   "credit": "Photo : Vinted"
-  },
-  {
-   "type": "fond",
-   "start": "s31-0.2",
-   "fond": "assets/ph_siege.jpg",
-   "elements": [
-    {
-     "type": "citation",
-     "at": "s31",
-     "text": "nous ne pourrions tenir\nque 9 mois »",
-     "author": "THOMAS PLANTENGA · JOURNAL DU NET, 15 JUILLET 2019"
-    }
-   ],
-   "impact": true
-  },
-  {
-   "type": "fond",
-   "start": "s34-0.2",
-   "fond": "assets/ph_c3.jpg",
-   "elements": [
-    {
-     "type": "barres",
-     "at": "s34",
-     "kicker": "EFFECTIFS DE VINTED",
-     "title": "La cure d’austérité",
-     "items": [
-      {
-       "at": "s34+0.3",
-       "value": 250,
-       "decimals": 0,
-       "label": "Avant",
-       "color": "gris"
-      },
-      {
-       "at": "s34/w:cent#2-0.7",
-       "value": 150,
-       "decimals": 0,
-       "label": "Après"
-      }
-     ]
-    },
-    {
-     "type": "source",
-     "text": "Source : Journal du Net, entretien avec Thomas Plantenga, 15 juillet 2019"
-    }
-   ]
-  },
-  {
-   "type": "video",
-   "start": "s35-0.2",
-   "src": "assets/clip4.mp4",
-   "debut": 0,
-   "sat": 0.82,
-   "bri": 0.88,
-   "assombrir": 0.35,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s35/w:payer",
-     "text": "Qui va payer ?",
-     "pos": [
-      960,
-      540
-     ],
-     "size": 150,
-     "weight": "black",
-     "color": "blanc"
-    }
-   ]
-  },
-  {
-   "type": "video",
-   "start": "s36-0.2",
-   "src": "assets/c1_robe.mp4",
-   "debut": 3,
-   "sat": 0.82,
-   "bri": 0.88,
-   "assombrir": 0.2,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s36/w:vendeur",
-     "text": "Le vendeur ?",
-     "pos": [
-      470,
-      860
-     ],
-     "size": 92,
-     "weight": "black",
-     "color": "blanc",
-     "son": "pop"
-    }
-   ]
-  },
-  {
-   "type": "photo",
-   "start": "s38-0.2",
-   "src": "assets/ph_siege_nuit.jpg",
-   "zoom": [
-    1.6,
-    1.35
-   ],
-   "centre": [
-    [
-     0.505,
-     0.4
-    ],
-    [
-     0.505,
-     0.45
-    ]
-   ],
-   "assombrir": 0.45,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s38",
-     "text": "VINTED FAIT L’INVERSE",
-     "pos": [
-      960,
-      640
-     ],
-     "size": 32,
-     "weight": "kicker",
-     "color": "ambre",
-     "track": 6
-    },
-    {
-     "type": "texte",
-     "at": "s39",
-     "text": "Le vendeur : 0 €.",
-     "pos": [
-      960,
-      750
-     ],
-     "size": 96,
-     "weight": "black",
-     "color": "blanc"
-    },
-    {
-     "type": "texte",
-     "at": "s40",
-     "text": "L’acheteur paie.",
-     "pos": [
-      960,
-      870
-     ],
-     "size": 96,
-     "weight": "black",
-     "color": "ambre"
-    }
-   ],
-   "credit": "Photo : Vinted",
-   "impact": true
-  },
-  {
-   "type": "video",
-   "start": "s41-0.2",
-   "src": "assets/c1_robe.mp4",
-   "debut": 11,
-   "sat": 0.82,
-   "bri": 0.88,
-   "assombrir": 0.15,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s42/w:quelques",
-     "text": "Quelques euros…",
-     "pos": [
-      470,
-      860
-     ],
-     "size": 72,
-     "weight": "bold",
-     "color": "blanc"
-    }
-   ]
-  },
-  {
-   "type": "video",
-   "start": "s44-0.2",
-   "src": "assets/clip1.mp4",
-   "debut": 14,
-   "sat": 0.82,
-   "bri": 0.88,
-   "assombrir": 0.35,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s44/w:gratuit",
-     "text": "Gratuit = on vide l’armoire",
-     "pos": [
-      960,
-      500
-     ],
-     "size": 84,
-     "weight": "black",
-     "color": "blanc"
-    },
-    {
-     "type": "texte",
-     "at": "s45",
-     "text": "Plus d’armoires = plus d’acheteurs",
-     "pos": [
-      960,
-      620
-     ],
-     "size": 72,
-     "weight": "bold",
-     "color": "ambre"
-    }
-   ]
-  },
-  {
-   "type": "photo",
-   "start": "s46-0.2",
-   "src": "assets/ph_siege.jpg",
-   "zoom": [
-    1.0,
-    3.6
-   ],
-   "centre": [
-    [
-     0.5,
-     0.5
-    ],
-    [
-     0.552,
-     0.68
-    ]
-   ],
-   "assombrir": 0.05,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s46",
-     "text": "LES BUREAUX DE VINTED",
-     "pos": [
-      130,
-      120
-     ],
-     "size": 32,
-     "weight": "kicker",
-     "color": "ambre",
-     "track": 6,
-     "out": "s47",
-     "anchor": "lm"
-    }
-   ],
-   "credit": "Photo : Vinted"
-  },
-  {
-   "type": "doc",
-   "start": "s48-0.3",
-   "src": "assets/doc_vitrine.png",
-   "fond": "assets/ph_siege.jpg",
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s49",
-     "text": "« Bonjour, la protection acheteurs »",
-     "pos": [
-      960,
-      900
-     ],
-     "size": 56,
-     "weight": "semibold",
-     "color": "clair"
-    },
-    {
-     "type": "texte",
-     "at": "s51",
-     "text": "= les frais.",
-     "pos": [
-      960,
-      985
-     ],
-     "size": 72,
-     "weight": "black",
-     "color": "ambre"
-    }
-   ],
-   "largeur": 1300,
-   "hauteur": 660,
-   "dy": -110,
-   "entourer": "s48+1.2",
-   "credit": "Photo : Vinted (agrandissement)"
-  },
-  {
-   "type": "photo",
-   "start": "s52-0.2",
-   "src": "assets/ph_siege_nuit.jpg",
-   "zoom": [
-    1.35,
-    1.6
-   ],
-   "centre": [
-    [
-     0.505,
-     0.37
-    ],
-    [
-     0.505,
-     0.37
-    ]
-   ],
-   "assombrir": 0.4,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s52",
-     "text": "SECRET N°2",
-     "pos": [
-      960,
-      690
-     ],
-     "size": 32,
-     "weight": "kicker",
-     "color": "ambre",
-     "track": 6
-    },
-    {
-     "type": "texte",
-     "at": "s52+0.4",
-     "text": "Moins c’est cher, plus on paie",
-     "pos": [
-      960,
-      810
-     ],
-     "size": 110,
-     "weight": "black",
-     "color": "blanc"
-    }
-   ],
-   "credit": "Photo : Vinted",
-   "impact": true
-  },
-  {
-   "type": "fond",
-   "start": "s53-0.2",
-   "fond": "assets/ph_c4.jpg",
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s53",
-     "text": "LES « FRAIS VINTED », EN GÉNÉRAL",
-     "pos": [
-      960,
-      340
-     ],
-     "size": 32,
-     "weight": "kicker",
-     "color": "ambre",
-     "track": 6
-    },
-    {
-     "type": "texte",
-     "at": "s54/w:cinq",
-     "text": "5 %",
-     "pos": [
-      560,
-      500
-     ],
-     "size": 210,
-     "weight": "black",
-     "color": "blanc",
-     "son": "pop"
-    },
-    {
-     "type": "texte",
-     "at": "s54/w:plus",
-     "text": "+",
-     "pos": [
-      880,
-      500
-     ],
-     "size": 150,
-     "weight": "black",
-     "color": "ambre",
-     "son": "pop"
-    },
-    {
-     "type": "texte",
-     "at": "s54/w:soixante",
-     "text": "0,70 €",
-     "pos": [
-      1300,
-      500
-     ],
-     "size": 210,
-     "weight": "black",
-     "color": "blanc",
-     "son": "pop"
-    },
-    {
-     "type": "texte",
-     "at": "s55",
-     "text": "Obligatoire. Payé par l’acheteur.",
-     "pos": [
-      960,
-      720
-     ],
-     "size": 60,
-     "weight": "semibold",
-     "color": "ambre"
-    },
-    {
-     "type": "source",
-     "text": "Source : centre d’aide Vinted, « Frais Vinted » (vinted.fr/help/342)"
-    }
-   ]
-  },
-  {
-   "type": "doc",
-   "start": "s56-0.2",
-   "src": "assets/doc_annonces.png",
-   "fond": "assets/ph_c1.jpg",
-   "elements": [
-    {
-     "type": "source",
-     "text": "Capture : vinted.fr, décembre 2026 (visage flouté par nos soins)"
-    }
-   ],
-   "hauteur": 800,
-   "largeur": 1640,
-   "dy": -20,
-   "entourer": "s57+1.2"
-  },
-  {
-   "type": "doc",
-   "start": "s58-0.2",
-   "src": "assets/doc_manteau.png",
-   "fond": "assets/ph_c1.jpg",
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s58/w:vingt",
-     "text": "PRIX AFFICHÉ",
-     "pos": [
-      310,
-      400
-     ],
-     "size": 32,
-     "weight": "kicker",
-     "color": "ambre",
-     "track": 6
-    },
-    {
-     "type": "texte",
-     "at": "s58/w:vingt+0.2",
-     "text": "27,50 €",
-     "pos": [
-      310,
-      500
-     ],
-     "size": 92,
-     "weight": "black",
-     "color": "blanc",
-     "son": "pop"
-    },
-    {
-     "type": "texte",
-     "at": "s59/w:vingt",
-     "text": "AVEC LES FRAIS",
-     "pos": [
-      1610,
-      400
-     ],
-     "size": 32,
-     "weight": "kicker",
-     "color": "ambre",
-     "track": 6
-    },
-    {
-     "type": "texte",
-     "at": "s59/w:vingt+0.2",
-     "text": "29,58 €",
-     "pos": [
-      1610,
-      500
-     ],
-     "size": 92,
-     "weight": "black",
-     "color": "ambre",
-     "son": "pop"
-    },
-    {
-     "type": "compteur",
-     "at": "s60",
-     "value": 7.6,
-     "decimals": 1,
-     "prefix": "+ ",
-     "suffix": " %",
-     "pos": [
-      1610,
-      680
-     ],
-     "size": 120,
-     "color": "blanc"
-    },
-    {
-     "type": "source",
-     "text": "Capture : vinted.fr, décembre 2026"
-    }
-   ],
-   "largeur": 800,
-   "hauteur": 800,
-   "dy": -10,
-   "entourer": "s59/w:vingt"
-  },
-  {
-   "type": "doc",
-   "start": "s61-0.2",
-   "src": "assets/doc_5e.png",
-   "fond": "assets/ph_c1.jpg",
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s61/w:cinq",
-     "text": "PRIX AFFICHÉ",
-     "pos": [
-      310,
-      400
-     ],
-     "size": 32,
-     "weight": "kicker",
-     "color": "ambre",
-     "track": 6
-    },
-    {
-     "type": "texte",
-     "at": "s61/w:cinq+0.2",
-     "text": "5,00 €",
-     "pos": [
-      310,
-      500
-     ],
-     "size": 92,
-     "weight": "black",
-     "color": "blanc",
-     "son": "pop"
-    },
-    {
-     "type": "texte",
-     "at": "s62/w:cinq",
-     "text": "AVEC LES FRAIS",
-     "pos": [
-      1610,
-      400
-     ],
-     "size": 32,
-     "weight": "kicker",
-     "color": "ambre",
-     "track": 6
-    },
-    {
-     "type": "texte",
-     "at": "s62/w:cinq+0.2",
-     "text": "5,95 €",
-     "pos": [
-      1610,
-      500
-     ],
-     "size": 92,
-     "weight": "black",
-     "color": "ambre",
-     "son": "pop"
-    },
-    {
-     "type": "compteur",
-     "at": "s64",
-     "value": 19,
-     "decimals": 0,
-     "prefix": "+ ",
-     "suffix": " %",
-     "pos": [
-      1610,
-      680
-     ],
-     "size": 120,
-     "color": "blanc"
-    },
-    {
-     "type": "source",
-     "text": "Capture : vinted.fr, décembre 2026"
-    }
-   ],
-   "largeur": 800,
-   "hauteur": 800,
-   "dy": -10,
-   "entourer": "s62/w:cinq"
-  },
-  {
-   "type": "doc",
-   "start": "s65-0.2",
-   "src": "assets/doc_prix.png",
-   "fond": "assets/ph_c1.jpg",
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s66+0.10",
-     "text": "7 → 8,05",
-     "pos": [
-      226,
-      730
-     ],
-     "size": 46,
-     "weight": "black",
-     "color": "ambre"
-    },
-    {
-     "type": "texte",
-     "at": "s66+0.45",
-     "text": "27,50 → 29,58",
-     "pos": [
-      593,
-      730
-     ],
-     "size": 46,
-     "weight": "black",
-     "color": "ambre"
-    },
-    {
-     "type": "texte",
-     "at": "s66+0.80",
-     "text": "15 → 16,45",
-     "pos": [
-      960,
-      730
-     ],
-     "size": 46,
-     "weight": "black",
-     "color": "ambre"
-    },
-    {
-     "type": "texte",
-     "at": "s66+1.15",
-     "text": "5 → 5,95",
-     "pos": [
-      1327,
-      730
-     ],
-     "size": 46,
-     "weight": "black",
-     "color": "ambre"
-    },
-    {
-     "type": "texte",
-     "at": "s66+1.50",
-     "text": "8 → 9,10",
-     "pos": [
-      1694,
-      730
-     ],
-     "size": 46,
-     "weight": "black",
-     "color": "ambre"
-    },
-    {
-     "type": "texte",
-     "at": "s66/w:formule",
-     "text": "prix × 1,05 + 0,70 €",
-     "pos": [
-      960,
-      870
-     ],
-     "size": 64,
-     "weight": "black",
-     "color": "blanc"
-    },
-    {
-     "type": "source",
-     "text": "Capture : vinted.fr, décembre 2026 (visage flouté par nos soins) · Calcul : L’Envers du Business"
-    }
-   ],
-   "largeur": 1700,
-   "hauteur": 420,
-   "dy": -190,
-   "entourer": "s65+0.8"
-  },
-  {
-   "type": "video",
-   "start": "s67-0.2",
-   "src": "assets/clip6.mp4",
-   "debut": 0,
-   "sat": 0.82,
-   "bri": 0.88,
-   "assombrir": 0.25,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s67/w:livraison",
-     "text": "+ la livraison",
-     "pos": [
-      1420,
-      800
-     ],
-     "size": 96,
-     "weight": "black",
-     "color": "blanc",
-     "son": "pop"
-    }
-   ]
-  },
-  {
-   "type": "video",
-   "start": "s68-0.2",
-   "src": "assets/c8_serre.mp4",
-   "debut": 8,
-   "sat": 0.82,
-   "bri": 0.88,
-   "assombrir": 0.45,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s68",
-     "text": "C’est du vol ?",
-     "pos": [
-      1420,
-      480
-     ],
-     "size": 96,
-     "weight": "black",
-     "color": "blanc",
-     "son": "pop"
-    },
-    {
-     "type": "texte",
-     "at": "s69",
-     "text": "Non.",
-     "pos": [
-      1420,
-      620
-     ],
-     "size": 120,
-     "weight": "black",
-     "color": "ambre",
-     "son": "pop"
-    }
-   ]
-  },
-  {
-   "type": "video",
-   "start": "s70-0.2",
-   "src": "assets/clip7.mp4",
-   "debut": 8,
-   "sat": 0.82,
-   "bri": 0.88,
-   "assombrir": 0.62,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s70",
-     "text": "L’ACHETEUR PEUT ÊTRE REMBOURSÉ SI…",
-     "pos": [
-      130,
-      280
-     ],
-     "size": 32,
-     "weight": "kicker",
-     "color": "ambre",
-     "track": 6,
-     "anchor": "lm"
-    },
-    {
-     "type": "etapes",
-     "y": 430,
-     "items": [
-      {
-       "at": "s71/w:narrive",
-       "text": "L’article n’arrive pas"
-      },
-      {
-       "at": "s71/w:abîmé",
-       "text": "Il est abîmé pendant le transport"
-      },
-      {
-       "at": "s71/w:correspond",
-       "text": "Il ne correspond pas à l’annonce"
-      }
-     ]
-    },
-    {
-     "type": "source",
-     "text": "Source : centre d’aide Vinted (vinted.fr/help/550), sous conditions"
-    }
-   ]
-  },
-  {
-   "type": "fond",
-   "start": "s72-0.2",
-   "fond": "assets/ph_siege_nuit.jpg",
-   "elements": [
-    {
-     "type": "citation",
-     "at": "s73",
-     "text": "une pratique commerciale\ntrompeuse »",
-     "author": "UFC-QUE CHOISIR · ACTION DE GROUPE, 18 MAI 2021"
-    },
-    {
-     "type": "texte",
-     "at": "s72",
-     "text": "LES FRAIS DEVANT LA JUSTICE",
-     "pos": [
-      960,
-      150
-     ],
-     "size": 32,
-     "weight": "kicker",
-     "color": "ambre",
-     "track": 6
-    },
-    {
-     "type": "source",
-     "text": "Source : quechoisir.org, 18 mai 2021 (accusation de l’association, non jugée à notre connaissance)"
-    }
-   ],
-   "impact": true
-  },
-  {
-   "type": "photo",
-   "start": "s75-0.2",
-   "src": "assets/ph_siege.jpg",
-   "zoom": [
-    1.5,
-    1.25
-   ],
-   "centre": [
-    [
-     0.35,
-     0.6
-    ],
-    [
-     0.45,
-     0.5
-    ]
-   ],
-   "assombrir": 0.5,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s75",
-     "text": "Vinted : « clarifications » déjà faites",
-     "pos": [
-      960,
-      690
-     ],
-     "size": 64,
-     "weight": "bold",
-     "color": "blanc"
-    },
-    {
-     "type": "texte",
-     "at": "s76",
-     "text": "Aucun jugement publié trouvé à ce jour",
-     "pos": [
-      960,
-      800
-     ],
-     "size": 64,
-     "weight": "bold",
-     "color": "ambre"
-    },
-    {
-     "type": "source",
-     "text": "Vérifié le 21 décembre 2026"
-    }
-   ],
-   "credit": "Photo : Vinted"
-  },
-  {
-   "type": "photo",
-   "start": "s77-0.2",
-   "src": "assets/ph_siege_nuit.jpg",
-   "zoom": [
-    1.35,
-    1.6
-   ],
-   "centre": [
-    [
-     0.505,
-     0.37
-    ],
-    [
-     0.505,
-     0.37
-    ]
-   ],
-   "assombrir": 0.4,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s77",
-     "text": "SECRET N°3",
-     "pos": [
-      960,
-      690
-     ],
-     "size": 32,
-     "weight": "kicker",
-     "color": "ambre",
-     "track": 6
-    },
-    {
-     "type": "texte",
-     "at": "s77+0.4",
-     "text": "10 € sur 100",
-     "pos": [
-      960,
-      810
-     ],
-     "size": 110,
-     "weight": "black",
-     "color": "blanc"
-    }
-   ],
-   "credit": "Photo : Vinted",
-   "impact": true
-  },
-  {
-   "type": "video",
-   "start": "s78-0.2",
-   "src": "assets/c3_laptop.mp4",
-   "debut": 2,
-   "sat": 0.82,
-   "bri": 0.88,
-   "assombrir": 0.15,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s78/w:volume",
-     "text": "Petits frais. Volume énorme.",
-     "pos": [
-      960,
-      900
-     ],
-     "size": 76,
-     "weight": "black",
-     "color": "blanc"
-    }
-   ]
-  },
-  {
-   "type": "fond",
-   "start": "s79-0.2",
-   "fond": "assets/ph_c3.jpg",
-   "elements": [
-    {
-     "type": "barres",
-     "at": "s79",
-     "kicker": "VALEUR DES ARTICLES VENDUS SUR VINTED",
-     "title": "+ 47 % en un an",
-     "items": [
-      {
-       "at": "s79+0.8",
-       "value": 7.3,
-       "label": "2024",
-       "unit": " Md€",
-       "color": "gris"
-      },
-      {
-       "at": "s79/w:dix",
-       "value": 10.8,
-       "label": "2025",
-       "unit": " Md€"
-      }
-     ]
-    },
-    {
-     "type": "source",
-     "text": "Source : Vinted, « Financial results 2025 », communiqué du 9 avril 2026"
-    }
-   ]
-  },
-  {
-   "type": "photo",
-   "start": "s81-0.2",
-   "src": "assets/ph_siege.jpg",
-   "zoom": [
-    1.1,
-    1.3
-   ],
-   "centre": [
-    [
-     0.5,
-     0.45
-    ],
-    [
-     0.5,
-     0.4
-    ]
-   ],
-   "assombrir": 0.6,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s81",
-     "text": "CHIFFRE D’AFFAIRES 2025",
-     "pos": [
-      960,
-      640
-     ],
-     "size": 32,
-     "weight": "kicker",
-     "color": "ambre",
-     "track": 6
-    },
-    {
-     "type": "compteur",
-     "at": "s81/w:virgule",
-     "value": 1.1,
-     "decimals": 1,
-     "prefix": "",
-     "suffix": " milliard €",
-     "pos": [
-      960,
-      790
-     ],
-     "size": 180,
-     "color": "ambre"
-    },
-    {
-     "type": "source",
-     "text": "Source : Vinted, « Financial results 2025 », communiqué du 9 avril 2026"
-    }
-   ],
-   "credit": "Photo : Vinted"
-  },
-  {
-   "type": "fond",
-   "start": "s82-0.2",
-   "fond": "assets/ph_c1.jpg",
-   "elements": [
-    {
-     "type": "barres",
-     "at": "s82",
-     "kicker": "SUR 100 € ÉCHANGÉS",
-     "title": "Ce qui entre chez Vinted",
-     "items": [
-      {
-       "at": "s83/w:cent",
-       "value": 100,
-       "decimals": 0,
-       "label": "Échangés entre membres",
-       "unit": " €",
-       "color": "gris"
-      },
-      {
-       "at": "s84/w:dix",
-       "value": 10,
-       "decimals": 0,
-       "label": "Chiffre d’affaires de Vinted",
-       "unit": " €"
-      }
-     ]
-    },
-    {
-     "type": "source",
-     "text": "Calcul : 1,1 Md€ ÷ 10,8 Md€ ≈ 10 %. Source : Vinted, « Financial results 2025 », communiqué du 9 avril 2026"
-    }
-   ]
-  },
-  {
-   "type": "video",
-   "start": "s85-0.2",
-   "src": "assets/c3_cartons.mp4",
-   "debut": 9,
-   "sat": 0.82,
-   "bri": 0.88,
-   "assombrir": 0.4,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s86/w:deux",
-     "text": "Deux autres machines",
-     "pos": [
-      960,
-      540
-     ],
-     "size": 110,
-     "weight": "black",
-     "color": "blanc",
-     "son": "pop"
-    }
-   ]
-  },
-  {
-   "type": "video",
-   "start": "s87-0.2",
-   "src": "assets/clip6.mp4",
-   "debut": 0,
-   "sat": 0.82,
-   "bri": 0.88,
-   "assombrir": 0.1,
-   "elements": [
-    {
-     "type": "bandeau",
-     "at": "s88",
-     "kicker": "MACHINE N°1 : LES COLIS",
-     "title": "Vinted Go"
-    }
-   ]
-  },
-  {
-   "type": "fond",
-   "start": "s89-0.2",
-   "fond": "assets/ph_c6.jpg",
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s89",
-     "text": "POINTS DE RETRAIT VINTED GO EN FRANCE, FIN 2025",
-     "pos": [
-      960,
-      370
-     ],
-     "size": 32,
-     "weight": "kicker",
-     "color": "ambre",
-     "track": 6
-    },
-    {
-     "type": "compteur",
-     "at": "s89/w:sept",
-     "value": 7000,
-     "decimals": 0,
-     "prefix": "≈ ",
-     "suffix": "",
-     "pos": [
-      960,
-      520
-     ],
-     "size": 190,
-     "color": "blanc"
-    },
-    {
-     "type": "source",
-     "text": "Source : CM-CM, 17 août 2026 (chiffres Vinted Go : environ 4 700 consignes et 2 300 relais)"
-    }
-   ]
-  },
-  {
-   "type": "video",
-   "start": "s90-0.2",
-   "src": "assets/clip4.mp4",
-   "debut": 4,
-   "sat": 0.82,
-   "bri": 0.88,
-   "assombrir": 0.3,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s90/w:extérieur",
-     "text": "Transporteur extérieur : l’argent sort",
-     "pos": [
-      960,
-      480
-     ],
-     "size": 66,
-     "weight": "bold",
-     "color": "clair"
-    },
-    {
-     "type": "texte",
-     "at": "s91",
-     "text": "Vinted Go :",
-     "pos": [
-      560,
-      620
-     ],
-     "size": 84,
-     "weight": "black",
-     "color": "blanc"
-    },
-    {
-     "type": "texte",
-     "at": "s92",
-     "text": "il reste à la maison",
-     "pos": [
-      1230,
-      620
-     ],
-     "size": 84,
-     "weight": "black",
-     "color": "ambre"
-    }
-   ]
-  },
-  {
-   "type": "doc",
-   "start": "s93-0.2",
-   "src": "assets/doc_app.png",
-   "fond": "assets/ph_c1.jpg",
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s93",
-     "text": "MACHINE N°2",
-     "pos": [
-      330,
-      440
-     ],
-     "size": 32,
-     "weight": "kicker",
-     "color": "ambre",
-     "track": 6
-    },
-    {
-     "type": "texte",
-     "at": "s93/w:Vinted",
-     "text": "Vinted Pay",
-     "pos": [
-      330,
-      530
-     ],
-     "size": 92,
-     "weight": "black",
-     "color": "blanc",
-     "son": "pop"
-    },
-    {
-     "type": "texte",
-     "at": "s94/w:largent",
-     "text": "Vente",
-     "pos": [
-      1590,
-      430
-     ],
-     "size": 72,
-     "weight": "bold",
-     "color": "blanc"
-    },
-    {
-     "type": "texte",
-     "at": "s94/w:solde",
-     "text": "↓ solde ↓",
-     "pos": [
-      1590,
-      530
-     ],
-     "size": 60,
-     "weight": "semibold",
-     "color": "ambre"
-    },
-    {
-     "type": "texte",
-     "at": "s95/w:achat",
-     "text": "Nouvel achat",
-     "pos": [
-      1590,
-      630
-     ],
-     "size": 72,
-     "weight": "bold",
-     "color": "blanc"
-    }
-   ],
-   "largeur": 800,
-   "hauteur": 860
-  },
-  {
-   "type": "video",
-   "start": "s96-0.2",
-   "src": "assets/c3_laptop.mp4",
-   "debut": 7,
-   "sat": 0.82,
-   "bri": 0.88,
-   "assombrir": 0.5,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s96",
-     "text": "CE QUE VINTED EN ATTEND",
-     "pos": [
-      960,
-      380
-     ],
-     "size": 32,
-     "weight": "kicker",
-     "color": "ambre",
-     "track": 6
-    },
-    {
-     "type": "texte",
-     "at": "s96/w:payer",
-     "text": "Moins de frais de paiement",
-     "pos": [
-      960,
-      500
-     ],
-     "size": 84,
-     "weight": "black",
-     "color": "blanc"
-    },
-    {
-     "type": "texte",
-     "at": "s96/w:dépendre",
-     "text": "Moins de dépendance",
-     "pos": [
-      960,
-      630
-     ],
-     "size": 84,
-     "weight": "black",
-     "color": "ambre"
-    },
-    {
-     "type": "source",
-     "text": "Source : Vinted, « Financial results 2025 », communiqué du 9 avril 2026"
-    }
-   ]
-  },
-  {
-   "type": "photo",
-   "start": "s97-0.2",
-   "src": "assets/ph_siege_nuit.jpg",
-   "zoom": [
-    1.0,
-    1.35
-   ],
-   "centre": [
-    [
-     0.5,
-     0.5
-    ],
-    [
-     0.505,
-     0.42
-    ]
-   ],
-   "assombrir": 0.25,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s98/w:étrange",
-     "text": "C’est là que ça devient étrange.",
-     "pos": [
-      960,
-      860
-     ],
-     "size": 84,
-     "weight": "black",
-     "color": "blanc"
-    }
-   ],
-   "credit": "Photo : Vinted"
-  },
-  {
-   "type": "fond",
-   "start": "s99-0.2",
-   "fond": "assets/ph_siege_nuit.jpg",
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s99",
-     "text": "BÉNÉFICE NET 2025",
-     "pos": [
-      960,
-      300
-     ],
-     "size": 32,
-     "weight": "kicker",
-     "color": "ambre",
-     "track": 6
-    },
-    {
-     "type": "compteur",
-     "at": "s99/w:soixante",
-     "value": 62,
-     "decimals": 0,
-     "prefix": "",
-     "suffix": " millions €",
-     "pos": [
-      960,
-      440
-     ],
-     "size": 170,
-     "color": "blanc"
-    },
-    {
-     "type": "texte",
-     "at": "s101",
-     "text": "Pour 100 € vendus sur le site :",
-     "pos": [
-      960,
-      640
-     ],
-     "size": 56,
-     "weight": "semibold",
-     "color": "clair"
-    },
-    {
-     "type": "texte",
-     "at": "s102/w:cinquante",
-     "text": "57 centimes",
-     "pos": [
-      960,
-      770
-     ],
-     "size": 130,
-     "weight": "black",
-     "color": "ambre"
-    },
-    {
-     "type": "source",
-     "text": "Calcul : 62 M€ ÷ 10,8 Md€ ≈ 0,57 %. Source : Vinted, « Financial results 2025 », communiqué du 9 avril 2026"
-    }
-   ],
-   "impact": true
-  },
-  {
-   "type": "fond",
-   "start": "s103-0.2",
-   "fond": "assets/ph_siege.jpg",
-   "elements": [
-    {
-     "type": "stats",
-     "y": 500,
-     "items": [
-      {
-       "at": "s104",
-       "value": 19,
-       "prefix": "−",
-       "label": "bénéfice net",
-       "barre": false
-      },
-      {
-       "at": "s104/w:chiffre",
-       "value": 38,
-       "prefix": "+",
-       "label": "chiffre d’affaires",
-       "barre": false
-      }
-     ]
-    },
-    {
-     "type": "texte",
-     "at": "s103",
-     "text": "2025 COMPARÉ À 2024",
-     "pos": [
-      960,
-      250
-     ],
-     "size": 32,
-     "weight": "kicker",
-     "color": "ambre",
-     "track": 6
-    },
-    {
-     "type": "source",
-     "text": "Source : Vinted, « Financial results 2025 », communiqué du 9 avril 2026"
-    }
-   ]
-  },
-  {
-   "type": "video",
-   "start": "s105-0.2",
-   "src": "assets/clip3.mp4",
-   "debut": 5,
-   "sat": 0.82,
-   "bri": 0.88,
-   "assombrir": 0.62,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s105",
-     "text": "OÙ PART L’ARGENT ?",
-     "pos": [
-      130,
-      200
-     ],
-     "size": 32,
-     "weight": "kicker",
-     "color": "ambre",
-     "track": 6,
-     "anchor": "lm"
-    },
-    {
-     "type": "etapes",
-     "y": 340,
-     "items": [
-      {
-       "at": "s106/w:lallemagne",
-       "text": "L’Allemagne"
-      },
-      {
-       "at": "s106/w:nouvelles",
-       "text": "De nouvelles catégories"
-      },
-      {
-       "at": "s106/w:colis",
-       "text": "Les colis : Espagne et Portugal"
-      },
-      {
-       "at": "s106/w:système",
-       "text": "Le système de paiement"
-      }
-     ]
-    },
-    {
-     "type": "source",
-     "text": "Source : Vinted, « Financial results 2025 », communiqué du 9 avril 2026"
-    }
-   ]
-  },
-  {
-   "type": "photo",
-   "start": "s107-0.2",
-   "src": "assets/ph_siege.jpg",
-   "zoom": [
-    1.6,
-    1.0
-   ],
-   "centre": [
-    [
-     0.505,
-     0.4
-    ],
-    [
-     0.5,
-     0.5
-    ]
-   ],
-   "assombrir": 0.45,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s107",
-     "text": "NOTRE LECTURE",
-     "pos": [
-      960,
-      640
-     ],
-     "size": 32,
-     "weight": "kicker",
-     "color": "ambre",
-     "track": 6
-    },
-    {
-     "type": "texte",
-     "at": "s108/w:peu",
-     "text": "Gagner peu aujourd’hui,",
-     "pos": [
-      960,
-      750
-     ],
-     "size": 84,
-     "weight": "black",
-     "color": "blanc"
-    },
-    {
-     "type": "texte",
-     "at": "s108/w:incontourn",
-     "text": "être incontournable demain.",
-     "pos": [
-      960,
-      865
-     ],
-     "size": 84,
-     "weight": "black",
-     "color": "ambre"
-    }
-   ],
-   "credit": "Photo : Vinted"
-  },
-  {
-   "type": "photo",
-   "start": "s109-0.2",
-   "src": "assets/ph_siege_nuit.jpg",
-   "zoom": [
-    1.2,
-    2.0
-   ],
-   "centre": [
-    [
-     0.5,
-     0.5
-    ],
-    [
-     0.505,
-     0.38
-    ]
-   ],
-   "assombrir": 0.35,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s109/w:vendeurs",
-     "text": "Vendeurs",
-     "pos": [
-      330,
-      800
-     ],
-     "size": 58,
-     "weight": "bold",
-     "color": "blanc",
-     "out": "s110-0.1"
-    },
-    {
-     "type": "texte",
-     "at": "s109/w:acheteurs",
-     "text": "Acheteurs",
-     "pos": [
-      750,
-      800
-     ],
-     "size": 58,
-     "weight": "bold",
-     "color": "blanc",
-     "out": "s110-0.1"
-    },
-    {
-     "type": "texte",
-     "at": "s109/w:colis",
-     "text": "Colis",
-     "pos": [
-      1140,
-      800
-     ],
-     "size": 58,
-     "weight": "bold",
-     "color": "blanc",
-     "out": "s110-0.1"
-    },
-    {
-     "type": "texte",
-     "at": "s109/w:largent",
-     "text": "Argent",
-     "pos": [
-      1530,
-      800
-     ],
-     "size": 58,
-     "weight": "bold",
-     "color": "blanc",
-     "out": "s110-0.1"
-    },
-    {
-     "type": "texte",
-     "at": "s110",
-     "text": "Qui va partir ?",
-     "pos": [
-      960,
-      830
-     ],
-     "size": 130,
-     "weight": "black",
-     "color": "ambre"
-    }
-   ],
-   "credit": "Photo : Vinted"
-  },
-  {
-   "type": "photo",
-   "start": "s111-0.2",
-   "src": "assets/ph_amies.jpg",
-   "zoom": [
-    1.0,
-    1.3
-   ],
-   "centre": [
-    [
-     0.5,
-     0.5
-    ],
-    [
-     0.8,
-     0.35
-    ]
-   ],
-   "assombrir": 0.25,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s111/w:gagne",
-     "text": "Qui gagne vraiment ?",
-     "pos": [
-      800,
-      900
-     ],
-     "size": 110,
-     "weight": "black",
-     "color": "blanc"
-    }
-   ],
-   "impact": true
-  },
-  {
-   "type": "photo",
-   "start": "s112-0.2",
-   "src": "assets/ph_pull.jpg",
-   "zoom": [
-    1.0,
-    1.2
-   ],
-   "centre": [
-    [
-     0.5,
-     0.5
-    ],
-    [
-     0.5,
-     0.5
-    ]
-   ],
-   "assombrir": 0.4,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s112",
-     "text": "UN PULL À 20 €",
-     "pos": [
-      960,
-      400
-     ],
-     "size": 32,
-     "weight": "kicker",
-     "color": "ambre",
-     "track": 6
-    },
-    {
-     "type": "texte",
-     "at": "s113/w:touchez",
-     "text": "Vous : + 20 €",
-     "pos": [
-      960,
-      540
-     ],
-     "size": 140,
-     "weight": "black",
-     "color": "ambre",
-     "son": "pop"
-    }
-   ]
-  },
-  {
-   "type": "video",
-   "start": "s114-0.2",
-   "src": "assets/clip7.mp4",
-   "debut": 0,
-   "sat": 0.82,
-   "bri": 0.88,
-   "assombrir": 0.4,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s114",
-     "text": "L’ACHETEUR PAIE",
-     "pos": [
-      960,
-      640
-     ],
-     "size": 32,
-     "weight": "kicker",
-     "color": "ambre",
-     "track": 6
-    },
-    {
-     "type": "texte",
-     "at": "s114/w:vingt",
-     "text": "21,70 €",
-     "pos": [
-      960,
-      770
-     ],
-     "size": 150,
-     "weight": "black",
-     "color": "blanc",
-     "son": "pop"
-    },
-    {
-     "type": "texte",
-     "at": "s114/w:livraison",
-     "text": "+ la livraison",
-     "pos": [
-      960,
-      900
-     ],
-     "size": 60,
-     "weight": "semibold",
-     "color": "ambre"
-    }
-   ]
-  },
-  {
-   "type": "photo",
-   "start": "s115-0.2",
-   "src": "assets/ph_siege_nuit.jpg",
-   "zoom": [
-    1.3,
-    1.8
-   ],
-   "centre": [
-    [
-     0.505,
-     0.45
-    ],
-    [
-     0.505,
-     0.38
-    ]
-   ],
-   "assombrir": 0.3,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s115/w:prend",
-     "text": "Vinted : + 1,70 €",
-     "pos": [
-      960,
-      760
-     ],
-     "size": 120,
-     "weight": "black",
-     "color": "ambre",
-     "son": "pop"
-    },
-    {
-     "type": "texte",
-     "at": "s116",
-     "text": "+ …",
-     "pos": [
-      800,
-      900
-     ],
-     "size": 90,
-     "weight": "black",
-     "color": "blanc",
-     "son": "pop"
-    },
-    {
-     "type": "texte",
-     "at": "s117",
-     "text": "+ …",
-     "pos": [
-      960,
-      900
-     ],
-     "size": 90,
-     "weight": "black",
-     "color": "blanc",
-     "son": "pop"
-    },
-    {
-     "type": "texte",
-     "at": "s118",
-     "text": "+ …",
-     "pos": [
-      1120,
-      900
-     ],
-     "size": 90,
-     "weight": "black",
-     "color": "blanc",
-     "son": "pop"
-    },
-    {
-     "type": "source",
-     "text": "Calcul : 20 € × 5 % + 0,70 €"
-    }
-   ],
-   "credit": "Photo : Vinted"
-  },
-  {
-   "type": "video",
-   "start": "s119-0.2",
-   "src": "assets/c2_femme.mp4",
-   "debut": 4,
-   "sat": 0.82,
-   "bri": 0.88,
-   "assombrir": 0.2,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s119/w:offert",
-     "text": "Le perdant ?",
-     "pos": [
-      960,
-      930
-     ],
-     "size": 96,
-     "weight": "black",
-     "color": "blanc",
-     "son": "pop"
-    }
-   ]
-  },
-  {
-   "type": "video",
-   "start": "s121-0.2",
-   "src": "assets/clip2.mp4",
-   "debut": 8,
-   "sat": 0.82,
-   "bri": 0.88,
-   "assombrir": 0.55,
-   "elements": [
-    {
-     "type": "stats",
-     "y": 780,
-     "items": [
-      {
-       "at": "s121+0.2",
-       "value": 49,
-       "label": "seraient contents"
-      }
-     ]
-    },
-    {
-     "type": "source",
-     "text": "Baromètre Kantar pour eBay, décembre 2026 (Français de 16 à 64 ans)"
-    }
-   ]
-  },
-  {
-   "type": "video",
-   "start": "s122-0.2",
-   "src": "assets/clip1.mp4",
-   "debut": 4,
-   "sat": 0.82,
-   "bri": 0.88,
-   "assombrir": 0.4,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s122/w:retenez",
-     "text": "2 choses à retenir",
-     "pos": [
-      960,
-      540
-     ],
-     "size": 130,
-     "weight": "black",
-     "color": "blanc"
-    }
-   ],
-   "impact": true
-  },
-  {
-   "type": "doc",
-   "start": "s123-0.2",
-   "src": "assets/doc_5e.png",
-   "fond": "assets/ph_c1.jpg",
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s123",
-     "text": "VOUS AFFICHEZ",
-     "pos": [
-      310,
-      420
-     ],
-     "size": 32,
-     "weight": "kicker",
-     "color": "ambre",
-     "track": 6
-    },
-    {
-     "type": "texte",
-     "at": "s124",
-     "text": "5,00 €",
-     "pos": [
-      310,
-      520
-     ],
-     "size": 92,
-     "weight": "black",
-     "color": "blanc",
-     "son": "pop"
-    },
-    {
-     "type": "texte",
-     "at": "s123/w:prix",
-     "text": "L’ACHETEUR VOIT",
-     "pos": [
-      1610,
-      420
-     ],
-     "size": 32,
-     "weight": "kicker",
-     "color": "ambre",
-     "track": 6
-    },
-    {
-     "type": "texte",
-     "at": "s124/w:presque",
-     "text": "5,95 €",
-     "pos": [
-      1610,
-      520
-     ],
-     "size": 92,
-     "weight": "black",
-     "color": "ambre",
-     "son": "pop"
-    },
-    {
-     "type": "texte",
-     "at": "s124/w:livraison",
-     "text": "+ livraison",
-     "pos": [
-      1610,
-      620
-     ],
-     "size": 52,
-     "weight": "semibold",
-     "color": "clair"
-    },
-    {
-     "type": "source",
-     "text": "Capture : vinted.fr, décembre 2026 (visage flouté par nos soins)"
-    }
-   ],
-   "largeur": 800,
-   "hauteur": 800,
-   "dy": -10,
-   "entourer": "s123/w:prix"
-  },
-  {
-   "type": "fond",
-   "start": "s126-0.2",
-   "fond": "assets/ph_c6.jpg",
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s126",
-     "text": "VENTES TRANSMISES AU FISC À PARTIR DE",
-     "pos": [
-      960,
-      280
-     ],
-     "size": 32,
-     "weight": "kicker",
-     "color": "ambre",
-     "track": 6
-    },
-    {
-     "type": "texte",
-     "at": "s127/w:trente",
-     "text": "30 ventes",
-     "pos": [
-      560,
-      440
-     ],
-     "size": 120,
-     "weight": "black",
-     "color": "blanc",
-     "son": "pop"
-    },
-    {
-     "type": "texte",
-     "at": "s127/w:ou",
-     "text": "ou",
-     "pos": [
-      960,
-      440
-     ],
-     "size": 60,
-     "weight": "semibold",
-     "color": "ambre"
-    },
-    {
-     "type": "texte",
-     "at": "s127/w:deux",
-     "text": "2 000 €",
-     "pos": [
-      1360,
-      440
-     ],
-     "size": 120,
-     "weight": "black",
-     "color": "blanc",
-     "son": "pop"
-    },
-    {
-     "type": "texte",
-     "at": "s128/w:affaires",
-     "text": "Vendre ses affaires personnelles :",
-     "pos": [
-      960,
-      660
-     ],
-     "size": 56,
-     "weight": "semibold",
-     "color": "clair"
-    },
-    {
-     "type": "texte",
-     "at": "s128/w:général",
-     "text": "en général, pas imposable",
-     "pos": [
-      960,
-      760
-     ],
-     "size": 84,
-     "weight": "black",
-     "color": "ambre"
-    },
-    {
-     "type": "source",
-     "text": "Source : centre d’aide Vinted, « DAC7 » (vinted.fr/help/1149) ; seuils sur l’année civile"
-    }
-   ]
-  },
-  {
-   "type": "photo",
-   "start": "s129-0.2",
-   "src": "assets/ph_siege_nuit.jpg",
-   "zoom": [
-    1.0,
-    1.55
-   ],
-   "centre": [
-    [
-     0.5,
-     0.5
-    ],
-    [
-     0.505,
-     0.4
-    ]
-   ],
-   "assombrir": 0.3,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s130/w:tout",
-     "text": "Tout le monde vend.",
-     "pos": [
-      960,
-      790
-     ],
-     "size": 110,
-     "weight": "black",
-     "color": "blanc"
-    },
-    {
-     "type": "texte",
-     "at": "s131",
-     "text": "L’acheteur paie.",
-     "pos": [
-      960,
-      920
-     ],
-     "size": 110,
-     "weight": "black",
-     "color": "ambre"
-    }
-   ],
-   "credit": "Photo : Vinted",
-   "impact": true
-  },
-  {
-   "type": "video",
-   "start": "s132-0.2",
-   "src": "assets/clip2.mp4",
-   "debut": 1,
-   "sat": 0.82,
-   "bri": 0.88,
-   "assombrir": 0.2,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s132/w:pire",
-     "text": "Votre pire cadeau ?",
-     "pos": [
-      960,
-      880
-     ],
-     "size": 110,
-     "weight": "black",
-     "color": "blanc",
-     "son": "pop"
-    }
-   ]
-  },
-  {
-   "type": "fond",
-   "start": "s134-0.3",
-   "fond": "assets/ph_c3.jpg",
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s134",
-     "text": "PROCHAINE VIDÉO",
-     "pos": [
-      960,
-      350
-     ],
-     "size": 32,
-     "weight": "kicker",
-     "color": "ambre",
-     "track": 6
-    },
-    {
-     "type": "texte",
-     "at": "s134/w:Costco",
-     "text": "Costco",
-     "pos": [
-      960,
-      490
-     ],
-     "size": 190,
-     "weight": "black",
-     "color": "blanc"
-    },
-    {
-     "type": "texte",
-     "at": "s135/w:presque",
-     "text": "Presque rien… sur ce qu’il vend.",
-     "pos": [
-      960,
-      680
-     ],
-     "size": 64,
-     "weight": "semibold",
-     "color": "ambre"
-    },
-    {
-     "type": "texte",
-     "at": "s136",
-     "text": "L’ENVERS DU BUSINESS · ABONNEZ-VOUS",
-     "pos": [
-      960,
-      880
-     ],
-     "size": 32,
-     "weight": "kicker",
-     "color": "ambre",
-     "track": 6
-    }
-   ],
-   "impact": true
-  }
- ]
+"marque": "vinted",
+"fondu": 0.5,
+"scenes": [
+{
+"type": "video",
+"start": 0,
+"debut": 0,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.12,
+"sujet": "couple",
+"src": "assets/couple.mp4",
+"elements": []
+},
+{
+"type": "video",
+"start": "s3-0.15",
+"debut": 2,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.2,
+"sujet": "garcon",
+"impact": true,
+"src": "assets/garcon_pres.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s3",
+"text": "Et on déteste.",
+"pos": [
+1330,
+880
+],
+"size": 110,
+"weight": "black",
+"color": "blanc",
+"son": "aucun"
+}
+]
+},
+{
+"type": "doc",
+"start": "s4-0.2",
+"fond": "assets/ph_c2.jpg",
+"entourer": "s4+1.0",
+"largeur": 1500,
+"hauteur": 640,
+"dy": -50,
+"src": "assets/pr_62.png",
+"elements": [
+{
+"type": "source",
+"text": "Étude Kantar pour eBay, 15 décembre 2026 (Français de 16 à 64 ans)"
+}
+]
+},
+{
+"type": "video",
+"start": "s5-0.2",
+"debut": 1,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.6,
+"sujet": "ruban",
+"src": "assets/ruban.mp4",
+"elements": [
+{
+"type": "stats",
+"y": 760,
+"items": [
+{
+"at": "s5+0.3",
+"value": 46,
+"label": "ont revendu ou réoffert un cadeau"
+}
+]
+},
+{
+"type": "source",
+"text": "Étude Kantar pour eBay, 15 décembre 2026 (Français de 16 à 64 ans)"
+}
+]
+},
+{
+"type": "video",
+"start": "s6-0.2",
+"debut": 1,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.3,
+"sujet": "robe",
+"src": "assets/robe_tel.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s6/w:photo",
+"text": "Une photo…",
+"pos": [
+1400,
+400
+],
+"size": 72,
+"weight": "bold",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s6/w:hop",
+"text": "… et hop.",
+"pos": [
+1400,
+500
+],
+"size": 72,
+"weight": "bold",
+"color": "ambre"
+}
+]
+},
+{
+"type": "doc",
+"start": "s7-0.2",
+"fond": "assets/ph_c1.jpg",
+"hauteur": 640,
+"largeur": 1600,
+"dy": -90,
+"entourer": "s8",
+"src": "assets/doc_accueil.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s7",
+"text": "Frais pour le vendeur : 0 €",
+"pos": [
+960,
+915
+],
+"size": 60
+},
+{
+"type": "source",
+"text": "Capture : vinted.fr, décembre 2026"
+}
+]
+},
+{
+"type": "video",
+"start": "s9-0.2",
+"debut": 3,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.3,
+"sujet": "paie",
+"src": "assets/paie.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s9",
+"text": "Gratuit pour vous.",
+"pos": [
+560,
+420
+],
+"size": 64,
+"weight": "bold",
+"color": "blanc",
+"out": "s11-0.1"
+},
+{
+"type": "texte",
+"at": "s11/w:quelquun",
+"text": "Quelqu’un paie.",
+"pos": [
+560,
+420
+],
+"size": 80,
+"weight": "black",
+"color": "ambre"
+}
+]
+},
+{
+"type": "photo",
+"start": "s12-0.2",
+"zoom": [
+1.05,
+1.2
+],
+"centre": [
+[
+0.5,
+0.45
+],
+[
+0.5,
+0.45
+]
+],
+"sujet": "siege",
+"credit": "Photo : Vinted, retouchée en ambiance de nuit",
+"impact": true,
+"src": "assets/ph_siege_nuit.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s12",
+"text": "Une seule encaisse.",
+"pos": [
+960,
+860
+],
+"size": 84,
+"weight": "black",
+"color": "blanc",
+"son": "aucun"
+}
+]
+},
+{
+"type": "doc",
+"start": "s13-0.2",
+"fond": "assets/ph_c6.jpg",
+"entourer": "s13/w:dix",
+"largeur": 1500,
+"hauteur": 640,
+"dy": -90,
+"src": "assets/cp_108.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s13/w:milliards",
+"text": "10,8 milliards d’euros vendus",
+"pos": [
+960,
+905
+],
+"size": 60
+},
+{
+"type": "source",
+"text": "Source : Vinted, « Financial results 2025 », communiqué du 9 avril 2026"
+}
+]
+},
+{
+"type": "video",
+"start": "s14-0.2",
+"debut": 0,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.35,
+"sujet": "chaussures",
+"src": "assets/chaussures.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s14",
+"text": "Combien Vinted a gardé ?",
+"pos": [
+960,
+800
+],
+"size": 80,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s15",
+"text": "On a lu les chiffres officiels.",
+"pos": [
+960,
+900
+],
+"size": 46,
+"weight": "medium",
+"color": "clair"
+}
+]
+},
+{
+"type": "photo",
+"start": "s17-0.3",
+"zoom": [
+1.0,
+1.7
+],
+"centre": [
+[
+0.5,
+0.5
+],
+[
+0.62,
+0.37
+]
+],
+"src": "assets/carte_vilnius.jpg",
+"elements": [
+{
+"type": "bandeau",
+"at": "s18",
+"kicker": "2008",
+"title": "Vilnius, Lituanie"
+}
+]
+},
+{
+"type": "video",
+"start": "s19-0.2",
+"debut": 0,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.15,
+"sujet": "cartons",
+"src": "assets/cartons.mp4",
+"elements": [
+{
+"type": "bandeau",
+"at": "s19",
+"kicker": "MILDA MITKUTÉ",
+"title": "Un déménagement, trop de vêtements"
+}
+]
+},
+{
+"type": "video",
+"start": "s20-0.2",
+"debut": 11,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.12,
+"sujet": "robe",
+"src": "assets/robe_femme.mp4",
+"elements": [
+{
+"type": "bandeau",
+"at": "s20",
+"kicker": "AVEC JUSTAS JANAUSKAS",
+"title": "Un site pour les vendre"
+}
+]
+},
+{
+"type": "doc",
+"start": "s22-0.2",
+"fond": "assets/ph_c1.jpg",
+"entourer": "s22/w:numéro",
+"largeur": 1500,
+"hauteur": 640,
+"dy": -50,
+"src": "assets/pr_ifm.png",
+"elements": [
+{
+"type": "source",
+"text": "Source : Institut français de la mode (IFM), via FashionUnited, 15 mai 2025"
+}
+]
+},
+{
+"type": "fond",
+"start": "s23-0.3",
+"fond": "assets/ph_c1.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s23-0.2",
+"text": "VENTES DE MODE EN FRANCE, EN VOLUME · DÉBUT 2025",
+"pos": [
+130,
+250
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6,
+"anchor": "lm"
+},
+{
+"type": "etapes",
+"y": 400,
+"items": [
+{
+"at": "s23-0.1",
+"text": "Vinted"
+},
+{
+"at": "s23+0.2",
+"text": "Amazon"
+},
+{
+"at": "s24",
+"text": "Kiabi"
+}
+]
+},
+{
+"type": "source",
+"text": "Source : IFM, via FashionUnited, 15 mai 2025"
+}
+]
+},
+{
+"type": "video",
+"start": "s25-0.2",
+"debut": 7,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.35,
+"sujet": "garcon",
+"src": "assets/garcon.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s26",
+"text": "Vinted a failli disparaître.",
+"pos": [
+960,
+880
+],
+"size": 72,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "fond",
+"start": "s27-0.3",
+"impact": true,
+"fond": "assets/ph_c4.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s27",
+"text": "SECRET N°1",
+"pos": [
+960,
+430
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s27+0.3",
+"text": "Les neuf mois",
+"pos": [
+960,
+560
+],
+"size": 110,
+"weight": "black",
+"color": "blanc",
+"son": "aucun"
+}
+]
+},
+{
+"type": "doc",
+"start": "s28-0.2",
+"fond": "assets/ph_c3.jpg",
+"entourer": "s28/w:mai",
+"largeur": 1500,
+"hauteur": 640,
+"dy": -50,
+"src": "assets/pr_mai.png",
+"elements": [
+{
+"type": "source",
+"text": "Source : Journal du Net, entretien avec Thomas Plantenga, 15 juillet 2019"
+}
+]
+},
+{
+"type": "video",
+"start": "s30-0.2",
+"debut": 0,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.35,
+"sujet": "etiq",
+"src": "assets/etiq.mp4",
+"elements": [
+{
+"type": "bandeau",
+"at": "s30",
+"kicker": "THOMAS PLANTENGA, PATRON DE VINTED",
+"title": "Ce qu’il trouve en arrivant"
+}
+]
+},
+{
+"type": "doc",
+"start": "s31-0.2",
+"fond": "assets/ph_c3.jpg",
+"entourer": "s32",
+"largeur": 1500,
+"hauteur": 640,
+"dy": -50,
+"impact": true,
+"src": "assets/pr_9mois.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s33",
+"text": "9 mois",
+"pos": [
+960,
+905
+],
+"size": 70
+},
+{
+"type": "source",
+"text": "Source : Journal du Net, entretien avec Thomas Plantenga, 15 juillet 2019"
+}
+]
+},
+{
+"type": "fond",
+"start": "s34-0.2",
+"fond": "assets/ph_c3.jpg",
+"elements": [
+{
+"type": "barres",
+"at": "s34-0.1",
+"kicker": "EFFECTIFS DE VINTED",
+"title": "La cure d’austérité",
+"items": [
+{
+"at": "s34/w:deux",
+"value": 250,
+"label": "Avant",
+"color": [
+176,
+172,
+163
+],
+"decimals": 0
+},
+{
+"at": "s34+1.4",
+"value": 150,
+"label": "Après",
+"decimals": 0
+}
+]
+},
+{
+"type": "source",
+"text": "Source : Journal du Net, 15 juillet 2019"
+}
+]
+},
+{
+"type": "video",
+"start": "s35-0.2",
+"debut": 0,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.45,
+"sujet": "emballe",
+"src": "assets/emballe.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s35/w:qui",
+"text": "Qui va payer ?",
+"pos": [
+960,
+540
+],
+"size": 120,
+"weight": "black",
+"color": "blanc",
+"son": "aucun"
+}
+]
+},
+{
+"type": "video",
+"start": "s36-0.2",
+"debut": 5,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.35,
+"sujet": "ruban",
+"src": "assets/ruban.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s36/w:vendeur",
+"text": "Le vendeur ?",
+"pos": [
+960,
+860
+],
+"size": 84,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "doc",
+"start": "s38-0.2",
+"fond": "assets/ph_c7.jpg",
+"entourer": "s40",
+"largeur": 1500,
+"hauteur": 640,
+"dy": -70,
+"impact": true,
+"src": "assets/pr_acheteur.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s39",
+"text": "Le vendeur : 0 €",
+"pos": [
+560,
+905
+],
+"size": 60,
+"out": "s40-0.1"
+},
+{
+"type": "cartouche",
+"at": "s40",
+"text": "C’est l’acheteur qui paie",
+"pos": [
+960,
+905
+],
+"size": 60
+},
+{
+"type": "source",
+"text": "Source : Économie Matin, 20 janvier 2021"
+}
+]
+},
+{
+"type": "video",
+"start": "s41-0.2",
+"debut": 3,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.12,
+"sujet": "robe",
+"src": "assets/robe.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s42/w:quelques",
+"text": "Quelques euros…",
+"pos": [
+960,
+900
+],
+"size": 64,
+"weight": "bold",
+"color": "blanc"
+}
+]
+},
+{
+"type": "video",
+"start": "s44-0.2",
+"debut": 3,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.35,
+"sujet": "chaussures",
+"src": "assets/chaussures.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s44/w:gratuit",
+"text": "Gratuit = on vide l’armoire",
+"pos": [
+960,
+860
+],
+"size": 76,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "photo",
+"start": "s46-0.2",
+"zoom": [
+1.0,
+3.2
+],
+"centre": [
+[
+0.5,
+0.5
+],
+[
+0.55,
+0.69
+]
+],
+"sujet": "siege",
+"credit": "Photo : Vinted",
+"src": "assets/ph_siege.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s46",
+"text": "LES BUREAUX DE VINTED",
+"pos": [
+960,
+120
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6,
+"out": "s47"
+}
+]
+},
+{
+"type": "doc",
+"start": "s48-0.2",
+"fond": "assets/ph_c3.jpg",
+"entourer": "s48/w:Hello",
+"hauteur": 600,
+"largeur": 1300,
+"dy": -110,
+"credit": "Photo : Vinted (agrandissement)",
+"src": "assets/doc_vitrine.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s49",
+"text": "« Bonjour, la protection acheteurs »",
+"pos": [
+960,
+900
+],
+"size": 50
+},
+{
+"type": "cartouche",
+"at": "s51",
+"text": "= les frais",
+"pos": [
+960,
+1000
+],
+"size": 56
+}
+]
+},
+{
+"type": "fond",
+"start": "s52-0.3",
+"impact": true,
+"fond": "assets/ph_c4.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s52",
+"text": "SECRET N°2",
+"pos": [
+960,
+430
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s52+0.3",
+"text": "Moins c’est cher, plus on paie",
+"pos": [
+960,
+560
+],
+"size": 110,
+"weight": "black",
+"color": "blanc",
+"son": "aucun"
+}
+]
+},
+{
+"type": "fond",
+"start": "s53-0.2",
+"fond": "assets/ph_c4.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s53",
+"text": "LA RÈGLE OFFICIELLE DE VINTED",
+"pos": [
+960,
+300
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s54/w:cinq",
+"text": "5 % du prix",
+"pos": [
+620,
+500
+],
+"size": 110,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s54/w:plus",
+"text": "+",
+"pos": [
+1010,
+500
+],
+"size": 110,
+"weight": "black",
+"color": "ambre"
+},
+{
+"type": "texte",
+"at": "s54/w:soixante",
+"text": "0,70 €",
+"pos": [
+1330,
+500
+],
+"size": 110,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s55",
+"text": "Obligatoire, et payé par l’acheteur",
+"pos": [
+960,
+690
+],
+"size": 52,
+"weight": "semibold",
+"color": "clair"
+},
+{
+"type": "source",
+"text": "Source : centre d’aide Vinted, « Frais Vinted » (vinted.fr/help/342) : règle générale"
+}
+]
+},
+{
+"type": "doc",
+"start": "s56-0.2",
+"fond": "assets/ph_c1.jpg",
+"largeur": 1600,
+"hauteur": 720,
+"dy": -40,
+"entourer": "s57/w:vraies",
+"src": "assets/doc_annonces.png",
+"elements": [
+{
+"type": "source",
+"text": "Capture : vinted.fr, décembre 2026 (visage flouté par nos soins)"
+}
+]
+},
+{
+"type": "doc",
+"start": "s58-0.2",
+"entourer": "s59",
+"fond": "assets/ph_c1.jpg",
+"largeur": 1000,
+"hauteur": 860,
+"dy": -40,
+"src": "assets/doc_manteau.png",
+"elements": [
+{
+"type": "texte",
+"at": "s58",
+"text": "PRIX AFFICHÉ",
+"pos": [
+330,
+420
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s58/w:vingt",
+"text": "27,50 €",
+"pos": [
+330,
+510
+],
+"size": 88,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s59",
+"text": "L’ACHETEUR PAIE",
+"pos": [
+1590,
+420
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s59/w:vingt",
+"text": "29,58 €",
+"pos": [
+1590,
+510
+],
+"size": 88,
+"weight": "black",
+"color": "ambre"
+},
+{
+"type": "texte",
+"at": "s60",
+"text": "+7,6 %",
+"pos": [
+1590,
+630
+],
+"size": 60,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "source",
+"text": "Capture : vinted.fr, décembre 2026"
+}
+]
+},
+{
+"type": "doc",
+"start": "s61-0.2",
+"entourer": "s62",
+"fond": "assets/ph_c1.jpg",
+"largeur": 1000,
+"hauteur": 860,
+"dy": -40,
+"src": "assets/doc_5e.png",
+"elements": [
+{
+"type": "texte",
+"at": "s61",
+"text": "PRIX AFFICHÉ",
+"pos": [
+330,
+420
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s61/w:cinq",
+"text": "5,00 €",
+"pos": [
+330,
+510
+],
+"size": 88,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s62",
+"text": "L’ACHETEUR PAIE",
+"pos": [
+1590,
+420
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s62/w:cinq",
+"text": "5,95 €",
+"pos": [
+1590,
+510
+],
+"size": 88,
+"weight": "black",
+"color": "ambre"
+},
+{
+"type": "texte",
+"at": "s64",
+"text": "+19 %",
+"pos": [
+1590,
+640
+],
+"size": 84,
+"weight": "black",
+"color": "blanc",
+"son": "ching"
+},
+{
+"type": "source",
+"text": "Capture : vinted.fr, décembre 2026"
+}
+]
+},
+{
+"type": "fond",
+"start": "s65-0.2",
+"fond": "assets/ph_c1.jpg",
+"elements": [
+{
+"type": "tableau",
+"at": "s65-0.1",
+"kicker": "LES CINQ ANNONCES DE LA PAGE",
+"title": "Moins c’est cher, plus les frais pèsent",
+"hauteur": 96,
+"y": 390,
+"colonnes": [
+"Prix affiché",
+"Prix payé",
+"Frais",
+"En plus"
+],
+"lignes": [
+{
+"at": "s65+0.3",
+"cells": [
+"27,50 €",
+"29,58 €",
+"2,08 €",
+"+7,6 %"
+]
+},
+{
+"at": "s65+0.7",
+"cells": [
+"15,00 €",
+"16,45 €",
+"1,45 €",
+"+9,7 %"
+]
+},
+{
+"at": "s65+1.1",
+"cells": [
+"8,00 €",
+"9,10 €",
+"1,10 €",
+"+13,8 %"
+]
+},
+{
+"at": "s65+1.5",
+"cells": [
+"7,00 €",
+"8,05 €",
+"1,05 €",
+"+15 %"
+]
+},
+{
+"at": "s65+1.9",
+"cells": [
+"5,00 €",
+"5,95 €",
+"0,95 €",
+"+19 %"
+],
+"fort": true
+}
+]
+},
+{
+"type": "source",
+"text": "Source : annonces vinted.fr, décembre 2026 · Calcul : L’Envers du Business"
+}
+]
+},
+{
+"type": "video",
+"start": "s67-0.2",
+"debut": 3,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.25,
+"sujet": "etiq",
+"src": "assets/etiq.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s67/w:livraison",
+"text": "+ la livraison",
+"pos": [
+1380,
+860
+],
+"size": 80,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "video",
+"start": "s68-0.2",
+"debut": 9,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.3,
+"sujet": "garcon",
+"src": "assets/garcon_pres.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s68",
+"text": "Du vol ?",
+"pos": [
+1380,
+440
+],
+"size": 84,
+"weight": "black",
+"color": "blanc",
+"out": "s69-0.1"
+},
+{
+"type": "texte",
+"at": "s69",
+"text": "Non.",
+"pos": [
+1380,
+440
+],
+"size": 110,
+"weight": "black",
+"color": "ambre",
+"son": "aucun"
+}
+]
+},
+{
+"type": "fond",
+"start": "s71-0.2",
+"fond": "assets/ph_c4.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s71-0.1",
+"text": "L’ACHETEUR PEUT ÊTRE REMBOURSÉ SI L’ARTICLE",
+"pos": [
+130,
+270
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6,
+"anchor": "lm"
+},
+{
+"type": "etapes",
+"y": 430,
+"items": [
+{
+"at": "s71/w:narrive",
+"text": "n’arrive pas"
+},
+{
+"at": "s71/w:abîmé",
+"text": "est abîmé pendant le transport"
+},
+{
+"at": "s71/w:correspond",
+"text": "ne correspond pas à l’annonce"
+}
+]
+},
+{
+"type": "source",
+"text": "Source : centre d’aide Vinted (vinted.fr/help/550), sous conditions"
+}
+]
+},
+{
+"type": "doc",
+"start": "s72-0.2",
+"fond": "assets/ph_c6.jpg",
+"entourer": "s73/w:lUFC",
+"largeur": 1500,
+"hauteur": 640,
+"dy": -50,
+"impact": true,
+"src": "assets/pr_ufc1.png",
+"elements": [
+{
+"type": "source",
+"text": "Source : quechoisir.org, 18 mai 2021"
+}
+]
+},
+{
+"type": "doc",
+"start": "s74-0.2",
+"fond": "assets/ph_c6.jpg",
+"entourer": "s74/w:frais",
+"largeur": 1500,
+"hauteur": 640,
+"dy": -50,
+"src": "assets/pr_ufc2.png",
+"elements": [
+{
+"type": "source",
+"text": "Source : quechoisir.org, 18 mai 2021 (accusation de l’association, non jugée à notre connaissance)"
+}
+]
+},
+{
+"type": "video",
+"start": "s75-0.2",
+"debut": 6,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.5,
+"sujet": "emballe",
+"src": "assets/emballe.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s75",
+"text": "Vinted dit avoir clarifié son site.",
+"pos": [
+960,
+480
+],
+"size": 60,
+"weight": "bold",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s76/w:aucun",
+"text": "Aucun jugement publié à ce jour",
+"pos": [
+960,
+600
+],
+"size": 64,
+"weight": "black",
+"color": "ambre"
+},
+{
+"type": "source",
+"text": "Vérifié le 21 décembre 2026"
+}
+]
+},
+{
+"type": "fond",
+"start": "s77-0.3",
+"impact": true,
+"fond": "assets/ph_c4.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s77",
+"text": "SECRET N°3",
+"pos": [
+960,
+430
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s77+0.3",
+"text": "Dix euros sur cent",
+"pos": [
+960,
+560
+],
+"size": 110,
+"weight": "black",
+"color": "blanc",
+"son": "aucun"
+}
+]
+},
+{
+"type": "fond",
+"start": "s78-0.2",
+"fond": "assets/ph_c6.jpg",
+"elements": [
+{
+"type": "barres",
+"at": "s78",
+"kicker": "VENDU SUR VINTED",
+"title": "Des petits frais, un volume énorme",
+"items": [
+{
+"at": "s79-0.2",
+"value": 7.3,
+"label": "2024",
+"unit": " Md€",
+"color": [
+176,
+172,
+163
+]
+},
+{
+"at": "s79/w:dix",
+"value": 10.8,
+"label": "2025",
+"unit": " Md€"
+}
+]
+},
+{
+"type": "texte",
+"at": "s80",
+"text": "+47 % en un an",
+"pos": [
+1500,
+900
+],
+"size": 76,
+"weight": "black",
+"color": "ambre"
+},
+{
+"type": "source",
+"text": "Source : Vinted, « Financial results 2025 », communiqué du 9 avril 2026"
+}
+]
+},
+{
+"type": "doc",
+"start": "s81-0.2",
+"fond": "assets/ph_c6.jpg",
+"entourer": "s81/w:milliard-0.6",
+"largeur": 1500,
+"hauteur": 640,
+"dy": -90,
+"src": "assets/cp_11.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s81/w:milliard",
+"text": "1,1 milliard € de chiffre d’affaires",
+"pos": [
+960,
+905
+],
+"size": 60
+},
+{
+"type": "source",
+"text": "Source : Vinted, « Financial results 2025 », communiqué du 9 avril 2026"
+}
+]
+},
+{
+"type": "fond",
+"start": "s82-0.2",
+"fond": "assets/ph_c6.jpg",
+"elements": [
+{
+"type": "barres",
+"at": "s82",
+"kicker": "FAITES LA DIVISION",
+"title": "Quand 100 € changent de main",
+"items": [
+{
+"at": "s83",
+"value": 100,
+"label": "Vendu sur le site",
+"unit": " €",
+"decimals": 0,
+"color": [
+176,
+172,
+163
+]
+},
+{
+"at": "s84",
+"value": 10,
+"label": "Entre chez Vinted (environ)",
+"unit": " €",
+"decimals": 0
+}
+]
+},
+{
+"type": "source",
+"text": "Calcul : 1,1 Md€ ÷ 10,8 Md€ ≈ 10 %. Source : Vinted, « Financial results 2025 », communiqué du 9 avril 2026"
+}
+]
+},
+{
+"type": "fond",
+"start": "s85-0.2",
+"fond": "assets/ph_c3.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s85",
+"text": "PAS SEULEMENT LES FRAIS",
+"pos": [
+130,
+300
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6,
+"anchor": "lm"
+},
+{
+"type": "etapes",
+"y": 460,
+"items": [
+{
+"at": "s86/w:deux",
+"text": "La machine à colis"
+},
+{
+"at": "s86/w:machines+0.7",
+"text": "La machine à paiement"
+}
+]
+}
+]
+},
+{
+"type": "video",
+"start": "s87-0.2",
+"debut": 4,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.2,
+"sujet": "cartons",
+"src": "assets/cartons.mp4",
+"elements": [
+{
+"type": "bandeau",
+"at": "s88",
+"kicker": "LES COLIS",
+"title": "Vinted Go : ses casiers, son réseau"
+}
+]
+},
+{
+"type": "doc",
+"start": "s89-0.2",
+"fond": "assets/ph_c6.jpg",
+"entourer": "s89/w:sept",
+"largeur": 1500,
+"hauteur": 640,
+"dy": -50,
+"src": "assets/pr_go.png",
+"elements": [
+{
+"type": "source",
+"text": "Source : CM-CM, 17 août 2026"
+}
+]
+},
+{
+"type": "fond",
+"start": "s90-0.2",
+"fond": "assets/ph_c6.jpg",
+"elements": [
+{
+"type": "tableau",
+"at": "s90-0.1",
+"kicker": "LE TRANSPORT",
+"title": "Qui touche l’argent du colis ?",
+"premiere": 0.55,
+"hauteur": 130,
+"y": 450,
+"colonnes": [
+"Le colis part avec…",
+"L’argent va…"
+],
+"lignes": [
+{
+"at": "s90/w:transporteur",
+"cells": [
+"Un transporteur extérieur",
+"au transporteur"
+]
+},
+{
+"at": "s91",
+"cells": [
+"Vinted Go",
+"à Vinted"
+],
+"fort": true
+}
+]
+}
+]
+},
+{
+"type": "video",
+"start": "s93-0.2",
+"debut": 6,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.2,
+"sujet": "paie",
+"src": "assets/paie.mp4",
+"elements": [
+{
+"type": "bandeau",
+"at": "s93",
+"kicker": "LE PORTE-MONNAIE",
+"title": "Vinted Pay"
+}
+]
+},
+{
+"type": "doc",
+"start": "s94-0.2",
+"fond": "assets/ph_c1.jpg",
+"largeur": 560,
+"hauteur": 900,
+"dy": 0,
+"credit": "Application Vinted (visuel de présentation)",
+"src": "assets/doc_app.png",
+"elements": [
+{
+"type": "texte",
+"at": "s94",
+"text": "1. VOUS VENDEZ",
+"pos": [
+360,
+400
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s94/w:largent",
+"text": "L’argent arrive",
+"pos": [
+360,
+480
+],
+"size": 54,
+"weight": "bold",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s95",
+"text": "2. VOUS ACHETEZ",
+"pos": [
+1560,
+400
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s95/w:repartir",
+"text": "L’argent repart",
+"pos": [
+1560,
+480
+],
+"size": 54,
+"weight": "bold",
+"color": "ambre"
+},
+{
+"type": "texte",
+"at": "s95/w:autre",
+"text": "sans quitter Vinted",
+"pos": [
+1560,
+555
+],
+"size": 44,
+"weight": "medium",
+"color": "clair"
+}
+]
+},
+{
+"type": "doc",
+"start": "s96-0.2",
+"fond": "assets/ph_c7.jpg",
+"entourer": "s96/w:payer",
+"largeur": 1500,
+"hauteur": 640,
+"dy": -90,
+"src": "assets/pr_pay.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s96/w:payer",
+"text": "Payer moins cher les intermédiaires, en dépendre moins",
+"pos": [
+960,
+880
+],
+"size": 46
+},
+{
+"type": "source",
+"text": "Source : communiqué de Vinted, cité par Ecommerce News, 9 avril 2026"
+}
+]
+},
+{
+"type": "video",
+"start": "s97-0.2",
+"debut": 9,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.35,
+"sujet": "cartons",
+"src": "assets/cartons.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s98",
+"text": "Et c’est là que ça devient étrange.",
+"pos": [
+960,
+880
+],
+"size": 64,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "doc",
+"start": "s99-0.2",
+"fond": "assets/ph_c6.jpg",
+"entourer": "s99/w:soixante",
+"largeur": 1500,
+"hauteur": 640,
+"dy": -90,
+"impact": true,
+"src": "assets/cp_62.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s99/w:soixante",
+"text": "62 millions € de bénéfice net",
+"pos": [
+960,
+905
+],
+"size": 60
+},
+{
+"type": "source",
+"text": "Source : Vinted, « Financial results 2025 », communiqué du 9 avril 2026"
+}
+]
+},
+{
+"type": "fond",
+"start": "s101-0.2",
+"fond": "assets/ph_c6.jpg",
+"elements": [
+{
+"type": "barres",
+"at": "s101-0.1",
+"y": 440,
+"kicker": "CE QUI RESTE À LA FIN",
+"title": "Pour 100 € vendus sur le site",
+"items": [
+{
+"at": "s101+0.1",
+"value": 100,
+"label": "Ventes",
+"unit": " €",
+"decimals": 0,
+"color": [
+122,
+119,
+112
+]
+},
+{
+"at": "s101+0.9",
+"value": 10,
+"label": "Chiffre d’affaires (environ)",
+"unit": " €",
+"decimals": 0,
+"color": [
+176,
+172,
+163
+]
+},
+{
+"at": "s102",
+"value": 0.57,
+"label": "Bénéfice",
+"unit": " €",
+"decimals": 2
+}
+]
+},
+{
+"type": "source",
+"text": "Calcul : 62 M€ ÷ 10,8 Md€ ≈ 0,57 %. Source : Vinted, « Financial results 2025 », communiqué du 9 avril 2026"
+}
+]
+},
+{
+"type": "fond",
+"start": "s103-0.2",
+"fond": "assets/ph_c4.jpg",
+"elements": [
+{
+"type": "courbe",
+"at": "s103-0.1",
+"duree": 1.8,
+"kicker": "BÉNÉFICE NET DE VINTED",
+"title": "En millions d’euros",
+"decimals": 1,
+"points": [
+{
+"label": "2023",
+"value": 17.8
+},
+{
+"label": "2024",
+"value": 76.7
+},
+{
+"label": "2025",
+"value": 62.0
+}
+]
+},
+{
+"type": "source",
+"text": "Sources : Retail Gazette (résultats 2024) ; Vinted, « Financial results 2025 »"
+}
+]
+},
+{
+"type": "doc",
+"start": "s104+0.6",
+"fond": "assets/ph_c4.jpg",
+"entourer": "s104+1.2",
+"largeur": 1500,
+"hauteur": 640,
+"dy": -80,
+"src": "assets/pr_baisse.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s104+1.4",
+"text": "Bénéfice : −19 %",
+"pos": [
+600,
+905
+],
+"size": 56
+},
+{
+"type": "cartouche",
+"at": "s104/w:trente",
+"text": "Ventes de Vinted : +38 %",
+"pos": [
+1330,
+905
+],
+"size": 56,
+"color": "blanc"
+},
+{
+"type": "source",
+"text": "Source : La Télé, d’après le communiqué du 9 avril 2026"
+}
+]
+},
+{
+"type": "photo",
+"start": "s105-0.2",
+"zoom": [
+1.0,
+1.08
+],
+"degrade_gauche": true,
+"src": "assets/carte_invest.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s105",
+"text": "OÙ PART L’ARGENT ?",
+"pos": [
+130,
+250
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6,
+"anchor": "lm"
+},
+{
+"type": "etapes",
+"y": 380,
+"items": [
+{
+"at": "s106/w:lAllemagne",
+"text": "L’Allemagne"
+},
+{
+"at": "s106/w:nouvelles",
+"text": "Nouvelles catégories"
+},
+{
+"at": "s106/w:colis",
+"text": "Colis : Espagne, Portugal"
+},
+{
+"at": "s106/w:système",
+"text": "Vinted Pay"
+}
+]
+},
+{
+"type": "source",
+"text": "Source : Vinted, « Financial results 2025 », communiqué du 9 avril 2026"
+}
+]
+},
+{
+"type": "video",
+"start": "s107-0.2",
+"debut": 7.5,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.5,
+"sujet": "paie",
+"src": "assets/paie.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s107",
+"text": "NOTRE LECTURE",
+"pos": [
+960,
+380
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s108/w:gagner",
+"text": "Gagner peu aujourd’hui,",
+"pos": [
+960,
+500
+],
+"size": 76,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s108/w:devenir",
+"text": "être incontournable demain.",
+"pos": [
+960,
+610
+],
+"size": 76,
+"weight": "black",
+"color": "ambre"
+}
+]
+},
+{
+"type": "fond",
+"start": "s109-0.2",
+"fond": "assets/ph_c1.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s109/w:vendeurs",
+"text": "Vendeurs",
+"pos": [
+330,
+440
+],
+"size": 72,
+"weight": "bold",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s109/w:acheteurs",
+"text": "Acheteurs",
+"pos": [
+770,
+440
+],
+"size": 72,
+"weight": "bold",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s109/w:colis",
+"text": "Colis",
+"pos": [
+1180,
+440
+],
+"size": 72,
+"weight": "bold",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s109/w:largent",
+"text": "Argent",
+"pos": [
+1560,
+440
+],
+"size": 72,
+"weight": "bold",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s109/w:même",
+"text": "Au même endroit.",
+"pos": [
+960,
+600
+],
+"size": 64,
+"weight": "semibold",
+"color": "clair"
+},
+{
+"type": "texte",
+"at": "s110",
+"text": "Qui va partir ?",
+"pos": [
+960,
+770
+],
+"size": 120,
+"weight": "black",
+"color": "ambre"
+}
+]
+},
+{
+"type": "photo",
+"start": "s111-0.3",
+"zoom": [
+1.0,
+1.15
+],
+"centre": [
+[
+0.5,
+0.5
+],
+[
+0.7,
+0.45
+]
+],
+"sat": 0.85,
+"bri": 0.85,
+"assombrir": 0.15,
+"impact": true,
+"src": "assets/ph_amies.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s111/w:gagne",
+"text": "Qui gagne vraiment ?",
+"pos": [
+700,
+930
+],
+"size": 96,
+"weight": "black",
+"color": "blanc",
+"son": "aucun"
+}
+]
+},
+{
+"type": "photo",
+"start": "s112-0.2",
+"zoom": [
+1.0,
+1.12
+],
+"sat": 0.85,
+"bri": 0.8,
+"assombrir": 0.3,
+"src": "assets/ph_pull.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s112",
+"text": "UN PULL À 20 €",
+"pos": [
+960,
+430
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s113/w:touchez",
+"text": "Vous : + 20 €",
+"pos": [
+960,
+560
+],
+"size": 120,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "video",
+"start": "s114-0.2",
+"debut": 9,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.55,
+"sujet": "ruban",
+"src": "assets/ruban.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s114",
+"text": "L’ACHETEUR PAIE",
+"pos": [
+960,
+700
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s114/w:vingt",
+"text": "21,70 €",
+"pos": [
+960,
+810
+],
+"size": 120,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s114/w:livraison",
+"text": "+ la livraison",
+"pos": [
+960,
+930
+],
+"size": 52,
+"weight": "semibold",
+"color": "clair"
+},
+{
+"type": "source",
+"text": "Calcul : 20 € × 5 % + 0,70 €"
+}
+]
+},
+{
+"type": "fond",
+"start": "s115-0.2",
+"fond": "assets/ph_c7.jpg",
+"elements": [
+{
+"type": "repartition",
+"at": "s115-0.1",
+"kicker": "UN PULL À 20 €",
+"title": "Où vont les 21,70 € de l’acheteur ?",
+"decimals": 2,
+"y": 400,
+"items": [
+{
+"at": "s115/w:euro",
+"value": 1.7,
+"label": "Vinted"
+},
+{
+"at": "s115",
+"value": 20,
+"label": "Vous",
+"color": [
+176,
+172,
+163
+]
+}
+]
+},
+{
+"type": "texte",
+"at": "s116",
+"text": "Et 1,70 € de plus… à chaque nouvelle vente à ce prix.",
+"pos": [
+960,
+850
+],
+"size": 50,
+"weight": "bold",
+"color": "blanc"
+},
+{
+"type": "source",
+"text": "Calcul : 20 € × 5 % + 0,70 €, hors livraison"
+}
+]
+},
+{
+"type": "video",
+"start": "s119-0.2",
+"debut": 6,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.2,
+"sujet": "couple",
+"src": "assets/couple.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s119/w:perdant",
+"text": "Le perdant ?",
+"pos": [
+960,
+900
+],
+"size": 84,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "doc",
+"start": "s120",
+"fond": "assets/ph_c2.jpg",
+"entourer": "s121/w:content",
+"largeur": 1500,
+"hauteur": 640,
+"dy": -50,
+"src": "assets/pr_49.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s121/w:content",
+"text": "49 % seraient contents",
+"pos": [
+960,
+905
+],
+"size": 60
+},
+{
+"type": "source",
+"text": "Étude Kantar pour eBay, 15 décembre 2026 (Français de 16 à 64 ans)"
+}
+]
+},
+{
+"type": "video",
+"start": "s122-0.2",
+"debut": 3,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.45,
+"sujet": "emballe",
+"src": "assets/emballe.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s122",
+"text": "AVANT DE VENDRE",
+"pos": [
+960,
+430
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s122/w:deux",
+"text": "2 choses à retenir",
+"pos": [
+960,
+560
+],
+"size": 100,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "doc",
+"start": "s123+1.0",
+"entourer": "s124",
+"fond": "assets/ph_c1.jpg",
+"largeur": 1000,
+"hauteur": 860,
+"dy": -40,
+"src": "assets/doc_5e.png",
+"elements": [
+{
+"type": "texte",
+"at": "s123+1.2",
+"text": "VOUS AFFICHEZ",
+"pos": [
+330,
+420
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s124-0.1",
+"text": "5,00 €",
+"pos": [
+330,
+510
+],
+"size": 88,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s124/w:coûte",
+"text": "L’ACHETEUR VOIT",
+"pos": [
+1590,
+420
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s124/w:presque",
+"text": "5,95 €",
+"pos": [
+1590,
+510
+],
+"size": 88,
+"weight": "black",
+"color": "ambre"
+},
+{
+"type": "texte",
+"at": "s124/w:livraison",
+"text": "+ livraison",
+"pos": [
+1590,
+620
+],
+"size": 48,
+"weight": "semibold",
+"color": "clair"
+},
+{
+"type": "source",
+"text": "Capture : vinted.fr, décembre 2026"
+}
+]
+},
+{
+"type": "fond",
+"start": "s126-0.2",
+"fond": "assets/ph_c7.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s126",
+"text": "VENTES TRANSMISES AU FISC À PARTIR DE",
+"pos": [
+960,
+300
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s127/w:trente",
+"text": "30 ventes",
+"pos": [
+560,
+520
+],
+"size": 110,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s127/w:ou",
+"text": "ou",
+"pos": [
+960,
+520
+],
+"size": 60,
+"weight": "bold",
+"color": "ambre"
+},
+{
+"type": "texte",
+"at": "s127/w:deux",
+"text": "2 000 €",
+"pos": [
+1340,
+520
+],
+"size": 110,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s127/w:lannée",
+"text": "dans l’année",
+"pos": [
+960,
+680
+],
+"size": 50,
+"weight": "semibold",
+"color": "clair"
+},
+{
+"type": "source",
+"text": "Source : centre d’aide Vinted, « DAC7 » (vinted.fr/help/1149) ; seuils sur l’année civile"
+}
+]
+},
+{
+"type": "doc",
+"start": "s128-0.2",
+"fond": "assets/ph_c7.jpg",
+"entourer": "s128/w:revendre",
+"largeur": 1500,
+"hauteur": 640,
+"dy": -70,
+"src": "assets/pr_impot.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s128/w:imposable-0.6",
+"text": "En général, pas imposable",
+"pos": [
+960,
+910
+],
+"size": 60
+},
+{
+"type": "source",
+"text": "Source : impots.gouv.fr, consulté en décembre 2026"
+}
+]
+},
+{
+"type": "video",
+"start": "s129-0.3",
+"debut": 1,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.45,
+"sujet": "chaussures",
+"src": "assets/chaussures.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s130/w:vende",
+"text": "Tout le monde vend.",
+"pos": [
+960,
+480
+],
+"size": 92,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s131",
+"text": "C’est l’acheteur qui paie.",
+"pos": [
+960,
+610
+],
+"size": 92,
+"weight": "black",
+"color": "ambre",
+"son": "impact"
+}
+]
+},
+{
+"type": "video",
+"start": "s132-0.2",
+"debut": 10,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.25,
+"sujet": "couple",
+"src": "assets/couple.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s132/w:pire",
+"text": "Votre pire cadeau ?",
+"pos": [
+960,
+860
+],
+"size": 84,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s133",
+"text": "Dites-le en commentaire",
+"pos": [
+960,
+960
+],
+"size": 46,
+"weight": "medium",
+"color": "clair"
+}
+]
+},
+{
+"type": "photo",
+"start": "s134-0.2",
+"zoom": [
+1.0,
+1.1
+],
+"sat": 0.8,
+"bri": 0.8,
+"assombrir": 0.45,
+"src": "assets/p_entrepot.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s134/w:prochaine",
+"text": "PROCHAINE VIDÉO",
+"pos": [
+960,
+400
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s134/w:Costco",
+"text": "Costco",
+"pos": [
+960,
+530
+],
+"size": 150,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s135",
+"text": "Presque rien… sur ce qu’il vend.",
+"pos": [
+960,
+680
+],
+"size": 60,
+"weight": "bold",
+"color": "ambre"
+}
+]
+}
+]
 }

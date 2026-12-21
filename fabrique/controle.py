@@ -5,7 +5,7 @@ import sys, os, json, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from temps import resolve; import sons
 D = sys.argv[1]; SC = json.load(open(os.path.join(D, 'scenes.json'))); TIM = json.load(open(os.path.join(D, 'timings.json')))
 MAX_PART, MIN_PREUVES, MAX_SONS, MIN_ANALYSES = 8, 20, 8, 4
-S = SC['scenes']; DUR = TIM[-1]['end']; st = [resolve(s['start'], TIM) for s in S] + [DUR]
+S = SC['scenes']; DUR = TIM[-1]['end']; st = [resolve(s['start'], TIM) for s in S] + [DUR + 1]
 duree = collections.Counter(); passages = collections.Counter(); limite = {}; preuves = analyses = 0
 for s, a, b in zip(S, st, st[1:]):
     typ = s.get('type', 'photo')
@@ -14,6 +14,22 @@ for s, a, b in zip(S, st, st[1:]):
         k = s.get('sujet') or s['src']; duree[k] += b - a; passages[k] += 1; limite[k] = 3 if typ == 'video' else 2   # une vidéo peut revenir une fois de plus, à un autre moment du clip
     analyses += any(e['type'] in ('tableau', 'courbe', 'repartition', 'barres', 'stats', 'etapes') for e in s.get('elements', []))
 ko = []
+# repères de temps : chaque élément doit tomber dans son plan, et « sN/w:mot » dans la phrase N
+def refs(o):
+    if isinstance(o, dict):
+        for k, v in o.items():
+            if k in ('at', 'out', 'at_fin', 'dim_at', 'entourer', 'monter') : yield k, v
+            else: yield from refs(v)
+    elif isinstance(o, list):
+        for v in o: yield from refs(v)
+err = []
+for i, (s, a, b) in enumerate(zip(S, st, st[1:])):
+    if b <= a: err.append(f'plan {i} ({s["start"]}) : durée négative')
+    for k, r in refs(s):
+        try: t = resolve(r, TIM)
+        except (KeyError, IndexError): err.append(f'plan {i} ({s["start"]}) : repère introuvable {r}'); continue
+        if not a - .3 <= t <= b: err.append(f'plan {i} ({s["start"]}) : {k} {r} = {t:.1f} s, hors du plan ({a:.1f} à {b:.1f})')
+if err: print('\n'.join('✗ ' + x for x in err)); sys.exit(1)
 for k, d in duree.most_common():
     if passages[k] > limite[k] or d / DUR * 100 > MAX_PART: ko.append(f"trop vu : {k} ({passages[k]} passages, {d:.0f} s, {d / DUR * 100:.0f} %) ; maximum {limite[k]} passages et {MAX_PART} %")
 if preuves / DUR * 100 < MIN_PREUVES: ko.append(f'preuves à l’écran : {preuves / DUR * 100:.0f} % du temps ; minimum {MIN_PREUVES} %')

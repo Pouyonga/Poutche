@@ -15,6 +15,10 @@ Voix : Maxime (eleven_v3). Durée : 7 min 02.
 | N°1 des ventes de mode en volume, début 2025 (classement évolutif : toujours le dater) | IFM via FashionUnited, 15 mai 2025 |
 | Action de groupe, mai 2021 ; aucun jugement trouvé au 21/12/2026 | UFC-Que Choisir |
 | 30 ventes ou 2 000 € | vinted.fr/help/1149 |
+| L'acheteur est le seul à payer la plateforme | Économie Matin, 20 janvier 2021 |
+| Bénéfice net 2023 : 17,8 M€ ; 2024 : 76,7 M€ | Retail Gazette (résultats 2024 de Vinted) |
+| −19 % et +38 %, investissements | La Télé, 9 avril 2026 (reprend le communiqué) |
+| Biens d'occasion non imposables en général | impots.gouv.fr |
 | Calculs maison : 1,1 ÷ 10,8 ≈ 10 % ; 62 M ÷ 10,8 Md ≈ 0,57 % | |
 
 ## Texte

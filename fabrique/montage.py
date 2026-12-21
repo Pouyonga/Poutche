@@ -129,6 +129,7 @@ def el_compteur(lay, e, t):
 def el_bandeau(lay, e, t):
     a = R(e['at']); o = R(e['out']) if 'out' in e else None; p = ap(t, a, o, .6)
     if p <= 0: return
+    om = Image.new('RGBA', (W, H), (0, 0, 0, 0)); om.paste((8, 9, 12), (0, 0, W, H)); om.putalpha(OMBRE.point(lambda v: int(v * p))); lay.alpha_composite(om)   # ombre : lisible sur une image claire
     x, y = 120, H - 230; ImageDraw.Draw(lay).rectangle((x, y, x + 6, y + 118), fill=COL['ambre'] + (int(255 * p),))
     put(lay, e.get('kicker', ''), (x + 34, y + 22), 'kicker', 30, 'ambre', 'lm', ap(t, a + .05, o), 6)
     put(lay, e['title'], (x + 34, y + 82), 'bold', 54, 'blanc', 'lm', ap(t, a + .2, o))
@@ -255,6 +256,7 @@ def el_repartition(lay, e, t):
             put(lay, f"{it['value']:,.{dec}f}".replace(',', ' ').replace('.', ',') + e.get('unit', ' €'), (x1, ly), 'black', 44, 'ambre' if i == 0 else 'blanc', 'rm', al)
         x += w
 GRAD = Image.fromarray(np.tile((np.clip(1.25 - np.linspace(0, 1, W) * 1.7, 0, 1) * 235).astype(np.uint8), (H, 1)), 'L')
+OMBRE = Image.fromarray(np.tile((np.clip((np.arange(H) - (H - 420)) / 260, 0, 1)[:, None] * 205).astype(np.uint8), (1, W)), 'L')
 EL = dict(texte=el_texte, compteur=el_compteur, bandeau=el_bandeau, etapes=el_etapes, stats=el_stats, barres=el_barres,
           citation=el_citation, source=el_source, tag=el_tag, final=el_final, soustitres=el_soustitres, cartouche=el_cartouche,
           tableau=el_tableau, courbe=el_courbe, repartition=el_repartition)
