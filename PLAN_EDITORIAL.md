@@ -1,4 +1,4 @@
-# L'Envers du Business : plan éditorial (janvier à juin 2027)
+# L'Envers du Business : plan éditorial (année 2027)
 
 ## 1. Ce que disent tes captures (80 vidéos de la niche sur 90 jours)
 
@@ -62,7 +62,7 @@ Un sujet de saison sort quelques jours avant sa date, avec un titre qui reste va
 | V19 | 2027-02-09 | Parfums : ce que vous payez vraiment | Saint-Valentin | À faire |
 | V20 | 2027-02-12 | Spotify a mis 18 ans à gagner de l'argent |  | À faire |
 | V21 | 2027-02-16 | Comment Apple gagne 1 milliard par semaine sans vendre d'iPhone |  | À faire |
-| V22 | 2027-02-19 | L'étrange chute de Kasanova / Casa |  | À faire |
+| V22 | 2027-02-19 | Écoles de commerce : où va votre argent ? | Choix Parcoursup | À faire |
 | V23 | 2027-02-23 | Pourquoi Coca-Cola ne fabrique presque rien |  | À faire |
 | V24 | 2027-02-26 | Tesla : la fin de la folie ? |  | À faire |
 | V25 | 2027-03-02 | Comment Uber Eats et Deliveroo prennent 30 % de votre burger |  | À faire |
@@ -76,12 +76,35 @@ Un sujet de saison sort quelques jours avant sa date, avec un titre qui reste va
 | V33 | 2027-03-30 | Ryanair : comment un billet à 15 € peut être rentable | Vacances de printemps, dès le 3 avril | À faire |
 | V34 | 2027-04-02 | Comment Visa gagne sur chaque achat sans jamais prêter 1 € |  | À faire |
 | V35 | 2027-04-06 | Pourquoi Amazon perd de l'argent sur Prime |  | À faire |
+|  | 2027-04-13 | Payer en 4 fois « sans frais » : qui paie ? |  | À faire |
+|  | 2027-04-20 | Crédit immobilier : ce que gagne la banque |  | À faire |
+|  | 2027-04-27 | Le business du permis de conduire |  | À faire |
+|  | 2027-05-04 | Airbnb : qui gagne vraiment ? |  | À faire |
+|  | 2027-05-18 | Roland-Garros : la machine à cash | Roland-Garros | À faire |
 |  | 2027-05-21 | Interflora : à qui profite votre bouquet ? | Fête des mères, le 30 mai | À faire |
+|  | 2027-06-04 | Prêt étudiant : le client que les banques s'arrachent | Résultats Parcoursup | À faire |
 |  | 2027-06-15 | Campings : pourquoi c'est devenu si cher | Été | À faire |
 |  | 2027-06-18 | Disney et Parc Astérix : le vrai business des parcs | Été | À faire |
+|  | 2027-06-29 | Tour de France : gratuit pour vous, qui paie ? | Tour de France | À faire |
+|  | 2027-07-06 | Péages : où va votre argent ? | Départs en vacances | À faire |
+|  | 2027-07-13 | Booking : la commission invisible | Été | À faire |
+|  | 2027-07-27 | Casinos : pourquoi la maison gagne toujours | Été | À faire |
+|  | 2027-08-10 | Festivals : pourquoi les places sont si chères | Été | À faire |
 |  | 2027-08-24 | Fournitures scolaires : qui s'enrichit à la rentrée ? | Rentrée | À faire |
+|  | 2027-09-07 | Lunettes : pourquoi si cher ? |  | À faire |
+|  | 2027-09-21 | Mutuelles : où vont vos cotisations ? |  | À faire |
+|  | 2027-10-05 | Red Bull ne fabrique pas ses canettes ? |  | À faire |
+|  | 2027-10-26 | Pompes funèbres : le business dont personne ne parle | Toussaint, le 1er novembre | À faire |
+|  | 2027-11-09 | Hermès : pourquoi on vous refuse un sac |  | À faire |
 |  | 2027-11-16 | Black Friday 2027 | Black Friday, le 26 novembre | À faire |
+|  | 2027-11-30 | Préservatifs : qui les fabrique vraiment ? | Journée contre le sida, le 1er décembre | À faire |
+|  | 2027-12-03 | Associations : où va votre don ? | Dons de fin d'année | À faire |
 |  | 2027-12-07 | Le business caché des jouets | Noël | À faire |
+|  | 2027-12-14 | Champagne : qui gagne sur votre bouteille ? | Fêtes de fin d'année | À faire |
+|  | 2027-12-21 | FDJ : le vrai gagnant du Loto | Noël | À faire |
+|  | 2027-12-28 | Cartes cadeaux : à qui profite l'argent oublié ? | Après Noël | À faire |
+
+D'avril à décembre, environ une vidéo par semaine : l'autre créneau reste libre pour l'actualité et pour ce qui aura marché (validé par le créateur le 22 décembre 2026).
 
 **Attention :** les titres « À faire » sont des hypothèses. Chaque angle sera vérifié dans les documents avant l'écriture du script, et le titre ajusté si les chiffres disent autre chose.
 
