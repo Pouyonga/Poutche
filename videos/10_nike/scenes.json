@@ -1,0 +1,2754 @@
+{
+"marque": "nike",
+"fondu": 0.5,
+"scenes": [
+{
+"type": "doc",
+"start": 0,
+"fond": "assets/ph_paris.jpg",
+"largeur": 1500,
+"hauteur": 480,
+"dy": 0,
+"src": "assets/w_q2_titre.png",
+"elements": [
+{
+"type": "cartouche",
+"at": 1.0,
+"text": "17 décembre 2026",
+"pos": [
+960,
+915
+],
+"size": 56
+},
+{
+"type": "source",
+"text": "Source : Nike, résultats du 2e trimestre 2027, communiqué du 17 décembre 2026"
+}
+]
+},
+{
+"type": "doc",
+"start": "s2-0.3",
+"fond": "assets/ph_paris.jpg",
+"largeur": 1500,
+"hauteur": 660,
+"dy": -60,
+"entourer": "s2",
+"src": "assets/w_q2.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s2/w:onze",
+"text": "Ventes : −11 %",
+"pos": [
+960,
+915
+],
+"size": 76
+},
+{
+"type": "source",
+"text": "Source : Nike, résultats du 2e trimestre 2027, communiqué du 17 décembre 2026"
+}
+]
+},
+{
+"type": "video",
+"start": "s3-0.2",
+"debut": 0,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.45,
+"src": "assets/v_nuit.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s3",
+"text": "Chine",
+"pos": [
+960,
+430
+],
+"size": 64,
+"weight": "bold",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s3/w:vingtneuf",
+"text": "−29 %",
+"pos": [
+960,
+580
+],
+"size": 190,
+"weight": "black",
+"color": "ambre",
+"son": "aucun"
+},
+{
+"type": "source",
+"text": "Source : Nike, résultats du 2e trimestre 2027, communiqué du 17 décembre 2026"
+}
+]
+},
+{
+"type": "fond",
+"start": "s4-0.2",
+"fond": "assets/ph_mur.jpg",
+"elements": [
+{
+"type": "barres",
+"at": "s4-0.1",
+"kicker": "BÉNÉFICE NET DE NIKE",
+"title": "Presque la moitié envolée en deux ans",
+"items": [
+{
+"at": "s4+0.2",
+"value": 5.7,
+"label": "Exercice 2024",
+"unit": " Md$",
+"color": [
+176,
+172,
+163
+]
+},
+{
+"at": "s4+1.2",
+"value": 3.1,
+"label": "Exercice 2026",
+"unit": " Md$"
+}
+]
+},
+{
+"type": "source",
+"text": "Source : Nike, rapport annuel 2026 (10-K), sec.gov"
+}
+]
+},
+{
+"type": "fond",
+"start": "s5-0.2",
+"fond": "assets/ph_mur.jpg",
+"elements": [
+{
+"type": "courbe",
+"at": "s5-0.1",
+"duree": 2.2,
+"kicker": "COURS DE L’ACTION NIKE",
+"title": "En dollars",
+"decimals": 0,
+"points": [
+{
+"label": "Nov. 2021",
+"value": 177.4
+},
+{
+"label": "Fin 2022",
+"value": 117
+},
+{
+"label": "Fin 2023",
+"value": 108.6
+},
+{
+"label": "Fin 2024",
+"value": 75.7
+},
+{
+"label": "Fin 2025",
+"value": 63.7
+},
+{
+"label": "21 déc. 2026",
+"value": 32.4
+}
+]
+},
+{
+"type": "source",
+"text": "Source : cours de clôture à New York (NKE), Yahoo Finance"
+}
+]
+},
+{
+"type": "photo",
+"start": "s6-0.2",
+"zoom": [
+1.0,
+1.1
+],
+"sat": 0.9,
+"bri": 0.9,
+"assombrir": 0.2,
+"centre": [
+[
+0.5,
+0.4
+],
+[
+0.55,
+0.35
+]
+],
+"impact": true,
+"src": "assets/ph_paris.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s6/w:tomber",
+"text": "Comment ?",
+"pos": [
+960,
+860
+],
+"size": 110,
+"weight": "black",
+"color": "blanc",
+"son": "aucun"
+}
+]
+},
+{
+"type": "video",
+"start": "s7-0.2",
+"debut": 0,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.12,
+"src": "assets/v_course.mp4",
+"elements": []
+},
+{
+"type": "doc",
+"start": "s8-0.2",
+"fond": "assets/ph_mur.jpg",
+"largeur": 1500,
+"hauteur": 760,
+"dy": -70,
+"src": "assets/d_ebit.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s8/w:six",
+"text": "2021 → 2026 : tous les rapports annuels",
+"pos": [
+960,
+915
+],
+"size": 52
+},
+{
+"type": "source",
+"text": "Source : Nike, rapport annuel 2021 à 2026 (10-K), sec.gov"
+}
+]
+},
+{
+"type": "photo",
+"start": "s9-0.2",
+"zoom": [
+1.0,
+1.2
+],
+"sat": 0.9,
+"bri": 0.9,
+"assombrir": 0.25,
+"centre": [
+[
+0.5,
+0.3
+],
+[
+0.5,
+0.35
+]
+],
+"src": "assets/ph_boites.jpg",
+"elements": [
+{
+"type": "cartouche",
+"at": "s10",
+"text": "C’est Nike lui-même.",
+"pos": [
+960,
+900
+],
+"size": 84,
+"color": "blanc"
+}
+]
+},
+{
+"type": "photo",
+"start": "s11-0.3",
+"zoom": [
+1.15,
+1.0
+],
+"sat": 0.9,
+"bri": 0.9,
+"assombrir": 0.12,
+"src": "assets/ph_vitrine.jpg",
+"elements": [
+{
+"type": "bandeau",
+"at": "s11",
+"kicker": "2021",
+"title": "Nike est au sommet"
+}
+]
+},
+{
+"type": "fond",
+"start": "s13-0.2",
+"fond": "assets/ph_mur.jpg",
+"elements": [
+{
+"type": "stats",
+"y": 470,
+"ecart": 620,
+"items": [
+{
+"at": "s13",
+"value": 44.5,
+"decimals": 1,
+"suffix": "",
+"label": "Md$ de ventes"
+},
+{
+"at": "s14",
+"value": 5.7,
+"decimals": 1,
+"suffix": "",
+"label": "Md$ de bénéfice"
+},
+{
+"at": "s15/w:cent",
+"value": 177,
+"suffix": " $",
+"label": "l’action"
+}
+]
+},
+{
+"type": "source",
+"text": "Source : Nike, rapport annuel 2021 (10-K), sec.gov ; cours de clôture du 5 novembre 2021"
+}
+]
+},
+{
+"type": "photo",
+"start": "s16-0.2",
+"zoom": [
+1.0,
+1.1
+],
+"sat": 0.9,
+"bri": 0.9,
+"assombrir": 0.12,
+"src": "assets/ph_boutique.jpg",
+"elements": [
+{
+"type": "bandeau",
+"at": "s16",
+"kicker": "JOHN DONAHOE",
+"title": "Patron de Nike de 2020 à 2024, ancien d’eBay"
+}
+]
+},
+{
+"type": "video",
+"start": "s19-0.2",
+"debut": 0,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.25,
+"src": "assets/v_vendeur.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s19/w:vendre",
+"text": "Vendre en direct.",
+"pos": [
+560,
+880
+],
+"size": 84,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "fond",
+"start": "s20-0.2",
+"fond": "assets/ph_mur.jpg",
+"elements": [
+{
+"type": "tableau",
+"at": "s20-0.1",
+"kicker": "SUR LE PAPIER",
+"title": "Qui touche l’argent de vos baskets ?",
+"premiere": 0.5,
+"hauteur": 130,
+"y": 430,
+"colonnes": [
+"Vous achetez…",
+"L’argent va…"
+],
+"lignes": [
+{
+"at": "s21",
+"cells": [
+"Dans un magasin de sport",
+"à Nike et au magasin"
+]
+},
+{
+"at": "s22",
+"cells": [
+"Sur le site de Nike",
+"à Nike"
+],
+"fort": true
+}
+]
+}
+]
+},
+{
+"type": "photo",
+"start": "s23-0.2",
+"zoom": [
+1.0,
+1.1
+],
+"sat": 0.9,
+"bri": 0.9,
+"assombrir": 0.25,
+"centre": [
+[
+0.5,
+0.75
+],
+[
+0.5,
+0.72
+]
+],
+"src": "assets/ph_shox.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s23",
+"text": "Pourquoi partager ?",
+"pos": [
+960,
+880
+],
+"size": 88,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "fond",
+"start": "s24-0.3",
+"impact": true,
+"fond": "assets/ph_boites.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s24",
+"text": "ERREUR N°1",
+"pos": [
+960,
+430
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s24+0.3",
+"text": "Quitter les magasins",
+"pos": [
+960,
+560
+],
+"size": 104,
+"weight": "black",
+"color": "blanc",
+"son": "aucun"
+}
+]
+},
+{
+"type": "doc",
+"start": "s25-0.2",
+"fond": "assets/ph_mur.jpg",
+"largeur": 1500,
+"hauteur": 660,
+"dy": -60,
+"entourer": "s26/w:réduit",
+"src": "assets/d_21b.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s27",
+"text": "« Indifférenciés » = des magasins comme les autres",
+"pos": [
+960,
+915
+],
+"size": 50
+},
+{
+"type": "source",
+"text": "Source : Nike, rapport annuel 2021 (10-K), sec.gov"
+}
+]
+},
+{
+"type": "doc",
+"start": "s28-0.2",
+"fond": "assets/ph_boites.jpg",
+"largeur": 1500,
+"hauteur": 760,
+"dy": -20,
+"src": "assets/n_rd21.png",
+"elements": [
+{
+"type": "source",
+"text": "Source : Retail Dive, 26 mars 2021"
+}
+]
+},
+{
+"type": "doc",
+"start": "s29-0.2",
+"fond": "assets/ph_boites.jpg",
+"largeur": 1500,
+"hauteur": 660,
+"dy": -60,
+"entourer": "s29+0.4",
+"src": "assets/w_rd21.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s30",
+"text": "Zappos · Urban Outfitters · DSW",
+"pos": [
+960,
+915
+],
+"size": 54
+},
+{
+"type": "source",
+"text": "Source : Retail Dive, 26 mars 2021, d’après l’analyste Sam Poser"
+}
+]
+},
+{
+"type": "video",
+"start": "s31-0.2",
+"debut": 0,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.05,
+"src": "assets/v_rayon.mp4",
+"elements": []
+},
+{
+"type": "fond",
+"start": "s32-0.2",
+"fond": "assets/ph_mur.jpg",
+"elements": [
+{
+"type": "barres",
+"at": "s32",
+"kicker": "VENTES EN DIRECT DE NIKE",
+"title": "Au début, ça marche très bien",
+"items": [
+{
+"at": "s33/w:douze-0.3",
+"value": 12.4,
+"label": "Exercice 2020",
+"unit": " Md$",
+"color": [
+176,
+172,
+163
+]
+},
+{
+"at": "s33+3.2",
+"value": 21.3,
+"label": "Exercice 2023",
+"unit": " Md$"
+}
+]
+},
+{
+"type": "source",
+"text": "Source : Nike, rapport annuel 2022 et 2023 (10-K), sec.gov (marque Nike)"
+}
+]
+},
+{
+"type": "video",
+"start": "s35-0.2",
+"debut": 6,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.3,
+"src": "assets/v_vendeur.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s36/w:quand",
+"text": "Et quand Nike s’en va ?",
+"pos": [
+960,
+900
+],
+"size": 80,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "video",
+"start": "s37-0.2",
+"debut": 3.4,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.3,
+"src": "assets/v_rayon.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s38",
+"text": "Quelqu’un d’autre.",
+"pos": [
+960,
+880
+],
+"size": 96,
+"weight": "black",
+"color": "ambre",
+"son": "aucun"
+}
+]
+},
+{
+"type": "video",
+"start": "s39-0.2",
+"debut": 3,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.4,
+"src": "assets/v_course.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s40/w:Hoka",
+"text": "Hoka",
+"pos": [
+640,
+480
+],
+"size": 150,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s41/w:On",
+"text": "On",
+"pos": [
+1300,
+480
+],
+"size": 150,
+"weight": "black",
+"color": "ambre"
+}
+]
+},
+{
+"type": "doc",
+"start": "s42-0.2",
+"fond": "assets/ph_mur.jpg",
+"largeur": 1500,
+"hauteur": 560,
+"dy": -60,
+"entourer": "s42+1.2",
+"src": "assets/w_hoka2.png",
+"elements": [
+{
+"type": "source",
+"text": "Source : Deckers (propriétaire de Hoka), résultats annuels, 21 mai 2026"
+}
+]
+},
+{
+"type": "fond",
+"start": "s43-0.2",
+"fond": "assets/ph_mur.jpg",
+"elements": [
+{
+"type": "barres",
+"at": "s43-0.1",
+"kicker": "VENTES DE HOKA",
+"title": "Plus de quatre fois plus en cinq ans",
+"items": [
+{
+"at": "s43",
+"value": 0.57,
+"label": "Exercice 2021",
+"unit": " Md$",
+"decimals": 2,
+"color": [
+176,
+172,
+163
+]
+},
+{
+"at": "s43+0.9",
+"value": 2.59,
+"label": "Exercice 2026",
+"unit": " Md$",
+"decimals": 2
+}
+]
+},
+{
+"type": "source",
+"text": "Source : Deckers, résultats annuels 2021 et 2026"
+}
+]
+},
+{
+"type": "doc",
+"start": "s45-0.2",
+"fond": "assets/ph_mur.jpg",
+"largeur": 1500,
+"hauteur": 760,
+"dy": -20,
+"src": "assets/w_on_titre.png",
+"elements": [
+{
+"type": "source",
+"text": "Source : On, résultats annuels 2025, 3 mars 2026"
+}
+]
+},
+{
+"type": "doc",
+"start": "s45+1.9",
+"fond": "assets/ph_mur.jpg",
+"largeur": 1500,
+"hauteur": 660,
+"dy": -60,
+"entourer": "s45+2.4",
+"src": "assets/w_on.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s46",
+"text": "+30 % en un an",
+"pos": [
+960,
+915
+],
+"size": 70
+},
+{
+"type": "source",
+"text": "Source : On, résultats annuels 2025, 3 mars 2026"
+}
+]
+},
+{
+"type": "video",
+"start": "s47-0.2",
+"debut": 0,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.05,
+"src": "assets/v_coureurs.mp4",
+"elements": []
+},
+{
+"type": "doc",
+"start": "s49-0.2",
+"fond": "assets/ph_boites.jpg",
+"largeur": 1500,
+"hauteur": 700,
+"dy": -60,
+"entourer": "s49/w:laissé-0.5",
+"src": "assets/w_wed.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s49/w:erreur",
+"text": "« Une erreur »",
+"pos": [
+960,
+915
+],
+"size": 60
+},
+{
+"type": "source",
+"text": "Source : analystes de Wedbush, cités par Retail Dive, 22 mars 2024"
+}
+]
+},
+{
+"type": "doc",
+"start": "s50-0.2",
+"fond": "assets/ph_boites.jpg",
+"largeur": 1500,
+"hauteur": 760,
+"dy": -20,
+"src": "assets/n_don.png",
+"elements": [
+{
+"type": "source",
+"text": "Source : Retail Dive, 22 mars 2024"
+}
+]
+},
+{
+"type": "doc",
+"start": "s51-0.2",
+"fond": "assets/ph_boites.jpg",
+"largeur": 1500,
+"hauteur": 660,
+"dy": -60,
+"entourer": "s51",
+"src": "assets/w_don2.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s52",
+"text": "Retour chez les revendeurs",
+"pos": [
+960,
+915
+],
+"size": 60
+},
+{
+"type": "source",
+"text": "Source : John Donahoe, cité par Retail Dive, 22 mars 2024"
+}
+]
+},
+{
+"type": "fond",
+"start": "s53-0.3",
+"impact": true,
+"fond": "assets/ph_boites.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s53",
+"text": "ERREUR N°2",
+"pos": [
+960,
+430
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s53+0.3",
+"text": "Toujours les mêmes chaussures",
+"pos": [
+960,
+560
+],
+"size": 104,
+"weight": "black",
+"color": "blanc",
+"son": "aucun"
+}
+]
+},
+{
+"type": "photo",
+"start": "s54-0.2",
+"zoom": [
+1.0,
+1.1
+],
+"sat": 0.9,
+"bri": 0.9,
+"assombrir": 0.15,
+"src": "assets/ph_react.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s54",
+"text": "Vous les avez croisées.",
+"pos": [
+960,
+900
+],
+"size": 76,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "photo",
+"start": "s55-0.2",
+"zoom": [
+1.0,
+1.1
+],
+"sat": 0.9,
+"bri": 0.9,
+"assombrir": 0.05,
+"src": "assets/ph_af1.jpg",
+"elements": [
+{
+"type": "bandeau",
+"at": "s55",
+"kicker": "LANCÉE EN 1982",
+"title": "Air Force 1"
+}
+]
+},
+{
+"type": "photo",
+"start": "s56-0.2",
+"zoom": [
+1.0,
+1.1
+],
+"sat": 0.9,
+"bri": 0.9,
+"assombrir": 0.05,
+"src": "assets/ph_dunk.jpg",
+"elements": [
+{
+"type": "bandeau",
+"at": "s56",
+"kicker": "LANCÉE EN 1985",
+"title": "Dunk"
+}
+]
+},
+{
+"type": "photo",
+"start": "s57-0.2",
+"zoom": [
+1.0,
+1.15
+],
+"sat": 0.9,
+"bri": 0.9,
+"assombrir": 0.05,
+"src": "assets/ph_jordan.jpg",
+"elements": [
+{
+"type": "bandeau",
+"at": "s57",
+"kicker": "LANCÉE EN 1985",
+"title": "Air Jordan 1"
+}
+]
+},
+{
+"type": "photo",
+"start": "s59-0.2",
+"zoom": [
+1.0,
+1.0
+],
+"sat": 0.9,
+"bri": 0.9,
+"assombrir": 0.4,
+"centre": [
+[
+0.5,
+0.3
+],
+[
+0.5,
+0.65
+]
+],
+"src": "assets/ph_mur.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s60",
+"text": "Tout le monde la porte…",
+"pos": [
+960,
+480
+],
+"size": 76,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s61",
+"text": "… plus personne n’en rêve.",
+"pos": [
+960,
+600
+],
+"size": 76,
+"weight": "black",
+"color": "ambre"
+}
+]
+},
+{
+"type": "doc",
+"start": "s62-0.2",
+"fond": "assets/ph_mur.jpg",
+"largeur": 1500,
+"hauteur": 660,
+"dy": -60,
+"entourer": "s63/w:poignée",
+"src": "assets/w_classic.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s63/w:trop",
+"text": "« Trop misé » sur une poignée de classiques",
+"pos": [
+960,
+915
+],
+"size": 52
+},
+{
+"type": "source",
+"text": "Source : Elliott Hill, conférence du 20 mars 2025, transcription The Motley Fool"
+}
+]
+},
+{
+"type": "video",
+"start": "s64-0.2",
+"debut": 12.5,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.3,
+"src": "assets/v_vendeur.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s64/w:nouveautés",
+"text": "Où sont les nouveautés ?",
+"pos": [
+960,
+900
+],
+"size": 76,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "doc",
+"start": "s65-0.2",
+"fond": "assets/ph_boites.jpg",
+"largeur": 1500,
+"hauteur": 760,
+"dy": -20,
+"src": "assets/w_zoom2_titre.png",
+"elements": [
+{
+"type": "source",
+"text": "Source : CNBC, repris par NBC New York, 12 avril 2024"
+}
+]
+},
+{
+"type": "doc",
+"start": "s66-0.2",
+"fond": "assets/ph_boites.jpg",
+"largeur": 1500,
+"hauteur": 660,
+"dy": -60,
+"entourer": "s67",
+"src": "assets/w_zoom2b.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s66/w:deux",
+"text": "2 ans et demi à la maison",
+"pos": [
+560,
+915
+],
+"size": 52
+},
+{
+"type": "cartouche",
+"at": "s68",
+"text": "… sur Zoom.",
+"pos": [
+1400,
+915
+],
+"size": 52,
+"color": "blanc"
+},
+{
+"type": "source",
+"text": "Source : CNBC, repris par NBC New York, 12 avril 2024"
+}
+]
+},
+{
+"type": "photo",
+"start": "s69-0.2",
+"zoom": [
+1.35,
+1.2
+],
+"sat": 0.9,
+"bri": 0.9,
+"assombrir": 0.2,
+"centre": [
+[
+0.4,
+0.55
+],
+[
+0.45,
+0.5
+]
+],
+"src": "assets/ph_af1.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s69/w:remplace",
+"text": "On ne remplace pas une icône en un jour.",
+"pos": [
+960,
+900
+],
+"size": 64,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "doc",
+"start": "s70-0.2",
+"fond": "assets/ph_mur.jpg",
+"largeur": 1500,
+"hauteur": 660,
+"dy": -60,
+"entourer": "s71/w:presque-0.4",
+"src": "assets/t_milliard.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s71/w:milliard",
+"text": "≈ 1 milliard $ de ventes en moins",
+"pos": [
+960,
+915
+],
+"size": 60
+},
+{
+"type": "source",
+"text": "Source : Nike, transcription officielle, 26 juin 2025 (4e trimestre 2025)"
+}
+]
+},
+{
+"type": "fond",
+"start": "s72-0.3",
+"impact": true,
+"fond": "assets/ph_boites.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s72",
+"text": "ERREUR N°3",
+"pos": [
+960,
+430
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s72+0.3",
+"text": "Les promotions",
+"pos": [
+960,
+560
+],
+"size": 104,
+"weight": "black",
+"color": "blanc",
+"son": "aucun"
+}
+]
+},
+{
+"type": "photo",
+"start": "s73-0.2",
+"zoom": [
+1.3,
+1.15
+],
+"sat": 0.9,
+"bri": 0.9,
+"assombrir": 0.2,
+"centre": [
+[
+0.5,
+0.65
+],
+[
+0.5,
+0.6
+]
+],
+"src": "assets/ph_boites.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s74",
+"text": "Les invendus sont pour vous.",
+"pos": [
+960,
+900
+],
+"size": 76,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "doc",
+"start": "s75-0.2",
+"fond": "assets/ph_mur.jpg",
+"largeur": 1500,
+"hauteur": 660,
+"dy": -60,
+"entourer": "s75+1.6",
+"src": "assets/d_stock_b.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s76",
+"text": "8,4 milliards $ de stock (+23 %)",
+"pos": [
+960,
+915
+],
+"size": 60
+},
+{
+"type": "source",
+"text": "Source : Nike, rapport annuel 2022 (10-K), sec.gov"
+}
+]
+},
+{
+"type": "photo",
+"start": "s78-0.2",
+"zoom": [
+1.0,
+1.1
+],
+"sat": 0.9,
+"bri": 0.9,
+"assombrir": 0.12,
+"src": "assets/ph_outlet.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s78",
+"text": "Il faut bien les écouler.",
+"pos": [
+960,
+900
+],
+"size": 72,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "doc",
+"start": "s79+0.8",
+"fond": "assets/ph_mur.jpg",
+"largeur": 1500,
+"hauteur": 560,
+"dy": -60,
+"entourer": "s80+0.8",
+"src": "assets/d_marge.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s81/w:davantage",
+"text": "Marge : −2,5 points, en partie à cause des rabais",
+"pos": [
+960,
+915
+],
+"size": 52
+},
+{
+"type": "source",
+"text": "Source : Nike, rapport annuel 2023 (10-K), sec.gov"
+}
+]
+},
+{
+"type": "doc",
+"start": "s82-0.2",
+"fond": "assets/ph_mur.jpg",
+"largeur": 1500,
+"hauteur": 720,
+"dy": -50,
+"src": "assets/n_alj.png",
+"elements": [
+{
+"type": "texte",
+"at": "s82",
+"text": "28 JUIN 2024",
+"pos": [
+960,
+940
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "source",
+"text": "Source : Al Jazeera, 28 juin 2024"
+}
+]
+},
+{
+"type": "doc",
+"start": "s84-0.2",
+"fond": "assets/ph_mur.jpg",
+"largeur": 1500,
+"hauteur": 660,
+"dy": -60,
+"impact": true,
+"entourer": "s84/w:vingt",
+"src": "assets/w_alj2.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s85",
+"text": "−28 milliards $ en une séance",
+"pos": [
+960,
+900
+],
+"size": 66
+},
+{
+"type": "source",
+"text": "Source : Al Jazeera, 28 juin 2024"
+}
+]
+},
+{
+"type": "photo",
+"start": "s87-0.2",
+"zoom": [
+1.3,
+1.15
+],
+"sat": 0.9,
+"bri": 0.9,
+"assombrir": 0.25,
+"centre": [
+[
+0.6,
+0.5
+],
+[
+0.55,
+0.45
+]
+],
+"src": "assets/ph_paris.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s87",
+"text": "John Donahoe s’en va.",
+"pos": [
+960,
+900
+],
+"size": 76,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "doc",
+"start": "s88-0.2",
+"fond": "assets/ph_mur.jpg",
+"largeur": 1500,
+"hauteur": 700,
+"dy": -110,
+"src": "assets/n_ll.png",
+"elements": [
+{
+"type": "bandeau",
+"at": "s89",
+"kicker": "ELLIOTT HILL, NOUVEAU PATRON",
+"title": "Entré chez Nike en 1988"
+},
+{
+"type": "source",
+"text": "Source : La Libre, 20 septembre 2024"
+}
+]
+},
+{
+"type": "doc",
+"start": "s90-0.2",
+"fond": "assets/ph_mur.jpg",
+"largeur": 1500,
+"hauteur": 660,
+"dy": -60,
+"impact": true,
+"entourer": "s91",
+"src": "assets/t_sport.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s91",
+"text": "« Nous avons perdu notre obsession du sport »",
+"pos": [
+960,
+915
+],
+"size": 54
+},
+{
+"type": "source",
+"text": "Source : Nike, transcription officielle, 19 décembre 2024"
+}
+]
+},
+{
+"type": "doc",
+"start": "s92-0.2",
+"fond": "assets/ph_mur.jpg",
+"largeur": 1500,
+"hauteur": 660,
+"dy": -60,
+"entourer": "s92+0.8",
+"src": "assets/t_5050.png",
+"elements": [
+{
+"type": "source",
+"text": "Source : Nike, transcription officielle, 19 décembre 2024"
+}
+]
+},
+{
+"type": "fond",
+"start": "s93+2.6",
+"fond": "assets/ph_mur.jpg",
+"elements": [
+{
+"type": "repartition",
+"at": "s93+2.7",
+"kicker": "VENTES NUMÉRIQUES DE NIKE · DÉBUT DE L’EXERCICE 2025",
+"title": "Une vente sur deux en promotion (environ)",
+"decimals": 0,
+"unit": " %",
+"y": 400,
+"items": [
+{
+"at": "s94",
+"value": 50,
+"label": "En promotion"
+},
+{
+"at": "s93+3.0",
+"value": 50,
+"label": "Plein tarif",
+"color": [
+176,
+172,
+163
+]
+}
+]
+},
+{
+"type": "source",
+"text": "Source : Elliott Hill, transcription officielle, 19 décembre 2024"
+}
+]
+},
+{
+"type": "doc",
+"start": "s96-0.2",
+"fond": "assets/ph_mur.jpg",
+"largeur": 1500,
+"hauteur": 660,
+"dy": -60,
+"entourer": "s96/w:trente",
+"src": "assets/t_30j.png",
+"elements": [
+{
+"type": "source",
+"text": "Source : Nike, transcription officielle, 20 mars 2025"
+}
+]
+},
+{
+"type": "fond",
+"start": "s97-0.2",
+"fond": "assets/ph_mur.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s97-0.1",
+"text": "SITE DE NIKE, ÉTATS-UNIS ET CANADA · JANV. ET FÉV. 2024",
+"pos": [
+960,
+360
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s97",
+"text": "Plus de 30 jours sur 60",
+"pos": [
+960,
+520
+],
+"size": 120,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s98",
+"text": "en promotion",
+"pos": [
+960,
+660
+],
+"size": 76,
+"weight": "bold",
+"color": "ambre"
+},
+{
+"type": "source",
+"text": "Source : Nike, transcription officielle, 20 mars 2025"
+}
+]
+},
+{
+"type": "photo",
+"start": "s99-0.2",
+"zoom": [
+1.0,
+1.1
+],
+"sat": 0.9,
+"bri": 0.9,
+"assombrir": 0.22,
+"src": "assets/ph_usine.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s99",
+"text": "Le piège.",
+"pos": [
+960,
+880
+],
+"size": 110,
+"weight": "black",
+"color": "blanc",
+"out": "s100-0.1"
+},
+{
+"type": "cartouche",
+"at": "s101",
+"text": "Il s’est bradé lui-même.",
+"pos": [
+960,
+880
+],
+"size": 76,
+"color": "blanc"
+}
+]
+},
+{
+"type": "video",
+"start": "s102-0.3",
+"debut": 0,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.3,
+"src": "assets/v_foule.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s102/w:mal",
+"text": "Où ça fait mal ?",
+"pos": [
+960,
+300
+],
+"size": 84,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "fond",
+"start": "s103-0.2",
+"impact": true,
+"fond": "assets/ph_mur.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s103-0.1",
+"text": "LA PREUVE",
+"pos": [
+960,
+540
+],
+"size": 170,
+"weight": "black",
+"color": "ambre",
+"son": "aucun"
+}
+]
+},
+{
+"type": "doc",
+"start": "s104+0.5",
+"fond": "assets/ph_mur.jpg",
+"largeur": 1700,
+"hauteur": 690,
+"dy": -30,
+"entourer": "s105+0.3",
+"src": "assets/d_ebit.png",
+"elements": [
+{
+"type": "texte",
+"at": "s104+0.7",
+"text": "LA PREUVE",
+"pos": [
+960,
+95
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "cartouche",
+"at": "s105",
+"text": "Chine",
+"pos": [
+960,
+915
+],
+"size": 64
+},
+{
+"type": "source",
+"text": "Source : Nike, rapport annuel 2026 (10-K), sec.gov : bénéfice d’exploitation par zone, en millions de dollars"
+}
+]
+},
+{
+"type": "fond",
+"start": "s106-0.2",
+"fond": "assets/ph_mur.jpg",
+"elements": [
+{
+"type": "courbe",
+"at": "s106-0.1",
+"duree": 6.5,
+"kicker": "LA PREUVE · CHINE",
+"title": "Bénéfice d’exploitation, en milliards de dollars",
+"decimals": 1,
+"points": [
+{
+"label": "2021",
+"value": 3.243
+},
+{
+"label": "2022",
+"value": 2.365
+},
+{
+"label": "2023",
+"value": 2.283
+},
+{
+"label": "2024",
+"value": 2.309
+},
+{
+"label": "2025",
+"value": 1.602
+},
+{
+"label": "2026",
+"value": 1.278
+}
+]
+},
+{
+"type": "source",
+"text": "Source : Nike, rapport annuel 2021 à 2026 (10-K), sec.gov (exercices clos fin mai)"
+}
+]
+},
+{
+"type": "video",
+"start": "s108-0.2",
+"debut": 4,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.5,
+"src": "assets/v_ecran.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s108",
+"text": "−60 %",
+"pos": [
+960,
+480
+],
+"size": 200,
+"weight": "black",
+"color": "ambre",
+"son": "aucun"
+},
+{
+"type": "texte",
+"at": "s108+0.4",
+"text": "en cinq ans",
+"pos": [
+960,
+640
+],
+"size": 64,
+"weight": "bold",
+"color": "blanc"
+}
+]
+},
+{
+"type": "doc",
+"start": "s109-0.2",
+"fond": "assets/ph_mur.jpg",
+"largeur": 1500,
+"hauteur": 660,
+"dy": -60,
+"entourer": "s109/w:moins",
+"src": "assets/d_chine.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s109/w:trop",
+"text": "Moins de clients, trop de promos, trop de stocks",
+"pos": [
+960,
+915
+],
+"size": 50
+},
+{
+"type": "source",
+"text": "Source : Nike, rapport annuel 2026 (10-K), sec.gov"
+}
+]
+},
+{
+"type": "video",
+"start": "s110-0.2",
+"debut": 3,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.1,
+"src": "assets/v_yuyuan.mp4",
+"elements": [
+{
+"type": "bandeau",
+"at": "s110/w:Anta-0.3",
+"kicker": "CONCURRENT CHINOIS",
+"title": "Anta"
+}
+]
+},
+{
+"type": "doc",
+"start": "s111-0.2",
+"fond": "assets/ph_mur.jpg",
+"largeur": 1500,
+"hauteur": 660,
+"dy": -60,
+"entourer": "s111/w:baissent",
+"src": "assets/w_chine.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s111/w:dix",
+"text": "10 trimestres de baisse d’affilée",
+"pos": [
+960,
+915
+],
+"size": 60
+},
+{
+"type": "source",
+"text": "Source : Reuters, via Boursorama, 18 décembre 2026"
+}
+]
+},
+{
+"type": "doc",
+"start": "s112-0.2",
+"fond": "assets/ph_mur.jpg",
+"largeur": 1700,
+"hauteur": 690,
+"dy": -30,
+"entourer": "s112+0.6",
+"src": "assets/d_ebit2.png",
+"elements": [
+{
+"type": "texte",
+"at": "s112",
+"text": "LA PREUVE",
+"pos": [
+960,
+95
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "cartouche",
+"at": "s112/w:Converse",
+"text": "Converse",
+"pos": [
+960,
+915
+],
+"size": 64
+},
+{
+"type": "source",
+"text": "Source : Nike, rapport annuel 2026 (10-K), sec.gov : bénéfice d’exploitation, en millions de dollars"
+}
+]
+},
+{
+"type": "fond",
+"start": "s114-0.2",
+"fond": "assets/ph_mur.jpg",
+"elements": [
+{
+"type": "barres",
+"at": "s114-0.1",
+"kicker": "LA PREUVE · CONVERSE",
+"title": "Bénéfice d’exploitation, en millions de dollars",
+"items": [
+{
+"at": "s114/w:quatre",
+"value": 474,
+"label": "Exercice 2024",
+"unit": "",
+"decimals": 0,
+"color": [
+176,
+172,
+163
+]
+},
+{
+"at": "s115",
+"value": 240,
+"label": "Exercice 2025",
+"unit": "",
+"decimals": 0,
+"color": [
+176,
+172,
+163
+]
+},
+{
+"at": "s117-0.35",
+"value": 18,
+"label": "Exercice 2026",
+"unit": "",
+"decimals": 0
+}
+]
+},
+{
+"type": "source",
+"text": "Source : Nike, rapport annuel 2026 (10-K), sec.gov"
+}
+]
+},
+{
+"type": "fond",
+"start": "s118-0.1",
+"fond": "assets/ph_mur.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s118",
+"text": "18 millions $",
+"pos": [
+960,
+520
+],
+"size": 190,
+"weight": "black",
+"color": "ambre",
+"son": "aucun"
+},
+{
+"type": "source",
+"text": "Source : Nike, rapport annuel 2026 (10-K), sec.gov"
+}
+]
+},
+{
+"type": "photo",
+"start": "s120-0.3",
+"zoom": [
+1.3,
+1.2
+],
+"sat": 0.9,
+"bri": 0.9,
+"assombrir": 0.3,
+"centre": [
+[
+0.6,
+0.4
+],
+[
+0.6,
+0.45
+]
+],
+"src": "assets/ph_vitrine.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s120",
+"text": "Le nouveau patron a échoué ?",
+"pos": [
+960,
+900
+],
+"size": 76,
+"weight": "black",
+"color": "blanc",
+"out": "s121-0.1"
+},
+{
+"type": "texte",
+"at": "s121",
+"text": "Pas si simple.",
+"pos": [
+960,
+900
+],
+"size": 84,
+"weight": "black",
+"color": "ambre"
+}
+]
+},
+{
+"type": "fond",
+"start": "s122-0.2",
+"fond": "assets/ph_mur.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s122",
+"text": "UNE CHUTE EN PARTIE VOULUE",
+"pos": [
+130,
+300
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6,
+"anchor": "lm"
+},
+{
+"type": "etapes",
+"y": 460,
+"items": [
+{
+"at": "s123",
+"text": "Moins de promotions"
+},
+{
+"at": "s124",
+"text": "Moins de classiques"
+}
+]
+},
+{
+"type": "source",
+"text": "Source : Nike, transcriptions officielles, décembre 2024 à juin 2025"
+}
+]
+},
+{
+"type": "doc",
+"start": "s125-0.2",
+"fond": "assets/ph_mur.jpg",
+"largeur": 1500,
+"hauteur": 660,
+"dy": -60,
+"entourer": "s125/w:qualité-0.4",
+"src": "assets/w_hill.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s126",
+"text": "À court terme : moins de ventes",
+"pos": [
+960,
+915
+],
+"size": 54
+},
+{
+"type": "source",
+"text": "Source : Reuters, via Boursorama, 18 décembre 2026"
+}
+]
+},
+{
+"type": "photo",
+"start": "s127-0.2",
+"zoom": [
+1.2,
+1.35
+],
+"sat": 0.9,
+"bri": 0.9,
+"assombrir": 0.3,
+"centre": [
+[
+0.5,
+0.45
+],
+[
+0.55,
+0.5
+]
+],
+"src": "assets/ph_boutique.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s127+0.2",
+"text": "Retour chez les revendeurs",
+"pos": [
+960,
+900
+],
+"size": 72,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "doc",
+"start": "s128-0.2",
+"fond": "assets/ph_boites.jpg",
+"largeur": 1500,
+"hauteur": 740,
+"dy": -30,
+"src": "assets/w_amz_titre.png",
+"elements": [
+{
+"type": "source",
+"text": "Source : Reuters, via Boursorama, 22 mai 2025"
+}
+]
+},
+{
+"type": "doc",
+"start": "s128+2.6",
+"fond": "assets/ph_boites.jpg",
+"largeur": 1500,
+"hauteur": 660,
+"dy": -60,
+"entourer": "s128+3.0",
+"src": "assets/w_amz.png",
+"elements": [
+{
+"type": "source",
+"text": "Source : Reuters, via Boursorama, 22 mai 2025"
+}
+]
+},
+{
+"type": "fond",
+"start": "s129-0.2",
+"fond": "assets/ph_mur.jpg",
+"elements": [
+{
+"type": "tableau",
+"at": "s129-0.1",
+"kicker": "VENTES DE LA MARQUE NIKE",
+"title": "L’inverse exact du plan de départ",
+"premiere": 0.5,
+"hauteur": 130,
+"y": 430,
+"colonnes": [
+"Exercice 2026",
+"Sur un an"
+],
+"lignes": [
+{
+"at": "s130",
+"cells": [
+"Chez les revendeurs",
+"+6 %"
+],
+"fort": true
+},
+{
+"at": "s130/w:direct-0.4",
+"cells": [
+"En direct",
+"−6 %"
+]
+}
+]
+},
+{
+"type": "source",
+"text": "Source : Nike, rapport annuel 2026 (10-K), sec.gov"
+}
+]
+},
+{
+"type": "doc",
+"start": "s132-0.2",
+"fond": "assets/ph_mur.jpg",
+"largeur": 1500,
+"hauteur": 660,
+"dy": -60,
+"entourer": "s132/w:revendeurs",
+"src": "assets/w_q2w.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s132/w:douze",
+"text": "Revendeurs : −12 %",
+"pos": [
+960,
+915
+],
+"size": 70
+},
+{
+"type": "source",
+"text": "Source : Nike, résultats du 2e trimestre 2027, communiqué du 17 décembre 2026"
+}
+]
+},
+{
+"type": "photo",
+"start": "s133-0.2",
+"zoom": [
+1.25,
+1.35
+],
+"sat": 0.9,
+"bri": 0.9,
+"assombrir": 0.45,
+"centre": [
+[
+0.35,
+0.78
+],
+[
+0.4,
+0.78
+]
+],
+"src": "assets/ph_shox.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s133",
+"text": "Quitter : un jour.",
+"pos": [
+960,
+440
+],
+"size": 80,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s134",
+"text": "Revenir : des années.",
+"pos": [
+960,
+570
+],
+"size": 80,
+"weight": "black",
+"color": "ambre"
+}
+]
+},
+{
+"type": "doc",
+"start": "s135",
+"fond": "assets/ph_mur.jpg",
+"largeur": 1500,
+"hauteur": 660,
+"dy": -60,
+"entourer": "s136",
+"src": "assets/w_stable.png",
+"elements": [
+{
+"type": "source",
+"text": "Source : Reuters, via Boursorama, 18 décembre 2026"
+}
+]
+},
+{
+"type": "fond",
+"start": "s136+2.6",
+"fond": "assets/ph_mur.jpg",
+"elements": [
+{
+"type": "tableau",
+"at": "s136+2.7",
+"kicker": "DERNIER TRIMESTRE",
+"title": "Ce qui résiste, ce qui plonge",
+"premiere": 0.6,
+"hauteur": 120,
+"y": 400,
+"colonnes": [
+"Ventes",
+"Sur un an"
+],
+"lignes": [
+{
+"at": "s136+2.9",
+"cells": [
+"Sport pur",
+"stable"
+],
+"fort": true
+},
+{
+"at": "s137/w:baskets",
+"cells": [
+"Baskets et vêtements de ville",
+"−16 %"
+]
+},
+{
+"at": "s138",
+"cells": [
+"Jordan",
+"−13 %"
+]
+}
+]
+},
+{
+"type": "source",
+"text": "Source : Reuters, via Boursorama, 18 décembre 2026 (hors effets de change)"
+}
+]
+},
+{
+"type": "photo",
+"start": "s139-0.2",
+"zoom": [
+1.25,
+1.35
+],
+"sat": 0.9,
+"bri": 0.9,
+"assombrir": 0.3,
+"centre": [
+[
+0.65,
+0.6
+],
+[
+0.65,
+0.6
+]
+],
+"src": "assets/ph_react.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s139",
+"text": "Nike va disparaître ?",
+"pos": [
+960,
+900
+],
+"size": 76,
+"weight": "black",
+"color": "blanc",
+"out": "s140-0.1"
+},
+{
+"type": "texte",
+"at": "s140",
+"text": "Non.",
+"pos": [
+960,
+880
+],
+"size": 120,
+"weight": "black",
+"color": "ambre",
+"son": "aucun"
+}
+]
+},
+{
+"type": "fond",
+"start": "s141-0.2",
+"fond": "assets/ph_mur.jpg",
+"elements": [
+{
+"type": "barres",
+"at": "s141-0.1",
+"kicker": "VENTES ANNUELLES",
+"title": "Environ sept fois Hoka et On réunis",
+"items": [
+{
+"at": "s141+0.2",
+"value": 46.4,
+"label": "Nike",
+"unit": " Md$",
+"decimals": 0
+},
+{
+"at": "s142/w:Hoka",
+"value": 6.2,
+"label": "Hoka + On (environ)",
+"unit": " Md$",
+"decimals": 0,
+"color": [
+176,
+172,
+163
+]
+}
+]
+},
+{
+"type": "source",
+"text": "Sources : Nike et Deckers (exercices 2026), On (2025). Ventes de On converties en dollars, environ 1,2 $ pour 1 CHF"
+}
+]
+},
+{
+"type": "doc",
+"start": "s144-0.2",
+"fond": "assets/ph_mur.jpg",
+"largeur": 1500,
+"hauteur": 660,
+"dy": -60,
+"entourer": "s144/w:ventes",
+"src": "assets/w_guid.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s144/w:ventes",
+"text": "Cette année : encore en baisse",
+"pos": [
+960,
+915
+],
+"size": 58
+},
+{
+"type": "source",
+"text": "Source : Nike, résultats du 2e trimestre 2027, communiqué du 17 décembre 2026"
+}
+]
+},
+{
+"type": "fond",
+"start": "s145-0.2",
+"fond": "assets/ph_mur.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s145",
+"text": "RETOUR À LA CROISSANCE VISÉ",
+"pos": [
+960,
+400
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s145+1.5",
+"text": "Exercice 2029",
+"pos": [
+960,
+540
+],
+"size": 150,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "source",
+"text": "Source : Reuters, via Boursorama, 18 décembre 2026"
+}
+]
+},
+{
+"type": "photo",
+"start": "s146-0.2",
+"zoom": [
+1.25,
+1.1
+],
+"sat": 0.9,
+"bri": 0.9,
+"assombrir": 0.35,
+"centre": [
+[
+0.5,
+0.6
+],
+[
+0.5,
+0.55
+]
+],
+"src": "assets/ph_jordan.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s146",
+"text": "Et pour vous ?",
+"pos": [
+960,
+900
+],
+"size": 84,
+"weight": "black",
+"color": "blanc",
+"out": "s147-0.1"
+},
+{
+"type": "texte",
+"at": "s147/w:moins",
+"text": "Moins de promos sur son site,",
+"pos": [
+960,
+840
+],
+"size": 62,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s147/w:davantage",
+"text": "plus de Nike ailleurs.",
+"pos": [
+960,
+930
+],
+"size": 62,
+"weight": "black",
+"color": "ambre"
+}
+]
+},
+{
+"type": "video",
+"start": "s148-0.2",
+"debut": 1.2,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.5,
+"src": "assets/v_coureurs.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s148",
+"text": "NOTRE LECTURE",
+"pos": [
+960,
+370
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s149",
+"text": "Ils n’ont pas fait tomber Nike.",
+"pos": [
+960,
+490
+],
+"size": 76,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s150",
+"text": "Ils ont pris la place laissée.",
+"pos": [
+960,
+610
+],
+"size": 76,
+"weight": "black",
+"color": "ambre"
+}
+]
+},
+{
+"type": "photo",
+"start": "s151-0.3",
+"zoom": [
+1.0,
+1.15
+],
+"sat": 0.9,
+"bri": 0.9,
+"assombrir": 0.5,
+"impact": true,
+"src": "assets/ph_outlet.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s151/w:tout",
+"text": "Garder tout l’argent…",
+"pos": [
+960,
+470
+],
+"size": 88,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s153",
+"text": "… et perdre l’envie.",
+"pos": [
+960,
+600
+],
+"size": 88,
+"weight": "black",
+"color": "ambre",
+"son": "impact"
+}
+]
+},
+{
+"type": "photo",
+"start": "s154-0.2",
+"zoom": [
+1.3,
+1.15
+],
+"sat": 0.9,
+"bri": 0.9,
+"assombrir": 0.3,
+"centre": [
+[
+0.4,
+0.65
+],
+[
+0.45,
+0.6
+]
+],
+"src": "assets/ph_dunk.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s154/w:quelle",
+"text": "Votre dernière paire ?",
+"pos": [
+960,
+860
+],
+"size": 84,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s155",
+"text": "Dites-le en commentaire",
+"pos": [
+960,
+960
+],
+"size": 46,
+"weight": "medium",
+"color": "clair"
+}
+]
+},
+{
+"type": "video",
+"start": "s156-0.2",
+"debut": 5.9,
+"sat": 0.85,
+"bri": 0.9,
+"assombrir": 0.45,
+"src": "assets/v_rayon.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s156-0.1",
+"text": "Abonnez-vous",
+"pos": [
+960,
+520
+],
+"size": 110,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "fond",
+"start": "s157-0.2",
+"fond": "assets/ph_boites.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s157",
+"text": "PROCHAINE VIDÉO",
+"pos": [
+960,
+400
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s157/w:banque",
+"text": "Votre banque",
+"pos": [
+960,
+530
+],
+"size": 150,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s157/w:gratuit",
+"text": "Compte gratuit… vraiment ?",
+"pos": [
+960,
+680
+],
+"size": 60,
+"weight": "bold",
+"color": "ambre"
+}
+]
+}
+]
+}
