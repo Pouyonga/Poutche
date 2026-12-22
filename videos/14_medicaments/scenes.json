@@ -1,0 +1,2996 @@
+{
+ "marque": "medicaments",
+ "scenes": [
+  {
+   "type": "doc",
+   "start": 0,
+   "fond": "assets/ph_pharma.jpg",
+   "largeur": 1600,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s0+0.3",
+   "src": "assets/w_ansm.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : ansm.sante.fr, 24 juin 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s1+0.3",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.1,
+   "src": "assets/v_flammes.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s1/w:brûlées",
+     "text": "Brûlées.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s2-0.1",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.1,
+   "centre": [
+    [
+     0.5,
+     0.42
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "src": "assets/ph_entamee.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s2/w:même",
+     "text": "Pas périmées ?!",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 96,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "source",
+     "text": "Photo : The Drug Users Bible, Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s3-0.1",
+   "fond": "assets/ph_pharma.jpg",
+   "largeur": 1560,
+   "hauteur": 820,
+   "dy": -20,
+   "src": "assets/w_ansm_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : ansm.sante.fr, 24 juin 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s4/w:avec",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.1,
+   "src": "assets/v_microscope.mp4",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s5-0.1",
+   "debut": 0,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.12,
+   "src": "assets/v_tas.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s5",
+     "kicker": "24 JUIN 2026",
+     "title": "Le prix du gâchis"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s6-0.2",
+   "fond": "assets/ph_pharma.jpg",
+   "largeur": 1700,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s6+0.3",
+   "src": "assets/d_517.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s6/w:millions",
+     "text": "517 millions d’euros par an",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 74
+    },
+    {
+     "type": "source",
+     "text": "Source : ANSM et Assurance maladie, étude PERIMED, 24 juin 2026, p. 6"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s7-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_machine3.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s7/w:personne",
+     "text": "Que personne n’a pris.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s8-0.1",
+   "fond": "assets/ph_pharma.jpg",
+   "largeur": 1760,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s8/w:moitié-0.3",
+   "src": "assets/d_53.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : ANSM et Assurance maladie, étude PERIMED, 24 juin 2026, p. 32"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s8/w:encore",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_machine2.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s8/w:encore+0.3",
+     "text": "Encore dans les dates",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s9-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "impact": true,
+   "src": "assets/v_tablettes.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s9/w:paie",
+     "text": "Pourquoi paie-t-on ça ?",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 92,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s10-0.2",
+   "fond": "assets/ph_pharma.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s10",
+     "text": "LES SUSPECTS",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s10",
+       "text": "Vous, qui stockez trop"
+      },
+      {
+       "at": "s11",
+       "text": "Les traitements hors de prix"
+      },
+      {
+       "at": "s12",
+       "text": "L’automédication"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s13-0.1",
+   "fond": "assets/ph_cour.jpg",
+   "largeur": 1560,
+   "hauteur": 720,
+   "dy": -60,
+   "src": "assets/d_ctitre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Cour des comptes, « La délivrance à l’unité des médicaments », novembre 2025"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s14-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.15,
+   "centre": [
+    [
+     0.45,
+     0.5
+    ],
+    [
+     0.55,
+     0.5
+    ]
+   ],
+   "src": "assets/ph_plaquette.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s14/w:tenu",
+     "text": "Vous l’avez tenu entre vos mains.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "source",
+     "text": "Photo : U.S. Air Force, Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s16-0.2",
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "impact": true,
+   "src": "assets/ph_pharma.jpg",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s16",
+     "kicker": "UNE SCÈNE BANALE",
+     "title": "Trois jours de mal de dos"
+    },
+    {
+     "type": "source",
+     "text": "Photo : flightlog, Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s18-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_docteur.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s18",
+     "text": "Le médecin prescrit.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "out": "s18/w:pharmacien-0.1"
+    },
+    {
+     "type": "texte",
+     "at": "s18/w:pharmacien",
+     "text": "Le pharmacien délivre.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s19-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_famille2.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s19/w:va",
+     "text": "Ça va mieux.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s20-0.1",
+   "zoom": [
+    1.3,
+    1.1
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.1,
+   "centre": [
+    [
+     0.75,
+     0.4
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "src": "assets/ph_entamee.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s20/w:entamée",
+     "text": "La boîte entamée",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "source",
+     "text": "Photo : The Drug Users Bible, Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s21-0.1",
+   "fond": "assets/ph_pharma.jpg",
+   "largeur": 1300,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s21/w:quarante-0.3",
+   "src": "assets/w_info.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s21/w:quarante",
+     "text": "42 boîtes vendues, 2 rapportées",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : linfodurable.fr (chiffres Cyclamed), 26 juin 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s23-0.2",
+   "fond": "assets/ph_pharma.jpg",
+   "largeur": 1560,
+   "hauteur": 860,
+   "dy": -10,
+   "src": "assets/e_cartons.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Photo : étude PERIMED (ANSM, Assurance maladie, Cyclamed), 24 juin 2026, p. 10"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s26-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.1,
+   "src": "assets/v_flammes2.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s26",
+     "text": "Incinérées",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s27-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.05,
+   "src": "assets/v_nuit.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s27/w:chauffer",
+     "text": "Pour éclairer et chauffer des logements",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 62,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s28-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.0,
+   "src": "assets/v_braises.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s28/w:brûlait",
+     "text": "Que brûle-t-on, au juste ?",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 92,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s29-0.1",
+   "fond": "assets/ph_pharma.jpg",
+   "largeur": 1500,
+   "hauteur": 860,
+   "dy": -10,
+   "src": "assets/e_tri.png",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s29",
+     "kicker": "AVRIL À JUILLET 2025",
+     "title": "On ouvre les cartons"
+    },
+    {
+     "type": "source",
+     "text": "Photo : étude PERIMED (ANSM, Assurance maladie, Cyclamed), 24 juin 2026, p. 10"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s30/w:près-0.2",
+   "fond": "assets/ph_pharma.jpg",
+   "largeur": 1720,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s30/w:mille-0.3",
+   "src": "assets/d_85.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s31/w:mille",
+     "text": "1 123 médicaments différents",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : ANSM et Assurance maladie, étude PERIMED, 24 juin 2026, p. 5"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s32-0.1",
+   "fond": "assets/ph_vide.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s32",
+     "text": "85 kg triés",
+     "pos": [
+      960,
+      400
+     ],
+     "size": 130,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s33/w:dix",
+     "text": "10 000 tonnes estimées",
+     "pos": [
+      960,
+      570
+     ],
+     "size": 130,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "texte",
+     "at": "s34/w:estimation",
+     "text": "517 M€ = une estimation",
+     "pos": [
+      960,
+      760
+     ],
+     "size": 60,
+     "weight": "bold",
+     "color": "clair",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : ANSM et Assurance maladie, étude PERIMED, 24 juin 2026, p. 5"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s35-0.1",
+   "fond": "assets/ph_pharma.jpg",
+   "largeur": 1700,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s35/w:basse-0.6",
+   "src": "assets/d_minor.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : ANSM et Assurance maladie, étude PERIMED, 24 juin 2026, p. 37"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s36+0.2",
+   "fond": "assets/ph_cour.jpg",
+   "largeur": 1650,
+   "hauteur": 660,
+   "dy": -80,
+   "entourer": "s37",
+   "src": "assets/d_561.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s37/w:soixante",
+     "text": "De 561 millions à 1,7 milliard €",
+     "pos": [
+      960,
+      940
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : Cour des comptes, « Le bon usage des produits de santé », septembre 2025, p. 53"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s38-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_rue.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s38/w:vôtre",
+     "text": "C’est votre argent.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s39-0.1",
+   "fond": "assets/ph_pharma.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s39",
+     "kicker": "517 MILLIONS €, RAMENÉS À VOUS",
+     "title": "Ce que ça coûte, chaque année",
+     "premiere": 0.55,
+     "hauteur": 130,
+     "y": 430,
+     "colonnes": [
+      "Pour…",
+      "Par an"
+     ],
+     "lignes": [
+      {
+       "at": "s39/w:sept",
+       "cells": [
+        "Un habitant",
+        "≈ 7,50 €"
+       ]
+      },
+      {
+       "at": "s40",
+       "cells": [
+        "Une famille de quatre",
+        "≈ 30 €"
+       ],
+       "fort": true
+      },
+      {
+       "at": "s41/w:complémentaires",
+       "cells": [
+        "Avec les complémentaires, au total",
+        "700 M€"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business (69 millions d’habitants), d’après PERIMED"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s42-0.3",
+   "impact": true,
+   "fond": "assets/ph_nuit.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s42",
+     "text": "SUSPECT N°1",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s42+0.3",
+     "text": "Vous ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 104,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s43-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_miroir.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s44/w:cas",
+     "text": "« Au cas où… »",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s45-0.1",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.05,
+   "src": "assets/ph_vide.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s45/w:périmé",
+     "text": "Et un jour, c’est périmé.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "source",
+     "text": "Photo : Syd Storm, Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s46+0.4",
+   "fond": "assets/ph_pharma.jpg",
+   "largeur": 1740,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s47/w:soixante-0.3",
+   "src": "assets/d_60.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s47/w:soixante",
+     "text": "60 % étaient périmés",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70
+    },
+    {
+     "type": "source",
+     "text": "Source : ANSM et Assurance maladie, étude PERIMED, 24 juin 2026, p. 5"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s48-0.1",
+   "fond": "assets/ph_nuit.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s48/w:soixantedixhuit",
+     "text": "78 %",
+     "pos": [
+      960,
+      480
+     ],
+     "size": 230,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "texte",
+     "at": "s48/w:soixantedixhuit+0.4",
+     "text": "du paracétamol rapporté était périmé",
+     "pos": [
+      960,
+      660
+     ],
+     "size": 56,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : ANSM et Assurance maladie, étude PERIMED, 24 juin 2026, annexe 1"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s49-0.1",
+   "debut": 5,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_tas.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s49",
+     "text": "Acheté, rangé, oublié.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s50-0.1",
+   "fond": "assets/ph_pharma.jpg",
+   "elements": [
+    {
+     "type": "barres",
+     "at": "s50",
+     "kicker": "MAINTENANT, L’ARGENT",
+     "title": "Le coût des médicaments jetés",
+     "items": [
+      {
+       "at": "s51/w:deux",
+       "value": 234,
+       "label": "Périmés",
+       "unit": " M€",
+       "decimals": 0,
+       "color": [
+        150,
+        158,
+        154
+       ]
+      },
+      {
+       "at": "s52/w:deux",
+       "value": 278,
+       "label": "Pas périmés",
+       "unit": " M€",
+       "decimals": 0
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : ANSM et Assurance maladie, étude PERIMED, 24 juin 2026, p. 31 et 32"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s53-0.1",
+   "fond": "assets/ph_pharma.jpg",
+   "largeur": 1760,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s54-0.2",
+   "src": "assets/d_53.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s54/w:dates",
+     "text": "Encore dans les dates",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : ANSM et Assurance maladie, étude PERIMED, 24 juin 2026, p. 32"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s55-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_calendrier.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s55/w:surprise",
+     "text": "Une surprise",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s56-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.1,
+   "src": "assets/v_nez.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s56",
+     "kicker": "CONTRE LES ALLERGIES",
+     "title": "La cétirizine"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s57-0.1",
+   "fond": "assets/ph_pharma.jpg",
+   "largeur": 1640,
+   "hauteur": 660,
+   "dy": -80,
+   "entourer": "s58",
+   "src": "assets/d_date.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s58/w:deux",
+     "text": "2 ans",
+     "pos": [
+      720,
+      930
+     ],
+     "size": 70
+    },
+    {
+     "type": "cartouche",
+     "at": "s59/w:quatre",
+     "text": "4 ans",
+     "pos": [
+      1200,
+      930
+     ],
+     "size": 70
+    },
+    {
+     "type": "source",
+     "text": "Source : ANSM et Assurance maladie, étude PERIMED, 24 juin 2026, p. 27"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s60-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_labo.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s60/w:allonger",
+     "text": "Allonger les dates ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s61-0.2",
+   "fond": "assets/ph_pharma.jpg",
+   "largeur": 1560,
+   "hauteur": 660,
+   "dy": -80,
+   "entourer": "s61",
+   "src": "assets/w_vidal.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s62/w:trois",
+     "text": "Envisagé : de 3 à 5 ans pour certains",
+     "pos": [
+      960,
+      945
+     ],
+     "size": 56
+    },
+    {
+     "type": "source",
+     "text": "Source : vidal.fr, 14 octobre 2026 ; liste ANSM du 26 août 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s63-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_savant.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s63",
+     "kicker": "À RETENIR",
+     "title": "Jamais de médicament périmé sans avis"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s64-0.1",
+   "debut": 7,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_tablettes.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s64/w:nexplique",
+     "text": "Ça n’explique pas tout.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s65-0.3",
+   "impact": true,
+   "fond": "assets/ph_nuit.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s65",
+     "text": "SUSPECT N°2",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s65+0.3",
+     "text": "Les traitements hors de prix ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 104,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s66-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_machine.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s66/w:mille",
+     "text": "1 000 € la boîte ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s67-0.1",
+   "fond": "assets/ph_pharma.jpg",
+   "largeur": 1720,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s68/w:trois",
+   "src": "assets/d_300.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : ANSM et Assurance maladie, étude PERIMED, 24 juin 2026, p. 35"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s69-0.4",
+   "fond": "assets/ph_nuit.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s69",
+     "text": "Zéro",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 260,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s70-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.1,
+   "src": "assets/ph_inhal.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s70/w:lordinaire",
+     "text": "L’ordinaire",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "source",
+     "text": "Photo : Jack Lawrence, Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s71-0.1",
+   "fond": "assets/ph_inhal2.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s71-0.1",
+     "kicker": "CE QUI COÛTE LE PLUS CHER",
+     "title": "Montants remboursés, puis jetés",
+     "premiere": 0.6,
+     "hauteur": 115,
+     "y": 400,
+     "colonnes": [
+      "Traitement",
+      "Par an"
+     ],
+     "lignes": [
+      {
+       "at": "s71",
+       "cells": [
+        "Asthme et bronches",
+        "62 M€"
+       ],
+       "fort": true
+      },
+      {
+       "at": "s72",
+       "cells": [
+        "Diabète",
+        "48 M€"
+       ]
+      },
+      {
+       "at": "s73",
+       "cells": [
+        "Caillots de sang",
+        "44 M€"
+       ]
+      },
+      {
+       "at": "s74",
+       "cells": [
+        "Antidouleurs",
+        "39 M€"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : ANSM et Assurance maladie, étude PERIMED, 24 juin 2026"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s75-0.1",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.05,
+   "src": "assets/ph_inhal2.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s76/w:chez",
+     "text": "Peut-être chez vous",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "source",
+     "text": "Photo : NIAID, Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s77-0.3",
+   "impact": true,
+   "fond": "assets/ph_nuit.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s77",
+     "text": "SUSPECT N°3",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s77+0.3",
+     "text": "L’automédication ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 104,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s78-0.1",
+   "zoom": [
+    1.05,
+    1.25
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.12,
+   "centre": [
+    [
+     0.6,
+     0.45
+    ],
+    [
+     0.72,
+     0.5
+    ]
+   ],
+   "src": "assets/ph_escale.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s78/w:sans",
+     "text": "Sans ordonnance",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "source",
+     "text": "Photo : flightlog, Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s79-0.1",
+   "fond": "assets/ph_pharma.jpg",
+   "largeur": 1740,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s80/w:quatrevingtdeux-0.3",
+   "src": "assets/d_82.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s80/w:quatrevingtdeux",
+     "text": "82 % : ordonnance obligatoire",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : ANSM et Assurance maladie, étude PERIMED, 24 juin 2026, p. 32"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s81-0.1",
+   "fond": "assets/ph_pharma.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s81",
+     "text": "LA SCÈNE DU DÉBUT",
+     "pos": [
+      130,
+      200
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 340,
+     "items": [
+      {
+       "at": "s82",
+       "text": "Prescrits"
+      },
+      {
+       "at": "s83",
+       "text": "Délivrés"
+      },
+      {
+       "at": "s84",
+       "text": "Remboursés"
+      },
+      {
+       "at": "s85",
+       "text": "Brûlés"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s86-0.3",
+   "debut": 9,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.45,
+   "impact": true,
+   "src": "assets/v_flammes.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s86",
+     "text": "3 suspects.",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s87",
+     "text": "Aucun ne suffit.",
+     "pos": [
+      960,
+      580
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s88-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_accueil.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s88/w:relie",
+     "text": "Qu’est-ce qui les relie ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s89-0.4",
+   "zoom": [
+    1.25,
+    1.05
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "src": "assets/ph_vide.jpg",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Photo : Syd Storm, Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s90-0.1",
+   "debut": 0.5,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.05,
+   "src": "assets/v_hopital.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s90",
+     "kicker": "À L’HÔPITAL",
+     "title": "Le nombre exact de comprimés"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s92-0.1",
+   "debut": 4,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_machine.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s93",
+     "text": "Pas une boîte. Un comprimé.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s94-0.1",
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.15,
+   "src": "assets/ph_nuit.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s94/w:possible",
+     "text": "Possible aussi en pharmacie",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "source",
+     "text": "Photo : besopha, Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s95-0.1",
+   "fond": "assets/ph_pharma.jpg",
+   "largeur": 1400,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s95/w:obligatoire",
+   "src": "assets/w_vie2.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : vie-publique.fr, 13 novembre 2025"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s96+0.2",
+   "debut": 3.2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_machine2.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s96/w:antibiotiques",
+     "text": "Depuis 2022 : tous les antibiotiques",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 66,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s97-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_consult.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s97/w:proposé",
+     "text": "On vous l’a proposé ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s99-0.1",
+   "fond": "assets/ph_cour.jpg",
+   "largeur": 1740,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s99/w:zéro-0.3",
+   "src": "assets/d_008.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s99/w:zéro",
+     "text": "0,08 % des dépenses",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 72
+    },
+    {
+     "type": "source",
+     "text": "Source : Cour des comptes, « La délivrance à l’unité des médicaments », novembre 2025, p. 22"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s100-0.1",
+   "fond": "assets/ph_cour.jpg",
+   "largeur": 1740,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s100/w:quatre-0.3",
+   "src": "assets/d_450.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s100/w:quatre",
+     "text": "≈ 450 millions € par an",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70
+    },
+    {
+     "type": "source",
+     "text": "Source : Cour des comptes, « La délivrance à l’unité des médicaments », novembre 2025, p. 11"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s101+0.6",
+   "fond": "assets/ph_cour.jpg",
+   "largeur": 1740,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s102/w:un-0.4",
+   "src": "assets/d_robot.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s102/w:un",
+     "text": "1 à 4 milliards € de robots",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70
+    },
+    {
+     "type": "source",
+     "text": "Source : Cour des comptes, « La délivrance à l’unité des médicaments », novembre 2025, p. 49"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s103-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_reunion2.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s103",
+     "text": "Une facture énorme",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s105-0.1",
+   "fond": "assets/ph_cour.jpg",
+   "largeur": 1560,
+   "hauteur": 720,
+   "dy": -80,
+   "src": "assets/d_ctitre.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s106/w:rapport",
+     "text": "La réponse est là.",
+     "pos": [
+      960,
+      960
+     ],
+     "size": 66,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "source",
+     "text": "Source : Cour des comptes, « La délivrance à l’unité des médicaments », novembre 2025"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s107-0.3",
+   "impact": true,
+   "fond": "assets/ph_concor.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s107/w:cest",
+     "text": "C’est la boîte.",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 190,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s108-0.1",
+   "debut": 6,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_machine3.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s108",
+     "kicker": "ANTI-INFLAMMATOIRE COURANT",
+     "title": "La prednisolone"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s110-0.1",
+   "fond": "assets/ph_cour.jpg",
+   "largeur": 1760,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s110/w:vingt",
+   "src": "assets/d_pred.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Cour des comptes, « La délivrance à l’unité des médicaments », novembre 2025, p. 40"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s112-0.1",
+   "fond": "assets/ph_vide.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s112",
+     "kicker": "PREDNISOLONE 20 MG · BOÎTE DE 20",
+     "title": "Prescrit, délivré, en trop",
+     "premiere": 0.4,
+     "hauteur": 120,
+     "y": 430,
+     "colonnes": [
+      "Durée",
+      "Prescrits (moyenne)",
+      "En trop"
+     ],
+     "lignes": [
+      {
+       "at": "s112/w:huit",
+       "cells": [
+        "3 jours",
+        "8 comprimés",
+        "12"
+       ],
+       "fort": true
+      },
+      {
+       "at": "s112/w:onze",
+       "cells": [
+        "4 jours",
+        "11 comprimés",
+        "9"
+       ]
+      },
+      {
+       "at": "s112/w:treize",
+       "cells": [
+        "5 jours",
+        "13 comprimés",
+        "7"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Cour des comptes, « La délivrance à l’unité des médicaments », novembre 2025, p. 40"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s115-0.1",
+   "zoom": [
+    1.2,
+    1.0
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.15,
+   "src": "assets/ph_plaquette.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s116/w:boîte",
+     "text": "C’est la boîte qui a décidé.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "source",
+     "text": "Photo : U.S. Air Force, Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s117-0.1",
+   "fond": "assets/ph_cour.jpg",
+   "largeur": 1740,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s117/w:dixsept-0.4",
+   "src": "assets/d_17.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s117/w:dixsept",
+     "text": "17 millions € en trop, sur 39",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : Cour des comptes, « La délivrance à l’unité des médicaments », novembre 2025, p. 43 (année 2024)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s119-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_sirop.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s119",
+     "text": "Et les antibiotiques ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s120-0.1",
+   "fond": "assets/ph_pharma.jpg",
+   "elements": [
+    {
+     "type": "barres",
+     "at": "s120",
+     "kicker": "CERTAINES INFECTIONS COURANTES",
+     "title": "La durée du traitement antibiotique",
+     "items": [
+      {
+       "at": "s120+0.4",
+       "value": 7,
+       "label": "Avant 2023",
+       "unit": " jours",
+       "decimals": 0,
+       "color": [
+        150,
+        158,
+        154
+       ]
+      },
+      {
+       "at": "s121",
+       "value": 5,
+       "label": "Depuis 2023",
+       "unit": " jours",
+       "decimals": 0
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Haute Autorité de santé, citée par la Cour des comptes, novembre 2025, p. 54"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s122-0.1",
+   "fond": "assets/ph_cour.jpg",
+   "largeur": 1740,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s123/w:aucun-0.2",
+   "src": "assets/d_has.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s123/w:aucun",
+     "text": "Les boîtes n’ont pas changé",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : Cour des comptes, « La délivrance à l’unité des médicaments », novembre 2025, p. 54"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s124-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_stock.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s124/w:boîte",
+     "text": "Pourquoi garder ces boîtes ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s125-0.2",
+   "impact": true,
+   "fond": "assets/ph_cour.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s125-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 170,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s126-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "src": "assets/ph_cour.jpg",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s126",
+     "kicker": "NOVEMBRE 2025",
+     "title": "Cour des comptes"
+    },
+    {
+     "type": "source",
+     "text": "Photo : Tangopaso, Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s127-0.1",
+   "fond": "assets/ph_cour.jpg",
+   "largeur": 1780,
+   "hauteur": 660,
+   "dy": -20,
+   "entourer": "s127+0.4",
+   "src": "assets/d_preuve.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s127",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      95
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "cartouche",
+     "at": "s127/w:nincite",
+     "text": "« n’incite pas à la maîtrise »",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 64
+    },
+    {
+     "type": "source",
+     "text": "Source : Cour des comptes, « La délivrance à l’unité des médicaments », novembre 2025, p. 21"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s128-0.1",
+   "fond": "assets/ph_pharma.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s128",
+     "text": "TOUT LE MONDE EST PAYÉ À LA BOÎTE",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s129",
+       "text": "Le fabricant : un prix par boîte"
+      },
+      {
+       "at": "s130",
+       "text": "Le grossiste : une marge par boîte"
+      },
+      {
+       "at": "s131",
+       "text": "Le pharmacien : marge + 1,02 €"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Cour des comptes, « La délivrance à l’unité des médicaments », novembre 2025, p. 9 et 28"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s131/w:plus",
+   "fond": "assets/ph_pharma.jpg",
+   "largeur": 1740,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s131/w:un-0.3",
+   "src": "assets/d_102.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s131/w:un",
+     "text": "+ 1,02 € par boîte",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70
+    },
+    {
+     "type": "source",
+     "text": "Source : Cour des comptes, « La délivrance à l’unité des médicaments », novembre 2025, p. 28"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s132-0.1",
+   "zoom": [
+    1.3,
+    1.1
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.15,
+   "centre": [
+    [
+     0.75,
+     0.5
+    ],
+    [
+     0.6,
+     0.45
+    ]
+   ],
+   "src": "assets/ph_escale.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s132",
+     "text": "Pas un complot",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "source",
+     "text": "Photo : flightlog, Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s134-0.1",
+   "debut": 8,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_stock.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s134/w:moins-0.2",
+     "text": "Moins de boîtes…",
+     "pos": [
+      960,
+      840
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s135",
+     "text": "… moins payé.",
+     "pos": [
+      960,
+      945
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s136-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_bureau.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s136",
+     "kicker": "2020",
+     "title": "Une prime pour donner moins"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s138-0.1",
+   "fond": "assets/ph_cour.jpg",
+   "largeur": 1740,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s139/w:heurté-0.3",
+   "src": "assets/d_rosp.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s138/w:pris",
+     "text": "Arrêté en 2025",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : Cour des comptes, « La délivrance à l’unité des médicaments », novembre 2025, p. 57"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s140-0.2",
+   "debut": 10,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.35,
+   "impact": true,
+   "src": "assets/v_rue.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s140",
+     "text": "Et vous ?",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 150,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s141-0.1",
+   "fond": "assets/ph_pharma.jpg",
+   "largeur": 1400,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s142/w:un-0.2",
+   "src": "assets/w_sp.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s142/w:un",
+     "text": "1 € par boîte",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 74
+    },
+    {
+     "type": "source",
+     "text": "Source : service-public.gouv.fr, 16 septembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s143-0.1",
+   "fond": "assets/ph_entamee.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s143-0.1",
+     "kicker": "DEUX PROFILS, DEUX FACTURES",
+     "title": "La franchise payée en un an",
+     "premiere": 0.42,
+     "hauteur": 130,
+     "y": 430,
+     "colonnes": [
+      "Profil",
+      "Boîtes",
+      "À sa charge"
+     ],
+     "lignes": [
+      {
+       "at": "s143",
+       "cells": [
+        "Hugo, 30 ans : 2 ordonnances",
+        "6",
+        "6 €"
+       ]
+      },
+      {
+       "at": "s146",
+       "cells": [
+        "Monique, 70 ans : 5 traitements",
+        "60",
+        "60 €"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "at": "s149",
+     "text": "Hypothèses : 3 boîtes par ordonnance ; 1 boîte par traitement et par mois",
+     "pos": [
+      960,
+      880
+     ],
+     "size": 36,
+     "weight": "medium",
+     "color": "clair",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business, d’après service-public.gouv.fr"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s150-0.1",
+   "fond": "assets/ph_pharma.jpg",
+   "largeur": 1400,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s150/w:soixantedix-0.5",
+   "src": "assets/w_sp70.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s150/w:soixantedix",
+     "text": "Plafond : 50 € → 70 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : service-public.gouv.fr, 16 septembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s151-0.1",
+   "debut": 0.2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_tablettes.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s151/w:même",
+     "text": "Finie ou pas : même prix",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s152-0.2",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.3,
+   "impact": true,
+   "src": "assets/v_rondpoint.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s152",
+     "text": "Est-ce que ça peut changer ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s153-0.1",
+   "fond": "assets/ph_cour.jpg",
+   "largeur": 1740,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s153/w:payés",
+   "src": "assets/d_reco.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s154/w:fin",
+     "text": "Échéance : fin 2027",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : Cour des comptes, « La délivrance à l’unité des médicaments », novembre 2025, p. 15"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s155-0.1",
+   "fond": "assets/ph_cour.jpg",
+   "largeur": 1560,
+   "hauteur": 860,
+   "dy": -10,
+   "src": "assets/w_an_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : assemblee-nationale.fr, 18 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s155/w:permet",
+   "fond": "assets/ph_pharma.jpg",
+   "largeur": 1400,
+   "hauteur": 660,
+   "dy": -80,
+   "entourer": "s155/w:rendre",
+   "src": "assets/w_actu.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s157",
+     "text": "La liste reste à fixer",
+     "pos": [
+      960,
+      945
+     ],
+     "size": 60
+    },
+    {
+     "type": "source",
+     "text": "Source : pharmactu.fr, mis à jour le 19 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s158-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_eiffel.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s158/w:trois",
+     "text": "Trois réflexes",
+     "pos": [
+      760,
+      900
+     ],
+     "size": 92,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s159-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_cuisine.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s159",
+     "kicker": "RÉFLEXE N°1",
+     "title": "D’abord, ouvrez votre armoire"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s161-0.1",
+   "zoom": [
+    1.2,
+    1.05
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.2,
+   "src": "assets/ph_pharma.jpg",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s161",
+     "kicker": "RÉFLEXE N°1",
+     "title": "« J’en ai encore, merci. »"
+    },
+    {
+     "type": "source",
+     "text": "Photo : flightlog, Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s164-0.1",
+   "debut": 3.5,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_docteur.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s164",
+     "kicker": "RÉFLEXE N°2",
+     "title": "« Il existe une petite boîte ? »"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s166-0.1",
+   "fond": "assets/ph_cour.jpg",
+   "largeur": 1740,
+   "hauteur": 660,
+   "dy": -20,
+   "entourer": "s167/w:trois",
+   "src": "assets/d_metf.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s166",
+     "text": "RÉFLEXE N°2",
+     "pos": [
+      960,
+      95
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "cartouche",
+     "at": "s167/w:trois",
+     "text": "3 sur 10 n’en ont pas repris",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : Cour des comptes, « La délivrance à l’unité des médicaments », novembre 2025, p. 55"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s168-0.1",
+   "debut": 5,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_consult.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s168",
+     "kicker": "RÉFLEXE N°3",
+     "title": "Pas d’antibiotiques de reste"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s170-0.1",
+   "fond": "assets/ph_pharma.jpg",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": 0,
+   "src": "assets/e_cartons.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s170/w:pharmacie-0.3",
+     "text": "À rapporter en pharmacie",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "source",
+     "text": "Photo : étude PERIMED (ANSM, Assurance maladie, Cyclamed), 24 juin 2026, p. 10"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s171-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_visite.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s171",
+     "kicker": "IMPORTANT",
+     "title": "N’arrêtez rien sans votre médecin"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s172-0.2",
+   "debut": 2.5,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.4,
+   "impact": true,
+   "src": "assets/v_machine3.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s172/w:traitement",
+     "text": "Un traitement ?",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 120,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s173-0.1",
+   "fond": "assets/ph_concor.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s173/w:vend",
+     "text": "Une boîte.",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 190,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s174-0.1",
+   "debut": 9,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_tas.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s174/w:déjà",
+     "text": "Déjà payé.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s175-0.2",
+   "debut": 10,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.3,
+   "src": "assets/v_miroir.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s176",
+     "text": "Combien de boîtes entamées ?",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s177",
+     "text": "Dites-le en commentaire",
+     "pos": [
+      960,
+      960
+     ],
+     "size": 46,
+     "weight": "medium",
+     "color": "clair"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s178-0.1",
+   "fond": "assets/ph_pharma.jpg",
+   "largeur": 1560,
+   "hauteur": 520,
+   "dy": -60,
+   "src": "assets/d_titre.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s178/w:abonnezvous",
+     "text": "Abonnez-vous",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s179-0.2",
+   "debut": 9,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.3,
+   "src": "assets/v_rondpoint.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s179/w:marques",
+     "text": "Ces marques qui étaient partout",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  }
+ ]
+}
