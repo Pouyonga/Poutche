@@ -37,7 +37,11 @@ Conclusion : l'algorithme ne regarde pas ta taille. Il regarde le sujet et la mi
 | « Stratégie cachée », « plan secret », « scandale », « comment… » | 4 | 5 300 |
 
 - Même chaîne, même marque : McDonald's fait 813 000 vues avec « plus personne n'y mange », 11 000 avec « la stratégie cachée ». Petit échantillon, vidéos d'âges différents : une forte indication, pas une preuve. Contre-exemple : « La dérangeante vérité sur Marie Blachère » (Thibaut Dcode, 95 200 abonnés) fait 1,5 M.
-- Conclusion : partir d'une marque du quotidien et de la déception du client ; le mécanisme caché devient la réponse, pas le titre.
+- Conclusion : partir d'une marque du quotidien et de ce que le client y perd ; le mécanisme caché devient la réponse, pas le titre.
+- Correction après d'autres relevés : « on vous trompe » marche aussi bien que « la chute ». Chez Thibaut Dcode : « Le faux boulanger ? » (Marie Blachère) 1,5 M, « Le faux GPS ? » (Waze) 1,3 M, « Le faux fromage ? » (La Vache qui rit) 1,1 M, contre 871 000 (Maisons du Monde) et 677 000 (Bic) pour ses titres de chute.
+- Titre neutre ou titre de perte, même créateur (Corentin Mercadal) : « Comment De'Longhi est devenu le roi du café ? » 160 000 en 3 semaines, « La chute brutale de Primark » 518 000 en 1 mois, « La chute brutale de l'empire Paul » 828 000 en 6 mois.
+- À reprendre de la vidéo De'Longhi : le calcul personnel (la même machine à 500 € remboursée en 3 mois ou en 3 ans selon le profil) et la petite ligne d'une promesse publicitaire vérifiée à l'écran.
+- Accuser ne suffit pas : « On vous a menti sur Wikipédia » fait 86 000 vues pour 1,31 M d'abonnés (AVRE).
 - « L'étrange chute de Lindt » (Thibaut Dcode, 19 min, 165 000 vues en 2 jours) : énigme posée à 1:14 (le cacao baisse, pourquoi Lindt s'effondre ?), trois faux suspects écartés, réponse à 18:02 (cacao acheté 6 à 15 mois à l'avance).
 - « Pourquoi plus personne ne mange chez McDonald's » (Brandeo, 15 min) : ouverture sur un fait daté (menu à 5 €), une coupe toutes les 3,6 s en moyenne, tout ramené au ticket de caisse.
 - Les commentaires de la vidéo Lindt parlent surtout de prix ; l'un critique les titres racoleurs.
@@ -68,14 +72,14 @@ Un sujet de saison sort quelques jours avant sa date, avec un titre qui reste va
 | V10 | 2027-01-08 | Pourquoi Nike s'effondre |  | Prête |
 | V11 | 2027-01-12 | Ce que votre banque gagne avec votre compte gratuit |  | Prête |
 | V12 | 2027-01-15 | GiFi : pourquoi les clients sont partis | Actualité : audience GiFi le 8 janvier | À faire |
-| V13 | 2027-01-19 | IKEA : le parcours qui vous fait dépenser 2 fois plus |  | À faire |
+| V13 | 2027-01-19 | L'étrange chute de Netflix en France |  | À faire |
 | V14 | 2027-01-22 | Médicaments : 517 millions d'euros remboursés pour rien |  | À faire |
 | V15 | 2027-01-26 | Que deviennent les marques qui étaient PARTOUT ? |  | À faire |
 | V16 | 2027-01-29 | Marques distributeurs : qui fabrique vraiment ce que vous achetez ? |  | À faire |
 | V17 | 2027-02-02 | Stations de ski : où part votre forfait ? | Vacances d'hiver, dès le 6 février | À faire |
 | V18 | 2027-02-05 | Le business caché des roses | Saint-Valentin | À faire |
 | V19 | 2027-02-09 | Parfums : ce que vous payez vraiment | Saint-Valentin | À faire |
-| V20 | 2027-02-12 | L'étrange chute de Netflix en France |  | À faire |
+| V20 | 2027-02-12 | IKEA : le parcours qui vous fait dépenser 2 fois plus |  | À faire |
 | V21 | 2027-02-16 | iPhone : tout ce que vous payez après l'achat |  | À faire |
 | V22 | 2027-02-19 | Écoles de commerce : où va votre argent ? | Choix Parcoursup | À faire |
 | V23 | 2027-02-23 | Coca-Cola : ce que vous payez vraiment dans une bouteille |  | À faire |
@@ -131,7 +135,9 @@ D'avril à décembre, environ une vidéo par semaine : l'autre créneau reste li
 - **Assurance téléphone** : ACPR, mars 2024 : « sur 10 euros de cotisations, seuls 2 servent effectivement à la couverture des sinistres clients, voire moins ». Affaire Sfam et Fnac.
 - **Noz** : 793 M€ de ventes en 2024, 336 magasins (interview de l'enseigne, avril 2025). Marges non publiées. Y citer Mistigriff et Degrif si une source existe.
 
-**Réserve d'idées (vendredis libres à partir de mai) :** cliniques vétérinaires (qui possède la vôtre ?), serruriers et dépannage, Ehpad, hausses de l'assurance auto et habitation, syndics de copropriété, colis perdus vendus au kilo (sources faibles).
+**Réserve d'idées (vendredis libres à partir de mai) :** cliniques vétérinaires (qui possède la vôtre ?), serruriers et dépannage, Ehpad, hausses de l'assurance auto et habitation, syndics de copropriété, colis perdus vendus au kilo (sources faibles), coffrets cadeaux Smartbox, matelas chinois à bas prix.
+
+**Netflix (V13) :** vérifier avant le script que les abonnés baissent bien en France ; sinon changer le titre.
 
 **Attention :** les titres « À faire » sont des hypothèses. Chaque angle sera vérifié dans les documents avant l'écriture du script, et le titre ajusté si les chiffres disent autre chose.
 

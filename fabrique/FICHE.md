@@ -23,7 +23,7 @@ Noter chaque chiffre avec sa ligne exacte dans `SCRIPT.md`.
 ```
 Voix de la chaîne : « Maxime », la voix du créateur (aussi le réglage par défaut de `voix.py`), jamais une autre. Balises de jeu (`[dramatic]`, `[whispers]`, `[curious]`, `[pause]`) seulement aux moments forts. Vouvoiement partout.
 Écrire les nombres en toutes lettres quand la prononciation compte (« dix milliards »). Un paragraphe correspond à une respiration ; viser 2 000 à 2 500 mots (12 à 15 min) si les documents le permettent, moins sinon ; jamais de remplissage.
-Plan : fait daté et énigme (première minute), contexte, 2 ou 3 faux suspects avec un document chacun, réponse dans le dernier quart, ce que ça change pour le spectateur.
+Plan : fait daté et énigme (première minute), contexte, 2 ou 3 faux suspects avec un document chacun, un calcul personnel (deux profils de Français, hypothèses affichées), réponse dans le dernier quart, ce que ça change pour le spectateur.
 
 ## 3. Voix
 ```bash
