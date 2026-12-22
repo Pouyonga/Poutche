@@ -100,7 +100,7 @@ Trouver l'idée de la miniature et le titre AVANT le script. Essayer au moins 3 
 | Lisibilité | Lit-on les 1 à 3 mots à 168 px de large ? |
 | Curiosité | Complète-t-elle le titre, sans donner la réponse ni mentir ? |
 
-En dessous de 9, recommencer. Ne pas gonfler la note : s'il manque une photo, dire laquelle. Repère : GiFi « Tous partis ? » = 8 (émotion 1, curiosité 1). Au bilan, comparer les notes aux taux de clics et corriger la grille.
+En dessous de 9, recommencer. Ne pas gonfler la note : s'il manque une photo, dire laquelle. Repère : GiFi « Tous partis ? » = 8 (émotion 1, curiosité 1). Dans le Kit : une seule image dans `kitFiles.thumbs`, et la note dans `thumbTestHow`. Statuts possibles : `En cours`, `programmée` (à programmer), `Programmée`, `publiée` ; `videoNote` remplace « La vidéo arrive bientôt ». Au bilan, comparer les notes aux taux de clics et corriger la grille.
 Photos : libres de droits, prises par le créateur, ou publiées par la marque (à créditer). Jamais une photo de presse ou trouvée sur Google.
 
 Outils : `miniatures/generer.js`, ou `miniatures.json` (modèles `choc` (à préférer), `photo_texte`, `pas_ca`, `preuve` ; voir l'en-tête de `miniatures.py` ; toujours mettre `"marque"` pour les couleurs), puis :
