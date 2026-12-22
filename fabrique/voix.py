@@ -3,9 +3,9 @@
 # script.json : {"voice_id": "...", "paragraphs": ["phrase. phrase.", ...], "pauses": [0.6, ...] (optionnel)}
 import json, sys, os, time, http.client, base64, io, subprocess, urllib.request, numpy as np, soundfile as sf
 D = sys.argv[1]; cfg = json.load(open(os.path.join(D, 'script.json')))
-VOICE = cfg.get('voice_id', 'aQROLel5sQbj1vuIVi6B')   # « Nicolas Petit », narration FR
-MODEL = cfg.get('model_id', 'eleven_multilingual_v2')   # "eleven_v3" accepte des balises de jeu : [pause], [curious], [whispers]…
-SETTINGS = cfg.get('voice_settings', {"stability": 0.45, "similarity_boost": 0.8, "style": 0.25, "use_speaker_boost": True})
+VOICE = cfg.get('voice_id', '998HqMPADqk0al83Y4Uy')   # « Maxime », la voix du créateur
+MODEL = cfg.get('model_id', 'eleven_v3')   # accepte des balises de jeu : [pause], [curious], [whispers]…
+SETTINGS = cfg.get('voice_settings', {"stability": 0.0, "similarity_boost": 0.85, "use_speaker_boost": True})
 SR = 44100; paras = cfg['paragraphs']; pauses = cfg.get('pauses') or [0.6] * len(paras)
 cache = os.path.join(D, 'cache_voix'); os.makedirs(cache, exist_ok=True)
 

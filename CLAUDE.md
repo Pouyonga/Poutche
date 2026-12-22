@@ -27,7 +27,8 @@ Style visuel : documentaire sombre (photos réelles ou d'illustration, Ken Burns
 ## Fichiers
 - `PLAN_EDITORIAL.md` : calendrier, formats gagnants, règles des miniatures.
 - `fabrique/FICHE.md` : procédure complète pas à pas + format de `scenes.json`.
-- `videos/00_exemple_mcdo/` : exemple complet et fonctionnel (à copier).
+- `videos/06_vinted/` : modèle à suivre pour le montage (`00_exemple_mcdo` est ancien, ne plus le copier).
+- `fabrique/musiques/` : 9 musiques réutilisables ; ne pas en générer d'autres sans accord (crédits ElevenLabs).
 - `videos/NN_sujet/` : une vidéo = un dossier.
 
 Mise en route d'un nouveau conteneur : `pip install -q soundfile scipy` (Playwright et ffmpeg sont déjà installés).

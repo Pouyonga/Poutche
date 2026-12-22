@@ -1,55 +1,58 @@
-# Musique d'ambiance documentaire (originale, générée) + mixage avec la voix (ducking, -14 LUFS).
-# + bruitages synchronisés avec l'image (voir sons.py).
+# Musique de fond + mixage avec la voix (-14 LUFS) + bruitages synchronisés avec l'image (voir sons.py).
 # usage : python3 musique.py <dossier_video>   (lit voice.wav, timings.json, scenes.json ; écrit mix.wav)
-import sys, os, json, subprocess, numpy as np, soundfile as sf
+# Bibliothèque : fabrique/musiques/<ambiance>_<serie>.mp3 (ElevenLabs, sans voix) ; ambiances tension, enquete, conclusion ; séries 1, 2, 3.
+# Sans réglage : la série change selon le numéro de la vidéo, l'ambiance change aux moments "impact", la fin prend « conclusion ».
+# Réglage possible à la racine de scenes.json :
+#   "musique": {"serie": 2, "plan": [[0, "tension"], ["s27", "enquete"], ["s111", "conclusion"]], "volume": 1.0}
+import sys, os, re, json, subprocess, numpy as np, soundfile as sf
 from scipy import signal
-D = sys.argv[1]; SR = 44100
+D = sys.argv[1]; SR = 44100; ICI = os.path.dirname(os.path.abspath(__file__))
 v, _ = sf.read(os.path.join(D, 'voice.wav'), dtype='float32'); N = len(v); DUR = N / SR
 TIM = json.load(open(os.path.join(D, 'timings.json')))
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from temps import resolve; import sons
-SC = json.load(open(os.path.join(D, 'scenes.json')))
-rng = np.random.default_rng(3); tt = np.arange(N) / SR
-def lp(x, f, o=2): return signal.sosfilt(signal.butter(o, f, 'low', fs=SR, output='sos'), x, axis=0)
-def hp(x, f, o=2): return signal.sosfilt(signal.butter(o, f, 'high', fs=SR, output='sos'), x, axis=0)
-def mtof(m): return 440 * 2 ** ((m - 69) / 12)
-PROG = [[50,57,62,65],[46,53,58,62],[41,48,53,57],[45,52,57,61],[43,50,55,58],[46,53,58,62],[38,45,50,53],[45,52,57,61]]
-# un accord par paragraphe
-pstart = {}
-for s in TIM: pstart.setdefault(s['para'], s['start'])
-starts = [0.0] + [pstart[p] - 0.3 for p in sorted(pstart)[1:]] + [DUR]
-pad = np.zeros((N, 2))
-for k in range(len(starts) - 1):
-    ch = PROG[k % len(PROG)]
-    a = int(starts[k] * SR); b = min(N, int((starts[k + 1] + 1.5) * SR)); n = b - a
-    if n <= 0: continue
-    t = np.arange(n) / SR; env = np.minimum(1, t / 1.2) * np.clip((n / SR - t) / 1.5, 0, 1)
-    for m in ch:
-        for det, pan in [(-0.08, .2), (0.08, .8)]:
-            f = mtof(m) * 2 ** (det / 12); ph = rng.uniform(0, 6.28)
-            saw = sum(np.sin(2 * np.pi * f * h * t + ph * h) / h for h in range(1, 7))
-            pad[a:b, 0] += saw * env * (1 - pan) * .05; pad[a:b, 1] += saw * env * pan * .05
-pad = lp(pad, 900, 3) * (0.8 + 0.2 * np.sin(2 * np.pi * tt / 7))[:, None]
-beat = 60 / 70; pulse = np.zeros(N)
-for bt in np.arange(0.6, DUR - 2, beat):
-    i = int(bt * SR); n = int(.5 * SR); t = np.arange(n) / SR
-    s = np.sin(2 * np.pi * np.cumsum(48 * np.exp(-t * 6) + 38) / SR) * np.exp(-t * 7); j = min(N, i + n); pulse[i:j] += s[:j - i] * .35
-piano = np.zeros(N); notes = [74, 72, 69, 77, 76, 74, 69, 72]
-for q, bt in enumerate(np.arange(2.0, DUR - 3, beat * 4)):
-    i = int(bt * SR); n = int(3 * SR); t = np.arange(n) / SR; f = mtof(notes[q % 8])
-    s = sum(np.sin(2 * np.pi * f * h * t) * np.exp(-t * (1.2 + h * .9)) / h ** 1.3 for h in range(1, 6)); j = min(N, i + n); piano[i:j] += s[:j - i] * .09
-ir = rng.standard_normal(int(2.5 * SR)) * np.exp(-np.arange(int(2.5 * SR)) / SR * 2.2); ir = lp(ir, 4000); ir /= np.sqrt((ir ** 2).sum())
-pw = signal.fftconvolve(piano, ir)[:N] * 1.5
-imp = np.zeros(N)
-for sc in SC['scenes']:
-    if not sc.get('impact'): continue
-    i = int(max(0, resolve(sc['start'], TIM) - .4) * SR); n = int(2 * SR); t = np.arange(n) / SR
-    boom = np.sin(2 * np.pi * (55 * np.exp(-t * 3) + 30) * t) * np.exp(-t * 2.5); air = lp(rng.standard_normal(n), 2500) * np.exp(-t * 4) * .15
-    j = min(N, i + n); imp[i:j] += (boom * .5 + air)[:j - i]
-mus = pad + np.stack([pulse + piano * .6 + pw * .5 + imp] * 2, 1); mus[:, 0] += piano * .2; mus[:, 1] += pw * .2
-mus *= (np.minimum(1, tt / 1.0) * np.clip((DUR - tt) / 2.5, 0, 1))[:, None]; mus = hp(mus, 30); mus /= np.abs(mus).max()
-envv = lp(np.convolve(np.abs(v), np.ones(int(.08 * SR)) / (.08 * SR), 'same'), 4); duck = 1 - .45 * np.clip(envv / .05, 0, 1)
-mix = mus * .28 * duck[:, None] + np.stack([v, v], 1)
-mix += sons.piste(SC, TIM, N, SR)
+sys.path.insert(0, ICI); from temps import resolve; import sons
+SC = json.load(open(os.path.join(D, 'scenes.json'))); CFG = SC.get('musique', {})
+num = re.match(r'\d+', os.path.basename(os.path.abspath(D)))
+SERIE = CFG.get('serie') or (int(num.group()) - 1 if num else 0) % 3 + 1
+
+def plan_auto():
+    """Un changement d'ambiance par grande partie (45 s au moins) ; les 40 dernières secondes concluent."""
+    fin = max(DUR - 40, DUR * .8); p = [[0.0, 'tension']]
+    for s in SC['scenes']:
+        t = resolve(s['start'], TIM)
+        if s.get('impact') and t - p[-1][0] >= 45 and fin - t >= 25: p.append([t, 'enquete' if p[-1][1] == 'tension' else 'tension'])
+    proches = [resolve(s['start'], TIM) for s in SC['scenes'] if abs(resolve(s['start'], TIM) - fin) < 15]
+    return p + [[min(proches, key=lambda t: abs(t - fin)) if proches else fin, 'conclusion']]
+PLAN = [[resolve(t, TIM), a] for t, a in CFG['plan']] if CFG.get('plan') else plan_auto()
+
+def piste(nom):
+    """Piste décodée, dynamique resserrée, ramenée à -20 dB RMS (toutes les pistes au même niveau)."""
+    f = os.path.join(ICI, 'musiques', f'{nom}_{SERIE}.mp3')
+    r = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', f, '-af', 'silenceremove=start_periods=1:start_threshold=-45dB,dynaudnorm=f=400:g=21:m=6,highpass=f=35', '-ac', '2', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True).stdout
+    x = np.frombuffer(r, np.float32).reshape(-1, 2).copy(); x *= .1 / np.sqrt((x ** 2).mean())
+    sec = np.sqrt((x[:len(x) // SR * SR].reshape(-1, SR * 2) ** 2).mean(1)); return x[int(np.argmax(sec > .06)) * SR:]      # on saute une introduction trop silencieuse
+
+FI = 3.0                                                     # fondu enchaîné, en secondes
+def boucle(x, n):
+    """Prolonge la piste jusqu'à n échantillons, en enchaînant fin et début (les 4 dernières secondes, souvent une fin, sont ôtées)."""
+    x = x[:-4 * SR]; k = int(FI * SR); r = np.sin(np.linspace(0, np.pi / 2, k))[:, None]; out = x
+    while len(out) < n: out = np.concatenate([out[:-k], out[-k:] * r[::-1] + x[:k] * r, x[k:]])
+    return out[:n].copy()
+
+mus = np.zeros((N, 2), np.float32)
+for i, (t, a) in enumerate(PLAN):
+    fin = PLAN[i + 1][0] if i + 1 < len(PLAN) else DUR
+    d = max(0, int((t - .4) * SR)); e = min(N, int((fin + .4) * SR)); m = boucle(piste(a), e - d); n = len(m)
+    k = min(n // 2, int((2.0 if i == 0 else 1.0) * SR)); s = min(n // 2, int((4.0 if e == N else 1.6) * SR))
+    m[:k] *= np.linspace(0, 1, k)[:, None] ** 1.5; m[-s:] *= np.linspace(1, 0, s)[:, None] ** 1.5      # la musique respire avant chaque partie
+    mus[d:e] += m
+# la musique s'efface sous la voix : 20 dB dessous quand elle parle, 13 dB dessous dans les pauses
+pas = int(.01 * SR); env = np.abs(v[:N // pas * pas]).reshape(-1, pas).mean(1); actif = env > .02
+niveau = 20 * np.log10(np.sqrt((v[np.repeat(actif, pas).nonzero()[0]] ** 2).mean()))
+parle = signal.sosfiltfilt(signal.butter(2, 1.2, 'low', fs=SR / pas, output='sos'), np.convolve(actif, np.ones(40), 'same') > 4)
+gain = np.interp(np.arange(N), np.arange(len(parle)) * pas, niveau - 13 - 7 * np.clip(parle, 0, 1)) + 20 + 20 * np.log10(CFG.get('volume', 1.0))
+mus *= (10 ** (gain / 20))[:, None]
+mix = mus + np.stack([v, v], 1) + sons.piste(SC, TIM, N, SR)
 sf.write(os.path.join(D, 'mix_pre.wav'), mix.astype(np.float32), SR)
 subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', os.path.join(D, 'mix_pre.wav'), '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '48000', os.path.join(D, 'mix.wav')], check=True)
-print(f'mix : {DUR:.1f} s')
+if '--musique-seule' in sys.argv: sf.write(os.path.join(D, 'musique_seule.wav'), mus, SR)
+print('musique : série', SERIE, ', '.join(f'{int(t // 60)}:{int(t % 60):02d} {a}' for t, a in PLAN)); print(f'mix : {DUR:.1f} s')

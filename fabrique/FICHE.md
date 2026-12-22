@@ -19,8 +19,9 @@ Noter chaque chiffre avec sa ligne exacte dans `SCRIPT.md`.
 ## 2. Script
 `script.json` :
 ```json
-{"voice_id": "aQROLel5sQbj1vuIVi6B", "paragraphs": ["Accroche…", "Paragraphe 2…"], "pauses": [0.7, 0.5]}
+{"voice_id": "998HqMPADqk0al83Y4Uy", "model_id": "eleven_v3", "voice_settings": {"stability": 0.0, "similarity_boost": 0.85, "use_speaker_boost": true}, "paragraphs": ["[dramatic] Accroche…", "Paragraphe 2…"], "pauses": [0.7, 0.5]}
 ```
+Voix de la chaîne : « Maxime », la voix du créateur (aussi le réglage par défaut de `voix.py`), jamais une autre. Balises de jeu (`[dramatic]`, `[whispers]`, `[curious]`, `[pause]`) seulement aux moments forts. Vouvoiement partout.
 Écrire les nombres en toutes lettres quand la prononciation compte (« dix milliards »). Un paragraphe correspond à une respiration ; viser 1 000 à 1 500 mots.
 
 ## 3. Voix
@@ -36,10 +37,6 @@ Le cache (`cache_voix/`) évite de repayer ElevenLabs si on relance sans changer
 - **Articles et communiqués** (à faire pour chaque source citée par la voix) :
   `node ../../fabrique/capture_web.js "https://…" assets/doc_presse.png "phrase exacte" "Journal du Net, 15 juillet 2019"`
   Le titre et la phrase viennent de la page, la mise en page est la nôtre. À utiliser dans une scène `doc` avec `entourer`. Site qui bloque les robots (ex. company.vinted.com) : demander une capture d'écran au créateur dans la liste à chercher.
-- **Images d'illustration (Canva) :**
-  1. `generate-image` en 16:9, sans logo ni texte.
-  2. `create-design` avec les media ids : une image plein cadre par page.
-  3. `export-design` en JPG, puis curl vers `assets/`.
 - **Rushes réels :** le créateur les joint dans le chat. Les copier dans `assets/`.
 
 ## 5. Montage : `scenes.json`
@@ -71,7 +68,7 @@ Options sur toutes les scènes : `"impact": true` (son grave à la transition), 
 - `final` : `at`, `avant`, `at_fin`, `fin` (phrase en blanc + ambre)
 - `source` : `text` (bas gauche, obligatoire sur chaque chiffre)
 
-Exemple complet : `videos/00_exemple_mcdo/scenes.json`.
+Modèle à suivre : `videos/06_vinted/` (`monter.py` écrit `scenes.json`, `cartes.py` dessine les cartes, et il passe `controle.py`). Ses clips MP4 ne sont pas dans git : s'inspirer du montage, ne pas le relancer. `videos/00_exemple_mcdo/` est ancien : ne plus le copier.
 
 ## 6. Contrôle, musique, aperçus, rendu
 ```bash
@@ -80,6 +77,8 @@ python3 ../../fabrique/musique.py .                              # mix.wav (-14 
 python3 ../../fabrique/montage.py . --apercu 5 30 90 200          # apercus/planche.png, à regarder avant le rendu
 python3 ../../fabrique/montage.py .                               # video.mp4 (à lancer en arrière-plan si plus de 2 min)
 ```
+
+Musique : 9 pistes dans `fabrique/musiques/` (3 séries × tension, enquête, conclusion), déjà payées et réutilisables. La série change toute seule selon le numéro du dossier, et l'ambiance change aux scènes `"impact"`. Pour choisir soi-même, à la racine de `scenes.json` : `"musique": {"serie": 2, "plan": [[0, "tension"], ["s27", "enquete"], ["s111", "conclusion"]], "volume": 1.0}`.
 
 Bruitages : posés tout seuls et sobrement d'après `scenes.json` (voir l'en-tête de `sons.py`) : un toutes les 6 s au maximum. Pour ajuster : `"son": "pop"` ou `"son": "aucun"` sur un élément, `"volume_bruitages": 0.8` à la racine.
 Le rendu utilise tous les cœurs (un tronçon par cœur, puis assemblage).
@@ -99,4 +98,9 @@ Règles : une vraie photo, 2 à 4 mots, un seul élément graphique (cercle, cro
 Les MP4 ne vont pas dans git (trop lourds) ; tout le reste oui.
 
 ### Mettre une vidéo dans le Kit
+`python3 ../../fabrique/livrer.py . V09-soldes` (en arrière-plan, environ 1 min par minute de vidéo) écrit une version allégée `V09-soldes.mp4`, à envoyer dans le chat, et ses morceaux dans `kit/`.
+
+Place : 1 Gio au total pour les « assets » du Kit, soit environ 6 vidéos. `list_assets` donne la place prise. Quand il reste moins de 300 Mio, proposer au créateur de retirer les vidéos déjà publiées, et ne rien supprimer sans son accord.
+Un seul titre dans la fiche (`titles` = [`title`]), et mettre à jour `channel/plan` (état, titre).
+
 Les fichiers du Kit (`fichiers/…`) sont pleins : 256 Mio maximum par version. Mettre les nouvelles vidéos en « assets » (`upload_asset`, 5 morceaux de 12 000 000 octets par appel) et écrire `/_blob/<id>` comme `path` dans la fiche `videos/<nom>`. Exemple : la fiche `videos/vinted`.

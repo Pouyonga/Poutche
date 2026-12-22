@@ -46,26 +46,26 @@ Un sujet de saison sort quelques jours avant sa date, avec un titre qui reste va
 
 | N° | Date | Titre proposé | Saison | État |
 |---|---|---|---|---|
-| V06 | 2026-12-25 | Vinted : qui gagne VRAIMENT quand tu revends ton cadeau de Noël ? | Noël | Prête |
-| V07 | 2026-12-29 | Costco gagne presque rien sur ce que tu achètes |  | Programmée |
-| V08 | 2027-01-01 | Basic-Fit : le business des abonnés qui ne viennent pas | Bonnes résolutions | Programmée |
+| V06 | 2026-12-25 | Vinted est gratuit… alors qui paie ? | Noël | Prête |
+| V07 | 2026-12-29 | Costco gagne presque rien sur ce que vous achetez |  | Programmée |
+| V08 | 2027-01-01 | Basic-Fit : le business des abonnés qui ne viennent pas | Bonnes résolutions | Prête |
 | V09 | 2027-01-05 | Soldes : qui gagne VRAIMENT de l'argent ? | Soldes d'hiver, le 6 janvier | À faire |
 | V10 | 2027-01-08 | Pourquoi Nike s'effondre |  | À faire |
-| V11 | 2027-01-12 | Ton compte est gratuit ? Voici comment ta banque gagne de l'argent |  | À faire |
+| V11 | 2027-01-12 | Votre compte est gratuit ? Voici comment votre banque gagne de l'argent |  | À faire |
 | V12 | 2027-01-15 | Pourquoi Starbucks est en réalité une banque |  | À faire |
-| V13 | 2027-01-19 | IKEA : le parcours qui te fait dépenser 2 fois plus |  | À faire |
+| V13 | 2027-01-19 | IKEA : le parcours qui vous fait dépenser 2 fois plus |  | À faire |
 | V14 | 2027-01-22 | L'étrange chute de Netflix en France |  | À faire |
 | V15 | 2027-01-26 | Que deviennent les marques qui étaient PARTOUT ? |  | À faire |
-| V16 | 2027-01-29 | Marques distributeurs : qui fabrique vraiment ce que tu achètes ? |  | À faire |
-| V17 | 2027-02-02 | Stations de ski : où part ton forfait ? | Vacances d'hiver, dès le 6 février | À faire |
+| V16 | 2027-01-29 | Marques distributeurs : qui fabrique vraiment ce que vous achetez ? |  | À faire |
+| V17 | 2027-02-02 | Stations de ski : où part votre forfait ? | Vacances d'hiver, dès le 6 février | À faire |
 | V18 | 2027-02-05 | Le business caché des roses | Saint-Valentin | À faire |
-| V19 | 2027-02-09 | Parfums : ce que tu paies vraiment | Saint-Valentin | À faire |
+| V19 | 2027-02-09 | Parfums : ce que vous payez vraiment | Saint-Valentin | À faire |
 | V20 | 2027-02-12 | Spotify a mis 18 ans à gagner de l'argent |  | À faire |
 | V21 | 2027-02-16 | Comment Apple gagne 1 milliard par semaine sans vendre d'iPhone |  | À faire |
 | V22 | 2027-02-19 | L'étrange chute de Kasanova / Casa |  | À faire |
 | V23 | 2027-02-23 | Pourquoi Coca-Cola ne fabrique presque rien |  | À faire |
 | V24 | 2027-02-26 | Tesla : la fin de la folie ? |  | À faire |
-| V25 | 2027-03-02 | Comment Uber Eats et Deliveroo prennent 30 % de ton burger |  | À faire |
+| V25 | 2027-03-02 | Comment Uber Eats et Deliveroo prennent 30 % de votre burger |  | À faire |
 | V26 | 2027-03-05 | Pourquoi les imprimantes sont moins chères que leur encre |  | À faire |
 | V27 | 2027-03-09 | Le vrai business de Decathlon |  | À faire |
 | V28 | 2027-03-12 | Pourquoi les Chinois quittent les châteaux bordelais |  | À faire |
@@ -76,7 +76,7 @@ Un sujet de saison sort quelques jours avant sa date, avec un titre qui reste va
 | V33 | 2027-03-30 | Ryanair : comment un billet à 15 € peut être rentable | Vacances de printemps, dès le 3 avril | À faire |
 | V34 | 2027-04-02 | Comment Visa gagne sur chaque achat sans jamais prêter 1 € |  | À faire |
 | V35 | 2027-04-06 | Pourquoi Amazon perd de l'argent sur Prime |  | À faire |
-|  | 2027-05-21 | Interflora : à qui profite ton bouquet ? | Fête des mères, le 30 mai | À faire |
+|  | 2027-05-21 | Interflora : à qui profite votre bouquet ? | Fête des mères, le 30 mai | À faire |
 |  | 2027-06-15 | Campings : pourquoi c'est devenu si cher | Été | À faire |
 |  | 2027-06-18 | Disney et Parc Astérix : le vrai business des parcs | Été | À faire |
 |  | 2027-08-24 | Fournitures scolaires : qui s'enrichit à la rentrée ? | Rentrée | À faire |
