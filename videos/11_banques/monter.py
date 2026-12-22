@@ -16,6 +16,7 @@ def doc(start,f,ent,el=(),fond='bce',**k):
     if ent: d['entourer']=ent
     sc('doc',start,f+'.png',el,**d)
 def pho(start,f,el=(),noir=.0,**k): sc('photo',start,f'ph_{f}.jpg',list(el)+[src('Photo : Banque centrale européenne')],**{**dict(zoom=[1.0,1.1],sat=1,bri=1,con=1),**({'assombrir':noir} if noir else {}),**k})
+def fac(start,f,el=(),noir=.12,**k): sc('photo',start,f'ph_{f}.jpg',el,**{**dict(zoom=[1.0,1.12],sat=.95,bri=.95,assombrir=noir),**k})   # enseignes envoyées par le créateur
 def fnd(start,f,el=(),**k): sc('fond',start,f'ph_{f}.jpg',el,**k)
 def chap(n,s,titre): fnd(f'{s}-0.3','billets',[kick(s,f'MACHINE N°{n}',(960,430)),tx(s+'+0.3',titre,(960,560),104,son='aucun')],impact=True)
 PR=[176,172,163]
@@ -31,7 +32,7 @@ CA='Calcul : L’Envers du Business, d’après Banque de France et BCE'
 
 # accroche
 doc(0,'d_bnp','s0+0.2',[src(B1)],'billets',largeur=1700)
-doc(2.7,'d_bnp_titre',None,[car('s0/w:propres','Ce sont ses propres résultats',size=54),src(B1)],'billets',hauteur=720,dy=-50)
+fac(2.7,'bnp',[car('s0/w:propres-0.8','Ses propres résultats',size=60)],.05,sujet='bnp')
 doc('s1-0.2','d_bnp','s1',[car('s1/w:dépôts','« Dépôts à vue non rémunérés »'),src(B1)],'bce',largeur=1760)
 pho('s1/w:non-0.4','billets',[tx('s1/w:non','Non rémunérés ?',(960,900),96,son='aucun')],.12)
 vid('s2-0.2','carte',.5,[tx('s2','« Dépôts à vue »…')],.2)
@@ -62,7 +63,7 @@ fnd('s28-0.2','billets',[dict(type='tableau',at='s28-0.1',kicker='FAISONS LE CAL
 vid('s30-0.2','carte',5.5,[tx('s30','Avec le même argent.')],.3)
 fnd('s31-0.1','billets',[tx('s31','553 milliards × 2,70 %',(960,380),70,'bold'),tx('s32/w:quinze','≈ 15 milliards €',(960,540),190,color='ambre',son='impact'),tx('s32/w:quinze+0.5','par an',(960,690),60,'bold',son='aucun'),tx('s33/w:ordre','Un ordre de grandeur, pas un bénéfice',(960,840),52,'semibold','clair',son='aucun'),src(CA)])
 vid('s34-0.2','reunion',12,[tx('s34/w:placent','Placé de plusieurs façons, sur plusieurs années',size=56)],.3)
-vid('s35-0.2','plateau',1,[tx('s35/w:agences','Agences, salariés, applications',size=64)],.25)
+fac('s35-0.2','dab2',[tx('s35/w:agences','Agences, salariés, applications',size=64)],.25)
 doc('s36-0.2','w_553_titre',None,[car('s37/w:trois','≈ 3 mois et demi de revenus'),src('Source : FranceTransactions, 14 décembre 2026')],'bce',hauteur=640)
 vid('s38-0.2','marche',14,[tx('s38','L’argent de la vie courante')],.2)
 vid('s39-0.2','ecran',.5,[tx('s39/w:voit','Est-ce que ça se voit ?')],.3)
@@ -73,13 +74,14 @@ doc('s42+0.4','d_bnp','s43',[kick('s42+0.6','LA PREUVE',(960,95)),car('s43/w:for
 vid('s44-0.2','costume',1,[tx('s44','Pas un hasard.')],.25)
 doc('s45-0.2','d_bnp3_titre',None,[kick('s45','LA PREUVE · 9 MOIS PLUS TARD',(960,95)),src(B3)],'bce',hauteur=700,dy=20)
 doc('s46-0.2','d_bnp3','s46+0.3',[kick('s46','LA PREUVE · 9 MOIS PLUS TARD',(960,95)),car('s46/w:portés','La même explication',size=64),src(B3)],'bce',largeur=1720,hauteur=620,dy=-20)
-pho('s47-0.2','bce',[tx('s47','Ce n’est pas nous qui le disons.',(960,470),76),tx('s48','C’est la banque.',(960,600),104,color='ambre',son='aucun')],.5,zoom=[1.3,1.2])
+fac('s47-0.2','bnptour',[tx('s47','Ce n’est pas nous qui le disons.',(960,800),72),tx('s48','C’est la banque.',(960,920),104,color='ambre',son='aucun')],.2,sujet='bnp',centre=[[.5,.4],[.5,.38]])
 # machine 2
 chap(2,'s49','Le crédit')
 vid('s50-0.2','rue',8,[tx('s50/w:appartement','Votre voisin achète un appartement.',size=66)],.2)
 doc('s51-0.2','w_immo','s51/w:trois-0.6',[car('s51/w:trois','3,66 % en novembre',size=70),src('Source : Observatoire Crédit Logement / CSA, via MySweetImmo, 5 décembre 2026')],'bce')
 vid('s52-0.2','contrat',.5,[tx('s52/w:dépôts','Vos dépôts aident à financer ce prêt.',size=62)],.25)
-fnd('s53-0.2','billets',[dict(type='repartition',at='s53',kicker='SOCIÉTÉ GÉNÉRALE · RÉSEAU FRANÇAIS',title='Pour 100 € déposés',y=400,items=[dict(at='s54/w:prête',value=87,label='Prêtés aux clients'),dict(at='s54/w:prête',value=13,label='Le reste',color=PR)]),src('Source : Société Générale, communiqué du 29 octobre 2026 (ratio crédits sur dépôts, 3e trimestre 2026)')])
+fac('s53-0.2','sg',[ban('s53','DANS SON RÉSEAU FRANÇAIS','Société Générale')],.08,sujet='sg',centre=[[.55,.3],[.58,.28]],zoom=[1.1,1.25])
+fnd('s54-0.1','billets',[dict(type='repartition',at='s54',kicker='SOCIÉTÉ GÉNÉRALE · RÉSEAU FRANÇAIS',title='Pour 100 € déposés',y=400,items=[dict(at='s54/w:prête',value=87,label='Prêtés aux clients'),dict(at='s54/w:prête',value=13,label='Le reste',color=PR)]),src('Source : Société Générale, communiqué du 29 octobre 2026 (ratio crédits sur dépôts, 3e trimestre 2026)')])
 vid('s55-0.2','contrat',7.5,[tx('s55/w:surprise','Une surprise')],.25)
 doc('s56+0.4','d_bnpm','s57/w:baisse',[car('s57/w:baisse','Marges en baisse sur le crédit immobilier',size=56),src(B1)],'bce',largeur=1700)
 vid('s58-0.2','reunion',22,[tx('s58','Pourquoi se battre pour votre prêt ?',size=66)],.25)
@@ -87,12 +89,14 @@ vid('s59-0.2','arc',3,[kick('s59','NOTRE LECTURE',(960,330)),tx('s59/w:emprunte'
 fnd('s60-0.2','billets',[dict(type='etapes',y=360,items=[dict(at='s60',text='Son salaire'),dict(at='s61',text='Sa carte'),dict(at='s62',text='Ses assurances')])])
 # machine 3
 chap(3,'s63','Les frais')
-doc('s64-0.2','d_sg','s65/w:neuf-0.5',[car('s65/w:neuf','9,2 milliards € de revenus',size=64),src(SG)],'bce',largeur=1760,hauteur=700)
+fac('s64-0.2','sg2',[ban('s64/w:Société','EN FRANCE, ANNÉE 2025','Société Générale')],.1,sujet='sg',centre=[[.6,.1],[.72,.08]],zoom=[1.1,1.4])
+doc('s65+0.5','d_sg','s65/w:neuf-0.5',[car('s65/w:neuf','9,2 milliards € de revenus',size=64),src(SG)],'bce',largeur=1760,hauteur=700)
 fnd('s66-0.2','billets',[dict(type='repartition',at='s66-0.1',kicker='SOCIÉTÉ GÉNÉRALE EN FRANCE · 2025',title='100 € de revenus, d’où viennent-ils ?',y=400,items=[dict(at='s66/w:quarante',value=47,label='Intérêts'),dict(at='s67/w:quarante',value=44,label='Commissions',color=[244,242,238]),dict(at='s68',value=9,label='Autres',color=[120,118,112])]),src(SG)])
 vid('s69-0.2','papiers',0,noir=.05)
 doc('s70','d_otbtc','s70/w:vingt',[car('s70/w:vingt','Tenue de compte : 22 € par an'),src(OT+', p. 11')],'bce',largeur=1700,hauteur=640)
 doc('s71-0.2','d_otbcb','s71+0.4',[car('s71+0.4','Carte bancaire : 45 € par an'),src(OT+', p. 11')],'bce',largeur=1700,hauteur=600)
 vid('s72-0.2','appel',.3,[tx('s72/w:découvrez','Ceux que vous découvrez')],.15)
+fac('s73-0.1','dab',[tx('s73/w:vide','Compte vide ?')],.15)
 vid('s74-0.2','factures',1,[ban('s74/w:commission','COMPTE À DÉCOUVERT','Commission d’intervention')],.1)
 fnd('s75-0.2','billets',[dict(type='tableau',at='s75-0.1',kicker='COMMISSION D’INTERVENTION',title='Le maximum autorisé par la loi',premiere=.6,hauteur=140,y=430,colonnes=['Plafond légal','Montant'],lignes=[dict(at='s75',cells=['Par opération','8 €']),dict(at='s76',cells=['Par mois','80 €'],fort=True)]),src(OT+', p. 16')])
 vid('s78-0.2','choc',7,[tx('s78/w:combien','Combien sont au maximum ?',(960,900),72)],.15)
@@ -110,7 +114,7 @@ vid('s90-0.2','sacs',5.5,[tx('s91/w:chaque','… à chaque passage en caisse',si
 # banques en ligne
 vid('s92-0.3','clavier',.5,[tx('s92/w:gratuites','Et les banques vraiment gratuites ?',(960,900),68)],.3,impact=True)
 doc('s93-0.2','w_bourso_titre',None,[src(BB)],'bce',hauteur=760,dy=-30)
-vid('s94-0.2','achat',.5,[tx('s94','Compte gratuit',(960,820),66),tx('s95','Carte gratuite, sous conditions',(960,915),66,color='ambre',son='aucun')],.25)
+doc('s94-0.2','d_bourso_app',None,[car('s94','Compte gratuit',(520,930),54,color='blanc'),car('s95','Carte gratuite, sous conditions',(1240,930),54),src('Images : application BoursoBank')],'bce',hauteur=740,largeur=1500,dy=-70)
 doc('s96-0.2','w_prime','s96/w:cent-0.3',[src('Source : boursobank.com, décembre 2026 (offre sous conditions)')],'billets',hauteur=820,dy=-30)
 vid('s97-0.2','tel',9.5,[tx('s97/w:distribuant','Distribuer de l’argent… et survivre ?',size=62)],.3)
 vid('s98-0.1','plateau',6,[tx('s98','Regardez ses résultats.')],.3)
