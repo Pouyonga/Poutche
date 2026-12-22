@@ -34,9 +34,10 @@ Le cache (`cache_voix/`) évite de repayer ElevenLabs si on relance sans changer
 - **Captures du rapport :**
   - `python3 ../../fabrique/sec.py capture sec assets/doc_X.png tableau "Titre du tableau" "Début de la ligne"`
   - `python3 ../../fabrique/sec.py capture sec assets/doc_Y.png phrase "phrase exacte"`
-- **Articles et communiqués** (à faire pour chaque source citée par la voix) :
-  `node ../../fabrique/capture_web.js "https://…" assets/doc_presse.png "phrase exacte" "Journal du Net, 15 juillet 2019"`
-  Le titre et la phrase viennent de la page, la mise en page est la nôtre. À utiliser dans une scène `doc` avec `entourer`. Site qui bloque les robots (ex. company.vinted.com) : demander une capture d'écran au créateur dans la liste à chercher.
+- **Articles et communiqués** (à faire pour chaque source citée par la voix) : VRAIE capture du site, jamais d'article réécrit ou remis en page.
+  `node ../../fabrique/capture_web.js "https://…" assets/doc_presse.png "phrase exacte de la page"`
+  Donne `doc_presse.png` (le passage, phrase surlignée) et `doc_presse_titre.png` (logo du site et titre). Montrer le titre, puis le passage avec `entourer`. Regarder chaque capture : pub, fenêtre restée ouverte, photo de presse au milieu.
+  Site bloqué ou payant : ne pas contourner ; prendre une autre source (site de la marque, BFM Bourse…) ou demander la capture au créateur dans la liste. Varier les sites dans une même vidéo.
 - **Rushes réels :** le créateur les joint dans le chat. Les copier dans `assets/`.
 
 ## 5. Montage : `scenes.json`

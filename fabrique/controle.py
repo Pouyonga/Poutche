@@ -29,6 +29,12 @@ for i, (s, a, b) in enumerate(zip(S, st, st[1:])):
         try: t = resolve(r, TIM)
         except (KeyError, IndexError): err.append(f'plan {i} ({s["start"]}) : repère introuvable {r}'); continue
         if not a - .3 <= t <= b: err.append(f'plan {i} ({s["start"]}) : {k} {r} = {t:.1f} s, hors du plan ({a:.1f} à {b:.1f})')
+# preuves de presse : seulement de vraies captures de site ; l'ancienne version de capture_web.js réécrivait l'article (json avec url, sans vraie_capture)
+for f in sorted({s['src'] for s in S if s.get('type') == 'doc'}):
+    j = os.path.join(D, f[:-4] + '.json')
+    if os.path.exists(j):
+        m = json.load(open(j))
+        if m.get('url') and not m.get('vraie_capture'): ko.append(f'article réécrit : {f} ; refaire la capture du vrai site')
 if err: print('\n'.join('✗ ' + x for x in err)); sys.exit(1)
 for k, d in duree.most_common():
     if passages[k] > limite[k] or d / DUR * 100 > MAX_PART: ko.append(f"trop vu : {k} ({passages[k]} passages, {d:.0f} s, {d / DUR * 100:.0f} %) ; maximum {limite[k]} passages et {MAX_PART} %")

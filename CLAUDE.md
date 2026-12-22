@@ -12,7 +12,7 @@ Style visuel : documentaire sombre (photos réelles ou d'illustration, Ken Burns
 - Livrer dans le chat (SendUserFile) et dans le Kit : la vidéo MP4, les 3 miniatures, le titre, la description YouTube.
 - **Bruitages sobres** (`fabrique/sons.py`, posés par `musique.py`) : seulement sur les moments forts (chiffre clé, preuve entourée, début de chapitre), jamais à chaque apparition.
 - **Pas d'images répétées** : une photo 2 fois maximum, une vidéo 3 fois (à un autre moment du clip), 8 % du temps maximum. Pareil pour la marque ou son siège, tous angles confondus. S'il manque des images : tableau, courbe, répartition, document ou article, jamais la même photo.
-- **Montrer les preuves** : chaque source citée par la voix (article, communiqué, rapport) est montrée à l'écran avec la phrase surlignée (`fabrique/capture_web.js`), pas seulement écrite en bas. Au moins 20 % du temps.
+- **Montrer les preuves** : chaque source citée par la voix (article, communiqué, rapport) est montrée à l'écran avec la phrase surlignée (`fabrique/capture_web.js`), pas seulement écrite en bas. Au moins 20 % du temps. **Toujours la vraie capture du vrai site**, là où se trouve l'information : jamais d'article réécrit ou remis en page dans une carte à nous (reproche fait à la vidéo Vinted). Varier les sites.
 - **Un seul titre par vidéo** : jamais plusieurs titres à tester. Vouvoiement partout (titre, voix, textes).
 - **Accroche** : la preuve la plus forte à l'écran dans les 10 premières secondes. Dans chaque vidéo, un moment « La preuve » toujours présenté de la même façon.
 - **Durée** : viser 8 à 12 minutes si le sujet le permet, sans remplissage. Fournir les sous-titres (`sous_titres.srt`) à importer dans YouTube Studio ; ne pas les incruster.

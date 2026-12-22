@@ -23,7 +23,7 @@ def F(w, s):
 COL = {'blanc': (244, 242, 238), 'ambre': (232, 176, 75), 'gris': (160, 158, 152), 'clair': (225, 222, 215), 'rouge': (226, 60, 50)}
 # Couleur d'accent du sujet : "marque": "vinted" ou "accent": [r, v, b] à la racine de scenes.json. Elle remplace l'ambre partout ("ambre" = accent).
 # Toujours une teinte claire et lisible sur fond noir, proche de la marque ; le reste (fond sombre, texte blanc) ne change jamais.
-MARQUES = {'vinted': (45, 190, 190), 'basicfit': (255, 128, 32), 'lidl': (255, 214, 10), 'costco': (240, 72, 78)}
+MARQUES = {'vinted': (45, 190, 190), 'basicfit': (255, 128, 32), 'lidl': (255, 214, 10), 'costco': (240, 72, 78), 'nike': (255, 96, 32)}
 if SPEC.get('marque') and SPEC['marque'] not in MARQUES: sys.exit(f"marque inconnue : {SPEC['marque']} (l'ajouter à MARQUES ou utiliser \"accent\")")
 COL['ambre'] = tuple(SPEC.get('accent') or MARQUES.get(SPEC.get('marque'), COL['ambre']))
 C = lambda c: COL.get(c, c) if isinstance(c, str) else tuple(c)
@@ -268,8 +268,9 @@ def doc_card(src, maxw, maxh=520, net=1):   # net : résolution multipliée (tex
     if k not in _docs:
         d = Image.open(P(src)).convert('RGB'); s = maxw / d.width; d = d.resize((maxw, int(d.height * s)), Image.LANCZOS)
         if d.height > maxh: s2 = maxh / d.height; d = d.resize((int(d.width * s2), maxh), Image.LANCZOS)
-        card = Image.new('RGB', (d.width + 2 * m, d.height + 2 * m), (250, 248, 243)); card.paste(d, (m, m))
         meta = json.load(open(P(src[:-4] + '.json'))) if os.path.exists(P(src[:-4] + '.json')) else {}
+        web = meta.get('vraie_capture') or src.endswith('_titre.png')   # vraie capture de site : le bord prend la couleur de la page
+        card = Image.new('RGB', (d.width + 2 * m, d.height + 2 * m), d.getpixel((2, d.height - 3)) if web else (250, 248, 243)); card.paste(d, (m, m))
         _docs[k] = (card, meta.get('hl'))
     return _docs[k]
 _vids = {}
