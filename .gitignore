@@ -9,3 +9,5 @@ videos/**/cache_voix/
 
 videos/*/*.log
 videos/*/kit/
+videos/*/mixkit/
+videos/*/src_ecb/

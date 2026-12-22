@@ -14,6 +14,10 @@ const M={
  costco_A_payer:P('costco_soir.jpg',2150,-365,-255)+O(B)+T(45,320,[['PAYER POUR',140,'b'],['ENTRER ?!',185]]),
  costco_B_centimes:`<div style="position:absolute;inset:0;-webkit-mask-image:linear-gradient(#000 45%,transparent 66%)">${P('costco_logo.jpg',2100,-420,-370)}</div>`+O(B)+T(45,365,[['2 CENTIMES',205],['DE MARGE PAR DOLLAR',74,'r']]),
  costco_C_cartes:P('costco_soir.jpg',2150,-365,-255)+O(B)+T(45,365,[['5,9 MILLIARDS $',185],['JUSTE AVEC UNE CARTE',74,'r']]),
+ // V11 Banques : personnages tirés de clips Mixkit (licence gratuite)
+ banques_A_taux:P('banques_choc.jpg',1500,-150,-70,'saturate(1.15) contrast(1.1) brightness(1.5)')+O('linear-gradient(270deg,rgba(0,10,40,.92) 0,rgba(0,10,40,.7) 36%,transparent 58%)')+T(625,85,[['0,05 %',205],['C’EST TOUT ?!',104,'r']]),
+ banques_B_553:P('banques_appel.jpg',1420,-60,-60,'saturate(1.2) contrast(1.1) brightness(1.15)')+O('linear-gradient(270deg,rgba(0,10,40,.95) 0,rgba(0,10,40,.75) 40%,transparent 62%)')+T(655,35,[['553',310],['MILLIARDS €',126,'b'],['QUI EN PROFITE ?',76,'r']]),
+ banques_C_quipaie:P('banques_homme.jpg',1400,-60,-40,'saturate(1.2) contrast(1.15) brightness(1.25)')+O('linear-gradient(90deg,rgba(0,10,40,.92) 0,rgba(0,10,40,.65) 34%,transparent 56%)')+T(45,90,[['QUI',230,'b'],['PAIE ?',230],['VOUS, SANS LE VOIR',66,'r']]),
  shein_A_milliards:P('shein_colis.jpg',1300,-10,-75)+O('linear-gradient(0deg,#000 0,#000 8%,rgba(0,0,0,.6) 34%,transparent 52%)')+T(45,385,[['41,8 MILLIARDS $',178],['AVEC ÇA ?!',84,'r']]),
  shein_B_100:P('shein_colis.jpg',1300,-170,0)+O('linear-gradient(270deg,#000 0,#000 12%,rgba(0,0,0,.6) 38%,transparent 60%)')+T(810,60,[['100',300],['PIÈCES',150,'b'],['LE SECRET',74,'r']]),
  gta_A_rembourse:P('gta_couple.jpg',1420,-30,-40)+O('linear-gradient(90deg,rgba(20,0,40,.85) 0,rgba(20,0,40,.5) 36%,transparent 52%)')+T(40,130,[['DÉJÀ',185,'b'],['RENTABLE ?',138],['AVANT SA SORTIE',68,'r']]),
