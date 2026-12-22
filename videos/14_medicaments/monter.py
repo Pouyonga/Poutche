@@ -138,7 +138,7 @@ vid('s158-0.1','eiffel',2,[tx('s158/w:trois','Trois réflexes',(760,900),92,colo
 vid('s159-0.1','cuisine',1,[ban('s159','RÉFLEXE N°1','D’abord, ouvrez votre armoire')],.15)
 pho('s161-0.1','pharma',[ban('s161','RÉFLEXE N°1','« J’en ai encore, merci. »')],.2,zoom=[1.2,1.05])
 vid('s164-0.1','docteur',3.5,[ban('s164','RÉFLEXE N°2','« Il existe une petite boîte ? »')],.25)
-doc('s166-0.1','d_metf','s167/w:trois',[kick('s166','RÉFLEXE N°2',(960,95)),car('s167/w:trois','3 sur 10 n’en ont pas repris',(960,930),62),src(C+', p. 55 (metformine, premières délivrances de ce dosage)')],'cour',largeur=1740,dy=-20)
+doc('s166-0.1','d_metf','s167/w:trois',[kick('s166','RÉFLEXE N°2',(960,95)),car('s167/w:trois','3 sur 10 n’en ont pas repris',(960,930),62),src(C+', p. 55')],'cour',largeur=1740,dy=-20)
 vid('s168-0.1','consult',5,[ban('s168','RÉFLEXE N°3','Pas d’antibiotiques de reste')],.25)
 doc('s170-0.1','e_cartons',None,[tx('s170/w:pharmacie-0.3','À rapporter en pharmacie',(960,890),70),src(PH)],hauteur=800,dy=0)
 vid('s171-0.1','visite',2,[ban('s171','IMPORTANT','N’arrêtez rien sans votre médecin')],.2)

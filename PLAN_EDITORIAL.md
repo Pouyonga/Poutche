@@ -73,7 +73,7 @@ Un sujet de saison sort quelques jours avant sa date, avec un titre qui reste va
 | V11 | 2027-01-12 | Ce que votre banque gagne avec votre compte gratuit |  | Prête |
 | V12 | 2027-01-15 | GiFi : pourquoi les clients sont partis | Actualité : audience GiFi le 8 janvier | À faire |
 | V13 | 2027-01-19 | L'étrange chute de Netflix en France |  | À faire |
-| V14 | 2027-01-22 | Médicaments : 517 millions d'euros remboursés pour rien |  | Aperçus à valider |
+| V14 | 2027-01-22 | Médicaments : 517 millions d'euros remboursés pour rien |  | Prête |
 | V15 | 2027-01-26 | Que deviennent les marques qui étaient PARTOUT ? |  | À faire |
 | V16 | 2027-01-29 | Marques distributeurs : qui fabrique vraiment ce que vous achetez ? |  | À faire |
 | V17 | 2027-02-02 | Stations de ski : où part votre forfait ? | Vacances d'hiver, dès le 6 février | À faire |
