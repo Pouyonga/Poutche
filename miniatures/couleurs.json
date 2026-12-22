@@ -7,5 +7,6 @@
  "starbucks": ["#35d08a", "#00704a", "#ffffff"],
  "ikea": ["#ffdb00", "#0058a3", "#ffffff"],
  "netflix": ["#ff4a50", "#e50914", "#ffffff"],
- "spotify": ["#1ed760", "#1ed760", "#000000"]
+ "spotify": ["#1ed760", "#1ed760", "#000000"],
+ "mdd": ["#ffd60a", "#0b3fa8", "#ffffff"]
 }

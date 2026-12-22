@@ -23,7 +23,7 @@ def F(w, s):
 COL = {'blanc': (244, 242, 238), 'ambre': (232, 176, 75), 'gris': (160, 158, 152), 'clair': (225, 222, 215), 'rouge': (226, 60, 50)}
 # Couleur d'accent du sujet : "marque": "vinted" ou "accent": [r, v, b] à la racine de scenes.json. Elle remplace l'ambre partout ("ambre" = accent).
 # Toujours une teinte claire et lisible sur fond noir, proche de la marque ; le reste (fond sombre, texte blanc) ne change jamais.
-MARQUES = {'vinted': (45, 190, 190), 'basicfit': (255, 128, 32), 'lidl': (255, 214, 10), 'costco': (240, 72, 78), 'nike': (255, 96, 32), 'banques': (84, 160, 255), 'medicaments': (52, 211, 120)}
+MARQUES = {'vinted': (45, 190, 190), 'basicfit': (255, 128, 32), 'lidl': (255, 214, 10), 'costco': (240, 72, 78), 'nike': (255, 96, 32), 'banques': (84, 160, 255), 'medicaments': (52, 211, 120), 'mdd': (196, 226, 58)}
 if SPEC.get('marque') and SPEC['marque'] not in MARQUES: sys.exit(f"marque inconnue : {SPEC['marque']} (l'ajouter à MARQUES ou utiliser \"accent\")")
 COL['ambre'] = tuple(SPEC.get('accent') or MARQUES.get(SPEC.get('marque'), COL['ambre']))
 C = lambda c: COL.get(c, c) if isinstance(c, str) else tuple(c)

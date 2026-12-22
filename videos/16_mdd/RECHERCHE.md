@@ -29,3 +29,9 @@ Réponse : on paie la marque, sa publicité et son innovation ; et la MDD sert d
 Calcul personnel : un foyer qui achète tout en marque et un foyer tout en MDD, avec les prix relevés sur les photos du créateur.
 Conseil final : lire l'ovale « FR … CE » au dos des produits d'origine animale (il indique l'usine), et chercher le code.
 Fin : annoncer V17 (forfait de ski, 2 février).
+
+## Retenu pour le montage (22 décembre 2026)
+- Fiches Rappel Conso : numéros et codes dans `YOUTUBE.md` (commentaire épinglé) ; captures refaites par `node fiches.js <ids>` puis `python3 groupes.py`.
+- Rapport Sénat n° 632 : tome I p. 27 (36 %), 42 (Circana : MDD 141,9, marques 120,2), 56, 209-211, 250, 303 ; tome II p. 572 (Sodiaal, sous serment), 641 et 642 (Fnil, la preuve). PDF à remettre dans `sec/` (tome1.pdf, tome2.pdf).
+- À nuancer : le témoignage p. 642 est un cas vécu dans une PME ; en général la MDD sort moins chère de l'usine (p. 209).
+- Clips : 6 fournis par le créateur (Pexels), le reste Mixkit (licence gratuite) : petitdej 4857, yaourt2 10436, etable 4721, mousse 3576, stock 4705, pub 4443, cuisine 43033, granola 43925, bureau 42617, bureau2 42620, reunion2 4802, pieces 18263, nuit 1673, famille 42151, couple 4764, tapis 4741.

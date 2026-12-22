@@ -12,6 +12,8 @@ const croix=(x,y,w,h)=>`<svg style="position:absolute;left:${x}px;top:${y}px;fil
 const cercle=(x,y,w,h)=>`<div style="position:absolute;left:${x}px;top:${y}px;width:${w}px;height:${h}px;border:14px solid #f01820;border-radius:50%;box-shadow:0 4px 16px #000a"></div>`;
 // panneau penché avec bord blanc : x, y, largeur, hauteur, photo, largeur affichée, décalages
 const PAN=(x,y,w,h,f,pw,px,py)=>`<div style="position:absolute;left:${x}px;top:${y-14}px;width:${w}px;height:${h+14}px;background:#fff;clip-path:polygon(24px 0,100% 0,calc(100% - 24px) 100%,0 100%)"><div style="position:absolute;inset:0 7px 8px 7px;overflow:hidden;clip-path:polygon(24px 0,100% 0,calc(100% - 24px) 100%,0 100%)">${P(f,pw,px,py+14,'saturate(1.25) contrast(1.08) brightness(1.12)')}</div></div>`;
+// produit détouré (PNG) : fichier, largeur, x, y, rotation
+const PR=(f,w,x,y,r=0)=>`<img src="data:image/png;base64,${fs.readFileSync(path.join(D,'sources',f)).toString('base64')}" style="position:absolute;width:${w}px;left:${x}px;top:${y}px;transform:rotate(${r}deg);filter:saturate(1.15) brightness(1.08) drop-shadow(0 0 5px #fff) drop-shadow(0 12px 16px #000b)">`;
 const M={
  costco_A_payer:P('costco_soir.jpg',2150,-365,-255)+O(B)+T(45,320,[['PAYER POUR',140,'b'],['ENTRER ?!',185]]),
  costco_B_centimes:`<div style="position:absolute;inset:0;-webkit-mask-image:linear-gradient(#000 45%,transparent 66%)">${P('costco_logo.jpg',2100,-420,-370)}</div>`+O(B)+T(45,365,[['2 CENTIMES',205],['DE MARGE PAR DOLLAR',74,'r']]),
@@ -24,6 +26,8 @@ const M={
  medicaments_A_brules:P('medicaments_feu.jpg',1280,0,0,'saturate(1.15) contrast(1.05)')+O('linear-gradient(90deg,rgba(0,0,0,.8) 0,rgba(0,0,0,.45) 36%,transparent 55%)')+T(40,110,[['PAS',185,'b'],['PÉRIMÉS',172]])+T(40,560,[['ET POURTANT BRÛLÉS',84,'r']]),
  medicaments_B_vingt:P('medicaments_vingt.jpg',1280,0,0,'saturate(1.2) contrast(1.05)')+T(40,70,[['8 PRESCRITS',138,'b'],['20 VENDUS',160]])+T(40,560,[['QUI PAIE LE RESTE ?',76,'r']]),
  medicaments_C_boite:P('medicaments_pharmacie.jpg',1280,0,0,'saturate(1.25) contrast(1.1) brightness(1.15)')+O('linear-gradient(90deg,rgba(0,0,0,.85) 0,rgba(0,0,0,.6) 36%,transparent 56%)')+T(40,250,[['TOUT PAYÉ,',130,'b'],['PAS FINI',165]])+T(40,590,[['NORMAL ?',74,'r']]),
+ // V16 Marques de distributeur : vrais pots des fiches Rappel Conso (même usine FR 59.165.030), photo d'illustration pour le visage
+ mdd_A_usine:P('mdd_choc.jpg',2560,-575,-262,'saturate(1.2) contrast(1.1) brightness(1.22)')+O('linear-gradient(270deg,rgba(4,16,60,1) 0,rgba(4,16,60,.97) 50%,rgba(4,16,60,.55) 60%,transparent 68%)')+PR('mdd_laitiere.png',338,520,38,-4)+PR('mdd_casino.png',318,944,34,4)+T(872,95,[['=',150]])+T(530,385,[['MÊME USINE',154]])+T(536,580,[['POURQUOI PAYER PLUS ?',58,'r']]),
  shein_A_milliards:P('shein_colis.jpg',1300,-10,-75)+O('linear-gradient(0deg,#000 0,#000 8%,rgba(0,0,0,.6) 34%,transparent 52%)')+T(45,385,[['41,8 MILLIARDS $',178],['AVEC ÇA ?!',84,'r']]),
  shein_B_100:P('shein_colis.jpg',1300,-170,0)+O('linear-gradient(270deg,#000 0,#000 12%,rgba(0,0,0,.6) 38%,transparent 60%)')+T(810,60,[['100',300],['PIÈCES',150,'b'],['LE SECRET',74,'r']]),
  gta_A_rembourse:P('gta_couple.jpg',1420,-30,-40)+O('linear-gradient(90deg,rgba(20,0,40,.85) 0,rgba(20,0,40,.5) 36%,transparent 52%)')+T(40,130,[['DÉJÀ',185,'b'],['RENTABLE ?',138],['AVANT SA SORTIE',68,'r']]),
