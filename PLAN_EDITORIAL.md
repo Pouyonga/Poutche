@@ -27,16 +27,31 @@ Conclusion : l'algorithme ne regarde pas ta taille. Il regarde le sujet et la mi
 - **Le texte ne répète jamais le titre.** Il le complète.
 - **Une scène, un seul bandeau en bas, 2 ou 3 mots qui accusent ou questionnent** (« LE FAUX FROMAGE ? », « GROS PIGEONS ? »), plutôt qu'un chiffre froid ou deux blocs de texte. Exemple : `miniatures/lidl_V05/`, fait avec `fabrique/miniature_nuit.py`.
 
+**Analyse de la chaîne Brandeo (3 920 abonnés, 21 vidéos, relevé du 22 décembre 2026) :**
+
+| Type de titre | Vidéos | Vues (médiane) |
+|---|---|---|
+| « Pourquoi plus personne… » | 7 | 151 000 |
+| « A (enfin) ce qu'il mérite », « en train de payer » | 6 | 61 000 |
+| « La fin violente de… » | 2 | 27 000 |
+| « Stratégie cachée », « plan secret », « scandale », « comment… » | 4 | 5 300 |
+
+- Même chaîne, même marque : McDonald's fait 813 000 vues avec « plus personne n'y mange », 11 000 avec « la stratégie cachée ». Petit échantillon, vidéos d'âges différents : une forte indication, pas une preuve. Contre-exemple : « La dérangeante vérité sur Marie Blachère » (Thibaut Dcode, 95 200 abonnés) fait 1,5 M.
+- Conclusion : partir d'une marque du quotidien et de la déception du client ; le mécanisme caché devient la réponse, pas le titre.
+- « L'étrange chute de Lindt » (Thibaut Dcode, 19 min, 165 000 vues en 2 jours) : énigme posée à 1:14 (le cacao baisse, pourquoi Lindt s'effondre ?), trois faux suspects écartés, réponse à 18:02 (cacao acheté 6 à 15 mois à l'avance).
+- « Pourquoi plus personne ne mange chez McDonald's » (Brandeo, 15 min) : ouverture sur un fait daté (menu à 5 €), une coupe toutes les 3,6 s en moyenne, tout ramené au ticket de caisse.
+- Les commentaires de la vidéo Lindt parlent surtout de prix ; l'un critique les titres racoleurs.
+
 ## 2. Ta signature (ce qui te distingue)
 
 **« On vous montre la preuve. »** Chaque vidéo s'appuie sur le rapport annuel officiel de l'entreprise, montré à l'écran et surligné. Les grosses chaînes de vulgarisation le font rarement. C'est crédible, c'est rapide à produire, et ça se reconnaît tout de suite.
 
-**Format type d'une vidéo longue (10 à 14 min) :**
-1. **0:00 à 0:30, l'accroche** : un chiffre choc tiré du rapport et une question.
-2. **0:30 à 2:00, le contexte** : ce que tout le monde croit.
-3. **2:00 à 8:00, le mécanisme caché** : 3 actes, un document montré par acte.
-4. **8:00 à 11:00, les limites et le revers** : ce qui peut casser le modèle.
-5. **11:00 à 12:00, la chute** : une phrase qui reste, puis l'annonce de la vidéo suivante.
+**Format type d'une vidéo longue (12 à 15 min, moins si les documents ne suffisent pas) :**
+1. **0:00 à 1:00, l'accroche** : un fait daté et prouvé, puis l'énigme (deux faits vrais qui semblent se contredire).
+2. **1:00 à 3:00, le contexte** : ce que la marque représente pour les Français.
+3. **3:00 à 10:00, l'enquête** : 2 ou 3 explications évidentes, examinées puis écartées ou jugées insuffisantes, un document montré pour chacune.
+4. **Dernier quart, la réponse** : le mécanisme caché, avec le moment « La preuve ».
+5. **Dernière minute, la chute** : ce que ça change pour votre portefeuille, une phrase qui reste, puis l'annonce de la vidéo suivante.
 
 ## 3. Calendrier : mardi et vendredi à 18 h
 
@@ -52,7 +67,7 @@ Un sujet de saison sort quelques jours avant sa date, avec un titre qui reste va
 | V09 | 2027-01-05 | Soldes : qui gagne VRAIMENT de l'argent ? | Soldes d'hiver, le 6 janvier | Prête |
 | V10 | 2027-01-08 | Pourquoi Nike s'effondre |  | Prête |
 | V11 | 2027-01-12 | Ce que votre banque gagne avec votre compte gratuit |  | Prête |
-| V12 | 2027-01-15 | GiFi : la chute du roi des petits prix | Actualité : reprise de GiFi | À faire |
+| V12 | 2027-01-15 | GiFi : pourquoi les clients sont partis | Actualité : audience GiFi le 8 janvier | À faire |
 | V13 | 2027-01-19 | IKEA : le parcours qui vous fait dépenser 2 fois plus |  | À faire |
 | V14 | 2027-01-22 | Médicaments : 517 millions d'euros remboursés pour rien |  | À faire |
 | V15 | 2027-01-26 | Que deviennent les marques qui étaient PARTOUT ? |  | À faire |
@@ -60,25 +75,25 @@ Un sujet de saison sort quelques jours avant sa date, avec un titre qui reste va
 | V17 | 2027-02-02 | Stations de ski : où part votre forfait ? | Vacances d'hiver, dès le 6 février | À faire |
 | V18 | 2027-02-05 | Le business caché des roses | Saint-Valentin | À faire |
 | V19 | 2027-02-09 | Parfums : ce que vous payez vraiment | Saint-Valentin | À faire |
-| V20 | 2027-02-12 | Spotify a mis 18 ans à gagner de l'argent |  | À faire |
-| V21 | 2027-02-16 | Comment Apple gagne 1 milliard par semaine sans vendre d'iPhone |  | À faire |
+| V20 | 2027-02-12 | L'étrange chute de Netflix en France |  | À faire |
+| V21 | 2027-02-16 | iPhone : tout ce que vous payez après l'achat |  | À faire |
 | V22 | 2027-02-19 | Écoles de commerce : où va votre argent ? | Choix Parcoursup | À faire |
-| V23 | 2027-02-23 | Pourquoi Coca-Cola ne fabrique presque rien |  | À faire |
+| V23 | 2027-02-23 | Coca-Cola : ce que vous payez vraiment dans une bouteille |  | À faire |
 | V24 | 2027-02-26 | Tesla : la fin de la folie ? |  | À faire |
 | V25 | 2027-03-02 | Comment Uber Eats et Deliveroo prennent 30 % de votre burger |  | À faire |
 | V26 | 2027-03-05 | Pourquoi les imprimantes sont moins chères que leur encre |  | À faire |
 | V27 | 2027-03-09 | Le vrai business de Decathlon |  | À faire |
 | V28 | 2027-03-12 | Assurance téléphone : sur 10 €, 2 € servent à vous rembourser |  | À faire |
-| V29 | 2027-03-16 | Lindt, Kinder : le business caché des œufs de Pâques | Pâques, le 28 mars | À faire |
+| V29 | 2027-03-16 | Le cacao a chuté. Pourquoi vos œufs de Pâques restent chers ? | Pâques, le 28 mars | À faire |
 | V30 | 2027-03-19 | Lidl, version documentaire (nouveau titre à mettre) |  | Programmée |
-| V31 | 2027-03-23 | Ferrari gagne plus en limitant ses ventes |  | À faire |
+| V31 | 2027-03-23 | Lunettes : pourquoi si cher ? |  | À faire |
 | V32 | 2027-03-26 | Pourquoi Temu perd de l'argent sur chaque colis |  | À faire |
 | V33 | 2027-03-30 | Ryanair : comment un billet à 15 € peut être rentable | Vacances de printemps, dès le 3 avril | À faire |
-| V34 | 2027-04-02 | Comment Visa gagne sur chaque achat sans jamais prêter 1 € |  | À faire |
+| V34 | 2027-04-02 | Carte bancaire : ce que Visa gagne sur vos achats |  | À faire |
 | V35 | 2027-04-06 | Pourquoi Amazon perd de l'argent sur Prime |  | À faire |
 |  | 2027-04-09 | Pourquoi Starbucks est en réalité une banque |  | À faire |
 |  | 2027-04-13 | Payer en 4 fois « sans frais » : qui paie ? |  | À faire |
-|  | 2027-04-16 | L'étrange chute de Netflix en France |  | À faire |
+|  | 2027-04-16 | Spotify a mis 18 ans à gagner de l'argent |  | À faire |
 |  | 2027-04-20 | Crédit immobilier : ce que gagne la banque |  | À faire |
 |  | 2027-04-23 | Noz : le magasin qui vit des invendus des autres |  | À faire |
 |  | 2027-04-27 | Le business du permis de conduire |  | À faire |
@@ -90,12 +105,12 @@ Un sujet de saison sort quelques jours avant sa date, avec un titre qui reste va
 |  | 2027-06-15 | Campings : pourquoi c'est devenu si cher | Été | À faire |
 |  | 2027-06-18 | Disney et Parc Astérix : le vrai business des parcs | Été | À faire |
 |  | 2027-06-29 | Tour de France : gratuit pour vous, qui paie ? | Tour de France | À faire |
-|  | 2027-07-06 | Péages : où va votre argent ? | Départs en vacances | À faire |
+|  | 2027-07-06 | Péages : pourquoi vous payez toujours plus ? | Départs en vacances | À faire |
 |  | 2027-07-13 | Booking : la commission invisible | Été | À faire |
 |  | 2027-07-27 | Casinos : pourquoi la maison gagne toujours | Été | À faire |
 |  | 2027-08-10 | Festivals : pourquoi les places sont si chères | Été | À faire |
 |  | 2027-08-24 | Fournitures scolaires : qui s'enrichit à la rentrée ? | Rentrée | À faire |
-|  | 2027-09-07 | Lunettes : pourquoi si cher ? |  | À faire |
+|  | 2027-09-07 | Ferrari gagne plus en limitant ses ventes |  | À faire |
 |  | 2027-09-21 | Mutuelles : où vont vos cotisations ? |  | À faire |
 |  | 2027-10-05 | Red Bull ne fabrique pas ses canettes ? |  | À faire |
 |  | 2027-10-26 | Pompes funèbres : le business dont personne ne parle | Toussaint, le 1er novembre | À faire |

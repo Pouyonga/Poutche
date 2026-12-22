@@ -22,7 +22,8 @@ Noter chaque chiffre avec sa ligne exacte dans `SCRIPT.md`.
 {"voice_id": "998HqMPADqk0al83Y4Uy", "model_id": "eleven_v3", "voice_settings": {"stability": 0.0, "similarity_boost": 0.85, "use_speaker_boost": true}, "paragraphs": ["[dramatic] Accroche…", "Paragraphe 2…"], "pauses": [0.7, 0.5]}
 ```
 Voix de la chaîne : « Maxime », la voix du créateur (aussi le réglage par défaut de `voix.py`), jamais une autre. Balises de jeu (`[dramatic]`, `[whispers]`, `[curious]`, `[pause]`) seulement aux moments forts. Vouvoiement partout.
-Écrire les nombres en toutes lettres quand la prononciation compte (« dix milliards »). Un paragraphe correspond à une respiration ; viser 1 000 à 1 500 mots.
+Écrire les nombres en toutes lettres quand la prononciation compte (« dix milliards »). Un paragraphe correspond à une respiration ; viser 2 000 à 2 500 mots (12 à 15 min) si les documents le permettent, moins sinon ; jamais de remplissage.
+Plan : fait daté et énigme (première minute), contexte, 2 ou 3 faux suspects avec un document chacun, réponse dans le dernier quart, ce que ça change pour le spectateur.
 
 ## 3. Voix
 ```bash
@@ -96,7 +97,7 @@ python3 ../../fabrique/miniatures.py .
 Règles : une vraie photo, 2 à 4 mots, un seul élément graphique (cercle, croix, flèche), et un texte qui ne répète jamais le titre.
 
 ## 8. Livrer dans le chat
-`video.mp4`, les 3 miniatures, `sous_titres.srt`, un seul titre et une description YouTube (3 lignes, les sources, des chapitres horodatés tirés de timings.json).
+`video.mp4`, les 3 miniatures, `sous_titres.srt`, un seul titre, une question à épingler en commentaire et une description YouTube (3 lignes, les sources, des chapitres horodatés tirés de timings.json).
 Les MP4 ne vont pas dans git (trop lourds) ; tout le reste oui.
 
 ### Mettre une vidéo dans le Kit
