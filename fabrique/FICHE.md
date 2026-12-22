@@ -89,15 +89,28 @@ Le rendu utilise tous les cœurs (un tronçon par cœur, puis assemblage).
 ### Format vertical (plus utilisé : pas de Shorts sur la chaîne)
 `"format": [1080, 1920]` à la racine de `scenes.json` + élément `{"type": "soustitres", "at": 0}` (mots calés sur la voix). Exemple complet : `videos/06_vinted/shorts/faire.py`.
 
-## 7. Miniatures (3 variantes pour le test A/B)
-`miniatures.json` (modèles `choc` (à préférer), `photo_texte`, `pas_ca`, `preuve` ; voir l'en-tête de `miniatures.py` ; toujours mettre `"marque"` pour les couleurs), puis :
+## 7. La miniature (une seule, notée sur 10)
+Trouver l'idée de la miniature et le titre AVANT le script. Essayer au moins 3 idées, n'en livrer qu'une, avec sa note expliquée. 2 points par critère :
+
+| Critère | La question |
+|---|---|
+| Histoire | La comprend-on en une seconde, sans lire ? |
+| Émotion | Y a-t-il un visage ou une scène qui étonne ? |
+| Marque | La reconnaît-on tout de suite ? |
+| Lisibilité | Lit-on les 1 à 3 mots à 168 px de large ? |
+| Curiosité | Complète-t-elle le titre, sans donner la réponse ni mentir ? |
+
+En dessous de 9, recommencer. Ne pas gonfler la note : s'il manque une photo, dire laquelle. Repère : GiFi « Tous partis ? » = 8 (émotion 1, curiosité 1). Au bilan, comparer les notes aux taux de clics et corriger la grille.
+Photos : libres de droits, prises par le créateur, ou publiées par la marque (à créditer). Jamais une photo de presse ou trouvée sur Google.
+
+Outils : `miniatures/generer.js`, ou `miniatures.json` (modèles `choc` (à préférer), `photo_texte`, `pas_ca`, `preuve` ; voir l'en-tête de `miniatures.py` ; toujours mettre `"marque"` pour les couleurs), puis :
 ```bash
 python3 ../../fabrique/miniatures.py .
 ```
 Règles : une vraie photo, 2 à 4 mots, un seul élément graphique (cercle, croix, flèche), et un texte qui ne répète jamais le titre.
 
 ## 8. Livrer dans le chat
-`video.mp4`, les 3 miniatures, `sous_titres.srt`, un seul titre, une question à épingler en commentaire et une description YouTube (3 lignes, les sources, des chapitres horodatés tirés de timings.json).
+`video.mp4`, la miniature et sa note expliquée, `sous_titres.srt`, un seul titre, une question à épingler en commentaire et une description YouTube (3 lignes, les sources, des chapitres horodatés tirés de timings.json).
 Les MP4 ne vont pas dans git (trop lourds) ; tout le reste oui.
 
 ### Mettre une vidéo dans le Kit

@@ -73,7 +73,7 @@ Un sujet de saison sort quelques jours avant sa date, avec un titre qui reste va
 | V11 | 2027-01-12 | Ce que votre banque gagne avec votre compte gratuit |  | Prête |
 | V12 | 2027-01-15 | GiFi : pourquoi les clients sont partis | Actualité : audience GiFi le 8 janvier | En cours : rendu après l’audience du 8 janvier |
 | V13 | 2027-01-19 | Netflix : pourquoi vous payez toujours plus |  | À faire |
-| V14 | 2027-01-22 | Médicaments : 517 millions d'euros remboursés pour rien |  | À faire |
+| V14 | 2027-01-22 | Médicaments : 517 millions d'euros remboursés pour rien |  | Prête |
 | V15 | 2027-01-26 | Que deviennent les marques qui étaient PARTOUT ? |  | À faire |
 | V16 | 2027-01-29 | Marques distributeurs : qui fabrique vraiment ce que vous achetez ? |  | À faire |
 | V17 | 2027-02-02 | Stations de ski : où part votre forfait ? | Vacances d'hiver, dès le 6 février | À faire |
@@ -157,5 +157,5 @@ Décision du créateur, 21 décembre 2026 : plus de Shorts sur L'Envers du Busin
 | Liste des images et vidéos à télécharger (liens de recherche précis) | moi | 20 à 30 min pour télécharger |
 | Voix off | ElevenLabs ou ta voix | 0 à 20 min |
 | Montage, musique, documents, graphiques | moi | 0 |
-| Miniatures (3 variantes pour le test A/B) | moi | 0 |
+| Miniature (une seule, notée sur 10) | moi | 0 |
 | Publication + test A/B dans Studio | toi | 10 min |

@@ -2,6 +2,7 @@
  "_aide": "marque : [gros texte, fond du bandeau, texte du bandeau]. Teintes claires pour le gros texte (contour noir), approchées des couleurs de la marque.",
  "defaut": ["#ffde00", "#e8141c", "#ffffff"],
  "basicfit": ["#ff8a2b", "#ff6a00", "#000000"],
+ "medicaments": ["#3df08a", "#00873e", "#ffffff"],
  "banques": ["#4da3ff", "#0b4fd6", "#ffffff"],
  "gifi": ["#ffd21e", "#e2001a", "#ffffff"],
  "starbucks": ["#35d08a", "#00704a", "#ffffff"],
