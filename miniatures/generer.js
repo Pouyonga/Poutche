@@ -16,7 +16,14 @@ const PAN=(x,y,w,h,f,pw,px,py)=>`<div style="position:absolute;left:${x}px;top:$
 const LOGO=(x,y,w,r)=>`<img src="${b('vinted_logo.jpg')}" style="position:absolute;left:${x}px;top:${y}px;width:${w}px;transform:rotate(${r}deg);border:8px solid #fff;box-shadow:0 10px 26px #000b">`;
 const BARRE=(x,y,w)=>`<div style="position:absolute;left:${x}px;top:${y}px;width:${w}px;height:18px;background:#f01820;transform:rotate(-14deg);box-shadow:0 4px 10px #000a"></div>`;
 const DUEL=P('gifi_nuit.jpg',1560,-560,-205,'contrast(1.08) brightness(1.15)')+`<div style="position:absolute;inset:0;background:#fff;clip-path:polygon(680px 0,100% 0,100% 100%,590px 100%)"></div><div style="position:absolute;inset:0;clip-path:polygon(692px 0,100% 0,100% 100%,602px 100%)">${P('action_cliente.jpg',1730,95,-392,'contrast(1.08) saturate(1.15) brightness(1.08)')}</div>`;
+// fond uni prolongeant celui du studio ; portrait fondu à gauche : fichier, largeur, décalages, début du fondu (%) ; étiquette penchée
+const FOND=c=>O(c);
+const PORT=(f,w,x,y,m,s='saturate(1.2) contrast(1.08) brightness(1.15)')=>`<div style="position:absolute;inset:0;-webkit-mask-image:linear-gradient(90deg,transparent ${x/12.8}%,#000 ${x/12.8+m}%)">${P(f,w,x,y,s)}</div>`;
+const TAG=(f,x,y,w,r)=>`<img src="${b(f)}" style="position:absolute;left:${x}px;top:${y}px;width:${w}px;transform:rotate(${r}deg);border-radius:14px;box-shadow:0 12px 30px #000b">`;
 const M={
+ // V07 Costco et V09 Soldes (nouvelles versions) : portraits Burst sur leur fond de studio, marque montrée à part (panneau, étiquette)
+ costco_D_stop:FOND('#04284a')+PORT('costco_homme.jpg',1500,165,-110,24)+O('linear-gradient(90deg,rgba(2,20,44,.75) 0,transparent 45%)')+PAN(-20,0,640,290,'costco_logo.jpg',1500,-480,-272)+T(38,318,[['PAYER POUR',122],['ENTRER ?!',122,'r']]),
+ soldes_D_doute:FOND('#0c5470')+PORT('soldes_doute.jpg',1330,215,-40,22,'saturate(1.08) contrast(1.08) brightness(1.15)')+TAG('soldes_tag.jpg',75,-22,265,-8)+T(38,408,[['BONNE',138],['AFFAIRE ?',138]]),
  costco_A_payer:P('costco_soir.jpg',2150,-365,-255)+O(B)+T(45,320,[['PAYER POUR',140,'b'],['ENTRER ?!',185]]),
  costco_B_centimes:`<div style="position:absolute;inset:0;-webkit-mask-image:linear-gradient(#000 45%,transparent 66%)">${P('costco_logo.jpg',2100,-420,-370)}</div>`+O(B)+T(45,365,[['2 CENTIMES',205],['DE MARGE PAR DOLLAR',74,'r']]),
  costco_C_cartes:P('costco_soir.jpg',2150,-365,-255)+O(B)+T(45,365,[['5,9 MILLIARDS $',185],['JUSTE AVEC UNE CARTE',74,'r']]),
