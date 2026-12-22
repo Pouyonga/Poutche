@@ -5,11 +5,14 @@
 #  "pas_ca"      : {"gauche", "droite", "zoom_droite", "centre_droite":[x,y], "texte_gauche", "texte_droite", "cercle":[...]}
 #  "preuve"      : {"capture", "colonnes":[[x0,x1],[x0,x1]] (pixels de la capture), "titre", "bandeau"}
 #  "choc"        : {"src", "cadre":[x0,y0,x1,y1] (fractions de la photo : le sujet), "gros", "petit", "taille"}   sujet net à droite, texte énorme à gauche, sans chevauchement
+# Couleurs : "marque": "ikea" sur chaque miniature (voir miniatures/couleurs.json) ; sans marque : jaune et rouge.
 import sys, os, json, numpy as np
-from PIL import Image, ImageDraw, ImageFont, ImageEnhance, ImageFilter
+from PIL import Image, ImageColor, ImageDraw, ImageFont, ImageEnhance, ImageFilter
 D = sys.argv[1]; P = lambda *a: os.path.join(D, *a); W, H = 1280, 720
 BLK = lambda s: ImageFont.truetype("/usr/share/fonts/opentype/inter/InterDisplay-Black.otf", s)
 YEL, RED, WHITE = (255, 214, 0), (230, 30, 35), (255, 255, 255)
+COUL = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'miniatures', 'couleurs.json')))
+BANDE, TB = RED, WHITE
 def clamp(v, a, b): return max(a, min(b, v))
 def cover(path, zoom=1., cx=.5, cy=.5, w=W, h=H):
     im = Image.open(P(path)).convert('RGB'); s = max(w / im.width, h / im.height) * zoom
@@ -21,15 +24,19 @@ def txt(d, xy, s, size, fill, anchor='la'): d.text(xy, s, font=BLK(size), fill=f
 def fit(d, s, size, maxw):
     while d.textlength(s, font=BLK(size)) > maxw and size > 40: size -= 4
     return size
-def band(d, xy, s, size, bg=RED, pad=18):
+def band(d, xy, s, size, pad=18):
     f = BLK(size); x, y = xy; w = d.textlength(s, font=f)
-    d.rectangle((x, y, x + w + 2 * pad, y + size * 1.12 + pad), fill=bg); d.text((x + pad, y + pad * .45), s, font=f, fill=WHITE)
+    d.rectangle((x, y, x + w + 2 * pad, y + size * 1.12 + pad), fill=BANDE); d.text((x + pad, y + pad * .45), s, font=f, fill=TB)
 def shade_left(im, amt=.8):
     m = Image.fromarray((np.tile(np.clip(np.linspace(1, 0, W) * 1.4, 0, 1), (H, 1)) * 255 * amt).astype(np.uint8), 'L')
     return Image.composite(Image.new('RGB', (W, H)), im, m)
 os.makedirs(P('miniatures'), exist_ok=True)
 for m in json.load(open(P('miniatures.json'))):
     k = m['modele']
+    if m.get('marque'):
+        if m['marque'] not in COUL: sys.exit(f"marque inconnue : {m['marque']} (l'ajouter dans miniatures/couleurs.json)")
+        YEL, BANDE, TB = map(ImageColor.getrgb, COUL[m['marque']])
+    else: YEL, BANDE, TB = (255, 214, 0), RED, WHITE
     if k == 'photo_texte':
         c = m.get('centre', [.5, .5]); im = shade_left(pop(cover(m['src'], m.get('zoom', 1.2), c[0], c[1]))); d = ImageDraw.Draw(im)
         if m.get('cercle'): d.ellipse(m['cercle'], outline=RED, width=12)

@@ -1,4 +1,5 @@
-// Miniatures 1280x720 : photo pleine largeur + texte énorme. usage : node miniatures/generer.js [filtre]
+// Miniatures 1280x720 : photo pleine largeur + texte énorme. usage : node miniatures/generer.js [filtre] [marque]
+// Couleurs : celles de la marque (miniatures/couleurs.json), d'après l'argument ou le début du nom (ikea_A_... -> ikea) ; sinon jaune et rouge.
 // Le coin bas droit reste libre (YouTube y affiche la durée).
 const {chromium}=require('playwright'),fs=require('fs'),path=require('path');
 const D=__dirname,b=f=>`data:image/jpeg;base64,${fs.readFileSync(path.join(D,'sources',f)).toString('base64')}`;
@@ -22,11 +23,14 @@ const M={
  blackfriday_A_pas_toi:P('bf_vitrine.jpg',1700,0,-215)+O('linear-gradient(270deg,rgba(0,0,0,.55),transparent 60%)')+T(640,90,[['QUI GAGNE ?',98,'r']])+'<!--bas-->'+T(640,215,[['PAS TOI',210]]),
  blackfriday_B_un_sur_trois:P('bf_vitrine.jpg',2600,-650,-1005)+O('linear-gradient(0deg,rgba(0,0,0,.92) 0,rgba(0,0,0,.65) 40%,transparent 66%)')+T(45,395,[['1 PROMO SUR 3',165],['EST FAUSSE',92,'r']]),
 };
+const COUL=JSON.parse(fs.readFileSync(D+'/couleurs.json'));
+if(process.argv[3]&&!COUL[process.argv[3]]){console.error('marque inconnue, à ajouter dans couleurs.json :',process.argv[3]);process.exit(1)}
 (async()=>{const br=await chromium.launch(),p=await br.newPage({viewport:{width:1280,height:720}});const font=fs.readFileSync(D+'/polices/Anton-Regular.ttf').toString('base64');
 fs.mkdirSync(D+'/finales',{recursive:true});
 for(const [n,h] of Object.entries(M)){if(process.argv[2]&&!n.includes(process.argv[2]))continue;
+const [cj,cb,ct]=COUL[process.argv[3]]||COUL[n.split('_')[0]]||COUL.defaut;
 await p.setContent(`<style>@font-face{font-family:A;src:url(data:font/ttf;base64,${font})}*{margin:0;box-sizing:border-box}body{width:1280px;height:720px;overflow:hidden;position:relative;background:#000;font-family:A;white-space:nowrap}
-.j,.b{line-height:1.08;-webkit-text-stroke:14px #000;paint-order:stroke fill;filter:drop-shadow(0 6px 8px #000c)}.j{color:#ffde00}.b{color:#fff}.r{display:table;background:#e8141c;color:#fff;line-height:1.1;padding:4px 20px 8px;margin-top:14px;box-shadow:0 6px 14px #0009}</style>${h}`);
+.j,.b{line-height:1.08;-webkit-text-stroke:14px #000;paint-order:stroke fill;filter:drop-shadow(0 6px 8px #000c)}.j{color:${cj}}.b{color:#fff}.r{display:table;background:${cb};color:${ct};line-height:1.1;padding:4px 20px 8px;margin-top:14px;box-shadow:0 6px 14px #0009}</style>${h}`);
 await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(80);
 const w=await p.evaluate(()=>[...document.querySelectorAll('.j,.b,.r')].map(e=>{const r=document.createRange();r.selectNodeContents(e);const q=r.getBoundingClientRect();return [e.textContent,Math.round(q.right),Math.round(q.bottom)]}).filter(a=>a[1]>1250||a[2]>715));
 if(w.length)console.log(n,'déborde',JSON.stringify(w));

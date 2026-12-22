@@ -1,0 +1,9 @@
+{
+ "_aide": "marque : [gros texte, fond du bandeau, texte du bandeau]. Teintes claires pour le gros texte (contour noir), approchées des couleurs de la marque.",
+ "defaut": ["#ffde00", "#e8141c", "#ffffff"],
+ "basicfit": ["#ff8a2b", "#ff6a00", "#000000"],
+ "starbucks": ["#35d08a", "#00704a", "#ffffff"],
+ "ikea": ["#ffdb00", "#0058a3", "#ffffff"],
+ "netflix": ["#ff4a50", "#e50914", "#ffffff"],
+ "spotify": ["#1ed760", "#1ed760", "#000000"]
+}

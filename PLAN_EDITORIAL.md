@@ -21,7 +21,7 @@ Conclusion : l'algorithme ne regarde pas ta taille. Il regarde le sujet et la mi
 
 **Les règles des miniatures qui marchent (sur 60 miniatures observées) :**
 - **Une vraie photo**, jamais d'illustration vectorielle : un produit, un magasin ou un visage.
-- **2 à 4 mots maximum**, en majuscules grasses, blanc ou jaune sur bandeau rouge ou noir : « LA FIN », « L'ARNAQUE », « NETFLIX EN CRISE ».
+- **2 à 4 mots maximum**, en majuscules grasses, blanc ou couleur de la marque, sur un bandeau de la couleur de la marque (dans la niche, c'est surtout jaune et rouge : on s'en distingue) : « LA FIN », « L'ARNAQUE », « NETFLIX EN CRISE ».
 - **Un seul élément graphique** : une croix rouge (Lindt), un cercle rouge et une flèche (L'ARNAQUE), ou deux étiquettes de prix (40 € vs 135 €).
 - **La marque reconnaissable** grâce au produit (chaussure Nike, sac Shein, lapin Lindt).
 - **Le texte ne répète jamais le titre.** Il le complète.
