@@ -72,7 +72,7 @@ Un sujet de saison sort quelques jours avant sa date, avec un titre qui reste va
 | V10 | 2027-01-08 | Pourquoi Nike s'effondre |  | Prête |
 | V11 | 2027-01-12 | Ce que votre banque gagne avec votre compte gratuit |  | Prête |
 | V12 | 2027-01-15 | GiFi : pourquoi les clients sont partis | Actualité : audience GiFi le 8 janvier | À faire |
-| V13 | 2027-01-19 | L'étrange chute de Netflix en France |  | À faire |
+| V13 | 2027-01-19 | Netflix : pourquoi vous payez toujours plus |  | À faire |
 | V14 | 2027-01-22 | Médicaments : 517 millions d'euros remboursés pour rien |  | À faire |
 | V15 | 2027-01-26 | Que deviennent les marques qui étaient PARTOUT ? |  | À faire |
 | V16 | 2027-01-29 | Marques distributeurs : qui fabrique vraiment ce que vous achetez ? |  | À faire |
@@ -137,7 +137,7 @@ D'avril à décembre, environ une vidéo par semaine : l'autre créneau reste li
 
 **Réserve d'idées (vendredis libres à partir de mai) :** cliniques vétérinaires (qui possède la vôtre ?), serruriers et dépannage, Ehpad, hausses de l'assurance auto et habitation, syndics de copropriété, colis perdus vendus au kilo (sources faibles), coffrets cadeaux Smartbox, matelas chinois à bas prix.
 
-**Netflix (V13) :** vérifier avant le script que les abonnés baissent bien en France ; sinon changer le titre.
+**Netflix (V13) :** titre changé avec l'accord du créateur le 22 décembre 2026 : aucune preuve d'une chute en France (estimations plutôt en hausse, 13,2 M d'abonnés selon tv.fr ; recettes de la vidéo par abonnement +12,2 % sur 9 mois selon le CNC). Piste, à revérifier dans des captures datées de netflix.com : Standard de 8,99 € (2014) à 14,99 €, Premium de 11,99 € à 21,99 € (Selectra), dernière hausse en avril 2025. Les sources divergent sur le prix Standard de départ (8,99 ou 9,99 €) ; une hausse en janvier 2026, citée par un seul site, reste à écarter ou à confirmer.
 
 **Attention :** les titres « À faire » sont des hypothèses. Chaque angle sera vérifié dans les documents avant l'écriture du script, et le titre ajusté si les chiffres disent autre chose.
 
