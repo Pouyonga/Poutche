@@ -50,7 +50,7 @@ Un sujet de saison sort quelques jours avant sa date, avec un titre qui reste va
 | V07 | 2026-12-29 | Costco gagne presque rien sur ce que vous achetez |  | Programmée |
 | V08 | 2027-01-01 | Basic-Fit : le business des abonnés qui ne viennent pas | Bonnes résolutions | Prête |
 | V09 | 2027-01-05 | Soldes : qui gagne VRAIMENT de l'argent ? | Soldes d'hiver, le 6 janvier | À faire |
-| V10 | 2027-01-08 | Pourquoi Nike s'effondre |  | À faire |
+| V10 | 2027-01-08 | Pourquoi Nike s'effondre |  | Prête |
 | V11 | 2027-01-12 | Votre compte est gratuit ? Voici comment votre banque gagne de l'argent |  | À faire |
 | V12 | 2027-01-15 | Pourquoi Starbucks est en réalité une banque |  | À faire |
 | V13 | 2027-01-19 | IKEA : le parcours qui vous fait dépenser 2 fois plus |  | À faire |
