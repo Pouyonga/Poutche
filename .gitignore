@@ -8,3 +8,4 @@ videos/**/*.wav
 videos/**/cache_voix/
 
 videos/*/*.log
+videos/*/kit/
