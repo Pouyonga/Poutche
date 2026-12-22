@@ -1,0 +1,112 @@
+# Montage de la vidéo Soldes. Écrit scenes.json.
+import json
+A='assets/'; S=[]
+TJ='Source : The TJX Companies, rapport annuel (10-K), exercice clos le 31 janvier 2026'
+HM='Source : H&M Group, Full-year report 2025'
+CC='Source : CCI Paris Île-de-France (CROCIS), enquête auprès de 300 commerçants parisiens, février 2026'
+QC='Source : Que Choisir Ensemble, « Soldes, des règles spécifiques »'
+CALC='Calcul : L’Envers du Business. TVA 20 %, marge brute moyenne de H&M en 2025 (53,4 %). Ordre de grandeur.'
+def tx(at,t,pos,size=72,weight='black',color='blanc',**k): return dict(type='texte',at=at,text=t,pos=list(pos),size=size,weight=weight,color=color,**k)
+def kick(at,t,pos=(960,300),**k): return tx(at,t,pos,34,'kicker','ambre',track=6,**k)
+def src(t): return dict(type='source',text=t)
+def car(at,t,pos=(960,905),size=56,**k): return dict(type='cartouche',at=at,text=t,pos=list(pos),size=size,**k)
+def sc(type,start,src_=None,el=(),**k):
+    d=dict(type=type,start=start,**k)
+    if src_: d['fond' if type=='fond' else 'src']=A+src_
+    d['elements']=list(el); S.append(d)
+def vid(start,f,debut,el=(),noir=.3,**k): sc('video',start,f+'.mp4',el,**{**dict(debut=debut,sat=.85,bri=.9,assombrir=noir),**k})
+def doc(start,f,ent,el=(),fond='ph_70.jpg',**k): sc('doc',start,f+'.png',el,**{**dict(fond=A+fond,entourer=ent,largeur=1500,hauteur=640,dy=-60),**k})
+def tit(start,f,el=(),**k): sc('doc',start,f+'_titre.png',el,**{**dict(fond=A+'ph_70.jpg',largeur=1500,hauteur=640,dy=-40),**k})   # haut de la page du site
+def pho(start,f,el=(),**k): sc('photo',start,f+'.jpg',el,**{**dict(zoom=[1.0,1.07],sat=.9,bri=.92),**k})
+def fnd(start,f,el=(),**k): sc('fond',start,f+'.jpg',el,**k)
+def chap(n,titre,s,t2=None): fnd(f's{s}-0.3','ph_70',[kick(f's{s}',f'SECRET N°{n}',(960,430)),tx(f's{s}+0.3',titre,[960,560],96,son='aucun')],impact=True)
+G=[176,172,163]; G2=[122,119,112]; L=dict(anchor='lm')
+
+# accroche
+vid(0,'foule',2,[dict(type='compteur',at=0.75,value=5.5,decimals=1,suffix=' milliards $',pos=[960,500],size=170),tx('s0+1.2','de bénéfice en un an',[960,640],54,'bold','ambre')],.5)
+doc('s1-0.2','tjx_sales','s1/w:chez',[car('s1/w:chez','« Nous ne faisons pas de promotions, comme les soldes ou les coupons »',(960,945),44),src(TJ)])
+vid('s4-0.2','escalator',2,[tx('s4/w:grande','La grande gagnante',[960,500],96),tx('s4/w:gagnante+0.3','des soldes ?',[960,620],96,'black','ambre')],.5)
+pho('s5-0.2','ph_70',[tx('s5/w:quelquun','Quelqu’un paie la différence.',[960,900],76)],degrade_gauche=False,assombrir=.25,zoom=[1.0,1.15],centre=[[.5,.5],[.5,.45]])
+vid('s6-0.2','magasin',0,[tx('s6','Le magasin ?',[480,480],84),tx('s7','La marque ?',[1440,480],84),tx('s8','L’usine ?',[480,660],84),tx('s9','Vous ?',[1440,660],100,'black','ambre')],.55)
+fnd('s10-0.2','ph_pct',[dict(type='etapes',y=400,items=[dict(at='s10/w:rapports',text='Les rapports annuels'),dict(at='s10/w:enquêtes',text='Les enquêtes auprès des commerçants'),dict(at='s10/w:sanctions',text='Les sanctions officielles')])])
+pho('s11-0.2','ph_tag',[tx('s11+0.3','On suit l’argent.',[150,540],96,**L)])
+# secret 1
+chap(1,'Une opération de sauvetage',12)
+vid('s13-0.2','escalator',9,[tx('s13/w:cadeau','Un cadeau ?',[960,480],100,out='s14/w:vendre-0.3'),tx('s14/w:vendre','Vendre à perte',[960,520],120,'black','ambre')],.45)
+doc('s15-0.2','pr_perte','s15+0.6',[car('s15/w:moins','= vendre moins cher que ce que l’article a coûté',size=50),src(QC)])
+fnd('s16-0.2','ph_table',[tx('s16','Toute l’année',[540,430],60,'semibold','clair'),tx('s16/w:pas','INTERDIT',[540,550],110),tx('s17','Pendant les soldes',[1380,430],60,'semibold','clair'),tx('s17/w:si','AUTORISÉ',[1380,550],110,'black','ambre'),src(QC+' (hors exceptions prévues par la loi)')])
+tit('s18-0.2','pr_30j',[src(QC)],fond=A+'ph_pct.jpg')
+doc('s19-0.3','pr_30j','s19/w:payé',[car('s19/w:trente','En rayon ET payé depuis au moins 30 jours',size=52),src(QC)],'ph_pct.jpg')
+doc('s20-0.2','pr_interdit','s20+0.5',[src(QC)],'ph_pct.jpg')
+pho('s21-0.2','ph_derniers',[tx('s22/w:personne','Personne n’en',[130,470],80,**L),tx('s22/w:voulu','a voulu',[130,570],80,**L),tx('s22/w:prix','au prix normal.',[130,670],80,'black','ambre',**L)])
+vid('s23-0.2','entrepot',0,[tx('s23','Et il y en a beaucoup.',[960,900],72,'bold')],.25)
+doc('s25-0.2','hm_stock','s25/w:quinze',[car('s25/w:quinze','Stock = 15,5 % des ventes de l’année'),src(HM+', p. 9')],'ph_ballots.jpg')
+vid('s26-0.2','tri',0,[tx('s26','Déjà payés. Et ils attendent.',[960,920],68,'bold')],.2)
+pho('s27-0.2','ph_pct',[tx('s27','Un manteau, c’est',[130,330],60,'semibold','clair',**L),tx('s27/w:yaourt','un yaourt.',[130,420],90,**L),kick('s28','JANVIER',(130,590),**L),tx('s28/w:vaut','Il vaut encore',[130,650],56,'bold',**L),kick('s29','AVRIL',(130,770),**L),tx('s29/w:place','Il prend de la place',[130,830],56,'bold','ambre',**L)])
+# secret 2
+chap(2,'À −50 %, il ne reste presque rien',30)
+fnd('s31-0.2','ph_table',[kick('s32','UN MANTEAU À 100 €',(960,300)),tx('s32/w:cent','100 €',[960,430],150),tx('s33/w:TVA','− 16,67 € de TVA',[960,600],76,'bold','ambre'),tx('s34','= 83,33 €',[960,740],110),src('Calcul : 100 € TTC ÷ 1,20 = 83,33 € hors taxes')])
+vid('s35-0.2','tri',4,[tx('s35/w:manteau','Combien a coûté le manteau ?',[960,900],72,'bold')],.3)
+doc('s36-0.2','hm_marge','s36/w:cinquantetrois',[car('s36/w:cinquantetrois','Marge brute de H&M : 53,4 %'),src(HM+', p. 3')],'ph_ballots.jpg')
+fnd('s37-0.2','ph_table',[dict(type='repartition',at='s37-0.1',kicker='LE MANTEAU À 100 €',title='Où va votre argent, au prix normal ?',decimals=2,y=400,items=[dict(at='s37/w:trenteneuf',value=38.83,label='Le manteau (son coût)',color=G),dict(at='s37/w:trenteneuf+0.5',value=16.67,label='La TVA',color=G2),dict(at='s38/w:quarantequatre',value=44.50,label='Reste : loyer, salaires, énergie, bénéfice',color='ambre')]),src(CALC)])
+fnd('s39-0.2','ph_table',[dict(type='tableau',at='s39-0.1',kicker='LE MÊME MANTEAU',title='Ce qu’il reste au magasin',hauteur=112,y=400,colonnes=['','Prix normal','À −50 %'],lignes=[dict(at='s40',cells=['Vous payez','100 €','50 €']),dict(at='s41',cells=['TVA','− 16,67 €','− 8,33 €']),dict(at='s42',cells=['Coût du manteau','− 38,83 €','− 38,83 €']),dict(at='s43',cells=['Il reste','44,50 €','2,84 €'],fort=True,son='ching')]),src(CALC)])
+fnd('s44-0.2','ph_70',[kick('s44','ET À −70 % ?',(960,330)),tx('s45/w:quatorze-0.3','− 13,83 €',[960,500],190,'black','rouge'),tx('s45/w:chaque','perdus à chaque vente',[960,660],60,'bold'),src('Calcul : 30 € TTC = 25 € hors taxes ; 25 € − 38,83 € = −13,83 €. Ordre de grandeur.')])
+vid('s46-0.2','magasin',2,[tx('s46/w:ordre','Un ordre de grandeur',[960,480],80,'bold'),tx('s47','La mécanique, elle, est la même.',[960,600],64,'bold','ambre')],.5)
+vid('s48-0.2','entrepot',4,[tx('s49/w:payé-0.3','Le manteau est déjà payé.',[960,380],72,'bold'),tx('s50/w:vingtcinq','25 €',[620,600],150,'black','ambre'),tx('s50/w:ne-0.2','ou',[960,600],64,'bold'),tx('s50/w:rien','0 €',[1300,600],150)],.5)
+tit('s51-0.2','pr_folie',[src('Source : FashionUnited, 3 février 2026')],fond=A+'ph_pct.jpg')
+doc('s52/w:franchement-0.2','pr_folie','s52/w:priver',[src('Bernard Cherqui, président de l’Alliance du commerce. Source : FashionUnited, 3 février 2026')],'ph_pct.jpg')
+# les commerçants
+pho('s53-0.2','ph_table',[tx('s53/w:commerçants','Et les',[130,400],84,**L),tx('s53/w:commerçants','commerçants ?',[130,500],84,**L),tx('s54/w:Chambre','Ils répondent chaque année.',[130,620],48,'semibold','ambre',**L)],illustration=True)
+doc('s55-0.2','cci_76','s55/w:soixanteseize',[car('s55/w:soixanteseize','76 % ont vu leurs ventes augmenter',(960,930)),src(CC)],'ph_table.jpg')
+fnd('s57-0.2','ph_table',[tx('s57/w:chiffre','Chiffre d’affaires',[960,430],92),tx('s57/w:pas','≠'.replace('≠','n’est pas'),[960,540],56,'semibold','clair'),tx('s57/w:bénéfice','bénéfice',[960,650],92,'black','ambre')])
+doc('s58-0.2','cci_42','s58/w:cinquantequatre',[src(CC)],'ph_table.jpg',dy=-40,hauteur=720)
+fnd('s60-0.2','ph_table',[dict(type='barres',at='s60-0.1',kicker='PARIS, SOLDES D’HIVER 2026',title='Satisfaits de leurs soldes',largeur=1200,items=[dict(at='s60',value=54,label='Tous les commerçants',unit=' %',decimals=0,color=G),dict(at='s60/w:petites',value=42,label='Les indépendants',unit=' %',decimals=0)]),src(CC)])
+# secret 3
+chap(3,'Ils ont commencé sans vous',62)
+tit('s63-0.2','pr_80',[src('Source : FashionUnited, d’après l’Institut français de la mode (IFM), 6 février 2026')])
+doc('s63/w:près-0.3','pr_80','s63/w:huit',[src('Source : FashionUnited, d’après l’Institut français de la mode (IFM), 6 février 2026')])
+fnd('s64-0.2','ph_pct',[dict(type='etapes',y=400,items=[dict(at='s64',text='Ventes privées'),dict(at='s64/w:Black',text='Black Friday'),dict(at='s64/w:offres',text='Offres de Noël')])])
+tit('s65-0.2','pr_34',[src('Source : IFM, Baromètre consommateurs, via E-commerce Nation, 21 novembre 2025')],fond=A+'ph_pct.jpg',hauteur=780)
+doc('s65/w:tiers-0.6','pr_34','s65/w:tiers',[car('s65/w:tiers','1 achat de vêtement sur 3, déjà en promotion',(960,930),50),src('Source : IFM, Baromètre consommateurs, via E-commerce Nation, 21 novembre 2025')],'ph_pct.jpg')
+pho('s66-0.2','ph_70',[tx('s66/w:vrai','Le vrai prix, c’est lequel ?',[960,900],80)],assombrir=.25,zoom=[1.15,1.0],centre=[[.5,.45],[.5,.5]])
+pho('s67-0.2','ph_tag',[tx('s67/w:solution','Plus rentable que les soldes :',[130,440],50,'semibold','clair',**L),tx('s68','La fausse',[130,560],110,'black','ambre',**L),tx('s68+0.3','réduction',[130,680],110,'black','ambre',**L)],impact=True)
+fnd('s69-0.2','ph_70',[kick('s69','L’ENQUÊTE DE LA RÉPRESSION DES FRAUDES',(130,270),**L),dict(type='etapes',y=430,items=[dict(at='s69+0.2',text='Octobre 2022 à août 2023'),dict(at='s69/w:plusieurs',text='Plusieurs milliers de produits relevés'),dict(at='s69/w:Shein',text='Un site : Shein')]),src('Source : L’Info durable, d’après la DGCCRF, 3 juillet 2025')])
+tit('s70-0.2','pr_shein57',[car('s70/w:verdict-0.3','Le verdict tombe en juillet 2025'),src('Source : Que Choisir, d’après la DGCCRF, juillet 2025')],dy=-70)
+fnd('s71-0.2','ph_70',[dict(type='repartition',at='s71-0.1',kicker='LES PROMOTIONS DE SHEIN VÉRIFIÉES',title='Sur 100 réductions annoncées',unit=' %',y=400,total=100,items=[dict(at='s71',value=57,label='Aucune baisse de prix',color=G),dict(at='s72',value=19,label='Une baisse plus petite que promis',color=G2),dict(at='s74',value=11,label='Une hausse de prix',color='ambre')]),src('Source : Que Choisir, d’après la DGCCRF, juillet 2025')])
+doc('s75-0.2','pr_shein57','s75+0.5',[car('s76','11 % : la « promotion » augmentait le prix',size=52),src('Source : Que Choisir, d’après la DGCCRF, juillet 2025')])
+doc('s77-0.2','pr_shein40','s77+0.3',[src('Source : L’Info durable, d’après la DGCCRF, 3 juillet 2025')])
+tit('s79-0.2','pr_boohoo',[src('Source : Bourse Inside, d’après la DGCCRF, 20 août 2026')],fond=A+'ph_pct.jpg')
+doc('s80-0.2','pr_boohoo','s80/w:quarantehuit',[car('s81','Presque 1 sur 2',out='s82-0.2'),car('s82','Amende : 2,33 millions €'),src('Source : Bourse Inside, d’après la DGCCRF, 20 août 2026')],'ph_pct.jpg')
+fnd('s83-0.2','ph_table',[dict(type='tableau',at='s83-0.1',kicker='LE MÊME MANTEAU À 100 €',title='Qui garde quoi ?',premiere=.5,hauteur=130,y=450,colonnes=['','Il lui reste'],lignes=[dict(at='s84',cells=['Vraie réduction de 50 %','2,84 €']),dict(at='s85',cells=['Faux prix barré, vendu au prix normal','44,50 €'],fort=True)]),src(CALC)])
+# le gagnant
+fnd('s87-0.3','ph_ballots',[tx('s87+0.2','Le vrai gagnant',[960,540],130,'black','ambre',son='aucun')],impact=True)
+vid('s88-0.2','foule',12,[tx('s89','TJX',[960,520],240,out='s90/w:TK-0.4'),tx('s90/w:TK','TK Maxx',[960,520],180,'black','ambre')],.5)
+doc('s91-0.2','tjx_europe','s91/w:Allemagne',[car('s91/w:France','Aucun magasin en France',out='s91/w:Allemagne-0.4'),car('s91/w:mars','Espagne : depuis mars 2026'),src(TJ)],'ph_ballots.jpg')
+sc('doc','s92-0.2','tjx_couv.png',[src(TJ)],fond=A+'ph_ballots.jpg',largeur=1500,hauteur=800,dy=-50)
+doc('s93-0.3','tjx_buy','s93+0.3',[car('s93','Fins de série',(420,905),46),car('s94','Commandes annulées',(960,905),46),car('s95','Surplus d’usine',(1500,905),46),src(TJ)],'ph_ballots.jpg')
+vid('s96-0.2','couture',0,[tx('s97','Une marque s’est trompée.',[960,860],72,out='s98-0.1'),tx('s98/w:trop','Trop produit',[620,860],72),tx('s98/w:annulé-0.3','Commande annulée',[1340,860],72)],.35)
+vid('s99-0.2','entrepot',1,[tx('s99/w:vite-0.2','Vite.',[960,440],110,out='s100-0.1'),tx('s100','TJX est là.',[960,440],110,'black','ambre'),tx('s100/w:mille','Plus de 1 400 acheteurs',[960,580],64,'bold'),src(TJ)],.45)
+doc('s101-0.2','tjx_prix','s101/w:vingt',[car('s101/w:vingt','De 20 à 60 % moins cher (selon TJX)'),src(TJ)],'ph_ballots.jpg')
+pho('s102-0.2','ph_ballots',[tx('s102','Tous les jours.',[960,470],110),tx('s103','Pas besoin de soldes.',[960,610],76,'bold','ambre')],assombrir=.45,illustration=True)
+doc('s104-0.2','tjx_sales','s105',[car('s104','LA PREUVE',(960,115),54),car('s105/w:promotions','« Nous ne faisons pas de promotions, comme les soldes ou les coupons »',(960,925),44),src(TJ)],dy=-20,impact=True)
+doc('s106-0.2','tjx_net','s108/w:cinq-0.3',[car('s107','60,4 milliards $ de ventes',(560,925),50),car('s108/w:cinq','5,5 milliards $ de bénéfice',(1360,925),50),src(TJ)],'ph_ballots.jpg',hauteur=680,dy=-70)
+fnd('s109-0.2','ph_ballots',[dict(type='barres',at='s109-0.1',kicker='SUR 100 € VENDUS',title='Ce qu’il reste en bénéfice net',largeur=1200,items=[dict(at='s109/w:cinq',value=5.3,label='H&M (exercice 2025)',unit=' €',color=G),dict(at='s110',value=9.1,label='TJX (exercice clos en janvier 2026)',unit=' €')]),src('Calculs : 12 085 ÷ 228 285 millions SEK (H&M) ; 5 494 ÷ 60 372 millions $ (TJX)')])
+doc('s111-0.2','tjx_special','s112/w:spécialement',[car('s112/w:spécialement','« production spéciale, directement auprès des marques et des usines »',(960,905),44),src(TJ)],'ph_ballots.jpg')
+vid('s113-0.2','tri',8,[tx('s114/w:vend','Vendre à prix cassé : on souffre.',[960,460],76),tx('s115','Acheter à prix cassé : on gagne.',[960,600],76,'black','ambre')],.5)
+# l'ouvrière
+vid('s116-0.3','couture',6,[tx('s117','Et la personne qui l’a cousu ?',[960,900],72)],.25)
+doc('s118-0.2','pr_tshirt','s118/w:zéro',[car('s118/w:zéro','0,6 % du prix : 17 centimes sur 29 €',size=52),src('Estimation Clean Clothes Campaign, via Statista et L’Écho du mardi, 1er décembre 2022')],'ph_70.jpg')
+vid('s120-0.2','atelier',0,[tx('s120','Prix plein ou −50 % :',[960,430],70,'bold'),tx('s120/w:rien','rien ne change pour eux.',[960,540],70,'black','ambre')],.4)
+vid('s122-0.2','couture',13,[tx('s122','Que le petit prix.',[960,900],84)],.3)
+# bilan
+fnd('s123-0.3','ph_pct',[dict(type='tableau',at='s123-0.1',kicker='ON RÉCAPITULE',title='Qui gagne vraiment ?',premiere=.38,hauteur=118,y=400,colonnes=['',''],lignes=[dict(at='s125',cells=['La petite boutique','sauve ce qu’elle peut']),dict(at='s126',cells=['La grande enseigne','vide son stock, attire la foule']),dict(at='s127',cells=['Le tricheur','encaisse… jusqu’à l’amende']),dict(at='s128',cells=['Le déstockeur','ramasse les erreurs des autres'],fort=True)])],impact=True)
+pho('s129-0.2','ph_sac',[tx('s129','Et vous ?',[150,470],130,**L),tx('s131','3 conditions pour gagner',[150,620],56,'bold','ambre',**L)])
+doc('s132-0.2','pr_prix30','s133/w:bas',[car('s132','1. Notez le prix avant',(960,115),54),car('s134','Une photo de l’étiquette suffit',(960,925),50),src('Source : Que Choisir, juillet 2025')],dy=-20)
+fnd('s135-0.2','ph_pct',[dict(type='tableau',at='s135-0.1',kicker='2. CHERCHEZ LE MOT « SOLDES »',title='Soldes ou promo : pas les mêmes règles',hauteur=120,y=420,premiere=.46,colonnes=['','Soldes','Promo'],lignes=[dict(at='s136',cells=['Le mot « soldes »','autorisé','interdit']),dict(at='s137',cells=['Dates fixées par l’État','oui','non']),dict(at='s137/w:règle',cells=['En rayon depuis 30 jours','obligatoire','non'],fort=True)]),src(QC)])
+doc('s138-0.2','pr_echange','s139/w:rien',[car('s138','3. Essayez avant d’acheter',(960,115),54),car('s140','En ligne : 14 jours pour changer d’avis',(960,925),50),src(QC)],dy=-20)
+# chute
+pho('s141-0.3','ph_derniers',[tx('s141','La meilleure affaire ?',[110,430],64,'bold','clair',**L),tx('s142','Celle que vous',[110,560],80,**L),tx('s142/w:acheté-0.3','auriez achetée',[110,660],80,**L),tx('s142/w:sans','sans l’étiquette.',[110,760],80,'black','ambre',son='impact',**L)],zoom=[1.07,1.0])
+vid('s143-0.2','escalator',18,[tx('s143/w:pire','Votre pire achat en soldes ?',[960,500],88),tx('s144','Dites-le en commentaire, et abonnez-vous',[960,630],48,'semibold','ambre')],.5)
+vid('s146-0.2','magasin',0,[kick('s146','PROCHAINE VIDÉO',(960,400)),tx('s146/w:Nike','Nike',[960,560],190)],.6)
+json.dump(dict(accent=[255,92,84],fondu=.5,scenes=S),open('scenes.json','w'),ensure_ascii=False,indent=0)
+print(len(S),'plans')

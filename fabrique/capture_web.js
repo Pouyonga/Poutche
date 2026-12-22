@@ -2,17 +2,18 @@
 // usage : node capture_web.js <url> <sortie.png> "phrase exacte de la page"
 // Écrit : <sortie>.png        le passage, avec la phrase surlignée (seul ajout) + <sortie>.json (position, pour `entourer`)
 //         <sortie>_titre.png  le haut de la page : logo du site et titre
+// Texte trop petit (10-K…) : LARGEUR=620 node capture_web.js … rétrécit la fenêtre, donc agrandit le texte.
 // Photos de presse : cadrage au-dessus ou en dessous quand c'est possible (droits). Toujours regarder les 2 images.
 // Site qui bloque les robots, mur payant, phrase introuvable : échec. Prendre une autre source ou demander la capture au créateur.
 const {chromium}=require('playwright'); const fs=require('fs');
 const [url,out,phrase]=process.argv.slice(2);
 if(!phrase||!/\.png$/.test(out)){ console.error('usage : node capture_web.js <url> <sortie.png> "phrase exacte"'); process.exit(1); }
-const L=1120,H=1000;   // fenêtre étroite : texte lisible une fois à l'écran
+const L=+process.env.LARGEUR||1120,H=1000,MIN=Math.min(720,L);   // fenêtre étroite : texte lisible une fois à l'écran
 const REFUS=/^(continuer sans accepter|tout refuser|refuser( tout| et continuer| et fermer)?|je refuse|reject( all)?( cookies)?|decline( all)?( cookies)?|only necessary|necessary only|deny( all)?)\b/i;
 (async()=>{
  const br=await chromium.launch(); let code=0;
  try{
-  const p=await br.newPage({viewport:{width:L,height:H},deviceScaleFactor:2,locale:/\.fr\//.test(url)?'fr-FR':'en-US'});
+  const p=await br.newPage({viewport:{width:L,height:H},deviceScaleFactor:L<900?3:2,locale:/\.fr\//.test(url)?'fr-FR':'en-US'});
   const rep=await p.goto(url,{waitUntil:'domcontentloaded',timeout:45000});
   if(rep&&rep.status()>=400) throw new Error('le site refuse la page ('+rep.status()+')');
   await p.waitForTimeout(3500);
@@ -54,8 +55,8 @@ const REFUS=/^(continuer sans accepter|tout refuser|refuser( tout| et continuer|
    for(const i of r.im){ if(i.y+i.h<=bloc.y+4&&i.y+i.h>a) a=i.y+i.h+4; if(i.y>=bloc.y+bloc.h-4&&i.y<z) z=i.y-6; }
    return {x:0,y:a,width:Math.min(L,r.large),height:z-a}; };
   const c=cadre(r.b,150,150);   // resserré sur la colonne de texte : lisible sur téléphone
-  const x0=Math.max(0,Math.min(r.col.x,r.b.x)-50),x1=Math.min(r.large,Math.max(x0+720,Math.min(r.col.x+r.col.w,L)+50));
-  c.x=Math.max(0,Math.min(x0,x1-720)); c.width=x1-c.x;
+  const x0=Math.max(0,Math.min(r.col.x,r.b.x)-50),x1=Math.min(r.large,Math.max(x0+MIN,Math.min(r.col.x+r.col.w,L)+50));
+  c.x=Math.max(0,Math.min(x0,x1-MIN)); c.width=x1-c.x;
   await p.screenshot({path:out,clip:c,fullPage:true});
   fs.writeFileSync(out.replace(/\.png$/,'.json'),JSON.stringify({hl:{x:(r.b.x-c.x)/c.width,y:(r.b.y-c.y)/c.height,w:r.b.w/c.width,h:r.b.h/c.height},url,vraie_capture:true}));
   if(r.t){ await p.evaluate(()=>CSS.highlights.clear()); await p.screenshot({path:out.replace(/\.png$/,'_titre.png'),clip:cadre(r.t,Math.min(r.t.y,420),190),fullPage:true}); }
