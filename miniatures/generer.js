@@ -15,6 +15,7 @@ const PAN=(x,y,w,h,f,pw,px,py)=>`<div style="position:absolute;left:${x}px;top:$
 // plaque penchée avec le logo Vinted : x, y, largeur, angle ; trait rouge qui barre un prix : x, y, longueur
 const LOGO=(x,y,w,r)=>`<img src="${b('vinted_logo.jpg')}" style="position:absolute;left:${x}px;top:${y}px;width:${w}px;transform:rotate(${r}deg);border:8px solid #fff;box-shadow:0 10px 26px #000b">`;
 const BARRE=(x,y,w)=>`<div style="position:absolute;left:${x}px;top:${y}px;width:${w}px;height:18px;background:#f01820;transform:rotate(-14deg);box-shadow:0 4px 10px #000a"></div>`;
+const DUEL=P('gifi_nuit.jpg',1560,-560,-205,'contrast(1.08) brightness(1.15)')+`<div style="position:absolute;inset:0;background:#fff;clip-path:polygon(680px 0,100% 0,100% 100%,590px 100%)"></div><div style="position:absolute;inset:0;clip-path:polygon(692px 0,100% 0,100% 100%,602px 100%)">${P('action_cliente.jpg',1730,95,-392,'contrast(1.08) saturate(1.15) brightness(1.08)')}</div>`;
 const M={
  costco_A_payer:P('costco_soir.jpg',2150,-365,-255)+O(B)+T(45,320,[['PAYER POUR',140,'b'],['ENTRER ?!',185]]),
  costco_B_centimes:`<div style="position:absolute;inset:0;-webkit-mask-image:linear-gradient(#000 45%,transparent 66%)">${P('costco_logo.jpg',2100,-420,-370)}</div>`+O(B)+T(45,365,[['2 CENTIMES',205],['DE MARGE PAR DOLLAR',74,'r']]),
@@ -26,6 +27,10 @@ const M={
  // V06 Vinted (nouvelle version) : couple d'après le clip d'illustration ; enseigne = lettres relevées sur la photo du siège
  vinted_A_deja:P('vinted_couple.jpg',1400,-80,-68,'saturate(1.25) contrast(1.1) brightness(1.3)')+O('linear-gradient(0deg,rgba(0,20,24,.95) 0,rgba(0,20,24,.55) 22%,transparent 36%)')+LOGO(955,26,300,3)+T(40,532,[['DÉJÀ EN VENTE ?!',150]]),
  vinted_B_etiquette:P('vinted_pull.jpg',1500,-330,-60,'saturate(1.25) contrast(1.08) brightness(1.1)')+O('linear-gradient(270deg,rgba(0,20,24,.96) 0,rgba(0,20,24,.88) 40%,transparent 60%)')+LOGO(790,40,420,-3)+T(690,205,[['5 €',140,'b']])+BARRE(680,285,215)+T(690,335,[['5,95 €',205]])+T(690,575,[['HORS LIVRAISON',76,'r']]),
+ // V12 GiFi : duel nuit / jour, sources préparées par gifi_nuit.py
+ gifi_A_duel:DUEL+T(35,318,[['TOUS',178,'b'],['PARTIS ?',178]]),
+ gifi_B_ici:DUEL+T(35,400,[['PARTIS…',172]])+T(672,430,[['ICI !',150]]),
+ gifi_C_nuit:P('gifi_nuit.jpg',1750,-400,-160,'saturate(1.15) contrast(1.1) brightness(1.15)')+O('linear-gradient(0deg,rgba(0,0,0,.8) 0,transparent 45%)')+T(45,440,[['OÙ SONT-ILS ?',205]]),
  shein_A_milliards:P('shein_colis.jpg',1300,-10,-75)+O('linear-gradient(0deg,#000 0,#000 8%,rgba(0,0,0,.6) 34%,transparent 52%)')+T(45,385,[['41,8 MILLIARDS $',178],['AVEC ÇA ?!',84,'r']]),
  shein_B_100:P('shein_colis.jpg',1300,-170,0)+O('linear-gradient(270deg,#000 0,#000 12%,rgba(0,0,0,.6) 38%,transparent 60%)')+T(810,60,[['100',300],['PIÈCES',150,'b'],['LE SECRET',74,'r']]),
  gta_A_rembourse:P('gta_couple.jpg',1420,-30,-40)+O('linear-gradient(90deg,rgba(20,0,40,.85) 0,rgba(20,0,40,.5) 36%,transparent 52%)')+T(40,130,[['DÉJÀ',185,'b'],['RENTABLE ?',138],['AVANT SA SORTIE',68,'r']]),

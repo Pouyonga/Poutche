@@ -1,0 +1,3697 @@
+{
+"marque": "gifi",
+"fondu": 0.5,
+"scenes": [
+{
+"type": "doc",
+"start": 0,
+"fond": "assets/ph_gifi_face.jpg",
+"largeur": 1560,
+"hauteur": 680,
+"dy": -50,
+"entourer": "s0+0.2",
+"src": "assets/w_f3.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s0+0.6",
+"text": "90,8 millions € à payer",
+"pos": [
+960,
+915
+],
+"size": 76
+},
+{
+"type": "source",
+"text": "Source : France 3 Occitanie, novembre 2026 (GIFI MAG, au 11 octobre 2026)"
+}
+]
+},
+{
+"type": "fond",
+"start": "s1-0.2",
+"fond": "assets/ph_gifi_face.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s1",
+"text": "3,7 millions €",
+"pos": [
+960,
+500
+],
+"size": 190,
+"weight": "black",
+"color": "ambre",
+"son": "impact"
+},
+{
+"type": "texte",
+"at": "s1+0.4",
+"text": "en caisse",
+"pos": [
+960,
+650
+],
+"size": 64,
+"weight": "bold",
+"color": "blanc",
+"son": "aucun"
+},
+{
+"type": "source",
+"text": "Source : France 3 Occitanie, novembre 2026 (GIFI MAG, au 11 octobre 2026)"
+}
+]
+},
+{
+"type": "photo",
+"start": "s2-0.2",
+"zoom": [
+1.05,
+1.2
+],
+"sat": 0.95,
+"bri": 0.95,
+"con": 1.02,
+"assombrir": 0.05,
+"sujet": "coignieres",
+"centre": [
+[
+0.5,
+0.4
+],
+[
+0.5,
+0.36
+]
+],
+"src": "assets/ph_gifi_face.jpg",
+"elements": [
+{
+"type": "bandeau",
+"at": "s2",
+"kicker": "OCTOBRE 2026",
+"title": "GiFi ne peut plus payer"
+}
+]
+},
+{
+"type": "doc",
+"start": "s3-0.2",
+"fond": "assets/ph_gifi_face.jpg",
+"largeur": 1560,
+"hauteur": 680,
+"dy": -50,
+"entourer": "s3/w:redressement-0.4",
+"src": "assets/w_bodacc.png",
+"elements": [
+{
+"type": "source",
+"text": "Source : BODACC, annonce n° 1429 du 19 novembre 2026"
+}
+]
+},
+{
+"type": "doc",
+"start": "s4-0.2",
+"fond": "assets/ph_gifi_face.jpg",
+"largeur": 1560,
+"hauteur": 720,
+"dy": -50,
+"src": "assets/w_bodacc_titre.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s4",
+"text": "Annonce officielle",
+"pos": [
+960,
+915
+],
+"size": 60
+},
+{
+"type": "source",
+"text": "Source : BODACC, annonce n° 1429 du 19 novembre 2026"
+}
+]
+},
+{
+"type": "photo",
+"start": "s5-0.2",
+"zoom": [
+1.0,
+1.12
+],
+"sat": 0.95,
+"bri": 0.95,
+"con": 1.02,
+"assombrir": 0.45,
+"src": "assets/ph_gifi_allee.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s5/w:six",
+"text": "≈ 6 000 salariés",
+"pos": [
+960,
+540
+],
+"size": 130,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "doc",
+"start": "s6-0.2",
+"fond": "assets/ph_gifi_rayon.jpg",
+"largeur": 1560,
+"hauteur": 720,
+"dy": -50,
+"src": "assets/d_soc2022.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s6/w:gagnait",
+"text": "2022 : + 65 millions €",
+"pos": [
+960,
+915
+],
+"size": 72
+},
+{
+"type": "source",
+"text": "Source : comptes annuels de GIFI MAG, via societe.com"
+}
+]
+},
+{
+"type": "video",
+"start": "s7-0.2",
+"debut": 7.6,
+"sat": 0.9,
+"bri": 0.95,
+"assombrir": 0.25,
+"src": "assets/v_entrepot.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s7",
+"text": "Que s’est-il passé ?",
+"pos": [
+960,
+900
+],
+"size": 100,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "doc",
+"start": "s8-0.2",
+"fond": "assets/ph_gifi_rayon.jpg",
+"largeur": 1560,
+"hauteur": 740,
+"dy": -50,
+"src": "assets/w_lmi_titre.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s8/w:logiciel-0.2",
+"text": "Un logiciel ?",
+"pos": [
+960,
+915
+],
+"size": 72
+},
+{
+"type": "source",
+"text": "Source : Le Monde Informatique, 13 mars 2024"
+}
+]
+},
+{
+"type": "doc",
+"start": "s9-0.2",
+"fond": "assets/ph_gifi_rayon.jpg",
+"largeur": 1560,
+"hauteur": 640,
+"dy": -50,
+"entourer": "s9+0.8",
+"src": "assets/d_eyratio.png",
+"elements": [
+{
+"type": "source",
+"text": "Source : EY-Parthenon, étude des enseignes préférées des Français, édition 2026, p. 13"
+}
+]
+},
+{
+"type": "photo",
+"start": "s10-0.1",
+"zoom": [
+1.0,
+1.12
+],
+"sat": 0.95,
+"bri": 0.95,
+"con": 1.02,
+"assombrir": 0.3,
+"src": "assets/ph_gifi_ancien.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s10",
+"text": "Les clients partaient déjà…",
+"pos": [
+960,
+830
+],
+"size": 72,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s11",
+"text": "avant la panne.",
+"pos": [
+960,
+940
+],
+"size": 92,
+"weight": "black",
+"color": "ambre",
+"son": "impact"
+}
+]
+},
+{
+"type": "fond",
+"start": "s12-0.2",
+"fond": "assets/ph_gifi_allee.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s12",
+"text": "TROIS SUSPECTS",
+"pos": [
+130,
+240
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6,
+"anchor": "lm"
+},
+{
+"type": "etapes",
+"y": 400,
+"items": [
+{
+"at": "s13",
+"text": "Un logiciel"
+},
+{
+"at": "s13/w:application",
+"text": "Une application chinoise"
+},
+{
+"at": "s13/w:prix",
+"text": "Les prix"
+}
+]
+}
+]
+},
+{
+"type": "doc",
+"start": "s14+0.3",
+"fond": "assets/ph_gifi_rayon.jpg",
+"largeur": 700,
+"hauteur": 940,
+"dy": 0,
+"src": "assets/d_eytitre.png",
+"elements": []
+},
+{
+"type": "doc",
+"start": "s15-0.1",
+"fond": "assets/ph_gifi_rayon.jpg",
+"largeur": 1560,
+"hauteur": 680,
+"dy": -50,
+"src": "assets/duo_bac.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s15/w:courses",
+"text": "On a fait les courses",
+"pos": [
+960,
+900
+],
+"size": 60
+},
+{
+"type": "source",
+"text": "Prix relevés sur gifi.fr et action.com le 22 décembre 2026 ; modèles proches, pas identiques"
+}
+]
+},
+{
+"type": "photo",
+"start": "s16-0.2",
+"zoom": [
+1.0,
+1.15
+],
+"sat": 0.95,
+"bri": 0.95,
+"con": 1.02,
+"assombrir": 0.05,
+"sujet": "coignieres",
+"impact": true,
+"centre": [
+[
+0.5,
+0.5
+],
+[
+0.4,
+0.42
+]
+],
+"src": "assets/ph_gifi_large.jpg",
+"elements": []
+},
+{
+"type": "fond",
+"start": "s17-0.2",
+"fond": "assets/ph_gifi_ancien.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s17",
+"text": "1981",
+"pos": [
+960,
+480
+],
+"size": 240,
+"weight": "black",
+"color": "ambre"
+},
+{
+"type": "texte",
+"at": "s18/w:hangar",
+"text": "un hangar à Villeneuve-sur-Lot",
+"pos": [
+960,
+660
+],
+"size": 60,
+"weight": "bold",
+"color": "blanc",
+"son": "aucun"
+},
+{
+"type": "source",
+"text": "Source : L’Express Franchise, décembre 2026 (citant Sud Ouest et l’AFP)"
+}
+]
+},
+{
+"type": "fond",
+"start": "s19-0.2",
+"fond": "assets/ph_gifi_large.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s19/w:ginestet",
+"text": "GInestet PHIlippe",
+"pos": [
+960,
+540
+],
+"size": 110,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "photo",
+"start": "s20-0.2",
+"zoom": [
+1.05,
+1.2
+],
+"sat": 0.95,
+"bri": 0.95,
+"con": 1.02,
+"assombrir": 0.42,
+"src": "assets/ph_gifi_rayon.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s20/w:simple",
+"text": "Déco, vaisselle, fêtes…",
+"pos": [
+960,
+540
+],
+"size": 110,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "fond",
+"start": "s22-0.2",
+"fond": "assets/ph_gifi_rayon.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s22/w:deux-0.2",
+"text": "Une bricole à 2 €…",
+"pos": [
+960,
+470
+],
+"size": 96,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s22/w:ressortez",
+"text": "… et un sac plein.",
+"pos": [
+960,
+620
+],
+"size": 96,
+"weight": "black",
+"color": "ambre",
+"son": "aucun"
+}
+]
+},
+{
+"type": "fond",
+"start": "s23-0.2",
+"fond": "assets/ph_gifi_ancien.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s23",
+"text": "MAGASINS EN FRANCE, 2017",
+"pos": [
+960,
+330
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s23/w:cinq",
+"text": "526",
+"pos": [
+960,
+520
+],
+"size": 240,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s23/w:magasins",
+"text": "magasins GiFi",
+"pos": [
+960,
+690
+],
+"size": 60,
+"weight": "bold",
+"color": "blanc",
+"son": "aucun"
+},
+{
+"type": "source",
+"text": "Source : L’Express Franchise, décembre 2026 (citant Sud Ouest et l’AFP), chiffre BFM 2017"
+}
+]
+},
+{
+"type": "doc",
+"start": "s24-0.1",
+"fond": "assets/ph_action_fr.jpg",
+"largeur": 1560,
+"hauteur": 680,
+"dy": -50,
+"entourer": "s24/w:cent-0.4",
+"src": "assets/w_yahoo.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s24/w:cent",
+"text": "130 magasins de moins pour Action",
+"pos": [
+960,
+915
+],
+"size": 62
+},
+{
+"type": "source",
+"text": "Source : Yahoo Actualités, 4 février 2025 (citant Challenges)"
+}
+]
+},
+{
+"type": "fond",
+"start": "s25-0.1",
+"fond": "assets/ph_gifi_ancien.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s25",
+"text": "+ 130",
+"pos": [
+960,
+520
+],
+"size": 260,
+"weight": "black",
+"color": "ambre"
+},
+{
+"type": "texte",
+"at": "s25+0.4",
+"text": "magasins d’avance pour GiFi en 2017",
+"pos": [
+960,
+710
+],
+"size": 56,
+"weight": "bold",
+"color": "blanc",
+"son": "aucun"
+},
+{
+"type": "source",
+"text": "Source : Yahoo Actualités, 4 février 2025 (citant Challenges)"
+}
+]
+},
+{
+"type": "fond",
+"start": "s27-0.3",
+"impact": true,
+"fond": "assets/ph_gifi_allee.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s27",
+"text": "SUSPECT N°1",
+"pos": [
+960,
+430
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s27+0.3",
+"text": "Le logiciel",
+"pos": [
+960,
+560
+],
+"size": 130,
+"weight": "black",
+"color": "blanc",
+"son": "aucun"
+}
+]
+},
+{
+"type": "video",
+"start": "s28-0.2",
+"debut": 0,
+"sat": 0.9,
+"bri": 0.95,
+"assombrir": 0.1,
+"src": "assets/v_entrepot.mp4",
+"elements": [
+{
+"type": "bandeau",
+"at": "s28",
+"kicker": "JUIN 2023",
+"title": "GiFi change son informatique"
+}
+]
+},
+{
+"type": "fond",
+"start": "s30-0.2",
+"fond": "assets/ph_gifi_allee.jpg",
+"elements": [
+{
+"type": "etapes",
+"y": 360,
+"items": [
+{
+"at": "s30/w:stock-0.4",
+"text": "Ce qu’il y a en stock"
+},
+{
+"at": "s30/w:commandé-0.4",
+"text": "Ce qui est commandé"
+},
+{
+"at": "s30/w:partir-0.4",
+"text": "Ce qui part en magasin"
+}
+]
+}
+]
+},
+{
+"type": "video",
+"start": "s31-0.2",
+"debut": 0,
+"sat": 0.9,
+"bri": 0.95,
+"assombrir": 0.2,
+"src": "assets/v_hangar.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s31",
+"text": "Ça se passe mal.",
+"pos": [
+960,
+900
+],
+"size": 76,
+"weight": "black",
+"color": "blanc",
+"out": "s32-0.05"
+},
+{
+"type": "texte",
+"at": "s32",
+"text": "Très mal.",
+"pos": [
+960,
+900
+],
+"size": 110,
+"weight": "black",
+"color": "ambre",
+"son": "aucun"
+}
+]
+},
+{
+"type": "doc",
+"start": "s33-0.2",
+"fond": "assets/ph_gifi_rayon.jpg",
+"largeur": 1560,
+"hauteur": 680,
+"dy": -50,
+"entourer": "s33/w:plus-0.4",
+"src": "assets/w_lmi.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s33/w:plus",
+"text": "« Plus de visibilité »",
+"pos": [
+960,
+915
+],
+"size": 66
+},
+{
+"type": "source",
+"text": "Source : Le Monde Informatique, 13 mars 2024"
+}
+]
+},
+{
+"type": "video",
+"start": "s34-0.2",
+"debut": 4.5,
+"sat": 0.9,
+"bri": 0.95,
+"assombrir": 0.2,
+"src": "assets/v_hangar.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s34/w:cartons",
+"text": "Qu’y a-t-il dans ces cartons ?",
+"pos": [
+960,
+900
+],
+"size": 68,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "video",
+"start": "s35-0.2",
+"debut": 4,
+"sat": 0.9,
+"bri": 0.95,
+"assombrir": 0.2,
+"src": "assets/v_rayons.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s36",
+"text": "Un rayon vide ne vend rien.",
+"pos": [
+960,
+900
+],
+"size": 76,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "fond",
+"start": "s37-0.2",
+"fond": "assets/ph_gifi_allee.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s37/w:neuf-0.2",
+"text": "≈ − 9 %",
+"pos": [
+960,
+500
+],
+"size": 220,
+"weight": "black",
+"color": "ambre"
+},
+{
+"type": "texte",
+"at": "s37/w:chiffre",
+"text": "de chiffre d’affaires",
+"pos": [
+960,
+680
+],
+"size": 60,
+"weight": "bold",
+"color": "blanc",
+"son": "aucun"
+},
+{
+"type": "source",
+"text": "Source : LSA, cité par Le Monde Informatique, 13 mars 2024"
+}
+]
+},
+{
+"type": "photo",
+"start": "s38-0.2",
+"zoom": [
+1.2,
+1.32
+],
+"sat": 0.95,
+"bri": 0.95,
+"con": 1.02,
+"assombrir": 0.15,
+"src": "assets/ph_gifi_ancien.jpg",
+"elements": [
+{
+"type": "bandeau",
+"at": "s39",
+"kicker": "LA SOCIÉTÉ QUI TIENT DES MAGASINS",
+"title": "GiFi Mag"
+}
+]
+},
+{
+"type": "doc",
+"start": "s40-0.2",
+"fond": "assets/ph_gifi_rayon.jpg",
+"largeur": 1560,
+"hauteur": 720,
+"dy": -50,
+"src": "assets/d_soc2022.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s40/w:soixante-0.2",
+"text": "2022 : + 65 millions € de résultat net",
+"pos": [
+960,
+915
+],
+"size": 58
+},
+{
+"type": "source",
+"text": "Source : comptes annuels de GIFI MAG, via societe.com (exercice clos en septembre 2022)"
+}
+]
+},
+{
+"type": "doc",
+"start": "s41-0.1",
+"fond": "assets/ph_gifi_rayon.jpg",
+"largeur": 1560,
+"hauteur": 720,
+"dy": -50,
+"src": "assets/d_soc2024.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s41+1.8",
+"text": "2024 : − 202 millions €",
+"pos": [
+960,
+915
+],
+"size": 66
+},
+{
+"type": "source",
+"text": "Source : comptes annuels de GIFI MAG, via societe.com"
+}
+]
+},
+{
+"type": "fond",
+"start": "s42-0.1",
+"fond": "assets/ph_gifi_allee.jpg",
+"elements": [
+{
+"type": "tableau",
+"at": "s42-0.05",
+"kicker": "GIFI MAG",
+"title": "Deux exercices de douze mois",
+"premiere": 0.4,
+"hauteur": 130,
+"y": 430,
+"colonnes": [
+"Exercice",
+"Ventes",
+"Résultat net"
+],
+"lignes": [
+{
+"at": "s42/w:milliard-0.3",
+"cells": [
+"2022 (clos en septembre)",
+"1,02 milliard €",
+"+ 65 millions €"
+]
+},
+{
+"at": "s42/w:neuf-0.3",
+"cells": [
+"2024",
+"905 millions €",
+"− 202 millions €"
+],
+"fort": true
+}
+]
+},
+{
+"type": "texte",
+"at": "s43/w:quinze",
+"text": "2023 écarté : 15 mois au lieu de 12",
+"pos": [
+960,
+880
+],
+"size": 48,
+"weight": "semibold",
+"color": "clair",
+"son": "aucun"
+},
+{
+"type": "source",
+"text": "Source : comptes annuels de GIFI MAG, via societe.com"
+}
+]
+},
+{
+"type": "fond",
+"start": "s46-0.2",
+"fond": "assets/ph_gifi_face.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s46",
+"text": "Affaire classée ?",
+"pos": [
+960,
+540
+],
+"size": 110,
+"weight": "black",
+"color": "blanc",
+"out": "s47-0.05"
+},
+{
+"type": "texte",
+"at": "s47",
+"text": "Pas tout à fait.",
+"pos": [
+960,
+540
+],
+"size": 110,
+"weight": "black",
+"color": "ambre",
+"son": "aucun"
+}
+]
+},
+{
+"type": "video",
+"start": "s48-0.2",
+"debut": 0,
+"sat": 0.9,
+"bri": 0.95,
+"assombrir": 0.35,
+"src": "assets/v_merci.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s48/w:largent-0.2",
+"text": "Où est passé l’argent : oui.",
+"pos": [
+960,
+820
+],
+"size": 66,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s49/w:clients-0.2",
+"text": "Où sont passés les clients ?",
+"pos": [
+960,
+925
+],
+"size": 76,
+"weight": "black",
+"color": "ambre",
+"son": "aucun"
+}
+]
+},
+{
+"type": "doc",
+"start": "s50+0.6",
+"fond": "assets/ph_gifi_rayon.jpg",
+"largeur": 700,
+"hauteur": 940,
+"dy": 0,
+"src": "assets/d_eytitre.png",
+"elements": []
+},
+{
+"type": "doc",
+"start": "s51+1.8",
+"fond": "assets/ph_gifi_rayon.jpg",
+"largeur": 1560,
+"hauteur": 680,
+"dy": -50,
+"entourer": "s51+2.2",
+"src": "assets/w_12000.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s51+2.6",
+"text": "≈ 12 000 personnes interrogées",
+"pos": [
+960,
+915
+],
+"size": 60
+},
+{
+"type": "source",
+"text": "Source : EY-Parthenon, étude des enseignes préférées des Français, édition 2026"
+}
+]
+},
+{
+"type": "doc",
+"start": "s52-0.2",
+"fond": "assets/ph_action_fr.jpg",
+"largeur": 1560,
+"hauteur": 680,
+"dy": -50,
+"entourer": "s52+0.6",
+"src": "assets/d_eyratio.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s52/w:fois",
+"text": "2020 : 1,6 fois plus de fans",
+"pos": [
+960,
+915
+],
+"size": 66
+},
+{
+"type": "source",
+"text": "Source : EY-Parthenon, étude des enseignes préférées des Français, édition 2026, p. 13"
+}
+]
+},
+{
+"type": "fond",
+"start": "s53-0.2",
+"fond": "assets/ph_gifi_allee.jpg",
+"elements": [
+{
+"type": "courbe",
+"at": "s53-0.1",
+"duree": 8.2,
+"kicker": "FANS D’ACTION POUR 1 FAN DE GIFI",
+"title": "L’écart se creuse avant la panne",
+"unit": "x",
+"decimals": 1,
+"points": [
+{
+"label": "2020",
+"value": 1.6
+},
+{
+"label": "2021",
+"value": 1.7
+},
+{
+"label": "2022",
+"value": 2.8
+},
+{
+"label": "2023",
+"value": 4.4
+}
+]
+},
+{
+"type": "source",
+"text": "Source : EY-Parthenon, étude des enseignes préférées des Français, édition 2026, p. 13 (mois de janvier)"
+}
+]
+},
+{
+"type": "fond",
+"start": "s56-0.1",
+"fond": "assets/ph_gifi_ancien.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s56",
+"text": "JANVIER 2023",
+"pos": [
+560,
+400
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s56",
+"text": "4,4 x",
+"pos": [
+560,
+530
+],
+"size": 170,
+"weight": "black",
+"color": "ambre"
+},
+{
+"type": "texte",
+"at": "s56+0.4",
+"text": "plus de fans pour Action",
+"pos": [
+560,
+660
+],
+"size": 44,
+"weight": "bold",
+"color": "blanc",
+"son": "aucun"
+},
+{
+"type": "texte",
+"at": "s57",
+"text": "JUIN 2023",
+"pos": [
+1360,
+400
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s57",
+"text": "La panne",
+"pos": [
+1360,
+530
+],
+"size": 120,
+"weight": "black",
+"color": "blanc",
+"son": "impact"
+},
+{
+"type": "texte",
+"at": "s58",
+"text": "5 mois plus tard",
+"pos": [
+1360,
+660
+],
+"size": 44,
+"weight": "bold",
+"color": "blanc",
+"son": "aucun"
+},
+{
+"type": "source",
+"text": "Source : EY-Parthenon, étude des enseignes préférées des Français, édition 2026 ; Le Monde Informatique, 13 mars 2024"
+}
+]
+},
+{
+"type": "video",
+"start": "s59-0.2",
+"debut": 8.3,
+"sat": 0.9,
+"bri": 0.95,
+"assombrir": 0.25,
+"src": "assets/v_rayons.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s60/w:déjà-0.2",
+"text": "Les clients avaient déjà basculé.",
+"pos": [
+960,
+900
+],
+"size": 66,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "fond",
+"start": "s61-0.2",
+"fond": "assets/ph_gifi_allee.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s61",
+"text": "LE LOGICIEL",
+"pos": [
+960,
+400
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s61/w:coupable",
+"text": "A aggravé.",
+"pos": [
+960,
+520
+],
+"size": 120,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s62",
+"text": "N’a pas commencé.",
+"pos": [
+960,
+670
+],
+"size": 96,
+"weight": "black",
+"color": "ambre",
+"son": "aucun"
+}
+]
+},
+{
+"type": "fond",
+"start": "s63-0.3",
+"impact": true,
+"fond": "assets/ph_gifi_allee.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s63",
+"text": "SUSPECT N°2",
+"pos": [
+960,
+430
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s63+0.3",
+"text": "Temu",
+"pos": [
+960,
+560
+],
+"size": 130,
+"weight": "black",
+"color": "blanc",
+"son": "aucun"
+}
+]
+},
+{
+"type": "video",
+"start": "s64-0.2",
+"debut": 0,
+"sat": 0.9,
+"bri": 0.95,
+"assombrir": 0.1,
+"src": "assets/v_deballe.mp4",
+"elements": [
+{
+"type": "bandeau",
+"at": "s64",
+"kicker": "LIVRÉ CHEZ VOUS",
+"title": "Des milliers d’objets à prix cassés"
+}
+]
+},
+{
+"type": "fond",
+"start": "s65+0.3",
+"fond": "assets/ph_gifi_allee.jpg",
+"elements": [
+{
+"type": "barres",
+"at": "s65+0.4",
+"kicker": "DÉPENSES DES FRANÇAIS SUR TEMU",
+"title": "Presque 5 fois plus en deux ans",
+"items": [
+{
+"at": "s66/w:cinq-0.2",
+"value": 547,
+"label": "2023",
+"unit": " M€",
+"decimals": 0,
+"color": [
+176,
+172,
+163
+]
+},
+{
+"at": "s67-0.6",
+"value": 1730,
+"label": "2024",
+"unit": " M€",
+"decimals": 0,
+"color": [
+176,
+172,
+163
+]
+},
+{
+"at": "s67",
+"value": 2600,
+"label": "2025",
+"unit": " M€",
+"decimals": 0
+}
+]
+},
+{
+"type": "source",
+"text": "Source : Circana, cité par EY-Parthenon, édition 2026 (estimations ; Temu arrive en avril 2023)"
+}
+]
+},
+{
+"type": "doc",
+"start": "s68-0.2",
+"fond": "assets/ph_gifi_rayon.jpg",
+"largeur": 900,
+"hauteur": 880,
+"dy": -30,
+"src": "assets/d_eytemu.png",
+"elements": [
+{
+"type": "source",
+"text": "Source : Circana, cité par EY-Parthenon, édition 2026 (estimations ; Temu arrive en avril 2023), p. 29"
+}
+]
+},
+{
+"type": "video",
+"start": "s69-0.1",
+"debut": 0,
+"sat": 0.9,
+"bri": 0.95,
+"assombrir": 0.2,
+"src": "assets/v_colis.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s69/w:vrai",
+"text": "Un vrai problème pour GiFi",
+"pos": [
+960,
+900
+],
+"size": 76,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "doc",
+"start": "s70+0.3",
+"fond": "assets/ph_gifi_rayon.jpg",
+"largeur": 1560,
+"hauteur": 680,
+"dy": -50,
+"entourer": "s71/w:arrive-0.2",
+"src": "assets/w_temu.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s71/w:avril-0.3",
+"text": "Avril 2023",
+"pos": [
+960,
+915
+],
+"size": 80
+},
+{
+"type": "source",
+"text": "Source : Siècle Digital, 25 avril 2023"
+}
+]
+},
+{
+"type": "fond",
+"start": "s72-0.1",
+"fond": "assets/ph_gifi_ancien.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s72",
+"text": "DANS L’ORDRE",
+"pos": [
+130,
+240
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6,
+"anchor": "lm"
+},
+{
+"type": "etapes",
+"y": 400,
+"items": [
+{
+"at": "s72+0.1",
+"text": "Janvier 2023 : Action loin devant"
+},
+{
+"at": "s72+0.8",
+"text": "Avril 2023 : arrivée de Temu"
+},
+{
+"at": "s72+1.5",
+"text": "Juin 2023 : panne chez GiFi"
+}
+]
+}
+]
+},
+{
+"type": "photo",
+"start": "s74-0.2",
+"zoom": [
+1.0,
+1.12
+],
+"sat": 0.95,
+"bri": 0.95,
+"con": 1.02,
+"assombrir": 0.3,
+"centre": [
+[
+0.55,
+0.4
+],
+[
+0.55,
+0.35
+]
+],
+"src": "assets/ph_action_fr.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s74/w:action",
+"text": "Et Action, alors ?",
+"pos": [
+960,
+930
+],
+"size": 88,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "doc",
+"start": "s75-0.2",
+"fond": "assets/ph_action_fr.jpg",
+"largeur": 1560,
+"hauteur": 680,
+"dy": -50,
+"entourer": "s75/w:action-0.2",
+"src": "assets/w_216.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s75/w:presque",
+"text": "+ 2,9 millions de clients par semaine",
+"pos": [
+960,
+915
+],
+"size": 60
+},
+{
+"type": "source",
+"text": "Source : Action, communiqué du 29 janvier 2026 (14 pays)"
+}
+]
+},
+{
+"type": "fond",
+"start": "s76-0.2",
+"fond": "assets/ph_gifi_allee.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s76",
+"text": "TEMU",
+"pos": [
+960,
+400
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s76/w:pression-0.3",
+"text": "Une pression en plus.",
+"pos": [
+960,
+520
+],
+"size": 96,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s77",
+"text": "Pas le point de départ.",
+"pos": [
+960,
+670
+],
+"size": 88,
+"weight": "black",
+"color": "ambre",
+"son": "aucun"
+}
+]
+},
+{
+"type": "fond",
+"start": "s78-0.3",
+"impact": true,
+"fond": "assets/ph_gifi_allee.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s78",
+"text": "SUSPECT N°3",
+"pos": [
+960,
+430
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s78+0.3",
+"text": "Les prix",
+"pos": [
+960,
+560
+],
+"size": 130,
+"weight": "black",
+"color": "blanc",
+"son": "aucun"
+}
+]
+},
+{
+"type": "photo",
+"start": "s79-0.2",
+"zoom": [
+1.5,
+1.7
+],
+"sat": 0.95,
+"bri": 0.95,
+"con": 1.02,
+"assombrir": 0.25,
+"centre": [
+[
+0.35,
+0.75
+],
+[
+0.4,
+0.75
+]
+],
+"src": "assets/ph_gifi_rayon.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s79/w:trop-0.2",
+"text": "« Trop cher » ?",
+"pos": [
+960,
+900
+],
+"size": 100,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "fond",
+"start": "s80-0.1",
+"fond": "assets/ph_gifi_rayon.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s80/w:montée-0.2",
+"text": "« Montée en gamme »",
+"pos": [
+960,
+470
+],
+"size": 92,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s81/w:prix-0.3",
+"text": "Mais aucun prix cité.",
+"pos": [
+960,
+620
+],
+"size": 76,
+"weight": "black",
+"color": "ambre",
+"son": "aucun"
+}
+]
+},
+{
+"type": "doc",
+"start": "s82-0.1",
+"fond": "assets/ph_gifi_rayon.jpg",
+"largeur": 1560,
+"hauteur": 680,
+"dy": -50,
+"src": "assets/duo_13.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s82/w:vérifié-0.3",
+"text": "On a vérifié",
+"pos": [
+960,
+900
+],
+"size": 60
+},
+{
+"type": "source",
+"text": "Prix relevés sur gifi.fr et action.com le 22 décembre 2026 ; modèles proches, pas identiques"
+}
+]
+},
+{
+"type": "doc",
+"start": "s83+1.2",
+"fond": "assets/ph_gifi_rayon.jpg",
+"largeur": 1560,
+"hauteur": 680,
+"dy": -50,
+"src": "assets/duo_1.png",
+"elements": [
+{
+"type": "texte",
+"at": "s83+1.4",
+"text": "GiFi",
+"pos": [
+190,
+440
+],
+"size": 64,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s83+1.4",
+"text": "Action",
+"pos": [
+1730,
+440
+],
+"size": 64,
+"weight": "black",
+"color": "blanc",
+"son": "aucun"
+},
+{
+"type": "cartouche",
+"at": "s84",
+"text": "Modèles proches, pas identiques",
+"pos": [
+960,
+900
+],
+"size": 50
+},
+{
+"type": "source",
+"text": "Prix relevés sur gifi.fr et action.com le 22 décembre 2026 ; modèles proches, pas identiques"
+}
+]
+},
+{
+"type": "video",
+"start": "s85-0.2",
+"debut": 2.6,
+"sat": 0.9,
+"bri": 0.95,
+"assombrir": 0.1,
+"src": "assets/v_deballe.mp4",
+"elements": [
+{
+"type": "bandeau",
+"at": "s85",
+"kicker": "PROFIL N°1",
+"title": "Julie déménage"
+}
+]
+},
+{
+"type": "doc",
+"start": "s87-0.2",
+"fond": "assets/ph_gifi_rayon.jpg",
+"largeur": 1560,
+"hauteur": 680,
+"dy": -50,
+"src": "assets/duo_80.png",
+"elements": [
+{
+"type": "texte",
+"at": "s87",
+"text": "GiFi",
+"pos": [
+190,
+440
+],
+"size": 64,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s87",
+"text": "Action",
+"pos": [
+1730,
+440
+],
+"size": 64,
+"weight": "black",
+"color": "blanc",
+"son": "aucun"
+},
+{
+"type": "cartouche",
+"at": "s87/w:deux",
+"text": "2 boîtes de 80 litres",
+"pos": [
+960,
+900
+],
+"size": 54
+},
+{
+"type": "source",
+"text": "Prix relevés sur gifi.fr et action.com le 22 décembre 2026 ; modèles proches, pas identiques"
+}
+]
+},
+{
+"type": "doc",
+"start": "s87/w:bacs-0.3",
+"fond": "assets/ph_gifi_rayon.jpg",
+"largeur": 1560,
+"hauteur": 680,
+"dy": -50,
+"src": "assets/duo_bac.png",
+"elements": [
+{
+"type": "texte",
+"at": "s87/w:bacs-0.2",
+"text": "GiFi",
+"pos": [
+190,
+440
+],
+"size": 64,
+"weight": "black",
+"color": "blanc",
+"son": "aucun"
+},
+{
+"type": "texte",
+"at": "s87/w:bacs-0.2",
+"text": "Action",
+"pos": [
+1730,
+440
+],
+"size": 64,
+"weight": "black",
+"color": "blanc",
+"son": "aucun"
+},
+{
+"type": "source",
+"text": "Prix relevés sur gifi.fr et action.com le 22 décembre 2026 ; modèles proches, pas identiques"
+}
+]
+},
+{
+"type": "fond",
+"start": "s88-0.1",
+"fond": "assets/ph_gifi_rayon.jpg",
+"elements": [
+{
+"type": "tableau",
+"at": "s88-0.05",
+"kicker": "LE PANIER DE JULIE",
+"title": "2 boîtes de 80 litres + 2 bacs de 20 litres environ",
+"premiere": 0.6,
+"hauteur": 130,
+"y": 430,
+"colonnes": [
+"Enseigne",
+"Total"
+],
+"lignes": [
+{
+"at": "s88",
+"cells": [
+"GiFi",
+"27,88 €"
+],
+"fort": true
+},
+{
+"at": "s89",
+"cells": [
+"Action",
+"27,94 €"
+]
+}
+]
+},
+{
+"type": "texte",
+"at": "s90",
+"text": "6 centimes d’écart",
+"pos": [
+960,
+860
+],
+"size": 64,
+"weight": "black",
+"color": "blanc",
+"son": "aucun"
+},
+{
+"type": "source",
+"text": "Prix relevés sur gifi.fr et action.com le 22 décembre 2026 ; modèles proches, pas identiques"
+}
+]
+},
+{
+"type": "video",
+"start": "s92-0.2",
+"debut": 5,
+"sat": 0.9,
+"bri": 0.95,
+"assombrir": 0.1,
+"src": "assets/v_colis.mp4",
+"elements": [
+{
+"type": "bandeau",
+"at": "s92",
+"kicker": "PROFIL N°2",
+"title": "Karim range ses placards"
+}
+]
+},
+{
+"type": "doc",
+"start": "s94-0.2",
+"fond": "assets/ph_gifi_rayon.jpg",
+"largeur": 1560,
+"hauteur": 680,
+"dy": -50,
+"src": "assets/duo_13.png",
+"elements": [
+{
+"type": "texte",
+"at": "s94",
+"text": "GiFi",
+"pos": [
+190,
+440
+],
+"size": 64,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s94",
+"text": "Action",
+"pos": [
+1730,
+440
+],
+"size": 64,
+"weight": "black",
+"color": "blanc",
+"son": "aucun"
+},
+{
+"type": "cartouche",
+"at": "s94+0.3",
+"text": "4 boîtes de 13 litres environ",
+"pos": [
+960,
+900
+],
+"size": 54
+},
+{
+"type": "source",
+"text": "Prix relevés sur gifi.fr et action.com le 22 décembre 2026 ; modèles proches, pas identiques"
+}
+]
+},
+{
+"type": "doc",
+"start": "s94/w:quatre#2-0.2",
+"fond": "assets/ph_gifi_rayon.jpg",
+"largeur": 1560,
+"hauteur": 680,
+"dy": -50,
+"src": "assets/duo_1.png",
+"elements": [
+{
+"type": "texte",
+"at": "s94/w:quatre#2",
+"text": "GiFi",
+"pos": [
+190,
+440
+],
+"size": 64,
+"weight": "black",
+"color": "blanc",
+"son": "aucun"
+},
+{
+"type": "texte",
+"at": "s94/w:quatre#2",
+"text": "Action",
+"pos": [
+1730,
+440
+],
+"size": 64,
+"weight": "black",
+"color": "blanc",
+"son": "aucun"
+},
+{
+"type": "cartouche",
+"at": "s94/w:petites",
+"text": "4 boîtes de 1 litre",
+"pos": [
+960,
+900
+],
+"size": 54
+},
+{
+"type": "source",
+"text": "Prix relevés sur gifi.fr et action.com le 22 décembre 2026 ; modèles proches, pas identiques"
+}
+]
+},
+{
+"type": "fond",
+"start": "s95-0.1",
+"fond": "assets/ph_gifi_rayon.jpg",
+"elements": [
+{
+"type": "tableau",
+"at": "s95-0.05",
+"kicker": "LE PANIER DE KARIM",
+"title": "4 boîtes de 13 litres environ + 4 boîtes d’un litre",
+"premiere": 0.6,
+"hauteur": 130,
+"y": 430,
+"colonnes": [
+"Enseigne",
+"Total"
+],
+"lignes": [
+{
+"at": "s95",
+"cells": [
+"GiFi",
+"39,92 €"
+]
+},
+{
+"at": "s96",
+"cells": [
+"Action",
+"17,64 €"
+],
+"fort": true
+}
+]
+},
+{
+"type": "texte",
+"at": "s97",
+"text": "Plus du double",
+"pos": [
+960,
+860
+],
+"size": 64,
+"weight": "black",
+"color": "blanc",
+"son": "aucun"
+},
+{
+"type": "source",
+"text": "Prix relevés sur gifi.fr et action.com le 22 décembre 2026 ; modèles proches, pas identiques"
+}
+]
+},
+{
+"type": "fond",
+"start": "s98-0.2",
+"fond": "assets/ph_action_rayon.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s99",
+"text": "JULIE",
+"pos": [
+560,
+420
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s99",
+"text": "Pas cher",
+"pos": [
+560,
+530
+],
+"size": 110,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s100",
+"text": "KARIM",
+"pos": [
+1360,
+420
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s100",
+"text": "Ne revient pas ?",
+"pos": [
+1360,
+530
+],
+"size": 84,
+"weight": "black",
+"color": "ambre",
+"son": "aucun"
+}
+]
+},
+{
+"type": "fond",
+"start": "s101-0.2",
+"fond": "assets/ph_gifi_rayon.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s101",
+"text": "LES LIMITES DE NOTRE RELEVÉ",
+"pos": [
+130,
+240
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6,
+"anchor": "lm"
+},
+{
+"type": "etapes",
+"y": 400,
+"items": [
+{
+"at": "s101/w:quatre",
+"text": "4 articles seulement"
+},
+{
+"at": "s101/w:jour-0.4",
+"text": "Un seul jour : 22 décembre 2026"
+},
+{
+"at": "s101/w:marque-0.8",
+"text": "Une boîte de marque chez GiFi"
+}
+]
+}
+]
+},
+{
+"type": "photo",
+"start": "s103-0.2",
+"zoom": [
+1.4,
+1.55
+],
+"sat": 0.95,
+"bri": 0.95,
+"con": 1.02,
+"assombrir": 0.35,
+"centre": [
+[
+0.5,
+0.5
+],
+[
+0.6,
+0.5
+]
+],
+"src": "assets/ph_gifi_allee.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s103/w:petit",
+"text": "Le petit prix existe encore.",
+"pos": [
+960,
+820
+],
+"size": 72,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s104",
+"text": "Il faut tomber dessus.",
+"pos": [
+960,
+925
+],
+"size": 72,
+"weight": "black",
+"color": "ambre",
+"son": "aucun"
+}
+]
+},
+{
+"type": "fond",
+"start": "s105-0.1",
+"fond": "assets/ph_gifi_allee.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s105/w:chercher-0.3",
+"text": "Un prix qu’il faut chercher…",
+"pos": [
+960,
+480
+],
+"size": 80,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s105/w:promesse-0.4",
+"text": "n’est plus une promesse.",
+"pos": [
+960,
+610
+],
+"size": 80,
+"weight": "black",
+"color": "ambre",
+"son": "aucun"
+}
+]
+},
+{
+"type": "fond",
+"start": "s106-0.2",
+"fond": "assets/ph_gifi_ancien.jpg",
+"elements": [
+{
+"type": "tableau",
+"at": "s106-0.15",
+"kicker": "NOS TROIS SUSPECTS",
+"title": "Aucun ne suffit",
+"premiere": 0.5,
+"hauteur": 120,
+"y": 410,
+"colonnes": [
+"Suspect",
+"Verdict"
+],
+"lignes": [
+{
+"at": "s106",
+"cells": [
+"Le logiciel",
+"A aggravé"
+]
+},
+{
+"at": "s107",
+"cells": [
+"Temu",
+"A appuyé"
+]
+},
+{
+"at": "s108",
+"cells": [
+"Les prix",
+"Ont brouillé le message"
+]
+}
+]
+}
+]
+},
+{
+"type": "photo",
+"start": "s110-0.2",
+"zoom": [
+1.0,
+1.12
+],
+"sat": 0.95,
+"bri": 0.95,
+"con": 1.02,
+"assombrir": 0.45,
+"impact": true,
+"src": "assets/ph_action_it.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s110",
+"text": "Il manque quelqu’un.",
+"pos": [
+960,
+900
+],
+"size": 92,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "fond",
+"start": "s111-0.2",
+"impact": true,
+"fond": "assets/ph_gifi_allee.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s111-0.1",
+"text": "LA PREUVE",
+"pos": [
+960,
+540
+],
+"size": 170,
+"weight": "black",
+"color": "ambre",
+"son": "aucun"
+}
+]
+},
+{
+"type": "doc",
+"start": "s112-0.1",
+"fond": "assets/ph_action_fr.jpg",
+"largeur": 1560,
+"hauteur": 740,
+"dy": 0,
+"src": "assets/d_eytab.png",
+"elements": [
+{
+"type": "texte",
+"at": "s112",
+"text": "LA PREUVE",
+"pos": [
+960,
+75
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "source",
+"text": "Source : EY-Parthenon, étude des enseignes préférées des Français, édition 2026, p. 40"
+}
+]
+},
+{
+"type": "doc",
+"start": "s114-0.2",
+"fond": "assets/ph_action_fr.jpg",
+"largeur": 1560,
+"hauteur": 760,
+"dy": -20,
+"entourer": "s114+0.4",
+"src": "assets/d_eyfans.png",
+"elements": [
+{
+"type": "texte",
+"at": "s114",
+"text": "LA PREUVE",
+"pos": [
+960,
+75
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "cartouche",
+"at": "s114/w:dix-0.2",
+"text": "GiFi : − 10,3 points en 6 ans",
+"pos": [
+960,
+915
+],
+"size": 64
+},
+{
+"type": "source",
+"text": "Source : EY-Parthenon, étude des enseignes préférées des Français, édition 2026, p. 40"
+}
+]
+},
+{
+"type": "fond",
+"start": "s116-0.2",
+"fond": "assets/ph_gifi_ancien.jpg",
+"elements": [
+{
+"type": "barres",
+"at": "s116-0.1",
+"kicker": "PART DES ACHETEURS FANS DE GIFI",
+"title": "Plus de la moitié ont disparu",
+"items": [
+{
+"at": "s116",
+"value": 17.5,
+"label": "Janvier 2020",
+"unit": " %",
+"decimals": 1,
+"color": [
+176,
+172,
+163
+]
+},
+{
+"at": "s117",
+"value": 7.2,
+"label": "Janvier 2026",
+"unit": " %",
+"decimals": 1
+}
+]
+},
+{
+"type": "source",
+"text": "Source : EY-Parthenon, étude des enseignes préférées des Français, édition 2026, p. 40 (2020 : notre calcul)"
+}
+]
+},
+{
+"type": "photo",
+"start": "s118-0.1",
+"zoom": [
+1.3,
+1.15
+],
+"sat": 0.95,
+"bri": 0.95,
+"con": 1.02,
+"assombrir": 0.05,
+"centre": [
+[
+0.6,
+0.35
+],
+[
+0.58,
+0.4
+]
+],
+"src": "assets/ph_action_it.jpg",
+"elements": [
+{
+"type": "bandeau",
+"at": "s119-0.1",
+"kicker": "+ 17,6 POINTS EN 6 ANS",
+"title": "Action"
+}
+]
+},
+{
+"type": "fond",
+"start": "s121-0.2",
+"fond": "assets/ph_action_rayon.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s121",
+"text": "Un fan n’est pas un client.",
+"pos": [
+960,
+430
+],
+"size": 80,
+"weight": "black",
+"color": "blanc",
+"out": "s123-0.05"
+},
+{
+"type": "texte",
+"at": "s122",
+"text": "Il achète, et il aime ça.",
+"pos": [
+960,
+570
+],
+"size": 72,
+"weight": "black",
+"color": "ambre",
+"son": "aucun",
+"out": "s123-0.05"
+},
+{
+"type": "texte",
+"at": "s123/w:revient-0.3",
+"text": "C’est lui qui revient.",
+"pos": [
+960,
+520
+],
+"size": 100,
+"weight": "black",
+"color": "blanc",
+"son": "aucun"
+},
+{
+"type": "source",
+"text": "Définition : EY-Parthenon"
+}
+]
+},
+{
+"type": "photo",
+"start": "s124-0.2",
+"zoom": [
+1.0,
+1.15
+],
+"sat": 0.95,
+"bri": 0.95,
+"con": 1.02,
+"assombrir": 0.25,
+"impact": true,
+"centre": [
+[
+0.5,
+0.4
+],
+[
+0.5,
+0.45
+]
+],
+"src": "assets/ph_action_rayon.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s124/w:compris-0.3",
+"text": "Qu’a compris Action ?",
+"pos": [
+960,
+900
+],
+"size": 88,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "doc",
+"start": "s126-0.1",
+"fond": "assets/ph_action_rayon.jpg",
+"largeur": 1560,
+"hauteur": 680,
+"dy": -50,
+"entourer": "s127/w:petits-0.3",
+"src": "assets/d_tresor.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s127/w:chasse",
+"text": "« Chasse au trésor »",
+"pos": [
+960,
+915
+],
+"size": 68
+},
+{
+"type": "source",
+"text": "Source : EY-Parthenon, étude des enseignes préférées des Français, édition 2026, p. 3"
+}
+]
+},
+{
+"type": "video",
+"start": "s128+0.2",
+"debut": 3.2,
+"sat": 0.9,
+"bri": 0.95,
+"assombrir": 0.3,
+"src": "assets/v_merci.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s129",
+"text": "Entrer sans savoir…",
+"pos": [
+960,
+820
+],
+"size": 68,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s129/w:ressortir",
+"text": "ressortir content.",
+"pos": [
+960,
+925
+],
+"size": 76,
+"weight": "black",
+"color": "ambre",
+"son": "aucun"
+}
+]
+},
+{
+"type": "fond",
+"start": "s130-0.4",
+"fond": "assets/ph_gifi_rayon.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s131",
+"text": "C’était l’idée de GiFi.",
+"pos": [
+960,
+540
+],
+"size": 92,
+"weight": "black",
+"color": "blanc",
+"son": "impact"
+}
+]
+},
+{
+"type": "doc",
+"start": "s132-0.1",
+"fond": "assets/ph_action_fr.jpg",
+"largeur": 1560,
+"hauteur": 680,
+"dy": -50,
+"entourer": "s133-0.1",
+"src": "assets/w_action.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s133",
+"text": "150 nouveaux produits par semaine",
+"pos": [
+960,
+915
+],
+"size": 62
+},
+{
+"type": "source",
+"text": "Source : Action, communiqué du 29 janvier 2026"
+}
+]
+},
+{
+"type": "doc",
+"start": "s134+0.2",
+"fond": "assets/ph_action_fr.jpg",
+"largeur": 1560,
+"hauteur": 680,
+"dy": -50,
+"entourer": "s134/w:mille-0.4",
+"src": "assets/w_1500.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s134/w:mille",
+"text": "1 500 articles à moins de 1 €",
+"pos": [
+960,
+915
+],
+"size": 66
+},
+{
+"type": "source",
+"text": "Source : action.com, 22 décembre 2026"
+}
+]
+},
+{
+"type": "photo",
+"start": "s135-0.2",
+"zoom": [
+1.5,
+1.7
+],
+"sat": 0.95,
+"bri": 0.95,
+"con": 1.02,
+"assombrir": 0.5,
+"centre": [
+[
+0.3,
+0.5
+],
+[
+0.35,
+0.6
+]
+],
+"src": "assets/ph_action_rayon.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s135/w:raison-0.2",
+"text": "Une raison de revenir chaque semaine",
+"pos": [
+960,
+900
+],
+"size": 68,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "fond",
+"start": "s137-0.2",
+"fond": "assets/ph_action_fr.jpg",
+"elements": [
+{
+"type": "tableau",
+"at": "s137-0.15",
+"kicker": "NOMBRE DE MAGASINS EN FRANCE",
+"title": "Qui est devant ?",
+"premiere": 0.45,
+"hauteur": 130,
+"y": 430,
+"colonnes": [
+"Année",
+"Avance"
+],
+"lignes": [
+{
+"at": "s137/w:cent",
+"cells": [
+"2017",
+"GiFi : + 130"
+]
+},
+{
+"at": "s138/w:action",
+"cells": [
+"Début 2025",
+"Action : près de + 300"
+],
+"fort": true
+}
+]
+},
+{
+"type": "source",
+"text": "Source : Yahoo Actualités, 4 février 2025 (citant Challenges)"
+}
+]
+},
+{
+"type": "fond",
+"start": "s139-0.1",
+"fond": "assets/ph_action_fr.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s139",
+"text": "NOTRE LECTURE",
+"pos": [
+960,
+360
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s140/w:pas-0.2",
+"text": "Pas un coup de tête.",
+"pos": [
+960,
+500
+],
+"size": 96,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "fond",
+"start": "s141-0.1",
+"fond": "assets/ph_action_fr.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s141-0.05",
+"text": "NOTRE LECTURE",
+"pos": [
+130,
+240
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6,
+"anchor": "lm"
+},
+{
+"type": "etapes",
+"y": 400,
+"items": [
+{
+"at": "s141/w:même-0.2",
+"text": "La même promesse"
+},
+{
+"at": "s141/w:près-0.2",
+"text": "Plus près de chez eux"
+},
+{
+"at": "s141/w:renouvelée-0.2",
+"text": "Renouvelée chaque semaine"
+}
+]
+}
+]
+},
+{
+"type": "video",
+"start": "s142-0.2",
+"debut": 4.4,
+"sat": 0.9,
+"bri": 0.95,
+"assombrir": 0.25,
+"src": "assets/v_entrepot.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s142/w:terrible-0.3",
+"text": "Et là, la panne devient terrible.",
+"pos": [
+960,
+900
+],
+"size": 66,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "video",
+"start": "s143+1.2",
+"debut": 0.5,
+"sat": 0.9,
+"bri": 0.95,
+"assombrir": 0.25,
+"src": "assets/v_rayons.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s144",
+"text": "On râle… et on revient.",
+"pos": [
+960,
+900
+],
+"size": 76,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "photo",
+"start": "s145-0.2",
+"zoom": [
+1.3,
+1.45
+],
+"sat": 0.95,
+"bri": 0.95,
+"con": 1.02,
+"assombrir": 0.3,
+"centre": [
+[
+0.55,
+0.75
+],
+[
+0.55,
+0.7
+]
+],
+"src": "assets/ph_action_fr.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s145/w:action-0.2",
+"text": "Sauf s’il y a un Action à côté.",
+"pos": [
+960,
+900
+],
+"size": 70,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "fond",
+"start": "s146-0.2",
+"fond": "assets/ph_gifi_ancien.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s146",
+"text": "LE CERCLE",
+"pos": [
+130,
+190
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6,
+"anchor": "lm"
+},
+{
+"type": "etapes",
+"y": 320,
+"items": [
+{
+"at": "s147",
+"text": "Moins de clients"
+},
+{
+"at": "s147/w:dargent-0.3",
+"text": "Moins d’argent"
+},
+{
+"at": "s148/w:fournisseurs-0.2",
+"text": "Des fournisseurs payés en retard"
+},
+{
+"at": "s149/w:moins-0.1",
+"text": "Moins de produits en rayon"
+},
+{
+"at": "s151",
+"text": "… et encore moins de clients"
+}
+]
+}
+]
+},
+{
+"type": "doc",
+"start": "s152-0.1",
+"fond": "assets/ph_gifi_rayon.jpg",
+"largeur": 1560,
+"hauteur": 720,
+"dy": -50,
+"src": "assets/w_cse_titre.png",
+"elements": [
+{
+"type": "source",
+"text": "Source : L’Express Franchise, 8 octobre 2026"
+}
+]
+},
+{
+"type": "doc",
+"start": "s153+2",
+"fond": "assets/ph_gifi_rayon.jpg",
+"largeur": 1560,
+"hauteur": 680,
+"dy": -50,
+"entourer": "s153/w:tensions",
+"src": "assets/w_cse.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s153/w:retardent",
+"text": "Fournisseurs payés en retard",
+"pos": [
+960,
+915
+],
+"size": 62
+},
+{
+"type": "source",
+"text": "Source : L’Express Franchise, 8 octobre 2026 (citant Midi Libre)"
+}
+]
+},
+{
+"type": "doc",
+"start": "s154-0.1",
+"fond": "assets/ph_gifi_rayon.jpg",
+"largeur": 1560,
+"hauteur": 680,
+"dy": -50,
+"entourer": "s155/w:effacent-0.3",
+"src": "assets/w_470.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s155/w:quatre-0.1",
+"text": "470 millions € de dettes effacés",
+"pos": [
+960,
+915
+],
+"size": 62
+},
+{
+"type": "source",
+"text": "Source : Yahoo Actualités, 4 février 2025"
+}
+]
+},
+{
+"type": "fond",
+"start": "s156-0.1",
+"fond": "assets/ph_gifi_ancien.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s156",
+"text": "Le fondateur quitte la direction.",
+"pos": [
+960,
+480
+],
+"size": 76,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s157",
+"text": "Ça n’a pas suffi.",
+"pos": [
+960,
+620
+],
+"size": 92,
+"weight": "black",
+"color": "ambre",
+"son": "aucun"
+}
+]
+},
+{
+"type": "doc",
+"start": "s158-0.1",
+"fond": "assets/ph_gifi_rayon.jpg",
+"largeur": 1560,
+"hauteur": 680,
+"dy": -50,
+"entourer": "s158+0.2",
+"src": "assets/w_67.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s158/w:soixante",
+"text": "67 fermés, 26 vendus",
+"pos": [
+960,
+915
+],
+"size": 66
+},
+{
+"type": "source",
+"text": "Source : France 3 Occitanie, novembre 2026"
+}
+]
+},
+{
+"type": "fond",
+"start": "s159-0.1",
+"fond": "assets/ph_gifi_allee.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s159/w:cent-0.2",
+"text": "− 100 millions €",
+"pos": [
+960,
+500
+],
+"size": 180,
+"weight": "black",
+"color": "ambre"
+},
+{
+"type": "texte",
+"at": "s159/w:cent+0.3",
+"text": "en 2025, pour l’activité du groupe (EBITDA)",
+"pos": [
+960,
+670
+],
+"size": 52,
+"weight": "bold",
+"color": "blanc",
+"son": "aucun"
+},
+{
+"type": "source",
+"text": "Source : France 3 Occitanie, novembre 2026"
+}
+]
+},
+{
+"type": "doc",
+"start": "s160-0.2",
+"fond": "assets/ph_gifi_rayon.jpg",
+"largeur": 1560,
+"hauteur": 760,
+"dy": -60,
+"impact": true,
+"src": "assets/w_offres_titre.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s161/w:trois",
+"text": "3 offres pour tout le groupe",
+"pos": [
+960,
+950
+],
+"size": 58
+},
+{
+"type": "source",
+"text": "Source : AFP, via La Gazette France, 17 décembre 2026"
+}
+]
+},
+{
+"type": "doc",
+"start": "s162-0.1",
+"fond": "assets/ph_gifi_rayon.jpg",
+"largeur": 1560,
+"hauteur": 680,
+"dy": -50,
+"entourer": "s162+0.5",
+"src": "assets/w_340.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s162/w:trois",
+"text": "340 magasins sur 500 environ",
+"pos": [
+960,
+915
+],
+"size": 62
+},
+{
+"type": "source",
+"text": "Source : L’Express Franchise, décembre 2026 (citant Sud Ouest et l’AFP)"
+}
+]
+},
+{
+"type": "fond",
+"start": "s163-0.1",
+"fond": "assets/ph_gifi_face.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s163",
+"text": "PARMI LES CANDIDATS",
+"pos": [
+960,
+380
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s164",
+"text": "Le fondateur",
+"pos": [
+960,
+520
+],
+"size": 140,
+"weight": "black",
+"color": "ambre",
+"son": "impact"
+},
+{
+"type": "texte",
+"at": "s164/w:philippe",
+"text": "Philippe Ginestet",
+"pos": [
+960,
+670
+],
+"size": 64,
+"weight": "bold",
+"color": "blanc",
+"son": "aucun"
+},
+{
+"type": "source",
+"text": "Source : L’Express Franchise, décembre 2026 (citant Sud Ouest et l’AFP)"
+}
+]
+},
+{
+"type": "doc",
+"start": "s165-0.1",
+"fond": "assets/ph_gifi_rayon.jpg",
+"largeur": 1560,
+"hauteur": 680,
+"dy": -50,
+"entourer": "s165+0.6",
+"src": "assets/w_centr.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s166",
+"text": "Centrakor, Leclerc, Lidl…",
+"pos": [
+960,
+915
+],
+"size": 64
+},
+{
+"type": "source",
+"text": "Sources : L’Express Franchise et AFP, décembre 2026"
+}
+]
+},
+{
+"type": "fond",
+"start": "s167-0.2",
+"fond": "assets/ph_gifi_face.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s167/w:rester-0.3",
+"text": "Rester un GiFi…",
+"pos": [
+960,
+480
+],
+"size": 96,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s168",
+"text": "ou changer de nom.",
+"pos": [
+960,
+620
+],
+"size": 96,
+"weight": "black",
+"color": "ambre",
+"son": "aucun"
+}
+]
+},
+{
+"type": "fond",
+"start": "s169-0.2",
+"impact": true,
+"fond": "assets/ph_gifi_allee.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s169",
+"text": "Et pour vous ?",
+"pos": [
+960,
+480
+],
+"size": 120,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s170",
+"text": "Trois choses.",
+"pos": [
+960,
+640
+],
+"size": 92,
+"weight": "black",
+"color": "ambre",
+"son": "aucun"
+}
+]
+},
+{
+"type": "fond",
+"start": "s171-0.1",
+"fond": "assets/ph_gifi_rayon.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s171",
+"text": "N°1",
+"pos": [
+960,
+340
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s172/w:carte-0.2",
+"text": "Une carte cadeau ?",
+"pos": [
+960,
+480
+],
+"size": 100,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s173/w:utilisez-0.2",
+"text": "Utilisez-la vite.",
+"pos": [
+960,
+630
+],
+"size": 100,
+"weight": "black",
+"color": "ambre",
+"son": "aucun"
+}
+]
+},
+{
+"type": "fond",
+"start": "s175-0.1",
+"fond": "assets/ph_gifi_ancien.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s175",
+"text": "N°2",
+"pos": [
+960,
+340
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s176+0.8",
+"text": "Avoir refusé, commande non livrée ?",
+"pos": [
+960,
+480
+],
+"size": 76,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s177/w:réclamer-0.2",
+"text": "Réclamez au mandataire judiciaire.",
+"pos": [
+960,
+620
+],
+"size": 72,
+"weight": "black",
+"color": "ambre",
+"son": "aucun"
+}
+]
+},
+{
+"type": "doc",
+"start": "s178-0.2",
+"fond": "assets/ph_gifi_rayon.jpg",
+"largeur": 1560,
+"hauteur": 680,
+"dy": -50,
+"entourer": "s178",
+"src": "assets/w_bodacc2.png",
+"elements": [
+{
+"type": "cartouche",
+"at": "s178/w:dixneuf-0.2",
+"text": "Jusqu’au 19 janvier 2027",
+"pos": [
+960,
+915
+],
+"size": 68
+},
+{
+"type": "source",
+"text": "Source : BODACC, annonce n° 1429 du 19 novembre 2026 (deux mois après la publication)"
+}
+]
+},
+{
+"type": "fond",
+"start": "s180-0.1",
+"fond": "assets/ph_action_rayon.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s180",
+"text": "N°3",
+"pos": [
+960,
+340
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s181/w:liquidation-0.2",
+"text": "Une liquidation ?",
+"pos": [
+960,
+480
+],
+"size": 100,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s181/w:comparez-0.2",
+"text": "Comparez avant d’acheter.",
+"pos": [
+960,
+630
+],
+"size": 84,
+"weight": "black",
+"color": "ambre",
+"son": "aucun"
+}
+]
+},
+{
+"type": "fond",
+"start": "s183-0.2",
+"impact": true,
+"fond": "assets/ph_gifi_face.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s183",
+"text": "Pas à cause d’un bug.",
+"pos": [
+960,
+540
+],
+"size": 110,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "fond",
+"start": "s184-0.1",
+"fond": "assets/ph_action_fr.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s184/w:jour-0.2",
+"text": "Le jour du bug,",
+"pos": [
+960,
+420
+],
+"size": 84,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s184/w:clients-0.3",
+"text": "ses clients avaient déjà",
+"pos": [
+960,
+540
+],
+"size": 84,
+"weight": "black",
+"color": "blanc",
+"son": "aucun"
+},
+{
+"type": "texte",
+"at": "s184/w:adresse-0.6",
+"text": "une autre adresse.",
+"pos": [
+960,
+670
+],
+"size": 104,
+"weight": "black",
+"color": "ambre",
+"son": "impact"
+}
+]
+},
+{
+"type": "video",
+"start": "s185-0.2",
+"debut": 8.8,
+"sat": 0.9,
+"bri": 0.95,
+"assombrir": 0.35,
+"src": "assets/v_hangar.mp4",
+"elements": [
+{
+"type": "texte",
+"at": "s185/w:dernier-0.2",
+"text": "Votre dernier achat chez GiFi ?",
+"pos": [
+960,
+860
+],
+"size": 72,
+"weight": "black",
+"color": "blanc"
+},
+{
+"type": "texte",
+"at": "s187",
+"text": "Dites-le en commentaire",
+"pos": [
+960,
+960
+],
+"size": 46,
+"weight": "medium",
+"color": "clair",
+"son": "aucun"
+}
+]
+},
+{
+"type": "fond",
+"start": "s188-0.2",
+"fond": "assets/ph_gifi_allee.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s188/w:abonnez",
+"text": "Abonnez-vous",
+"pos": [
+960,
+540
+],
+"size": 130,
+"weight": "black",
+"color": "blanc"
+}
+]
+},
+{
+"type": "fond",
+"start": "s189-0.2",
+"fond": "assets/ph_action_fr.jpg",
+"elements": [
+{
+"type": "texte",
+"at": "s189",
+"text": "PROCHAINE VIDÉO",
+"pos": [
+960,
+430
+],
+"size": 34,
+"weight": "kicker",
+"color": "ambre",
+"track": 6
+},
+{
+"type": "texte",
+"at": "s189/w:netflix-0.2",
+"text": "Netflix",
+"pos": [
+960,
+560
+],
+"size": 150,
+"weight": "black",
+"color": "blanc"
+}
+]
+}
+]
+}
