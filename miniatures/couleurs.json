@@ -5,6 +5,7 @@
  "banques": ["#4da3ff", "#0b4fd6", "#ffffff"],
  "starbucks": ["#35d08a", "#00704a", "#ffffff"],
  "ikea": ["#ffdb00", "#0058a3", "#ffffff"],
+ "vinted": ["#3fe0d8", "#007782", "#ffffff"],
  "netflix": ["#ff4a50", "#e50914", "#ffffff"],
  "spotify": ["#1ed760", "#1ed760", "#000000"]
 }
