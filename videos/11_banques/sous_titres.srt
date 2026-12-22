@@ -709,6 +709,6 @@ Et si vous voulez voir les comptes
 que personne ne lit, abonnez-vous.
 
 158
-00:07:14,985 --> 00:07:19,144
-La prochaine fois, on ouvre les comptes
-d'une drôle de banque : elle vend du café.
+00:07:14,985 --> 00:07:18,745
+La prochaine fois : GiFi, la
+chute du roi des petits prix.

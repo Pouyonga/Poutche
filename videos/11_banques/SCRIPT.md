@@ -102,4 +102,4 @@ Et vous, combien votre banque vous a prélevé l'an dernier ? Regardez votre rel
 
 Et si vous voulez voir les comptes que personne ne lit, abonnez-vous.
 
-La prochaine fois, on ouvre les comptes d'une drôle de banque : elle vend du café.
+La prochaine fois : GiFi, la chute du roi des petits prix.

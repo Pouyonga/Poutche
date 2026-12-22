@@ -3254,8 +3254,8 @@
 },
 {
 "type": "texte",
-"at": "s143/w:drôle",
-"text": "Une drôle de banque",
+"at": "s143/w:gifi",
+"text": "GiFi",
 "pos": [
 960,
 530
@@ -3266,8 +3266,8 @@
 },
 {
 "type": "texte",
-"at": "s143/w:café",
-"text": "Elle vend du café.",
+"at": "s143/w:chute",
+"text": "La chute du roi des petits prix",
 "pos": [
 960,
 680
