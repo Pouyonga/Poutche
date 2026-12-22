@@ -106,4 +106,12 @@ Les MP4 ne vont pas dans git (trop lourds) ; tout le reste oui.
 Place : 1 Gio au total pour les « assets » du Kit, soit environ 6 vidéos. `list_assets` donne la place prise. Quand il reste moins de 300 Mio, proposer au créateur de retirer les vidéos déjà publiées, et ne rien supprimer sans son accord.
 Un seul titre dans la fiche (`titles` = [`title`]), et mettre à jour `channel/plan` (état, titre).
 
+**Playlists** (noms exacts sur YouTube depuis le 22 décembre 2026 ; ne plus recopier « Comment ils gagnent leur argent » ni « Les pièges de la conso ») :
+- « Le vrai business des grandes marques » : comment une marque ou un secteur gagne son argent ;
+- « Ce que vous payez vraiment » : soldes, Black Friday, loisirs, cadeaux, où va l'argent du spectateur.
+
+Le nom va dans le champ `playlist` et dans l'étape « Ajouter à la playlist » de `checklist`. `status` : `programmée` = prête, à programmer par le créateur ; `Programmée` = déjà programmée sur YouTube ; `publiée` = en ligne.
+
+**Statistiques** : par vidéo dans `videos/<nom>/stats/<J28>` (`label`, `order`, `date`, `views`, `ctr`, `avgViewSec`, `note`…), pour toute la chaîne dans `channel/stats` (`items`, le plus récent en premier) et les totaux dans `channel/main` (vidéos longues seulement pour les vues).
+
 Les fichiers du Kit (`fichiers/…`) sont pleins : 256 Mio maximum par version. Mettre les nouvelles vidéos en « assets » (`upload_asset`, 5 morceaux de 12 000 000 octets par appel) et écrire `/_blob/<id>` comme `path` dans la fiche `videos/<nom>`. Exemple : la fiche `videos/vinted`.
