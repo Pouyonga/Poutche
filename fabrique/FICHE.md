@@ -37,6 +37,7 @@ Le cache (`cache_voix/`) évite de repayer ElevenLabs si on relance sans changer
 - **Articles et communiqués** (à faire pour chaque source citée par la voix) : VRAIE capture du site, jamais d'article réécrit ou remis en page.
   `node ../../fabrique/capture_web.js "https://…" assets/doc_presse.png "phrase exacte de la page"`
   Donne `doc_presse.png` (le passage, phrase surlignée) et `doc_presse_titre.png` (logo du site et titre). Montrer le titre, puis le passage avec `entourer`. Regarder chaque capture : pub, fenêtre restée ouverte, photo de presse au milieu.
+  Texte trop petit (10-K de la SEC) : `LARGEUR=640` devant la commande. Lignes coupées en haut ou en bas : voir `videos/09_soldes/rogner.py`.
   Site bloqué ou payant : ne pas contourner ; prendre une autre source (site de la marque, BFM Bourse…) ou demander la capture au créateur dans la liste. Varier les sites dans une même vidéo.
 - **Rushes réels :** le créateur les joint dans le chat. Les copier dans `assets/`.
 

@@ -253,7 +253,7 @@ def el_repartition(lay, e, t):
         if al > 0:
             d.rectangle((x0, ly - 16, x0 + 32, ly + 16), fill=c + (int(255 * al),))
             put(lay, it['label'], (x0 + 60, ly), 'semibold', 40, 'blanc', 'lm', al)
-            put(lay, f"{it['value']:,.{dec}f}".replace(',', ' ').replace('.', ',') + e.get('unit', ' €'), (x1, ly), 'black', 44, 'ambre' if i == 0 else 'blanc', 'rm', al)
+            put(lay, f"{it['value']:,.{dec}f}".replace(',', ' ').replace('.', ',') + e.get('unit', ' €'), (x1, ly), 'black', 44, 'ambre' if c == COL['ambre'] else 'blanc', 'rm', al)
         x += w
 GRAD = Image.fromarray(np.tile((np.clip(1.25 - np.linspace(0, 1, W) * 1.7, 0, 1) * 235).astype(np.uint8), (H, 1)), 'L')
 OMBRE = Image.fromarray(np.tile((np.clip((np.arange(H) - (H - 420)) / 260, 0, 1)[:, None] * 205).astype(np.uint8), (1, W)), 'L')
