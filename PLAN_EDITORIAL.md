@@ -52,9 +52,9 @@ Un sujet de saison sort quelques jours avant sa date, avec un titre qui reste va
 | V09 | 2027-01-05 | Soldes : qui gagne VRAIMENT de l'argent ? | Soldes d'hiver, le 6 janvier | Prête |
 | V10 | 2027-01-08 | Pourquoi Nike s'effondre |  | Prête |
 | V11 | 2027-01-12 | Votre compte est gratuit ? Voici comment votre banque gagne de l'argent |  | À faire |
-| V12 | 2027-01-15 | Pourquoi Starbucks est en réalité une banque |  | À faire |
+| V12 | 2027-01-15 | GiFi : la chute du roi des petits prix | Actualité : reprise de GiFi | À faire |
 | V13 | 2027-01-19 | IKEA : le parcours qui vous fait dépenser 2 fois plus |  | À faire |
-| V14 | 2027-01-22 | L'étrange chute de Netflix en France |  | À faire |
+| V14 | 2027-01-22 | Médicaments : 517 millions d'euros remboursés pour rien |  | À faire |
 | V15 | 2027-01-26 | Que deviennent les marques qui étaient PARTOUT ? |  | À faire |
 | V16 | 2027-01-29 | Marques distributeurs : qui fabrique vraiment ce que vous achetez ? |  | À faire |
 | V17 | 2027-02-02 | Stations de ski : où part votre forfait ? | Vacances d'hiver, dès le 6 février | À faire |
@@ -68,7 +68,7 @@ Un sujet de saison sort quelques jours avant sa date, avec un titre qui reste va
 | V25 | 2027-03-02 | Comment Uber Eats et Deliveroo prennent 30 % de votre burger |  | À faire |
 | V26 | 2027-03-05 | Pourquoi les imprimantes sont moins chères que leur encre |  | À faire |
 | V27 | 2027-03-09 | Le vrai business de Decathlon |  | À faire |
-| V28 | 2027-03-12 | Pourquoi les Chinois quittent les châteaux bordelais |  | À faire |
+| V28 | 2027-03-12 | Assurance téléphone : sur 10 €, 2 € servent à vous rembourser |  | À faire |
 | V29 | 2027-03-16 | Lindt, Kinder : le business caché des œufs de Pâques | Pâques, le 28 mars | À faire |
 | V30 | 2027-03-19 | Lidl, version documentaire (nouveau titre à mettre) |  | Programmée |
 | V31 | 2027-03-23 | Ferrari gagne plus en limitant ses ventes |  | À faire |
@@ -76,9 +76,13 @@ Un sujet de saison sort quelques jours avant sa date, avec un titre qui reste va
 | V33 | 2027-03-30 | Ryanair : comment un billet à 15 € peut être rentable | Vacances de printemps, dès le 3 avril | À faire |
 | V34 | 2027-04-02 | Comment Visa gagne sur chaque achat sans jamais prêter 1 € |  | À faire |
 | V35 | 2027-04-06 | Pourquoi Amazon perd de l'argent sur Prime |  | À faire |
+|  | 2027-04-09 | Pourquoi Starbucks est en réalité une banque |  | À faire |
 |  | 2027-04-13 | Payer en 4 fois « sans frais » : qui paie ? |  | À faire |
+|  | 2027-04-16 | L'étrange chute de Netflix en France |  | À faire |
 |  | 2027-04-20 | Crédit immobilier : ce que gagne la banque |  | À faire |
+|  | 2027-04-23 | Noz : le magasin qui vit des invendus des autres |  | À faire |
 |  | 2027-04-27 | Le business du permis de conduire |  | À faire |
+|  | 2027-04-30 | Pourquoi les Chinois quittent les châteaux bordelais |  | À faire |
 |  | 2027-05-04 | Airbnb : qui gagne vraiment ? |  | À faire |
 |  | 2027-05-18 | Roland-Garros : la machine à cash | Roland-Garros | À faire |
 |  | 2027-05-21 | Interflora : à qui profite votre bouquet ? | Fête des mères, le 30 mai | À faire |
@@ -105,6 +109,14 @@ Un sujet de saison sort quelques jours avant sa date, avec un titre qui reste va
 |  | 2027-12-28 | Cartes cadeaux : à qui profite l'argent oublié ? | Après Noël | À faire |
 
 D'avril à décembre, environ une vidéo par semaine : l'autre créneau reste libre pour l'actualité et pour ce qui aura marché (validé par le créateur le 22 décembre 2026).
+
+**Points de départ des 4 sujets ajoutés le 22 décembre 2026 (à revérifier avant le script) :**
+- **GiFi** : redressement judiciaire depuis novembre 2026, offres de reprise attendues au 15 décembre. Vérifier où en est la reprise juste avant de fabriquer.
+- **Médicaments** : étude PERIMED (ANSM, Assurance maladie, Cyclamed), 24 juin 2026 : 517 M€ par an remboursés pour des médicaments non utilisés (estimation) ; environ 4 boîtes rapportées sur 10 non périmées.
+- **Assurance téléphone** : ACPR, mars 2024 : « sur 10 euros de cotisations, seuls 2 servent effectivement à la couverture des sinistres clients, voire moins ». Affaire Sfam et Fnac.
+- **Noz** : 793 M€ de ventes en 2024, 336 magasins (interview de l'enseigne, avril 2025). Marges non publiées. Y citer Mistigriff et Degrif si une source existe.
+
+**Réserve d'idées (vendredis libres à partir de mai) :** cliniques vétérinaires (qui possède la vôtre ?), serruriers et dépannage, Ehpad, hausses de l'assurance auto et habitation, syndics de copropriété, colis perdus vendus au kilo (sources faibles).
 
 **Attention :** les titres « À faire » sont des hypothèses. Chaque angle sera vérifié dans les documents avant l'écriture du script, et le titre ajusté si les chiffres disent autre chose.
 
