@@ -136,3 +136,5 @@ La prochaine fois : Netflix.
 La photo `ph_action_fr.jpg` (clients masqués, trouvée en ligne) n'est plus dans les miniatures A et B, remplacée par `miniatures/sources/action_cliente.jpg`. Elle sert encore de fond à plusieurs moments du montage (`action_fr` dans `monter.py`) : la remplacer aussi, et vérifier l'origine de `action_it`.
 Photos publiées par Action : https://company.action.com/pressreleases/more-customers-drive-actions-first-half-net-sales-up-14-to-e8-3-billion/ (cliente avec sacs), https://company.action.com/this-is-action/our-stores/ (magasin). Aucune licence écrite trouvée sur le site : créditer Action.
 Les 3 photos de façade envoyées par le créateur le 22 décembre 2026 viennent d'Internet : ne pas les utiliser.
+
+**Miniature validée par le créateur le 22 décembre 2026 :** A, « TOUS PARTIS ? » (`miniatures/gifi_A_duel.jpg`). La mettre en principale ; ne plus la refaire.
