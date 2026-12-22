@@ -71,7 +71,7 @@ Un sujet de saison sort quelques jours avant sa date, avec un titre qui reste va
 | V09 | 2027-01-05 | Soldes : qui gagne VRAIMENT de l'argent ? | Soldes d'hiver, le 6 janvier | Prête |
 | V10 | 2027-01-08 | Pourquoi Nike s'effondre |  | Prête |
 | V11 | 2027-01-12 | Ce que votre banque gagne avec votre compte gratuit |  | Prête |
-| V12 | 2027-01-15 | GiFi : pourquoi les clients sont partis | Actualité : audience GiFi le 8 janvier | À faire |
+| V12 | 2027-01-15 | GiFi : pourquoi les clients sont partis | Actualité : audience GiFi le 8 janvier | En cours : rendu après l’audience du 8 janvier |
 | V13 | 2027-01-19 | L'étrange chute de Netflix en France |  | À faire |
 | V14 | 2027-01-22 | Médicaments : 517 millions d'euros remboursés pour rien |  | À faire |
 | V15 | 2027-01-26 | Que deviennent les marques qui étaient PARTOUT ? |  | À faire |
