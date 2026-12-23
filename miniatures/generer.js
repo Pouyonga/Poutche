@@ -32,7 +32,11 @@ const M={
  gifi_B_ici:DUEL+T(35,400,[['PARTIS…',172]])+T(672,430,[['ICI !',150]]),
  gifi_C_nuit:P('gifi_nuit.jpg',1750,-400,-160,'saturate(1.15) contrast(1.1) brightness(1.15)')+O('linear-gradient(0deg,rgba(0,0,0,.8) 0,transparent 45%)')+T(45,440,[['OÙ SONT-ILS ?',205]]),
  // V14 Médicaments : photo de plaquette détourée (vraie photo, marque et lot effacés), vraies flammes, vraie pharmacie
- medicaments_A_brules:P('medicaments_feu.jpg',1280,0,0,'saturate(1.15) contrast(1.05)')+O('linear-gradient(90deg,rgba(0,0,0,.8) 0,rgba(0,0,0,.45) 36%,transparent 55%)')+T(40,110,[['PAS',185,'b'],['PÉRIMÉS',172]])+T(40,560,[['ET POURTANT BRÛLÉS',84,'r']]),
+ // ski : couleurs « neige et ciel » ; le masque reflète le prix (A), prix géant (B), siège vide (C)
+ski_A_reflet:P('ski_masque.jpg',2333,-560,-440,'saturate(1.35) contrast(1.15) brightness(1.2)')+O('radial-gradient(ellipse 330px 190px at 860px 260px,transparent 60%,rgba(30,120,240,.38) 100%)')+`<div style="position:absolute;left:622px;top:158px;font-size:205px;line-height:1;color:#fff;transform:rotate(4deg) skewX(-4deg);text-shadow:0 0 26px #fff9,0 6px 10px #0009">84 €</div>`+T(40,60,[['POUR',165,'b'],['QUI ?',215]]),
+ski_B_geant:P('ski_masque.jpg',1660,-140,-310,'saturate(1.4) contrast(1.15) brightness(1.2)')+O('linear-gradient(90deg,rgba(10,90,220,.75) 0,rgba(30,130,240,.45) 35%,transparent 62%)')+T(40,90,[['84 €',270]])+T(40,420,[['LA JOURNÉE ?!',92,'r']]),
+ski_C_siege:P('ski_siege.jpg',2100,-820,-330,'saturate(1.25) contrast(1.1) brightness(1.1)')+O(G)+T(40,110,[['84 €',250],['ET VIDE ?',130,'b']]),
+medicaments_A_brules:P('medicaments_feu.jpg',1280,0,0,'saturate(1.15) contrast(1.05)')+O('linear-gradient(90deg,rgba(0,0,0,.8) 0,rgba(0,0,0,.45) 36%,transparent 55%)')+T(40,110,[['PAS',185,'b'],['PÉRIMÉS',172]])+T(40,560,[['ET POURTANT BRÛLÉS',84,'r']]),
  medicaments_B_vingt:P('medicaments_vingt.jpg',1280,0,0,'saturate(1.2) contrast(1.05)')+T(40,70,[['8 PRESCRITS',138,'b'],['20 VENDUS',160]])+T(40,560,[['QUI PAIE LE RESTE ?',76,'r']]),
  medicaments_C_boite:P('medicaments_pharmacie.jpg',1280,0,0,'saturate(1.25) contrast(1.1) brightness(1.15)')+O('linear-gradient(90deg,rgba(0,0,0,.85) 0,rgba(0,0,0,.6) 36%,transparent 56%)')+T(40,250,[['TOUT PAYÉ,',130,'b'],['PAS FINI',165]])+T(40,590,[['NORMAL ?',74,'r']]),
  shein_A_milliards:P('shein_colis.jpg',1300,-10,-75)+O('linear-gradient(0deg,#000 0,#000 8%,rgba(0,0,0,.6) 34%,transparent 52%)')+T(45,385,[['41,8 MILLIARDS $',178],['AVEC ÇA ?!',84,'r']]),

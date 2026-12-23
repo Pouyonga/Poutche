@@ -1,0 +1,2918 @@
+{
+ "accent": [
+  96,
+  205,
+  255
+ ],
+ "scenes": [
+  {
+   "type": "doc",
+   "start": 0,
+   "fond": "assets/ph_pistes.jpg",
+   "largeur": 1500,
+   "hauteur": 760,
+   "dy": -60,
+   "entourer": "s0/w:quarante-0.2",
+   "src": "assets/g_recette.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s0/w:quarante",
+     "text": "+ 40 % depuis 2009",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 74
+    },
+    {
+     "type": "source",
+     "text": "Source : Domaines skiables de France, « Indicateurs et analyses 2026 », p. 4"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s1-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.1,
+   "centre": [
+    [
+     0.5,
+     0.12
+    ],
+    [
+     0.5,
+     0.1
+    ]
+   ],
+   "src": "assets/ph_masque.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s1",
+     "text": "Inflation déjà retirée",
+     "pos": [
+      960,
+      910
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s2",
+   "debut": 0,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_perron.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s2/w:colère",
+     "text": "Un skieur en colère ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "out": "s3-0.1"
+    },
+    {
+     "type": "texte",
+     "at": "s3/w:exploitants",
+     "text": "Non : les exploitants.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s4-0.1",
+   "fond": "assets/ph_alpes.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s4",
+     "text": "26,40 €",
+     "pos": [
+      500,
+      480
+     ],
+     "size": 150,
+     "weight": "black",
+     "color": "clair"
+    },
+    {
+     "type": "texte",
+     "at": "s4+0.3",
+     "text": "en 2009, en euros d’aujourd’hui",
+     "pos": [
+      500,
+      610
+     ],
+     "size": 40,
+     "weight": "bold",
+     "color": "clair",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s5",
+     "text": "37 €",
+     "pos": [
+      1420,
+      480
+     ],
+     "size": 190,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "texte",
+     "at": "s5+0.3",
+     "text": "l’hiver dernier",
+     "pos": [
+      1420,
+      610
+     ],
+     "size": 40,
+     "weight": "bold",
+     "color": "clair",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Domaines skiables de France, « Indicateurs et analyses 2026 », p. 4 (recette moyenne par journée de ski, TTC)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s6-0.1",
+   "fond": "assets/ph_alpes.jpg",
+   "largeur": 1300,
+   "hauteur": 760,
+   "dy": -60,
+   "entourer": "s6/w:battaient-0.2",
+   "src": "assets/d_record.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Cour des comptes, « Les stations de montagne face au changement climatique », février 2024, p. 27"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s7-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_monde.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s7",
+     "text": "58,6 millions de journées de ski",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s8-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_plaine.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s8",
+     "text": "Moins de skieurs…",
+     "pos": [
+      960,
+      840
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "out": "s9-0.1"
+    },
+    {
+     "type": "texte",
+     "at": "s8/w:prix",
+     "text": "… un prix qui grimpe.",
+     "pos": [
+      960,
+      945
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun",
+     "out": "s9-0.1"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s9-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "impact": true,
+   "src": "assets/v_siege.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s9/w:baisse",
+     "text": "On devrait baisser les prix, non ?",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s10-0.2",
+   "fond": "assets/ph_cime.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s10",
+     "text": "LES SUSPECTS",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s10",
+       "text": "L’électricité"
+      },
+      {
+       "at": "s11",
+       "text": "Les actionnaires"
+      },
+      {
+       "at": "s12",
+       "text": "Les taxes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s13-0.1",
+   "fond": "assets/ph_alpes.jpg",
+   "largeur": 1560,
+   "hauteur": 860,
+   "dy": -10,
+   "src": "assets/d_ctitre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Cour des comptes, « Les stations de montagne face au changement climatique », février 2024"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s14-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_cable.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s15",
+     "text": "Une seule phrase",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s16-0.1",
+   "debut": 7.5,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.1,
+   "src": "assets/v_perron.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s16/w:côté",
+     "text": "Juste à côté de vous.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s17-0.2",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.12,
+   "impact": true,
+   "src": "assets/v_village.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s17",
+     "kicker": "HIVER 2026-2027",
+     "title": "Les prix de cet hiver"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s18-0.1",
+   "fond": "assets/ph_alpes.jpg",
+   "largeur": 1400,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s18/w:quatrevingtquatre-0.2",
+   "src": "assets/w_diff.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s18/w:quatrevingtquatre",
+     "text": "84,20 € la journée",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 72
+    },
+    {
+     "type": "source",
+     "text": "Source : domaines-skiables.fr, 28 octobre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s19-0.1",
+   "fond": "assets/ph_station.jpg",
+   "largeur": 1300,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s19/w:cent-0.2",
+   "src": "assets/w_cham2.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s19/w:cent",
+     "text": "Chamonix Mont-Blanc Unlimited : 104 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : mon-sejour-en-montagne.com, 11 mai 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s20-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.12,
+   "src": "assets/v_foret2.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s20",
+     "kicker": "138 DOMAINES SKIABLES",
+     "title": "Le prix moyen affiché"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s21+1.2",
+   "fond": "assets/ph_pistes.jpg",
+   "largeur": 1500,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s22/w:quarante-0.2",
+   "src": "assets/w_moy.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s22/w:quarante",
+     "text": "40,99 € en moyenne",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 72
+    },
+    {
+     "type": "source",
+     "text": "Source : alti-mag.com, hiver 2026-2027"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s23-0.1",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.05,
+   "src": "assets/ph_passe.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s23/w:affiché",
+     "text": "Le prix affiché",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "source",
+     "text": "Image publiée par le domaine Les Sybelles"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s24-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_enfants.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s24/w:trentesept",
+     "text": "Vraiment encaissé : 37 €",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s25-0.1",
+   "fond": "assets/ph_alpes.jpg",
+   "largeur": 1500,
+   "hauteur": 760,
+   "dy": -60,
+   "src": "assets/g_recette.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Domaines skiables de France, « Indicateurs et analyses 2026 », p. 4"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s26-0.1",
+   "fond": "assets/ph_cime.jpg",
+   "elements": [
+    {
+     "type": "barres",
+     "at": "s26",
+     "kicker": "LA JOURNÉE DE SKI, EN MOYENNE",
+     "title": "Et si le prix avait suivi l’inflation ?",
+     "items": [
+      {
+       "at": "s26/w:vingtsix",
+       "value": 26.4,
+       "label": "Avec l’inflation seule",
+       "unit": " €",
+       "decimals": 2,
+       "color": [
+        150,
+        158,
+        164
+       ]
+      },
+      {
+       "at": "s27/w:dix",
+       "value": 37,
+       "label": "Le vrai prix",
+       "unit": " €",
+       "decimals": 2
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business, d’après Domaines skiables de France (2009 et 2026, euros constants)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s28-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_foule2.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s28",
+     "text": "+ 10,60 € par jour, par personne",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 74,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s29-0.1",
+   "fond": "assets/ph_chalet.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s29/w:deux",
+     "text": "254 €",
+     "pos": [
+      960,
+      470
+     ],
+     "size": 240,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "texte",
+     "at": "s29/w:deux+0.3",
+     "text": "de plus que l’inflation : 4 personnes, 6 jours",
+     "pos": [
+      960,
+      660
+     ],
+     "size": 56,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business : 10,60 € × 4 × 6"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s30-0.1",
+   "debut": 12,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_cabine.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s30/w:moins",
+     "text": "Moins cher que nos voisins",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s31-0.1",
+   "fond": "assets/ph_alpes.jpg",
+   "largeur": 1400,
+   "hauteur": 700,
+   "dy": -70,
+   "entourer": "s32",
+   "src": "assets/d_pays.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s32",
+     "text": "France 56 €, Suisse 81 €, États-Unis 164 €",
+     "pos": [
+      960,
+      950
+     ],
+     "size": 56
+    },
+    {
+     "type": "source",
+     "text": "Source : Cour des comptes, « Les stations de montagne face au changement climatique », février 2024, p. 113 (saison 2021-2022)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s33-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_sommet.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s34",
+     "text": "À qui la faute ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 96,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s35-0.3",
+   "impact": true,
+   "fond": "assets/ph_cime.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s35",
+     "text": "SUSPECT N°1",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s35+0.3",
+     "text": "L’électricité ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 104,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s36-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.12,
+   "src": "assets/v_telepherique.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s37",
+     "kicker": "2022",
+     "title": "La facture d’énergie explose"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s38-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.1,
+   "src": "assets/v_descente_siege.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s38/w:moteurs",
+     "text": "Des moteurs, toute la journée",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s39-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_tele2.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s39/w:redescendue",
+     "text": "Et depuis ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s40+0.6",
+   "fond": "assets/ph_pistes.jpg",
+   "largeur": 1560,
+   "hauteur": 880,
+   "dy": -10,
+   "entourer": "s41/w:baissé-0.2",
+   "src": "assets/d_elec.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s41/w:trente",
+     "text": "− 30 % en un an",
+     "pos": [
+      1500,
+      520
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : Compagnie des Alpes, rapport annuel 2025, p. 20"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s42-0.1",
+   "fond": "assets/ph_pistes.jpg",
+   "largeur": 1500,
+   "hauteur": 720,
+   "dy": -70,
+   "entourer": "s42/w:rapporté",
+   "src": "assets/d_revenu.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s42/w:six",
+     "text": "+ 6,6 % par journée de ski",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 68
+    },
+    {
+     "type": "source",
+     "text": "Source : Compagnie des Alpes, rapport annuel 2025, p. 21"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s43-0.1",
+   "fond": "assets/ph_alpes.jpg",
+   "largeur": 1500,
+   "hauteur": 660,
+   "dy": -60,
+   "src": "assets/w_alpine_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : alpinemag.fr, 30 novembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s43/w:augmentaient-0.2",
+   "fond": "assets/ph_alpes.jpg",
+   "largeur": 1500,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s43/w:déjà",
+   "src": "assets/w_alpine.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : alpinemag.fr, 30 novembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s44-0.1",
+   "debut": 9,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_telepherique.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s45",
+     "text": "Ça n’explique pas tout.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s46-0.3",
+   "impact": true,
+   "fond": "assets/ph_cime.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s46",
+     "text": "SUSPECT N°2",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s46+0.3",
+     "text": "Les actionnaires ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 104,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s47-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_bureau.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s47",
+     "kicker": "COTÉE À LA BOURSE DE PARIS",
+     "title": "La Compagnie des Alpes"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s48-0.1",
+   "fond": "assets/ph_station.jpg",
+   "largeur": 1400,
+   "hauteur": 700,
+   "dy": -60,
+   "entourer": "s49/w:quarante-0.4",
+   "src": "assets/w_cda.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s49/w:quarante",
+     "text": "≈ 40 € sur 100, avant investissements",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 60
+    },
+    {
+     "type": "source",
+     "text": "Source : compagniedesalpes.com, résultats 2025-2026 (marge d’EBO, domaines skiables)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s50-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_pente.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s51",
+     "text": "Pas encore du bénéfice",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s52-0.1",
+   "fond": "assets/ph_cime.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s52",
+     "text": "CE QU’IL FAUT ENCORE PAYER",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s52/w:télésièges",
+       "text": "Les télésièges et les dameuses"
+      },
+      {
+       "at": "s52/w:crédits",
+       "text": "Les crédits"
+      },
+      {
+       "at": "s52/w:impôts",
+       "text": "Les impôts"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s53-0.1",
+   "fond": "assets/ph_alpes.jpg",
+   "largeur": 1560,
+   "hauteur": 880,
+   "dy": -10,
+   "entourer": "s54/w:sept-0.2",
+   "src": "assets/d_resultat.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s54/w:sept",
+     "text": "7,50 € sur 100",
+     "pos": [
+      1500,
+      300
+     ],
+     "size": 70
+    },
+    {
+     "type": "source",
+     "text": "Source : Domaines skiables de France, dossier de presse 2026, p. 34"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s55-0.1",
+   "fond": "assets/ph_alpes.jpg",
+   "largeur": 1300,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s55/w:deux-0.2",
+   "src": "assets/d_moyenne.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s56",
+     "text": "Et toujours publiée en 2026",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 64,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "source",
+     "text": "Source : Domaines skiables de France, dossier de presse 2026, p. 34"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s57-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_signature.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s57/w:premier",
+     "text": "Le premier actionnaire ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s58-0.1",
+   "fond": "assets/ph_station.jpg",
+   "largeur": 1700,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s58",
+   "src": "assets/d_cdc.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s59",
+     "text": "La Caisse des Dépôts : institution publique",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 58,
+     "out": "s60-0.1"
+    },
+    {
+     "type": "cartouche",
+     "at": "s60/w:quarantetrois",
+     "text": "42,67 % du groupe",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 72
+    },
+    {
+     "type": "source",
+     "text": "Source : Compagnie des Alpes, rapport annuel 2025, p. 362"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s61-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.1,
+   "src": "assets/v_cabine2.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s61",
+     "kicker": "LE TEST",
+     "title": "Une station sans actionnaire privé"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s62-0.1",
+   "fond": "assets/ph_pistes.jpg",
+   "largeur": 1300,
+   "hauteur": 760,
+   "dy": -20,
+   "entourer": "s62/w:entièrement-0.4",
+   "src": "assets/w_tignes.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : domaines-skiables.fr, 8 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s63-0.1",
+   "fond": "assets/ph_alpes.jpg",
+   "largeur": 1400,
+   "hauteur": 700,
+   "dy": -60,
+   "entourer": "s63/w:relié",
+   "src": "assets/w_alti.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s64",
+     "text": "Tignes – Val d’Isère : 78 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 68
+    },
+    {
+     "type": "source",
+     "text": "Source : alti-mag.com, 17 novembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s65-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_descend.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s65",
+     "text": "L’une des plus chères",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s66-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_reunion2.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s67/w:prix",
+     "text": "Le prix ne s’effondre pas.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s68-0.3",
+   "impact": true,
+   "fond": "assets/ph_cime.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s68",
+     "text": "SUSPECT N°3",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s68+0.3",
+     "text": "Les taxes ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 104,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s69-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_chausse.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s70",
+     "text": "TVA : 10 %",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 96,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s71-0.1",
+   "fond": "assets/ph_station.jpg",
+   "largeur": 1300,
+   "hauteur": 780,
+   "dy": -20,
+   "entourer": "s71/w:trois-0.3",
+   "src": "assets/w_taxe.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : domaines-skiables.fr, 8 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s72-0.1",
+   "fond": "assets/ph_cime.jpg",
+   "elements": [
+    {
+     "type": "repartition",
+     "at": "s72-0.1",
+     "kicker": "POUR 100 € DE FORFAIT",
+     "title": "Où va votre argent",
+     "unit": " €",
+     "decimals": 1,
+     "items": [
+      {
+       "at": "s72",
+       "value": 30,
+       "label": "Salaires"
+      },
+      {
+       "at": "s72+0.5",
+       "value": 21.1,
+       "label": "Impôts et taxes"
+      },
+      {
+       "at": "s72+1",
+       "value": 18.7,
+       "label": "Équipements"
+      },
+      {
+       "at": "s72+1.5",
+       "value": 30.2,
+       "label": "Entretien, énergie, bénéfice…"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Domaines skiables de France, dossier de presse 2026, p. 34 (exploitants privés et mixtes, moyenne 2008-2012)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s73-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_cabanes.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s73/w:mille",
+     "text": "La taxe date de 1985.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s74-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.1,
+   "src": "assets/v_neige.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s74/w:hausse",
+     "text": "La hausse, non.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s75-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_hotel.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s76",
+     "text": "Un pourcentage",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "out": "s77-0.1"
+    },
+    {
+     "type": "texte",
+     "at": "s77",
+     "text": "Forfait plus cher = commune mieux payée",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 66,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s78-0.3",
+   "debut": 3,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.45,
+   "impact": true,
+   "src": "assets/v_groupe.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s78",
+     "text": "3 suspects.",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s79",
+     "text": "Aucun ne suffit.",
+     "pos": [
+      960,
+      580
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s80-0.1",
+   "debut": 6,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_reunion2.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s80/w:décide",
+     "text": "Qui décide du prix ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s81-0.1",
+   "fond": "assets/ph_alpes.jpg",
+   "largeur": 1500,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s82/w:service-0.2",
+   "src": "assets/d_loi.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Cour des comptes, « Les stations de montagne face au changement climatique », février 2024, p. 21"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s83-0.1",
+   "fond": "assets/ph_station.jpg",
+   "largeur": 1300,
+   "hauteur": 740,
+   "dy": -70,
+   "entourer": "s83/w:commune-0.4",
+   "src": "assets/w_commune.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s83/w:commune",
+     "text": "La commune approuve le prix",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : domaines-skiables.fr, 28 octobre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s84-0.1",
+   "debut": 26,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.1,
+   "src": "assets/v_cabine.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s85",
+     "kicker": "CHAMONIX, 2026",
+     "title": "L’histoire d’un silence"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s86-0.1",
+   "fond": "assets/ph_alpes.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s86",
+     "text": "CHAMONIX, 2026",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s86",
+       "text": "27 janvier : les nouveaux prix sont envoyés"
+      },
+      {
+       "at": "s87",
+       "text": "Mars : élections municipales"
+      },
+      {
+       "at": "s88",
+       "text": "La mairie ne répond pas"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : mon-sejour-en-montagne.com, 11 mai 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s89-0.1",
+   "fond": "assets/ph_station.jpg",
+   "largeur": 1300,
+   "hauteur": 740,
+   "dy": -70,
+   "entourer": "s89/w:sans",
+   "src": "assets/w_cham.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s89/w:seuls-0.4",
+     "text": "Appliqués automatiquement",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : mon-sejour-en-montagne.com, 11 mai 2026"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s90-0.1",
+   "fond": "assets/ph_station.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s90/w:trouvent",
+     "text": "« trop importante »",
+     "pos": [
+      960,
+      470
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "blanc",
+     "out": "s91-0.05"
+    },
+    {
+     "type": "texte",
+     "at": "s91",
+     "text": "Trop tard.",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 150,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s92-0.1",
+   "fond": "assets/ph_cime.jpg",
+   "elements": [
+    {
+     "type": "courbe",
+     "at": "s92-0.1",
+     "duree": 4,
+     "kicker": "CHAMONIX, FORFAIT LE PLUS COMPLET, EN CAISSE",
+     "title": "La journée de ski",
+     "unit": " €",
+     "decimals": 0,
+     "points": [
+      {
+       "label": "2023-24",
+       "value": 83
+      },
+      {
+       "label": "2024-25",
+       "value": 90
+      },
+      {
+       "label": "2025-26",
+       "value": 100
+      },
+      {
+       "label": "2026-27",
+       "value": 104
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "at": "s94",
+     "text": "+ 25 % en trois ans",
+     "pos": [
+      1400,
+      250
+     ],
+     "size": 64,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : mon-sejour-en-montagne.com, 11 mai 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s95-0.1",
+   "debut": 4,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_telepherique.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s95/w:investissements",
+     "text": "« Nos investissements »",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s96-0.1",
+   "debut": 6,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.1,
+   "src": "assets/v_cable.mp4",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s97-0.3",
+   "debut": 3.4,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "impact": true,
+   "src": "assets/v_perron.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s97/w:place",
+     "text": "La place vide.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 150,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s99-0.1",
+   "debut": 7,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_siege.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s99/w:avion",
+     "text": "Comme un avion",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "out": "s100-0.1"
+    },
+    {
+     "type": "texte",
+     "at": "s100/w:pareil-0.4",
+     "text": "Plein ou vide : presque le même coût",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 68,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s101-0.1",
+   "fond": "assets/ph_soir.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s101",
+     "text": "PLEIN OU À MOITIÉ VIDE",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s101",
+       "text": "Les mêmes moteurs"
+      },
+      {
+       "at": "s102",
+       "text": "Les mêmes pisteurs"
+      },
+      {
+       "at": "s103",
+       "text": "Les mêmes contrôles"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s104-0.1",
+   "debut": 5,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_plaine.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s104/w:vont",
+     "text": "Et quand des skieurs s’en vont ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s105-0.2",
+   "impact": true,
+   "fond": "assets/ph_cime.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s105-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 170,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s106-0.1",
+   "fond": "assets/ph_station.jpg",
+   "largeur": 1560,
+   "hauteur": 720,
+   "dy": 20,
+   "src": "assets/w_mse2_titre.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s106",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      95
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "source",
+     "text": "Source : mon-sejour-en-montagne.com, 7 février 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s108-0.3",
+   "fond": "assets/ph_station.jpg",
+   "largeur": 1300,
+   "hauteur": 700,
+   "dy": -40,
+   "entourer": "s108",
+   "src": "assets/w_mse.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s108-0.2",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      95
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "cartouche",
+     "at": "s108/w:pèse",
+     "text": "« cela pèse plus sur les skieurs »",
+     "pos": [
+      960,
+      945
+     ],
+     "size": 60
+    },
+    {
+     "type": "source",
+     "text": "Source : mon-sejour-en-montagne.com, 7 février 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s109-0.1",
+   "fond": "assets/ph_alpes.jpg",
+   "largeur": 1560,
+   "hauteur": 860,
+   "dy": -10,
+   "src": "assets/d_ctitre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Cour des comptes, « Les stations de montagne face au changement climatique », février 2024"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s110-0.1",
+   "fond": "assets/ph_alpes.jpg",
+   "largeur": 1650,
+   "hauteur": 660,
+   "dy": -20,
+   "entourer": "s110/w:daugmenter-0.2",
+   "src": "assets/d_hausse.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s110",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      95
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "cartouche",
+     "at": "s110/w:daugmenter",
+     "text": "« augmenter le prix des forfaits »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : Cour des comptes, « Les stations de montagne face au changement climatique », février 2024, p. 58"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s111-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_foule.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s111/w:sen",
+     "text": "Un skieur s’en va…",
+     "pos": [
+      960,
+      840
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s111/w:paient",
+     "text": "… les autres paient sa part.",
+     "pos": [
+      960,
+      945
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s112-0.1",
+   "debut": 9,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.1,
+   "src": "assets/v_tele2.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s113",
+     "kicker": "POUR LES GARDER",
+     "title": "Il faut du neuf"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s114-0.1",
+   "fond": "assets/ph_soir.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s114/w:neuf",
+     "text": "9 millions €",
+     "pos": [
+      960,
+      480
+     ],
+     "size": 200,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "texte",
+     "at": "s114/w:neuf+0.3",
+     "text": "un télésiège débrayable neuf, hors taxes",
+     "pos": [
+      960,
+      660
+     ],
+     "size": 54,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Domaines skiables de France, dossier de presse 2026, p. 35"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s115-0.1",
+   "fond": "assets/ph_pistes.jpg",
+   "largeur": 1720,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s115/w:cinq-0.3",
+   "src": "assets/d_invest.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s116",
+     "text": "Presque un tiers du chiffre d’affaires",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 60
+    },
+    {
+     "type": "source",
+     "text": "Source : Domaines skiables de France, dossier de presse 2026, p. 35"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s117-0.1",
+   "fond": "assets/ph_cime.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s117",
+     "text": "LA SPIRALE",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s117",
+       "text": "Un skieur part, le prix monte"
+      },
+      {
+       "at": "s118/w:il",
+       "text": "Il faut un télésiège plus rapide"
+      },
+      {
+       "at": "s119",
+       "text": "Il faut payer le télésiège"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s120-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_aerien.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s120",
+     "text": "Et ça a marché.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s121-0.1",
+   "fond": "assets/ph_alpes.jpg",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -60,
+   "src": "assets/g_freq.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s122/w:tiers",
+     "text": "≈ + 1/3 de recettes, inflation déduite",
+     "pos": [
+      960,
+      960
+     ],
+     "size": 56
+    },
+    {
+     "type": "source",
+     "text": "Source : Domaines skiables de France, « Indicateurs et analyses 2026 », p. 4 ; calcul L’Envers du Business (2009 et 2026)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s124-0.2",
+   "debut": 8,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "impact": true,
+   "src": "assets/v_monde.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s125",
+     "text": "Les skieurs sont revenus.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 92,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s126-0.1",
+   "fond": "assets/ph_pistes.jpg",
+   "largeur": 1300,
+   "hauteur": 740,
+   "dy": -60,
+   "entourer": "s127-0.2",
+   "src": "assets/w_bilan.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s126/w:cinquantesix",
+     "text": "56,1 millions de journées de ski",
+     "pos": [
+      960,
+      950
+     ],
+     "size": 60
+    },
+    {
+     "type": "source",
+     "text": "Source : domaines-skiables.fr, 23 septembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s128-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_materiel.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s128/w:numéro",
+     "text": "N° 1 mondial",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s129-0.1",
+   "fond": "assets/ph_station.jpg",
+   "largeur": 1400,
+   "hauteur": 720,
+   "dy": -60,
+   "entourer": "s129/w:pourrait",
+   "src": "assets/w_mse2.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s130",
+     "text": "« voire qu’il baisse »",
+     "pos": [
+      960,
+      945
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : mon-sejour-en-montagne.com, 7 février 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s131-0.1",
+   "debut": 5,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_foret2.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s132",
+     "text": "Et cet hiver ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s133-0.1",
+   "fond": "assets/ph_pistes.jpg",
+   "largeur": 1500,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s133/w:trois-0.2",
+   "src": "assets/w_moy.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s133/w:trois",
+     "text": "+ 3,3 % en moyenne",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 72
+    },
+    {
+     "type": "source",
+     "text": "Source : alti-mag.com, hiver 2026-2027"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s134-0.1",
+   "fond": "assets/ph_cime.jpg",
+   "largeur": 1300,
+   "hauteur": 680,
+   "dy": -60,
+   "src": "assets/w_insee_titre.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s134",
+     "text": "Inflation : + 2,8 % (novembre 2026)",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 60
+    },
+    {
+     "type": "source",
+     "text": "Source : insee.fr, 11 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s135-0.1",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.3,
+   "centre": [
+    [
+     0.55,
+     0.36
+    ],
+    [
+     0.55,
+     0.42
+    ]
+   ],
+   "src": "assets/ph_perche.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s135",
+     "text": "Ils partent : le prix monte.",
+     "pos": [
+      960,
+      840
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s136",
+     "text": "Ils reviennent : il monte aussi.",
+     "pos": [
+      960,
+      945
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s138-0.2",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.35,
+   "impact": true,
+   "src": "assets/v_rue.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s138",
+     "text": "Et pour vous ?",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 150,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s139-0.1",
+   "fond": "assets/ph_chalet.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s139",
+     "kicker": "DEUX COUPLES, SIX JOURS DE SKI",
+     "title": "Le prix des forfaits",
+     "premiere": 0.42,
+     "hauteur": 130,
+     "y": 430,
+     "colonnes": [
+      "Station",
+      "Pistes",
+      "Pour deux"
+     ],
+     "lignes": [
+      {
+       "at": "s140",
+       "cells": [
+        "Sophie et Marc : 3 Vallées",
+        "600 km",
+        "842 €"
+       ],
+       "fort": true
+      },
+      {
+       "at": "s143",
+       "cells": [
+        "Nadia et Karim : Les Karellis",
+        "60 km",
+        "382 €"
+       ]
+      },
+      {
+       "at": "s146",
+       "cells": [
+        "Écart",
+        "",
+        "460 €"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "at": "s139+0.6",
+     "text": "Hypothèses : 2 adultes, 6 jours, tarif public haute saison (421 € et 191 € par personne)",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 34,
+     "weight": "medium",
+     "color": "clair",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business, d’après alti-mag.com, 17 novembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s147-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.1,
+   "src": "assets/v_soleil.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s148/w:combien",
+     "text": "Combien de kilomètres, vraiment ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s149-0.2",
+   "debut": 7,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "impact": true,
+   "src": "assets/v_foule.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s149/w:jouer",
+     "text": "La place vide joue pour vous",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s150-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.1,
+   "src": "assets/v_pano.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s151",
+     "kicker": "RÉFLEXE N°1",
+     "title": "Skiez le samedi"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s153-0.1",
+   "fond": "assets/ph_pistes.jpg",
+   "largeur": 1560,
+   "hauteur": 720,
+   "dy": -70,
+   "src": "assets/w_samedi_titre.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s153/w:soixantesept",
+     "text": "3 Vallées : 84,20 → 67,30 €",
+     "pos": [
+      960,
+      950
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : alti-mag.com, 23 octobre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s154-0.1",
+   "fond": "assets/ph_pistes.jpg",
+   "largeur": 1500,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s154/w:passe-0.2",
+   "src": "assets/w_samedi.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s154/w:cinquantequatre",
+     "text": "Valmeinier : 54,90 → 27,40 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : alti-mag.com, 23 octobre 2026 (achat en ligne du dimanche au mercredi)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s155-0.1",
+   "debut": 9,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_materiel.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s155",
+     "kicker": "RÉFLEXE N°2",
+     "title": "Jamais en caisse le matin même"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s157-0.1",
+   "fond": "assets/ph_alpes.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s157/w:quaranteneuf-0.4",
+     "text": "dès 49 €",
+     "pos": [
+      960,
+      480
+     ],
+     "size": 200,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "texte",
+     "at": "s157/w:quaranteneuf",
+     "text": "la journée à Chamonix, en ligne, en période creuse",
+     "pos": [
+      960,
+      660
+     ],
+     "size": 50,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : mon-sejour-en-montagne.com, 11 mai 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s158-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_famille2.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s158",
+     "kicker": "RÉFLEXE N°3",
+     "title": "Le forfait famille"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s160-0.1",
+   "fond": "assets/ph_pistes.jpg",
+   "largeur": 1400,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s160+0.4",
+   "src": "assets/w_3v.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s161/w:cent",
+     "text": "152 € d’économie pour deux parents",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 60
+    },
+    {
+     "type": "source",
+     "text": "Source : les3vallees.com, Family Flex 6 jours ; calcul : (421 − 345) × 2"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s162-0.2",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.4,
+   "impact": true,
+   "src": "assets/v_touristes.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s162/w:journée",
+     "text": "Une journée de ski ?",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s163-0.1",
+   "debut": 0.5,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_siege.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s163/w:place",
+     "text": "Et la place vide.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 120,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s164-0.2",
+   "zoom": [
+    1.15,
+    1.0
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.25,
+   "centre": [
+    [
+     0.5,
+     0.1
+    ],
+    [
+     0.5,
+     0.12
+    ]
+   ],
+   "src": "assets/ph_masque.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s164/w:combien",
+     "text": "Votre dernière journée de ski : combien ?",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 68,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s165",
+     "text": "Dites-le en commentaire, avec la station",
+     "pos": [
+      960,
+      960
+     ],
+     "size": 46,
+     "weight": "medium",
+     "color": "clair"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s166-0.1",
+   "fond": "assets/ph_alpes.jpg",
+   "largeur": 1560,
+   "hauteur": 760,
+   "dy": -90,
+   "src": "assets/d_ctitre.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s166/w:abonnezvous",
+     "text": "Abonnez-vous",
+     "pos": [
+      960,
+      960
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s167-0.2",
+   "debut": 0.5,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.3,
+   "src": "assets/v_cable.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s167/w:roses",
+     "text": "Vos roses de la Saint-Valentin",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  }
+ ]
+}

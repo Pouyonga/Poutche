@@ -9,5 +9,6 @@
  "ikea": ["#ffdb00", "#0058a3", "#ffffff"],
  "vinted": ["#3fe0d8", "#007782", "#ffffff"],
  "netflix": ["#ff4a50", "#e50914", "#ffffff"],
- "spotify": ["#1ed760", "#1ed760", "#000000"]
+ "spotify": ["#1ed760", "#1ed760", "#000000"],
+ "ski": ["#6fd6ff", "#0a5bd8", "#ffffff"]
 }
