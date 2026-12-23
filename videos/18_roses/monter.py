@@ -142,7 +142,7 @@ doc('s155-0.1','i_couv',None,[tx('s156','Pas pour vous.',(960,960),84,color='amb
 # calcul
 vid('s157-0.2','carte',5,[tx('s157','Et pour vous ?',(960,540),150)],.4,impact=True)
 fnd('s158-0.1','etal',[dict(type='tableau',at='s158',kicker='MÊME BUDGET, MÊME ROSE (70 CM)',title='73,80 € de roses rouges',premiere=.4,hauteur=130,y=410,colonnes=['Qui','Fleurs','Roses'],lignes=[dict(at='s161',cells=['Thomas : en ligne, 12 février','14,80 €','4 à 5']),dict(at='s164',cells=['Julie : fleuriste, 24 février','29,60 €','19'],fort=True)]),tx('s159','Hypothèses : prix de Rungis + TVA 10 % (3,08 € et 1,54 € la rose), tout le budget fleurs en roses,',(960,890),32,'medium','clair',son='aucun'),tx('s159+0.2','même partage fleurs / fleuriste que dans le guide (40 % / 60 %), sans marketing ni livraison pour Julie',(960,938),32,'medium','clair',son='aucun'),src(CA+', d’après Interflora (2024) et FranceAgriMer (2026)')])
-vid('s170-0.1','vieux',1,[tx('s170/w:quatre','4 fois plus de roses',(960,900),90,color='ambre')],.2)
+fnd('s170-0.1','petales',[tx('s170-0.1','4 à 5',(520,460),170,color='clair'),tx('s170','roses pour Thomas',(520,600),46,'bold','clair',son='aucun'),tx('s170/w:quatre-0.2','19',(1400,460),230,color='ambre',son='aucun'),tx('s170/w:quatre','roses pour Julie',(1400,600),46,'bold','clair',son='aucun'),tx('s171','Même prix : 73,80 €',(960,850),64,'bold','clair',son='aucun'),src(CA)])
 vid('s172-0.1','seaux',13,[tx('s172/w:ordre','Un ordre de grandeur')],.2)
 vid('s174-0.1','petales',10,[tx('s174/w:date-0.2','Une date et un clic',(960,900),90)],.3)
 # conseils

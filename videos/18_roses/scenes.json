@@ -2900,25 +2900,77 @@
    ]
   },
   {
-   "type": "video",
+   "type": "fond",
    "start": "s170-0.1",
-   "debut": 1,
-   "sat": 0.9,
-   "bri": 0.92,
-   "assombrir": 0.2,
-   "src": "assets/v_vieux.mp4",
+   "fond": "assets/ph_petales.jpg",
    "elements": [
     {
      "type": "texte",
+     "at": "s170-0.1",
+     "text": "4 à 5",
+     "pos": [
+      520,
+      460
+     ],
+     "size": 170,
+     "weight": "black",
+     "color": "clair"
+    },
+    {
+     "type": "texte",
+     "at": "s170",
+     "text": "roses pour Thomas",
+     "pos": [
+      520,
+      600
+     ],
+     "size": 46,
+     "weight": "bold",
+     "color": "clair",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s170/w:quatre-0.2",
+     "text": "19",
+     "pos": [
+      1400,
+      460
+     ],
+     "size": 230,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
      "at": "s170/w:quatre",
-     "text": "4 fois plus de roses",
+     "text": "roses pour Julie",
+     "pos": [
+      1400,
+      600
+     ],
+     "size": 46,
+     "weight": "bold",
+     "color": "clair",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s171",
+     "text": "Même prix : 73,80 €",
      "pos": [
       960,
-      900
+      850
      ],
-     "size": 90,
-     "weight": "black",
-     "color": "ambre"
+     "size": 64,
+     "weight": "bold",
+     "color": "clair",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business"
     }
    ]
   },
