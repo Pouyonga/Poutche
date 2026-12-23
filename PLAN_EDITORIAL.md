@@ -76,7 +76,7 @@ Un sujet de saison sort quelques jours avant sa date, avec un titre qui reste va
 | V14 | 2027-01-22 | Médicaments : 517 millions d'euros remboursés pour rien |  | Prête |
 | V15 | 2027-01-26 | Que deviennent les marques qui étaient PARTOUT ? |  | À faire |
 | V16 | 2027-01-29 | Marques distributeurs : qui fabrique vraiment ce que vous achetez ? |  | À faire |
-| V17 | 2027-02-02 | Stations de ski : où part votre forfait ? | Vacances d'hiver, dès le 6 février | À faire |
+| V17 | 2027-02-02 | Forfait de ski : pourquoi vous payez si cher | Vacances d'hiver, dès le 6 février | Prête |
 | V18 | 2027-02-05 | Le business caché des roses | Saint-Valentin | À faire |
 | V19 | 2027-02-09 | Parfums : ce que vous payez vraiment | Saint-Valentin | À faire |
 | V20 | 2027-02-12 | IKEA : le parcours qui vous fait dépenser 2 fois plus |  | À faire |
