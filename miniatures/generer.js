@@ -16,6 +16,10 @@ const PAN=(x,y,w,h,f,pw,px,py)=>`<div style="position:absolute;left:${x}px;top:$
 const LOGO=(x,y,w,r)=>`<img src="${b('vinted_logo.jpg')}" style="position:absolute;left:${x}px;top:${y}px;width:${w}px;transform:rotate(${r}deg);border:8px solid #fff;box-shadow:0 10px 26px #000b">`;
 const BARRE=(x,y,w)=>`<div style="position:absolute;left:${x}px;top:${y}px;width:${w}px;height:18px;background:#f01820;transform:rotate(-14deg);box-shadow:0 4px 10px #000a"></div>`;
 const DUEL=P('gifi_nuit.jpg',1560,-560,-205,'contrast(1.08) brightness(1.15)')+`<div style="position:absolute;inset:0;background:#fff;clip-path:polygon(680px 0,100% 0,100% 100%,590px 100%)"></div><div style="position:absolute;inset:0;clip-path:polygon(692px 0,100% 0,100% 100%,602px 100%)">${P('action_cliente.jpg',1730,95,-392,'contrast(1.08) saturate(1.15) brightness(1.08)')}</div>`;
+// V15 : friche assombrie, visage détouré (x, y, largeur), carte logo penchée (fichier, x, y, largeur, angle)
+const FRICHE=P('marques_usine.jpg',1400,-60,-30,'saturate(.75) contrast(1.15) brightness(.72)')+O('linear-gradient(90deg,rgba(0,0,0,.72) 0,rgba(0,0,0,.4) 45%,transparent 75%)');
+const HOMME=(x,y,w)=>`<img src="data:image/png;base64,${fs.readFileSync(path.join(D,'sources','marques_homme.png')).toString('base64')}" style="position:absolute;left:${x}px;top:${y}px;width:${w}px;filter:saturate(1.25) contrast(1.08) brightness(1.12) drop-shadow(0 0 5px #fff) drop-shadow(0 0 5px #fff) drop-shadow(0 0 26px #000b)">`;
+const CARTE=(f,x,y,w,r)=>`<img src="${b(f)}" style="position:absolute;left:${x}px;top:${y}px;width:${w}px;transform:rotate(${r}deg);border-radius:10px;box-shadow:0 10px 26px #000c">`;
 const M={
  costco_A_payer:P('costco_soir.jpg',2150,-365,-255)+O(B)+T(45,320,[['PAYER POUR',140,'b'],['ENTRER ?!',185]]),
  costco_B_centimes:`<div style="position:absolute;inset:0;-webkit-mask-image:linear-gradient(#000 45%,transparent 66%)">${P('costco_logo.jpg',2100,-420,-370)}</div>`+O(B)+T(45,365,[['2 CENTIMES',205],['DE MARGE PAR DOLLAR',74,'r']]),
@@ -35,6 +39,10 @@ const M={
  medicaments_A_brules:P('medicaments_feu.jpg',1280,0,0,'saturate(1.15) contrast(1.05)')+O('linear-gradient(90deg,rgba(0,0,0,.8) 0,rgba(0,0,0,.45) 36%,transparent 55%)')+T(40,110,[['PAS',185,'b'],['PÉRIMÉS',172]])+T(40,560,[['ET POURTANT BRÛLÉS',84,'r']]),
  medicaments_B_vingt:P('medicaments_vingt.jpg',1280,0,0,'saturate(1.2) contrast(1.05)')+T(40,70,[['8 PRESCRITS',138,'b'],['20 VENDUS',160]])+T(40,560,[['QUI PAIE LE RESTE ?',76,'r']]),
  medicaments_C_boite:P('medicaments_pharmacie.jpg',1280,0,0,'saturate(1.25) contrast(1.1) brightness(1.15)')+O('linear-gradient(90deg,rgba(0,0,0,.85) 0,rgba(0,0,0,.6) 36%,transparent 56%)')+T(40,250,[['TOUT PAYÉ,',130,'b'],['PAS FINI',165]])+T(40,590,[['NORMAL ?',74,'r']]),
+ // V15 Marques disparues : visage détouré (vraie photo), usine à l'abandon (illustration), vrais logos
+ marques_A_usine:FRICHE+HOMME(500,-10,1120)+CARTE('marques_vedette.jpg',400,186,290,5)+CARTE('marques_brandt.jpg',34,34,540,-4)+T(34,318,[['0 USINE',222,'b']])+T(38,585,[['VENDU 18,6 M€',84,'r']]),
+ marques_B_nom:FRICHE+HOMME(560,0,1040)+CARTE('marques_brandt.jpg',45,45,600,-3)+T(38,330,[['ON VEND',150,'b'],['QUE LE NOM',165]]),
+ marques_C_trio:FRICHE+HOMME(120,-5,1040)+CARTE('marques_brandt.jpg',20,60,400,-7)+CARTE('marques_thomson.jpg',860,60,400,6)+CARTE('marques_vedette.jpg',25,270,380,5)+T(200,470,[['QUI SE CACHE LÀ ?',150]]),
  shein_A_milliards:P('shein_colis.jpg',1300,-10,-75)+O('linear-gradient(0deg,#000 0,#000 8%,rgba(0,0,0,.6) 34%,transparent 52%)')+T(45,385,[['41,8 MILLIARDS $',178],['AVEC ÇA ?!',84,'r']]),
  shein_B_100:P('shein_colis.jpg',1300,-170,0)+O('linear-gradient(270deg,#000 0,#000 12%,rgba(0,0,0,.6) 38%,transparent 60%)')+T(810,60,[['100',300],['PIÈCES',150,'b'],['LE SECRET',74,'r']]),
  gta_A_rembourse:P('gta_couple.jpg',1420,-30,-40)+O('linear-gradient(90deg,rgba(20,0,40,.85) 0,rgba(20,0,40,.5) 36%,transparent 52%)')+T(40,130,[['DÉJÀ',185,'b'],['RENTABLE ?',138],['AVANT SA SORTIE',68,'r']]),

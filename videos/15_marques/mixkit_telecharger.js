@@ -1,0 +1,2 @@
+const {chromium}=require('playwright'),fs=require('fs'),{execFileSync,execFile}=require('child_process');const M=JSON.parse(fs.readFileSync('mixkit.json'));const E=Object.entries(M);let i=0;
+(async()=>{await Promise.all([1,2,3,4,5,6].map(async()=>{while(i<E.length){const [k,id]=E[i++];const o=`mixkit/v_${k}.mp4`;if(fs.existsSync(o))continue;await new Promise(r=>execFile('curl',['-sSfL','-m','60','-A','Mozilla/5.0','-o',o,`https://assets.mixkit.co/videos/${id}/${id}-720.mp4`],e=>{if(e)console.log(k,id,'ERR');r()}))}}))})()
