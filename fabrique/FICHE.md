@@ -128,3 +128,4 @@ Le nom va dans le champ `playlist` et dans l'étape « Ajouter à la playlist »
 **Statistiques** : par vidéo dans `videos/<nom>/stats/<J28>` (`label`, `order`, `date`, `views`, `ctr`, `avgViewSec`, `note`…), pour toute la chaîne dans `channel/stats` (`items`, le plus récent en premier) et les totaux dans `channel/main` (vidéos longues seulement pour les vues).
 
 Les fichiers du Kit (`fichiers/…`) sont pleins : 256 Mio maximum par version. Mettre les nouvelles vidéos en « assets » (`upload_asset`, 5 morceaux de 12 000 000 octets par appel) et écrire `/_blob/<id>` comme `path` dans la fiche `videos/<nom>`. Exemple : la fiche `videos/vinted`.
+État au 23 décembre 2026 (après V18) : les deux espaces du Kit sont pleins (assets 1 Gio, `fichiers/` 256 Mio). Avant la prochaine vidéo, demander au créateur quelle vidéo retirer (V05 Lidl est déjà publiée). Une même vidéo peut mélanger des morceaux des deux espaces (fiche `videos/roses`).
