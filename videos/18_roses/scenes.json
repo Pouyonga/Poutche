@@ -1,0 +1,3266 @@
+{
+ "accent": [
+  255,
+  112,
+  140
+ ],
+ "scenes": [
+  {
+   "type": "doc",
+   "start": 0,
+   "fond": "assets/ph_petales.jpg",
+   "largeur": 1500,
+   "hauteur": 780,
+   "dy": -70,
+   "entourer": "s0/w:quatorze-0.2",
+   "src": "assets/i_prix.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s0/w:quatorze",
+     "text": "14,80 € de fleurs",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 74
+    },
+    {
+     "type": "source",
+     "text": "Source : Interflora, « Guide pratique du fleuriste », 30 mai 2024, p. 36"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s0/w:quatorze+2.4",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.05,
+   "src": "assets/v_triste.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s1",
+     "text": "Un concurrent ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "out": "s2-0.05"
+    },
+    {
+     "type": "texte",
+     "at": "s2",
+     "text": "Non : Interflora.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s3-0.1",
+   "fond": "assets/ph_etal.jpg",
+   "largeur": 1560,
+   "hauteur": 900,
+   "dy": -10,
+   "src": "assets/i_couv.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Interflora, « Guide pratique du fleuriste », 30 mai 2024"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s4-0.1",
+   "fond": "assets/ph_petales.jpg",
+   "largeur": 1650,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s4/w:treize-0.2",
+   "src": "assets/i_mkt.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s4/w:treize",
+     "text": "13,90 € de marketing",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 72
+    },
+    {
+     "type": "source",
+     "text": "Source : Interflora, « Guide pratique du fleuriste », 30 mai 2024, p. 36"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s5-0.1",
+   "fond": "assets/ph_petales.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s5",
+     "text": "14,80 €",
+     "pos": [
+      520,
+      480
+     ],
+     "size": 160,
+     "weight": "black",
+     "color": "clair"
+    },
+    {
+     "type": "texte",
+     "at": "s5+0.2",
+     "text": "de fleurs",
+     "pos": [
+      520,
+      610
+     ],
+     "size": 46,
+     "weight": "bold",
+     "color": "clair",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s5/w:publicité-0.3",
+     "text": "13,90 €",
+     "pos": [
+      1400,
+      480
+     ],
+     "size": 160,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s5/w:publicité",
+     "text": "de marketing",
+     "pos": [
+      1400,
+      610
+     ],
+     "size": 46,
+     "weight": "bold",
+     "color": "clair",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Interflora, « Guide pratique du fleuriste », 30 mai 2024, p. 36"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s6-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_petales.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s6/w:avant",
+     "text": "Avant la Saint-Valentin…",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s7-0.1",
+   "fond": "assets/ph_petales.jpg",
+   "largeur": 1500,
+   "hauteur": 760,
+   "dy": -60,
+   "entourer": "s7/w:rouge",
+   "src": "assets/r_f12.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s7/w:doublé",
+     "text": "La rose rouge a doublé",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70
+    },
+    {
+     "type": "source",
+     "text": "Source : FranceAgriMer, rnm.franceagrimer.fr (MIN de Rungis, cours grossistes, € HT les 10 tiges)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s8-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_bougies.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s8/w:redescendue-0.3",
+     "text": "… et redescendue juste après",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s9-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "impact": true,
+   "src": "assets/v_fleuriste.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s9/w:doubler",
+     "text": "Qui fait doubler le prix ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s10-0.2",
+   "fond": "assets/ph_petales.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s10",
+     "text": "LES SUSPECTS",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s10",
+       "text": "Le fleuriste"
+      },
+      {
+       "at": "s11",
+       "text": "L’avion"
+      },
+      {
+       "at": "s12",
+       "text": "L’hiver"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s14-0.1",
+   "fond": "assets/ph_champ.jpg",
+   "largeur": 1300,
+   "hauteur": 700,
+   "dy": -60,
+   "src": "assets/q_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Assemblée nationale, question écrite n° 15693, réponse du 8 septembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s15+0.6",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_serres1.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s16/w:vérifie-0.3",
+     "text": "Ce que l’État ne vérifie pas",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s17-0.2",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.12,
+   "impact": true,
+   "src": "assets/v_marche.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s17",
+     "kicker": "LE MARCHÉ DE GROS",
+     "title": "Le vrai prix d’une rose"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s19-0.1",
+   "fond": "assets/ph_etal.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s19",
+     "text": "Rungis",
+     "pos": [
+      960,
+      480
+     ],
+     "size": 190,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s19/w:marché-0.2",
+     "text": "le plus grand marché de gros de France",
+     "pos": [
+      960,
+      650
+     ],
+     "size": 50,
+     "weight": "bold",
+     "color": "clair",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s20-0.1",
+   "fond": "assets/ph_petales.jpg",
+   "largeur": 1560,
+   "hauteur": 840,
+   "dy": -50,
+   "entourer": "s21",
+   "src": "assets/r_site.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : FranceAgriMer, rnm.franceagrimer.fr (MIN de Rungis, cours grossistes, € HT les 10 tiges)"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s22+1.8",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.1,
+   "src": "assets/ph_table.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s23+0.3",
+     "text": "Une seule fleur",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s24-0.1",
+   "fond": "assets/ph_champ.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s24",
+     "text": "LA ROSE QU’ON SUIT",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s24/w:variété",
+       "text": "Variété : Red Naomi, rouge"
+      },
+      {
+       "at": "s24/w:tige",
+       "text": "Tige : 70 cm"
+      },
+      {
+       "at": "s24/w:origine",
+       "text": "Origine : Pays-Bas"
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "at": "s25",
+     "text": "Prix hors taxes, pour 10 roses",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 52,
+     "weight": "bold",
+     "color": "clair",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : FranceAgriMer, rnm.franceagrimer.fr (MIN de Rungis, cours grossistes, € HT les 10 tiges)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s26-0.1",
+   "fond": "assets/ph_champ.jpg",
+   "largeur": 1500,
+   "hauteur": 760,
+   "dy": -60,
+   "entourer": "s26",
+   "src": "assets/r_j20.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s26/w:treize",
+     "text": "20 janvier : 13 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 72
+    },
+    {
+     "type": "source",
+     "text": "Source : FranceAgriMer, rnm.franceagrimer.fr (MIN de Rungis, cours grossistes, € HT les 10 tiges)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s27-0.1",
+   "fond": "assets/ph_champ.jpg",
+   "largeur": 1500,
+   "hauteur": 760,
+   "dy": -60,
+   "entourer": "s27",
+   "src": "assets/r_f03.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s27+0.2",
+     "text": "3 février : 17 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 72
+    },
+    {
+     "type": "source",
+     "text": "Source : FranceAgriMer, rnm.franceagrimer.fr (MIN de Rungis, cours grossistes, € HT les 10 tiges)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s28-0.1",
+   "fond": "assets/ph_champ.jpg",
+   "largeur": 1500,
+   "hauteur": 760,
+   "dy": -60,
+   "entourer": "s28",
+   "src": "assets/r_f10.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s28+0.2",
+     "text": "10 février : 22 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 72
+    },
+    {
+     "type": "source",
+     "text": "Source : FranceAgriMer, rnm.franceagrimer.fr (MIN de Rungis, cours grossistes, € HT les 10 tiges)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s29-0.1",
+   "fond": "assets/ph_champ.jpg",
+   "largeur": 1500,
+   "hauteur": 760,
+   "dy": -60,
+   "entourer": "s29",
+   "src": "assets/r_f12.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s29/w:vingthuit",
+     "text": "12 février : 28 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 78
+    },
+    {
+     "type": "source",
+     "text": "Source : FranceAgriMer, rnm.franceagrimer.fr (MIN de Rungis, cours grossistes, € HT les 10 tiges)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s30-0.1",
+   "fond": "assets/ph_champ.jpg",
+   "largeur": 1500,
+   "hauteur": 760,
+   "dy": -60,
+   "entourer": "s31-0.2",
+   "src": "assets/r_f24.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s31",
+     "text": "24 février : 14 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 78
+    },
+    {
+     "type": "source",
+     "text": "Source : FranceAgriMer, rnm.franceagrimer.fr (MIN de Rungis, cours grossistes, € HT les 10 tiges)"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s32-0.1",
+   "fond": "assets/ph_petales.jpg",
+   "elements": [
+    {
+     "type": "courbe",
+     "at": "s32-0.1",
+     "duree": 5,
+     "kicker": "MARCHÉ DE RUNGIS, 2026",
+     "title": "10 roses rouges, 70 cm",
+     "unit": " €",
+     "decimals": 0,
+     "points": [
+      {
+       "label": "20 janv.",
+       "value": 13
+      },
+      {
+       "label": "3 févr.",
+       "value": 17
+      },
+      {
+       "label": "10 févr.",
+       "value": 22
+      },
+      {
+       "label": "12 févr.",
+       "value": 28
+      },
+      {
+       "label": "24 févr.",
+       "value": 14
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : FranceAgriMer, rnm.franceagrimer.fr (MIN de Rungis, cours grossistes, € HT les 10 tiges)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s37-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_rue.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s37",
+     "text": "Un accident ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "out": "s38-0.05"
+    },
+    {
+     "type": "texte",
+     "at": "s38",
+     "text": "Non.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s39-0.1",
+   "fond": "assets/ph_bougies.jpg",
+   "largeur": 1500,
+   "hauteur": 760,
+   "dy": -60,
+   "entourer": "s39/w:vingtcinq-0.2",
+   "src": "assets/r_a25.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s39/w:vingtcinq",
+     "text": "2025 : 12 → 25 → 14 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 68
+    },
+    {
+     "type": "source",
+     "text": "Source : FranceAgriMer, rnm.franceagrimer.fr (MIN de Rungis, cours grossistes, € HT les 10 tiges), 11 février 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s40-0.1",
+   "fond": "assets/ph_bougies.jpg",
+   "largeur": 1500,
+   "hauteur": 760,
+   "dy": -60,
+   "entourer": "s40/w:triplé-0.2",
+   "src": "assets/r_a24.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s40/w:triplé",
+     "text": "2024 (tige de 60 cm) : 10 → 30 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : FranceAgriMer, rnm.franceagrimer.fr (MIN de Rungis, cours grossistes, € HT les 10 tiges), 13 février 2024"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s41-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.2,
+   "src": "assets/ph_pont.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s41",
+     "text": "À qui la faute ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 96,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s42-0.3",
+   "impact": true,
+   "fond": "assets/ph_petales.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s42",
+     "text": "SUSPECT N°1",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s42+0.3",
+     "text": "Le fleuriste ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 104,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s43-0.1",
+   "debut": 5,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.1,
+   "src": "assets/v_fleuriste.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s43/w:coupable",
+     "text": "Le coupable idéal",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s45-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_carte.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s45/w:encaisse-0.2",
+     "text": "C’est lui qui encaisse",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s46-0.1",
+   "fond": "assets/ph_etal.jpg",
+   "largeur": 1500,
+   "hauteur": 760,
+   "dy": -60,
+   "entourer": "s46/w:lui-0.4",
+   "src": "assets/r_f12.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s46/w:lui",
+     "text": "Le prix que PAIE le fleuriste",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : FranceAgriMer, rnm.franceagrimer.fr (MIN de Rungis, cours grossistes, € HT les 10 tiges)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s47-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_seaux.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s47/w:avant",
+     "text": "La hausse arrive avant lui",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s48-0.1",
+   "fond": "assets/ph_etal.jpg",
+   "largeur": 1560,
+   "hauteur": 880,
+   "dy": -20,
+   "src": "assets/i_couv.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Interflora, « Guide pratique du fleuriste », 30 mai 2024"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s49+0.8",
+   "fond": "assets/ph_petales.jpg",
+   "largeur": 1650,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s49/w:trois-0.2",
+   "src": "assets/i_coef.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s49/w:trois",
+     "text": "Revente : prix d’achat × 3,3",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : Interflora, « Guide pratique du fleuriste », 30 mai 2024, p. 35"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s50-0.1",
+   "fond": "assets/ph_petales.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s50/w:hausse",
+     "text": "+ 1,50 €",
+     "pos": [
+      500,
+      480
+     ],
+     "size": 150,
+     "weight": "black",
+     "color": "clair"
+    },
+    {
+     "type": "texte",
+     "at": "s50/w:hausse+0.3",
+     "text": "par rose, au marché de gros",
+     "pos": [
+      500,
+      610
+     ],
+     "size": 40,
+     "weight": "bold",
+     "color": "clair",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s50/w:cinq-0.3",
+     "text": "≈ + 5 €",
+     "pos": [
+      1420,
+      480
+     ],
+     "size": 180,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s50/w:cinq",
+     "text": "par rose, pour vous",
+     "pos": [
+      1420,
+      610
+     ],
+     "size": 40,
+     "weight": "bold",
+     "color": "clair",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business : 1,50 € × 3,3 = 4,95 € (si le fleuriste garde ce repère)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s51-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_sent.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s51",
+     "text": "Du vol ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "out": "s52"
+    },
+    {
+     "type": "texte",
+     "at": "s52+0.05",
+     "text": "Non.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s53-0.1",
+   "fond": "assets/ph_etal.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s53",
+     "text": "CE QUE CET ÉCART PAIE",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s53/w:loyer",
+       "text": "Le loyer"
+      },
+      {
+       "at": "s53/w:salaires",
+       "text": "Les salaires"
+      },
+      {
+       "at": "s53/w:fleurs",
+       "text": "Les fleurs qui fanent"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s54-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_jardinier.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s54",
+     "text": "Il amplifie la hausse.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "out": "s55-0.05"
+    },
+    {
+     "type": "texte",
+     "at": "s55",
+     "text": "Il ne la déclenche pas.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s56-0.3",
+   "impact": true,
+   "fond": "assets/ph_petales.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s56",
+     "text": "SUSPECT N°2",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s56+0.3",
+     "text": "L’avion ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 104,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s57-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.1,
+   "src": "assets/v_avion.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s57/w:voyagé-0.2",
+     "text": "Votre rose a voyagé",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s58-0.1",
+   "fond": "assets/ph_serre.jpg",
+   "largeur": 1400,
+   "hauteur": 740,
+   "dy": -60,
+   "entourer": "s58/w:huit-0.2",
+   "src": "assets/w_flou.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s58/w:importées-0.3",
+     "text": "Plus de 8 fleurs sur 10 importées",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : quechoisir.org, 20 mars 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s60-0.1",
+   "fond": "assets/ph_serre.jpg",
+   "largeur": 1400,
+   "hauteur": 740,
+   "dy": -60,
+   "entourer": "s60/w:kenya-0.2",
+   "src": "assets/w_match.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : quechoisir.org, 28 janvier 2025"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s61-0.1",
+   "debut": 14,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_avion.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s61/w:transport",
+     "text": "Le transport qui flambe ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s62-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.1,
+   "src": "assets/v_serres3.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s62",
+     "kicker": "LE TEST",
+     "title": "La rose d’Équateur"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s66-0.1",
+   "fond": "assets/ph_serre.jpg",
+   "largeur": 1500,
+   "hauteur": 760,
+   "dy": -60,
+   "entourer": "s66",
+   "src": "assets/r_e_j20.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s66/w:quatorze",
+     "text": "20 janvier : 14 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 72
+    },
+    {
+     "type": "source",
+     "text": "Source : FranceAgriMer, rnm.franceagrimer.fr (MIN de Rungis, cours grossistes, € HT les 10 tiges)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s67-0.1",
+   "fond": "assets/ph_serre.jpg",
+   "largeur": 1500,
+   "hauteur": 760,
+   "dy": -60,
+   "entourer": "s67",
+   "src": "assets/r_e_f10.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s67/w:quatorze",
+     "text": "10 février : 14 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 72
+    },
+    {
+     "type": "source",
+     "text": "Source : FranceAgriMer, rnm.franceagrimer.fr (MIN de Rungis, cours grossistes, € HT les 10 tiges)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s68-0.1",
+   "fond": "assets/ph_serre.jpg",
+   "largeur": 1500,
+   "hauteur": 760,
+   "dy": -60,
+   "entourer": "s68",
+   "src": "assets/r_e_f12.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s68/w:quatorze",
+     "text": "12 février : 14 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 72
+    },
+    {
+     "type": "source",
+     "text": "Source : FranceAgriMer, rnm.franceagrimer.fr (MIN de Rungis, cours grossistes, € HT les 10 tiges)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s69-0.1",
+   "fond": "assets/ph_serre.jpg",
+   "largeur": 1500,
+   "hauteur": 760,
+   "dy": -60,
+   "entourer": "s69",
+   "src": "assets/r_e_f24.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s70",
+     "text": "24 février : 14 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 78
+    },
+    {
+     "type": "source",
+     "text": "Source : FranceAgriMer, rnm.franceagrimer.fr (MIN de Rungis, cours grossistes, € HT les 10 tiges)"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s71-0.1",
+   "fond": "assets/ph_petales.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s71-0.1",
+     "kicker": "RUNGIS, 10 ROSES DE 70 CM",
+     "title": "Prix moyen, en 2026",
+     "premiere": 0.42,
+     "hauteur": 130,
+     "y": 430,
+     "colonnes": [
+      "Rose",
+      "20 janvier",
+      "12 février"
+     ],
+     "lignes": [
+      {
+       "at": "s71",
+       "cells": [
+        "Équateur",
+        "14 €",
+        "14 €"
+       ]
+      },
+      {
+       "at": "s72",
+       "cells": [
+        "Red Naomi, Pays-Bas",
+        "13 €",
+        "28 €"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : FranceAgriMer, rnm.franceagrimer.fr (MIN de Rungis, cours grossistes, € HT les 10 tiges)"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s73-0.1",
+   "fond": "assets/ph_serre.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s73-0.1",
+     "kicker": "LES DEUX ANNÉES D’AVANT",
+     "title": "La hausse avant la Saint-Valentin",
+     "premiere": 0.34,
+     "hauteur": 130,
+     "y": 430,
+     "colonnes": [
+      "Année",
+      "Équateur",
+      "Rouge, Pays-Bas"
+     ],
+     "lignes": [
+      {
+       "at": "s73+0.8",
+       "cells": [
+        "2025",
+        "14,50 → 17 €",
+        "12 → 25 €"
+       ]
+      },
+      {
+       "at": "s74",
+       "cells": [
+        "2024",
+        "13 → 23 €",
+        "10 → 30 €"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : FranceAgriMer, rnm.franceagrimer.fr (MIN de Rungis, cours grossistes, € HT les 10 tiges) ; rouge 2024 : 60 cm"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s75-0.1",
+   "debut": 12,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_atterrit.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s76/w:doublement-0.6",
+     "text": "Ça n’explique pas le doublement.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s77-0.3",
+   "impact": true,
+   "fond": "assets/ph_petales.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s77",
+     "text": "SUSPECT N°3",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s77+0.3",
+     "text": "L’hiver ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 104,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s78-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_serres2.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s78/w:chauffer",
+     "text": "Chauffer des serres",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s79-0.1",
+   "fond": "assets/ph_champ.jpg",
+   "largeur": 1400,
+   "hauteur": 760,
+   "dy": -60,
+   "entourer": "s79/w:production-0.3",
+   "src": "assets/w_hiver.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : quechoisir.org, 20 mars 2025"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s80-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.35,
+   "src": "assets/v_neige.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s81",
+     "text": "20 janvier : il fait froid, 13 €",
+     "pos": [
+      960,
+      840
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s82",
+     "text": "24 février : c’est l’hiver, 14 €",
+     "pos": [
+      960,
+      945
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s83-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.15,
+   "src": "assets/ph_champ.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s83/w:saison-0.3",
+     "text": "Toute la saison",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s84-0.1",
+   "debut": 3,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_serres4.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s84/w:février",
+     "text": "Pas deux semaines",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s85-0.3",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.5,
+   "impact": true,
+   "src": "assets/v_mains.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s85",
+     "text": "3 suspects.",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s86",
+     "text": "Aucun ne suffit.",
+     "pos": [
+      960,
+      580
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s87-0.1",
+   "fond": "assets/ph_champ.jpg",
+   "largeur": 1560,
+   "hauteur": 900,
+   "dy": -10,
+   "src": "assets/n_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Assemblée nationale, rapport n° 3209, 30 septembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s88-0.2",
+   "debut": 6,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "impact": true,
+   "src": "assets/v_marche.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s88/w:origine",
+     "text": "Fraises : origine obligatoire",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "source",
+     "text": "Source : DGCCRF, contrôle de la qualité des fruits et légumes frais"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s90-0.1",
+   "debut": 5,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_sent.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s90/w:rien",
+     "text": "Roses : rien.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 96,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s92-0.1",
+   "fond": "assets/ph_etal.jpg",
+   "largeur": 1500,
+   "hauteur": 660,
+   "dy": -60,
+   "src": "assets/w_flou_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : quechoisir.org, 20 mars 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s93-0.1",
+   "fond": "assets/ph_etal.jpg",
+   "largeur": 1500,
+   "hauteur": 660,
+   "dy": -60,
+   "src": "assets/w_ufc_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : quechoisir.org, février 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s94-0.1",
+   "fond": "assets/ph_etal.jpg",
+   "largeur": 1500,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s94",
+   "src": "assets/w_ufc.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s94/w:quinze",
+     "text": "15 bouquets sur 15",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 72
+    },
+    {
+     "type": "source",
+     "text": "Source : quechoisir.org, février 2025 (5 roses, 5 gerberas, 5 chrysanthèmes)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s95-0.1",
+   "fond": "assets/ph_etal.jpg",
+   "largeur": 1500,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s95",
+   "src": "assets/w_46.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s95/w:quarantesix",
+     "text": "Jusqu’à 46 résidus",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 76
+    },
+    {
+     "type": "source",
+     "text": "Source : quechoisir.org, février 2025"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s96-0.1",
+   "zoom": [
+    1.14,
+    1.0
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.2,
+   "src": "assets/ph_table.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s96/w:petit",
+     "text": "Un petit échantillon",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s97-0.1",
+   "fond": "assets/ph_champ.jpg",
+   "largeur": 1500,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s97/w:cent-0.2",
+   "src": "assets/n_belge.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s98",
+     "text": "Les plus chargées : les roses",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : Assemblée nationale, rapport n° 3209, 30 septembre 2026, p. 7 (Toumi et al., 2016)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s99-0.1",
+   "debut": 16,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_serres1.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s99",
+     "text": "Qui contrôle ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 96,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s102-0.2",
+   "impact": true,
+   "fond": "assets/ph_petales.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s102-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 170,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s103-0.1",
+   "fond": "assets/ph_champ.jpg",
+   "largeur": 1700,
+   "hauteur": 700,
+   "dy": -40,
+   "entourer": "s103/w:législation-0.4",
+   "src": "assets/q_loi.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s103",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      95
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "cartouche",
+     "at": "s103/w:pesticides",
+     "text": "« pas actuellement de législation »",
+     "pos": [
+      960,
+      945
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : Assemblée nationale, question écrite n° 15693, réponse du 8 septembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s104-0.1",
+   "fond": "assets/ph_champ.jpg",
+   "largeur": 1700,
+   "hauteur": 700,
+   "dy": -40,
+   "entourer": "s105-0.1",
+   "src": "assets/q_ctrl.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s104",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      95
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "cartouche",
+     "at": "s105/w:nuisibles",
+     "text": "Seul contrôle : les nuisibles",
+     "pos": [
+      960,
+      945
+     ],
+     "size": 64
+    },
+    {
+     "type": "source",
+     "text": "Source : Assemblée nationale, question écrite n° 15693, réponse du 8 septembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s106-0.1",
+   "fond": "assets/ph_serre.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s106/w:insectes-0.2",
+     "text": "Les insectes : oui",
+     "pos": [
+      960,
+      440
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "clair"
+    },
+    {
+     "type": "texte",
+     "at": "s107",
+     "text": "Les pesticides : non",
+     "pos": [
+      960,
+      610
+     ],
+     "size": 120,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s108-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.2,
+   "src": "assets/ph_sombre.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s109/w:mange",
+     "text": "Une rose, ça ne se mange pas.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s110-0.1",
+   "debut": 9,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.3,
+   "src": "assets/v_bougies.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s110/w:aliments",
+     "text": "Aliments : des limites",
+     "pos": [
+      960,
+      840
+     ],
+     "size": 74,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s111",
+     "text": "Fleurs : aucune",
+     "pos": [
+      960,
+      945
+     ],
+     "size": 74,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s112-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_diner.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s112",
+     "text": "Dangereux pour vous ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s113-0.1",
+   "fond": "assets/ph_etal.jpg",
+   "largeur": 1560,
+   "hauteur": 900,
+   "dy": -10,
+   "src": "assets/r_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : RIVM (institut néerlandais de santé publique), rapport 2025-0045, janvier 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s114-0.1",
+   "debut": 9,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_seaux.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s114/w:risque",
+     "text": "Fleuristes : un risque existe",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s115-0.1",
+   "fond": "assets/ph_etal.jpg",
+   "largeur": 1500,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s116",
+   "src": "assets/r_syn.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s116/w:totalement-0.5",
+     "text": "Acheteurs : risque faible, pas exclu",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 58
+    },
+    {
+     "type": "source",
+     "text": "Source : RIVM (institut néerlandais de santé publique), rapport 2025-0045, janvier 2026, p. 7"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s117-0.1",
+   "debut": 5,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_mains.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s117/w:lavezvous",
+     "text": "Lavez-vous les mains",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s118-0.1",
+   "debut": 10,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_jardinier.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s118/w:santé",
+     "text": "La santé des fleuristes",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s119-0.1",
+   "fond": "assets/ph_champ.jpg",
+   "largeur": 1700,
+   "hauteur": 700,
+   "dy": -60,
+   "entourer": "s120/w:trente-0.3",
+   "src": "assets/q_anses.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s120/w:trente",
+     "text": "Avis attendu : 30 juin 2027",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 68
+    },
+    {
+     "type": "source",
+     "text": "Source : Assemblée nationale, question écrite n° 15693, réponse du 8 septembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s122-0.3",
+   "debut": 6,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "impact": true,
+   "src": "assets/v_triste.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s124",
+     "text": "Le calendrier.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 140,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s125-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_couple.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s125/w:fleur-0.3",
+     "text": "Même fleur, même couleur, même jour",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 66,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s126-0.1",
+   "fond": "assets/ph_petales.jpg",
+   "largeur": 1560,
+   "hauteur": 940,
+   "dy": -10,
+   "src": "assets/f_page.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s126/w:cinquantesept-0.1",
+     "text": "57 %",
+     "pos": [
+      1640,
+      440
+     ],
+     "size": 150,
+     "weight": "black",
+     "color": "ambre",
+     "out": "s127-0.1"
+    },
+    {
+     "type": "texte",
+     "at": "s126/w:cinquantesept+0.2",
+     "text": "des dépenses : la rose",
+     "pos": [
+      1640,
+      560
+     ],
+     "size": 40,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun",
+     "out": "s127-0.1"
+    },
+    {
+     "type": "source",
+     "text": "Source : étude Kantar pour FranceAgriMer et VALHOR, Saint-Valentin 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s127-0.1",
+   "fond": "assets/ph_champ.jpg",
+   "largeur": 1500,
+   "hauteur": 660,
+   "dy": -60,
+   "src": "assets/h_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : FranceAgriMer / DRAAF PACA, note technique n° 10, mars 2016 (marché de Hyères)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s128-0.1",
+   "fond": "assets/ph_champ.jpg",
+   "largeur": 1720,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s128",
+   "src": "assets/h_prix.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s130",
+     "text": "« les prix (…) s’envolent »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : FranceAgriMer / DRAAF PACA, note technique n° 10, mars 2016 (marché de Hyères)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s131-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_page.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s131/w:attendue",
+     "text": "Une demande attendue",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s132-0.1",
+   "fond": "assets/ph_petales.jpg",
+   "largeur": 1550,
+   "hauteur": 660,
+   "dy": -60,
+   "src": "assets/i_dyntitre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Interflora, « Guide pratique du fleuriste », 30 mai 2024, p. 35"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s134-0.1",
+   "fond": "assets/ph_petales.jpg",
+   "largeur": 1650,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s134/w:adapter",
+   "src": "assets/i_dyn.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s134/w:demande",
+     "text": "« mais aussi de la demande »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : Interflora, « Guide pratique du fleuriste », 30 mai 2024, p. 35"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s135-0.1",
+   "fond": "assets/ph_petales.jpg",
+   "largeur": 1650,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s135/w:toutes-0.2",
+   "src": "assets/i_fetes.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s135/w:toutes",
+     "text": "Pour les fêtes : toutes les semaines",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : Interflora, « Guide pratique du fleuriste », 30 mai 2024, p. 35"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s136-0.1",
+   "debut": 24,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_avion.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s136/w:billet",
+     "text": "Comme un billet d’avion",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "out": "s137+0.8"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s137+1",
+   "debut": 5,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_couple.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s137/w:prix",
+     "text": "Plus de monde, plus cher",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s138-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.1,
+   "src": "assets/v_mobile.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s138",
+     "kicker": "UN BOUQUET SUR INTERNET",
+     "title": "73,80 €"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s140-0.1",
+   "fond": "assets/ph_petales.jpg",
+   "largeur": 1500,
+   "hauteur": 780,
+   "dy": -70,
+   "src": "assets/i_fleur.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s142/w:trentesix",
+     "text": "Fleurs et fleuriste : 36,90 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : Interflora, « Guide pratique du fleuriste », 30 mai 2024, p. 36"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s143-0.1",
+   "fond": "assets/ph_petales.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s143",
+     "text": "L’AUTRE MOITIÉ",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s144",
+       "text": "Marketing : 13,90 €"
+      },
+      {
+       "at": "s145",
+       "text": "Marge d’Interflora : 11,30 €"
+      },
+      {
+       "at": "s146",
+       "text": "Livraison : 11,70 €"
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "at": "s147",
+     "text": "= 36,90 €",
+     "pos": [
+      1500,
+      560
+     ],
+     "size": 130,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Interflora, « Guide pratique du fleuriste », 30 mai 2024, p. 36"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s148-0.1",
+   "fond": "assets/ph_petales.jpg",
+   "elements": [
+    {
+     "type": "repartition",
+     "at": "s148-0.1",
+     "y": 350,
+     "kicker": "UN BOUQUET À 73,80 € COMMANDÉ EN LIGNE",
+     "title": "Où va votre argent",
+     "unit": " €",
+     "decimals": 1,
+     "items": [
+      {
+       "at": "s148",
+       "value": 14.8,
+       "label": "Fleurs"
+      },
+      {
+       "at": "s148+0.4",
+       "value": 22.1,
+       "label": "Fleuriste"
+      },
+      {
+       "at": "s148+0.8",
+       "value": 13.9,
+       "label": "Marketing"
+      },
+      {
+       "at": "s148+1.2",
+       "value": 11.3,
+       "label": "Interflora"
+      },
+      {
+       "at": "s148+1.6",
+       "value": 11.7,
+       "label": "Livraison",
+       "color": [
+        60,
+        57,
+        55
+       ]
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Interflora, « Guide pratique du fleuriste », 30 mai 2024, p. 36 (montants TTC)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s149-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_ordi.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s150/w:google",
+     "text": "De la publicité",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s151-0.1",
+   "fond": "assets/ph_petales.jpg",
+   "largeur": 1550,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s151/w:deux-0.2",
+   "src": "assets/i_clic.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s151/w:deux",
+     "text": "2 € le clic",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 80
+    },
+    {
+     "type": "source",
+     "text": "Source : Interflora, « Guide pratique du fleuriste », 30 mai 2024, p. 34"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s152-0.1",
+   "debut": 6,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_mobile.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s152/w:cliquez",
+     "text": "Vous cliquez…",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "out": "s153"
+    },
+    {
+     "type": "texte",
+     "at": "s153/w:prix",
+     "text": "… et vous payez la publicité",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s154-0.1",
+   "fond": "assets/ph_etal.jpg",
+   "largeur": 1500,
+   "hauteur": 660,
+   "dy": -60,
+   "src": "assets/i_titre.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s154/w:deux",
+     "text": "Chiffres de 2024",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 60
+    },
+    {
+     "type": "source",
+     "text": "Source : Interflora, « Guide pratique du fleuriste », 30 mai 2024, p. 36"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s155-0.1",
+   "fond": "assets/ph_etal.jpg",
+   "largeur": 1560,
+   "hauteur": 760,
+   "dy": -90,
+   "src": "assets/i_couv.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s156",
+     "text": "Pas pour vous.",
+     "pos": [
+      960,
+      960
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s157-0.2",
+   "debut": 5,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.4,
+   "impact": true,
+   "src": "assets/v_carte.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s157",
+     "text": "Et pour vous ?",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 150,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s158-0.1",
+   "fond": "assets/ph_etal.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s158",
+     "kicker": "MÊME BUDGET, MÊME ROSE (70 CM)",
+     "title": "73,80 € de roses rouges",
+     "premiere": 0.4,
+     "hauteur": 130,
+     "y": 410,
+     "colonnes": [
+      "Qui",
+      "Fleurs",
+      "Roses"
+     ],
+     "lignes": [
+      {
+       "at": "s161",
+       "cells": [
+        "Thomas : en ligne, 12 février",
+        "14,80 €",
+        "4 à 5"
+       ]
+      },
+      {
+       "at": "s164",
+       "cells": [
+        "Julie : fleuriste, 24 février",
+        "29,60 €",
+        "19"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "at": "s159",
+     "text": "Hypothèses : prix de Rungis + TVA 10 % (3,08 € et 1,54 € la rose), tout le budget fleurs en roses,",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 32,
+     "weight": "medium",
+     "color": "clair",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s159+0.2",
+     "text": "même partage fleurs / fleuriste que dans le guide (40 % / 60 %), sans marketing ni livraison pour Julie",
+     "pos": [
+      960,
+      938
+     ],
+     "size": 32,
+     "weight": "medium",
+     "color": "clair",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business, d’après Interflora (2024) et FranceAgriMer (2026)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s170-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_vieux.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s170/w:quatre",
+     "text": "4 fois plus de roses",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s172-0.1",
+   "debut": 13,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_seaux.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s172/w:ordre",
+     "text": "Un ordre de grandeur",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s174-0.1",
+   "debut": 10,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.3,
+   "src": "assets/v_petales.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s174/w:date-0.2",
+     "text": "Une date et un clic",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s175-0.2",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "impact": true,
+   "src": "assets/v_main2.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s175/w:trois",
+     "text": "3 réflexes pour le 14 février",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s176-0.1",
+   "debut": 16,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.1,
+   "src": "assets/v_jardinier.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s176",
+     "kicker": "RÉFLEXE N°1",
+     "title": "Appelez directement un fleuriste"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s180-0.1",
+   "debut": 7,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.1,
+   "src": "assets/v_fleuriste.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s180",
+     "kicker": "RÉFLEXE N°2",
+     "title": "Changez de fleur"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s182-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.25,
+   "src": "assets/ph_etal.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s182",
+     "text": "Anémone, renoncule",
+     "pos": [
+      960,
+      840
+     ],
+     "size": 78,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s182/w:cultive-0.3",
+     "text": "De saison, cultivées en France",
+     "pos": [
+      960,
+      945
+     ],
+     "size": 56,
+     "weight": "bold",
+     "color": "clair",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : VALHOR, 29 janvier 2026 et plan de souveraineté 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s183-0.1",
+   "debut": 5,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_livreur.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s183/w:lorigine",
+     "text": "Demandez l’origine",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s184-0.1",
+   "fond": "assets/ph_petales.jpg",
+   "largeur": 1300,
+   "hauteur": 640,
+   "dy": -90,
+   "src": "assets/w_101_titre.png",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s184",
+     "kicker": "RÉFLEXE N°3",
+     "title": "Comparez les longueurs"
+    },
+    {
+     "type": "source",
+     "text": "Source : interflora.fr, 23 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s187-0.1",
+   "fond": "assets/ph_petales.jpg",
+   "largeur": 1400,
+   "hauteur": 740,
+   "dy": -60,
+   "entourer": "s187/w:petits-0.3",
+   "src": "assets/w_101.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s187/w:quarante",
+     "text": "Petits boutons, 40 cm",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 68
+    },
+    {
+     "type": "source",
+     "text": "Source : interflora.fr, 23 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s189-0.2",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.3,
+   "impact": true,
+   "src": "assets/v_bague.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s189/w:fleurs",
+     "text": "Des fleurs ?",
+     "pos": [
+      960,
+      840
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s190/w:date",
+     "text": "Une date.",
+     "pos": [
+      960,
+      960
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s191-0.2",
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.25,
+   "src": "assets/ph_banc.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s191/w:combien",
+     "text": "Votre dernier bouquet : combien ?",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s192",
+     "text": "Et combien de jours a-t-il tenu ?",
+     "pos": [
+      960,
+      960
+     ],
+     "size": 50,
+     "weight": "medium",
+     "color": "clair"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s194-0.1",
+   "fond": "assets/ph_petales.jpg",
+   "largeur": 1560,
+   "hauteur": 760,
+   "dy": -90,
+   "src": "assets/r_site.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s194/w:abonnezvous",
+     "text": "Abonnez-vous",
+     "pos": [
+      960,
+      960
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s195-0.2",
+   "debut": 10,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.3,
+   "src": "assets/v_rue.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s195/w:parfum",
+     "text": "Votre parfum de marque",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  }
+ ]
+}
