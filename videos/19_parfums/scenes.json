@@ -1,0 +1,3337 @@
+{
+ "accent": [
+  200,
+  160,
+  255
+ ],
+ "scenes": [
+  {
+   "type": "video",
+   "start": "s0-0.8",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_spray.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s0/w:cent-0.2",
+     "text": "100 € le flacon",
+     "pos": [
+      960,
+      820
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s0/w:environ",
+     "text": "≈ 1 € de parfum",
+     "pos": [
+      960,
+      940
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s0/w:parfum+2.6",
+   "fond": "assets/ph_vanille.jpg",
+   "largeur": 1500,
+   "hauteur": 760,
+   "dy": -60,
+   "entourer": "s1",
+   "src": "assets/g_46.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s1/w:givaudan",
+     "text": "4 à 6 % du coût de fabrication",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : Givaudan, présentation aux investisseurs, juillet-octobre 2018, p. 3"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s2-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_reunion2.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s2/w:investisseurs-0.3",
+     "text": "Écrit pour les investisseurs",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s3-0.1",
+   "fond": "assets/ph_fruits.jpg",
+   "largeur": 1560,
+   "hauteur": 900,
+   "dy": -10,
+   "src": "assets/ip_mont.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s4/w:fabriqué-0.3",
+     "text": "Pas fabriqué",
+     "pos": [
+      1610,
+      480
+     ],
+     "size": 58,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "texte",
+     "at": "s4/w:fabriqué-0.2",
+     "text": "par Montblanc",
+     "pos": [
+      1610,
+      560
+     ],
+     "size": 58,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Interparfums, rapport annuel 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s5-0.1",
+   "fond": "assets/ph_fruits.jpg",
+   "largeur": 1560,
+   "hauteur": 900,
+   "dy": -10,
+   "src": "assets/ip_lacoste.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s5/w:non-0.2",
+     "text": "Pas fabriqué",
+     "pos": [
+      1610,
+      480
+     ],
+     "size": 58,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s5/w:non-0.1",
+     "text": "par Lacoste",
+     "pos": [
+      1610,
+      560
+     ],
+     "size": 58,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Interparfums, rapport annuel 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s6-0.1",
+   "fond": "assets/ph_fruits.jpg",
+   "largeur": 1560,
+   "hauteur": 900,
+   "dy": -10,
+   "src": "assets/ip_coach.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Interparfums, rapport annuel 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s7-0.1",
+   "fond": "assets/ph_fruits.jpg",
+   "largeur": 1560,
+   "hauteur": 900,
+   "dy": -10,
+   "src": "assets/ip_choo.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Interparfums, rapport annuel 2025"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s9-0.1",
+   "impact": true,
+   "fond": "assets/ph_cour.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s9",
+     "text": "La même entreprise",
+     "pos": [
+      960,
+      480
+     ],
+     "size": 120,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s10+0.2",
+     "text": "Son nom ? Vous ne le connaissez sans doute pas.",
+     "pos": [
+      960,
+      640
+     ],
+     "size": 48,
+     "weight": "bold",
+     "color": "clair",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s11-0.1",
+   "fond": "assets/ph_entrepot.jpg",
+   "largeur": 1650,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s11",
+   "src": "assets/ip_usine.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s11/w:dusine-0.2",
+     "text": "Pas d’usine",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 74
+    },
+    {
+     "type": "source",
+     "text": "Source : Interparfums, rapport annuel 2025, p. 104"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s12-0.1",
+   "impact": true,
+   "fond": "assets/ph_flacon.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s12/w:quatrevingtdixneuf-0.3",
+     "text": "99 €",
+     "pos": [
+      960,
+      480
+     ],
+     "size": 260,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "texte",
+     "at": "s12/w:autres",
+     "text": "Où passent-ils ?",
+     "pos": [
+      960,
+      700
+     ],
+     "size": 70,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s13-0.1",
+   "fond": "assets/ph_rayon.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s13",
+     "text": "LES SUSPECTS",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s13",
+       "text": "La marque"
+      },
+      {
+       "at": "s14",
+       "text": "Ceux qui font le parfum"
+      },
+      {
+       "at": "s15",
+       "text": "La publicité"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s17-0.1",
+   "fond": "assets/ph_cour.jpg",
+   "largeur": 1560,
+   "hauteur": 900,
+   "dy": -10,
+   "src": "assets/c_titre.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s17/w:cent",
+     "text": "133 pages",
+     "pos": [
+      1560,
+      420
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "ambre",
+     "out": "s17/w:millions-0.2"
+    },
+    {
+     "type": "texte",
+     "at": "s17/w:millions",
+     "text": "Chanel, Dior,",
+     "pos": [
+      1560,
+      420
+     ],
+     "size": 62,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s17/w:millions+0.1",
+     "text": "Sephora…",
+     "pos": [
+      1560,
+      500
+     ],
+     "size": 62,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Conseil de la concurrence, décision n° 06-D-04 du 13 mars 2006"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s18-0.2",
+   "debut": 0.5,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.1,
+   "impact": true,
+   "src": "assets/v_rayon.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s18",
+     "kicker": "QUI FABRIQUE ?",
+     "title": "Le nom que vous ne connaissez pas"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s19-0.1",
+   "fond": "assets/ph_cour.jpg",
+   "largeur": 1560,
+   "hauteur": 900,
+   "dy": -10,
+   "src": "assets/ip_couv.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Interparfums, rapport annuel 2025"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s20-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.15,
+   "src": "assets/ph_cour.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s20/w:paris-0.3",
+     "text": "Paris",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "source",
+     "text": "Photo : rapport annuel Interparfums 2025"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s21-0.1",
+   "fond": "assets/ph_fruits.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s21/w:huit-0.2",
+     "text": "899 M€",
+     "pos": [
+      960,
+      480
+     ],
+     "size": 230,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s21/w:parfums-0.2",
+     "text": "de parfums vendus en 2025",
+     "pos": [
+      960,
+      680
+     ],
+     "size": 56,
+     "weight": "bold",
+     "color": "clair",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Interparfums, rapport annuel 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s22-0.1",
+   "fond": "assets/ph_fruits.jpg",
+   "largeur": 1650,
+   "hauteur": 700,
+   "dy": -60,
+   "entourer": "s23-0.1",
+   "src": "assets/ip_marques.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s23",
+     "text": "Jimmy Choo : 228 M€",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 68,
+     "out": "s24-0.1"
+    },
+    {
+     "type": "cartouche",
+     "at": "s24",
+     "text": "Coach : 200 M€",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 68,
+     "out": "s25-0.1",
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s25",
+     "text": "Montblanc : 193 M€",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 68,
+     "out": "s26-0.1",
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s26",
+     "text": "Lacoste : 95 M€",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 68,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Interparfums, rapport annuel 2025, p. 168"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s27-0.1",
+   "fond": "assets/ph_vanille.jpg",
+   "largeur": 1560,
+   "hauteur": 900,
+   "dy": -10,
+   "src": "assets/ip_karl.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Interparfums, rapport annuel 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s27/w:kate-0.1",
+   "fond": "assets/ph_vanille.jpg",
+   "largeur": 1560,
+   "hauteur": 900,
+   "dy": -10,
+   "src": "assets/ip_kate.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Interparfums, rapport annuel 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s27/w:moncler-0.1",
+   "fond": "assets/ph_vanille.jpg",
+   "largeur": 1560,
+   "hauteur": 900,
+   "dy": -10,
+   "src": "assets/ip_monc.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Interparfums, rapport annuel 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s27/w:van-0.1",
+   "fond": "assets/ph_vanille.jpg",
+   "largeur": 1560,
+   "hauteur": 900,
+   "dy": -10,
+   "src": "assets/ip_vanc.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Interparfums, rapport annuel 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s28-0.1",
+   "fond": "assets/ph_cour.jpg",
+   "largeur": 1560,
+   "hauteur": 900,
+   "dy": -10,
+   "src": "assets/ip_nomont.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Interparfums, rapport annuel 2025, p. 44"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s29-0.1",
+   "fond": "assets/ph_cour.jpg",
+   "largeur": 1500,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s29/w:fabrication-0.2",
+   "src": "assets/ip_mb.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s30",
+     "text": "Création, fabrication, distribution",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 60
+    },
+    {
+     "type": "source",
+     "text": "Source : Interparfums, rapport annuel 2025, p. 44"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s31-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_signature.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s31/w:nom-0.3",
+     "text": "La marque prête son nom",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s33-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.25,
+   "src": "assets/ph_entrepot.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s33",
+     "text": "Où est l’usine ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 96,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "source",
+     "text": "Photo : rapport annuel Interparfums 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s34-0.1",
+   "fond": "assets/ph_entrepot.jpg",
+   "largeur": 1700,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s35/w:dusine",
+   "src": "assets/ip_usine.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s35/w:soustraite",
+     "text": "« sous-traite toute sa fabrication »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 60
+    },
+    {
+     "type": "source",
+     "text": "Source : Interparfums, rapport annuel 2025, p. 104"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s36-0.1",
+   "fond": "assets/ph_vanille.jpg",
+   "largeur": 1450,
+   "hauteur": 700,
+   "dy": -60,
+   "entourer": "s37",
+   "src": "assets/ip_verre.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s36/w:centaine",
+     "text": "≈ 100 sous-traitants",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66,
+     "out": "s37"
+    },
+    {
+     "type": "cartouche",
+     "at": "s37/w:concentré-0.2",
+     "text": "Le parfum arrive en concentré",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Interparfums, rapport annuel 2025, p. 11"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s38-0.1",
+   "debut": 0.2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_miroir.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s39/w:légal",
+     "text": "Légal, et écrit",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s40-0.1",
+   "debut": 7,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_rayon.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s40",
+     "text": "Mauvaise qualité ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "out": "s41"
+    },
+    {
+     "type": "texte",
+     "at": "s41+0.05",
+     "text": "Rien ne le dit.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s42-0.1",
+   "fond": "assets/ph_entrepot.jpg",
+   "largeur": 1500,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s42/w:lessentiel-0.2",
+   "src": "assets/ip_norm.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s42/w:normandie-0.2",
+     "text": "Des usines en Normandie",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 64
+    },
+    {
+     "type": "source",
+     "text": "Source : Interparfums, rapport annuel 2025, p. 97"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s43-0.1",
+   "fond": "assets/ph_cour.jpg",
+   "largeur": 1300,
+   "hauteur": 760,
+   "dy": -60,
+   "src": "assets/w_gucci_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : loreal.com, 7 juillet 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s46-0.1",
+   "fond": "assets/ph_cour.jpg",
+   "largeur": 1650,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s46",
+   "src": "assets/w_gucci.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s47-0.3",
+     "text": "L’Oréal, pour 50 ans",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 68
+    },
+    {
+     "type": "source",
+     "text": "Source : loreal.com, 7 juillet 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s48-0.1",
+   "fond": "assets/ph_fruits.jpg",
+   "largeur": 1500,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s49",
+   "src": "assets/l_six.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s49/w:presque",
+     "text": "Dior, Guerlain : leurs propres usines",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 58
+    },
+    {
+     "type": "source",
+     "text": "Source : LVMH, document d’enregistrement universel 2023, p. 25"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s50-0.1",
+   "debut": 3.4,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_rayon.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s50/w:rien-0.2",
+     "text": "Dans le rayon : rien",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s51-0.1",
+   "impact": true,
+   "fond": "assets/ph_flacon.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s51+0.2",
+     "text": "100 €",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 280,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s52-0.3",
+   "impact": true,
+   "fond": "assets/ph_fruits.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s52",
+     "text": "SUSPECT N°1",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s52+0.3",
+     "text": "La marque ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 104,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s53-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_marche.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s55/w:encaisse-0.3",
+     "text": "C’est elle qui encaisse ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s56-0.1",
+   "fond": "assets/ph_cour.jpg",
+   "largeur": 1650,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s57/w:concède",
+   "src": "assets/ip_lic.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s58/w:redevance-0.2",
+     "text": "Une redevance sur les ventes",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : Interparfums, rapport annuel 2025, p. 64"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s59-0.1",
+   "fond": "assets/ph_fruits.jpg",
+   "largeur": 1550,
+   "hauteur": 740,
+   "dy": -60,
+   "entourer": "s60/w:soixanteseize-0.3",
+   "src": "assets/ip_com.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s60/w:soixanteseize",
+     "text": "76 M€ de redevances",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70
+    },
+    {
+     "type": "source",
+     "text": "Source : Interparfums, rapport annuel 2025, p. 168"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s61-0.1",
+   "fond": "assets/ph_flacon.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s61/w:huit-0.2",
+     "text": "8,40 €",
+     "pos": [
+      960,
+      470
+     ],
+     "size": 230,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "texte",
+     "at": "s61/w:huit+0.3",
+     "text": "pour la marque, sur 100 € vendus par Interparfums",
+     "pos": [
+      960,
+      660
+     ],
+     "size": 48,
+     "weight": "bold",
+     "color": "clair",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business : 76,0 M€ ÷ 899,4 M€ = 8,4 %"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s62-0.1",
+   "debut": 6,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_bureau.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s63/w:belle-0.2",
+     "text": "Une belle affaire",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "out": "s64-0.05"
+    },
+    {
+     "type": "texte",
+     "at": "s64",
+     "text": "Mais pas 100 €",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s65-0.3",
+   "impact": true,
+   "fond": "assets/ph_fruits.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s65",
+     "text": "SUSPECT N°2",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s65+0.3",
+     "text": "Ceux qui font le parfum ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 104,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s66-0.1",
+   "fond": "assets/ph_vanille.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s66/w:givaudan-0.1",
+     "text": "Givaudan",
+     "pos": [
+      960,
+      330
+     ],
+     "size": 120,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s66/w:iff-0.1",
+     "text": "IFF",
+     "pos": [
+      960,
+      510
+     ],
+     "size": 120,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s66/w:firmenich-0.1",
+     "text": "Firmenich",
+     "pos": [
+      960,
+      690
+     ],
+     "size": 120,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s67/w:jamais-0.3",
+     "text": "Presque jamais sur la boîte",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 48,
+     "weight": "bold",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s68-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.2,
+   "src": "assets/ph_vanille.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s68/w:composent-0.2",
+     "text": "Ce sont eux qui composent",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "source",
+     "text": "Photo : rapport annuel Interparfums 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s69-0.1",
+   "fond": "assets/ph_cour.jpg",
+   "largeur": 1300,
+   "hauteur": 800,
+   "dy": -50,
+   "src": "assets/w_ec_titre.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s70/w:quatre",
+     "text": "472 M€ d’amende",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 74
+    },
+    {
+     "type": "source",
+     "text": "Source : Commission européenne, communiqué IP/26/2574, 25 novembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s71-0.1",
+   "fond": "assets/ph_rayon.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s71/w:lessive-0.2",
+     "text": "Lessive, savon",
+     "pos": [
+      960,
+      470
+     ],
+     "size": 130,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s71/w:savon",
+     "text": "l’essentiel de l’affaire",
+     "pos": [
+      960,
+      630
+     ],
+     "size": 50,
+     "weight": "bold",
+     "color": "clair",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Commission européenne, communiqué IP/26/2574, 25 novembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s72-0.1",
+   "fond": "assets/ph_cour.jpg",
+   "largeur": 1550,
+   "hauteur": 740,
+   "dy": -60,
+   "entourer": "s72/w:parfois-0.2",
+   "src": "assets/w_ecfine.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s72/w:personnels-0.3",
+     "text": "Et parfois, les parfums personnels",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 60
+    },
+    {
+     "type": "source",
+     "text": "Source : Commission européenne, communiqué IP/26/2574, 25 novembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s73-0.1",
+   "fond": "assets/ph_cour.jpg",
+   "largeur": 1550,
+   "hauteur": 740,
+   "dy": -60,
+   "entourer": "s73/w:objectifs-0.3",
+   "src": "assets/w_echausse.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Commission européenne, communiqué IP/26/2574, 25 novembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s74-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_bureau.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s74",
+     "text": "Coupable ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "out": "s75-0.05"
+    },
+    {
+     "type": "texte",
+     "at": "s75",
+     "text": "Pas si vite.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s76-0.1",
+   "fond": "assets/ph_vanille.jpg",
+   "largeur": 1560,
+   "hauteur": 900,
+   "dy": -10,
+   "src": "assets/g_page.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Givaudan, présentation aux investisseurs, juillet-octobre 2018, p. 3"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s77-0.1",
+   "fond": "assets/ph_vanille.jpg",
+   "largeur": 1500,
+   "hauteur": 760,
+   "dy": -60,
+   "entourer": "s77/w:quatre-0.3",
+   "src": "assets/g_46.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s77/w:quatre",
+     "text": "4 à 6 % du coût de fabrication",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : Givaudan, présentation aux investisseurs, juillet-octobre 2018, p. 3"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s78-0.1",
+   "fond": "assets/ph_flacon.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s78",
+     "text": "Du prix en magasin ? Non.",
+     "pos": [
+      960,
+      440
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "clair"
+    },
+    {
+     "type": "texte",
+     "at": "s79",
+     "text": "Du coût de fabrication.",
+     "pos": [
+      960,
+      600
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s80-0.1",
+   "fond": "assets/ph_vanille.jpg",
+   "largeur": 1600,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s80",
+   "src": "assets/g_txt.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s80/w:mineure",
+     "text": "« very minor portion » : très mineure",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 58
+    },
+    {
+     "type": "source",
+     "text": "Source : Givaudan, présentation aux investisseurs, juillet-octobre 2018, p. 3"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s81-0.1",
+   "fond": "assets/ph_vanille.jpg",
+   "largeur": 1100,
+   "hauteur": 860,
+   "dy": -20,
+   "entourer": "s81/w:lodeur",
+   "src": "assets/g_scent.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s81/w:lodeur",
+     "text": "78 %",
+     "pos": [
+      1710,
+      430
+     ],
+     "size": 120,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "texte",
+     "at": "s81/w:lodeur+0.2",
+     "text": "du choix : l’odeur",
+     "pos": [
+      1710,
+      550
+     ],
+     "size": 36,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Givaudan, présentation aux investisseurs, juillet-octobre 2018, p. 3 (étude AC Nielsen, Europe)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s82-0.1",
+   "debut": 10,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_spray.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s83/w:lalcool-0.2",
+     "text": "Surtout de l’alcool",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s84-0.1",
+   "fond": "assets/ph_rayon.jpg",
+   "largeur": 1400,
+   "hauteur": 740,
+   "dy": -60,
+   "entourer": "s84",
+   "src": "assets/w_alcool.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s84/w:quatrevingts",
+     "text": "≈ 80 % d’alcool",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70
+    },
+    {
+     "type": "source",
+     "text": "Source : quechoisir.org, 14 mai 2025"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s85-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_carte.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s85/w:ticket-0.4",
+     "text": "Presque rien sur votre ticket",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s86-0.1",
+   "fond": "assets/ph_rayon.jpg",
+   "largeur": 1400,
+   "hauteur": 740,
+   "dy": -60,
+   "entourer": "s86/w:miss-0.2",
+   "src": "assets/w_hausse.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s86/w:vingtneuf-0.2",
+     "text": "Miss Dior : + 29 %",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 68,
+     "out": "s87-0.05"
+    },
+    {
+     "type": "cartouche",
+     "at": "s87/w:trentedeux-0.3",
+     "text": "N° 5 de Chanel : + 32 %",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 68
+    },
+    {
+     "type": "source",
+     "text": "Source : quechoisir.org, 14 mai 2025 (2019-2025)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s88-0.1",
+   "fond": "assets/ph_rayon.jpg",
+   "largeur": 1400,
+   "hauteur": 740,
+   "dy": -60,
+   "entourer": "s88/w:matières-0.2",
+   "src": "assets/w_energie.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : quechoisir.org, 14 mai 2025"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s89-0.3",
+   "impact": true,
+   "fond": "assets/ph_fruits.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s89",
+     "text": "SUSPECT N°3",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s89+0.3",
+     "text": "La publicité ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 104,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s90-0.1",
+   "fond": "assets/ph_cour.jpg",
+   "largeur": 1560,
+   "hauteur": 900,
+   "dy": -10,
+   "src": "assets/ip_mont.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Interparfums, rapport annuel 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s90/w:films-0.1",
+   "fond": "assets/ph_cour.jpg",
+   "largeur": 1560,
+   "hauteur": 900,
+   "dy": -10,
+   "src": "assets/ip_choo.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Interparfums, rapport annuel 2025"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s91-0.1",
+   "debut": 5,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_ordi.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s91/w:paie-0.2",
+     "text": "Quelqu’un paie.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s92-0.1",
+   "fond": "assets/ph_fruits.jpg",
+   "largeur": 1600,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s92/w:cent-0.2",
+   "src": "assets/ip_21.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s92/w:cent",
+     "text": "192 M€ de publicité",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70,
+     "out": "s93-0.05"
+    },
+    {
+     "type": "cartouche",
+     "at": "s93/w:vingt",
+     "text": "Plus de 21 % des ventes",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 68,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Interparfums, rapport annuel 2025, p. 69"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s94-0.1",
+   "fond": "assets/ph_flacon.jpg",
+   "elements": [
+    {
+     "type": "barres",
+     "y": 410,
+     "at": "s94-0.1",
+     "kicker": "SUR 100 € VENDUS PAR INTERPARFUMS",
+     "title": "Publicité, marque, parfum",
+     "unit": " €",
+     "decimals": 1,
+     "items": [
+      {
+       "at": "s94",
+       "value": 21.3,
+       "unit": " €",
+       "label": "Publicité"
+      },
+      {
+       "at": "s94/w:marques-0.4",
+       "value": 8.4,
+       "unit": " €",
+       "label": "La marque"
+      },
+      {
+       "at": "s95/w:parfum-0.3",
+       "value": 1.8,
+       "unit": " €",
+       "label": "Le parfum"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business, d’après Interparfums (2025) et Givaudan (2018) : 5 % de 35,3 €"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s96-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.3,
+   "src": "assets/v_couple.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s96/w:un-0.1",
+     "text": "1 € dans l’odeur",
+     "pos": [
+      960,
+      820
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "clair"
+    },
+    {
+     "type": "texte",
+     "at": "s96/w:dix-0.2",
+     "text": "> 10 € pour vous donner envie",
+     "pos": [
+      960,
+      940
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s97-0.1",
+   "fond": "assets/ph_cour.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s98",
+     "text": "LA PART D’INTERPARFUMS",
+     "pos": [
+      130,
+      190
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 300,
+     "items": [
+      {
+       "at": "s99",
+       "text": "Fabrication"
+      },
+      {
+       "at": "s99/w:publicité",
+       "text": "Publicité"
+      },
+      {
+       "at": "s99/w:redevance",
+       "text": "Redevance"
+      },
+      {
+       "at": "s99/w:salaires",
+       "text": "Salaires et bénéfice"
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "at": "s100",
+     "text": "≠ 100 €",
+     "pos": [
+      1500,
+      560
+     ],
+     "size": 140,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s101-0.3",
+   "debut": 6,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "impact": true,
+   "src": "assets/v_marche.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s101/w:étape-0.2",
+     "text": "L’étape qu’on ne vous montre pas",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s103-0.1",
+   "fond": "assets/ph_cour.jpg",
+   "largeur": 1300,
+   "hauteur": 900,
+   "dy": -10,
+   "src": "assets/w_adlc_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : autoritedelaconcurrence.fr, communiqué du 14 mars 2006"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s104-0.1",
+   "fond": "assets/ph_cour.jpg",
+   "largeur": 1560,
+   "hauteur": 900,
+   "dy": -10,
+   "src": "assets/c_titre.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s104/w:mars-0.2",
+     "text": "Mars 2006",
+     "pos": [
+      1560,
+      460
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "source",
+     "text": "Source : Conseil de la concurrence, décision n° 06-D-04 du 13 mars 2006"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s106-0.2",
+   "impact": true,
+   "fond": "assets/ph_fruits.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s106-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 170,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s107-0.1",
+   "fond": "assets/ph_cour.jpg",
+   "largeur": 1780,
+   "hauteur": 700,
+   "dy": -40,
+   "entourer": "s107",
+   "src": "assets/c_21.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s107",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      95
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "cartouche",
+     "at": "s108/w:voisin-0.2",
+     "text": "Prix de gros × 2",
+     "pos": [
+      960,
+      945
+     ],
+     "size": 78
+    },
+    {
+     "type": "source",
+     "text": "Source : Conseil de la concurrence, décision n° 06-D-04 du 13 mars 2006, p. 11"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s109-0.1",
+   "fond": "assets/ph_cour.jpg",
+   "largeur": 1720,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s110/w:virgule-0.4",
+   "src": "assets/c_chanel.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s110/w:virgule-0.2",
+     "text": "Chanel : × 1,99",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 74
+    },
+    {
+     "type": "source",
+     "text": "Source : Conseil de la concurrence, décision n° 06-D-04 du 13 mars 2006, p. 15"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s111-0.1",
+   "fond": "assets/ph_cour.jpg",
+   "largeur": 1650,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s111",
+   "src": "assets/c_lanc.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s111/w:virgule-0.2",
+     "text": "Lancôme : × 1,9 environ",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70
+    },
+    {
+     "type": "source",
+     "text": "Source : Conseil de la concurrence, décision n° 06-D-04 du 13 mars 2006, p. 33"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s112-0.1",
+   "fond": "assets/ph_flacon.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s112/w:cent-0.2",
+     "text": "100 €",
+     "pos": [
+      500,
+      480
+     ],
+     "size": 170,
+     "weight": "black",
+     "color": "clair"
+    },
+    {
+     "type": "texte",
+     "at": "s112/w:cent",
+     "text": "dans le magasin",
+     "pos": [
+      500,
+      620
+     ],
+     "size": 44,
+     "weight": "bold",
+     "color": "clair",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s112/w:parti-0.1",
+     "text": "50 €",
+     "pos": [
+      1420,
+      480
+     ],
+     "size": 210,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s112/w:cinquante",
+     "text": "au départ",
+     "pos": [
+      1420,
+      630
+     ],
+     "size": 44,
+     "weight": "bold",
+     "color": "clair",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business : multiplicateur de 2"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s113-0.1",
+   "fond": "assets/ph_rayon.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s113/w:dixsept-0.2",
+     "text": "17 €",
+     "pos": [
+      500,
+      480
+     ],
+     "size": 170,
+     "weight": "black",
+     "color": "clair"
+    },
+    {
+     "type": "texte",
+     "at": "s113/w:dixsept",
+     "text": "de TVA",
+     "pos": [
+      500,
+      620
+     ],
+     "size": 46,
+     "weight": "bold",
+     "color": "clair",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s114-0.05",
+     "text": "33 €",
+     "pos": [
+      1420,
+      480
+     ],
+     "size": 230,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    },
+    {
+     "type": "texte",
+     "at": "s114/w:magasin-0.2",
+     "text": "pour le magasin",
+     "pos": [
+      1420,
+      640
+     ],
+     "size": 46,
+     "weight": "bold",
+     "color": "clair",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business : 100 € ÷ 1,20 = 83,30 € hors taxe, moins 50 €"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s115-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_rue.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s115/w:plus-0.2",
+     "text": "Le plus gros morceau",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s116-0.1",
+   "fond": "assets/ph_fruits.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s116",
+     "text": "QUI PREND LE PLUS ?",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s116",
+       "text": "La marque : non"
+      },
+      {
+       "at": "s116/w:parfum-0.2",
+       "text": "Le parfum : non"
+      },
+      {
+       "at": "s116/w:publicité-0.2",
+       "text": "La publicité : non"
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "at": "s118",
+     "text": "LE RAYON",
+     "pos": [
+      1420,
+      560
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s119-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_mobile.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s119",
+     "text": "Du vol ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "out": "s120"
+    },
+    {
+     "type": "texte",
+     "at": "s120+0.05",
+     "text": "Non.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s121-0.1",
+   "fond": "assets/ph_rayon.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s121",
+     "text": "CE QUE PAIENT CES 33 €",
+     "pos": [
+      130,
+      190
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 300,
+     "items": [
+      {
+       "at": "s121/w:loyer",
+       "text": "Le loyer"
+      },
+      {
+       "at": "s121/w:vendeuses",
+       "text": "Les équipes de vente"
+      },
+      {
+       "at": "s121/w:échantillons",
+       "text": "Les échantillons"
+      },
+      {
+       "at": "s121/w:promotions",
+       "text": "Vos promotions"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s122-0.1",
+   "fond": "assets/ph_cour.jpg",
+   "largeur": 1500,
+   "hauteur": 740,
+   "dy": -60,
+   "entourer": "s124",
+   "src": "assets/w_ppi.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s123/w:fixaient-0.2",
+     "text": "1997-2000 : prix fixé par les marques",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 58,
+     "out": "s124-0.05"
+    },
+    {
+     "type": "cartouche",
+     "at": "s124",
+     "text": "Remise maximum : fixée aussi",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : autoritedelaconcurrence.fr, communiqué du 14 mars 2006"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s125-0.1",
+   "fond": "assets/ph_cour.jpg",
+   "largeur": 1500,
+   "hauteur": 740,
+   "dy": -60,
+   "entourer": "s125/w:police-0.2",
+   "src": "assets/w_police.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s125/w:police",
+     "text": "Une « police des prix »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70
+    },
+    {
+     "type": "source",
+     "text": "Source : autoritedelaconcurrence.fr, communiqué du 14 mars 2006"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s126-0.1",
+   "fond": "assets/ph_cour.jpg",
+   "largeur": 1550,
+   "hauteur": 740,
+   "dy": -60,
+   "entourer": "s126",
+   "src": "assets/w_adlc.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s126/w:trois-0.2",
+     "text": "13 sociétés et 3 chaînes",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 68
+    },
+    {
+     "type": "source",
+     "text": "Source : autoritedelaconcurrence.fr, communiqué du 14 mars 2006"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s127-0.1",
+   "fond": "assets/ph_rayon.jpg",
+   "largeur": 1500,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s127/w:quarante-0.3",
+   "src": "assets/w_cour.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s127/w:quarante",
+     "text": "40 M€ confirmés en 2012",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 68
+    },
+    {
+     "type": "source",
+     "text": "Source : quechoisir.org, 31 janvier 2012"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s128-0.1",
+   "fond": "assets/ph_cour.jpg",
+   "largeur": 1500,
+   "hauteur": 740,
+   "dy": -60,
+   "entourer": "s129/w:permet",
+   "src": "assets/w_surplus.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s129/w:détriment-0.2",
+     "text": "« au détriment du consommateur »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : autoritedelaconcurrence.fr, communiqué du 14 mars 2006"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s130-0.1",
+   "fond": "assets/ph_flacon.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s130-0.1",
+     "kicker": "UN FLACON À 100 € EN MAGASIN",
+     "title": "Où va votre argent",
+     "premiere": 0.72,
+     "hauteur": 84,
+     "y": 385,
+     "colonnes": [
+      "Qui",
+      "Sur 100 €"
+     ],
+     "lignes": [
+      {
+       "at": "s131",
+       "cells": [
+        "Le magasin",
+        "33 €"
+       ],
+       "fort": true
+      },
+      {
+       "at": "s132",
+       "cells": [
+        "La TVA",
+        "17 €"
+       ]
+      },
+      {
+       "at": "s133",
+       "cells": [
+        "La publicité",
+        "11 €"
+       ]
+      },
+      {
+       "at": "s134",
+       "cells": [
+        "La marque sur le flacon",
+        "4 €"
+       ]
+      },
+      {
+       "at": "s135",
+       "cells": [
+        "Frais et bénéfice d’Interparfums",
+        "17 €"
+       ]
+      },
+      {
+       "at": "s136",
+       "cells": [
+        "La fabrication, parfum compris",
+        "18 €"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business (ordre de grandeur : décision 06-D-04 et comptes 2025 d’Interparfums)"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s137-0.1",
+   "impact": true,
+   "fond": "assets/ph_vanille.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s137",
+     "text": "Et le parfum ?",
+     "pos": [
+      960,
+      360
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "clair"
+    },
+    {
+     "type": "texte",
+     "at": "s138-0.05",
+     "text": "≈ 1 €",
+     "pos": [
+      960,
+      600
+     ],
+     "size": 300,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business : 4 à 6 % de 17,60 € = 0,70 à 1,06 €"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s139-0.1",
+   "fond": "assets/ph_cour.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s139",
+     "text": "UN ORDRE DE GRANDEUR",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s140",
+       "text": "Multiplicateur : décision de 2006"
+      },
+      {
+       "at": "s140+1",
+       "text": "Part du parfum : Givaudan, 2018"
+      },
+      {
+       "at": "s140+2",
+       "text": "Comptes : Interparfums, 2025"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s142-0.2",
+   "debut": 5,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.4,
+   "impact": true,
+   "src": "assets/v_carte.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s142",
+     "text": "Et pour vous ?",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 150,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s144-0.1",
+   "fond": "assets/ph_flacon.jpg",
+   "largeur": 1500,
+   "hauteur": 760,
+   "dy": -60,
+   "src": "assets/w_mb.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : montblanc.com, prix relevés le 23 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s145-0.1",
+   "fond": "assets/ph_flacon.jpg",
+   "largeur": 1500,
+   "hauteur": 760,
+   "dy": -60,
+   "entourer": "s146-0.1",
+   "src": "assets/w_mb30.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s146/w:soixantesix-0.2",
+     "text": "30 ml : 66 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 74
+    },
+    {
+     "type": "source",
+     "text": "Source : montblanc.com, prix relevés le 23 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s147-0.1",
+   "fond": "assets/ph_rayon.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s147",
+     "text": "3 × 66 €",
+     "pos": [
+      960,
+      400
+     ],
+     "size": 120,
+     "weight": "black",
+     "color": "clair"
+    },
+    {
+     "type": "texte",
+     "at": "s148/w:cent-0.2",
+     "text": "198 €",
+     "pos": [
+      960,
+      600
+     ],
+     "size": 210,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "texte",
+     "at": "s148/w:quatrevingtdix-0.2",
+     "text": "pour 90 ml",
+     "pos": [
+      960,
+      770
+     ],
+     "size": 56,
+     "weight": "bold",
+     "color": "clair",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business, prix montblanc.com"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s149-0.1",
+   "fond": "assets/ph_flacon.jpg",
+   "largeur": 1500,
+   "hauteur": 760,
+   "dy": -60,
+   "entourer": "s150-0.1",
+   "src": "assets/w_mb100.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s151-0.1",
+     "text": "100 ml : 115 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 74
+    },
+    {
+     "type": "source",
+     "text": "Source : montblanc.com, prix relevés le 23 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s152-0.1",
+   "fond": "assets/ph_fruits.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s152-0.1",
+     "kicker": "MONTBLANC LEGEND ELIXIR",
+     "title": "Le même parfum, deux façons d’acheter",
+     "premiere": 0.44,
+     "hauteur": 130,
+     "y": 410,
+     "colonnes": [
+      "Qui",
+      "Quantité",
+      "Prix payé"
+     ],
+     "lignes": [
+      {
+       "at": "s152+0.3",
+       "cells": [
+        "Marc : 3 petits flacons",
+        "90 ml",
+        "198 €"
+       ]
+      },
+      {
+       "at": "s153",
+       "cells": [
+        "Nadia : 1 grand flacon",
+        "100 ml",
+        "115 €"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "at": "s154/w:quatrevingttrois-0.2",
+     "text": "83 € de moins",
+     "pos": [
+      960,
+      880
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "source",
+     "text": "Source : montblanc.com, prix relevés le 23 décembre 2026 ; hypothèse : Marc rachète 3 fois le petit flacon"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s155-0.1",
+   "debut": 2.2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_miroir.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s155/w:presque-0.2",
+     "text": "Le parfum ? Presque rien.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s156-0.1",
+   "fond": "assets/ph_rayon.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s156",
+     "text": "À CHAQUE PETIT FLACON, VOUS REPAYEZ",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s156+0.4",
+       "text": "Le verre et la boîte"
+      },
+      {
+       "at": "s156+1",
+       "text": "La publicité"
+      },
+      {
+       "at": "s156+1.6",
+       "text": "Le magasin"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s157-0.2",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "impact": true,
+   "src": "assets/v_ordi.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s157/w:trois-0.1",
+     "text": "3 réflexes avant votre prochain parfum",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 66,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s158-0.1",
+   "fond": "assets/ph_rayon.jpg",
+   "largeur": 1500,
+   "hauteur": 640,
+   "dy": -110,
+   "entourer": "s160/w:nom-0.2",
+   "src": "assets/w_reg.png",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s158",
+     "kicker": "RÉFLEXE N°1",
+     "title": "Retournez la boîte"
+    },
+    {
+     "type": "source",
+     "text": "Source : règlement (CE) n° 1223/2009, article 19, eur-lex.europa.eu"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s161-0.1",
+   "debut": 4.5,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_signature.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s161/w:prêté-0.3",
+     "text": "Elle a prêté son nom",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s162-0.1",
+   "fond": "assets/ph_flacon.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s162",
+     "text": "RÉFLEXE N°2",
+     "pos": [
+      960,
+      200
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s163",
+     "text": "Le prix aux 100 ml",
+     "pos": [
+      960,
+      310
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s164/w:deux-0.2",
+     "text": "220 €",
+     "pos": [
+      520,
+      600
+     ],
+     "size": 170,
+     "weight": "black",
+     "color": "clair",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s164/w:deux",
+     "text": "Marc",
+     "pos": [
+      520,
+      740
+     ],
+     "size": 48,
+     "weight": "bold",
+     "color": "clair",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s165/w:cent-0.2",
+     "text": "115 €",
+     "pos": [
+      1400,
+      600
+     ],
+     "size": 210,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s165",
+     "text": "Nadia",
+     "pos": [
+      1400,
+      750
+     ],
+     "size": 48,
+     "weight": "bold",
+     "color": "clair",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business, prix montblanc.com"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s166-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.1,
+   "src": "assets/v_page.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s166",
+     "kicker": "RÉFLEXE N°3",
+     "title": "Comparez les enseignes"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s169-0.1",
+   "fond": "assets/ph_rayon.jpg",
+   "largeur": 1400,
+   "hauteur": 660,
+   "dy": -60,
+   "src": "assets/w_58_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : quechoisir.org, 14 mai 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s170-0.1",
+   "fond": "assets/ph_rayon.jpg",
+   "largeur": 1450,
+   "hauteur": 740,
+   "dy": -60,
+   "entourer": "s170/w:cinquantehuit-0.3",
+   "src": "assets/w_58.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s170/w:cinquantehuit",
+     "text": "Jusqu’à 58 % d’écart",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 72
+    },
+    {
+     "type": "source",
+     "text": "Source : quechoisir.org, 14 mai 2025"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s171-0.1",
+   "fond": "assets/ph_fruits.jpg",
+   "elements": [
+    {
+     "type": "barres",
+     "y": 410,
+     "at": "s171-0.1",
+     "kicker": "UNE TRENTAINE DE FLACONS DE 50 ML",
+     "title": "Plus cher que le site le moins cher",
+     "unit": " %",
+     "decimals": 0,
+     "items": [
+      {
+       "at": "s172/w:nocibé",
+       "value": 9,
+       "unit": " %",
+       "decimals": 0,
+       "label": "Nocibé"
+      },
+      {
+       "at": "s173",
+       "value": 35,
+       "unit": " %",
+       "decimals": 0,
+       "label": "Sephora"
+      },
+      {
+       "at": "s174",
+       "value": 40,
+       "unit": " %",
+       "decimals": 0,
+       "label": "Marionnaud"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : quechoisir.org, 14 mai 2025 (prix en ligne, hors promotions)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s176-0.1",
+   "fond": "assets/ph_rayon.jpg",
+   "largeur": 1450,
+   "hauteur": 740,
+   "dy": -60,
+   "entourer": "s177/w:semblait-0.3",
+   "src": "assets/w_agree.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s176/w:français-0.2",
+     "text": "Des sites français agréés",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : quechoisir.org, 14 mai 2025"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s178-0.2",
+   "debut": 10,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.3,
+   "impact": true,
+   "src": "assets/v_rue.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s178/w:marque-0.2",
+     "text": "Une marque ?",
+     "pos": [
+      960,
+      840
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s179/w:chemin",
+     "text": "Un chemin.",
+     "pos": [
+      960,
+      960
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s180-0.1",
+   "debut": 6.4,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_spray.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s180/w:quel",
+     "text": "Quel parfum portez-vous ?",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s181/w:nom-0.2",
+     "text": "Et quel nom est écrit derrière ?",
+     "pos": [
+      960,
+      960
+     ],
+     "size": 50,
+     "weight": "medium",
+     "color": "clair",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s182-0.1",
+   "fond": "assets/ph_cour.jpg",
+   "largeur": 1560,
+   "hauteur": 760,
+   "dy": -90,
+   "src": "assets/ip_couv.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s182/w:abonnezvous",
+     "text": "Abonnez-vous",
+     "pos": [
+      960,
+      960
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s183-0.2",
+   "debut": 3,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.3,
+   "src": "assets/v_livreur.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s183/w:ikea-0.1",
+     "text": "IKEA",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  }
+ ]
+}
