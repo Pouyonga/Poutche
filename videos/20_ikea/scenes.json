@@ -1,0 +1,3191 @@
+{
+ "accent": [
+  255,
+  219,
+  0
+ ],
+ "scenes": [
+  {
+   "type": "photo",
+   "start": "s0-0.8",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.25,
+   "src": "assets/ph_fleche.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s0/w:surnom-0.3",
+     "text": "Un surnom en interne",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s1-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.3,
+   "src": "assets/v_portefeuille.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s1-0.05",
+     "text": "« Ouvrez le portefeuille »",
+     "pos": [
+      960,
+      880
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s2-0.1",
+   "fond": "assets/ph_nuit.jpg",
+   "largeur": 1560,
+   "hauteur": 900,
+   "dy": -10,
+   "src": "assets/n_page.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : The New Yorker, « House Perfect », 3 octobre 2011"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s3/w:directeur-0.1",
+   "fond": "assets/ph_entree.jpg",
+   "largeur": 1650,
+   "hauteur": 700,
+   "dy": -60,
+   "entourer": "s3/w:directeur+0.2",
+   "src": "assets/n_wallet.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s3/w:dit-0.2",
+     "text": "« Open the Wallet » : ouvrez le portefeuille",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 56
+    },
+    {
+     "type": "source",
+     "text": "Source : The New Yorker, « House Perfect », 3 octobre 2011"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s4-0.1",
+   "debut": 6,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_reunion2.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s4/w:expression-0.3",
+   "fond": "assets/ph_entree.jpg",
+   "largeur": 1650,
+   "hauteur": 700,
+   "dy": -60,
+   "entourer": "s4/w:expression",
+   "src": "assets/n_unplanned.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s4/w:lachat-0.3",
+     "text": "« unplanned purchasing »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70
+    },
+    {
+     "type": "source",
+     "text": "Source : The New Yorker, « House Perfect », 3 octobre 2011"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s5-0.1",
+   "fond": "assets/ph_billy1.jpg",
+   "largeur": 1650,
+   "hauteur": 700,
+   "dy": -85,
+   "src": "assets/p_billy.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s5",
+     "text": "Vous veniez pour ça",
+     "pos": [
+      960,
+      940
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : ikea.com/fr, prix relevés le 23 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s6-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.1,
+   "src": "assets/ph_bougie3.jpg",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Photo : ikea.com"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s6/w:housse-0.2",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.1,
+   "src": "assets/ph_coussin.jpg",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Photo : ikea.com"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s6/w:plante-0.3",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.25,
+   "src": "assets/ph_plante.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s6/w:plastique-0.2",
+     "text": "Vous repartez avec ça",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "source",
+     "text": "Photo : ikea.com"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s7-0.1",
+   "impact": true,
+   "fond": "assets/ph_panneaux.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s7",
+     "text": "LES SUSPECTS",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s8",
+       "text": "Les petits prix"
+      },
+      {
+       "at": "s9",
+       "text": "Le restaurant"
+      },
+      {
+       "at": "s10",
+       "text": "Vous"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s11-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_page.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s12/w:phrase-0.2",
+     "text": "Une phrase",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s13-0.1",
+   "fond": "assets/ph_nuit.jpg",
+   "largeur": 1500,
+   "hauteur": 720,
+   "dy": -100,
+   "src": "assets/c_page.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s13/w:plan-0.2",
+     "text": "La solution est ici",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "source",
+     "text": "Source : ikea.com/fr, plan du magasin de Caen, décembre 2025"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s14-0.2",
+   "debut": 0.3,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.1,
+   "impact": true,
+   "src": "assets/v_magasin.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s14",
+     "kicker": "LE DÉCOR",
+     "title": "56 millions de visites"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s15-0.1",
+   "fond": "assets/ph_facade.jpg",
+   "largeur": 1600,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s15/w:cinquantesix-0.2",
+   "src": "assets/v_56.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s15/w:cinquantesix",
+     "text": "56 millions de visites en magasin",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : pointsdevente.fr, 24 novembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s16-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.25,
+   "src": "assets/ph_cuisine.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s16",
+     "text": "Presque une par habitant",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s18-0.2",
+   "fond": "assets/ph_conseil.jpg",
+   "largeur": 1700,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s18/w:transactions-0.3",
+   "src": "assets/j_src.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : republik-retail.fr, données Joko (paiements par carte), 2024"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s18/w:client-0.2",
+   "fond": "assets/ph_conseil.jpg",
+   "largeur": 1750,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s18/w:trois-0.2",
+   "src": "assets/j_188.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s18/w:trois",
+     "text": "3,5 achats par client et par an",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62,
+     "out": "s19-0.05"
+    },
+    {
+     "type": "cartouche",
+     "at": "s19",
+     "text": "But : 1,6",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : republik-retail.fr, données Joko (paiements par carte), 2024"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s20-0.1",
+   "fond": "assets/ph_conseil.jpg",
+   "largeur": 1700,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s20/w:cent-0.2",
+   "src": "assets/j_joko.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s20/w:cent",
+     "text": "Panier moyen : 188 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70
+    },
+    {
+     "type": "source",
+     "text": "Source : republik-retail.fr, données Joko (paiements par carte), 2024"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s21-0.1",
+   "fond": "assets/ph_sac2.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s21/w:trois-0.2",
+     "text": "3,5",
+     "pos": [
+      960,
+      480
+     ],
+     "size": 300,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "texte",
+     "at": "s22",
+     "text": "achats par an : à retenir pour le calcul",
+     "pos": [
+      960,
+      720
+     ],
+     "size": 52,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s23-0.3",
+   "impact": true,
+   "fond": "assets/ph_fleche.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s23",
+     "text": "SUSPECT N°1",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s23+0.3",
+     "text": "Les petits prix ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 104,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s24-0.1",
+   "fond": "assets/ph_nuit.jpg",
+   "largeur": 1560,
+   "hauteur": 900,
+   "dy": -10,
+   "src": "assets/m_half_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : ikeamuseum.com, « Do you speak hot dog? »"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s26-0.1",
+   "fond": "assets/ph_panneaux.jpg",
+   "largeur": 1600,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s26/w:deux-0.2",
+   "src": "assets/m_half.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s26/w:deux",
+     "text": "Deux fois moins cher qu’en ville",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : ikeamuseum.com, « Do you speak hot dog? »"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s27-0.1",
+   "fond": "assets/ph_panneaux.jpg",
+   "largeur": 1600,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s27/w:oubliez-0.3",
+   "src": "assets/m_forget.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s27/w:oubliez",
+     "text": "« Oubliez ça ! »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 80
+    },
+    {
+     "type": "source",
+     "text": "Source : ikeamuseum.com, « Do you speak hot dog? »"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s28-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.35,
+   "src": "assets/ph_panneaux.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s29",
+     "text": "« D’autres hot-dogs ! »",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s30-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.05,
+   "src": "assets/ph_tasse.jpg",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Photo : ikea.com"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s30/w:serviettes-0.2",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.05,
+   "src": "assets/ph_serviette.jpg",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Photo : ikea.com"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s31-0.1",
+   "fond": "assets/ph_tasse2.jpg",
+   "largeur": 1600,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s31/w:pas-0.2",
+   "src": "assets/m_poche.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s31/w:monnaie-0.3",
+     "text": "La petite monnaie de la poche",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 64
+    },
+    {
+     "type": "source",
+     "text": "Source : ikeamuseum.com, « Do you speak hot dog? »"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s32-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.25,
+   "src": "assets/ph_verres.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s32",
+     "text": "Aujourd’hui",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "source",
+     "text": "Photo : ikea.com"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s33-0.1",
+   "fond": "assets/ph_coussin.jpg",
+   "largeur": 1650,
+   "hauteur": 700,
+   "dy": -85,
+   "entourer": "s33/w:deux-0.2",
+   "src": "assets/p_gurli.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s33/w:deux",
+     "text": "2,99 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 80
+    },
+    {
+     "type": "source",
+     "text": "Source : ikea.com/fr, prix relevés le 23 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s34-0.1",
+   "fond": "assets/ph_boite.jpg",
+   "largeur": 1650,
+   "hauteur": 700,
+   "dy": -85,
+   "entourer": "s34/w:deux-0.2",
+   "src": "assets/p_samla.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s34/w:deux",
+     "text": "2,99 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 80,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : ikea.com/fr, prix relevés le 23 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s35-0.1",
+   "fond": "assets/ph_plante2.jpg",
+   "largeur": 1650,
+   "hauteur": 700,
+   "dy": -85,
+   "entourer": "s35/w:deux-0.2",
+   "src": "assets/p_fejka.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s35/w:deux",
+     "text": "2,99 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 80,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : ikea.com/fr, prix relevés le 23 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s36-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.3,
+   "src": "assets/ph_sac4.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s37-0.05",
+     "text": "On prend.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "source",
+     "text": "Photo : ikea.com"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s38-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.35,
+   "src": "assets/ph_vrac.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s38",
+     "text": "Coupable ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "out": "s39-0.05"
+    },
+    {
+     "type": "texte",
+     "at": "s39",
+     "text": "En partie.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun",
+     "out": "s41-0.1"
+    },
+    {
+     "type": "texte",
+     "at": "s41/w:oui-0.2",
+     "text": "Le prix vous fait dire oui.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Photo : ikea.com"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s42-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.3,
+   "src": "assets/ph_plante2.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s42/w:devant-0.2",
+     "text": "Mais pourquoi êtes-vous devant ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "source",
+     "text": "Photo : ikea.com"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s43-0.3",
+   "impact": true,
+   "fond": "assets/ph_fleche.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s43",
+     "text": "SUSPECT N°2",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s43+0.3",
+     "text": "Le restaurant ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 104,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s44-0.1",
+   "fond": "assets/ph_panneaux.jpg",
+   "largeur": 1650,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s44/w:quatorze-0.2",
+   "src": "assets/v_14.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s44/w:quatorze",
+     "text": "≈ 14 millions de clients servis",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : pointsdevente.fr, 24 novembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s45-0.1",
+   "fond": "assets/ph_panneaux.jpg",
+   "largeur": 1650,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s45/w:trentequatre-0.2",
+   "src": "assets/v_boul.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s45/w:trentequatre",
+     "text": "34 millions de boulettes",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 68,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : pointsdevente.fr, 24 novembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s46-0.1",
+   "fond": "assets/ph_cuisine.jpg",
+   "elements": [
+    {
+     "type": "repartition",
+     "at": "s46-0.1",
+     "kicker": "IKEA EN FRANCE, EXERCICE 2026",
+     "title": "Environ 1 visite sur 4 passe à table",
+     "unit": " %",
+     "items": [
+      {
+       "at": "s46/w:quatorze",
+       "value": 25,
+       "label": "Au restaurant"
+      },
+      {
+       "at": "s46/w:cinquantesix",
+       "value": 75,
+       "label": "Sans manger"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business, d’après Points de Vente : 14 M ÷ 56 M = 25 %"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s47-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.3,
+   "src": "assets/v_diner.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s47/w:longtemps-0.3",
+     "text": "On reste plus longtemps",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s48-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.3,
+   "src": "assets/ph_bougie2.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s48/w:trois-0.1",
+     "text": "3 visites sur 4 : sans manger",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "blanc",
+     "out": "s49-0.05"
+    },
+    {
+     "type": "texte",
+     "at": "s49",
+     "text": "Et pourtant…",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Photo : ikea.com"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s50-0.1",
+   "fond": "assets/ph_nuit.jpg",
+   "largeur": 1780,
+   "hauteur": 690,
+   "dy": -120,
+   "entourer": "s50/w:restaurant-0.2",
+   "src": "assets/c_resto.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s51",
+     "text": "Après l’exposition, juste avant les accessoires",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 56,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : ikea.com/fr, plan du magasin de Caen, décembre 2025"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s53-0.1",
+   "impact": true,
+   "fond": "assets/ph_entree.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s53",
+     "text": "Le milieu du chemin",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 120,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s55-0.3",
+   "impact": true,
+   "fond": "assets/ph_fleche.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s55",
+     "text": "SUSPECT N°3",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s55+0.3",
+     "text": "Vous ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 104,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s56-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.3,
+   "src": "assets/v_colis.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s57",
+     "text": "« J’ai craqué. »",
+     "pos": [
+      960,
+      820
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s58",
+     "text": "« Je n’ai aucune volonté. »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "clair",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s59-0.1",
+   "fond": "assets/ph_nuit.jpg",
+   "largeur": 1500,
+   "hauteur": 660,
+   "dy": -60,
+   "src": "assets/s_55_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : NYU Stern, étude Hui, Inman, Huang et Suher, Journal of Marketing, 2013"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s60-0.1",
+   "debut": 3,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_marche.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s60/w:supermarché-0.2",
+     "text": "De vrais clients, suivis à la trace",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 66,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s61-0.1",
+   "fond": "assets/ph_seconde.jpg",
+   "largeur": 1650,
+   "hauteur": 700,
+   "dy": -60,
+   "entourer": "s62-0.1",
+   "src": "assets/s_55.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s62/w:dollar-0.4",
+     "text": "+ 17 mètres = + 1 $ d’achats non prévus",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 60
+    },
+    {
+     "type": "source",
+     "text": "Source : NYU Stern, étude Hui, Inman, Huang et Suher, Journal of Marketing, 2013 (55 pieds ≈ 17 m)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s63-0.1",
+   "fond": "assets/ph_seconde.jpg",
+   "largeur": 1650,
+   "hauteur": 700,
+   "dy": -60,
+   "entourer": "s64-0.1",
+   "src": "assets/s_coupon.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : NYU Stern, étude Hui, Inman, Huang et Suher, Journal of Marketing, 2013"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s64/w:quatorze-0.4",
+   "fond": "assets/ph_seconde.jpg",
+   "elements": [
+    {
+     "type": "barres",
+     "y": 410,
+     "at": "s64/w:quatorze-0.4",
+     "kicker": "UN BON DE RÉDUCTION, DEUX DISTANCES",
+     "title": "Achats non prévus",
+     "unit": " $",
+     "decimals": 2,
+     "items": [
+      {
+       "at": "s64/w:quatorze",
+       "value": 13.83,
+       "unit": " $",
+       "label": "Produit tout près"
+      },
+      {
+       "at": "s65",
+       "value": 21.29,
+       "unit": " $",
+       "label": "Produit plus loin"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : NYU Stern, étude Hui, Inman, Huang et Suher, Journal of Marketing, 2013 (supermarché américain)"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s68-0.1",
+   "fond": "assets/ph_facade.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s68/w:supermarché-0.2",
+     "text": "Un supermarché, pas un Ikea",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 96,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s69-0.1",
+   "debut": 4,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.35,
+   "src": "assets/v_couple.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s69/w:volonté-0.2",
+     "text": "Pas une question de volonté",
+     "pos": [
+      960,
+      840
+     ],
+     "size": 64,
+     "weight": "black",
+     "color": "clair"
+    },
+    {
+     "type": "texte",
+     "at": "s70/w:mètres-0.3",
+     "text": "Une question de mètres",
+     "pos": [
+      960,
+      940
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s71-0.3",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.3,
+   "impact": true,
+   "src": "assets/ph_seconde.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s71/w:combien",
+     "text": "Combien de mètres ?",
+     "pos": [
+      960,
+      850
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "blanc",
+     "out": "s72-0.05"
+    },
+    {
+     "type": "texte",
+     "at": "s72",
+     "text": "Et qui l’a décidé ?",
+     "pos": [
+      960,
+      850
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Photo : ikea.com"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s73-0.1",
+   "fond": "assets/ph_facade.jpg",
+   "largeur": 1400,
+   "hauteur": 850,
+   "dy": -30,
+   "src": "assets/au_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : ikea.com/au, « What is the layout of an IKEA store? »"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s74-0.2",
+   "impact": true,
+   "fond": "assets/ph_fleche.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s74-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 170,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s75-0.1",
+   "fond": "assets/ph_entree.jpg",
+   "largeur": 1840,
+   "hauteur": 620,
+   "dy": -90,
+   "entourer": "s75/w:sinueuses-0.4",
+   "src": "assets/au.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s75",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      120
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s75/w:sinueuses-0.2",
+     "text": "« des allées sinueuses »",
+     "pos": [
+      960,
+      850
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s75/w:continuer-0.2",
+     "text": "« explorer, et continuer leurs achats »",
+     "pos": [
+      960,
+      950
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : ikea.com/au, « What is the layout of an IKEA store? »"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s76-0.1",
+   "fond": "assets/ph_entree.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s77",
+     "text": "« … continuer leurs achats »",
+     "pos": [
+      960,
+      480
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "texte",
+     "at": "s79",
+     "text": "IKEA",
+     "pos": [
+      960,
+      680
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s80-0.2",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.35,
+   "impact": true,
+   "src": "assets/ph_fleche.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s80",
+     "text": "LE CHEMIN",
+     "pos": [
+      960,
+      880
+     ],
+     "size": 130,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s82-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_reunion2.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s82/w:réglé-0.2",
+     "text": "Réglé dans les moindres détails",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s83-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.3,
+   "src": "assets/ph_entree.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s84/w:lallée-0.3",
+     "text": "« Main Aisle » : l’allée principale",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 68,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s85-0.1",
+   "fond": "assets/ph_entree.jpg",
+   "largeur": 1650,
+   "hauteur": 700,
+   "dy": -60,
+   "entourer": "s85",
+   "src": "assets/n_aisle.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s86/w:quinze-0.2",
+     "text": "Un virage tous les 15 mètres environ",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 60
+    },
+    {
+     "type": "source",
+     "text": "Source : The New Yorker, « House Perfect », 3 octobre 2011 (50 pieds ≈ 15 m)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s87-0.1",
+   "fond": "assets/ph_nuit.jpg",
+   "largeur": 1650,
+   "hauteur": 700,
+   "dy": -60,
+   "entourer": "s88/w:autoroute-0.3",
+   "src": "assets/n_auto.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s88/w:autoroute",
+     "text": "« Autobahn » : une erreur",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 68
+    },
+    {
+     "type": "source",
+     "text": "Source : The New Yorker, « House Perfect », 3 octobre 2011"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s90-0.1",
+   "fond": "assets/ph_sac3.jpg",
+   "largeur": 1650,
+   "hauteur": 700,
+   "dy": -60,
+   "entourer": "s91/w:toujours-0.2",
+   "src": "assets/n_bin.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s91/w:prochain-0.2",
+     "text": "Toujours un sac en vue",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 68
+    },
+    {
+     "type": "source",
+     "text": "Source : The New Yorker, « House Perfect », 3 octobre 2011"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s92-0.1",
+   "fond": "assets/ph_salon.jpg",
+   "largeur": 1650,
+   "hauteur": 700,
+   "dy": -60,
+   "entourer": "s93-0.1",
+   "src": "assets/n_addon.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s93",
+     "text": "« add-on » : le produit en plus",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : The New Yorker, « House Perfect », 3 octobre 2011"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s94-0.1",
+   "fond": "assets/ph_vrac.jpg",
+   "largeur": 1650,
+   "hauteur": 700,
+   "dy": -60,
+   "entourer": "s96-0.2",
+   "src": "assets/n_bulla.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s95/w:boula-0.2",
+     "text": "« bulla bulla »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 80,
+     "out": "s97-0.1"
+    },
+    {
+     "type": "cartouche",
+     "at": "s97",
+     "text": "Le vrac fait croire au prix bas",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 64,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : The New Yorker, « House Perfect », 3 octobre 2011"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s98-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.05,
+   "src": "assets/ph_pots.jpg",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Photo : ikea.com"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s99/w:bougies-0.4",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.05,
+   "src": "assets/ph_verres.jpg",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Photo : ikea.com"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s100-0.1",
+   "fond": "assets/ph_sac3.jpg",
+   "largeur": 1650,
+   "hauteur": 700,
+   "dy": -60,
+   "entourer": "s100/w:voici-0.1",
+   "src": "assets/n_wallet.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s100/w:ouvrez-0.2",
+     "text": "« Ouvrez le portefeuille »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 72
+    },
+    {
+     "type": "source",
+     "text": "Source : The New Yorker, « House Perfect », 3 octobre 2011"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s101-0.1",
+   "fond": "assets/ph_sac2.jpg",
+   "largeur": 1650,
+   "hauteur": 700,
+   "dy": -60,
+   "entourer": "s101/w:achète",
+   "src": "assets/n_rien.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s101/w:rien-0.2",
+     "text": "Soit rien, soit beaucoup",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 72
+    },
+    {
+     "type": "source",
+     "text": "Source : The New Yorker, « House Perfect », 3 octobre 2011"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s102-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.35,
+   "src": "assets/ph_sac3.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s102/w:premier-0.2",
+     "text": "Il suffit d’un premier objet",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "source",
+     "text": "Photo : ikea.com"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s104-0.1",
+   "debut": 4.2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.3,
+   "src": "assets/v_magasin.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s104/w:deux-0.2",
+     "text": "2011",
+     "pos": [
+      960,
+      820
+     ],
+     "size": 120,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s106",
+     "text": "Et chez nous ?",
+     "pos": [
+      960,
+      950
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s107-0.1",
+   "fond": "assets/ph_facade.jpg",
+   "largeur": 1600,
+   "hauteur": 880,
+   "dy": -20,
+   "src": "assets/c_page.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : ikea.com/fr, plan du magasin de Caen, décembre 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s109-0.1",
+   "fond": "assets/ph_nuit.jpg",
+   "largeur": 1780,
+   "hauteur": 690,
+   "dy": -120,
+   "entourer": "s109/w:numéro-0.3",
+   "src": "assets/c_3.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s109/w:numéro-0.1",
+     "text": "Votre bibliothèque : n° 3",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "source",
+     "text": "Source : ikea.com/fr, plan du magasin de Caen, décembre 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s110-0.1",
+   "fond": "assets/ph_nuit.jpg",
+   "largeur": 1780,
+   "hauteur": 690,
+   "dy": -120,
+   "entourer": "s110/w:numéro-0.3",
+   "src": "assets/c_24.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s110/w:numéro-0.1",
+     "text": "Pour l’emporter : n° 24",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : ikea.com/fr, plan du magasin de Caen, décembre 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s111-0.1",
+   "fond": "assets/ph_nuit.jpg",
+   "largeur": 1780,
+   "hauteur": 640,
+   "dy": -130,
+   "src": "assets/c_route.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s111/w:vingt-0.2",
+     "text": "20 étapes entre les deux",
+     "pos": [
+      960,
+      880
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    },
+    {
+     "type": "source",
+     "text": "Source : ikea.com/fr, plan du magasin de Caen, décembre 2025 (surlignage : L’Envers du Business)"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s112/w:chambre-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.15,
+   "src": "assets/ph_chambre.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s112/w:chambre",
+     "text": "La chambre",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 60,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Photo : ikea.com"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s112/w:vaisselle-0.2",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.15,
+   "src": "assets/ph_tasse2.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s112/w:vaisselle",
+     "text": "La vaisselle",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 60,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Photo : ikea.com"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s112/w:plantes-0.5",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.15,
+   "src": "assets/ph_plante.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s112/w:plantes-0.3",
+     "text": "Les plantes",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 60,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Photo : ikea.com"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s113-0.1",
+   "fond": "assets/ph_nuit.jpg",
+   "largeur": 1780,
+   "hauteur": 640,
+   "dy": -120,
+   "src": "assets/t_toulon.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s113/w:toulon-0.1",
+     "text": "Toulon",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "source",
+     "text": "Source : ikea.com/fr, plan du magasin de Toulon"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s113/w:clermontferrand-0.2",
+   "fond": "assets/ph_nuit.jpg",
+   "largeur": 1780,
+   "hauteur": 640,
+   "dy": -120,
+   "src": "assets/t_clermont.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s113/w:clermontferrand-0.1",
+     "text": "Clermont-Ferrand",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : ikea.com/fr, plan du magasin de Clermont-Ferrand"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s113/w:paris-0.1",
+   "fond": "assets/ph_nuit.jpg",
+   "largeur": 1780,
+   "hauteur": 640,
+   "dy": -120,
+   "src": "assets/t_nord.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s113/w:paris",
+     "text": "Paris Nord",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun",
+     "out": "s114-0.1"
+    },
+    {
+     "type": "texte",
+     "at": "s115",
+     "text": "Vos meubles : à la fin",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : ikea.com/fr, plan du magasin de Paris Nord"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s116-0.1",
+   "fond": "assets/ph_seconde.jpg",
+   "largeur": 1700,
+   "hauteur": 720,
+   "dy": -60,
+   "entourer": "s116/w:main-0.3",
+   "src": "assets/n_sten.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s116/w:faire-0.2",
+     "text": "« vous faire acheter le plus possible »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 58
+    },
+    {
+     "type": "source",
+     "text": "Source : Johan Stenebo, « The Truth About IKEA » (2009), cité par The New Yorker"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s117-0.1",
+   "fond": "assets/ph_facade.jpg",
+   "largeur": 1400,
+   "hauteur": 720,
+   "dy": -60,
+   "src": "assets/l_deny_titre.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s118",
+     "text": "Ikea conteste",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 72
+    },
+    {
+     "type": "source",
+     "text": "Source : thelocal.se, 23 janvier 2011"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s119-0.1",
+   "fond": "assets/ph_facade.jpg",
+   "largeur": 1650,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s119/w:raccourcis-0.5",
+   "src": "assets/l_short.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s119/w:raccourcis-0.2",
+     "text": "« des raccourcis vers tous les rayons »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 58
+    },
+    {
+     "type": "source",
+     "text": "Source : thelocal.se, 23 janvier 2011"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s120-0.1",
+   "fond": "assets/ph_entree.jpg",
+   "largeur": 1500,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s120/w:soixante-0.2",
+   "src": "assets/d_60.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s120/w:soixante",
+     "text": "60 % ?",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 84,
+     "out": "s122-0.05"
+    },
+    {
+     "type": "cartouche",
+     "at": "s122",
+     "text": "Non confirmé par Ikea",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : deseret.com, 30 janvier 2012 (Alan Penn, University College London)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s124-0.1",
+   "fond": "assets/ph_nuit.jpg",
+   "largeur": 1600,
+   "hauteur": 700,
+   "dy": -90,
+   "src": "assets/i_titre_titre.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s125/w:deux-0.6",
+     "text": "Un magasin de 2 km, tout droit",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62,
+     "out": "s127-0.1"
+    },
+    {
+     "type": "cartouche",
+     "at": "s127",
+     "text": "1er avril : c’était une blague",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : ingka.com, 1er avril 2025"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s128-0.2",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.4,
+   "impact": true,
+   "src": "assets/ph_ticket.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s128/w:ticket-0.2",
+     "text": "Et sur votre ticket ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s130-0.1",
+   "fond": "assets/ph_billy1.jpg",
+   "largeur": 1650,
+   "hauteur": 700,
+   "dy": -85,
+   "entourer": "s131-0.1",
+   "src": "assets/p_billy.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s131",
+     "text": "Billy blanche : 59,99 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 72
+    },
+    {
+     "type": "source",
+     "text": "Source : ikea.com/fr, prix relevés le 23 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s132-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.3,
+   "src": "assets/ph_sacjaune.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s132",
+     "text": "Marc suit les flèches",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s133-0.1",
+   "fond": "assets/ph_sac2.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s133-0.1",
+     "kicker": "LE PANIER DE MARC",
+     "title": "Les objets « en passant »",
+     "premiere": 0.72,
+     "hauteur": 78,
+     "y": 385,
+     "colonnes": [
+      "Objet",
+      "Prix"
+     ],
+     "lignes": [
+      {
+       "at": "s133/w:sac",
+       "cells": [
+        "Grand sac bleu Frakta",
+        "1,00 €"
+       ]
+      },
+      {
+       "at": "s133/w:bougies",
+       "cells": [
+        "Bougies chauffe-plat (100)",
+        "3,99 €"
+       ]
+      },
+      {
+       "at": "s133/w:serviettes",
+       "cells": [
+        "Serviettes en papier (100)",
+        "2,99 €"
+       ]
+      },
+      {
+       "at": "s133/w:housse",
+       "cells": [
+        "Housse de coussin",
+        "2,99 €"
+       ]
+      },
+      {
+       "at": "s133/w:boîte",
+       "cells": [
+        "Boîte transparente",
+        "2,99 €"
+       ]
+      },
+      {
+       "at": "s133/w:plante",
+       "cells": [
+        "Plante artificielle",
+        "2,99 €"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "at": "s136/w:seize-0.2",
+     "text": "+ 16,95 €",
+     "pos": [
+      1560,
+      975
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    },
+    {
+     "type": "source",
+     "text": "Source : ikea.com/fr, prix relevés le 23 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s137-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.35,
+   "src": "assets/ph_billy2.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s137",
+     "text": "Nadia va droit aux meubles",
+     "pos": [
+      960,
+      830
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s138/w:cinquanteneuf-0.2",
+     "text": "59,99 €",
+     "pos": [
+      960,
+      940
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Photo : ikea.com"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s140-0.1",
+   "fond": "assets/ph_billy3.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s141/w:trois-0.1",
+     "text": "16,95 € × 3,5 passages",
+     "pos": [
+      960,
+      400
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "clair"
+    },
+    {
+     "type": "texte",
+     "at": "s142/w:cinquanteneuf-0.2",
+     "text": "59 € par an",
+     "pos": [
+      960,
+      600
+     ],
+     "size": 190,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business : 16,95 × 3,5 = 59,33 € ; hypothèse : le même panier à chaque achat (3,5 par an, Joko 2024)"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s143-0.1",
+   "fond": "assets/ph_bougie.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s143-0.1",
+     "kicker": "UN AN DE PETITS OBJETS",
+     "title": "Le prix d’une deuxième Billy",
+     "premiere": 0.6,
+     "hauteur": 130,
+     "y": 410,
+     "colonnes": [
+      "Quoi",
+      "Combien"
+     ],
+     "lignes": [
+      {
+       "at": "s143+0.2",
+       "cells": [
+        "Une bibliothèque Billy",
+        "59,99 €"
+       ]
+      },
+      {
+       "at": "s144",
+       "cells": [
+        "Les objets de Marc, sur un an",
+        "59,33 €"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business, prix ikea.com/fr"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s145-0.2",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.3,
+   "impact": true,
+   "src": "assets/ph_monter2.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s146",
+     "text": "3 réflexes",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "source",
+     "text": "Photo : ikea.com"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s147-0.1",
+   "fond": "assets/ph_nuit.jpg",
+   "largeur": 1780,
+   "hauteur": 620,
+   "dy": -140,
+   "src": "assets/v_plan.png",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s147",
+     "kicker": "RÉFLEXE N°1",
+     "title": "Le plan"
+    },
+    {
+     "type": "source",
+     "text": "Source : ikea.com/fr, plan du magasin de Vitrolles"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s150-0.1",
+   "fond": "assets/ph_nuit.jpg",
+   "largeur": 1750,
+   "hauteur": 780,
+   "dy": -50,
+   "entourer": "s151/w:passage-0.2",
+   "src": "assets/v_mot.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s151/w:passage",
+     "text": "« Passage court »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "source",
+     "text": "Source : ikea.com/fr, plan du magasin de Vitrolles"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s152-0.1",
+   "fond": "assets/ph_nuit.jpg",
+   "largeur": 1780,
+   "hauteur": 640,
+   "dy": -150,
+   "src": "assets/v_court.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s152/w:directement-0.2",
+     "text": "De l’entrée au rayon 22",
+     "pos": [
+      960,
+      830
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "blanc",
+     "out": "s154-0.1"
+    },
+    {
+     "type": "texte",
+     "at": "s154",
+     "text": "21 étapes sautées",
+     "pos": [
+      960,
+      850
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    },
+    {
+     "type": "source",
+     "text": "Source : ikea.com/fr, plan du magasin de Vitrolles (surlignage : L’Envers du Business)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s155-0.1",
+   "fond": "assets/ph_nuit.jpg",
+   "largeur": 1780,
+   "hauteur": 640,
+   "dy": -140,
+   "src": "assets/c_court.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s155/w:lentrée-0.2",
+     "text": "Entrée → accessoires",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "source",
+     "text": "Source : ikea.com/fr, plan du magasin de Caen, décembre 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s156-0.1",
+   "fond": "assets/ph_nuit.jpg",
+   "largeur": 1780,
+   "hauteur": 640,
+   "dy": -140,
+   "src": "assets/c_court2.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s156",
+     "text": "Tapis → caisses",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "source",
+     "text": "Source : ikea.com/fr, plan du magasin de Caen, décembre 2025"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s157-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.35,
+   "src": "assets/ph_entree.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s157",
+     "text": "Le raccourci existe.",
+     "pos": [
+      960,
+      840
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s158",
+     "text": "Il est imprimé.",
+     "pos": [
+      960,
+      950
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s160-0.1",
+   "fond": "assets/ph_nuit.jpg",
+   "largeur": 1500,
+   "hauteur": 720,
+   "dy": -110,
+   "src": "assets/v_liste.png",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s160",
+     "kicker": "RÉFLEXE N°2",
+     "title": "La liste"
+    },
+    {
+     "type": "source",
+     "text": "Source : ikea.com/fr, plan du magasin de Vitrolles"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s162/w:colonnes-0.2",
+   "fond": "assets/ph_nuit.jpg",
+   "largeur": 1500,
+   "hauteur": 660,
+   "dy": -100,
+   "entourer": "s162/w:prix-0.2",
+   "src": "assets/v_liste2.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s162/w:prix-0.1",
+     "text": "Le prix, l’allée, la place",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : ikea.com/fr, plan du magasin de Vitrolles"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s164-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.35,
+   "src": "assets/ph_sac3.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s164/w:pas-0.2",
+     "text": "Pas de sac à l’entrée",
+     "pos": [
+      960,
+      840
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s165/w:remplit-0.3",
+     "text": "Un sac vide, ça se remplit",
+     "pos": [
+      960,
+      950
+     ],
+     "size": 64,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Photo : ikea.com"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s166-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.2,
+   "src": "assets/ph_ticketfr.jpg",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s166",
+     "kicker": "RÉFLEXE N°3",
+     "title": "Gardez le ticket"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s168-0.1",
+   "fond": "assets/ph_ticketfr.jpg",
+   "largeur": 1300,
+   "hauteur": 660,
+   "dy": -90,
+   "entourer": "s168/w:trois-0.2",
+   "src": "assets/r_365.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s168/w:trois",
+     "text": "365 jours pour rapporter",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 68
+    },
+    {
+     "type": "source",
+     "text": "Source : ikea.com/fr, conditions de retour (justificatif et article non utilisé)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s170-0.2",
+   "debut": 1.5,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.3,
+   "impact": true,
+   "src": "assets/v_magasin.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s170",
+     "text": "Ikea ne vous vole rien",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s171/w:raccourcis-0.2",
+   "fond": "assets/ph_nuit.jpg",
+   "largeur": 1780,
+   "hauteur": 640,
+   "dy": -140,
+   "src": "assets/v_court.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s171/w:plan-0.3",
+     "text": "Les raccourcis : sur le plan",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : ikea.com/fr, plan du magasin de Vitrolles"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s172-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.35,
+   "src": "assets/ph_sacjaune.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s172/w:fléché-0.2",
+     "text": "Le long chemin : au sol",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s173-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.3,
+   "src": "assets/ph_chariot.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s173/w:inutile-0.2",
+     "text": "Votre objet Ikea le plus inutile ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "source",
+     "text": "Photo : ikea.com"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s176-0.1",
+   "fond": "assets/ph_nuit.jpg",
+   "largeur": 1560,
+   "hauteur": 760,
+   "dy": -90,
+   "src": "assets/n_page.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s176/w:abonnezvous",
+     "text": "Abonnez-vous",
+     "pos": [
+      960,
+      960
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s177-0.2",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.3,
+   "src": "assets/v_mobile.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s177/w:liphone-0.1",
+     "text": "iPhone : ce que vous payez après",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,881 @@
+1
+00:00:00,736 --> 00:00:02,839
+Chez Ikea, un rayon porte un surnom.
+
+2
+00:00:03,279 --> 00:00:04,919
+« Ouvrez le portefeuille ».
+
+3
+00:00:05,336 --> 00:00:06,617
+Ce n'est pas une blague de client.
+
+4
+00:00:06,817 --> 00:00:10,856
+C'est un directeur de magasin Ikea qui
+le dit, dans une enquête du New Yorker.
+
+5
+00:00:11,275 --> 00:00:13,784
+Et en interne, l'entreprise
+a même une expression pour
+
+6
+00:00:13,784 --> 00:00:15,596
+ce qui vous arrive : l'achat non prévu.
+
+7
+00:00:16,310 --> 00:00:17,634
+Vous veniez pour une bibliothèque.
+
+8
+00:00:17,794 --> 00:00:23,474
+Vous repartez avec des bougies, une housse
+de coussin, et une plante en plastique.
+
+9
+00:00:23,881 --> 00:00:24,280
+Pourquoi ?
+
+10
+00:00:24,321 --> 00:00:25,240
+À cause des petits prix ?
+
+11
+00:00:25,481 --> 00:00:26,681
+Du restaurant ?
+
+12
+00:00:26,734 --> 00:00:28,280
+Ou à cause de vous, tout simplement ?
+
+13
+00:00:28,696 --> 00:00:30,777
+On a cherché la réponse
+dans les documents d'Ikea.
+
+14
+00:00:30,952 --> 00:00:32,536
+Elle tient en une phrase.
+
+15
+00:00:32,750 --> 00:00:35,570
+Et la solution, elle, est
+dessinée sur un plan que
+
+16
+00:00:35,570 --> 00:00:37,656
+vous n'avez peut-être jamais regardé.
+
+17
+00:00:38,658 --> 00:00:40,338
+D'abord, de quoi parle-t-on ?
+
+18
+00:00:40,756 --> 00:00:44,179
+En France, sur l'exercice deux
+mille vingt-six, les magasins
+
+19
+00:00:44,179 --> 00:00:46,917
+Ikea ont reçu cinquante-six
+millions de visites.
+
+20
+00:00:47,060 --> 00:00:48,837
+Presque une par habitant.
+
+21
+00:00:49,256 --> 00:00:49,975
+Et on y revient.
+
+22
+00:00:49,996 --> 00:00:53,553
+D'après une analyse de vraies
+transactions bancaires, un client Ikea a
+
+23
+00:00:53,553 --> 00:00:56,856
+acheté en moyenne trois fois et
+demie en deux mille vingt-quatre.
+
+24
+00:00:56,896 --> 00:00:59,735
+Chez But, une fois et demie, à peu près.
+
+25
+00:01:00,158 --> 00:01:03,761
+Et le panier moyen était de
+cent quatre-vingt-huit euros.
+
+26
+00:01:03,801 --> 00:01:04,960
+Retenez ce trois et demi.
+
+27
+00:01:05,093 --> 00:01:06,641
+Il va nous servir pour le calcul.
+
+28
+00:01:07,563 --> 00:01:09,644
+Premier suspect : les petits prix.
+
+29
+00:01:10,055 --> 00:01:12,295
+Et là, l'indice vient du musée Ikea.
+
+30
+00:01:12,561 --> 00:01:15,415
+Il raconte l'histoire du hot-dog.
+
+31
+00:01:15,837 --> 00:01:20,316
+Le fondateur, Ingvar Kamprad, voulait un
+hot-dog deux fois moins cher qu'en ville.
+
+32
+00:01:20,343 --> 00:01:24,236
+Et dès qu'on parlait d'augmenter
+le prix, il criait : oubliez ça !
+
+33
+00:01:24,750 --> 00:01:25,469
+Puis il a eu une idée.
+
+34
+00:01:25,576 --> 00:01:27,950
+Il a demandé à ses équipes
+d'autres « hot-dogs ».
+
+35
+00:01:28,069 --> 00:01:31,230
+Des tasses, des planches à
+découper, des serviettes.
+
+36
+00:01:31,310 --> 00:01:33,919
+Des objets qui ne coûtent,
+je cite, pas plus que la
+
+37
+00:01:33,919 --> 00:01:35,709
+petite monnaie au fond de la poche.
+
+38
+00:01:36,221 --> 00:01:37,581
+Regardez les prix d'aujourd'hui.
+
+39
+00:01:37,721 --> 00:01:40,861
+Une housse de coussin : deux
+euros quatre-vingt-dix-neuf.
+
+40
+00:01:41,022 --> 00:01:44,221
+Une boîte de rangement : deux
+euros quatre-vingt-dix-neuf.
+
+41
+00:01:44,341 --> 00:01:47,822
+Une plante artificielle : deux
+euros quatre-vingt-dix-neuf.
+
+42
+00:01:48,471 --> 00:01:49,751
+À ce prix-là, on ne réfléchit pas.
+
+43
+00:01:49,831 --> 00:01:50,391
+On prend.
+
+44
+00:01:50,906 --> 00:01:52,025
+Coupable ?
+
+45
+00:01:52,078 --> 00:01:52,665
+En partie.
+
+46
+00:01:52,825 --> 00:01:54,506
+Mais il manque quelque chose.
+
+47
+00:01:54,692 --> 00:01:56,426
+Un petit prix vous fait dire oui.
+
+48
+00:01:56,638 --> 00:01:59,304
+Il ne vous explique pas pourquoi
+vous êtes devant une plante en
+
+49
+00:01:59,304 --> 00:02:01,546
+plastique, alors que vous
+cherchiez une bibliothèque.
+
+50
+00:02:02,465 --> 00:02:04,465
+Deuxième suspect : le restaurant.
+
+51
+00:02:04,878 --> 00:02:07,217
+En un an, les restaurants
+Ikea ont servi près de
+
+52
+00:02:07,217 --> 00:02:09,117
+quatorze millions de clients en France.
+
+53
+00:02:09,358 --> 00:02:11,198
+Et trente-quatre millions de boulettes.
+
+54
+00:02:11,600 --> 00:02:14,749
+Quatorze millions de repas,
+pour cinquante-six millions de
+
+55
+00:02:14,749 --> 00:02:17,681
+visites : environ une visite
+sur quatre passe à table.
+
+56
+00:02:18,087 --> 00:02:20,247
+C'est bon, c'est pas cher,
+et on reste plus longtemps.
+
+57
+00:02:20,360 --> 00:02:23,687
+Mais trois visites sur quatre
+se passent sans manger.
+
+58
+00:02:23,715 --> 00:02:26,168
+Et elles aussi finissent à
+la caisse avec des bougies.
+
+59
+00:02:26,687 --> 00:02:29,967
+En revanche, regardez bien
+où se trouve ce restaurant.
+
+60
+00:02:30,020 --> 00:02:31,407
+Il est après l'exposition.
+
+61
+00:02:31,550 --> 00:02:33,486
+Juste avant les accessoires.
+
+62
+00:02:33,539 --> 00:02:34,526
+Au milieu du chemin.
+
+63
+00:02:34,950 --> 00:02:37,431
+Gardez cette idée en tête
+: le milieu du chemin.
+
+64
+00:02:38,334 --> 00:02:40,653
+Troisième suspect : vous.
+
+65
+00:02:41,060 --> 00:02:42,819
+C'est ce qu'on se dit
+en rangeant la voiture.
+
+66
+00:02:43,219 --> 00:02:44,259
+J'ai craqué.
+
+67
+00:02:44,366 --> 00:02:45,860
+Je n'ai aucune volonté.
+
+68
+00:02:46,266 --> 00:02:47,787
+Des chercheurs ont testé la question.
+
+69
+00:02:47,926 --> 00:02:50,775
+Ils ont suivi le trajet de vrais
+clients dans un supermarché
+
+70
+00:02:50,775 --> 00:02:53,387
+américain, grâce à un système
+de suivi par ondes radio.
+
+71
+00:02:53,800 --> 00:02:55,159
+Résultat ?
+
+72
+00:02:55,199 --> 00:02:58,070
+Dix-sept mètres de marche
+en plus, c'est environ un
+
+73
+00:02:58,070 --> 00:03:00,039
+dollar d'achats non prévus en plus.
+
+74
+00:03:00,644 --> 00:03:02,723
+Ils ont ensuite distribué
+des bons de réduction.
+
+75
+00:03:02,963 --> 00:03:07,364
+Un produit tout près du trajet prévu
+: quatorze dollars d'achats imprévus.
+
+76
+00:03:07,576 --> 00:03:10,084
+Un produit plus loin : vingt et un dollars.
+
+77
+00:03:10,602 --> 00:03:12,282
+Même magasin, même bon.
+
+78
+00:03:12,468 --> 00:03:14,122
+Ce qui change, c'est la distance.
+
+79
+00:03:14,628 --> 00:03:17,429
+Attention, c'était un
+supermarché, pas un Ikea.
+
+80
+00:03:17,444 --> 00:03:20,229
+Mais la leçon est claire : ce n'est
+pas seulement une question de volonté.
+
+81
+00:03:20,508 --> 00:03:21,908
+C'est une question de mètres.
+
+82
+00:03:22,956 --> 00:03:24,737
+Alors, combien de mètres
+vous fait-on marcher ?
+
+83
+00:03:24,790 --> 00:03:26,337
+Et surtout, qui l'a décidé ?
+
+84
+00:03:26,945 --> 00:03:31,115
+Ikea Australie répond à une
+question toute simple, sur son site
+
+85
+00:03:31,115 --> 00:03:34,225
+officiel : quel est le
+plan d'un magasin Ikea ?
+
+86
+00:03:34,252 --> 00:03:35,105
+Voici la preuve.
+
+87
+00:03:35,923 --> 00:03:40,550
+Nos magasins sont conçus pour être de
+grands espaces, avec des allées sinueuses,
+
+88
+00:03:40,550 --> 00:03:44,483
+qui encouragent nos clients à
+explorer, et à continuer leurs achats.
+
+89
+00:03:45,193 --> 00:03:45,992
+Relisez la fin.
+
+90
+00:03:46,233 --> 00:03:47,592
+À continuer leurs achats.
+
+91
+00:03:47,806 --> 00:03:49,592
+Ce n'est pas un critique qui le dit.
+
+92
+00:03:49,752 --> 00:03:50,633
+C'est Ikea.
+
+93
+00:03:51,252 --> 00:03:51,812
+Le chemin.
+
+94
+00:03:52,026 --> 00:03:53,573
+Voilà votre vrai suspect.
+
+95
+00:03:53,786 --> 00:03:56,054
+Et il est réglé dans les moindres détails.
+
+96
+00:03:56,561 --> 00:03:59,600
+Retour en Suède, avec le
+directeur du magasin de Malmö.
+
+97
+00:03:59,747 --> 00:04:03,920
+Cette allée grise, au sol, a
+un nom : l'allée principale.
+
+98
+00:04:04,133 --> 00:04:05,281
+Et elle doit tourner.
+
+99
+00:04:05,520 --> 00:04:06,961
+Tous les quinze mètres, à peu près.
+
+100
+00:04:07,485 --> 00:04:09,004
+Un chemin tout droit ?
+
+101
+00:04:09,032 --> 00:04:11,645
+En interne, ça s'appelle une autoroute.
+
+102
+00:04:11,671 --> 00:04:13,085
+Et c'est considéré comme une erreur.
+
+103
+00:04:13,602 --> 00:04:15,201
+Les sacs ?
+
+104
+00:04:15,241 --> 00:04:18,802
+Où que vous soyez, vous devez
+toujours apercevoir le prochain bac.
+
+105
+00:04:19,327 --> 00:04:20,927
+Le plaid posé à côté du canapé ?
+
+106
+00:04:21,194 --> 00:04:22,848
+Un « produit en plus ».
+
+107
+00:04:23,168 --> 00:04:25,487
+Et les objets en vrac dans un grand panier ?
+
+108
+00:04:25,668 --> 00:04:29,088
+Une technique, qui porte
+même un nom : boula boula.
+
+109
+00:04:29,355 --> 00:04:30,848
+Le désordre est voulu.
+
+110
+00:04:31,060 --> 00:04:32,848
+Il donne l'impression que c'est moins cher.
+
+111
+00:04:33,360 --> 00:04:34,319
+Et puis on descend.
+
+112
+00:04:34,379 --> 00:04:37,279
+Les casseroles, les verres, les bougies.
+
+113
+00:04:37,492 --> 00:04:40,193
+Et c'est là que le directeur
+annonce : voici le
+
+114
+00:04:40,193 --> 00:04:42,319
+fameux rayon, ouvrez le portefeuille.
+
+115
+00:04:42,821 --> 00:04:45,193
+Car l'idée, selon l'enquête,
+c'est qu'un client
+
+116
+00:04:45,193 --> 00:04:47,060
+Ikea achète soit rien, soit beaucoup.
+
+117
+00:04:47,274 --> 00:04:49,300
+Il faut juste le premier objet.
+
+118
+00:04:49,540 --> 00:04:50,500
+N'importe lequel.
+
+119
+00:04:51,101 --> 00:04:53,742
+Cette visite date de deux mille onze.
+
+120
+00:04:53,769 --> 00:04:55,341
+Alors, est-ce que ça existe encore ?
+
+121
+00:04:55,394 --> 00:04:55,982
+Et chez nous ?
+
+122
+00:04:56,487 --> 00:04:59,447
+Voici le plan du magasin de Caen,
+en ligne sur le site français.
+
+123
+00:04:59,661 --> 00:05:02,327
+Suivez les panneaux, de un à vingt-neuf.
+
+124
+00:05:02,740 --> 00:05:05,781
+Les bibliothèques sont dans
+le rangement : numéro trois.
+
+125
+00:05:05,908 --> 00:05:12,021
+Pour l'emporter, il faut aller au libre-service
+des meubles : numéro vingt-quatre.
+
+126
+00:05:12,541 --> 00:05:13,982
+Entre les deux, vingt étapes.
+
+127
+00:05:14,115 --> 00:05:17,618
+La cuisine, la chambre, les
+enfants, le restaurant, la
+
+128
+00:05:17,618 --> 00:05:20,862
+vaisselle, les tapis, les
+luminaires, les plantes.
+
+129
+00:05:21,375 --> 00:05:25,216
+Même principe à Toulon, à Vitrolles,
+à Clermont-Ferrand, à Paris Nord.
+
+130
+00:05:25,415 --> 00:05:28,175
+L'exposition, le restaurant,
+les accessoires.
+
+131
+00:05:28,362 --> 00:05:30,336
+Et vos meubles, à la fin.
+
+132
+00:05:30,836 --> 00:05:35,360
+Un ancien d'Ikea, qui y a passé vingt ans,
+l'a résumé dans un livre : c'est comme si
+
+133
+00:05:35,360 --> 00:05:39,237
+Ikea vous prenait par la main, pour
+vous faire acheter le plus possible.
+
+134
+00:05:39,848 --> 00:05:40,569
+Soyons justes.
+
+135
+00:05:40,713 --> 00:05:42,889
+Ikea conteste vouloir perdre ses clients.
+
+136
+00:05:43,076 --> 00:05:46,056
+En deux mille onze, l'entreprise
+répondait que la balade donne de
+
+137
+00:05:46,056 --> 00:05:49,129
+l'inspiration, et qu'il existe des
+raccourcis vers tous les rayons.
+
+138
+00:05:49,649 --> 00:05:52,367
+Et méfiez-vous d'un chiffre
+qui circule partout :
+
+139
+00:05:52,367 --> 00:05:54,529
+soixante pour cent d'achats non prévus.
+
+140
+00:05:54,742 --> 00:05:57,810
+Il vient d'un universitaire
+londonien, dans la presse.
+
+141
+00:05:57,889 --> 00:06:00,689
+On n'a trouvé aucun document
+d'Ikea qui le confirme.
+
+142
+00:06:00,810 --> 00:06:01,970
+Donc on ne s'en sert pas.
+
+143
+00:06:02,581 --> 00:06:04,740
+Mais l'entreprise sait
+rire de sa réputation.
+
+144
+00:06:04,980 --> 00:06:08,989
+Le premier avril deux mille vingt-cinq,
+le groupe qui exploite la plupart des
+
+145
+00:06:08,989 --> 00:06:12,581
+magasins annonçait un magasin de
+deux kilomètres de long, tout droit.
+
+146
+00:06:12,682 --> 00:06:14,420
+Impossible de s'y perdre.
+
+147
+00:06:14,781 --> 00:06:16,100
+C'était un poisson d'avril.
+
+148
+00:06:17,012 --> 00:06:18,452
+Et sur votre ticket, ça donne quoi ?
+
+149
+00:06:18,733 --> 00:06:20,052
+Prenons Marc et Nadia.
+
+150
+00:06:20,112 --> 00:06:22,692
+Ils veulent la même
+bibliothèque, la Billy blanche.
+
+151
+00:06:22,773 --> 00:06:24,932
+Cinquante-neuf euros quatre-vingt-dix-neuf.
+
+152
+00:06:25,355 --> 00:06:26,475
+Marc suit les flèches.
+
+153
+00:06:26,769 --> 00:06:31,118
+En chemin, il prend un sac, des
+bougies, des serviettes, une
+
+154
+00:06:31,118 --> 00:06:34,235
+housse de coussin, une boîte, et la plante.
+
+155
+00:06:34,637 --> 00:06:35,278
+Rien de fou.
+
+156
+00:06:35,411 --> 00:06:38,637
+Le plus cher coûte trois
+euros quatre-vingt-dix-neuf.
+
+157
+00:06:38,653 --> 00:06:41,197
+Mais à la caisse, il y en a pour
+seize euros quatre-vingt-quinze.
+
+158
+00:06:41,721 --> 00:06:43,122
+Nadia va droit aux meubles.
+
+159
+00:06:43,177 --> 00:06:45,322
+Elle paie cinquante-neuf
+euros quatre-vingt-dix-neuf.
+
+160
+00:06:45,482 --> 00:06:47,242
+Pas un centime de plus.
+
+161
+00:06:47,761 --> 00:06:49,120
+Seize euros, ce n'est pas un drame.
+
+162
+00:06:49,281 --> 00:06:51,281
+Mais vous vous souvenez du trois et demi ?
+
+163
+00:06:51,401 --> 00:06:55,600
+Trois visites et demie par an, à ce
+rythme, ça fait cinquante-neuf euros.
+
+164
+00:06:56,427 --> 00:07:00,024
+Presque exactement le prix
+d'une deuxième bibliothèque.
+
+165
+00:07:00,091 --> 00:07:01,824
+En bougies et en serviettes.
+
+166
+00:07:02,742 --> 00:07:03,862
+Alors, comment fait Nadia ?
+
+167
+00:07:03,982 --> 00:07:05,062
+Trois réflexes.
+
+168
+00:07:05,468 --> 00:07:06,148
+Un.
+
+169
+00:07:06,295 --> 00:07:07,427
+Le plan.
+
+170
+00:07:07,538 --> 00:07:09,307
+Regardez bien celui de Vitrolles.
+
+171
+00:07:09,387 --> 00:07:10,908
+Vous voyez ces petits pointillés ?
+
+172
+00:07:11,108 --> 00:07:13,067
+C'est écrit : passage court.
+
+173
+00:07:13,571 --> 00:07:18,050
+Il y en a un qui part de l'entrée, et qui
+arrive directement au rayon vingt-deux.
+
+174
+00:07:18,317 --> 00:07:20,130
+Le libre-service des meubles.
+
+175
+00:07:20,531 --> 00:07:23,091
+Vingt et une étapes, sautées d'un coup.
+
+176
+00:07:23,706 --> 00:07:26,666
+À Caen, même chose : de
+l'entrée jusqu'aux accessoires.
+
+177
+00:07:26,947 --> 00:07:29,226
+Puis des tapis jusqu'aux caisses.
+
+178
+00:07:29,360 --> 00:07:30,666
+Le raccourci existe.
+
+179
+00:07:30,747 --> 00:07:31,627
+Il est imprimé.
+
+180
+00:07:31,814 --> 00:07:33,947
+Il suffit de le chercher avant d'entrer.
+
+181
+00:07:34,447 --> 00:07:35,048
+Deux.
+
+182
+00:07:35,168 --> 00:07:35,807
+La liste.
+
+183
+00:07:35,983 --> 00:07:39,961
+Ikea vous en fournit même une,
+au dos de ses plans, avec trois
+
+184
+00:07:39,961 --> 00:07:42,848
+colonnes utiles : le
+prix, l'allée, la place.
+
+185
+00:07:43,067 --> 00:07:45,887
+Remplissez-la chez vous,
+et allez droit à l'allée.
+
+186
+00:07:46,391 --> 00:07:47,831
+Et ne prenez pas de sac à l'entrée.
+
+187
+00:07:47,963 --> 00:07:49,670
+Un sac vide, ça se remplit.
+
+188
+00:07:50,182 --> 00:07:50,502
+Trois.
+
+189
+00:07:50,663 --> 00:07:52,822
+Si c'est trop tard, gardez le ticket.
+
+190
+00:07:52,956 --> 00:07:56,461
+En France, vous avez trois
+cent soixante-cinq jours pour
+
+191
+00:07:56,461 --> 00:07:58,903
+rapporter un article qui n'a pas servi.
+
+192
+00:07:59,036 --> 00:08:00,663
+La plante en plastique comprise.
+
+193
+00:08:01,985 --> 00:08:03,185
+Ikea ne vous vole rien.
+
+194
+00:08:03,285 --> 00:08:06,545
+Ses prix sont bas, et ses
+raccourcis sont sur le plan.
+
+195
+00:08:06,560 --> 00:08:09,504
+Mais le chemin le plus long,
+lui, est fléché au sol.
+
+196
+00:08:10,228 --> 00:08:13,827
+Et vous, quel est l'objet le plus inutile
+que vous ayez rapporté de chez Ikea ?
+
+197
+00:08:13,867 --> 00:08:14,867
+Dites-le-nous en commentaire.
+
+198
+00:08:14,975 --> 00:08:15,668
+On ne juge pas.
+
+199
+00:08:16,088 --> 00:08:19,288
+Et si vous voulez voir les documents
+que personne ne lit, abonnez-vous.
+
+200
+00:08:19,903 --> 00:08:23,663
+La prochaine fois : l'iPhone, et tout
+ce que vous payez après l'achat.
