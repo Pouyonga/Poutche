@@ -1,5 +1,5 @@
 # V12 GiFi : à finir après l'audience du 8 janvier 2027
-1. Accord du créateur sur la miniature et les aperçus.
+1. Miniature A (duel, « TOUS PARTIS ? ») validée par le créateur le 24 décembre 2026 ; ne plus changer sa composition.
 2. Chercher le résultat de l'audience ; mettre à jour dans `ecrire.py` les deux paragraphes « Et maintenant ? » et « D'autres enseignes » (et, si besoin, l'accroche et les conseils).
 3. `python3 ecrire.py`, `voix.py`, vérifier que les repères sN de `monter.py` n'ont pas bougé, `monter.py`, `controle.py`, `musique.py`, aperçus, rendu, `textes.py`, `livrer.py . V12-gifi`, Kit.
 4. Vérifier que Netflix sort bien le 19 janvier (dernier paragraphe).
