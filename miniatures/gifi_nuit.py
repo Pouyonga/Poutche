@@ -21,9 +21,10 @@ nuit=nuit*(1-tour)+tour*((f*.75+g*.25)**1.2*np.array([.50,.36,.42]))
 slo=masque(im,[[(378,324),(668,318),(668,362),(378,362)]],4); nuit=nuit*(1-slo*.82)
 out=nuit*(1-ens)+ens*np.clip((f*.9+g*.1)**1.1*np.array([.86,.74,.70]),0,1)
 Image.fromarray((out.clip(0,1)*255).astype('uint8')).save('sources/gifi_nuit.jpg',quality=93)
-c=np.asarray(ouvre('ph_action_fr.jpg')).astype(np.float32)/255
-c=np.clip(c**.82*np.array([1.07,1.03,.98]),0,1); l=c.mean(-1,keepdims=True); c=np.clip(l+(c-l)*1.35,0,1)
-q=Image.fromarray((c*255).astype('uint8'))
-for x0,y0,x1,y1 in ((388,672,440,692),(29,705,85,734),(1105,696,1175,718)):   # plaques d'immatriculation
-    z=tuple(v*K for v in (x0,y0,x1,y1)); q.paste(q.crop(z).filter(ImageFilter.GaussianBlur(14)),z[:2])
-q.save('sources/action_monde.jpg',quality=92)
+# Action : photo libre CC BY-SA 4.0 de « Fiver, der Hellseher » (Leipzig, 20 septembre 2025, Wikimedia Commons)
+q=Image.open(A+'ph_action_leipzig.jpg').convert('RGB'); u=q.width/500
+Z=lambda *v:tuple(round(x*u) for x in v)
+b=q.crop(Z(190,283,350,284)).resize((round(168*u),round(29*u))); q.paste(b,Z(188,305))   # texte allemand de l'affiche effacé
+q=q.resize((1500,round(q.height*1500/q.width)),Image.LANCZOS).filter(ImageFilter.UnsharpMask(3,110,2))
+c=np.asarray(q).astype(np.float32)/255; c=np.clip(c**.78*1.05,0,1); l=c.mean(-1,keepdims=True); c=np.clip(l+(c-l)*1.25,0,1)
+Image.fromarray((c*255).astype('uint8')).save('sources/action_jour.jpg',quality=92)

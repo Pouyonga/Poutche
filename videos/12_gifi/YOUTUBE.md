@@ -29,7 +29,7 @@ Nous avons vérifié trois suspects, documents à l'appui : le logiciel, Temu et
 • Comptes de GIFI MAG : https://www.societe.com/societe/gifi-mag-478725625.html
 Les autres sources et nos calculs sont dans le commentaire épinglé.
 
-Informations arrêtées en décembre 2026 ; la procédure est en cours. Vidéo indépendante, sans lien avec les enseignes citées. Photos de GiFi Coignières : Wikimedia Commons ; sur la miniature, effet de nuit ajouté par nos soins (ce magasin n'est pas présenté comme fermé). Vidéos d'illustration : Pexels. Voix et musique générées avec ElevenLabs.
+Informations arrêtées en décembre 2026 ; la procédure est en cours. Vidéo indépendante, sans lien avec les enseignes citées. Photos (Wikimedia Commons) : GiFi, Lionel Allorge ; Action, Fiver der Hellseher, Marianne Casamance et DimiTalen (CC BY-SA 4.0, recadrées et retouchées). Miniature : effet de nuit ajouté, ce magasin GiFi n'est pas présenté comme fermé. Vidéos d'illustration : Pexels. Voix et musique générées avec ElevenLabs.
 
 #GiFi #Action #Business
 

@@ -139,17 +139,9 @@
 ]
 },
 {
-"type": "photo",
+"type": "fond",
 "start": "s5-0.2",
-"zoom": [
-1.0,
-1.12
-],
-"sat": 0.95,
-"bri": 0.95,
-"con": 1.02,
-"assombrir": 0.45,
-"src": "assets/ph_gifi_allee.jpg",
+"fond": "assets/ph_gifi_rayon.jpg",
 "elements": [
 {
 "type": "texte",
@@ -255,17 +247,9 @@
 ]
 },
 {
-"type": "photo",
+"type": "fond",
 "start": "s10-0.1",
-"zoom": [
-1.0,
-1.12
-],
-"sat": 0.95,
-"bri": 0.95,
-"con": 1.02,
-"assombrir": 0.3,
-"src": "assets/ph_gifi_ancien.jpg",
+"fond": "assets/ph_gifi_large.jpg",
 "elements": [
 {
 "type": "texte",
@@ -297,7 +281,7 @@
 {
 "type": "fond",
 "start": "s12-0.2",
-"fond": "assets/ph_gifi_allee.jpg",
+"fond": "assets/ph_gifi_rayon.jpg",
 "elements": [
 {
 "type": "texte",
@@ -397,7 +381,7 @@
 {
 "type": "fond",
 "start": "s17-0.2",
-"fond": "assets/ph_gifi_ancien.jpg",
+"fond": "assets/ph_gifi_large.jpg",
 "elements": [
 {
 "type": "texte",
@@ -511,7 +495,7 @@
 {
 "type": "fond",
 "start": "s23-0.2",
-"fond": "assets/ph_gifi_ancien.jpg",
+"fond": "assets/ph_gifi_large.jpg",
 "elements": [
 {
 "type": "texte",
@@ -560,7 +544,7 @@
 {
 "type": "doc",
 "start": "s24-0.1",
-"fond": "assets/ph_action_fr.jpg",
+"fond": "assets/ph_action_carpentras.jpg",
 "largeur": 1560,
 "hauteur": 680,
 "dy": -50,
@@ -586,7 +570,7 @@
 {
 "type": "fond",
 "start": "s25-0.1",
-"fond": "assets/ph_gifi_ancien.jpg",
+"fond": "assets/ph_gifi_large.jpg",
 "elements": [
 {
 "type": "texte",
@@ -623,7 +607,7 @@
 "type": "fond",
 "start": "s27-0.3",
 "impact": true,
-"fond": "assets/ph_gifi_allee.jpg",
+"fond": "assets/ph_gifi_rayon.jpg",
 "elements": [
 {
 "type": "texte",
@@ -673,7 +657,7 @@
 {
 "type": "fond",
 "start": "s30-0.2",
-"fond": "assets/ph_gifi_allee.jpg",
+"fond": "assets/ph_gifi_rayon.jpg",
 "elements": [
 {
 "type": "etapes",
@@ -807,7 +791,7 @@
 {
 "type": "fond",
 "start": "s37-0.2",
-"fond": "assets/ph_gifi_allee.jpg",
+"fond": "assets/ph_gifi_rayon.jpg",
 "elements": [
 {
 "type": "texte",
@@ -841,17 +825,9 @@
 ]
 },
 {
-"type": "photo",
+"type": "fond",
 "start": "s38-0.2",
-"zoom": [
-1.2,
-1.32
-],
-"sat": 0.95,
-"bri": 0.95,
-"con": 1.02,
-"assombrir": 0.15,
-"src": "assets/ph_gifi_ancien.jpg",
+"fond": "assets/ph_gifi_large.jpg",
 "elements": [
 {
 "type": "bandeau",
@@ -914,7 +890,7 @@
 {
 "type": "fond",
 "start": "s42-0.1",
-"fond": "assets/ph_gifi_allee.jpg",
+"fond": "assets/ph_gifi_rayon.jpg",
 "elements": [
 {
 "type": "tableau",
@@ -1076,7 +1052,7 @@
 {
 "type": "doc",
 "start": "s52-0.2",
-"fond": "assets/ph_action_fr.jpg",
+"fond": "assets/ph_action_carpentras.jpg",
 "largeur": 1560,
 "hauteur": 680,
 "dy": -50,
@@ -1102,7 +1078,7 @@
 {
 "type": "fond",
 "start": "s53-0.2",
-"fond": "assets/ph_gifi_allee.jpg",
+"fond": "assets/ph_gifi_rayon.jpg",
 "elements": [
 {
 "type": "courbe",
@@ -1140,7 +1116,7 @@
 {
 "type": "fond",
 "start": "s56-0.1",
-"fond": "assets/ph_gifi_ancien.jpg",
+"fond": "assets/ph_gifi_large.jpg",
 "elements": [
 {
 "type": "texte",
@@ -1251,7 +1227,7 @@
 {
 "type": "fond",
 "start": "s61-0.2",
-"fond": "assets/ph_gifi_allee.jpg",
+"fond": "assets/ph_gifi_rayon.jpg",
 "elements": [
 {
 "type": "texte",
@@ -1297,7 +1273,7 @@
 "type": "fond",
 "start": "s63-0.3",
 "impact": true,
-"fond": "assets/ph_gifi_allee.jpg",
+"fond": "assets/ph_gifi_rayon.jpg",
 "elements": [
 {
 "type": "texte",
@@ -1347,7 +1323,7 @@
 {
 "type": "fond",
 "start": "s65+0.3",
-"fond": "assets/ph_gifi_allee.jpg",
+"fond": "assets/ph_gifi_rayon.jpg",
 "elements": [
 {
 "type": "barres",
@@ -1461,7 +1437,7 @@
 {
 "type": "fond",
 "start": "s72-0.1",
-"fond": "assets/ph_gifi_ancien.jpg",
+"fond": "assets/ph_gifi_large.jpg",
 "elements": [
 {
 "type": "texte",
@@ -1510,15 +1486,15 @@
 "assombrir": 0.3,
 "centre": [
 [
-0.55,
-0.4
+0.5,
+0.6
 ],
 [
 0.55,
-0.35
+0.6
 ]
 ],
-"src": "assets/ph_action_fr.jpg",
+"src": "assets/ph_action_carpentras.jpg",
 "elements": [
 {
 "type": "texte",
@@ -1537,7 +1513,7 @@
 {
 "type": "doc",
 "start": "s75-0.2",
-"fond": "assets/ph_action_fr.jpg",
+"fond": "assets/ph_action_carpentras.jpg",
 "largeur": 1560,
 "hauteur": 680,
 "dy": -50,
@@ -1563,7 +1539,7 @@
 {
 "type": "fond",
 "start": "s76-0.2",
-"fond": "assets/ph_gifi_allee.jpg",
+"fond": "assets/ph_gifi_rayon.jpg",
 "elements": [
 {
 "type": "texte",
@@ -1609,7 +1585,7 @@
 "type": "fond",
 "start": "s78-0.3",
 "impact": true,
-"fond": "assets/ph_gifi_allee.jpg",
+"fond": "assets/ph_gifi_rayon.jpg",
 "elements": [
 {
 "type": "texte",
@@ -2120,7 +2096,7 @@
 {
 "type": "fond",
 "start": "s98-0.2",
-"fond": "assets/ph_action_rayon.jpg",
+"fond": "assets/ph_action_enseigne.jpg",
 "elements": [
 {
 "type": "texte",
@@ -2215,27 +2191,9 @@
 ]
 },
 {
-"type": "photo",
+"type": "fond",
 "start": "s103-0.2",
-"zoom": [
-1.4,
-1.55
-],
-"sat": 0.95,
-"bri": 0.95,
-"con": 1.02,
-"assombrir": 0.35,
-"centre": [
-[
-0.5,
-0.5
-],
-[
-0.6,
-0.5
-]
-],
-"src": "assets/ph_gifi_allee.jpg",
+"fond": "assets/ph_gifi_rayon.jpg",
 "elements": [
 {
 "type": "texte",
@@ -2267,7 +2225,7 @@
 {
 "type": "fond",
 "start": "s105-0.1",
-"fond": "assets/ph_gifi_allee.jpg",
+"fond": "assets/ph_gifi_rayon.jpg",
 "elements": [
 {
 "type": "texte",
@@ -2299,7 +2257,7 @@
 {
 "type": "fond",
 "start": "s106-0.2",
-"fond": "assets/ph_gifi_ancien.jpg",
+"fond": "assets/ph_gifi_large.jpg",
 "elements": [
 {
 "type": "tableau",
@@ -2351,7 +2309,7 @@
 "con": 1.02,
 "assombrir": 0.45,
 "impact": true,
-"src": "assets/ph_action_it.jpg",
+"src": "assets/ph_action_overmere.jpg",
 "elements": [
 {
 "type": "texte",
@@ -2371,7 +2329,7 @@
 "type": "fond",
 "start": "s111-0.2",
 "impact": true,
-"fond": "assets/ph_gifi_allee.jpg",
+"fond": "assets/ph_gifi_rayon.jpg",
 "elements": [
 {
 "type": "texte",
@@ -2391,7 +2349,7 @@
 {
 "type": "doc",
 "start": "s112-0.1",
-"fond": "assets/ph_action_fr.jpg",
+"fond": "assets/ph_action_carpentras.jpg",
 "largeur": 1560,
 "hauteur": 740,
 "dy": 0,
@@ -2419,7 +2377,7 @@
 {
 "type": "doc",
 "start": "s114-0.2",
-"fond": "assets/ph_action_fr.jpg",
+"fond": "assets/ph_action_carpentras.jpg",
 "largeur": 1560,
 "hauteur": 760,
 "dy": -20,
@@ -2458,7 +2416,7 @@
 {
 "type": "fond",
 "start": "s116-0.2",
-"fond": "assets/ph_gifi_ancien.jpg",
+"fond": "assets/ph_gifi_large.jpg",
 "elements": [
 {
 "type": "barres",
@@ -2497,24 +2455,14 @@
 "type": "photo",
 "start": "s118-0.1",
 "zoom": [
-1.3,
-1.15
+1.0,
+1.08
 ],
 "sat": 0.95,
 "bri": 0.95,
 "con": 1.02,
 "assombrir": 0.05,
-"centre": [
-[
-0.6,
-0.35
-],
-[
-0.58,
-0.4
-]
-],
-"src": "assets/ph_action_it.jpg",
+"src": "assets/ph_action_enseigne.jpg",
 "elements": [
 {
 "type": "bandeau",
@@ -2527,7 +2475,7 @@
 {
 "type": "fond",
 "start": "s121-0.2",
-"fond": "assets/ph_action_rayon.jpg",
+"fond": "assets/ph_action_enseigne.jpg",
 "elements": [
 {
 "type": "texte",
@@ -2576,28 +2524,10 @@
 ]
 },
 {
-"type": "photo",
+"type": "fond",
 "start": "s124-0.2",
-"zoom": [
-1.0,
-1.15
-],
-"sat": 0.95,
-"bri": 0.95,
-"con": 1.02,
-"assombrir": 0.25,
 "impact": true,
-"centre": [
-[
-0.5,
-0.4
-],
-[
-0.5,
-0.45
-]
-],
-"src": "assets/ph_action_rayon.jpg",
+"fond": "assets/ph_action_enseigne.jpg",
 "elements": [
 {
 "type": "texte",
@@ -2605,9 +2535,9 @@
 "text": "Qu’a compris Action ?",
 "pos": [
 960,
-900
+540
 ],
-"size": 88,
+"size": 110,
 "weight": "black",
 "color": "blanc"
 }
@@ -2616,7 +2546,7 @@
 {
 "type": "doc",
 "start": "s126-0.1",
-"fond": "assets/ph_action_rayon.jpg",
+"fond": "assets/ph_action_enseigne.jpg",
 "largeur": 1560,
 "hauteur": 680,
 "dy": -50,
@@ -2698,7 +2628,7 @@
 {
 "type": "doc",
 "start": "s132-0.1",
-"fond": "assets/ph_action_fr.jpg",
+"fond": "assets/ph_action_carpentras.jpg",
 "largeur": 1560,
 "hauteur": 680,
 "dy": -50,
@@ -2724,7 +2654,7 @@
 {
 "type": "doc",
 "start": "s134+0.2",
-"fond": "assets/ph_action_fr.jpg",
+"fond": "assets/ph_action_carpentras.jpg",
 "largeur": 1560,
 "hauteur": 680,
 "dy": -50,
@@ -2751,24 +2681,24 @@
 "type": "photo",
 "start": "s135-0.2",
 "zoom": [
-1.5,
-1.7
+1.4,
+1.55
 ],
 "sat": 0.95,
 "bri": 0.95,
 "con": 1.02,
-"assombrir": 0.5,
+"assombrir": 0.35,
 "centre": [
-[
-0.3,
-0.5
-],
 [
 0.35,
 0.6
+],
+[
+0.45,
+0.6
 ]
 ],
-"src": "assets/ph_action_rayon.jpg",
+"src": "assets/ph_action_carpentras.jpg",
 "elements": [
 {
 "type": "texte",
@@ -2787,7 +2717,7 @@
 {
 "type": "fond",
 "start": "s137-0.2",
-"fond": "assets/ph_action_fr.jpg",
+"fond": "assets/ph_action_carpentras.jpg",
 "elements": [
 {
 "type": "tableau",
@@ -2828,7 +2758,7 @@
 {
 "type": "fond",
 "start": "s139-0.1",
-"fond": "assets/ph_action_fr.jpg",
+"fond": "assets/ph_action_carpentras.jpg",
 "elements": [
 {
 "type": "texte",
@@ -2860,7 +2790,7 @@
 {
 "type": "fond",
 "start": "s141-0.1",
-"fond": "assets/ph_action_fr.jpg",
+"fond": "assets/ph_action_carpentras.jpg",
 "elements": [
 {
 "type": "texte",
@@ -2952,18 +2882,18 @@
 "sat": 0.95,
 "bri": 0.95,
 "con": 1.02,
-"assombrir": 0.3,
+"assombrir": 0.35,
 "centre": [
 [
-0.55,
-0.75
+0.4,
+0.5
 ],
 [
-0.55,
-0.7
+0.4,
+0.5
 ]
 ],
-"src": "assets/ph_action_fr.jpg",
+"src": "assets/ph_action_overmere.jpg",
 "elements": [
 {
 "type": "texte",
@@ -2982,7 +2912,7 @@
 {
 "type": "fond",
 "start": "s146-0.2",
-"fond": "assets/ph_gifi_ancien.jpg",
+"fond": "assets/ph_gifi_large.jpg",
 "elements": [
 {
 "type": "texte",
@@ -3096,7 +3026,7 @@
 {
 "type": "fond",
 "start": "s156-0.1",
-"fond": "assets/ph_gifi_ancien.jpg",
+"fond": "assets/ph_gifi_large.jpg",
 "elements": [
 {
 "type": "texte",
@@ -3154,7 +3084,7 @@
 {
 "type": "fond",
 "start": "s159-0.1",
-"fond": "assets/ph_gifi_allee.jpg",
+"fond": "assets/ph_gifi_rayon.jpg",
 "elements": [
 {
 "type": "texte",
@@ -3351,7 +3281,7 @@
 "type": "fond",
 "start": "s169-0.2",
 "impact": true,
-"fond": "assets/ph_gifi_allee.jpg",
+"fond": "assets/ph_gifi_rayon.jpg",
 "elements": [
 {
 "type": "texte",
@@ -3428,7 +3358,7 @@
 {
 "type": "fond",
 "start": "s175-0.1",
-"fond": "assets/ph_gifi_ancien.jpg",
+"fond": "assets/ph_gifi_large.jpg",
 "elements": [
 {
 "type": "texte",
@@ -3499,7 +3429,7 @@
 {
 "type": "fond",
 "start": "s180-0.1",
-"fond": "assets/ph_action_rayon.jpg",
+"fond": "assets/ph_action_enseigne.jpg",
 "elements": [
 {
 "type": "texte",
@@ -3564,7 +3494,7 @@
 {
 "type": "fond",
 "start": "s184-0.1",
-"fond": "assets/ph_action_fr.jpg",
+"fond": "assets/ph_action_carpentras.jpg",
 "elements": [
 {
 "type": "texte",
@@ -3645,7 +3575,7 @@
 {
 "type": "fond",
 "start": "s188-0.2",
-"fond": "assets/ph_gifi_allee.jpg",
+"fond": "assets/ph_gifi_rayon.jpg",
 "elements": [
 {
 "type": "texte",
@@ -3664,7 +3594,7 @@
 {
 "type": "fond",
 "start": "s189-0.2",
-"fond": "assets/ph_action_fr.jpg",
+"fond": "assets/ph_action_carpentras.jpg",
 "elements": [
 {
 "type": "texte",
