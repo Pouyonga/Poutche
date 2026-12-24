@@ -3,20 +3,17 @@
  "defaut": ["#ffde00", "#e8141c", "#ffffff"],
  "basicfit": ["#ff8a2b", "#ff6a00", "#000000"],
  "medicaments": ["#3df08a", "#00873e", "#ffffff"],
+ "marques": ["#ff5c7a", "#e4123f", "#ffffff"],
  "banques": ["#4da3ff", "#0b4fd6", "#ffffff"],
  "gifi": ["#ffd21e", "#e2001a", "#ffffff"],
  "starbucks": ["#35d08a", "#00704a", "#ffffff"],
  "ikea": ["#ffdb00", "#0058a3", "#ffffff"],
  "vinted": ["#3fe0d8", "#007782", "#ffffff"],
  "netflix": ["#ff4a50", "#e50914", "#ffffff"],
-<<<<<<< HEAD
  "costco": ["#ffffff", "#e31837", "#ffffff"],
  "soldes": ["#ffffff", "#e8141c", "#ffffff"],
- "spotify": ["#1ed760", "#1ed760", "#000000"]
-=======
  "spotify": ["#1ed760", "#1ed760", "#000000"],
  "ski": ["#6fd6ff", "#0a5bd8", "#ffffff"],
  "roses": ["#ff9db4", "#d4103c", "#ffffff"],
  "parfums": ["#d9b8ff", "#7a2fd0", "#ffffff"]
->>>>>>> origin/claude/awesome-bohr-ns2j38
 }

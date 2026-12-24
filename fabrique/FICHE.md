@@ -117,6 +117,7 @@ Les MP4 ne vont pas dans git (trop lourds) ; tout le reste oui.
 `python3 ../../fabrique/livrer.py . V09-soldes` (en arrière-plan, environ 1 min par minute de vidéo) écrit une version allégée `V09-soldes.mp4`, à envoyer dans le chat, et ses morceaux dans `kit/`.
 
 Place : 1 Gio au total pour les « assets » du Kit, soit environ 6 vidéos. `list_assets` donne la place prise. Quand il reste moins de 300 Mio, proposer au créateur de retirer les vidéos déjà publiées, et ne rien supprimer sans son accord.
+Le Kit a deux espaces séparés : les « assets » (1 Gio, chemins `/_blob/…`, V06 et suivantes) et les fichiers de la page (256 Mio, chemins `fichiers/…`, envoyés par `publish_files`, 4 morceaux de 12 Mo par appel ; V05 et V15). Supprimer dans l'un ne libère rien dans l'autre : regarder les chemins dans la fiche de la vidéo avant de proposer quoi retirer. Vidéo retirée : enlever `kitFiles.video` et mettre une `videoNote`.
 Un seul titre dans la fiche (`titles` = [`title`]), et mettre à jour `channel/plan` (état, titre).
 
 **Playlists** (noms exacts sur YouTube depuis le 22 décembre 2026 ; ne plus recopier « Comment ils gagnent leur argent » ni « Les pièges de la conso ») :

@@ -21,6 +21,10 @@ const DUEL=P('gifi_nuit.jpg',1560,-560,-205,'contrast(1.08) brightness(1.15)')+`
 const FOND=c=>O(c);
 const PORT=(f,w,x,y,m,s='saturate(1.2) contrast(1.08) brightness(1.15)')=>`<div style="position:absolute;inset:0;-webkit-mask-image:linear-gradient(90deg,transparent ${x/12.8}%,#000 ${x/12.8+m}%)">${P(f,w,x,y,s)}</div>`;
 const TAG=(f,x,y,w,r)=>`<img src="${b(f)}" style="position:absolute;left:${x}px;top:${y}px;width:${w}px;transform:rotate(${r}deg);border-radius:14px;box-shadow:0 12px 30px #000b">`;
+// V15 : friche assombrie, visage détouré (x, y, largeur), carte logo penchée (fichier, x, y, largeur, angle)
+const FRICHE=P('marques_usine.jpg',1400,-60,-30,'saturate(.75) contrast(1.15) brightness(.72)')+O('linear-gradient(90deg,rgba(0,0,0,.72) 0,rgba(0,0,0,.4) 45%,transparent 75%)');
+const HOMME=(x,y,w)=>`<img src="data:image/png;base64,${fs.readFileSync(path.join(D,'sources','marques_homme.png')).toString('base64')}" style="position:absolute;left:${x}px;top:${y}px;width:${w}px;filter:saturate(1.25) contrast(1.08) brightness(1.12) drop-shadow(0 0 5px #fff) drop-shadow(0 0 5px #fff) drop-shadow(0 0 26px #000b)">`;
+const CARTE=(f,x,y,w,r)=>`<img src="${b(f)}" style="position:absolute;left:${x}px;top:${y}px;width:${w}px;transform:rotate(${r}deg);border-radius:10px;box-shadow:0 10px 26px #000c">`;
 const M={
  // V07 Costco et V09 Soldes (nouvelles versions) : portraits Burst sur leur fond de studio, marque montrée à part (panneau, étiquette)
  costco_D_stop:FOND('#04284a')+PORT('costco_homme.jpg',1500,165,-110,24)+O('linear-gradient(90deg,rgba(2,20,44,.75) 0,transparent 45%)')+PAN(-20,0,640,290,'costco_logo.jpg',1500,-480,-272)+T(38,318,[['PAYER POUR',122],['ENTRER ?!',122,'r']]),
@@ -42,6 +46,7 @@ const M={
  // V14 Médicaments : photo de plaquette détourée (vraie photo, marque et lot effacés), vraies flammes, vraie pharmacie
  // ski : couleurs « neige et ciel » ; le masque reflète le prix (A), prix géant (B), siège vide (C)
 ski_A_reflet:P('ski_masque.jpg',2333,-560,-440,'saturate(1.35) contrast(1.15) brightness(1.2)')+O('radial-gradient(ellipse 330px 190px at 860px 260px,transparent 60%,rgba(30,120,240,.38) 100%)')+`<div style="position:absolute;left:622px;top:158px;font-size:205px;line-height:1;color:#fff;transform:rotate(4deg) skewX(-4deg);text-shadow:0 0 26px #fff9,0 6px 10px #0009">84 €</div>`+T(40,60,[['POUR',165,'b'],['QUI ?',215]]),
+ski_D_journee:P('ski_masque.jpg',2333,-560,-440,'saturate(1.35) contrast(1.15) brightness(1.2)')+O('radial-gradient(ellipse 330px 190px at 860px 260px,transparent 60%,rgba(30,120,240,.38) 100%)')+`<div style="position:absolute;left:622px;top:158px;font-size:205px;line-height:1;color:#fff;transform:rotate(4deg) skewX(-4deg);text-shadow:0 0 26px #fff9,0 6px 10px #0009">84 €</div>`+T(40,60,[['LA',150,'b'],['JOURNÉE',150],['DE SKI ?!',92,'r']]),
 ski_B_geant:P('ski_masque.jpg',1660,-140,-310,'saturate(1.4) contrast(1.15) brightness(1.2)')+O('linear-gradient(90deg,rgba(10,90,220,.75) 0,rgba(30,130,240,.45) 35%,transparent 62%)')+T(40,90,[['84 €',270]])+T(40,420,[['LA JOURNÉE ?!',92,'r']]),
 ski_C_siege:P('ski_siege.jpg',2100,-820,-330,'saturate(1.25) contrast(1.1) brightness(1.1)')+O(G)+T(40,110,[['84 €',250],['ET VIDE ?',130,'b']]),
 // V18 roses : femme déçue avec une seule rose (A), rose sur la table (B), bouquet dans le noir (C)
@@ -55,6 +60,10 @@ ikea_A_truc:P('ikea_sac.jpg',850,-62,-6,'saturate(1.35) contrast(1.12) brightnes
 medicaments_A_brules:P('medicaments_feu.jpg',1280,0,0,'saturate(1.15) contrast(1.05)')+O('linear-gradient(90deg,rgba(0,0,0,.8) 0,rgba(0,0,0,.45) 36%,transparent 55%)')+T(40,110,[['PAS',185,'b'],['PÉRIMÉS',172]])+T(40,560,[['ET POURTANT BRÛLÉS',84,'r']]),
  medicaments_B_vingt:P('medicaments_vingt.jpg',1280,0,0,'saturate(1.2) contrast(1.05)')+T(40,70,[['8 PRESCRITS',138,'b'],['20 VENDUS',160]])+T(40,560,[['QUI PAIE LE RESTE ?',76,'r']]),
  medicaments_C_boite:P('medicaments_pharmacie.jpg',1280,0,0,'saturate(1.25) contrast(1.1) brightness(1.15)')+O('linear-gradient(90deg,rgba(0,0,0,.85) 0,rgba(0,0,0,.6) 36%,transparent 56%)')+T(40,250,[['TOUT PAYÉ,',130,'b'],['PAS FINI',165]])+T(40,590,[['NORMAL ?',74,'r']]),
+ // V15 Marques disparues : visage détouré (vraie photo), usine à l'abandon (illustration), vrais logos
+ marques_A_usine:FRICHE+HOMME(500,-10,1120)+CARTE('marques_vedette.jpg',400,186,290,5)+CARTE('marques_brandt.jpg',34,34,540,-4)+T(34,318,[['0 USINE',222,'b']])+T(38,585,[['VENDU 18,6 M€',84,'r']]),
+ marques_B_nom:FRICHE+HOMME(560,0,1040)+CARTE('marques_brandt.jpg',45,45,600,-3)+T(38,330,[['ON VEND',150,'b'],['QUE LE NOM',165]]),
+ marques_C_trio:FRICHE+HOMME(120,-5,1040)+CARTE('marques_brandt.jpg',20,60,400,-7)+CARTE('marques_thomson.jpg',860,60,400,6)+CARTE('marques_vedette.jpg',25,270,380,5)+T(200,470,[['QUI SE CACHE LÀ ?',150]]),
  shein_A_milliards:P('shein_colis.jpg',1300,-10,-75)+O('linear-gradient(0deg,#000 0,#000 8%,rgba(0,0,0,.6) 34%,transparent 52%)')+T(45,385,[['41,8 MILLIARDS $',178],['AVEC ÇA ?!',84,'r']]),
  shein_B_100:P('shein_colis.jpg',1300,-170,0)+O('linear-gradient(270deg,#000 0,#000 12%,rgba(0,0,0,.6) 38%,transparent 60%)')+T(810,60,[['100',300],['PIÈCES',150,'b'],['LE SECRET',74,'r']]),
  gta_A_rembourse:P('gta_couple.jpg',1420,-30,-40)+O('linear-gradient(90deg,rgba(20,0,40,.85) 0,rgba(20,0,40,.5) 36%,transparent 52%)')+T(40,130,[['DÉJÀ',185,'b'],['RENTABLE ?',138],['AVANT SA SORTIE',68,'r']]),

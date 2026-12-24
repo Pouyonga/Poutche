@@ -1,0 +1,2772 @@
+{
+ "marque": "marques",
+ "scenes": [
+  {
+   "type": "doc",
+   "start": 0,
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1700,
+   "hauteur": 660,
+   "dy": -90,
+   "entourer": "s0+0.2",
+   "src": "assets/d_ouv.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s0/w:cent",
+     "text": "18,6 millions €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 84
+    },
+    {
+     "type": "source",
+     "text": "Source : Cafom, communiqué du 16 mars 2026"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s1-0.1",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "src": "assets/ph_mur.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s1/w:reprendre",
+     "text": "Quatre noms de votre enfance",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s1/w:reprendre+2.6",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.05,
+   "src": "assets/v_ruine.mp4",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s2-0.1",
+   "debut": 12,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_friche.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s2/w:aucune",
+     "text": "0 usine",
+     "pos": [
+      960,
+      770
+     ],
+     "size": 120,
+     "weight": "black",
+     "color": "blanc",
+     "out": "s3/w:salarié+0.6"
+    },
+    {
+     "type": "texte",
+     "at": "s3/w:aucun",
+     "text": "0 salarié",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 120,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s4-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1560,
+   "hauteur": 820,
+   "dy": -20,
+   "src": "assets/w_cam_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : letemps.ch"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s6-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1700,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s6/w:on-0.2",
+   "src": "assets/w_cam.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s6/w:nom",
+     "text": "« On n’a racheté que le nom »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : letemps.ch (propos du président de Celio)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s8-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_outlet.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s8",
+     "text": "Ni magasins, ni équipes",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s9-0.1",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "src": "assets/ph_l_thomson.jpg",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s10-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.1,
+   "src": "assets/v_nuit_tv.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s11-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1560,
+   "hauteur": 640,
+   "dy": -60,
+   "src": "assets/w_part_titre.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s11/w:loue",
+     "text": "Un nom à louer",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70
+    },
+    {
+     "type": "source",
+     "text": "Source : mythomson.com, relevé en décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s12-0.1",
+   "debut": 0.5,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.05,
+   "impact": true,
+   "src": "assets/v_femme.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s12/w:cache",
+     "text": "Qui se cache derrière ?",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s13-0.1",
+   "debut": 5.5,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.1,
+   "src": "assets/v_billets.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s13/w:coulé",
+     "text": "Pourquoi payer pour ça ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s14-0.2",
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s14",
+     "text": "LES SUSPECTS",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s14",
+       "text": "Ses usines ?"
+      },
+      {
+       "at": "s15",
+       "text": "Ses stocks ?"
+      },
+      {
+       "at": "s16",
+       "text": "Ses magasins ?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s17-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1560,
+   "hauteur": 720,
+   "dy": -60,
+   "src": "assets/d_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Cafom, communiqué du 16 mars 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s18-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.1,
+   "src": "assets/v_homme.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s18/w:vous",
+     "text": "La réponse parle de vous.",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s19-0.2",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "impact": true,
+   "src": "assets/v_cuisine.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s19",
+     "kicker": "VOTRE ENFANCE",
+     "title": "La cuisine de vos parents"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s20-0.1",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "src": "assets/ph_l_vedette.jpg",
+   "elements": []
+  },
+  {
+   "type": "photo",
+   "start": "s21-0.1",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "src": "assets/ph_l_sauter.jpg",
+   "elements": []
+  },
+  {
+   "type": "photo",
+   "start": "s22-0.1",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "src": "assets/ph_produits.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s22",
+     "text": "Et tout le reste",
+     "pos": [
+      960,
+      960
+     ],
+     "size": 64,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s23-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_etude.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s24/w:grandi",
+     "text": "Vous avez grandi avec.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s25-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1700,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s25/w:mille",
+   "src": "assets/w_1893.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s25/w:mille",
+     "text": "Thomson : 1893",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : mythomson.com, relevé en décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s26-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1500,
+   "hauteur": 660,
+   "dy": -80,
+   "entourer": "s26+0.6",
+   "src": "assets/w_1947.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s26/w:mille",
+     "text": "Vedette : 1947",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : appareils-menagers.net, revu le 19 septembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s27-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s27",
+     "text": "LA SURPRISE",
+     "pos": [
+      960,
+      330
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s27/w:thomson",
+     "text": "Thomson-Brandt",
+     "pos": [
+      960,
+      500
+     ],
+     "size": 150,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "texte",
+     "at": "s27/w:groupe",
+     "text": "26 ans dans le même groupe",
+     "pos": [
+      960,
+      660
+     ],
+     "size": 64,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : appareils-menagers.net, revu le 19 septembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s28-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_usa.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s28",
+     "kicker": "11 DÉCEMBRE 2025",
+     "title": "Le groupe Brandt est liquidé"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s29-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1500,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s29",
+   "src": "assets/w_senat.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s29/w:sept",
+     "text": "700 emplois supprimés",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 68
+    },
+    {
+     "type": "source",
+     "text": "Source : publicsenat.fr, 11 décembre 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s30-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -20,
+   "src": "assets/w_senat_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : publicsenat.fr, 11 décembre 2025"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s31-0.1",
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "src": "assets/ph_mur.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s31/w:nouveau",
+     "text": "Un nouveau propriétaire",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s32-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1560,
+   "hauteur": 640,
+   "dy": -70,
+   "src": "assets/d_titre.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s33/w:fabricant",
+     "text": "Pas un fabricant : un distributeur",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : Cafom, communiqué du 16 mars 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s34-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_inventaire.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s34/w:gère",
+     "text": "Meubles et électroménager, en outre-mer",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 60,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s35-0.3",
+   "impact": true,
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s35",
+     "text": "SUSPECT N°1",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s35+0.3",
+     "text": "Les usines ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 104,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s36-0.1",
+   "debut": 9,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_ruine.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s37/w:fabriquer",
+     "text": "De quoi fabriquer",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s38-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1700,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s39/w:marques-0.2",
+   "src": "assets/d_marques.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Cafom, communiqué du 16 mars 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s40-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1700,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s40/w:stocks-0.2",
+   "src": "assets/d_186.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s41/w:usines",
+     "text": "Les usines n’y sont pas",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 68
+    },
+    {
+     "type": "source",
+     "text": "Source : Cafom, communiqué du 16 mars 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s42-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1560,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s42/w:trois-0.3",
+   "src": "assets/w_gaz.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : AFP, lagazettefrance.fr"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s44-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_friche.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s44",
+     "text": "Fermées.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 120,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s45-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1500,
+   "hauteur": 660,
+   "dy": -70,
+   "entourer": "s46-0.1",
+   "src": "assets/w_36.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s45/w:trentesix",
+     "text": "36 offres, aucune industrielle retenue",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 60
+    },
+    {
+     "type": "source",
+     "text": "Source : appareils-menagers.net, revu le 19 septembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s47-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1700,
+   "hauteur": 660,
+   "dy": -110,
+   "entourer": "s48/w:entreprise-0.2",
+   "src": "assets/d_arpa.png",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s47",
+     "kicker": "SOYONS JUSTES",
+     "title": "Des plaques fabriquées en Alsace"
+    },
+    {
+     "type": "source",
+     "text": "Source : Cafom, communiqué du 16 mars 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s49-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_usine_air.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s50/w:partenaire",
+     "text": "Un partenaire extérieur",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s51-0.3",
+   "impact": true,
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s51",
+     "text": "SUSPECT N°2",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s51+0.3",
+     "text": "Les stocks ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 104,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s52-0.1",
+   "debut": 8,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_inventaire.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s52/w:vrai",
+     "text": "En partie vrai",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s54-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1700,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s54/w:partis-0.2",
+   "src": "assets/d_stocks.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Cafom, résultats semestriels, 30 juin 2026"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s55-0.1",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.2,
+   "src": "assets/ph_tambours.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s55/w:fois",
+     "text": "Vendu une seule fois",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s56-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1560,
+   "hauteur": 700,
+   "dy": -60,
+   "src": "assets/w_500_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : lequotidiendesentreprises.fr, 22 novembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s57+0.2",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "src": "assets/ph_ferme2.jpg",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s57+0.3",
+     "kicker": "SEPTEMBRE 2022",
+     "title": "Camaïeu est liquidé"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s58-0.1",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.3,
+   "src": "assets/ph_ferme.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s58/w:cinq",
+     "text": "Plus de 500 magasins",
+     "pos": [
+      960,
+      960
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s59-0.1",
+   "debut": 0.2,
+   "sat": 0.9,
+   "bri": 2.3,
+   "assombrir": 0.25,
+   "src": "assets/v_vetements.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s60",
+     "text": "Les vêtements d’un côté.",
+     "pos": [
+      960,
+      850
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s61",
+     "text": "Le nom, de l’autre.",
+     "pos": [
+      960,
+      950
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s62-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "barres",
+     "at": "s62-0.1",
+     "kicker": "CAMAÏEU, AUX ENCHÈRES",
+     "title": "Le prix d’un nom seul",
+     "items": [
+      {
+       "at": "s62/w:cinq",
+       "value": 0.5,
+       "label": "Mise à prix",
+       "unit": " M€",
+       "color": [
+        150,
+        158,
+        154
+       ]
+      },
+      {
+       "at": "s63/w:un",
+       "value": 1.8,
+       "label": "Prix final",
+       "unit": " M€"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Le Journal des Entreprises, 7 décembre 2022"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s64-0.3",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1300,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s64-0.2",
+   "src": "assets/w_enchere.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s64",
+     "text": "Sans un seul pull",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : Le Journal des Entreprises"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s65-0.3",
+   "impact": true,
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s65",
+     "text": "SUSPECT N°3",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s65+0.3",
+     "text": "Les magasins ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 104,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s66-0.1",
+   "debut": 0,
+   "sat": 0.9,
+   "bri": 1.2,
+   "assombrir": 0.0,
+   "src": "assets/v_couloir.mp4",
+   "elements": []
+  },
+  {
+   "type": "fond",
+   "start": "s67-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s67-0.1",
+     "kicker": "APRÈS LA FAILLITE",
+     "title": "Ce que le repreneur a vraiment pris",
+     "premiere": 0.26,
+     "hauteur": 125,
+     "y": 420,
+     "colonnes": [
+      "Marque",
+      "Repris",
+      "Magasins"
+     ],
+     "lignes": [
+      {
+       "at": "s67",
+       "cells": [
+        "Camaïeu",
+        "Le nom",
+        "0"
+       ],
+       "fort": true
+      },
+      {
+       "at": "s68",
+       "cells": [
+        "San Marina",
+        "Nom, site, modèles",
+        "0"
+       ]
+      },
+      {
+       "at": "s71",
+       "cells": [
+        "Naf Naf",
+        "Nom + magasins",
+        "12 sur 102"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Le Journal des Entreprises ; Le Temps"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s72-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1560,
+   "hauteur": 760,
+   "dy": -60,
+   "src": "assets/w_naf_titre.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s72/w:rayons",
+     "text": "Vendue chez La Halle",
+     "pos": [
+      960,
+      955
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : Le Journal des Entreprises, 17 juin 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s73-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.45,
+   "src": "assets/v_rue.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s73",
+     "text": "3 suspects.",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s74",
+     "text": "Aucun ne suffit.",
+     "pos": [
+      960,
+      580
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s75-0.1",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.25,
+   "src": "assets/ph_rideau.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s75/w:reste",
+     "text": "Qu’est-ce qu’il reste ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 86,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s76-0.4",
+   "impact": true,
+   "fond": "assets/ph_fond2.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s76/w:mémoire-0.1",
+     "text": "Votre mémoire.",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 190,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s77-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1600,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s77/w:quatrevingtseize-0.2",
+   "src": "assets/w_96.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s77/w:quatrevingtseize",
+     "text": "96 % de notoriété",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 78
+    },
+    {
+     "type": "source",
+     "text": "Source : republikgroup.com, 26 juin 2024"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s78-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1560,
+   "hauteur": 700,
+   "dy": -60,
+   "src": "assets/w_96_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : republikgroup.com, 26 juin 2024"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s79-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s79/w:quarante",
+     "text": "≈ 40 ans pour se faire connaître",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 74,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s80/w:un",
+     "text": "1,8 M€ aux enchères",
+     "pos": [
+      960,
+      590
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "source",
+     "text": "Source : letemps.ch (Camaïeu, fondé en 1984) ; Le Journal des Entreprises"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s81-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1700,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s82-0.1",
+   "src": "assets/d_noto.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s82/w:forte",
+     "text": "« forte notoriété »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70
+    },
+    {
+     "type": "source",
+     "text": "Source : Cafom, communiqué du 16 mars 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s83-0.1",
+   "debut": 0.5,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_couple.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s85",
+     "text": "Un souvenir.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s86-0.1",
+   "debut": 11,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_homme.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s86",
+     "text": "Le vôtre.",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s87-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1700,
+   "hauteur": 660,
+   "dy": -60,
+   "src": "assets/d_habt.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Cafom, communiqué du 30 mars 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s90-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1700,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s90/w:neuf-0.2",
+   "src": "assets/d_9000.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Cafom, communiqué du 30 mars 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s91-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_laptop.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s91/w:internet",
+     "text": "Reparti… sur internet",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s92-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1700,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s92/w:onze-0.4",
+   "src": "assets/d_hab.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s92/w:onze",
+     "text": "Habitat : 11 millions €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70
+    },
+    {
+     "type": "source",
+     "text": "Source : Cafom, communiqué du 30 mars 2026"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s93-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s94/w:cafom",
+     "text": "Cafom",
+     "pos": [
+      960,
+      500
+     ],
+     "size": 190,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "texte",
+     "at": "s95",
+     "text": "Vendu à sa filiale Vente-unique.com",
+     "pos": [
+      960,
+      680
+     ],
+     "size": 56,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Cafom, communiqué du 30 mars 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s96-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_signe2.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s97/w:louer",
+     "text": "Un souvenir, ça se loue.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s98-0.1",
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "src": "assets/ph_l_sauter.jpg",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s98",
+     "kicker": "LE CAS SAUTER",
+     "title": "Qui le vend aujourd’hui ?"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s99-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1300,
+   "hauteur": 700,
+   "dy": -80,
+   "entourer": "s99/w:amica-0.2",
+   "src": "assets/d_amica0.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s99/w:polonais-0.2",
+     "text": "Amica, groupe polonais",
+     "pos": [
+      960,
+      945
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : Amica S.A., rapport n° 12/2026, 29 juin 2026 (en polonais, traduit par nos soins)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s100-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_four.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s100",
+     "text": "Fours, frigos, lave-linge",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "out": "s100/w:jusquen-0.2"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s100/w:jusquen-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1700,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s100/w:jusquen+0.2",
+   "src": "assets/d_2041.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s100/w:deux",
+     "text": "Jusqu’au 31 décembre 2041",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 64
+    },
+    {
+     "type": "source",
+     "text": "Source : Amica S.A., rapport n° 12/2026, 29 juin 2026 (en polonais, traduit par nos soins)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s101-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_comptes.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s102/w:minimum",
+     "text": "Un loyer minimum",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s103-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1600,
+   "hauteur": 660,
+   "dy": -90,
+   "entourer": "s103+0.2",
+   "src": "assets/d_loyer.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s104/w:cent",
+     "text": "Puis 100 000 € par an minimum",
+     "pos": [
+      960,
+      945
+     ],
+     "size": 64
+    },
+    {
+     "type": "source",
+     "text": "Source : Amica S.A., rapport n° 12/2026, 29 juin 2026 (en polonais, traduit par nos soins)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s105-0.1",
+   "debut": 9,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.3,
+   "src": "assets/v_signe2.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s105",
+     "text": "100 000 € par an",
+     "pos": [
+      960,
+      840
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s106/w:nom",
+     "text": "pour un nom",
+     "pos": [
+      960,
+      950
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s107-0.2",
+   "zoom": [
+    1.2,
+    1.05
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "src": "assets/ph_l_thomson.jpg",
+   "elements": []
+  },
+  {
+   "type": "fond",
+   "start": "s108-0.1",
+   "impact": true,
+   "fond": "assets/ph_fond2.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s108",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 170,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s109-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1700,
+   "hauteur": 560,
+   "dy": -60,
+   "src": "assets/w_preuve_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : mythomson.com, relevé en décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s110-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1640,
+   "hauteur": 680,
+   "dy": -25,
+   "entourer": "s110+0.4",
+   "src": "assets/w_preuve.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s110",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      95
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "cartouche",
+     "at": "s110/w:seuls",
+     "text": "Les licenciés sont « seuls responsables »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : mythomson.com, relevé en décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s111-0.1",
+   "debut": 0.2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_manger_tv.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s112/w:quelquun",
+     "text": "C’est quelqu’un d’autre.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s113-0.1",
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "src": "assets/ph_produits.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s113/w:changer",
+     "text": "Pas forcément la même société",
+     "pos": [
+      960,
+      960
+     ],
+     "size": 60,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s114-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1560,
+   "hauteur": 640,
+   "dy": -60,
+   "src": "assets/w_part_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : mythomson.com, relevé en décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s116-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1700,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s116",
+   "src": "assets/w_part.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : mythomson.com, relevé en décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s117-0.1",
+   "debut": 4,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_neige2.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s117",
+     "kicker": "LA TÉLÉ THOMSON",
+     "title": "Parfois, ça tourne mal"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s118/w:thomson",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1400,
+   "hauteur": 720,
+   "dy": -60,
+   "src": "assets/w_dette_titre.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s118/w:jusquen",
+     "text": "Prolongé jusqu’en 2040…",
+     "pos": [
+      960,
+      945
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : clubic.com, 29 juillet 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s119-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_inquiet.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s119/w:bilan",
+     "text": "… et un dépôt de bilan",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s120-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1350,
+   "hauteur": 660,
+   "dy": -80,
+   "entourer": "s120",
+   "src": "assets/w_dette.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s120/w:trentesix",
+     "text": "36,6 millions € de dettes",
+     "pos": [
+      960,
+      945
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : clubic.com, 29 juillet 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s121-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1560,
+   "hauteur": 820,
+   "dy": -20,
+   "src": "assets/w_3ans_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : avcesar.com, 5 août 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s122-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1600,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s122/w:dirige",
+   "src": "assets/w_clubic.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s123",
+     "text": "L’ancien patron",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 74
+    },
+    {
+     "type": "source",
+     "text": "Source : clubic.com, 29 juillet 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s124-0.1",
+   "debut": 9,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_nuit_tv.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s125/w:thomson",
+     "text": "Toujours écrit Thomson.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s126-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_reunion.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s126",
+     "kicker": "SOYONS JUSTES",
+     "title": "Légal, et courant"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s128+1.2",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1500,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s128/w:trois-0.4",
+   "src": "assets/w_3ans.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s128/w:trois",
+     "text": "Garantie : 3 ans",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70
+    },
+    {
+     "type": "source",
+     "text": "Source : avcesar.com, 5 août 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s129-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_agacee.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s130/w:qui",
+     "text": "Vous croyez savoir à qui.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s132-0.2",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.2,
+   "impact": true,
+   "src": "assets/ph_casse2.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s132/w:casse",
+     "text": "Et le jour où ça casse ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s133-0.1",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "src": "assets/ph_l_brandt.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s134/w:cinq",
+     "text": "Un lave-linge à 500 €",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s135-0.1",
+   "debut": 7,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_cuisine.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s135",
+     "kicker": "JULIE",
+     "title": "Machine achetée en magasin, panne à 14 mois"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s137-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1450,
+   "hauteur": 660,
+   "dy": -70,
+   "entourer": "s138-0.1",
+   "src": "assets/w_qc.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s138/w:vendeur",
+     "text": "C’est le vendeur qui la doit",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : quechoisir.org, 16 décembre 2025"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s139-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_canape.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s139/w:zéro",
+     "text": "0 €",
+     "pos": [
+      960,
+      880
+     ],
+     "size": 190,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s140-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_atelier.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s140",
+     "kicker": "MARC",
+     "title": "Garantie fabricant de 5 ans, panne à 3 ans"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s142-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1350,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s142/w:disparaît-0.6",
+   "src": "assets/w_qc2.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s142/w:disparaît",
+     "text": "Elle disparaît",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 72
+    },
+    {
+     "type": "source",
+     "text": "Source : quechoisir.org, 16 décembre 2025"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s144-0.1",
+   "fond": "assets/ph_casse1.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s144-0.1",
+     "kicker": "MÊME MACHINE, MÊME NOM",
+     "title": "Ce que la panne leur coûte",
+     "premiere": 0.5,
+     "hauteur": 130,
+     "y": 430,
+     "colonnes": [
+      "Profil",
+      "Qui garantit ?",
+      "À payer"
+     ],
+     "lignes": [
+      {
+       "at": "s144",
+       "cells": [
+        "Julie : panne à 14 mois",
+        "Le vendeur",
+        "0 €"
+       ]
+      },
+      {
+       "at": "s144+0.6",
+       "cells": [
+        "Marc : panne à 3 ans",
+        "Brandt, liquidé",
+        "500 €"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "at": "s144+1.2",
+     "text": "Hypothèses : appareil à 500 € ; Marc rachète au lieu de réparer",
+     "pos": [
+      960,
+      800
+     ],
+     "size": 36,
+     "weight": "medium",
+     "color": "clair",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business, d’après Que Choisir"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s148-0.1",
+   "debut": 12,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.45,
+   "impact": true,
+   "src": "assets/v_rue.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s148/w:trois",
+     "text": "Trois réflexes",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 92,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s149-0.1",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.15,
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.7,
+     0.6
+    ]
+   ],
+   "src": "assets/ph_casse1.jpg",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s149",
+     "kicker": "RÉFLEXE N°1",
+     "title": "Retournez, cherchez l’adresse"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s151-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1400,
+   "hauteur": 640,
+   "dy": -20,
+   "entourer": "s151/w:coordonnées",
+   "src": "assets/w_ue.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s151",
+     "text": "RÉFLEXE N°1",
+     "pos": [
+      960,
+      95
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "cartouche",
+     "at": "s152",
+     "text": "Sur l’appareil, l’emballage ou la notice",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 60
+    },
+    {
+     "type": "source",
+     "text": "Source : règlement (UE) 2023/988, articles 9 et 11, eur-lex.europa.eu"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s153-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_ordi.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s153/w:vrai",
+     "text": "Le vrai responsable",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s154-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_reunion3.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s154",
+     "kicker": "RÉFLEXE N°2",
+     "title": "Choisissez votre vendeur"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s156-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1600,
+   "hauteur": 660,
+   "dy": -70,
+   "entourer": "s156",
+   "src": "assets/w_sp.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s156/w:deux",
+     "text": "2 ans de garantie légale",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : service-public.gouv.fr, vérifié le 17 août 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s157-0.1",
+   "debut": 3,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_papiers.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s157",
+     "kicker": "RÉFLEXE N°3",
+     "title": "Qui va payer la garantie ?"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s159-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s159",
+       "text": "Le magasin ?"
+      },
+      {
+       "at": "s159/w:assureur",
+       "text": "Un assureur ?"
+      },
+      {
+       "at": "s159/w:marque",
+       "text": "La marque ?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s160-0.1",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.15,
+   "src": "assets/ph_seche.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s160/w:coule",
+     "text": "Si elle coule…",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s161-0.2",
+   "debut": 4.6,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "impact": true,
+   "src": "assets/v_etude.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s161/w:parents",
+     "text": "La marque de vos parents ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s162-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s162/w:confiance",
+     "text": "Leur confiance.",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 180,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s163-0.2",
+   "zoom": [
+    1.0,
+    1.03
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "src": "assets/ph_l_panneau.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s163",
+     "text": "Et chez vous ?",
+     "pos": [
+      960,
+      880
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s165/w:commentaire",
+     "text": "Dites-le en commentaire",
+     "pos": [
+      960,
+      980
+     ],
+     "size": 46,
+     "weight": "medium",
+     "color": "clair"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s166-0.1",
+   "fond": "assets/ph_fond2.jpg",
+   "largeur": 1560,
+   "hauteur": 600,
+   "dy": -60,
+   "src": "assets/w_portef.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s166/w:abonnezvous",
+     "text": "Abonnez-vous",
+     "pos": [
+      960,
+      945
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "source",
+     "text": "Source : appareils-menagers.net, revu le 19 septembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s167-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_brocante.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s167",
+     "kicker": "VENDREDI",
+     "title": "Les marques de votre supermarché"
+    }
+   ]
+  }
+ ]
+}
