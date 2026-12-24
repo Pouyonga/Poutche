@@ -15,6 +15,7 @@ const PAN=(x,y,w,h,f,pw,px,py)=>`<div style="position:absolute;left:${x}px;top:$
 // plaque penchée avec le logo Vinted : x, y, largeur, angle ; trait rouge qui barre un prix : x, y, longueur
 const LOGO=(x,y,w,r)=>`<img src="${b('vinted_logo.jpg')}" style="position:absolute;left:${x}px;top:${y}px;width:${w}px;transform:rotate(${r}deg);border:8px solid #fff;box-shadow:0 10px 26px #000b">`;
 const BARRE=(x,y,w)=>`<div style="position:absolute;left:${x}px;top:${y}px;width:${w}px;height:18px;background:#f01820;transform:rotate(-14deg);box-shadow:0 4px 10px #000a"></div>`;
+const IK=(x,y,w,r)=>`<img src="${b('ikea_logo.jpg')}" style="position:absolute;left:${x}px;top:${y}px;width:${w}px;transform:rotate(${r}deg);border:8px solid #fff;box-shadow:0 10px 26px #000b">`;
 const DUEL=P('gifi_nuit.jpg',1560,-560,-205,'contrast(1.08) brightness(1.15)')+`<div style="position:absolute;inset:0;background:#fff;clip-path:polygon(680px 0,100% 0,100% 100%,590px 100%)"></div><div style="position:absolute;inset:0;clip-path:polygon(692px 0,100% 0,100% 100%,602px 100%)">${P('action_cliente.jpg',1730,95,-392,'contrast(1.08) saturate(1.15) brightness(1.08)')}</div>`;
 // fond uni prolongeant celui du studio ; portrait fondu à gauche : fichier, largeur, décalages, début du fondu (%) ; étiquette penchée
 const FOND=c=>O(c);
@@ -39,7 +40,19 @@ const M={
  gifi_B_ici:DUEL+T(35,400,[['PARTIS…',172]])+T(672,430,[['ICI !',150]]),
  gifi_C_nuit:P('gifi_nuit.jpg',1750,-400,-160,'saturate(1.15) contrast(1.1) brightness(1.15)')+O('linear-gradient(0deg,rgba(0,0,0,.8) 0,transparent 45%)')+T(45,440,[['OÙ SONT-ILS ?',205]]),
  // V14 Médicaments : photo de plaquette détourée (vraie photo, marque et lot effacés), vraies flammes, vraie pharmacie
- medicaments_A_brules:P('medicaments_feu.jpg',1280,0,0,'saturate(1.15) contrast(1.05)')+O('linear-gradient(90deg,rgba(0,0,0,.8) 0,rgba(0,0,0,.45) 36%,transparent 55%)')+T(40,110,[['PAS',185,'b'],['PÉRIMÉS',172]])+T(40,560,[['ET POURTANT BRÛLÉS',84,'r']]),
+ // ski : couleurs « neige et ciel » ; le masque reflète le prix (A), prix géant (B), siège vide (C)
+ski_A_reflet:P('ski_masque.jpg',2333,-560,-440,'saturate(1.35) contrast(1.15) brightness(1.2)')+O('radial-gradient(ellipse 330px 190px at 860px 260px,transparent 60%,rgba(30,120,240,.38) 100%)')+`<div style="position:absolute;left:622px;top:158px;font-size:205px;line-height:1;color:#fff;transform:rotate(4deg) skewX(-4deg);text-shadow:0 0 26px #fff9,0 6px 10px #0009">84 €</div>`+T(40,60,[['POUR',165,'b'],['QUI ?',215]]),
+ski_B_geant:P('ski_masque.jpg',1660,-140,-310,'saturate(1.4) contrast(1.15) brightness(1.2)')+O('linear-gradient(90deg,rgba(10,90,220,.75) 0,rgba(30,130,240,.45) 35%,transparent 62%)')+T(40,90,[['84 €',270]])+T(40,420,[['LA JOURNÉE ?!',92,'r']]),
+ski_C_siege:P('ski_siege.jpg',2100,-820,-330,'saturate(1.25) contrast(1.1) brightness(1.1)')+O(G)+T(40,110,[['84 €',250],['ET VIDE ?',130,'b']]),
+// V18 roses : femme déçue avec une seule rose (A), rose sur la table (B), bouquet dans le noir (C)
+roses_A_banc:'<div style="position:absolute;inset:0;background:#2a0610"></div>'+P('roses_banc.jpg',1010,330,-140,'saturate(1.25) contrast(1.1) brightness(1.05)')+O('linear-gradient(90deg,#2a0610 0,#2a0610 26%,rgba(42,6,16,.75) 38%,transparent 54%)')+T(40,90,[['74 €',290]])+T(40,430,[['DONT 15 €',120,'b'],['DE FLEURS ?!',92,'r']]),
+roses_B_table:P('roses_table.jpg',1500,-60,-130,'saturate(1.35) contrast(1.12) brightness(1.08)')+O('linear-gradient(270deg,rgba(42,6,16,.95) 0,rgba(42,6,16,.8) 32%,transparent 52%)')+T(730,70,[['74 €',250]])+T(730,360,[['15 € DE',130,'b'],['FLEURS',110,'r']]),
+roses_C_triste:P('roses_triste.jpg',1500,60,-90,'saturate(1.35) contrast(1.12) brightness(1.9)')+O('linear-gradient(90deg,rgba(42,6,16,.95) 0,rgba(42,6,16,.6) 36%,transparent 52%)')+T(40,90,[['74 €',290]])+T(40,400,[['15 € DE',130,'b'],['FLEURS',110,'r']]),
+// V19 parfums : visuels publiés par Interparfums (rapport annuel 2025, à créditer)
+parfums_A_lacoste:'<div style="position:absolute;inset:0;background:linear-gradient(120deg,#3a1466,#16052c)"></div>'+PAN(-46,0,676,760,'parfums_lacoste.jpg',622,34,-140)+T(668,22,[['100 €',245,'b']])+T(668,284,[['1 €',265]])+T(668,560,[['DE PARFUM',92,'r']]),
+// V20 IKEA : photo du sac bleu publiée par ikea.com, logo relevé sur le plan officiel du magasin de Caen (à créditer)
+ikea_A_truc:P('ikea_sac.jpg',850,-62,-6,'saturate(1.35) contrast(1.12) brightness(1.08)')+`<div style="position:absolute;inset:0;background:linear-gradient(160deg,#ffe23a,#ffc800);clip-path:polygon(782px 0,100% 0,100% 100%,690px 100%)"></div>`+IK(905,38,315,3)+T(762,232,[['JUSTE UN',134,'b'],['TRUC ?!',164,'r']]),
+medicaments_A_brules:P('medicaments_feu.jpg',1280,0,0,'saturate(1.15) contrast(1.05)')+O('linear-gradient(90deg,rgba(0,0,0,.8) 0,rgba(0,0,0,.45) 36%,transparent 55%)')+T(40,110,[['PAS',185,'b'],['PÉRIMÉS',172]])+T(40,560,[['ET POURTANT BRÛLÉS',84,'r']]),
  medicaments_B_vingt:P('medicaments_vingt.jpg',1280,0,0,'saturate(1.2) contrast(1.05)')+T(40,70,[['8 PRESCRITS',138,'b'],['20 VENDUS',160]])+T(40,560,[['QUI PAIE LE RESTE ?',76,'r']]),
  medicaments_C_boite:P('medicaments_pharmacie.jpg',1280,0,0,'saturate(1.25) contrast(1.1) brightness(1.15)')+O('linear-gradient(90deg,rgba(0,0,0,.85) 0,rgba(0,0,0,.6) 36%,transparent 56%)')+T(40,250,[['TOUT PAYÉ,',130,'b'],['PAS FINI',165]])+T(40,590,[['NORMAL ?',74,'r']]),
  shein_A_milliards:P('shein_colis.jpg',1300,-10,-75)+O('linear-gradient(0deg,#000 0,#000 8%,rgba(0,0,0,.6) 34%,transparent 52%)')+T(45,385,[['41,8 MILLIARDS $',178],['AVEC ÇA ?!',84,'r']]),

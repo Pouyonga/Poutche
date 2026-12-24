@@ -9,7 +9,14 @@
  "ikea": ["#ffdb00", "#0058a3", "#ffffff"],
  "vinted": ["#3fe0d8", "#007782", "#ffffff"],
  "netflix": ["#ff4a50", "#e50914", "#ffffff"],
+<<<<<<< HEAD
  "costco": ["#ffffff", "#e31837", "#ffffff"],
  "soldes": ["#ffffff", "#e8141c", "#ffffff"],
  "spotify": ["#1ed760", "#1ed760", "#000000"]
+=======
+ "spotify": ["#1ed760", "#1ed760", "#000000"],
+ "ski": ["#6fd6ff", "#0a5bd8", "#ffffff"],
+ "roses": ["#ff9db4", "#d4103c", "#ffffff"],
+ "parfums": ["#d9b8ff", "#7a2fd0", "#ffffff"]
+>>>>>>> origin/claude/awesome-bohr-ns2j38
 }
