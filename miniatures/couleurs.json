@@ -15,5 +15,6 @@
  "spotify": ["#1ed760", "#1ed760", "#000000"],
  "ski": ["#6fd6ff", "#0a5bd8", "#ffffff"],
  "roses": ["#ff9db4", "#d4103c", "#ffffff"],
- "parfums": ["#d9b8ff", "#7a2fd0", "#ffffff"]
+ "parfums": ["#d9b8ff", "#7a2fd0", "#ffffff"],
+ "mdd": ["#ffd60a", "#0b3fa8", "#ffffff"]
 }

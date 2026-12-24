@@ -1,0 +1,2919 @@
+{
+ "marque": "mdd",
+ "scenes": [
+  {
+   "type": "doc",
+   "start": 0,
+   "fond": "assets/ph_r9457_20.jpg",
+   "largeur": 1560,
+   "hauteur": 900,
+   "dy": -50,
+   "src": "assets/f9439_carte.png",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s0",
+     "kicker": "23 FÉVRIER 2023",
+     "title": "Rappel de yaourts"
+    },
+    {
+     "type": "source",
+     "text": "Source : rappel.conso.gouv.fr, fiche 9439, 23 février 2023"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s1/w:casino-0.1",
+   "fond": "assets/ph_r9457_20.jpg",
+   "largeur": 1560,
+   "hauteur": 900,
+   "dy": -50,
+   "src": "assets/f9423_carte.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : rappel.conso.gouv.fr, fiche 9423, 23 février 2023"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s1/w:super-0.1",
+   "fond": "assets/ph_r9457_20.jpg",
+   "largeur": 1560,
+   "hauteur": 900,
+   "dy": -50,
+   "src": "assets/f9434_carte.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : rappel.conso.gouv.fr, fiche 9434, 23 février 2023"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s1/w:intermarché-0.1",
+   "fond": "assets/ph_r9457_20.jpg",
+   "largeur": 1560,
+   "hauteur": 900,
+   "dy": -50,
+   "src": "assets/f9432_carte.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : rappel.conso.gouv.fr, fiche 9432, 23 février 2023"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s1/w:monoprix-0.1",
+   "fond": "assets/ph_r9457_20.jpg",
+   "largeur": 1560,
+   "hauteur": 900,
+   "dy": -50,
+   "src": "assets/f9463_carte.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : rappel.conso.gouv.fr, fiche 9463, 23 février 2023"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s1/w:cinq",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_rayon.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s2",
+     "text": "Le même jour.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s3+0.6",
+   "fond": "assets/ph_r9457_20.jpg",
+   "largeur": 1560,
+   "hauteur": 900,
+   "dy": -50,
+   "src": "assets/f9457_carte.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s4",
+     "text": "La Laitière",
+     "pos": [
+      1520,
+      500
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "source",
+     "text": "Source : rappel.conso.gouv.fr, fiche 9457, 23 février 2023"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s5-0.1",
+   "fond": "assets/ph_r9457_20.jpg",
+   "largeur": 1800,
+   "hauteur": 800,
+   "dy": -70,
+   "src": "assets/g_six.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s7/w:six",
+     "text": "6 marques",
+     "pos": [
+      960,
+      960
+     ],
+     "size": 66,
+     "out": "s8-0.05"
+    },
+    {
+     "type": "cartouche",
+     "at": "s8",
+     "text": "Le même numéro d’usine",
+     "pos": [
+      960,
+      960
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : rappel.conso.gouv.fr, captures rapprochées"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s9-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_chariot.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s9/w:cher",
+     "text": "Bien plus cher",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 92,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s10-0.1",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.1,
+   "centre": [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.5,
+     0.4
+    ]
+   ],
+   "impact": true,
+   "src": "assets/ph_u2.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s10/w:différence",
+     "text": "Où part la différence ?",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 92,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "source",
+     "text": "Photo d’illustration"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s11-0.2",
+   "fond": "assets/ph_r9423_00.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s11",
+     "text": "LES SUSPECTS",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s11",
+       "text": "Une recette au rabais"
+      },
+      {
+       "at": "s12",
+       "text": "Une petite usine inconnue"
+      },
+      {
+       "at": "s13",
+       "text": "Un magasin généreux"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s14-0.1",
+   "fond": "assets/ph_nuit.jpg",
+   "largeur": 1560,
+   "hauteur": 720,
+   "dy": -110,
+   "src": "assets/d_titre.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s15/w:réponse",
+     "text": "La réponse est là.",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 64,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "source",
+     "text": "Source : Sénat, commission d’enquête sur les marges, tome I, 19 mai 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s16-0.1",
+   "fond": "assets/ph_r9457_20.jpg",
+   "largeur": 1560,
+   "hauteur": 760,
+   "dy": -90,
+   "impact": true,
+   "src": "assets/f9457_code.png",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s16",
+     "kicker": "PRÉCISION",
+     "title": "Rappel de février 2023, terminé"
+    },
+    {
+     "type": "source",
+     "text": "Source : rappel.conso.gouv.fr, fiche 9457, 23 février 2023"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s18-0.1",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_petitdej.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s19",
+     "text": "Suivons le numéro.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s20-0.1",
+   "zoom": [
+    1.0,
+    1.35
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.52,
+     0.5
+    ]
+   ],
+   "src": "assets/ph_u4.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s21/w:ovale",
+     "text": "Le petit ovale",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "source",
+     "text": "Photo d’illustration"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s22-0.2",
+   "zoom": [
+    2.5,
+    2.8
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "centre": [
+    [
+     0.6,
+     0.5
+    ],
+    [
+     0.6,
+     0.5
+    ]
+   ],
+   "src": "assets/ph_u4.jpg",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s22/w:fr",
+     "text": "FR = France",
+     "pos": [
+      1480,
+      400
+     ],
+     "size": 62
+    },
+    {
+     "type": "cartouche",
+     "at": "s23/w:dadresse",
+     "text": "Une adresse",
+     "pos": [
+      1480,
+      540
+     ],
+     "size": 62,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Photo d’illustration"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s24-0.1",
+   "fond": "assets/ph_r9457_20.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s24",
+     "text": "LE NUMÉRO DES SIX YAOURTS",
+     "pos": [
+      960,
+      250
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s24",
+     "text": "FR",
+     "pos": [
+      420,
+      430
+     ],
+     "size": 130,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s24",
+     "text": "59",
+     "pos": [
+      720,
+      430
+     ],
+     "size": 130,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s24",
+     "text": "165",
+     "pos": [
+      1060,
+      430
+     ],
+     "size": 130,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s24",
+     "text": "030",
+     "pos": [
+      1440,
+      430
+     ],
+     "size": 130,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s25",
+     "text": "59",
+     "pos": [
+      720,
+      430
+     ],
+     "size": 130,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s25",
+     "text": "Nord",
+     "pos": [
+      720,
+      580
+     ],
+     "size": 50,
+     "weight": "bold",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s26",
+     "text": "165",
+     "pos": [
+      1060,
+      430
+     ],
+     "size": 130,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s26",
+     "text": "Cuincy",
+     "pos": [
+      1060,
+      580
+     ],
+     "size": 50,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s27",
+     "text": "030",
+     "pos": [
+      1440,
+      430
+     ],
+     "size": 130,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s27",
+     "text": "l’établissement",
+     "pos": [
+      1440,
+      580
+     ],
+     "size": 50,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : rappel.conso.gouv.fr ; communes : geo.api.gouv.fr"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s28-0.1",
+   "fond": "assets/ph_r9457_20.jpg",
+   "largeur": 1500,
+   "hauteur": 700,
+   "dy": -60,
+   "src": "assets/f9457_origine.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s28/w:lactalis",
+     "text": "Lactalis Nestlé",
+     "pos": [
+      960,
+      960
+     ],
+     "size": 64
+    },
+    {
+     "type": "source",
+     "text": "Source : rappel.conso.gouv.fr, fiche 9457, 23 février 2023"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s29-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_cuve.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s29",
+     "text": "Un cas isolé ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 92,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s31-0.1",
+   "fond": "assets/ph_r24071_00.jpg",
+   "largeur": 1560,
+   "hauteur": 900,
+   "dy": -50,
+   "src": "assets/f24071_carte.png",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s31",
+     "kicker": "12 NOVEMBRE 2026",
+     "title": "Yoplait rappelle ses Panier",
+     "out": "s33-0.1"
+    },
+    {
+     "type": "texte",
+     "at": "s33",
+     "text": "Sans risque",
+     "pos": [
+      1530,
+      480
+     ],
+     "size": 64,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s33",
+     "text": "pour la santé",
+     "pos": [
+      1530,
+      570
+     ],
+     "size": 64,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : rappel.conso.gouv.fr, fiche 24071"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s34-0.1",
+   "fond": "assets/ph_r24071_00.jpg",
+   "largeur": 1800,
+   "hauteur": 800,
+   "dy": -70,
+   "src": "assets/g_yop.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s36",
+     "text": "Le même numéro",
+     "pos": [
+      960,
+      960
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : rappel.conso.gouv.fr, fiches 24071, 24083, 24078"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s37-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_aerien.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s37/w:vienne",
+     "text": "Vienne, Isère",
+     "pos": [
+      960,
+      880
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "source",
+     "text": "Images d’illustration"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s38-0.1",
+   "fond": "assets/ph_r14395_00.jpg",
+   "largeur": 1800,
+   "hauteur": 770,
+   "dy": -85,
+   "src": "assets/g_comte.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s39",
+     "text": "Le même numéro",
+     "pos": [
+      960,
+      950
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : rappel.conso.gouv.fr, fiches 14391 et 14395 (avril 2024)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s40-0.1",
+   "fond": "assets/ph_r9423_00.jpg",
+   "largeur": 1800,
+   "hauteur": 770,
+   "dy": -85,
+   "src": "assets/g_creme.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s41",
+     "text": "Le même numéro",
+     "pos": [
+      960,
+      950
+     ],
+     "size": 62,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : rappel.conso.gouv.fr, fiches 3727 (2021) et 12025 (2023)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s42-0.1",
+   "fond": "assets/ph_r14395_00.jpg",
+   "largeur": 1800,
+   "hauteur": 800,
+   "dy": -70,
+   "src": "assets/g_chevre.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s43",
+     "text": "Le même numéro",
+     "pos": [
+      960,
+      960
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : rappel.conso.gouv.fr, fiches 8105, 8111, 8094 (septembre 2022)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s44-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_stock.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s44",
+     "kicker": "ATTENTION",
+     "title": "Une photo à un instant donné"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s46-0.1",
+   "debut": 5.2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_rayon.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s47",
+     "text": "Deux étiquettes.",
+     "pos": [
+      960,
+      840
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s47/w:même",
+     "text": "Une usine.",
+     "pos": [
+      960,
+      950
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s48-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_femme.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s48/w:caisse",
+     "text": "À chaque passage en caisse",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s49-0.1",
+   "fond": "assets/ph_u4.jpg",
+   "largeur": 1700,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s49/w:trentesix-0.3",
+   "src": "assets/d_36.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s49/w:marques",
+     "text": "MDD = marque de distributeur",
+     "pos": [
+      960,
+      230
+     ],
+     "size": 58,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s49/w:trentesix",
+     "text": "36 % des ventes",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 74
+    },
+    {
+     "type": "source",
+     "text": "Source : Sénat, commission d’enquête sur les marges, tome I, 19 mai 2026, p. 27"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s50-0.1",
+   "fond": "assets/ph_u4.jpg",
+   "largeur": 1740,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s50/w:vingtcinq-0.3",
+   "src": "assets/d_prix.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s50/w:vingtcinq",
+     "text": "25 à 35 % moins cher",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70
+    },
+    {
+     "type": "source",
+     "text": "Source : Sénat, commission d’enquête sur les marges, tome I, 19 mai 2026, p. 209"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s51-0.1",
+   "fond": "assets/ph_u4.jpg",
+   "largeur": 1500,
+   "hauteur": 660,
+   "dy": -80,
+   "entourer": "s52",
+   "src": "assets/w_tf1.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s52",
+     "text": "10,29 €",
+     "pos": [
+      720,
+      940
+     ],
+     "size": 70
+    },
+    {
+     "type": "cartouche",
+     "at": "s53",
+     "text": "7,09 €",
+     "pos": [
+      1200,
+      940
+     ],
+     "size": 70,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : mcetv.ouest-france.fr, 6 avril 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s54-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_famille.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s54",
+     "text": "Sonia et Marc",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s55-0.1",
+   "fond": "assets/ph_u2.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s55-0.1",
+     "kicker": "LE MÊME PANIER, DEUX CADDIES",
+     "title": "Sonia et Marc",
+     "premiere": 0.46,
+     "hauteur": 130,
+     "y": 430,
+     "colonnes": [
+      "Profil",
+      "Par semaine",
+      "Par an"
+     ],
+     "lignes": [
+      {
+       "at": "s55",
+       "cells": [
+        "Sonia : grandes marques",
+        "60 €",
+        "3 120 €"
+       ]
+      },
+      {
+       "at": "s56",
+       "cells": [
+        "Marc : marques du magasin",
+        "39 à 45 €",
+        "2 028 à 2 340 €"
+       ],
+       "fort": true
+      },
+      {
+       "at": "s58",
+       "cells": [
+        "L’écart",
+        "15 à 21 €",
+        "780 à 1 092 €"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "at": "s55",
+     "text": "Hypothèse : 60 € de produits emballés par semaine, écart de 25 à 35 %",
+     "pos": [
+      960,
+      960
+     ],
+     "size": 34,
+     "weight": "medium",
+     "color": "clair",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business, d’après le rapport du Sénat, p. 209"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s59-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_pieces.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s59/w:mille",
+     "text": "Jusqu’à 1 000 € par an",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 86,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s60-0.1",
+   "debut": 9,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_chariot.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s60",
+     "text": "Qu’est-ce qu’on paie ?",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 86,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s61-0.3",
+   "impact": true,
+   "fond": "assets/ph_u2.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s61",
+     "text": "SUSPECT N°1",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s61+0.3",
+     "text": "La recette ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 104,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s62-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_yaourt2.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s63/w:moins",
+     "text": "Moins cher = moins bon ?",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s64-0.1",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.1,
+   "centre": [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "src": "assets/ph_r9457_20.jpg",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s64",
+     "kicker": "YAOURTS À LA VANILLE",
+     "title": "On compare les étiquettes"
+    },
+    {
+     "type": "source",
+     "text": "Photo : La Laitière, fiche Rappel Conso 9457"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s65-0.1",
+   "fond": "assets/ph_r9457_20.jpg",
+   "largeur": 1740,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s65+0.5",
+   "src": "assets/w_laitiere.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s65",
+     "text": "LA LAITIÈRE",
+     "pos": [
+      960,
+      190
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "source",
+     "text": "Source : auchan.fr, relevé le 22 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s66-0.1",
+   "fond": "assets/ph_u7.jpg",
+   "largeur": 1740,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s66+0.5",
+   "src": "assets/w_auchan.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s66",
+     "text": "AUCHAN",
+     "pos": [
+      960,
+      190
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "source",
+     "text": "Source : auchan.fr, relevé le 22 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s67-0.1",
+   "fond": "assets/ph_r9457_20.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s67-0.1",
+     "kicker": "YAOURT VANILLE EN POT DE VERRE",
+     "title": "Deux recettes proches",
+     "premiere": 0.4,
+     "hauteur": 115,
+     "y": 400,
+     "colonnes": [
+      "",
+      "La Laitière",
+      "Auchan"
+     ],
+     "lignes": [
+      {
+       "at": "s67",
+       "cells": [
+        "Lait entier",
+        "90 %",
+        "87 %"
+       ]
+      },
+      {
+       "at": "s67",
+       "cells": [
+        "Sucre ajouté",
+        "9,5 %",
+        "7,9 %"
+       ],
+       "fort": true
+      },
+      {
+       "at": "s67/w:arôme",
+       "cells": [
+        "Arôme naturel de vanille",
+        "oui",
+        "oui"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : auchan.fr, relevé le 22 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s69-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_bureau.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s69/w:cahier",
+     "text": "Le cahier des charges du magasin",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 66,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s70-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_granola.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s71",
+     "text": "Quelques grammes",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s72-0.1",
+   "debut": 9,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_cuisine.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s73",
+     "text": "Non.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s74-0.1",
+   "fond": "assets/ph_u4.jpg",
+   "largeur": 1740,
+   "hauteur": 660,
+   "dy": -80,
+   "src": "assets/d_60m.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s76",
+     "text": "Leclerc conteste la méthode",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : Sénat, commission d’enquête sur les marges, tome I, 19 mai 2026, p. 250"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s77-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_cuisine.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s77/w:produit",
+     "text": "Produit par produit",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s78-0.1",
+   "zoom": [
+    1.05,
+    1.15
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.15,
+   "src": "assets/ph_r9463_00.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s78/w:trente",
+     "text": "30 % d’écart ?",
+     "pos": [
+      960,
+      950
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "source",
+     "text": "Photo : fiche Rappel Conso"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s79-0.1",
+   "debut": 5,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_granola.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s79",
+     "text": "Ça n’explique pas tout.",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s80-0.3",
+   "impact": true,
+   "fond": "assets/ph_u2.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s80",
+     "text": "SUSPECT N°2",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s80+0.3",
+     "text": "La petite usine inconnue ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 104,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s81-0.1",
+   "fond": "assets/ph_u4.jpg",
+   "largeur": 1740,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s82/w:quatrevingts-0.3",
+   "src": "assets/d_80.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s82/w:quatrevingts",
+     "text": "80 % : TPE, PME et ETI",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 68
+    },
+    {
+     "type": "source",
+     "text": "Source : Sénat, commission d’enquête sur les marges, tome I, 19 mai 2026, p. 209 (chiffre donné par l’Ania)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s83-0.1",
+   "fond": "assets/ph_u4.jpg",
+   "largeur": 1740,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s84/w:agromousquetaires-0.2",
+   "src": "assets/d_mousq.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Sénat, commission d’enquête sur les marges, tome I, 19 mai 2026, p. 56"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s85-0.1",
+   "debut": 5,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_cuve.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s85/w:géants",
+     "text": "Les géants aussi",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s86-0.1",
+   "fond": "assets/ph_nuit.jpg",
+   "largeur": 1560,
+   "hauteur": 720,
+   "dy": -110,
+   "src": "assets/w_ps_titre.png",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s86",
+     "kicker": "18 FÉVRIER 2026",
+     "title": "Audition au Sénat",
+     "out": "s88-0.1"
+    },
+    {
+     "type": "source",
+     "text": "Source : publicsenat.fr, mai 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s88-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_etable.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s88/w:yoplait",
+     "text": "Yoplait, Candia, Entremont",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s89-0.1",
+   "fond": "assets/ph_u4.jpg",
+   "largeur": 1740,
+   "hauteur": 660,
+   "dy": -80,
+   "entourer": "s90/w:moitié-0.2",
+   "src": "assets/d_sodiaal.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s91",
+     "text": "La moitié en marques de magasin",
+     "pos": [
+      960,
+      945
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : Sénat, commission d’enquête sur les marges, tome II, 19 mai 2026, p. 572"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s93-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_mousse.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s93",
+     "text": "Lait, emmental, beurre, crème",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 68,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s94-0.1",
+   "debut": 8.4,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_rayon.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s94/w:concurrence",
+     "text": "Pourquoi fabriquer un rival ?",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s95-0.1",
+   "fond": "assets/ph_u4.jpg",
+   "largeur": 1760,
+   "hauteur": 660,
+   "dy": -80,
+   "entourer": "s96+0.5",
+   "src": "assets/d_huis.png",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s95",
+     "kicker": "À HUIS CLOS",
+     "title": "Un industriel répond",
+     "out": "s96+0.3"
+    },
+    {
+     "type": "source",
+     "text": "Source : Sénat, commission d’enquête sur les marges, tome I, 19 mai 2026, p. 211"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s97-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_tapis.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s97/w:lobligation",
+     "text": "« faire tourner nos outils »",
+     "pos": [
+      960,
+      910
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "source",
+     "text": "Source : Sénat, commission d’enquête sur les marges, tome I, 19 mai 2026, p. 211"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s98-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_chevre.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s99/w:tout",
+     "text": "Elle tourne pour tout le monde.",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s100-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_reunion2.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s100/w:différence",
+     "text": "Et la différence ?",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s101-0.3",
+   "impact": true,
+   "fond": "assets/ph_u2.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s101",
+     "text": "SUSPECT N°3",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s101+0.3",
+     "text": "Le magasin généreux ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 104,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s102-0.1",
+   "debut": 0.2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_couple.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s103/w:protéger",
+     "text": "Pour votre pouvoir d’achat ?",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s104-0.1",
+   "fond": "assets/ph_u4.jpg",
+   "largeur": 1760,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s105/w:trentecinq-0.3",
+   "src": "assets/d_marge.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Sénat, commission d’enquête sur les marges, tome I, 19 mai 2026, p. 303"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s106-0.1",
+   "fond": "assets/ph_r9432_00.jpg",
+   "elements": [
+    {
+     "type": "barres",
+     "at": "s106-0.1",
+     "kicker": "POUR 100 € DE VENTES",
+     "title": "La marge brute du magasin",
+     "items": [
+      {
+       "at": "s106+0.3",
+       "value": 27.5,
+       "label": "Grande marque (25 à 30 %)",
+       "unit": " %",
+       "decimals": 1,
+       "color": [
+        150,
+        158,
+        154
+       ]
+      },
+      {
+       "at": "s107",
+       "value": 35,
+       "label": "Marque du magasin",
+       "unit": " %",
+       "decimals": 0
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Sénat, commission d’enquête sur les marges, tome I, 19 mai 2026, p. 303 ; milieu de la fourchette 25-30 %"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s108-0.1",
+   "debut": 6,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_stock.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s108",
+     "kicker": "SOYONS JUSTES",
+     "title": "Une marge n’est pas un bénéfice"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s110-0.1",
+   "debut": 6,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_pieces.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s110/w:sacrifice",
+     "text": "Pas un sacrifice",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s111-0.1",
+   "fond": "assets/ph_u4.jpg",
+   "largeur": 1560,
+   "hauteur": 880,
+   "dy": -20,
+   "src": "assets/d_courbe.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Sénat, commission d’enquête sur les marges, tome I, 19 mai 2026, p. 42 (données Circana)"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s114-0.1",
+   "fond": "assets/ph_u2.jpg",
+   "elements": [
+    {
+     "type": "barres",
+     "at": "s114-0.1",
+     "kicker": "DE JUIN 2007 À JUIN 2025",
+     "title": "Hausse des prix en rayon",
+     "items": [
+      {
+       "at": "s114/w:grandes",
+       "value": 20,
+       "label": "Grandes marques",
+       "unit": " %",
+       "decimals": 0,
+       "color": [
+        150,
+        158,
+        154
+       ]
+      },
+      {
+       "at": "s115",
+       "value": 42,
+       "label": "Marques de magasin",
+       "unit": " %",
+       "decimals": 0
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "at": "s116/w:deux",
+     "text": "Deux fois plus vite",
+     "pos": [
+      960,
+      950
+     ],
+     "size": 64,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Sénat, commission d’enquête sur les marges, tome I, 19 mai 2026, p. 42 (Circana)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s117-0.1",
+   "debut": 9,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_petitdej.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s117",
+     "text": "Toujours moins cher.",
+     "pos": [
+      960,
+      840
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s118",
+     "text": "Mais l’écart s’est réduit.",
+     "pos": [
+      960,
+      950
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s119-0.1",
+   "impact": true,
+   "fond": "assets/ph_r9423_00.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s119",
+     "text": "LES TROIS SUSPECTS",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s120",
+       "text": "La recette : pas toute l’explication"
+      },
+      {
+       "at": "s121",
+       "text": "L’usine : parfois la même"
+      },
+      {
+       "at": "s122",
+       "text": "Le magasin : pas de sacrifice"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s123-0.1",
+   "zoom": [
+    1.5,
+    1.7
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.15,
+   "centre": [
+    [
+     0.4,
+     0.35
+    ],
+    [
+     0.45,
+     0.35
+    ]
+   ],
+   "src": "assets/ph_u2.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s123/w:différence",
+     "text": "Où part la différence ?",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 92,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "source",
+     "text": "Photo d’illustration"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s124-0.3",
+   "impact": true,
+   "fond": "assets/ph_r9457_20.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s124/w:létiquette",
+     "text": "L’étiquette.",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 190,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s125-0.1",
+   "debut": 0.3,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_pub.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s126/w:publicité",
+     "text": "La pub, la recherche…",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s127-0.1",
+   "fond": "assets/ph_u4.jpg",
+   "largeur": 1740,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s127/w:moins",
+   "src": "assets/d_sortie.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s127/w:moins",
+     "text": "Moins chère à la sortie de l’usine",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 60
+    },
+    {
+     "type": "source",
+     "text": "Source : Sénat, commission d’enquête sur les marges, tome I, 19 mai 2026, p. 209"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s128-0.1",
+   "debut": 7,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_yaourt2.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s128/w:après",
+     "text": "Elle arrive après.",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s129-0.1",
+   "fond": "assets/ph_u4.jpg",
+   "largeur": 1760,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s129/w:lorsquun",
+   "src": "assets/d_plait.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Sénat, commission d’enquête sur les marges, tome II, 19 mai 2026, p. 641 (Fnil, industriels laitiers)"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s130-0.1",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.2,
+   "src": "assets/ph_r9432_00.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s130/w:autre",
+     "text": "L’autre partie",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "source",
+     "text": "Photo : fiche Rappel Conso"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s131-0.1",
+   "debut": 11,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_stock.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s131/w:décide",
+     "text": "Qui décide du prix ?",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 88,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s132-0.1",
+   "fond": "assets/ph_u4.jpg",
+   "largeur": 1740,
+   "hauteur": 660,
+   "dy": -80,
+   "entourer": "s133",
+   "src": "assets/d_affecter.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s134",
+     "text": "Il fixe les deux prix",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 70
+    },
+    {
+     "type": "source",
+     "text": "Source : Sénat, commission d’enquête sur les marges, tome II, 19 mai 2026, p. 642"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s135-0.1",
+   "fond": "assets/ph_r9463_00.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s135/w:creuser",
+     "text": "Creuser l’écart",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 130,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s136-0.2",
+   "impact": true,
+   "fond": "assets/ph_r9457_20.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s136-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 170,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s137-0.1",
+   "fond": "assets/ph_nuit.jpg",
+   "largeur": 1560,
+   "hauteur": 860,
+   "dy": -10,
+   "src": "assets/d_titre.png",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s137",
+     "kicker": "24 FÉVRIER 2026",
+     "title": "Audition des industriels laitiers"
+    },
+    {
+     "type": "source",
+     "text": "Source : Sénat, commission d’enquête sur les marges, tome II, 19 mai 2026, p. 642"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s139-0.1",
+   "fond": "assets/ph_nuit.jpg",
+   "largeur": 1780,
+   "hauteur": 660,
+   "dy": -20,
+   "entourer": "s139+0.4",
+   "src": "assets/d_preuve.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s139",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      95
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "cartouche",
+     "at": "s139/w:extrêmement",
+     "text": "« une marge extrêmement élevée »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 62,
+     "out": "s140-0.05"
+    },
+    {
+     "type": "cartouche",
+     "at": "s140/w:même",
+     "text": "Même niveau de prix à l’usine",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : Sénat, commission d’enquête sur les marges, tome II, 19 mai 2026, p. 642"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s141-0.1",
+   "fond": "assets/ph_u2.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s141",
+     "text": "CE QU’IL DÉCRIT",
+     "pos": [
+      960,
+      230
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s141/w:lusine",
+     "text": "À l’usine",
+     "pos": [
+      560,
+      400
+     ],
+     "size": 64,
+     "weight": "bold",
+     "color": "clair",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s141/w:même",
+     "text": "prix proches",
+     "pos": [
+      560,
+      530
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s142/w:rayon",
+     "text": "En rayon",
+     "pos": [
+      1360,
+      400
+     ],
+     "size": 64,
+     "weight": "bold",
+     "color": "clair",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s142/w:cher",
+     "text": "l’un devient cher",
+     "pos": [
+      1360,
+      530
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "source",
+     "text": "Source : Sénat, commission d’enquête sur les marges, tome II, 19 mai 2026, p. 642 ; un cas vécu dans une PME"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s144-0.1",
+   "debut": 1,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_bureau2.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s144",
+     "kicker": "À NUANCER",
+     "title": "Un témoignage, côté industriels"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s146-0.1",
+   "debut": 5.4,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_reunion2.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s146",
+     "kicker": "CÔTÉ MAGASIN",
+     "title": "Un distributeur l’écrit"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s147-0.1",
+   "fond": "assets/ph_u4.jpg",
+   "largeur": 1740,
+   "hauteur": 660,
+   "dy": -80,
+   "entourer": "s147/w:permet",
+   "src": "assets/d_nego.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s147/w:négocier",
+     "text": "Elle sert aussi à négocier",
+     "pos": [
+      960,
+      945
+     ],
+     "size": 60
+    },
+    {
+     "type": "source",
+     "text": "Source : Sénat, commission d’enquête sur les marges, tome I, 19 mai 2026, p. 210"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s148-0.1",
+   "fond": "assets/ph_r9432_00.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s148",
+     "text": "LE SUPERMARCHÉ : TROIS PLACES",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s149",
+       "text": "Votre vendeur"
+      },
+      {
+       "at": "s150",
+       "text": "Le client de l’usine"
+      },
+      {
+       "at": "s151",
+       "text": "Le concurrent de la marque"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s152-0.2",
+   "debut": 6,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "impact": true,
+   "src": "assets/v_chariot.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s152",
+     "text": "Trois réflexes",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s154-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "centre": [
+    [
+     0.5,
+     0.6
+    ],
+    [
+     0.5,
+     0.65
+    ]
+   ],
+   "src": "assets/ph_r9110_20.jpg",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s154",
+     "kicker": "RÉFLEXE N°1",
+     "title": "Lisez l’ovale"
+    },
+    {
+     "type": "source",
+     "text": "Photo : brique de lait Candia, fiche Rappel Conso 9110"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s157-0.1",
+   "debut": 7,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.25,
+   "src": "assets/v_chevre.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s157/w:laitiers",
+     "text": "Lait, viande, poisson : oui",
+     "pos": [
+      960,
+      840
+     ],
+     "size": 66,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s158",
+     "text": "Pâtes, café : non",
+     "pos": [
+      960,
+      945
+     ],
+     "size": 66,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s159-0.1",
+   "fond": "assets/ph_u7.jpg",
+   "largeur": 1740,
+   "hauteur": 660,
+   "dy": -60,
+   "entourer": "s160/w:listes",
+   "src": "assets/w_auchan.png",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s159",
+     "kicker": "RÉFLEXE N°2",
+     "title": "Comparez les ingrédients"
+    },
+    {
+     "type": "source",
+     "text": "Source : auchan.fr, relevé le 22 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s163-0.1",
+   "debut": 5.3,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.15,
+   "src": "assets/v_femme.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s163",
+     "kicker": "RÉFLEXE N°3",
+     "title": "Le prix au kilo"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s165-0.1",
+   "debut": 6,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.2,
+   "src": "assets/v_cuisine.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s165/w:promotion",
+     "text": "Et les promotions ?",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s166-0.2",
+   "debut": 3.5,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.4,
+   "impact": true,
+   "src": "assets/v_aerien.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s166/w:deux",
+     "text": "Deux usines ?",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 120,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s167-0.1",
+   "fond": "assets/ph_r9457_20.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s167/w:deux",
+     "text": "Deux étiquettes.",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 150,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s168-0.1",
+   "debut": 2.6,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.3,
+   "src": "assets/v_femme.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s168/w:même",
+     "text": "Le même magasin.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s169-0.2",
+   "fond": "assets/ph_u4.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s169/w:lovale",
+     "text": "Cherchez l’ovale",
+     "pos": [
+      960,
+      460
+     ],
+     "size": 120,
+     "weight": "black",
+     "color": "blanc"
+    },
+    {
+     "type": "texte",
+     "at": "s171",
+     "text": "Votre numéro en commentaire",
+     "pos": [
+      960,
+      640
+     ],
+     "size": 62,
+     "weight": "bold",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s172-0.1",
+   "fond": "assets/ph_nuit.jpg",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -70,
+   "src": "assets/d_titre.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s172/w:abonnezvous",
+     "text": "Abonnez-vous",
+     "pos": [
+      960,
+      965
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s173-0.2",
+   "debut": 2,
+   "sat": 0.9,
+   "bri": 0.92,
+   "assombrir": 0.3,
+   "src": "assets/v_nuit.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s173/w:forfait",
+     "text": "Où part votre forfait de ski ?",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  }
+ ]
+}

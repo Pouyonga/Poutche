@@ -1,0 +1,20 @@
+# Captures des rapports du Sénat (sec/*.pdf, non versionnés), passages surlignés
+import pymupdf as fitz,json
+exec(open('../14_medicaments/docs.py').read().split("P='ANSM")[0].split('import pymupdf as fitz,json')[1])
+A='Sénat, rapport n° 632, tome I, 19 mai 2026'; B='Sénat, rapport n° 632, tome II (auditions), 19 mai 2026'
+a=lambda n,p,k,h:c(n,'tome1',p,k,h,A); b=lambda n,p,k,h:c(n,'tome2',p,k,h,B)
+a('d_titre',1,(70,130,530,424),[])
+a('d_36',27,(70,129,525,163),['36 % du marché en France'])
+a('d_prix',209,(75,540,525,606),['25%, d’après l’ILEC, à','35 % , d’après l’Ania'])
+a('d_60m',250,(75,207,525,285),['portant sur 80 produits MDD','de la présence d’additifs'])
+a('d_80',209,(75,354,525,434),['(80 %)'])
+a('d_mousq',56,(75,390,525,455),['Agromousquetaires, fournissant une grande partie des produits MDD au'])
+a('d_huis',211,(75,612,525,676),['voulons que les GMS distribuent nos marques nationales, nous n’avons pas d’autre','choix que de fabriquer leurs produits vendus sous MDD'])
+a('d_marge',303,(75,132,525,181),['d’environ 35 %','contre 25 % à 30 % pour les marques nationales'])
+a('d_courbe',42,(70,117,525,362),[])
+a('d_nego',210,(75,512,525,590),['nous permet de maîtriser des processus de fabrication qui nous servent ensuite à','négocier avec les industriels'])
+a('d_sortie',209,(75,607,525,655),['En sortie d’usine, leur prix est moins élevé'])
+b('d_sodiaal',572,(75,314,525,408),['la moitié est en marques','nationales et l’autre moitié en marques de distributeur'])
+b('d_plait',641,(75,687,525,722),['Lorsqu’un produit plaît, il bascule en duplication sous MDD à','la saison suivante'])
+b('d_preuve',642,(75,156,525,236),['volontairement positionné une marge extrêmement élevée sur un produit de','de vente industriel était du même niveau que celui du produit MDD'])
+b('d_affecter',642,(75,97,525,160),['C’est au distributeur d’affecter la marge qu’il'])
