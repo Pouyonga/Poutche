@@ -25,6 +25,6 @@ Image.fromarray((out.clip(0,1)*255).astype('uint8')).save('sources/gifi_nuit.jpg
 q=Image.open(A+'ph_action_leipzig.jpg').convert('RGB'); u=q.width/500
 Z=lambda *v:tuple(round(x*u) for x in v)
 b=q.crop(Z(190,283,350,284)).resize((round(168*u),round(29*u))); q.paste(b,Z(188,305))   # texte allemand de l'affiche effacé
-q=q.resize((1500,round(q.height*1500/q.width)),Image.LANCZOS).filter(ImageFilter.UnsharpMask(3,110,2))
+q=q.resize((1500,round(q.height*1500/q.width)),Image.LANCZOS).filter(ImageFilter.UnsharpMask(2,60,2))
 c=np.asarray(q).astype(np.float32)/255; c=np.clip(c**.78*1.05,0,1); l=c.mean(-1,keepdims=True); c=np.clip(l+(c-l)*1.25,0,1)
 Image.fromarray((c*255).astype('uint8')).save('sources/action_jour.jpg',quality=92)
