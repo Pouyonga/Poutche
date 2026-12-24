@@ -18,5 +18,8 @@
  "parfums": ["#d9b8ff", "#7a2fd0", "#ffffff"],
  "mdd": ["#ffd60a", "#0b3fa8", "#ffffff"],
  "iphone": ["#4aa3ff", "#0a5cff", "#ffffff"],
- "imprimantes": ["#ff3d9a", "#e0006c", "#ffffff"]
+ "imprimantes": ["#ff3d9a", "#e0006c", "#ffffff"],
+ "ecoles": ["#6db1ff", "#1f5fe0", "#ffffff"],
+ "coca": ["#ffffff", "#f40009", "#ffffff"],
+ "ubereats": ["#2fe07f", "#06c167", "#000000"]
 }

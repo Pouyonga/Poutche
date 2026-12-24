@@ -1,0 +1,604 @@
+1
+00:00:00,800 --> 00:00:01,399
+Trente pour cent.
+
+2
+00:00:01,800 --> 00:00:05,639
+C'est ce qu'Uber Eats affiche, sur
+sa page tarifs pour les restaurants.
+
+3
+00:00:05,732 --> 00:00:08,439
+Trente pour cent, sur
+chaque commande livrée.
+
+4
+00:00:08,864 --> 00:00:11,343
+Et ce chiffre, vous ne le
+verrez jamais sur votre ticket.
+
+5
+00:00:11,894 --> 00:00:13,426
+Votre ticket montre la livraison.
+
+6
+00:00:13,666 --> 00:00:15,426
+Il montre les frais de service.
+
+7
+00:00:15,634 --> 00:00:17,667
+Mais il ne montre pas le plus gros.
+
+8
+00:00:17,907 --> 00:00:22,387
+Et souvent, vous le payez sans le savoir.
+
+9
+00:00:22,806 --> 00:00:26,565
+Alors, pourquoi votre burger coûte-t-il plus
+cher sur l'application qu'au comptoir ?
+
+10
+00:00:26,966 --> 00:00:28,166
+À cause du livreur ?
+
+11
+00:00:28,326 --> 00:00:29,606
+Des frais affichés ?
+
+12
+00:00:29,885 --> 00:00:31,286
+D'un restaurant trop gourmand ?
+
+13
+00:00:31,696 --> 00:00:33,296
+On a ouvert les comptes d'Uber.
+
+14
+00:00:33,323 --> 00:00:35,296
+On a lu l'étude de l'État sur les livreurs.
+
+15
+00:00:35,484 --> 00:00:39,616
+Et la réponse se cache à un endroit que
+personne ne regarde : le prix du menu.
+
+16
+00:00:40,639 --> 00:00:42,319
+D'abord, est-ce vrai ?
+
+17
+00:00:42,345 --> 00:00:45,994
+En mars deux mille vingt,
+l'association de consommateurs C L C V
+
+18
+00:00:45,994 --> 00:00:48,959
+compare quatre applications
+de livraison, en France.
+
+19
+00:00:49,372 --> 00:00:53,372
+Résultat : le prix du menu en ligne
+est toujours plus élevé que sur place.
+
+20
+00:00:53,399 --> 00:00:57,133
+Leur exemple : un menu sandwich à six
+euros quatre-vingt-dix sur place.
+
+21
+00:00:57,213 --> 00:00:58,652
+Neuf euros vingt sur Uber Eats.
+
+22
+00:00:58,865 --> 00:01:00,652
+Et la livraison n'est pas encore comptée.
+
+23
+00:01:01,058 --> 00:01:02,179
+L'étude date un peu.
+
+24
+00:01:02,365 --> 00:01:04,099
+Alors, prenons la plus récente.
+
+25
+00:01:04,338 --> 00:01:07,058
+Décembre deux mille vingt-six, en Australie.
+
+26
+00:01:07,218 --> 00:01:10,418
+Le gendarme de la concurrence
+a comparé, lui aussi.
+
+27
+00:01:10,837 --> 00:01:14,117
+Sur les plats relevés, dix-huit à
+vingt-trois pour cent plus chers.
+
+28
+00:01:14,158 --> 00:01:15,558
+Là encore, avant les frais.
+
+29
+00:01:16,066 --> 00:01:17,266
+Tous les restaurants ne le font pas.
+
+30
+00:01:17,394 --> 00:01:20,466
+Mais quand le prix monte,
+qui touche la différence ?
+
+31
+00:01:21,382 --> 00:01:22,183
+Premier suspect.
+
+32
+00:01:22,290 --> 00:01:22,983
+Le livreur.
+
+33
+00:01:23,504 --> 00:01:26,063
+Il pédale sous la pluie,
+il apporte le repas chaud.
+
+34
+00:01:26,224 --> 00:01:27,823
+On se dit que l'argent est pour lui.
+
+35
+00:01:28,240 --> 00:01:31,680
+En avril deux mille vingt-six, une
+autorité de l'État a publié les chiffres.
+
+36
+00:01:31,820 --> 00:01:34,507
+Chez Uber Eats, une course
+rapporte au livreur
+
+37
+00:01:34,507 --> 00:01:36,960
+quatre euros quatre-vingt-dix, en moyenne.
+
+38
+00:01:37,367 --> 00:01:39,046
+Elle dure presque quatorze minutes.
+
+39
+00:01:39,313 --> 00:01:43,527
+Et avant la suivante, il attend encore
+quatorze minutes, sans être payé.
+
+40
+00:01:43,933 --> 00:01:45,922
+Depuis deux mille vingt et
+un, son revenu horaire en
+
+41
+00:01:45,922 --> 00:01:47,453
+course a baissé de vingt-deux pour cent.
+
+42
+00:01:47,612 --> 00:01:49,132
+Sans compter l'inflation.
+
+43
+00:01:49,658 --> 00:01:52,617
+Si votre burger coûte plus cher, ce n'est
+pas parce que le livreur s'enrichit.
+
+44
+00:01:52,737 --> 00:01:54,858
+Premier suspect, écarté.
+
+45
+00:01:55,784 --> 00:01:56,584
+Deuxième suspect.
+
+46
+00:01:56,884 --> 00:01:58,584
+Les frais affichés.
+
+47
+00:01:59,105 --> 00:01:59,745
+La livraison.
+
+48
+00:01:59,805 --> 00:02:01,025
+Les frais de service.
+
+49
+00:02:01,225 --> 00:02:03,266
+Ils existent, et ils piquent.
+
+50
+00:02:03,361 --> 00:02:06,385
+Mais regardez bien où ils
+sont : en bas du ticket.
+
+51
+00:02:06,626 --> 00:02:08,705
+Après le prix du burger.
+
+52
+00:02:09,120 --> 00:02:11,280
+Ils expliquent pourquoi la
+commande coûte plus cher.
+
+53
+00:02:11,360 --> 00:02:14,400
+Ils n'expliquent pas pourquoi le
+burger, lui, a déjà augmenté.
+
+54
+00:02:15,324 --> 00:02:16,283
+Troisième suspect.
+
+55
+00:02:16,364 --> 00:02:17,084
+Le restaurant.
+
+56
+00:02:17,602 --> 00:02:19,762
+Après tout, c'est lui qui fixe le prix.
+
+57
+00:02:20,055 --> 00:02:22,322
+Alors, il en profite ?
+
+58
+00:02:22,730 --> 00:02:23,691
+Faisons le calcul.
+
+59
+00:02:23,770 --> 00:02:25,770
+Un burger à quinze euros au comptoir.
+
+60
+00:02:25,931 --> 00:02:29,050
+Sur l'application, le restaurant
+l'affiche à dix-huit.
+
+61
+00:02:29,290 --> 00:02:30,730
+Vingt pour cent de plus.
+
+62
+00:02:31,151 --> 00:02:32,671
+L'application prend trente pour cent.
+
+63
+00:02:32,991 --> 00:02:35,391
+Il lui reste douze euros soixante.
+
+64
+00:02:36,044 --> 00:02:37,670
+Vous payez trois euros de plus.
+
+65
+00:02:37,911 --> 00:02:40,711
+Et lui touche deux euros quarante de moins.
+
+66
+00:02:41,117 --> 00:02:43,930
+Pour retrouver ses quinze
+euros, il devrait afficher le
+
+67
+00:02:43,930 --> 00:02:46,078
+burger à vingt et un euros quarante-trois.
+
+68
+00:02:46,104 --> 00:02:48,683
+En Australie, plus d'un petit
+commerce sur cinq déclare
+
+69
+00:02:48,683 --> 00:02:50,557
+perdre de l'argent sur ces applications.
+
+70
+00:02:51,475 --> 00:02:52,195
+Trois suspects.
+
+71
+00:02:52,475 --> 00:02:54,195
+Aucun n'a l'argent.
+
+72
+00:02:54,248 --> 00:02:55,475
+Alors, où est-il ?
+
+73
+00:02:56,000 --> 00:02:57,840
+L'association l'avait écrit
+dès deux mille vingt.
+
+74
+00:02:58,026 --> 00:03:01,280
+Le restaurateur gonfle ses prix
+pour compenser la commission.
+
+75
+00:03:01,413 --> 00:03:05,039
+Et, je cite, c'est donc
+le consommateur qui paye.
+
+76
+00:03:05,564 --> 00:03:10,884
+Cette commission, la voici, sur la
+page d'Uber Eats pour les restaurants.
+
+77
+00:03:11,004 --> 00:03:12,365
+Uber livre ?
+
+78
+00:03:12,391 --> 00:03:13,085
+Trente pour cent.
+
+79
+00:03:13,457 --> 00:03:15,965
+Le client est abonné Uber One ?
+
+80
+00:03:15,991 --> 00:03:16,925
+Trente-trois pour cent.
+
+81
+00:03:17,329 --> 00:03:18,128
+Vous avez bien lu.
+
+82
+00:03:18,288 --> 00:03:20,932
+Quand vous payez l'abonnement
+pour économiser, la
+
+83
+00:03:20,932 --> 00:03:22,929
+part demandée au restaurant augmente.
+
+84
+00:03:23,447 --> 00:03:25,287
+Et si vous passez chercher
+votre commande vous-même ?
+
+85
+00:03:25,580 --> 00:03:27,366
+Quinze pour cent.
+
+86
+00:03:27,407 --> 00:03:28,247
+Même sans livreur.
+
+87
+00:03:29,223 --> 00:03:31,394
+Voici la preuve.
+
+88
+00:03:31,901 --> 00:03:35,342
+Rapport annuel d'Uber, déposé en
+février deux mille vingt-six.
+
+89
+00:03:35,581 --> 00:03:38,301
+Une phrase, dans les règles comptables.
+
+90
+00:03:38,574 --> 00:03:42,307
+Dans la majorité des commandes,
+la commission payée par les
+
+91
+00:03:42,307 --> 00:03:45,662
+commerçants est un pourcentage
+fixe du prix du repas.
+
+92
+00:03:46,270 --> 00:03:46,990
+Un pourcentage.
+
+93
+00:03:47,389 --> 00:03:48,909
+Du prix du repas.
+
+94
+00:03:49,030 --> 00:03:52,990
+Donc, si le restaurant augmente son burger
+pour s'en sortir, Uber touche plus.
+
+95
+00:03:53,509 --> 00:03:54,789
+Regardez les comptes.
+
+96
+00:03:54,817 --> 00:03:57,222
+En deux mille vingt-cinq, les
+clients ont commandé pour
+
+97
+00:03:57,222 --> 00:04:00,152
+quatre-vingt-onze milliards de
+dollars de livraisons dans le monde.
+
+98
+00:04:00,344 --> 00:04:04,073
+Uber en a gardé dix-sept,
+avant de payer ses coûts.
+
+99
+00:04:04,491 --> 00:04:05,691
+Presque un dollar sur cinq.
+
+100
+00:04:05,877 --> 00:04:07,450
+Ce n'est pas tout du bénéfice.
+
+101
+00:04:07,570 --> 00:04:10,730
+Une grande part repart vers les
+livreurs et les promotions.
+
+102
+00:04:11,134 --> 00:04:12,895
+Mais ce qui reste grossit vite.
+
+103
+00:04:13,094 --> 00:04:16,495
+Trois milliards et demi de dollars,
+plus quarante-cinq pour cent en un an.
+
+104
+00:04:17,084 --> 00:04:18,418
+Voilà la réponse.
+
+105
+00:04:18,677 --> 00:04:23,737
+Votre burger coûte plus cher parce
+que la commission est cachée dedans.
+
+106
+00:04:23,764 --> 00:04:27,017
+Et sur votre ticket, pas
+une ligne ne vous le dit.
+
+107
+00:04:27,923 --> 00:04:29,524
+Maintenant, votre portefeuille.
+
+108
+00:04:29,651 --> 00:04:31,923
+Emma et Karim aiment le même burger.
+
+109
+00:04:32,004 --> 00:04:33,124
+Quinze euros au comptoir.
+
+110
+00:04:33,204 --> 00:04:34,403
+Une fois par semaine.
+
+111
+00:04:34,829 --> 00:04:36,348
+Emma commande sur l'application.
+
+112
+00:04:36,449 --> 00:04:39,069
+Dix-huit euros le burger,
+plus quatre euros de frais.
+
+113
+00:04:39,310 --> 00:04:41,629
+Vingt-deux euros.
+
+114
+00:04:42,048 --> 00:04:45,247
+Karim appelle le restaurant, et
+passe le prendre en rentrant.
+
+115
+00:04:45,380 --> 00:04:46,048
+Quinze euros.
+
+116
+00:04:46,471 --> 00:04:48,312
+Sept euros d'écart, chaque semaine.
+
+117
+00:04:48,451 --> 00:04:50,872
+Sur un an, trois cent soixante-quatre euros.
+
+118
+00:04:51,387 --> 00:04:52,028
+Soyons honnêtes.
+
+119
+00:04:52,134 --> 00:04:54,267
+Se faire livrer chez soi,
+c'est un vrai service.
+
+120
+00:04:54,480 --> 00:04:56,827
+Le soir où vous êtes
+malade, ça vaut sept euros.
+
+121
+00:04:56,843 --> 00:04:57,708
+Mais autant le savoir.
+
+122
+00:04:58,610 --> 00:05:00,209
+Alors, trois gestes avant de commander.
+
+123
+00:05:00,630 --> 00:05:00,870
+Un.
+
+124
+00:05:01,190 --> 00:05:03,911
+Ouvrez la carte du restaurant
+sur son propre site.
+
+125
+00:05:04,021 --> 00:05:05,750
+Comparez avec l'application.
+
+126
+00:05:06,071 --> 00:05:07,911
+L'écart vient souvent de la commission.
+
+127
+00:05:08,319 --> 00:05:08,560
+Deux.
+
+128
+00:05:08,639 --> 00:05:09,759
+Vous passez le chercher ?
+
+129
+00:05:09,839 --> 00:05:10,959
+Appelez directement.
+
+130
+00:05:11,093 --> 00:05:14,639
+Le restaurant ne perd pas quinze pour
+cent, et vous évitez le prix gonflé.
+
+131
+00:05:15,043 --> 00:05:15,362
+Trois.
+
+132
+00:05:15,538 --> 00:05:17,362
+Vous aimez ce restaurant ?
+
+133
+00:05:17,403 --> 00:05:18,642
+Demandez s'il livre lui-même.
+
+134
+00:05:18,786 --> 00:05:21,843
+Certains le font, et gardent
+alors la totalité du prix.
+
+135
+00:05:22,608 --> 00:05:24,302
+La livraison n'est jamais offerte.
+
+136
+00:05:24,365 --> 00:05:25,822
+Elle est juste écrite ailleurs.
+
+137
+00:05:26,333 --> 00:05:28,812
+Et vous, quel est l'écart le
+plus fou que vous ayez vu ?
+
+138
+00:05:28,853 --> 00:05:29,773
+Dites-le en commentaire.
+
+139
+00:05:30,581 --> 00:05:32,822
+Vendredi, on ouvre une cartouche d'encre.

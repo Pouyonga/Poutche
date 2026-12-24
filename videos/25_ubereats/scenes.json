@@ -1,0 +1,1905 @@
+{
+ "accent": [
+  6,
+  193,
+  103
+ ],
+ "scenes": [
+  {
+   "type": "doc",
+   "start": "s0-0.8",
+   "fond": "assets/ph_c_nuit.jpg",
+   "largeur": 1500,
+   "hauteur": 760,
+   "dy": -65,
+   "entourer": "s0-0.1",
+   "src": "assets/w_grille.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s0",
+     "text": "30 % pour Uber Eats",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 80,
+     "son": "impact"
+    },
+    {
+     "type": "source",
+     "text": "Source : merchants.ubereats.com, page tarifs en français, relevée le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s1+1.6",
+   "fond": "assets/ph_c_nuit.jpg",
+   "largeur": 1500,
+   "hauteur": 850,
+   "dy": -30,
+   "src": "assets/w_grille_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : merchants.ubereats.com, page tarifs en français, relevée le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s2+0.6",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_livreur.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s2+0.8",
+     "text": "Sur chaque commande livrée",
+     "pos": [
+      960,
+      130
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s3-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.2,
+   "src": "assets/ph_c_app.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s3/w:jamais-0.2",
+     "text": "Jamais sur votre ticket",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s4-0.1",
+   "debut": 3,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_appli.mp4",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s6-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_billets2.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s7/w:payez-0.2",
+     "text": "Vous le payez sans le savoir",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s8-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.05,
+   "src": "assets/ph_c_burger1.jpg",
+   "elements": []
+  },
+  {
+   "type": "fond",
+   "start": "s9-0.1",
+   "impact": true,
+   "fond": "assets/ph_c_nuit.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s9-0.1",
+     "text": "LES SUSPECTS",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s9",
+       "text": "Le livreur"
+      },
+      {
+       "at": "s10",
+       "text": "Les frais affichés"
+      },
+      {
+       "at": "s11",
+       "text": "Le restaurant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s12-0.1",
+   "fond": "assets/ph_c_nuit.jpg",
+   "largeur": 1300,
+   "hauteur": 850,
+   "dy": -30,
+   "src": "assets/n_page.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Uber, rapport annuel 2025 (10-K), sec.gov"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s13-0.1",
+   "fond": "assets/ph_c_nuit.jpg",
+   "largeur": 640,
+   "hauteur": 900,
+   "dy": -20,
+   "src": "assets/p_une.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : ARPE, analyse 2026 de l’activité des livreurs"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s14-0.1",
+   "debut": 14,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_appli.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s14/w:prix-0.2",
+     "text": "Le prix du menu",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s15-0.3",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.15,
+   "impact": true,
+   "src": "assets/ph_c_burger2.jpg",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s15",
+     "kicker": "LE DÉCOR",
+     "title": "Est-ce vraiment plus cher ?"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s16+0.6",
+   "fond": "assets/ph_c_nuit.jpg",
+   "largeur": 1500,
+   "hauteur": 850,
+   "dy": -30,
+   "src": "assets/w_clcv_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : association CLCV, clcv.org, 10 mars 2020"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s17-0.1",
+   "fond": "assets/ph_c_nuit.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s17/w:toujours-0.2",
+   "src": "assets/w_clcv0.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : association CLCV, clcv.org, 10 mars 2020"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s18-0.1",
+   "fond": "assets/ph_c_nuit.jpg",
+   "largeur": 1500,
+   "hauteur": 760,
+   "dy": -65,
+   "entourer": "s19-0.1",
+   "src": "assets/w_menu.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s18/w:six-0.2",
+     "text": "Sur place : 6,90 €",
+     "pos": [
+      560,
+      940
+     ],
+     "size": 60,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s19-0.05",
+     "text": "Uber Eats : 9,20 €",
+     "pos": [
+      1370,
+      940
+     ],
+     "size": 60
+    },
+    {
+     "type": "source",
+     "text": "Source : association CLCV, clcv.org, 10 mars 2020 ; restaurants Subway"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s21-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_tele.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s21",
+     "text": "Une étude de 2020",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s23-0.1",
+   "fond": "assets/ph_c_nuit.jpg",
+   "largeur": 1500,
+   "hauteur": 760,
+   "dy": -60,
+   "src": "assets/w_accc_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Startup Daily, 18 décembre 2026 (étude de l’ACCC, Australie)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s25-0.1",
+   "fond": "assets/ph_c_nuit.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s25/w:dixhuit-0.2",
+   "src": "assets/w_accc.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s25/w:dixhuit-0.1",
+     "text": "18 à 23 % plus cher",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 76
+    },
+    {
+     "type": "source",
+     "text": "Source : Startup Daily, 18 décembre 2026 (étude de l’ACCC, Australie) ; échantillon limité"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s27-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_resto.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s28/w:touche-0.3",
+     "text": "Qui touche la différence ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s29-0.3",
+   "impact": true,
+   "fond": "assets/ph_c_nuit.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s29",
+     "text": "SUSPECT N°1",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s29+0.3",
+     "text": "Le livreur ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s31-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "src": "assets/ph_c_vitre.jpg",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s32-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_velo.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s33-0.1",
+   "fond": "assets/ph_c_nuit.jpg",
+   "largeur": 1300,
+   "hauteur": 850,
+   "dy": -30,
+   "src": "assets/w_arpe_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : ARPE, analyse 2026 de l’activité des livreurs, arpe.gouv.fr, 24 avril 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s34-0.1",
+   "fond": "assets/ph_c_nuit.jpg",
+   "largeur": 1740,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s34/w:quatre-0.3",
+   "src": "assets/p_49.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s34/w:quatre-0.1",
+     "text": "4,90 € par course",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 76
+    },
+    {
+     "type": "source",
+     "text": "Source : ARPE, analyse 2026 de l’activité des livreurs, p. 5 ; moyenne 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s35-0.1",
+   "fond": "assets/ph_c_nuit.jpg",
+   "largeur": 1740,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s35/w:presque-0.2",
+   "src": "assets/p_137.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s35/w:quatorze-0.2",
+     "text": "13,7 minutes de course",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : ARPE, analyse 2026 de l’activité des livreurs, p. 10"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s36-0.1",
+   "fond": "assets/ph_c_nuit.jpg",
+   "largeur": 1740,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s36/w:attend-0.2",
+   "src": "assets/p_141.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s36/w:quatorze-0.2",
+     "text": "puis 14,1 minutes d’attente",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : ARPE, analyse 2026 de l’activité des livreurs, p. 11 ; sans compter le travail sur d’autres applications"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s37-0.1",
+   "fond": "assets/ph_c_nuit.jpg",
+   "largeur": 1740,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s37/w:revenu-0.2",
+   "src": "assets/p_224b.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s37/w:vingtdeux-0.2",
+     "text": "− 22 % depuis 2021",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 76
+    },
+    {
+     "type": "source",
+     "text": "Source : ARPE, analyse 2026 de l’activité des livreurs, p. 13"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s39-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.25,
+   "src": "assets/ph_c_sacvert.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s39/w:pas-0.1",
+     "text": "Il ne s’enrichit pas",
+     "pos": [
+      960,
+      690
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s41-0.3",
+   "impact": true,
+   "fond": "assets/ph_c_nuit.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s41",
+     "text": "SUSPECT N°2",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s41+0.3",
+     "text": "Les frais affichés ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s43-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_carte.mp4",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s45-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_compte.mp4",
+   "elements": []
+  },
+  {
+   "type": "fond",
+   "start": "s46-0.1",
+   "fond": "assets/ph_c_nuit.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s46-0.1",
+     "kicker": "UN TICKET, DE HAUT EN BAS",
+     "title": "Les frais arrivent après",
+     "premiere": 0.7,
+     "hauteur": 120,
+     "y": 400,
+     "colonnes": [
+      "",
+      "Visible ?"
+     ],
+     "lignes": [
+      {
+       "at": "s46-0.1",
+       "cells": [
+        "Prix du burger, déjà augmenté",
+        "Non"
+       ],
+       "fort": true
+      },
+      {
+       "at": "s46/w:bas-0.2",
+       "cells": [
+        "Livraison",
+        "Oui"
+       ]
+      },
+      {
+       "at": "s46/w:ticket-0.1",
+       "cells": [
+        "Frais de service",
+        "Oui"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Schéma : L’Envers du Business"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s48-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_tele2.mp4",
+   "elements": []
+  },
+  {
+   "type": "photo",
+   "start": "s49-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.25,
+   "src": "assets/ph_c_burger3.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s49/w:déjà-0.2",
+     "text": "Déjà augmenté",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s50-0.3",
+   "impact": true,
+   "fond": "assets/ph_c_nuit.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s50",
+     "text": "SUSPECT N°3",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s50+0.3",
+     "text": "Le restaurant ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s52-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "src": "assets/ph_c_cuistot.jpg",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s53-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_grill.mp4",
+   "elements": []
+  },
+  {
+   "type": "fond",
+   "start": "s54-0.1",
+   "fond": "assets/ph_c_nuit.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s54-0.1",
+     "kicker": "UN BURGER À 15 € AU COMPTOIR",
+     "title": "Ce que touche le restaurant",
+     "premiere": 0.62,
+     "hauteur": 105,
+     "y": 400,
+     "colonnes": [
+      "",
+      "Montant"
+     ],
+     "lignes": [
+      {
+       "at": "s55/w:quinze-0.1",
+       "cells": [
+        "Prix au comptoir",
+        "15,00 €"
+       ]
+      },
+      {
+       "at": "s56/w:dixhuit-0.1",
+       "cells": [
+        "Prix sur l’application",
+        "18,00 €"
+       ]
+      },
+      {
+       "at": "s58/w:trente-0.1",
+       "cells": [
+        "Commission de 30 %",
+        "− 5,40 €"
+       ]
+      },
+      {
+       "at": "s59/w:douze-0.2",
+       "cells": [
+        "Il lui reste",
+        "12,60 €"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business ; hausse de 20 %, comme en moyenne en Australie"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s60-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.35,
+   "src": "assets/ph_c_burger2.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s60",
+     "text": "Vous : + 3 €",
+     "pos": [
+      560,
+      890
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s61-0.05",
+     "text": "Lui : − 2,40 €",
+     "pos": [
+      1370,
+      890
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s62-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_service.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s62/w:vingt-0.2",
+     "text": "21,43 €",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 130,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business : 15 € ÷ 0,70"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s63-0.1",
+   "fond": "assets/ph_c_nuit.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s63/w:perdre-0.4",
+   "src": "assets/w_perdu.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s63/w:cinq-0.2",
+     "text": "23 % y perdent de l’argent",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : Startup Daily, 18 décembre 2026 (étude de l’ACCC, Australie) ; 386 petites entreprises"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s64-0.3",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.4,
+   "impact": true,
+   "src": "assets/ph_c_vitre.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s65-0.1",
+     "text": "Aucun n’a l’argent",
+     "pos": [
+      960,
+      800
+     ],
+     "size": 80,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s66-0.05",
+     "text": "Alors, où est-il ?",
+     "pos": [
+      960,
+      905
+     ],
+     "size": 96,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s67-0.1",
+   "fond": "assets/ph_c_nuit.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s69/w:cest-0.2",
+   "src": "assets/w_clcv2.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s68/w:gonfle-0.1",
+     "text": "« le restaurateur gonfle ses prix »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 58,
+     "son": "aucun",
+     "out": "s69-0.1"
+    },
+    {
+     "type": "cartouche",
+     "at": "s69/w:cest-0.1",
+     "text": "« c’est donc le consommateur qui paye »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 58
+    },
+    {
+     "type": "source",
+     "text": "Source : association CLCV, clcv.org, 10 mars 2020"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s70-0.1",
+   "fond": "assets/ph_c_nuit.jpg",
+   "largeur": 1500,
+   "hauteur": 760,
+   "dy": -65,
+   "entourer": "s72-0.1",
+   "src": "assets/w_grille.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s72-0.05",
+     "text": "Uber livre : 30 %",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 74,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : merchants.ubereats.com, page tarifs en français, relevée le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s73-0.1",
+   "fond": "assets/ph_c_nuit.jpg",
+   "largeur": 1500,
+   "hauteur": 760,
+   "dy": -65,
+   "entourer": "s74-0.1",
+   "src": "assets/w_grille33.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s74-0.05",
+     "text": "Client Uber One : 33 %",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 74
+    },
+    {
+     "type": "source",
+     "text": "Source : merchants.ubereats.com, page tarifs en français, relevée le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s75-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_canape.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s76/w:augmente-0.4",
+     "text": "La part du restaurant augmente",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 74,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s77-0.1",
+   "fond": "assets/ph_c_nuit.jpg",
+   "largeur": 1500,
+   "hauteur": 760,
+   "dy": -65,
+   "entourer": "s78-0.1",
+   "src": "assets/w_grille15.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s78-0.05",
+     "text": "À emporter : 15 %",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 74,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : merchants.ubereats.com, page tarifs en français, relevée le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s80-0.3",
+   "impact": true,
+   "fond": "assets/ph_c_nuit.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s80",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 200,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s81-0.1",
+   "fond": "assets/ph_c_nuit.jpg",
+   "largeur": 1300,
+   "hauteur": 840,
+   "dy": 20,
+   "src": "assets/n_page.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s81-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Uber, rapport annuel 2025 (10-K), sec.gov"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s82-0.1",
+   "fond": "assets/ph_c_nuit.jpg",
+   "largeur": 1700,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s83/w:pourcentage-0.6",
+   "src": "assets/n_fixe.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s82-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s83/w:pourcentage-0.2",
+     "text": "Un pourcentage fixe du prix du repas",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 60
+    },
+    {
+     "type": "source",
+     "text": "Source : Uber, rapport annuel 2025 (10-K), sec.gov"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s84-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_mange.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s85-0.05",
+     "text": "du prix du repas",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 96,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s86-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_bacon.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s86/w:touche-0.2",
+     "text": "Burger plus cher, Uber touche plus",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s87-0.1",
+   "fond": "assets/ph_c_nuit.jpg",
+   "largeur": 1800,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s88/w:clients-0.2",
+   "src": "assets/n_gb.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s87-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s88/w:quatrevingtonze-0.2",
+     "text": "91 milliards $ commandés",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Uber, rapport annuel 2025 (10-K), sec.gov ; quatre trimestres 2025 additionnés"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s89-0.1",
+   "fond": "assets/ph_c_nuit.jpg",
+   "largeur": 1700,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s89/w:dixsept-0.4",
+   "src": "assets/n_ca.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s89-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s89/w:dixsept-0.1",
+     "text": "17,2 milliards $ pour Uber",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Uber, rapport annuel 2025 (10-K), sec.gov"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s90-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_face.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s90",
+     "text": "Presque 1 dollar sur 5",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s92-0.1",
+   "debut": 9,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_velo.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s92/w:livreurs-0.2",
+     "text": "Livreurs et promotions",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s93-0.1",
+   "fond": "assets/ph_c_nuit.jpg",
+   "elements": [
+    {
+     "type": "barres",
+     "at": "s93-0.1",
+     "y": 400,
+     "kicker": "CE QUI RESTE À UBER SUR LA LIVRAISON",
+     "title": "+ 45 % en un an",
+     "decimals": 1,
+     "items": [
+      {
+       "at": "s93",
+       "decimals": 1,
+       "value": 2.5,
+       "unit": " Md$",
+       "label": "2024",
+       "color": "clair"
+      },
+      {
+       "at": "s94-0.1",
+       "decimals": 1,
+       "value": 3.6,
+       "unit": " Md$",
+       "label": "2025"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Uber, rapport annuel 2025 (10-K), sec.gov ; EBITDA ajusté de la livraison"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s95-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.3,
+   "src": "assets/ph_c_burger1.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s96/w:cachée-0.2",
+     "text": "La commission est dedans",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s97-0.1",
+   "debut": 26,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_appli.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s97/w:pas-0.2",
+     "text": "Pas une ligne",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 96,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s98-0.3",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.2,
+   "impact": true,
+   "src": "assets/ph_c_app.jpg",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s98",
+     "kicker": "LE CALCUL",
+     "title": "Emma et Karim, un burger par semaine"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s100-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_burgerf.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s100",
+     "text": "15 € au comptoir",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s102-0.1",
+   "fond": "assets/ph_c_nuit.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s102-0.1",
+     "kicker": "LE MÊME BURGER, UNE FOIS PAR SEMAINE",
+     "title": "L’addition",
+     "premiere": 0.7,
+     "hauteur": 120,
+     "y": 400,
+     "colonnes": [
+      "",
+      "Prix"
+     ],
+     "lignes": [
+      {
+       "at": "s103",
+       "cells": [
+        "Emma, livrée : 18 € + 4 € de frais",
+        "22 €"
+       ]
+      },
+      {
+       "at": "s105",
+       "cells": [
+        "Karim, il passe le prendre",
+        "15 €"
+       ]
+      },
+      {
+       "at": "s107-0.1",
+       "cells": [
+        "Écart",
+        "7 €"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business ; hypothèses : prix + 20 %, 4 € de livraison et de service"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s108-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_vide.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s108/w:trois-0.2",
+     "text": "364 € par an",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 130,
+     "weight": "black",
+     "color": "ambre",
+     "son": "ching"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s109-0.1",
+   "debut": 3,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_fenetre.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s110/w:vrai-0.2",
+     "text": "Un vrai service",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s111-0.1",
+   "debut": 8,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_tele.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s112-0.05",
+     "text": "Mais autant le savoir",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s113-0.1",
+   "impact": true,
+   "fond": "assets/ph_c_nuit.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s113",
+     "text": "3 gestes avant de commander",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "blanc",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s114-0.1",
+   "debut": 5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_classe.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s114",
+     "kicker": "GESTE N° 1",
+     "title": "Comparez avec le site du restaurant"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s117-0.1",
+   "debut": 3.5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_carte.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s117/w:commission-0.4",
+     "text": "L’écart : la commission",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s118-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_terrasse.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s118",
+     "kicker": "GESTE N° 2",
+     "title": "Vous passez ? Appelez directement"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s121-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_serveur.mp4",
+   "elements": []
+  },
+  {
+   "type": "photo",
+   "start": "s122-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.2,
+   "src": "assets/ph_c_cuistot.jpg",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s122",
+     "kicker": "GESTE N° 3",
+     "title": "Livre-t-il lui-même ?"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s125-0.1",
+   "debut": 7,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_resto.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s125/w:totalité-0.3",
+     "text": "Il garde tout le prix",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s126-0.3",
+   "debut": 4,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.3,
+   "src": "assets/v_face.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s126/w:jamais-0.1",
+     "text": "Jamais offerte.",
+     "pos": [
+      960,
+      800
+     ],
+     "size": 80,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s127-0.05",
+     "text": "Juste écrite ailleurs.",
+     "pos": [
+      960,
+      905
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s128-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.3,
+   "src": "assets/ph_c_burger3.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s128/w:lécart-0.2",
+     "text": "Le plus gros écart ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s130-0.4",
+   "debut": 3.6,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_livreur.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s130",
+     "text": "Vendredi : l’encre",
+     "pos": [
+      960,
+      130
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  }
+ ]
+}

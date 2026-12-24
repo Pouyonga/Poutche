@@ -1,0 +1,2201 @@
+{
+ "accent": [
+  92,
+  160,
+  255
+ ],
+ "scenes": [
+  {
+   "type": "video",
+   "start": "s0-0.8",
+   "debut": 3,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_amphi.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s0/w:quatrevingts-0.2",
+     "text": "Université : 80 % pour les salaires",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : rapport IGAS-IGÉSR n° 2025-044R7, juin 2026, p. 33 ; part des salaires dans les dépenses"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s1-0.1",
+   "fond": "assets/ph_c_biblio.jpg",
+   "largeur": 1740,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s1/w:environ-0.2",
+   "src": "assets/p_25.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s1/w:environ-0.1",
+     "text": "Ces écoles : 25 %",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 70,
+     "son": "impact"
+    },
+    {
+     "type": "source",
+     "text": "Source : rapport IGAS-IGÉSR n° 2025-044R7, juin 2026, p. 33 ; part des salaires dans les dépenses"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s2-0.1",
+   "fond": "assets/ph_c_biblio.jpg",
+   "largeur": 640,
+   "hauteur": 900,
+   "dy": -20,
+   "src": "assets/p_une.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : rapport IGAS-IGÉSR n° 2025-044R7, juin 2026"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s3-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.25,
+   "src": "assets/ph_c_pere.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s3/w:dix-0.2",
+     "text": "jusqu’à 10 000 € par an",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "ambre",
+     "son": "ching"
+    },
+    {
+     "type": "source",
+     "text": "Source : rapport IGAS-IGÉSR n° 2025-044R7, juin 2026, p. 32 ; écoles contrôlées"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s4-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_marche.mp4",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s5+0.3",
+   "debut": 4,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_rond.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s5/w:qualité-0.3",
+   "fond": "assets/ph_c_biblio.jpg",
+   "largeur": 1740,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s5/w:priorité-0.3",
+   "src": "assets/p_rang.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s5/w:priorité-0.1",
+     "text": "« une priorité de second rang »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 64
+    },
+    {
+     "type": "source",
+     "text": "Source : rapport IGAS-IGÉSR n° 2025-044R7, juin 2026, p. 35 ; dans les groupes contrôlés"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s6-0.1",
+   "impact": true,
+   "fond": "assets/ph_c_biblio.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s6",
+     "text": "OÙ PART VOTRE ARGENT ?",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s7",
+       "text": "Les professeurs"
+      },
+      {
+       "at": "s8",
+       "text": "Les bâtiments"
+      },
+      {
+       "at": "s9",
+       "text": "La publicité"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s10-0.1",
+   "debut": 3,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_biblio.mp4",
+   "elements": []
+  },
+  {
+   "type": "photo",
+   "start": "s11-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.3,
+   "src": "assets/ph_c_livre.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s12/w:jamais-0.2",
+     "text": "Jamais dans la brochure",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s13-0.3",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "impact": true,
+   "src": "assets/v_campus.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s13",
+     "kicker": "LE DÉCOR",
+     "title": "De qui parle-t-on ?"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s14-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_jardin.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s14/w:pas-0.1",
+     "text": "Pas de HEC ici",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s15+0.3",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_reunion.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s15/w:lucratif-0.3",
+     "text": "Le privé à but lucratif",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s16-0.1",
+   "fond": "assets/ph_c_biblio.jpg",
+   "largeur": 1740,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s16/w:mille-0.2",
+   "src": "assets/p_400.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s16/w:mille-0.1",
+     "text": "400 000 étudiants, 15 %",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : rapport IGAS-IGÉSR n° 2025-044R7, juin 2026, p. 5"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s18-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_prof.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s19-0.1",
+     "text": "Galileo et Collège de Paris",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s20-0.1",
+   "fond": "assets/ph_c_amphi.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s20-0.1",
+     "text": "PARMI LES ÉCOLES VISITÉES",
+     "pos": [
+      960,
+      330
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s20/w:lyon-0.6",
+     "text": "ESG Lyon",
+     "pos": [
+      960,
+      480
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s20/w:ascencia-0.1",
+     "text": "Ascencia Business School",
+     "pos": [
+      960,
+      640
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : rapport IGAS-IGÉSR n° 2025-044R7, juin 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s21-0.1",
+   "fond": "assets/ph_c_biblio.jpg",
+   "largeur": 1300,
+   "hauteur": 850,
+   "dy": -30,
+   "src": "assets/w_igas_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : lessentieldeleco.fr, 15 juillet 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s23-0.1",
+   "fond": "assets/ph_c_biblio.jpg",
+   "largeur": 1740,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s23/w:particulièrement-0.2",
+   "src": "assets/p_rent.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s23/w:rentables-0.1",
+     "text": "Commerce : « particulièrement rentables »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 56
+    },
+    {
+     "type": "source",
+     "text": "Source : rapport IGAS-IGÉSR n° 2025-044R7, juin 2026, p. 34"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s24-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_graph.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s24/w:coûtent-0.2",
+     "text": "Les moins chères à produire",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s25-0.3",
+   "impact": true,
+   "fond": "assets/ph_c_biblio.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s25",
+     "text": "SUSPECT N°1",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s25+0.3",
+     "text": "Les professeurs ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s27-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_amphi.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s29-0.1",
+   "fond": "assets/ph_c_biblio.jpg",
+   "largeur": 1740,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s30/w:vingtcinq-0.3",
+   "src": "assets/p_25.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s30/w:vingtcinq-0.1",
+     "text": "Privé : 25 %",
+     "pos": [
+      560,
+      915
+     ],
+     "size": 66,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s31/w:quatrevingts-0.2",
+     "text": "Université : 80 %",
+     "pos": [
+      1370,
+      915
+     ],
+     "size": 66,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : rapport IGAS-IGÉSR n° 2025-044R7, juin 2026, p. 33"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s32-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.25,
+   "src": "assets/ph_c_prof.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s33/w:salariés-0.2",
+     "text": "Beaucoup sont prestataires",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s34-0.1",
+   "fond": "assets/ph_c_biblio.jpg",
+   "elements": [
+    {
+     "type": "barres",
+     "at": "s34-0.1",
+     "y": 400,
+     "kicker": "SUR 100 € DÉPENSÉS PAR L’ÉCOLE",
+     "title": "Ce qui va aux cours",
+     "decimals": 0,
+     "items": [
+      {
+       "at": "s34",
+       "decimals": 0,
+       "value": 25,
+       "unit": " €",
+       "label": "Salaires (environ)"
+      },
+      {
+       "at": "s34/w:vingtcinq-0.2",
+       "decimals": 0,
+       "value": 30,
+       "unit": " €",
+       "label": "Autres coûts des formations (au plus)"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : rapport IGAS-IGÉSR n° 2025-044R7, juin 2026, p. 33"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s35-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.3,
+   "src": "assets/ph_c_tete.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s35/w:moitié-0.2",
+     "text": "55 %, au mieux",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s36-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_rond.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s38-0.1",
+   "fond": "assets/ph_c_biblio.jpg",
+   "largeur": 1740,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s38/w:quinze-0.2",
+   "src": "assets/p_heures.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s38/w:quinze-0.1",
+     "text": "15 à 20 heures par bloc",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : rapport IGAS-IGÉSR n° 2025-044R7, juin 2026, p. 35"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s39-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_rond2.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s39/w:changent-0.2",
+     "text": "Des formateurs qui changent",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s40-0.1",
+   "fond": "assets/ph_c_biblio.jpg",
+   "largeur": 1740,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s40/w:vingt-0.2",
+   "src": "assets/p_abs.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s40/w:vingt-0.1",
+     "text": "Plus de 20 % d’absents",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70
+    },
+    {
+     "type": "source",
+     "text": "Source : rapport IGAS-IGÉSR n° 2025-044R7, juin 2026, p. 35 ; dans plusieurs établissements"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s41-0.3",
+   "impact": true,
+   "fond": "assets/ph_c_biblio.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s41",
+     "text": "SUSPECT N°2",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s41+0.3",
+     "text": "Les murs ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s43-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_campus2.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s45-0.1",
+   "fond": "assets/ph_c_biblio.jpg",
+   "largeur": 1740,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s45/w:dix-0.2",
+   "src": "assets/p_tout.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s45/w:dix-0.1",
+     "text": "Entre 10 et 16 %",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 74
+    },
+    {
+     "type": "source",
+     "text": "Source : rapport IGAS-IGÉSR n° 2025-044R7, juin 2026, p. 33"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s46-0.1",
+   "fond": "assets/ph_c_biblio.jpg",
+   "largeur": 1740,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s46/w:campus-0.2",
+   "src": "assets/p_campus.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : rapport IGAS-IGÉSR n° 2025-044R7, juin 2026, p. 36"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s47-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_herbe.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s48/w:nexpliquent-0.2",
+     "text": "Ils n’expliquent pas tout",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s49-0.3",
+   "impact": true,
+   "fond": "assets/ph_c_biblio.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s49",
+     "text": "SUSPECT N°3",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s49+0.3",
+     "text": "La publicité ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s51-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_parle.mp4",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s53-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_banc.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s54-0.1",
+   "fond": "assets/ph_c_biblio.jpg",
+   "largeur": 1740,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s54/w:six-0.2",
+   "src": "assets/p_pub.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s54/w:six-0.1",
+     "text": "Entre 6 et 10 %",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 74
+    },
+    {
+     "type": "source",
+     "text": "Source : rapport IGAS-IGÉSR n° 2025-044R7, juin 2026, p. 33"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s55-0.1",
+   "fond": "assets/ph_c_amphi.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s55/w:dix-0.1",
+     "text": "10 000 € dépensés par l’école",
+     "pos": [
+      960,
+      390
+     ],
+     "size": 72,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s56/w:mille-0.2",
+     "text": "jusqu’à 1 000 €",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 160,
+     "weight": "black",
+     "color": "ambre",
+     "son": "ching"
+    },
+    {
+     "type": "texte",
+     "at": "s57-0.1",
+     "text": "pour trouver l’étudiant suivant",
+     "pos": [
+      960,
+      730
+     ],
+     "size": 66,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business : 10 % de 10 000 €"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s58-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_signe.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s59+0.6",
+   "fond": "assets/ph_c_biblio.jpg",
+   "largeur": 1500,
+   "hauteur": 760,
+   "dy": -65,
+   "entourer": "s60-0.1",
+   "src": "assets/p_dgccrf.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s60-0.1",
+     "text": "Plus de la moitié en anomalie",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : Sénat, rapport n° 350, contrôles DGCCRF 2020-2022, hors écoles accréditées"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s61-0.1",
+   "fond": "assets/ph_c_biblio.jpg",
+   "largeur": 1500,
+   "hauteur": 760,
+   "dy": -65,
+   "entourer": "s61/w:quatre-0.2",
+   "src": "assets/p_clauses.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s61/w:clauses-0.2",
+     "text": "Clauses abusives : 40 %",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 68
+    },
+    {
+     "type": "source",
+     "text": "Source : Sénat, rapport n° 350, contrôles DGCCRF 2020-2022, hors écoles accréditées"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s62-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_signe2.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s62/w:facile-0.2",
+     "text": "Plus facile pour l’école",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s63-0.1",
+   "fond": "assets/ph_c_biblio.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s63-0.1",
+     "kicker": "LES DÉPENSES, HAUT DE LA FOURCHETTE",
+     "title": "On n’arrive pas à 100 %",
+     "premiere": 0.7,
+     "hauteur": 105,
+     "y": 400,
+     "colonnes": [
+      "",
+      "Part"
+     ],
+     "lignes": [
+      {
+       "at": "s64",
+       "cells": [
+        "Salaires + coûts des formations",
+        "55 %"
+       ]
+      },
+      {
+       "at": "s64/w:murs",
+       "cells": [
+        "Murs",
+        "16 %"
+       ]
+      },
+      {
+       "at": "s64/w:publicité",
+       "cells": [
+        "Publicité",
+        "10 %"
+       ]
+      },
+      {
+       "at": "s65/w:narrive",
+       "cells": [
+        "Total",
+        "81 %"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : rapport IGAS-IGÉSR n° 2025-044R7, juin 2026, p. 33 ; Calcul : L’Envers du Business"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s66-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.3,
+   "src": "assets/ph_c_examen.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s67/w:vingt-0.2",
+     "text": "Il manque 19 %",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s68-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_reunion2.mp4",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s69-0.1",
+   "debut": 4,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_rayons.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s70/w:pas-0.2",
+     "text": "Ce n’est pas une dépense",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s71-0.3",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "impact": true,
+   "src": "assets/v_jardin2.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s71",
+     "kicker": "UN DÉTAIL",
+     "title": "Vous payez aussi"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s73-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.25,
+   "src": "assets/ph_c_cuisine.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s74-0.05",
+     "text": "Et pourtant, vous payez.",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s75-0.1",
+   "fond": "assets/ph_c_biblio.jpg",
+   "largeur": 1740,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s75/w:quarante-0.3",
+   "src": "assets/p_public.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s75/w:quarante-0.1",
+     "text": "Argent public : 40 à 70 %",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 68
+    },
+    {
+     "type": "source",
+     "text": "Source : rapport IGAS-IGÉSR n° 2025-044R7, juin 2026, p. 33 ; 90 % pour certaines écoles"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s77-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_cafete.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s78-0.05",
+     "text": "L’apprentissage",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s80-0.1",
+   "debut": 3,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_poignee.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s81-0.1",
+   "fond": "assets/ph_c_biblio.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s81/w:bon-0.2",
+   "src": "assets/w_igas.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s81/w:bon-0.1",
+     "text": "La réponse de Galileo",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : lessentieldeleco.fr, 15 juillet 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s82-0.1",
+   "fond": "assets/ph_c_biblio.jpg",
+   "largeur": 640,
+   "hauteur": 900,
+   "dy": -20,
+   "src": "assets/p_une.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s82/w:contrôles-0.1",
+     "text": "32 propositions pour réguler",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 60,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : rapport IGAS-IGÉSR n° 2025-044R7, juin 2026"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s83-0.3",
+   "impact": true,
+   "fond": "assets/ph_c_biblio.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s83",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 200,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s84-0.1",
+   "fond": "assets/ph_c_biblio.jpg",
+   "largeur": 1740,
+   "hauteur": 680,
+   "dy": -65,
+   "src": "assets/p_dette.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s84-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : rapport IGAS-IGÉSR n° 2025-044R7, juin 2026, p. 3"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s86+0.6",
+   "fond": "assets/ph_c_biblio.jpg",
+   "largeur": 1800,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s86+0.8",
+   "src": "assets/p_dette.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s86+0.6",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s86/w:lendettement-0.2",
+     "text": "« recours important à l’endettement »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 58,
+     "out": "s86/w:conduit"
+    },
+    {
+     "type": "cartouche",
+     "at": "s86/w:générer-0.2",
+     "text": "« générer chaque année une trésorerie »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 58,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : rapport IGAS-IGÉSR n° 2025-044R7, juin 2026, p. 3"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s87-0.1",
+   "debut": 7,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_campus.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s88/w:achètent-0.2",
+     "text": "Ils achètent des écoles",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s90-0.1",
+   "debut": 7,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_signe.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s90/w:crédit-0.2",
+     "text": "À crédit",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s92-0.1",
+   "fond": "assets/ph_c_biblio.jpg",
+   "largeur": 1740,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s92/w:cinquantaine-0.3",
+   "src": "assets/p_50.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s92/w:cinquantaine-0.1",
+     "text": "Une cinquantaine d’entités",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : rapport IGAS-IGÉSR n° 2025-044R7, juin 2026, p. 30"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s93-0.1",
+   "fond": "assets/ph_c_biblio.jpg",
+   "largeur": 1740,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s93/w:pris-0.2",
+   "src": "assets/p_em.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s93/w:lyon-0.6",
+     "text": "EM Lyon, 2022",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : rapport IGAS-IGÉSR n° 2025-044R7, juin 2026, p. 30"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s94-0.1",
+   "fond": "assets/ph_c_biblio.jpg",
+   "largeur": 1740,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s95/w:vingt-0.3",
+   "src": "assets/p_21.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s94-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s95/w:vingt-0.1",
+     "text": "21 % du chiffre d’affaires",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70
+    },
+    {
+     "type": "source",
+     "text": "Source : rapport IGAS-IGÉSR n° 2025-044R7, juin 2026, p. 34 ; EBITDA du groupe, toutes activités"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s96-0.1",
+   "fond": "assets/ph_c_amphi.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s97-0.1",
+     "text": "Sur 100 € encaissés",
+     "pos": [
+      960,
+      390
+     ],
+     "size": 76,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s97/w:vingt-0.2",
+     "text": "21 €",
+     "pos": [
+      960,
+      590
+     ],
+     "size": 230,
+     "weight": "black",
+     "color": "ambre",
+     "son": "ching"
+    },
+    {
+     "type": "source",
+     "text": "Source : rapport IGAS-IGÉSR n° 2025-044R7, juin 2026, p. 34 ; marge avant investissements, impôts et dette"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s98-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_tableau.mp4",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s99-0.1",
+   "debut": 10,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_marche.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s99/w:pas-0.2",
+     "text": "Pas seulement votre école",
+     "pos": [
+      960,
+      820
+     ],
+     "size": 70,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s100/w:suivante-0.4",
+     "text": "La suivante aussi",
+     "pos": [
+      960,
+      910
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s101-0.1",
+   "fond": "assets/ph_c_biblio.jpg",
+   "largeur": 1740,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s102/w:redressement-0.2",
+   "src": "assets/p_redr.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s102/w:redressement-0.1",
+     "text": "En redressement judiciaire",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : rapport IGAS-IGÉSR n° 2025-044R7, juin 2026, p. 3 ; situation à la date du rapport"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s103-0.1",
+   "fond": "assets/ph_c_biblio.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s103+1",
+   "src": "assets/w_75.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s103/w:trois-0.1",
+     "text": "3 000 étudiants sans école",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 68,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : 75secondes.fr, 14 juillet 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s104-0.3",
+   "debut": 7,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "impact": true,
+   "src": "assets/v_parle.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s104",
+     "kicker": "LE CALCUL",
+     "title": "Lina et Hugo, bac + 3 en gestion"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s106-0.1",
+   "fond": "assets/ph_c_biblio.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s107/w:cent-0.2",
+   "src": "assets/w_178.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s107/w:cent-0.1",
+     "text": "Lina : 178 € + 105 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : service-public.gouv.fr, 2026-2027 ; CVEC : 105 €"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s108-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_sourire.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s108/w:huit-0.2",
+     "text": "3 ans : 849 €",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s109-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.3,
+   "src": "assets/ph_c_couple.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s109/w:hugo-0.1",
+     "text": "Hugo : 10 000 € par an",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s110-0.1",
+   "fond": "assets/ph_c_biblio.jpg",
+   "elements": [
+    {
+     "type": "barres",
+     "at": "s110-0.1",
+     "y": 400,
+     "kicker": "TROIS ANS D’ÉTUDES",
+     "title": "Un bac + 3 en gestion",
+     "decimals": 0,
+     "items": [
+      {
+       "at": "s110-0.1",
+       "decimals": 0,
+       "value": 849,
+       "unit": " €",
+       "label": "Lina, université",
+       "color": "clair"
+      },
+      {
+       "at": "s110/w:trente-0.2",
+       "decimals": 0,
+       "value": 30000,
+       "unit": " €",
+       "label": "Hugo, école privée"
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "at": "s111-0.1",
+     "text": "35 fois plus",
+     "pos": [
+      1500,
+      260
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business ; 10 000 € par an : maximum relevé par l’IGAS"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s112-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_frustre.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s113/w:sept-0.2",
+     "text": "environ 7 500 € de salaires",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business : 25 % de 30 000 €, hors intervenants payés à la facture"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s115-0.1",
+   "debut": 7,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_cafete.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s116/w:vraies-0.2",
+     "text": "De vraies portes, parfois",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s117-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.3,
+   "src": "assets/ph_c_amphi.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s118/w:prix-0.1",
+     "text": "Le prix ne prouve pas la qualité",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s119-0.1",
+   "impact": true,
+   "fond": "assets/ph_c_biblio.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s119",
+     "text": "3 questions avant de signer",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "blanc",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s120-0.1",
+   "debut": 8,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_signe2.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s120",
+     "kicker": "QUESTION N° 1",
+     "title": "Quel diplôme, exactement ?"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s122-0.1",
+   "fond": "assets/ph_c_amphi.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s122-0.1",
+     "text": "Mastère",
+     "pos": [
+      620,
+      470
+     ],
+     "size": 130,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s122/w:nest-0.1",
+     "text": "≠",
+     "pos": [
+      960,
+      470
+     ],
+     "size": 130,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s122/w:master-0.1",
+     "text": "Master",
+     "pos": [
+      1300,
+      470
+     ],
+     "size": 130,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s123/w:grade-0.2",
+     "text": "Demandez le « grade » de licence ou de master",
+     "pos": [
+      960,
+      680
+     ],
+     "size": 56,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s124-0.1",
+   "debut": 7,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_prof.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s124",
+     "kicker": "QUESTION N° 2",
+     "title": "Combien d’heures devant un prof ?"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s127-0.1",
+   "debut": 5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_amphi.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s127/w:écrit-0.4",
+     "text": "Par écrit",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s128-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.25,
+   "src": "assets/ph_c_couple.jpg",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s128",
+     "kicker": "QUESTION N° 3",
+     "title": "Et si je pars en janvier ?"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s130-0.1",
+   "debut": 4,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_signe.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s130/w:clause-0.2",
+     "text": "La clause d’annulation",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s131-0.3",
+   "debut": 5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_sourire.mp4",
+   "elements": []
+  },
+  {
+   "type": "photo",
+   "start": "s132-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.35,
+   "src": "assets/ph_c_livre.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s132/w:deux-0.4",
+     "text": "« Plus que deux places ! »",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s133-0.1",
+   "debut": 7,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_jardin.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s133/w:coûté-0.2",
+     "text": "Vos études, combien ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s135-0.4",
+   "debut": 7,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_campus2.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s135",
+     "text": "Mardi : Coca-Cola",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  }
+ ]
+}

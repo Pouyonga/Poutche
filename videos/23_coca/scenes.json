@@ -1,0 +1,2280 @@
+{
+ "accent": [
+  255,
+  72,
+  72
+ ],
+ "scenes": [
+  {
+   "type": "photo",
+   "start": "s0-0.8",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.35,
+   "src": "assets/ph_c_duo.jpg",
+   "elements": []
+  },
+  {
+   "type": "photo",
+   "start": "s2-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "src": "assets/ph_c_prixcoca.jpg",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s2/w:un#2-0.2",
+     "text": "Coca-Cola : 1,54 € le litre",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 74,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Photo : Open Food Facts Prices, Carrefour, 29 mars 2026 (CC BY-SA)"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s3-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "src": "assets/ph_c_prixcrf.jpg",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s3/w:soixantedixneuf-0.2",
+     "text": "Le cola du magasin : 0,79 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 74,
+     "son": "impact"
+    },
+    {
+     "type": "source",
+     "text": "Photo : Open Food Facts Prices, Carrefour, 29 mars 2026 (CC BY-SA)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s4-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_verre.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s4",
+     "text": "Presque le double",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s5+1",
+   "debut": 3,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_bulles.mp4",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s6-0.1",
+   "debut": 0,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.0,
+   "src": "assets/v_trois.mp4",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s7+1.6",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_verse.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s8-0.05",
+     "text": "Pas remplie par Coca-Cola",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s9-0.1",
+   "impact": true,
+   "fond": "assets/ph_c_cafe.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s9",
+     "text": "LES SUSPECTS",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s11",
+       "text": "La taxe sur le sucre"
+      },
+      {
+       "at": "s12",
+       "text": "La recette"
+      },
+      {
+       "at": "s13",
+       "text": "L’usine"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s14-0.1",
+   "fond": "assets/ph_c_cafe.jpg",
+   "largeur": 1300,
+   "hauteur": 850,
+   "dy": -30,
+   "src": "assets/n_page2.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s15-0.1",
+     "text": "Celle qui remplit",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Coca-Cola Europacific Partners, rapport annuel 2025 (20-F), sec.gov"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s16-0.1",
+   "fond": "assets/ph_c_cafe.jpg",
+   "largeur": 1300,
+   "hauteur": 850,
+   "dy": -30,
+   "src": "assets/n_page.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s16-0.05",
+     "text": "Celle qui possède le nom",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : The Coca-Cola Company, rapport annuel 2025 (10-K), sec.gov"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s17-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_canette.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s17/w:deux#2-0.2",
+     "text": "2 fois plus rentable",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 96,
+     "weight": "black",
+     "color": "blanc",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s18-0.3",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.15,
+   "impact": true,
+   "src": "assets/ph_c_pet.jpg",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s18",
+     "kicker": "L’ÉTIQUETTE",
+     "title": "75 centimes d’écart"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s19-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_courses3.mp4",
+   "elements": []
+  },
+  {
+   "type": "photo",
+   "start": "s20+0.4",
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "src": "assets/ph_c_prixcoca.jpg",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s22-0.1",
+     "text": "1,25 L : 1,93 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 78,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Photo : Open Food Facts Prices, Carrefour, 29 mars 2026 (CC BY-SA)"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s23-0.1",
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "src": "assets/ph_c_prixcrf.jpg",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s24-0.1",
+     "text": "1,5 L : 1,19 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 78,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Photo : Open Food Facts Prices, Carrefour, 29 mars 2026 (CC BY-SA)"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s25-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.45,
+   "src": "assets/ph_c_duo.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s25-0.05",
+     "text": "Plus grande…",
+     "pos": [
+      1330,
+      880
+     ],
+     "size": 66,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s26-0.05",
+     "text": "et moins chère",
+     "pos": [
+      1330,
+      960
+     ],
+     "size": 66,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Photo d’illustration : le cola Carrefour en format 1 litre"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s27-0.1",
+   "fond": "assets/ph_c_glacons.jpg",
+   "elements": [
+    {
+     "type": "barres",
+     "at": "s27-0.1",
+     "y": 400,
+     "kicker": "PRIX AU LITRE",
+     "title": "75 centimes d’écart",
+     "decimals": 2,
+     "items": [
+      {
+       "at": "s27-0.1",
+       "decimals": 2,
+       "value": 1.54,
+       "unit": " €",
+       "label": "Coca-Cola"
+      },
+      {
+       "at": "s27+0.2",
+       "decimals": 2,
+       "value": 0.79,
+       "unit": " €",
+       "label": "Cola Classic Carrefour",
+       "color": "clair"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Prix relevés dans un Carrefour le 29 mars 2026 (Open Food Facts Prices)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s28-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_couchee.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s29/w:vont-0.1",
+     "text": "Où vont ces 75 centimes ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s30-0.3",
+   "impact": true,
+   "fond": "assets/ph_c_cafe.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s30",
+     "text": "SUSPECT N°1",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s30+0.3",
+     "text": "La taxe sur le sucre ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s32-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_sucre.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s33-0.1",
+   "fond": "assets/ph_c_cafe.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s33/w:presque-0.2",
+   "src": "assets/w_taxe.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s33/w:doublé-0.1",
+     "text": "De 18 à 35 centimes le litre",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 64,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : quechoisir.org, 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s34-0.1",
+   "fond": "assets/ph_c_cafe.jpg",
+   "largeur": 1300,
+   "hauteur": 850,
+   "dy": -30,
+   "src": "assets/w_bofip_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : barème officiel des boissons sucrées, bofip.impots.gouv.fr, 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s35-0.1",
+   "fond": "assets/ph_c_cafe.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s35/w:trentecinq-0.2",
+   "src": "assets/w_bofip.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s36/w:trentesix-0.2",
+     "text": "≈ 36 centimes le litre",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 74
+    },
+    {
+     "type": "source",
+     "text": "Source : barème officiel des boissons sucrées, bofip.impots.gouv.fr, 2026 ; tarif en € par hectolitre"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s37-0.1",
+   "fond": "assets/ph_c_glacons.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s37-0.1",
+     "kicker": "UNE BOUTEILLE DE 1,25 L À 1,93 €",
+     "title": "La part de l’État",
+     "premiere": 0.62,
+     "hauteur": 120,
+     "y": 400,
+     "colonnes": [
+      "",
+      "Montant"
+     ],
+     "lignes": [
+      {
+       "at": "s37/w:quarantecinq-0.2",
+       "cells": [
+        "Taxe sur le sucre",
+        "0,45 €"
+       ]
+      },
+      {
+       "at": "s38",
+       "cells": [
+        "TVA à 5,5 %",
+        "0,10 €"
+       ]
+      },
+      {
+       "at": "s39/w:cinquantecinq-0.2",
+       "cells": [
+        "Total",
+        "0,55 €"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business, barème 2026"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s40-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.2,
+   "src": "assets/ph_c_pizza.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s40-0.05",
+     "text": "Plus d’un quart du prix",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s41+1.8",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_frigo.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s42-0.1",
+   "fond": "assets/ph_c_cafe.jpg",
+   "largeur": 1600,
+   "hauteur": 700,
+   "dy": -60,
+   "src": "assets/w_ingcrf_titre.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s42/w:paie-0.2",
+     "text": "Lui aussi paie la taxe",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Open Food Facts, fiche produit"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s43+0.6",
+   "fond": "assets/ph_c_cafe.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s44/w:vingt-0.2",
+   "src": "assets/w_bofip21.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s44/w:vingt-0.2",
+     "text": "Entre 5 et 8 kg de sucre : 21 centimes",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 58,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : barème officiel des boissons sucrées, bofip.impots.gouv.fr, 2026"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s45-0.1",
+   "fond": "assets/ph_c_glacons.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s46-0.05",
+     "text": "La taxe explique",
+     "pos": [
+      960,
+      360
+     ],
+     "size": 72,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s46/w:quinze-0.2",
+     "text": "15 centimes sur 75",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 150,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    },
+    {
+     "type": "texte",
+     "at": "s48-0.05",
+     "text": "Il en reste 60",
+     "pos": [
+      960,
+      730
+     ],
+     "size": 84,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s49-0.3",
+   "impact": true,
+   "fond": "assets/ph_c_cafe.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s49",
+     "text": "SUSPECT N°2",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s49+0.3",
+     "text": "La recette ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s51-0.1",
+   "debut": 3,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_dedans.mp4",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s52-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_labo2.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s53-0.1",
+   "fond": "assets/ph_c_cafe.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s53/w:acide-0.2",
+   "src": "assets/w_ingcrf.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s53+0.2",
+     "text": "Carrefour",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : fr.openfoodfacts.org, étiquette du produit"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s53/w:naturels-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_ouvre.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s54-0.1",
+   "fond": "assets/ph_c_cafe.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s55/w:acide-0.2",
+   "src": "assets/w_ingcoca.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s54",
+     "text": "Coca-Cola",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : fr.openfoodfacts.org, étiquette du produit"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s56-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_glacon.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s56",
+     "text": "Presque mot pour mot",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s57+1.2",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.1,
+   "src": "assets/ph_c_lunettes.jpg",
+   "elements": []
+  },
+  {
+   "type": "photo",
+   "start": "s59-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.25,
+   "src": "assets/ph_c_chips.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s59/w:préférer-0.2",
+     "text": "Vous avez le droit",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s60-0.1",
+   "fond": "assets/ph_c_cafe.jpg",
+   "largeur": 1500,
+   "hauteur": 760,
+   "dy": -60,
+   "src": "assets/w_nz_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : consumer.org.nz, 16 janvier 2024"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s61/w:neuf-0.2",
+   "fond": "assets/ph_c_cafe.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s62-0.1",
+   "src": "assets/w_nz.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s62-0.05",
+     "text": "9 sur 11 préféraient Coca-Cola",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : consumer.org.nz, 16 janvier 2024 ; petit test, 11 personnes"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s63-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.3,
+   "src": "assets/ph_c_boit.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s64-0.1",
+     "text": "Pepsi gagne",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    },
+    {
+     "type": "source",
+     "text": "Source : consumer.org.nz, 16 janvier 2024 ; petit test, 11 personnes"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s65-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_canette2.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s66/w:pas-0.1",
+     "text": "Ça n’explique pas le double",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s67-0.3",
+   "impact": true,
+   "fond": "assets/ph_c_cafe.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s67",
+     "text": "SUSPECT N°3",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s67+0.3",
+     "text": "L’usine ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s69-0.1",
+   "fond": "assets/ph_c_cafe.jpg",
+   "largeur": 1300,
+   "hauteur": 850,
+   "dy": -30,
+   "src": "assets/n_page2.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s69/w:cocacola-0.1",
+     "text": "Coca-Cola Europacific Partners",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 60,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Coca-Cola Europacific Partners, rapport annuel 2025 (20-F), sec.gov"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s70-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_labo.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s70/w:minorité-0.4",
+     "text": "Une autre entreprise",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s72-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_decap.mp4",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s73-0.05",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_verse50.mp4",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s74-0.05",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_courses2.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s75-0.1",
+   "fond": "assets/ph_c_cafe.jpg",
+   "largeur": 1740,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s78/w:deux-0.2",
+   "src": "assets/n_ccep.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s77/w:vingt-0.1",
+     "text": "20,9 milliards € de ventes",
+     "pos": [
+      560,
+      915
+     ],
+     "size": 52,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s78/w:deux-0.1",
+     "text": "2,8 milliards de bénéfice",
+     "pos": [
+      1370,
+      915
+     ],
+     "size": 52,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Coca-Cola Europacific Partners, rapport annuel 2025 (20-F), sec.gov ; bénéfice d’exploitation"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s79-0.1",
+   "fond": "assets/ph_c_cafe.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s79-0.1",
+     "text": "13 %",
+     "pos": [
+      960,
+      480
+     ],
+     "size": 230,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s79+0.2",
+     "text": "la marge de l’embouteilleur",
+     "pos": [
+      960,
+      690
+     ],
+     "size": 60,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Coca-Cola Europacific Partners, rapport annuel 2025 (20-F), sec.gov ; Calcul : L’Envers du Business"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s81-0.1",
+   "debut": 7,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_sucre.mp4",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s82-0.1",
+   "debut": 4,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_couchee.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s83/w:pas-0.1",
+     "text": "Pas la grande gagnante",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s84-0.3",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.3,
+   "impact": true,
+   "src": "assets/ph_c_soleil.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s84/w:grand-0.2",
+     "text": "Alors, qui gagne ?",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s86-0.1",
+   "fond": "assets/ph_c_cafe.jpg",
+   "largeur": 1500,
+   "hauteur": 800,
+   "dy": -65,
+   "entourer": "s87/w:totalité-0.3",
+   "src": "assets/n_achat.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s87/w:totalité-0.1",
+     "text": "Tous ses concentrés, un seul vendeur",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 56,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Coca-Cola Europacific Partners, rapport annuel 2025 (20-F), sec.gov"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s88-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.35,
+   "src": "assets/ph_c_trois.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s89/w:pas-0.1",
+     "text": "Pas le choix du fournisseur",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s90-0.1",
+   "fond": "assets/ph_c_cafe.jpg",
+   "largeur": 1800,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s92-0.1",
+   "src": "assets/n_limite.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s92/w:aucune-0.1",
+     "text": "Aucune limite de prix",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    },
+    {
+     "type": "source",
+     "text": "Source : Coca-Cola Europacific Partners, rapport annuel 2025 (20-F), sec.gov"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s93-0.1",
+   "fond": "assets/ph_c_cafe.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s94-0.1",
+   "src": "assets/w_signes.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s94/w:usine-0.1",
+     "text": "L’usine de concentré, dans le Var",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 60,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : coca-cola.com, « Produit en France »"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s95-0.1",
+   "debut": 11,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_bulles.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s96-0.05",
+     "text": "Sa base",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s97-0.1",
+   "fond": "assets/ph_c_cafe.jpg",
+   "largeur": 1740,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s98/w:quatre-0.2",
+   "src": "assets/n_tccc.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s98/w:quatre-0.1",
+     "text": "4,5 milliards d’euros",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 74
+    },
+    {
+     "type": "source",
+     "text": "Source : Coca-Cola Europacific Partners, rapport annuel 2025 (20-F), sec.gov ; achats nets auprès de The Coca-Cola Company"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s100-0.1",
+   "fond": "assets/ph_c_glacons.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s100/w:vingt-0.2",
+     "text": "20 centimes le litre",
+     "pos": [
+      960,
+      500
+     ],
+     "size": 150,
+     "weight": "black",
+     "color": "ambre",
+     "son": "ching"
+    },
+    {
+     "type": "texte",
+     "at": "s100+1.6",
+     "text": "versés à la maison américaine",
+     "pos": [
+      960,
+      680
+     ],
+     "size": 60,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business : 4 543 M€ ÷ 3,96 milliards de caisses de 5,678 L, toutes boissons"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s101-0.1",
+   "debut": 0.4,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_trois.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s102-0.1",
+     "text": "Et un nom",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s103-0.3",
+   "impact": true,
+   "fond": "assets/ph_c_cafe.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s103",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 200,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s104-0.1",
+   "fond": "assets/ph_c_cafe.jpg",
+   "largeur": 1300,
+   "hauteur": 840,
+   "dy": 20,
+   "src": "assets/n_page.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s104-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : The Coca-Cola Company, rapport annuel 2025 (10-K), sec.gov"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s105-0.1",
+   "fond": "assets/ph_c_cafe.jpg",
+   "largeur": 1500,
+   "hauteur": 800,
+   "dy": -65,
+   "entourer": "s107-0.1",
+   "src": "assets/n_melange.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s105-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s106/w:concentrés-0.1",
+     "text": "Elle vend des concentrés",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 64,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : The Coca-Cola Company, rapport annuel 2025 (10-K), sec.gov"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s108-0.1",
+   "debut": 8,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_glacon.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s108",
+     "text": "Ils ajoutent l’eau, le sucre, la bouteille",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 66,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s111-0.1",
+   "fond": "assets/ph_c_cafe.jpg",
+   "largeur": 1740,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s113-0.1",
+   "src": "assets/n_marge.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s111-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s113/w:soixante-0.1",
+     "text": "61,60 € de marge brute sur 100 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 60
+    },
+    {
+     "type": "source",
+     "text": "Source : The Coca-Cola Company, rapport annuel 2025 (10-K), sec.gov ; 29 544 ÷ 47 941 M$"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s114-0.1",
+   "fond": "assets/ph_c_cafe.jpg",
+   "largeur": 1740,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s114/w:bénéfice-0.2",
+   "src": "assets/n_ko.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s114-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s114/w:vingtneuf-0.1",
+     "text": "29 % de marge d’exploitation",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : The Coca-Cola Company, rapport annuel 2025 (10-K), sec.gov ; 13 762 ÷ 47 941 M$"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s115-0.1",
+   "fond": "assets/ph_c_glacons.jpg",
+   "elements": [
+    {
+     "type": "barres",
+     "at": "s115-0.1",
+     "y": 400,
+     "kicker": "CE QU’IL RESTE SUR 100 € VENDUS",
+     "title": "Le nom rapporte plus que l’usine",
+     "decimals": 0,
+     "items": [
+      {
+       "at": "s115/w:treize-0.2",
+       "decimals": 0,
+       "value": 13,
+       "unit": " €",
+       "label": "Celui qui remplit la bouteille",
+       "color": "clair"
+      },
+      {
+       "at": "s117",
+       "decimals": 0,
+       "value": 29,
+       "unit": " €",
+       "label": "Celui qui possède le nom"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Marge d’exploitation 2025 ; rapports annuels des deux groupes, sec.gov"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s118-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.1,
+   "src": "assets/ph_c_parc.jpg",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s119-0.1",
+   "fond": "assets/ph_c_cafe.jpg",
+   "largeur": 1500,
+   "hauteur": 760,
+   "dy": -65,
+   "entourer": "s119/w:cinq-0.1",
+   "src": "assets/n_pub.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s119/w:cinq-0.05",
+     "text": "5,4 milliards $ de publicité",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 64,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : The Coca-Cola Company, rapport annuel 2025 (10-K), sec.gov"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s120-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_billets.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s120",
+     "text": "15 millions $ par jour",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s121-0.1",
+   "debut": 7,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_verse.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s121/w:soixante-0.2",
+     "text": "Nos 60 centimes",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s122+0.4",
+   "debut": 5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_courses3.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s122/w:marge-0.2",
+     "text": "La marge du magasin : secrète",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s123+1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.3,
+   "src": "assets/ph_c_chips.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s124-0.05",
+     "text": "Une marque.",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 130,
+     "weight": "black",
+     "color": "blanc",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s125-0.3",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "impact": true,
+   "src": "assets/v_canape.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s125",
+     "kicker": "LE CALCUL",
+     "title": "Les Martin et les Bernard"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s127-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.25,
+   "src": "assets/ph_c_glacons.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s127",
+     "text": "2,5 litres par semaine",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Hypothèse : 130 litres par an et par famille"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s128-0.1",
+   "fond": "assets/ph_c_cafe.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s128-0.1",
+     "kicker": "130 LITRES PAR AN",
+     "title": "Même volume",
+     "premiere": 0.62,
+     "hauteur": 120,
+     "y": 400,
+     "colonnes": [
+      "",
+      "Par an"
+     ],
+     "lignes": [
+      {
+       "at": "s128",
+       "cells": [
+        "Les Martin : Coca-Cola, 1,54 €/L",
+        "200 €"
+       ]
+      },
+      {
+       "at": "s131",
+       "cells": [
+        "Les Bernard : cola du magasin, 0,79 €/L",
+        "103 €"
+       ]
+      },
+      {
+       "at": "s134-0.1",
+       "cells": [
+        "Écart",
+        "97 €"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business ; Prix relevés dans un Carrefour le 29 mars 2026 (Open Food Facts Prices)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s136-0.1",
+   "debut": 9,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_canape.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s137/w:goût-0.2",
+     "text": "Le goût, c’est vous qui jugez",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s138-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.25,
+   "src": "assets/ph_c_pizza.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s138/w:savez-0.2",
+     "text": "Au moins, vous savez",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s139-0.1",
+   "impact": true,
+   "fond": "assets/ph_c_glacons.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s139",
+     "text": "3 gestes au rayon",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 130,
+     "weight": "black",
+     "color": "blanc",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s140-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.15,
+   "src": "assets/ph_c_mains.jpg",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s140",
+     "kicker": "GESTE N° 1",
+     "title": "Le prix au litre, et rien d’autre"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s142-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_pieces.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s142/w:petit-0.2",
+     "text": "En tout petit, sous le prix",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s143-0.1",
+   "debut": 7,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_frigo.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s143",
+     "kicker": "GESTE N° 2",
+     "title": "Méfiez-vous des mini-canettes"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s145-0.1",
+   "fond": "assets/ph_c_cafe.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s145/w:trois-0.2",
+   "src": "assets/w_qc.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s145/w:trois-0.1",
+     "text": "3,12 € le litre",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 76
+    },
+    {
+     "type": "source",
+     "text": "Source : quechoisir.org, 2025 ; 6 canettes de 20 cl"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s147-0.1",
+   "debut": 12,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_verse2.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s147",
+     "kicker": "GESTE N° 3",
+     "title": "Le test à l’aveugle, chez vous"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s150-0.1",
+   "debut": 9,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_verse50.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s150/w:quatrevingtdixsept-0.2",
+     "text": "97 € gagnés",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "blanc",
+     "son": "ching"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s151-0.3",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.35,
+   "src": "assets/ph_c_soleil.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s151/w:pas-0.1",
+     "text": "Pas ce que vous buvez.",
+     "pos": [
+      960,
+      800
+     ],
+     "size": 76,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s152",
+     "text": "Ce que vous lisez dessus.",
+     "pos": [
+      960,
+      905
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s153-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.3,
+   "src": "assets/ph_c_lunettes.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s153/w:cocacola-0.1",
+     "text": "Coca-Cola ou cola du magasin ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s155-0.4",
+   "debut": 8,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_verre.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s155",
+     "text": "Vendredi : Tesla",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  }
+ ]
+}
