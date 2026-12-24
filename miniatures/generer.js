@@ -27,6 +27,8 @@ const HOMME=(x,y,w)=>`<img src="data:image/png;base64,${fs.readFileSync(path.joi
 const CARTE=(f,x,y,w,r)=>`<img src="${b(f)}" style="position:absolute;left:${x}px;top:${y}px;width:${w}px;transform:rotate(${r}deg);border-radius:10px;box-shadow:0 10px 26px #000c">`;
 // produit détouré (PNG) : fichier, largeur, x, y, rotation
 const PR=(f,w,x,y,r=0)=>`<img src="data:image/png;base64,${fs.readFileSync(path.join(D,'sources',f)).toString('base64')}" style="position:absolute;width:${w}px;left:${x}px;top:${y}px;transform:rotate(${r}deg);filter:saturate(1.15) brightness(1.08) drop-shadow(0 0 5px #fff) drop-shadow(0 12px 16px #000b)">`;
+const TV=(w,x,y)=>`<div style="position:absolute;inset:0;background:radial-gradient(circle at 30% 30%,#7a0a12,#120204 70%)"></div>`+P('netflix_ecran.jpg',w,x,y,'saturate(1.25) contrast(1.15) brightness(.95)')+O('linear-gradient(90deg,transparent 53%,rgba(30,2,5,1) 59%)')+O('linear-gradient(0deg,#120204 40%,rgba(18,2,4,.9) 48%,transparent 57%)');
+const PERS=(f,w,x,y)=>`<img src="data:image/png;base64,${fs.readFileSync(path.join(D,'sources',f)).toString('base64')}" style="position:absolute;width:${w}px;left:${x}px;top:${y}px;filter:saturate(1.25) contrast(1.1) brightness(1.15) drop-shadow(0 0 22px rgba(255,40,50,.75))">`;
 const M={
  // V07 Costco et V09 Soldes (nouvelles versions) : portraits Burst sur leur fond de studio, marque montrée à part (panneau, étiquette)
  costco_D_stop:FOND('#04284a')+PORT('costco_homme.jpg',1500,165,-110,24)+O('linear-gradient(90deg,rgba(2,20,44,.75) 0,transparent 45%)')+PAN(-20,0,640,290,'costco_logo.jpg',1500,-480,-272)+T(38,318,[['PAYER POUR',122],['ENTRER ?!',122,'r']]),
@@ -62,6 +64,10 @@ ikea_A_truc:P('ikea_sac.jpg',850,-62,-6,'saturate(1.35) contrast(1.12) brightnes
 medicaments_A_brules:P('medicaments_feu.jpg',1280,0,0,'saturate(1.15) contrast(1.05)')+O('linear-gradient(90deg,rgba(0,0,0,.8) 0,rgba(0,0,0,.45) 36%,transparent 55%)')+T(40,110,[['PAS',185,'b'],['PÉRIMÉS',172]])+T(40,560,[['ET POURTANT BRÛLÉS',84,'r']]),
  medicaments_B_vingt:P('medicaments_vingt.jpg',1280,0,0,'saturate(1.2) contrast(1.05)')+T(40,70,[['8 PRESCRITS',138,'b'],['20 VENDUS',160]])+T(40,560,[['QUI PAIE LE RESTE ?',76,'r']]),
  medicaments_C_boite:P('medicaments_pharmacie.jpg',1280,0,0,'saturate(1.25) contrast(1.1) brightness(1.15)')+O('linear-gradient(90deg,rgba(0,0,0,.85) 0,rgba(0,0,0,.6) 36%,transparent 56%)')+T(40,250,[['TOUT PAYÉ,',130,'b'],['PAS FINI',165]])+T(40,590,[['NORMAL ?',74,'r']]),
+ // V13 Netflix : visage détouré (photo fournie), vraie télé avec le mot NETFLIX (orange ramené au rouge)
+ netflix_A_plaid:TV(850,-52,-50)+PERS('netflix_plaid.png',900,520,-10)+T(36,318,[['8,99 €',128,'b'],['14,99 €',208]])+BARRE(24,384,360),
+ netflix_B_choc:TV(900,-40,-60)+PERS('netflix_choc.png',800,530,-5)+T(36,330,[['+67 %',235]])+T(40,590,[['ET VOUS RESTEZ',84,'r']]),
+ netflix_C_encore:TV(900,-40,-60)+PERS('netflix_plaid.png',900,520,-10)+T(36,340,[['ENCORE',150,'b'],['+ CHER ?',165]]),
  // V15 Marques disparues : visage détouré (vraie photo), usine à l'abandon (illustration), vrais logos
  marques_A_usine:FRICHE+HOMME(500,-10,1120)+CARTE('marques_vedette.jpg',400,186,290,5)+CARTE('marques_brandt.jpg',34,34,540,-4)+T(34,318,[['0 USINE',222,'b']])+T(38,585,[['VENDU 18,6 M€',84,'r']]),
  marques_B_nom:FRICHE+HOMME(560,0,1040)+CARTE('marques_brandt.jpg',45,45,600,-3)+T(38,330,[['ON VEND',150,'b'],['QUE LE NOM',165]]),

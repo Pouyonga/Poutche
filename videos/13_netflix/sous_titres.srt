@@ -1,0 +1,892 @@
+1
+00:00:00,736 --> 00:00:04,599
+« De temps en temps, nous demanderons à
+nos membres de payer un petit supplément.
+
+2
+00:00:05,024 --> 00:00:06,543
+Cette phrase n'est pas
+d'un client en colère.
+
+3
+00:00:06,623 --> 00:00:09,183
+Elle est de Netflix, dans une
+lettre à ses actionnaires.
+
+4
+00:00:09,605 --> 00:00:10,324
+De temps en temps ?
+
+5
+00:00:10,592 --> 00:00:13,685
+En France, l'offre Standard
+a augmenté cinq fois.
+
+6
+00:00:14,173 --> 00:00:17,027
+En deux mille quatorze, elle coûtait
+huit euros quatre-vingt-dix-neuf.
+
+7
+00:00:17,207 --> 00:00:19,306
+Aujourd'hui, quatorze euros
+quatre-vingt-dix-neuf.
+
+8
+00:00:19,547 --> 00:00:21,387
+Soixante-sept pour cent de plus.
+
+9
+00:00:21,896 --> 00:00:23,096
+Alors, à qui la faute ?
+
+10
+00:00:23,135 --> 00:00:25,015
+Aux films, qui coûtent plus cher ?
+
+11
+00:00:25,056 --> 00:00:26,536
+À l'inflation, et aux impôts ?
+
+12
+00:00:26,748 --> 00:00:28,696
+Ou à ceux qui partageaient
+leur mot de passe ?
+
+13
+00:00:29,114 --> 00:00:32,634
+On a lu les lettres de Netflix à
+ses actionnaires, une par une.
+
+14
+00:00:32,875 --> 00:00:34,554
+La réponse y est écrite.
+
+15
+00:00:34,822 --> 00:00:36,155
+Et elle parle de vous.
+
+16
+00:00:37,168 --> 00:00:38,128
+D'abord, la facture.
+
+17
+00:00:38,536 --> 00:00:40,057
+Septembre deux mille quatorze.
+
+18
+00:00:40,106 --> 00:00:42,137
+Netflix arrive en France, avec trois prix.
+
+19
+00:00:42,265 --> 00:00:43,979
+Sept euros quatre-vingt-dix-neuf.
+
+20
+00:00:44,060 --> 00:00:45,420
+Huit euros quatre-vingt-dix-neuf.
+
+21
+00:00:45,500 --> 00:00:47,100
+Et onze euros quatre-vingt-dix-neuf.
+
+22
+00:00:47,606 --> 00:00:51,206
+Moins d'un an plus tard, le Standard passe
+déjà à neuf euros quatre-vingt-dix-neuf.
+
+23
+00:00:51,526 --> 00:00:53,765
+Puis il monte en deux mille dix-sept.
+
+24
+00:00:53,819 --> 00:00:55,045
+En deux mille dix-neuf.
+
+25
+00:00:55,098 --> 00:00:56,485
+En deux mille vingt et un.
+
+26
+00:00:56,539 --> 00:00:57,927
+Et en avril deux mille vingt-cinq.
+
+27
+00:00:58,451 --> 00:01:00,436
+Le Premium, lui, est passé de onze euros
+
+28
+00:01:00,436 --> 00:01:03,612
+quatre-vingt-dix-neuf à vingt et
+un euros quatre-vingt-dix-neuf.
+
+29
+00:01:03,731 --> 00:01:06,132
+Quatre-vingt-trois pour cent de plus.
+
+30
+00:01:06,632 --> 00:01:09,753
+Et voici le détail que
+presque personne ne remarque.
+
+31
+00:01:09,793 --> 00:01:13,513
+L'offre la moins chère coûte sept
+euros quatre-vingt-dix-neuf.
+
+32
+00:01:13,579 --> 00:01:15,272
+Exactement comme en deux mille quatorze.
+
+33
+00:01:15,780 --> 00:01:18,421
+Sauf qu'en deux mille quatorze,
+il n'y avait pas de publicité.
+
+34
+00:01:19,346 --> 00:01:21,585
+Premier suspect : les films et les séries.
+
+35
+00:01:21,992 --> 00:01:24,393
+C'est l'explication la plus logique.
+
+36
+00:01:24,492 --> 00:01:29,112
+Netflix paie des acteurs, des
+tournages, du sport en direct.
+
+37
+00:01:29,144 --> 00:01:30,393
+Tout ça coûte une fortune.
+
+38
+00:01:30,805 --> 00:01:31,206
+C'est vrai.
+
+39
+00:01:31,393 --> 00:01:35,365
+En deux mille vingt-cinq, les contenus
+lui ont coûté seize milliards de dollars.
+
+40
+00:01:35,462 --> 00:01:37,926
+Mais regardez l'évolution,
+dans son rapport annuel.
+
+41
+00:01:38,438 --> 00:01:42,197
+En deux ans, le coût des contenus
+a augmenté de seize pour cent.
+
+42
+00:01:42,237 --> 00:01:45,078
+Les revenus, eux, de
+trente-quatre pour cent.
+
+43
+00:01:45,105 --> 00:01:45,957
+Deux fois plus vite.
+
+44
+00:01:46,462 --> 00:01:48,302
+Et le bénéfice d'exploitation ?
+
+45
+00:01:48,329 --> 00:01:49,423
+Il a presque doublé.
+
+46
+00:01:49,662 --> 00:01:52,143
+De sept à treize milliards de dollars.
+
+47
+00:01:52,659 --> 00:01:54,019
+Ramenons ça à votre abonnement.
+
+48
+00:01:54,231 --> 00:01:58,498
+On applique les moyennes mondiales
+de Netflix à un Standard français.
+
+49
+00:01:58,739 --> 00:02:01,299
+C'est une estimation,
+mais elle est parlante.
+
+50
+00:02:01,706 --> 00:02:04,088
+Sur vos quatorze euros
+quatre-vingt-dix-neuf, environ
+
+51
+00:02:04,088 --> 00:02:05,706
+deux euros cinquante partent en TVA.
+
+52
+00:02:05,918 --> 00:02:08,265
+Quatre euros cinquante paient
+les films et les séries.
+
+53
+00:02:08,425 --> 00:02:12,265
+Quatre euros trente, tout le reste : la
+technique, la publicité, les salaires.
+
+54
+00:02:12,425 --> 00:02:15,545
+Et trois euros soixante-dix restent
+en bénéfice d'exploitation.
+
+55
+00:02:16,151 --> 00:02:18,947
+En deux mille vingt-trois,
+avec le même calcul, ce
+
+56
+00:02:18,947 --> 00:02:21,352
+bénéfice était d'environ deux euros trente.
+
+57
+00:02:21,711 --> 00:02:23,831
+L'abonnement a pris un euro cinquante.
+
+58
+00:02:24,072 --> 00:02:28,312
+Et l'essentiel de cette hausse
+correspond à du bénéfice en plus.
+
+59
+00:02:28,825 --> 00:02:30,265
+Les films coûtent cher.
+
+60
+00:02:30,298 --> 00:02:31,545
+Mais ils n'expliquent pas tout.
+
+61
+00:02:31,665 --> 00:02:32,665
+Suspect suivant.
+
+62
+00:02:33,567 --> 00:02:36,526
+Deuxième suspect : l'inflation,
+et l'État français.
+
+63
+00:02:36,945 --> 00:02:37,665
+Tout augmente.
+
+64
+00:02:37,762 --> 00:02:39,425
+Pourquoi pas Netflix ?
+
+65
+00:02:39,479 --> 00:02:41,985
+On a vérifié, avec les chiffres de l'Insee.
+
+66
+00:02:42,389 --> 00:02:45,265
+Depuis septembre deux mille
+quatorze, les prix en France
+
+67
+00:02:45,265 --> 00:02:47,269
+ont augmenté de vingt-quatre pour cent.
+
+68
+00:02:47,295 --> 00:02:51,109
+Si le Standard avait suivi, il coûterait
+aujourd'hui onze euros dix-huit.
+
+69
+00:02:51,269 --> 00:02:53,271
+Pas quatorze euros quatre-vingt-dix-neuf.
+
+70
+00:02:53,782 --> 00:02:55,862
+L'écart, c'est presque
+quatre euros par mois.
+
+71
+00:02:55,991 --> 00:02:57,462
+Quarante-six euros par an.
+
+72
+00:02:57,967 --> 00:02:58,447
+Et l'État ?
+
+73
+00:02:58,713 --> 00:03:02,255
+La loi oblige Netflix à consacrer
+au moins vingt pour cent de
+
+74
+00:03:02,255 --> 00:03:04,926
+son chiffre d'affaires
+français à la création.
+
+75
+00:03:05,219 --> 00:03:08,606
+En deux mille vingt-cinq, ça fait
+trois cent huit millions d'euros.
+
+76
+00:03:09,126 --> 00:03:10,165
+C'est beaucoup.
+
+77
+00:03:10,198 --> 00:03:12,431
+Mais ce n'est pas un
+impôt qui disparaît : cet
+
+78
+00:03:12,431 --> 00:03:14,325
+argent finance des films et des séries.
+
+79
+00:03:14,752 --> 00:03:16,431
+Et surtout, regardez ailleurs.
+
+80
+00:03:16,538 --> 00:03:22,271
+Cette année, Netflix a augmenté ses prix
+aux États-Unis, au Mexique, en Espagne.
+
+81
+00:03:22,485 --> 00:03:25,151
+La règle française n'y est pour rien.
+
+82
+00:03:26,075 --> 00:03:28,156
+Troisième suspect : les tricheurs.
+
+83
+00:03:28,567 --> 00:03:29,206
+Souvenez-vous.
+
+84
+00:03:29,447 --> 00:03:32,388
+En deux mille dix-sept,
+Netflix écrivait sur Twitter :
+
+85
+00:03:32,388 --> 00:03:34,567
+l'amour, c'est partager un mot de passe.
+
+86
+00:03:35,075 --> 00:03:36,675
+Cinq ans plus tard, changement de ton.
+
+87
+00:03:36,788 --> 00:03:39,120
+Plus de cent millions
+de foyers, dit Netflix,
+
+88
+00:03:39,120 --> 00:03:41,556
+profitent du service sans
+le payer directement.
+
+89
+00:03:42,081 --> 00:03:44,961
+Alors en mai deux mille
+vingt-trois, c'est fini.
+
+90
+00:03:45,149 --> 00:03:46,961
+Un compte, un foyer.
+
+91
+00:03:47,175 --> 00:03:49,879
+Et pour ajouter quelqu'un,
+il faut payer : cinq euros
+
+92
+00:03:49,879 --> 00:03:52,481
+quatre-vingt-dix-neuf de
+plus par mois, à l'époque.
+
+93
+00:03:53,006 --> 00:03:54,686
+Sur le papier, c'est une
+bonne nouvelle pour vous.
+
+94
+00:03:54,925 --> 00:03:58,925
+Si les tricheurs paient enfin,
+les autres vont pouvoir souffler.
+
+95
+00:03:58,985 --> 00:03:59,246
+Non ?
+
+96
+00:03:59,921 --> 00:04:00,409
+Cinq mois.
+
+97
+00:04:00,516 --> 00:04:01,689
+Il a fallu cinq mois.
+
+98
+00:04:02,205 --> 00:04:05,966
+Le dix-huit octobre deux mille
+vingt-trois, Netflix annonce une hausse.
+
+99
+00:04:05,981 --> 00:04:06,686
+Dans trois pays.
+
+100
+00:04:06,846 --> 00:04:09,645
+Les États-Unis, le
+Royaume-Uni, et la France.
+
+101
+00:04:10,051 --> 00:04:12,771
+L'Essentiel passe à dix
+euros quatre-vingt-dix-neuf.
+
+102
+00:04:12,799 --> 00:04:15,092
+Le Premium, à dix-neuf euros
+quatre-vingt-dix-neuf.
+
+103
+00:04:15,593 --> 00:04:18,074
+Les tricheurs se sont mis à payer.
+
+104
+00:04:18,100 --> 00:04:19,593
+Et vous avez payé plus quand même.
+
+105
+00:04:20,334 --> 00:04:23,137
+Mais cette lettre d'octobre deux mille
+vingt-trois contient autre chose.
+
+106
+00:04:23,297 --> 00:04:27,456
+Quelques lignes plus haut, Netflix observe
+ce qui se passe quand il serre la vis.
+
+107
+00:04:27,968 --> 00:04:30,208
+La réaction reste faible,
+écrit l'entreprise.
+
+108
+00:04:30,336 --> 00:04:32,608
+Traduction : très peu de gens s'en vont.
+
+109
+00:04:32,740 --> 00:04:33,728
+Moins que prévu.
+
+110
+00:04:34,341 --> 00:04:35,382
+Et là, tout s'accélère.
+
+111
+00:04:35,788 --> 00:04:37,548
+Décembre deux mille vingt-trois.
+
+112
+00:04:37,588 --> 00:04:40,199
+L'offre Essentiel, sans
+publicité, à dix euros
+
+113
+00:04:40,199 --> 00:04:43,548
+quatre-vingt-dix-neuf, disparaît
+pour les nouveaux clients.
+
+114
+00:04:43,588 --> 00:04:45,307
+L'été suivant, c'est au tour des anciens.
+
+115
+00:04:45,824 --> 00:04:46,704
+Regardez l'escalier.
+
+116
+00:04:46,916 --> 00:04:48,624
+On a retiré la marche du milieu.
+
+117
+00:04:48,771 --> 00:04:52,944
+Maintenant, soit vous acceptez la publicité,
+pour sept euros quatre-vingt-dix-neuf.
+
+118
+00:04:53,184 --> 00:04:55,744
+Soit vous montez à quatorze
+euros quatre-vingt-dix-neuf.
+
+119
+00:04:56,250 --> 00:04:57,451
+Sept euros d'écart.
+
+120
+00:04:57,584 --> 00:04:58,331
+Chaque mois.
+
+121
+00:04:58,430 --> 00:05:02,170
+Une bonne partie de ce que vous payez,
+c'est le silence entre deux scènes.
+
+122
+00:05:02,682 --> 00:05:05,721
+Et si vous choisissez la
+publicité, Netflix y gagne aussi.
+
+123
+00:05:05,802 --> 00:05:08,922
+Il encaisse deux fois : votre
+abonnement, et l'annonceur.
+
+124
+00:05:09,069 --> 00:05:13,242
+Cette année, il attend deux milliards sept
+cents millions de dollars de publicité.
+
+125
+00:05:13,762 --> 00:05:16,174
+Au début de l'année, dans les
+pays concernés, plus de six
+
+126
+00:05:16,174 --> 00:05:18,163
+nouveaux abonnés sur dix
+prenaient cette offre.
+
+127
+00:05:18,778 --> 00:05:21,658
+Avril deux mille vingt-cinq
+: nouvelle hausse en France.
+
+128
+00:05:21,678 --> 00:05:22,939
+Sur toutes les offres.
+
+129
+00:05:22,966 --> 00:05:24,139
+Et les clients ?
+
+130
+00:05:24,178 --> 00:05:26,845
+D'après une étude sur les
+abonnements partagés, en France,
+
+131
+00:05:26,845 --> 00:05:29,098
+Netflix est la plateforme
+qu'on résilie le moins.
+
+132
+00:05:29,723 --> 00:05:31,963
+Alors, pourquoi payez-vous toujours plus ?
+
+133
+00:05:32,163 --> 00:05:34,684
+Ouvrons la lettre d'octobre
+deux mille vingt-six.
+
+134
+00:05:34,711 --> 00:05:35,963
+Voici la preuve.
+
+135
+00:05:36,767 --> 00:05:39,585
+La valeur créée pour les
+membres, je cite, « nous permet
+
+136
+00:05:39,585 --> 00:05:41,648
+d'augmenter les prix de temps en temps ».
+
+137
+00:05:42,254 --> 00:05:47,293
+Et juste après, l'objectif : devenir le
+dernier service que vous résilieriez.
+
+138
+00:05:47,966 --> 00:05:48,857
+Voilà la réponse.
+
+139
+00:05:49,043 --> 00:05:51,737
+Le prix ne suit pas seulement
+ce que coûte Netflix.
+
+140
+00:05:51,923 --> 00:05:56,937
+Il suit ce que vous acceptez
+de payer avant de partir.
+
+141
+00:05:57,562 --> 00:05:58,362
+Et vous ne partez pas.
+
+142
+00:05:58,427 --> 00:06:01,713
+Dans la même lettre, Netflix le
+constate : la réaction aux hausses
+
+143
+00:06:01,713 --> 00:06:04,202
+de deux mille vingt-six
+est conforme aux attentes.
+
+144
+00:06:04,283 --> 00:06:05,322
+Et les départs ?
+
+145
+00:06:05,362 --> 00:06:06,283
+Ils ont même reculé.
+
+146
+00:06:06,889 --> 00:06:08,889
+Tant que vous restez, la hausse a marché.
+
+147
+00:06:08,908 --> 00:06:09,848
+C'est aussi simple que ça.
+
+148
+00:06:10,567 --> 00:06:12,007
+Est-ce que c'est légal ?
+
+149
+00:06:12,035 --> 00:06:13,447
+En Italie, un tribunal a dit non.
+
+150
+00:06:13,867 --> 00:06:18,160
+Le premier avril deux mille vingt-six,
+à Rome, des juges ont déclaré illégales
+
+151
+00:06:18,160 --> 00:06:21,627
+plusieurs hausses de prix, la
+première dès deux mille dix-sept.
+
+152
+00:06:21,654 --> 00:06:22,668
+La raison ?
+
+153
+00:06:22,694 --> 00:06:25,548
+Le contrat n'expliquait pas
+pourquoi le prix pouvait changer.
+
+154
+00:06:26,072 --> 00:06:28,471
+Mais attention aux vidéos qui
+vous promettent cinq cents euros.
+
+155
+00:06:28,581 --> 00:06:30,151
+Netflix a fait appel.
+
+156
+00:06:30,285 --> 00:06:33,992
+Et en septembre, la cour d'appel a
+suspendu l'application du jugement.
+
+157
+00:06:34,312 --> 00:06:35,351
+Rien n'est tranché.
+
+158
+00:06:35,872 --> 00:06:38,445
+En Allemagne, un tribunal
+de Cologne a donné raison à
+
+159
+00:06:38,445 --> 00:06:40,192
+un client, en deux mille vingt-cinq.
+
+160
+00:06:40,326 --> 00:06:42,353
+Il a récupéré environ deux cents euros.
+
+161
+00:06:42,512 --> 00:06:44,752
+Mais la décision ne vaut que pour lui.
+
+162
+00:06:45,255 --> 00:06:45,896
+Et en France ?
+
+163
+00:06:46,295 --> 00:06:49,175
+À notre connaissance, aucune
+action de ce type n'est en cours.
+
+164
+00:06:49,701 --> 00:06:50,581
+Soyons justes, aussi.
+
+165
+00:06:50,661 --> 00:06:52,420
+Netflix est sans engagement.
+
+166
+00:06:52,440 --> 00:06:55,141
+L'entreprise dit que ces hausses
+financent un meilleur catalogue.
+
+167
+00:06:55,194 --> 00:06:56,261
+Et personne ne vous retient.
+
+168
+00:06:56,581 --> 00:06:57,860
+À part l'habitude.
+
+169
+00:06:58,778 --> 00:07:00,699
+Et cette habitude, combien
+vous coûte-t-elle ?
+
+170
+00:07:00,978 --> 00:07:02,379
+Prenons Sarah et Karim.
+
+171
+00:07:02,579 --> 00:07:05,658
+Même offre : le Standard, à quatorze
+euros quatre-vingt-dix-neuf.
+
+172
+00:07:06,153 --> 00:07:08,233
+Sarah laisse son abonnement
+tourner toute l'année.
+
+173
+00:07:08,374 --> 00:07:11,514
+Douze mois : cent soixante-dix-neuf
+euros quatre-vingt-huit.
+
+174
+00:07:12,036 --> 00:07:13,716
+Karim attend que ses séries soient sorties.
+
+175
+00:07:13,903 --> 00:07:16,357
+Il s'abonne un mois, il regarde, il coupe.
+
+176
+00:07:16,596 --> 00:07:17,797
+Quatre fois dans l'année.
+
+177
+00:07:17,937 --> 00:07:19,877
+Cinquante-neuf euros quatre-vingt-seize.
+
+178
+00:07:20,401 --> 00:07:22,401
+La différence : cent vingt euros par an.
+
+179
+00:07:22,560 --> 00:07:23,841
+Pour les mêmes séries.
+
+180
+00:07:24,449 --> 00:07:26,129
+Et Karim ne perd pas ses habitudes.
+
+181
+00:07:26,269 --> 00:07:29,600
+Netflix l'écrit sur son site :
+votre historique est conservé
+
+182
+00:07:29,600 --> 00:07:32,209
+vingt-quatre mois après
+la fermeture du compte.
+
+183
+00:07:32,834 --> 00:07:33,875
+Vous hésitez à couper ?
+
+184
+00:07:34,088 --> 00:07:36,194
+Il existe même un bouton pause.
+
+185
+00:07:36,487 --> 00:07:39,714
+Un mois à la fois, trois mois au maximum.
+
+186
+00:07:40,333 --> 00:07:41,213
+Donc, trois gestes.
+
+187
+00:07:41,346 --> 00:07:43,773
+Un : regardez votre offre.
+
+188
+00:07:43,985 --> 00:07:47,654
+Le Premium, à vingt-deux euros,
+ne sert que si vous avez besoin
+
+189
+00:07:47,654 --> 00:07:50,333
+de la 4K, ou de plus de
+deux écrans à la fois.
+
+190
+00:07:50,838 --> 00:07:53,158
+Deux : dès que vous vous abonnez, annulez.
+
+191
+00:07:53,254 --> 00:07:55,639
+Vous gardez l'accès jusqu'à
+la fin du mois payé.
+
+192
+00:07:55,826 --> 00:07:57,559
+Et rien ne repart tout seul.
+
+193
+00:07:58,209 --> 00:08:01,728
+Trois : à la prochaine hausse,
+posez-vous une seule question.
+
+194
+00:08:01,836 --> 00:08:03,809
+Qu'est-ce que j'ai
+regardé, le mois dernier ?
+
+195
+00:08:04,326 --> 00:08:08,165
+Parce que ce jour-là, Netflix
+ne regardera pas si vous râlez.
+
+196
+00:08:08,192 --> 00:08:09,766
+Il regardera si vous partez.
+
+197
+00:08:10,487 --> 00:08:12,946
+Dites-nous en commentaire : la
+dernière fois que vous avez
+
+198
+00:08:12,946 --> 00:08:14,726
+résilié une plateforme, c'était laquelle ?
+
+199
+00:08:15,545 --> 00:08:18,202
+Vendredi, on ouvre votre
+armoire à pharmacie : pourquoi
+
+200
+00:08:18,202 --> 00:08:20,665
+paie-t-on des médicaments
+qu'on ne prendra jamais ?

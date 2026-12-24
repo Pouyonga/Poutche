@@ -72,7 +72,7 @@ Un sujet de saison sort quelques jours avant sa date, avec un titre qui reste va
 | V10 | 2027-01-08 | Pourquoi Nike s'effondre |  | Prête |
 | V11 | 2027-01-12 | Ce que votre banque gagne avec votre compte gratuit |  | Prête |
 | V12 | 2027-01-15 | GiFi : pourquoi les clients sont partis | Actualité : audience GiFi le 8 janvier | En cours : rendu après l’audience du 8 janvier |
-| V13 | 2027-01-19 | Netflix : pourquoi vous payez toujours plus |  | À faire |
+| V13 | 2027-01-19 | Netflix : pourquoi vous payez toujours plus |  | Prête |
 | V14 | 2027-01-22 | Médicaments : 517 millions d'euros remboursés pour rien |  | Prête |
 | V15 | 2027-01-26 | Thomson, Brandt, Camaïeu : qui se cache vraiment derrière ? |  | Prête |
 | V16 | 2027-01-29 | Marques distributeurs : qui fabrique vraiment ce que vous achetez ? |  | Prête |

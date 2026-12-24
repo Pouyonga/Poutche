@@ -1,0 +1,3130 @@
+{
+ "accent": [
+  255,
+  74,
+  80
+ ],
+ "scenes": [
+  {
+   "type": "doc",
+   "start": "s0-0.8",
+   "fond": "assets/ph_plaid.jpg",
+   "largeur": 1760,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s0/w:demanderons-0.2",
+   "src": "assets/n_extra.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s0/w:payer-0.2",
+     "text": "« payer un petit supplément »",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    },
+    {
+     "type": "source",
+     "text": "Source : Netflix, lettre aux actionnaires, 23 janvier 2024 (sec.gov)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s1-0.1",
+   "debut": 3.6,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_bouton.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s2-0.1",
+   "fond": "assets/ph_tele.jpg",
+   "largeur": 1300,
+   "hauteur": 850,
+   "dy": -30,
+   "src": "assets/l_q423.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s2/w:lettre-0.2",
+     "text": "Lettre aux actionnaires",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : Netflix, lettre aux actionnaires, 23 janvier 2024 (sec.gov)"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s3-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.25,
+   "src": "assets/ph_plaid.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s3-0.05",
+     "text": "« De temps en temps » ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s4+0.35",
+   "fond": "assets/ph_tele.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s4/w:cinq-0.3",
+     "text": "5 hausses",
+     "pos": [
+      960,
+      480
+     ],
+     "size": 230,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "texte",
+     "at": "s4/w:cinq",
+     "text": "offre Standard, en France",
+     "pos": [
+      960,
+      690
+     ],
+     "size": 56,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s5-0.1",
+   "fond": "assets/ph_main.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s5/w:huit-0.3",
+   "src": "assets/w_arrivee.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s5/w:huit",
+     "text": "2014 : 8,99 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 84,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : clubic.com, 19 octobre 2023"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s6-0.1",
+   "fond": "assets/ph_main.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s6/w:quatorze-0.2",
+   "src": "assets/w_std.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s6/w:quatorze",
+     "text": "Aujourd’hui : 14,99 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 84,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : help.netflix.com, France, relevé le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s7-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.2,
+   "src": "assets/ph_choc.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s7-0.05",
+     "text": "+ 67 %",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 210,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s8-0.1",
+   "impact": true,
+   "fond": "assets/ph_tele.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s8",
+     "text": "LES SUSPECTS",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s9",
+       "text": "Les films, plus chers"
+      },
+      {
+       "at": "s10",
+       "text": "L’inflation et l’État"
+      },
+      {
+       "at": "s11",
+       "text": "Les partageurs de mots de passe"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s12-0.1",
+   "fond": "assets/ph_tele.jpg",
+   "largeur": 1300,
+   "hauteur": 850,
+   "dy": -30,
+   "src": "assets/l_q323.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Netflix, lettre aux actionnaires, 18 octobre 2023 (sec.gov)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s13-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_oeil.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s14",
+     "text": "Et elle parle de vous.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s15-0.2",
+   "debut": 0.2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "impact": true,
+   "src": "assets/v_salon.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s15",
+     "kicker": "LE DÉCOR",
+     "title": "La facture"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s16+0.8",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_paris.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s16+0.9",
+     "text": "Septembre 2014",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s18-0.1",
+   "fond": "assets/ph_main.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s20-0.1",
+   "src": "assets/w_2014.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s18",
+     "text": "7,99 €",
+     "pos": [
+      560,
+      915
+     ],
+     "size": 72,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s19",
+     "text": "8,99 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 72,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s20",
+     "text": "11,99 €",
+     "pos": [
+      1370,
+      915
+     ],
+     "size": 72,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : lyoncapitale.fr, 12 septembre 2014"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s21-0.1",
+   "fond": "assets/ph_main.jpg",
+   "largeur": 1500,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s21/w:standard-0.2",
+   "src": "assets/w_2015.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s21/w:neuf-0.2",
+     "text": "Août 2015 : 9,99 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 72
+    },
+    {
+     "type": "source",
+     "text": "Source : ozap.com (Puremédias), 18 août 2015"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s22-0.1",
+   "fond": "assets/ph_main.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s22/w:deux-0.3",
+   "src": "assets/w_2017.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s22/w:deux",
+     "text": "2017 : 10,99 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 72,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : quechoisir.org, 6 octobre 2017"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s23-0.1",
+   "fond": "assets/ph_main.jpg",
+   "largeur": 1500,
+   "hauteur": 680,
+   "dy": -65,
+   "src": "assets/w_2019_titre.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s23",
+     "text": "2019 : 11,99 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 72,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : clubic.com, 20 juin 2019"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s24-0.1",
+   "fond": "assets/ph_main.jpg",
+   "largeur": 1500,
+   "hauteur": 680,
+   "dy": -65,
+   "src": "assets/w_2021_titre.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s24",
+     "text": "2021 : 13,49 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 72,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : ozap.com (Puremédias), 19 août 2021"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s25-0.1",
+   "fond": "assets/ph_main.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s25+0.3",
+   "src": "assets/w_2025.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s25",
+     "text": "Avril 2025 : 14,99 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 72,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : clubic.com, 18 avril 2025"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s26-0.1",
+   "fond": "assets/ph_tele.jpg",
+   "elements": [
+    {
+     "type": "courbe",
+     "at": "s26-0.1",
+     "duree": 3,
+     "kicker": "OFFRE PREMIUM, FRANCE",
+     "title": "De 11,99 € à 21,99 €",
+     "decimals": 2,
+     "unit": " €",
+     "cadre": [
+      220,
+      420,
+      1660,
+      850
+     ],
+     "points": [
+      {
+       "label": "2014",
+       "value": 11.99
+      },
+      {
+       "label": "2017",
+       "value": 13.99
+      },
+      {
+       "label": "2019",
+       "value": 15.99
+      },
+      {
+       "label": "2021",
+       "value": 17.99
+      },
+      {
+       "label": "2023",
+       "value": 19.99
+      },
+      {
+       "label": "2025",
+       "value": 21.99
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "at": "s27",
+     "text": "+ 83 %",
+     "pos": [
+      1500,
+      250
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "source",
+     "text": "Sources : Que Choisir, Clubic, Puremédias, Netflix (prix mensuels)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s28-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_telephone_tv.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s28/w:remarque-0.4",
+     "text": "Un détail…",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s29-0.1",
+   "fond": "assets/ph_main.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s29/w:sept-0.2",
+   "src": "assets/w_pub.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s29/w:sept",
+     "text": "Aujourd’hui : 7,99 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 76,
+     "out": "s30-0.1"
+    },
+    {
+     "type": "cartouche",
+     "at": "s30",
+     "text": "2014 : 7,99 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 76,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : help.netflix.com, France, relevé le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s31-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_pub.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s31/w:pas-0.2",
+     "text": "2014 : sans publicité",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s32-0.3",
+   "impact": true,
+   "fond": "assets/ph_tele.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s32",
+     "text": "SUSPECT N°1",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s32+0.3",
+     "text": "Les films coûtent plus cher ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s33-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_couple_stream.mp4",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s34-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_tournage.mp4",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s34/w:tournages-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_plateau.mp4",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s35-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_camera.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s35/w:fortune-0.3",
+     "text": "Une fortune",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s36-0.1",
+   "fond": "assets/ph_tele.jpg",
+   "largeur": 1650,
+   "hauteur": 720,
+   "dy": -70,
+   "src": "assets/n_marge.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s37/w:seize-0.2",
+     "text": "Contenus : 16,4 milliards $ en 2025",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 60
+    },
+    {
+     "type": "source",
+     "text": "Source : Netflix, rapport annuel 2025 (10-K), sec.gov"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s39-0.2",
+   "fond": "assets/ph_tele.jpg",
+   "elements": [
+    {
+     "type": "barres",
+     "at": "s39-0.2",
+     "y": 400,
+     "kicker": "NETFLIX, DE 2023 À 2025",
+     "title": "Qu’est-ce qui augmente ?",
+     "decimals": 0,
+     "items": [
+      {
+       "at": "s39",
+       "decimals": 0,
+       "value": 16,
+       "unit": " %",
+       "label": "Coût des contenus",
+       "color": "clair"
+      },
+      {
+       "at": "s40",
+       "decimals": 0,
+       "value": 34,
+       "unit": " %",
+       "label": "Revenus"
+      },
+      {
+       "at": "s42",
+       "decimals": 0,
+       "value": 92,
+       "unit": " %",
+       "label": "Bénéfice d’exploitation"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business, d’après le rapport annuel Netflix 2025 (10-K)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s44-0.1",
+   "fond": "assets/ph_tele.jpg",
+   "largeur": 1650,
+   "hauteur": 720,
+   "dy": -70,
+   "entourer": "s44",
+   "src": "assets/n_marge.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s44+0.2",
+     "text": "De 7,0 à 13,3 milliards $",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Netflix, rapport annuel 2025 (10-K), sec.gov"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s45-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.35,
+   "src": "assets/ph_main.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s45/w:votre-0.2",
+     "text": "Et votre abonnement ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "out": "s46-0.1"
+    },
+    {
+     "type": "texte",
+     "at": "s46/w:moyennes",
+     "text": "Une estimation, avec les moyennes mondiales",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 56,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s48-0.2",
+   "fond": "assets/ph_tele.jpg",
+   "elements": [
+    {
+     "type": "repartition",
+     "at": "s48-0.2",
+     "kicker": "ESTIMATION, MOYENNES MONDIALES 2025",
+     "title": "Où vont vos 14,99 € ?",
+     "total": 14.99,
+     "decimals": 2,
+     "items": [
+      {
+       "at": "s48/w:deux",
+       "value": 2.5,
+       "label": "TVA",
+       "color": [
+        122,
+        119,
+        112
+       ]
+      },
+      {
+       "at": "s49",
+       "value": 4.54,
+       "label": "Films, séries et sport",
+       "color": [
+        214,
+        210,
+        200
+       ]
+      },
+      {
+       "at": "s50",
+       "value": 4.27,
+       "label": "Technique, publicité, salaires et le reste",
+       "color": [
+        168,
+        164,
+        156
+       ]
+      },
+      {
+       "at": "s51",
+       "value": 3.68,
+       "label": "Bénéfice d’exploitation",
+       "color": "ambre"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business ; TVA 20 % et moyennes mondiales du rapport annuel Netflix appliquées à un prix français"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s52-0.1",
+   "fond": "assets/ph_tele.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s52-0.1",
+     "kicker": "ESTIMATION, OFFRE STANDARD",
+     "title": "Où est passée la hausse ?",
+     "premiere": 0.46,
+     "hauteur": 130,
+     "y": 420,
+     "colonnes": [
+      "Par mois",
+      "2023",
+      "2025",
+      "Écart"
+     ],
+     "lignes": [
+      {
+       "at": "s53",
+       "cells": [
+        "Votre abonnement",
+        "13,49 €",
+        "14,99 €",
+        "+ 1,50 €"
+       ]
+      },
+      {
+       "at": "s52/w:deux#2-0.2",
+       "cells": [
+        "Bénéfice d’exploitation",
+        "2,32 €",
+        "3,68 €",
+        "+ 1,36 €"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business ; TVA 20 % et moyennes mondiales du rapport annuel Netflix appliquées à un prix français"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s55-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_popcorn.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s56/w:pas-0.2",
+     "text": "Ils n’expliquent pas tout",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s58-0.3",
+   "impact": true,
+   "fond": "assets/ph_tele.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s58",
+     "text": "SUSPECT N°2",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s58+0.3",
+     "text": "L’inflation et l’État ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s59-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_pieces.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s61-0.1",
+   "fond": "assets/ph_tele.jpg",
+   "largeur": 1500,
+   "hauteur": 680,
+   "dy": -65,
+   "src": "assets/w_insee_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : insee.fr, série 011814630 (ensemble), publiée le 11 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s62-0.1",
+   "fond": "assets/ph_tele.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s62-0.1",
+     "kicker": "DEPUIS SEPTEMBRE 2014",
+     "title": "Netflix contre l’inflation",
+     "premiere": 0.5,
+     "hauteur": 130,
+     "y": 420,
+     "colonnes": [
+      "",
+      "Hausse",
+      "Prix du Standard"
+     ],
+     "lignes": [
+      {
+       "at": "s62/w:vingtquatre-0.3",
+       "cells": [
+        "L’inflation en France",
+        "+ 24 %",
+        "11,18 €"
+       ]
+      },
+      {
+       "at": "s64-0.1",
+       "cells": [
+        "Netflix Standard",
+        "+ 67 %",
+        "14,99 €"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business, d’après l’Insee : indice 82,61 (sept. 2014) → 102,72 (nov. 2026)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s65-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.35,
+   "src": "assets/v_portefeuille.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s65/w:quatre-0.2",
+     "text": "≈ 4 € par mois",
+     "pos": [
+      960,
+      820
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s66",
+     "text": "46 € par an",
+     "pos": [
+      960,
+      940
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s67-0.1",
+   "fond": "assets/ph_tele.jpg",
+   "largeur": 1300,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s68/w:vingt-0.3",
+   "src": "assets/w_20.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s68/w:vingt",
+     "text": "Au moins 20 % du chiffre d’affaires français",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 56
+    },
+    {
+     "type": "source",
+     "text": "Source : cbnews.fr, 20 septembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s69-0.1",
+   "fond": "assets/ph_tele.jpg",
+   "largeur": 1300,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s69/w:trois-0.3",
+   "src": "assets/w_308.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s69/w:trois",
+     "text": "308 millions d’euros en 2025",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : cbnews.fr, 20 septembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s70-0.1",
+   "debut": 6,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_plateau.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s71/w:finance-0.2",
+     "text": "Il finance des films et des séries",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 66,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s72-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_clic.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s73-0.1",
+   "fond": "assets/ph_tele.jpg",
+   "largeur": 1760,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s73/w:ÉtatsUnis-0.3",
+   "src": "assets/n_mex.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s73/w:ÉtatsUnis",
+     "text": "États-Unis, Mexique, Espagne",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : Netflix, lettre aux actionnaires, juillet 2026 (sec.gov)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s74-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_couple_tv.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s74/w:rien-0.4",
+     "text": "Ce n’est pas la règle française",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s75-0.3",
+   "impact": true,
+   "fond": "assets/ph_tele.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s75",
+     "text": "SUSPECT N°3",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s75+0.3",
+     "text": "Les tricheurs ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s76-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 1.15,
+   "assombrir": 0.0,
+   "src": "assets/v_amis.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s77/w:Netflix-0.2",
+   "fond": "assets/ph_main.jpg",
+   "largeur": 1350,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s77/w:lamour-0.2",
+   "src": "assets/w_amour.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s77/w:partager-0.3",
+     "text": "« Love is sharing a password »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Tweet de 2017 cité par techradar.com, mai 2023"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s78-0.1",
+   "fond": "assets/ph_main.jpg",
+   "largeur": 1760,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s79/w:cent-0.3",
+   "src": "assets/n_100m.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s79/w:cent",
+     "text": "Plus de 100 millions de foyers",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 68
+    },
+    {
+     "type": "source",
+     "text": "Source : Netflix, lettre aux actionnaires, 19 juillet 2022 (sec.gov)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s80-0.1",
+   "fond": "assets/ph_tele.jpg",
+   "largeur": 1500,
+   "hauteur": 680,
+   "dy": -65,
+   "src": "assets/w_foyer_titre.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s80/w:mai",
+     "text": "Mai 2023",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : about.netflix.com, mai 2023"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s81-0.1",
+   "fond": "assets/ph_tele.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s81",
+   "src": "assets/w_foyer.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : about.netflix.com, mai 2023"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s82-0.1",
+   "fond": "assets/ph_main.jpg",
+   "largeur": 1500,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s82/w:cinq-0.3",
+   "src": "assets/w_599.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s82/w:cinq",
+     "text": "+ 5,99 € par mois",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 76
+    },
+    {
+     "type": "source",
+     "text": "Source : siecledigital.fr, 24 mai 2023"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s83-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_famille_tv.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s84/w:souffler-0.4",
+     "text": "Les autres vont souffler ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s86-0.1",
+   "impact": true,
+   "fond": "assets/ph_tele.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s86",
+     "text": "5 mois",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 260,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s88-0.1",
+   "fond": "assets/ph_plaid.jpg",
+   "largeur": 1300,
+   "hauteur": 850,
+   "dy": -30,
+   "src": "assets/l_q323.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s88/w:dixhuit",
+     "text": "18 octobre 2023",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Netflix, lettre aux actionnaires, 18 octobre 2023 (sec.gov)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s89-0.1",
+   "fond": "assets/ph_plaid.jpg",
+   "largeur": 1760,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s90/w:France-0.4",
+   "src": "assets/n_fr23.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s90/w:France-0.2",
+     "text": "États-Unis, Royaume-Uni… et France",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : Netflix, lettre aux actionnaires, 18 octobre 2023 (sec.gov)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s91-0.1",
+   "fond": "assets/ph_plaid.jpg",
+   "largeur": 1760,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s91/w:dix-0.3",
+   "src": "assets/n_prix23.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s91/w:dix",
+     "text": "Essentiel : 10,99 €",
+     "pos": [
+      560,
+      915
+     ],
+     "size": 60
+    },
+    {
+     "type": "cartouche",
+     "at": "s92/w:dixneuf",
+     "text": "Premium : 19,99 €",
+     "pos": [
+      1360,
+      915
+     ],
+     "size": 60,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Netflix, lettre aux actionnaires, 18 octobre 2023 (sec.gov)"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s93-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.3,
+   "src": "assets/ph_homme.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s93",
+     "text": "Ils paient.",
+     "pos": [
+      960,
+      820
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s94",
+     "text": "Et vous payez plus quand même.",
+     "pos": [
+      960,
+      940
+     ],
+     "size": 82,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s95-0.1",
+   "debut": 5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_telephone_tv.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s96/w:serre-0.3",
+     "text": "Quand Netflix serre la vis…",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s97-0.1",
+   "fond": "assets/ph_tele.jpg",
+   "largeur": 1760,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s97",
+   "src": "assets/n_low.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s97/w:faible-0.2",
+     "text": "La réaction reste faible",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70,
+     "out": "s99-0.1"
+    },
+    {
+     "type": "cartouche",
+     "at": "s99",
+     "text": "Moins de départs que prévu",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Netflix, lettre aux actionnaires, 18 octobre 2023 (sec.gov)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s100-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_zappe.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s101-0.1",
+   "fond": "assets/ph_main.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s102/w:disparaît-0.3",
+   "src": "assets/w_fin.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s101",
+     "text": "Décembre 2023",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66,
+     "son": "aucun",
+     "out": "s102-0.1"
+    },
+    {
+     "type": "cartouche",
+     "at": "s102/w:disparaît-0.1",
+     "text": "Essentiel, 10,99 € : supprimée",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : help.netflix.com, France, relevé le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s103-0.1",
+   "fond": "assets/ph_main.jpg",
+   "largeur": 1400,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s103/w:anciens-0.3",
+   "src": "assets/w_ess2.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s103",
+     "text": "Été 2024 : les anciens abonnés aussi",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 60,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : universfreebox.com, juillet 2024"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s104-0.1",
+   "fond": "assets/ph_tele.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s104-0.1",
+     "kicker": "L’ESCALIER DES PRIX EN FRANCE",
+     "title": "La marche du milieu a disparu",
+     "premiere": 0.5,
+     "hauteur": 120,
+     "y": 400,
+     "colonnes": [
+      "Offre",
+      "Fin 2023",
+      "Aujourd’hui"
+     ],
+     "lignes": [
+      {
+       "at": "s104+0.2",
+       "cells": [
+        "Avec publicité",
+        "5,99 €",
+        "7,99 €"
+       ]
+      },
+      {
+       "at": "s105",
+       "cells": [
+        "Essentiel, sans publicité",
+        "10,99 €",
+        "supprimée"
+       ],
+       "fort": true
+      },
+      {
+       "at": "s107",
+       "cells": [
+        "Standard, sans publicité",
+        "13,49 €",
+        "14,99 €"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Sources : lettre Netflix du 18 octobre 2023 ; help.netflix.com, 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s108-0.1",
+   "fond": "assets/ph_main.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s108",
+   "src": "assets/w_silence.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s108+0.3",
+     "text": "7 € par mois, le prix de la pub",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : quechoisir.org, 23 avril 2025"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s110-0.1",
+   "debut": 4,
+   "sat": 0.95,
+   "bri": 1.5,
+   "assombrir": 0.0,
+   "src": "assets/v_soir.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s110/w:silence-0.2",
+     "text": "Le silence entre deux scènes",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s111-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.3,
+   "src": "assets/v_canape_homme.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s112/w:abonnement-0.2",
+     "text": "1. Votre abonnement",
+     "pos": [
+      960,
+      830
+     ],
+     "size": 68,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s112/w:lannonceur-0.2",
+     "text": "2. L’annonceur",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 68,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s113-0.1",
+   "fond": "assets/ph_tele.jpg",
+   "largeur": 1760,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s113/w:deux-0.3",
+   "src": "assets/n_pub.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s113/w:deux",
+     "text": "2,7 milliards $ attendus en 2026",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 64
+    },
+    {
+     "type": "source",
+     "text": "Source : Netflix, lettre aux actionnaires, 20 octobre 2026 (sec.gov)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s114-0.1",
+   "fond": "assets/ph_tele.jpg",
+   "largeur": 1760,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s114/w:six-0.3",
+   "src": "assets/n_60.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s114/w:six",
+     "text": "Plus de 6 nouveaux abonnés sur 10",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 64,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Netflix, lettre aux actionnaires, avril 2026 (sec.gov)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s115-0.1",
+   "fond": "assets/ph_main.jpg",
+   "largeur": 1450,
+   "hauteur": 680,
+   "dy": -65,
+   "src": "assets/w_2025_titre.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s116",
+     "text": "Toutes les offres",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : clubic.com, 18 avril 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s117-0.1",
+   "fond": "assets/ph_tele.jpg",
+   "largeur": 1500,
+   "hauteur": 680,
+   "dy": -65,
+   "src": "assets/w_churn_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : ariase.com, 27 août 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s118/w:France-0.1",
+   "fond": "assets/ph_tele.jpg",
+   "largeur": 1500,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s118/w:Netflix-0.2",
+   "src": "assets/w_churn.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s118/w:Netflix+0.3",
+     "text": "La plateforme qu’on résilie le moins",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : ariase.com, 27 août 2026 (estimation Spliiit, France, oct. 2025 à mars 2026)"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s119-0.2",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.35,
+   "impact": true,
+   "src": "assets/ph_tele.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s119",
+     "text": "Pourquoi toujours plus ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 96,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s120-0.1",
+   "fond": "assets/ph_tele.jpg",
+   "largeur": 1300,
+   "hauteur": 850,
+   "dy": -30,
+   "src": "assets/l_q326.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s120/w:doctobre-0.2",
+     "text": "20 octobre 2026",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Netflix, lettre aux actionnaires, 20 octobre 2026 (sec.gov)"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s121-0.1",
+   "impact": true,
+   "fond": "assets/ph_tele.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s121",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 170,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s122-0.1",
+   "fond": "assets/ph_plaid.jpg",
+   "largeur": 1800,
+   "hauteur": 680,
+   "dy": -100,
+   "entourer": "s122/w:nous-0.3",
+   "src": "assets/n_raise.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s122",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      110
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s122/w:nous-0.2",
+     "text": "« … nous permet d’augmenter les prix",
+     "pos": [
+      960,
+      850
+     ],
+     "size": 62,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s122/w:temps-0.3",
+     "text": "de temps en temps »",
+     "pos": [
+      960,
+      940
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Netflix, lettre aux actionnaires, 20 octobre 2026 (sec.gov)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s123-0.1",
+   "fond": "assets/ph_plaid.jpg",
+   "largeur": 1800,
+   "hauteur": 680,
+   "dy": -100,
+   "entourer": "s123/w:devenir-0.2",
+   "src": "assets/n_last.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s123-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      110
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s123/w:dernier-0.2",
+     "text": "« le dernier service qu’ils résilieraient »",
+     "pos": [
+      960,
+      880
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "source",
+     "text": "Source : Netflix, lettre aux actionnaires, 20 octobre 2026 (sec.gov)"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s124-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.35,
+   "impact": true,
+   "src": "assets/ph_plaid.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s125/w:coûte-0.3",
+     "text": "Pas seulement ce que ça coûte",
+     "pos": [
+      960,
+      820
+     ],
+     "size": 64,
+     "weight": "black",
+     "color": "clair",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s126/w:acceptez-0.3",
+     "text": "Ce que vous acceptez de payer",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s127-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_bande.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s127",
+     "text": "Vous ne partez pas.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s128-0.1",
+   "fond": "assets/ph_tele.jpg",
+   "largeur": 1760,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s128/w:réaction-0.2",
+   "src": "assets/n_resp.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s128/w:conforme-0.2",
+     "text": "« conforme à nos attentes »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 68
+    },
+    {
+     "type": "source",
+     "text": "Source : Netflix, lettre aux actionnaires, 20 octobre 2026 (sec.gov)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s129-0.1",
+   "fond": "assets/ph_tele.jpg",
+   "largeur": 1760,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s130-0.1",
+   "src": "assets/n_churn.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s130",
+     "text": "Les départs ont reculé",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 72,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Netflix, lettre aux actionnaires, 20 octobre 2026 (sec.gov)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s131-0.1",
+   "debut": 7,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_couple_stream.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s131/w:hausse-0.2",
+     "text": "La hausse a marché.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s133-0.2",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "impact": true,
+   "src": "assets/v_signature.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s133",
+     "kicker": "ET LA JUSTICE ?",
+     "title": "Est-ce légal ?"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s134-0.1",
+   "fond": "assets/ph_tele.jpg",
+   "largeur": 1300,
+   "hauteur": 680,
+   "dy": -65,
+   "src": "assets/w_italie_titre.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s134/w:Italie",
+     "text": "Italie : non",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 74,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Movimento Consumatori, 3 avril 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s135-0.1",
+   "fond": "assets/ph_tele.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s135/w:illégales-0.3",
+   "src": "assets/w_italie.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s135/w:illégales",
+     "text": "Hausses de 2017, 2019, 2021 et 2024 : illégales",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 54
+    },
+    {
+     "type": "source",
+     "text": "Source : Movimento Consumatori, 3 avril 2026 (jugement n° 4993/2026, tribunal de Rome)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s136-0.1",
+   "fond": "assets/ph_tele.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s137-0.1",
+   "src": "assets/w_motif.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s137/w:pas-0.2",
+     "text": "Aucun motif écrit dans le contrat",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Movimento Consumatori, 3 avril 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s138-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_message.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s138/w:cinq-0.3",
+     "text": "500 € ? Pas si vite.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 88,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s139-0.1",
+   "fond": "assets/ph_tele.jpg",
+   "largeur": 1300,
+   "hauteur": 680,
+   "dy": -65,
+   "src": "assets/w_appel_titre.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s140/w:suspendu-0.2",
+     "text": "Jugement suspendu en appel",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 68,
+     "son": "aucun",
+     "out": "s141-0.1"
+    },
+    {
+     "type": "cartouche",
+     "at": "s141",
+     "text": "Rien n’est tranché",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 72,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Il Sole 24 Ore, 8 octobre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s142-0.1",
+   "fond": "assets/ph_tele.jpg",
+   "largeur": 1400,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s143-0.1",
+   "src": "assets/w_koln.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s143/w:deux-0.2",
+     "text": "Environ 200 € pour un seul client",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62,
+     "out": "s144-0.05"
+    },
+    {
+     "type": "cartouche",
+     "at": "s144",
+     "text": "Une décision pour lui seul",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 64,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : verbraucherzentrale.de, 5 juin 2025"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s145-0.1",
+   "debut": 5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.3,
+   "src": "assets/v_paris.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s146/w:aucune-0.2",
+     "text": "France : aucune action connue",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s147-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_laptop.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s148/w:sans-0.2",
+     "text": "Sans engagement",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun",
+     "out": "s149-0.1"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s150-0.1",
+   "debut": 8,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_vieille.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s151",
+     "text": "L’habitude",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s152-0.2",
+   "debut": 4,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.35,
+   "impact": true,
+   "src": "assets/v_portefeuille.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s152/w:combien-0.2",
+     "text": "Combien coûte l’habitude ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s154-0.1",
+   "fond": "assets/ph_main.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s154/w:quatorze-0.2",
+   "src": "assets/w_std.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s154/w:quatorze",
+     "text": "Même offre : 14,99 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 72,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : help.netflix.com, France, relevé le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s155-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.35,
+   "src": "assets/v_horreur.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s155",
+     "text": "Sarah : 12 mois sur 12",
+     "pos": [
+      960,
+      820
+     ],
+     "size": 68,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s156/w:cent-0.2",
+     "text": "179,88 €",
+     "pos": [
+      960,
+      940
+     ],
+     "size": 120,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s157-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.3,
+   "src": "assets/v_calendrier.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s157",
+     "text": "Karim : un mois, puis il coupe",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 66,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s159-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.45,
+   "src": "assets/v_barre.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s159",
+     "text": "4 mois sur 12",
+     "pos": [
+      960,
+      820
+     ],
+     "size": 68,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s160",
+     "text": "59,96 €",
+     "pos": [
+      960,
+      940
+     ],
+     "size": 120,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s161-0.1",
+   "fond": "assets/ph_tele.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s161-0.1",
+     "kicker": "UN AN DE NETFLIX STANDARD",
+     "title": "Pour les mêmes séries",
+     "premiere": 0.5,
+     "hauteur": 120,
+     "y": 400,
+     "colonnes": [
+      "",
+      "Mois payés",
+      "Total"
+     ],
+     "lignes": [
+      {
+       "at": "s161-0.1",
+       "cells": [
+        "Sarah",
+        "12",
+        "179,88 €"
+       ]
+      },
+      {
+       "at": "s161+0.2",
+       "cells": [
+        "Karim",
+        "4",
+        "59,96 €"
+       ]
+      },
+      {
+       "at": "s161/w:cent-0.2",
+       "cells": [
+        "La différence",
+        "8",
+        "119,92 €"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business : 14,99 € × 12 et 14,99 € × 4 (hypothèse : quatre mois suffisent pour ses séries)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s163-0.1",
+   "fond": "assets/ph_main.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s164/w:conservé-0.3",
+   "src": "assets/w_24.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s164/w:vingtquatre-0.2",
+     "text": "Historique conservé 24 mois",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : help.netflix.com, « Comment annuler Netflix »"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s165-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_volume.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s166/w:pause-0.2",
+     "text": "Le bouton pause",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s167-0.1",
+   "fond": "assets/ph_main.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s167/w:trois-0.3",
+   "src": "assets/w_pause.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s167/w:trois-0.1",
+     "text": "3 mois au maximum",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : help.netflix.com, « Comment annuler Netflix »"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s168-0.2",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.3,
+   "impact": true,
+   "src": "assets/ph_main.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s168",
+     "text": "3 gestes",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s169-0.1",
+   "fond": "assets/ph_main.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s170/w:Premium-0.2",
+   "src": "assets/w_prem.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s170/w:Premium",
+     "text": "Premium : 21,99 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70,
+     "out": "s170/w:besoin-0.2",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : help.netflix.com, France, relevé le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s170/w:besoin-0.2",
+   "fond": "assets/ph_main.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s170/w:besoin",
+   "src": "assets/w_ecrans.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s170/w:plus-0.2",
+     "text": "Utile pour la 4K, ou plus de 2 écrans",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : help.netflix.com, France, relevé le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s171-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_carte.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s171/w:annulez-0.3",
+     "text": "Annulez tout de suite",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s172-0.1",
+   "fond": "assets/ph_main.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s172/w:jusquà-0.3",
+   "src": "assets/w_annul.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s172/w:fin-0.2",
+     "text": "Accès jusqu’à la fin du mois payé",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : help.netflix.com, « Comment annuler Netflix »"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s174-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.3,
+   "src": "assets/v_triste.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s175",
+     "text": "Qu’ai-je regardé le mois dernier ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s176-0.1",
+   "debut": 7.2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_bouton.mp4",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s177-0.3",
+   "debut": 16,
+   "sat": 0.95,
+   "bri": 1.5,
+   "assombrir": 0.0,
+   "src": "assets/v_soir.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s177-0.05",
+     "text": "Il regardera si vous partez.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 88,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s178-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.35,
+   "src": "assets/ph_homme.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s178/w:dernière-0.2",
+     "text": "La dernière que vous avez résiliée ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s179-0.2",
+   "debut": 5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.35,
+   "src": "assets/v_pieces.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s179/w:pharmacie-0.2",
+     "text": "Vendredi : vos médicaments",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  }
+ ]
+}
