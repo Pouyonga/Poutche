@@ -65,6 +65,9 @@ medicaments_A_brules:P('medicaments_feu.jpg',1280,0,0,'saturate(1.15) contrast(1
  medicaments_B_vingt:P('medicaments_vingt.jpg',1280,0,0,'saturate(1.2) contrast(1.05)')+T(40,70,[['8 PRESCRITS',138,'b'],['20 VENDUS',160]])+T(40,560,[['QUI PAIE LE RESTE ?',76,'r']]),
  medicaments_C_boite:P('medicaments_pharmacie.jpg',1280,0,0,'saturate(1.25) contrast(1.1) brightness(1.15)')+O('linear-gradient(90deg,rgba(0,0,0,.85) 0,rgba(0,0,0,.6) 36%,transparent 56%)')+T(40,250,[['TOUT PAYÉ,',130,'b'],['PAS FINI',165]])+T(40,590,[['NORMAL ?',74,'r']]),
  // V13 Netflix : visage détouré (photo fournie), vraie télé avec le mot NETFLIX (orange ramené au rouge)
+ iphone_A_choc:P('iphone_dos.jpg',1330,-50,-160,'saturate(1.15) contrast(1.05) brightness(1.6)')+O('linear-gradient(0deg,rgba(2,6,20,1) 18%,rgba(2,6,20,.6) 42%,transparent 62%)')+PERS('iphone_homme.png',860,560,54).replace('rgba(255,40,50,.75)','rgba(90,180,255,.9)')+T(36,330,[['1 119 €',130,'b'],['+ 1 239 €',190]]),
+ iphone_B_paye:P('iphone_dos.jpg',1330,-50,-160,'saturate(1.15) contrast(1.05) brightness(1.6)')+O('linear-gradient(0deg,rgba(2,6,20,1) 18%,rgba(2,6,20,.6) 42%,transparent 62%)')+PERS('iphone_homme.png',860,560,54).replace('rgba(255,40,50,.75)','rgba(90,180,255,.9)')+T(36,300,[['PAYÉ',160,'b'],['2 FOIS',190]]),
+ iphone_C_dos:P('iphone_dos.jpg',1500,-60,-90,'saturate(1.3) contrast(1.12) brightness(1.45)')+O('linear-gradient(0deg,rgba(2,6,20,.9) 5%,transparent 60%)')+T(40,330,[['ET CE N’EST',130,'b'],['PAS FINI',190]]),
  netflix_A_plaid:TV(850,-52,-50)+PERS('netflix_plaid.png',900,520,-10)+T(36,318,[['8,99 €',128,'b'],['14,99 €',208]])+BARRE(24,384,360),
  netflix_B_choc:TV(900,-40,-60)+PERS('netflix_choc.png',800,530,-5)+T(36,330,[['+67 %',235]])+T(40,590,[['ET VOUS RESTEZ',84,'r']]),
  netflix_C_encore:TV(900,-40,-60)+PERS('netflix_plaid.png',900,520,-10)+T(36,340,[['ENCORE',150,'b'],['+ CHER ?',165]]),

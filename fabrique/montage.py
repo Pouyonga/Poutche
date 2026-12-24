@@ -62,9 +62,12 @@ def kb(img, t, a, b, z0, z1, c0, c1):
     x0 = clamp(cx * bw - cw / 2, 0, bw - cw); y0 = clamp(cy * bh - ch / 2, 0, bh - ch)
     return img.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + cw, y0 + ch))
 class Video:
+    ouverts = []   # 3 lecteurs ouverts au maximum : sinon la mémoire se remplit et le rendu est tué
     def __init__(s, src, off=0., g=None): s.src, s.off, s.g, s.p, s.i = P(src), off, g or {}, None, -1
     def _open(s):
-        if s.p: s.p.kill()
+        if s.p: s.p.kill(); s.p.wait()
+        Video.ouverts = [v for v in Video.ouverts if v is not s] + [s]
+        while len(Video.ouverts) > 3: v = Video.ouverts.pop(0); v.p.kill(); v.p.stdout.close(); v.p.wait(); v.p = None
         s.p = subprocess.Popen(['ffmpeg', '-loglevel', 'error', '-ss', str(s.off), '-stream_loop', '-1', '-i', s.src, '-vf',
             f'scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'],
             stdout=subprocess.PIPE, stderr=subprocess.DEVNULL); s.i = -1

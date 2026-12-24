@@ -1,0 +1,742 @@
+1
+00:00:00,672 --> 00:00:04,040
+« L'une des meilleures choses à faire pour
+rendre les gens accros à l'écosystème.
+
+2
+00:00:04,448 --> 00:00:05,809
+Cette phrase n'est pas d'un concurrent.
+
+3
+00:00:05,889 --> 00:00:09,808
+Elle est d'un dirigeant d'Apple, dans
+un courriel à son patron, Tim Cook.
+
+4
+00:00:10,231 --> 00:00:12,871
+Votre iPhone, vous pensez
+l'avoir payé une fois.
+
+5
+00:00:12,912 --> 00:00:15,352
+L'iPhone dix-sept coûte
+mille cent dix-neuf euros.
+
+6
+00:00:15,891 --> 00:00:18,847
+Mais en quatre ans, trois
+petites options d'Apple peuvent
+
+7
+00:00:18,847 --> 00:00:21,233
+vous coûter mille deux
+cent trente-neuf euros.
+
+8
+00:00:21,336 --> 00:00:22,792
+Plus cher que le téléphone.
+
+9
+00:00:23,306 --> 00:00:26,347
+Alors, où Apple gagne-t-il le plus,
+une fois que vous avez payé ?
+
+10
+00:00:26,507 --> 00:00:28,466
+Sur le chargeur et la coque ?
+
+11
+00:00:28,556 --> 00:00:30,027
+Sur la casse ?
+
+12
+00:00:30,053 --> 00:00:31,547
+Ou sur la batterie qui fatigue ?
+
+13
+00:00:31,961 --> 00:00:33,722
+On a ouvert le rapport annuel d'Apple.
+
+14
+00:00:33,962 --> 00:00:36,362
+La réponse tient en deux pourcentages.
+
+15
+00:00:36,575 --> 00:00:38,121
+Et elle n'est pas dans la boîte.
+
+16
+00:00:39,271 --> 00:00:40,072
+Premier suspect.
+
+17
+00:00:40,292 --> 00:00:41,591
+Les accessoires.
+
+18
+00:00:42,097 --> 00:00:43,057
+Vous ouvrez la boîte.
+
+19
+00:00:43,378 --> 00:00:46,177
+Un téléphone, un câble.
+
+20
+00:00:46,445 --> 00:00:47,777
+Et pas de chargeur.
+
+21
+00:00:47,997 --> 00:00:51,137
+Chez Apple, l'adaptateur
+coûte dix-neuf euros.
+
+22
+00:00:51,564 --> 00:00:52,844
+La coque en silicone ?
+
+23
+00:00:52,863 --> 00:00:54,204
+Cinquante-neuf euros.
+
+24
+00:00:54,223 --> 00:00:56,124
+Les écouteurs sans fil les moins chers ?
+
+25
+00:00:56,155 --> 00:00:57,084
+Cent quarante-neuf euros.
+
+26
+00:00:57,503 --> 00:00:59,103
+Total, deux cent vingt-sept euros.
+
+27
+00:00:59,343 --> 00:01:00,143
+C'est cher.
+
+28
+00:01:00,286 --> 00:01:02,143
+Mais vous payez une seule fois.
+
+29
+00:01:02,276 --> 00:01:04,222
+Et rien ne vous oblige
+à acheter ceux d'Apple.
+
+30
+00:01:04,743 --> 00:01:08,983
+Dans son rapport, Apple range les accessoires
+avec les montres et les écouteurs.
+
+31
+00:01:09,037 --> 00:01:11,224
+En un an, ces ventes
+n'ont presque pas bougé.
+
+32
+00:01:11,251 --> 00:01:12,263
+La croissance est ailleurs.
+
+33
+00:01:13,168 --> 00:01:13,968
+Deuxième suspect.
+
+34
+00:01:14,207 --> 00:01:15,248
+La casse.
+
+35
+00:01:15,759 --> 00:01:17,759
+Votre iPhone dix-sept tombe.
+
+36
+00:01:17,799 --> 00:01:18,558
+L'écran est mort.
+
+37
+00:01:18,759 --> 00:01:22,399
+Chez Apple, sans assurance,
+comptez quatre cent cinq euros.
+
+38
+00:01:22,820 --> 00:01:25,221
+Prenons un modèle plus
+ancien, l'iPhone quinze.
+
+39
+00:01:25,540 --> 00:01:29,301
+Écran et batterie, chez Apple, presque
+quatre cent quarante-huit euros.
+
+40
+00:01:29,460 --> 00:01:33,861
+Chez un réparateur indépendant, on a
+trouvé cent soixante-dix-neuf euros.
+
+41
+00:01:34,272 --> 00:01:35,311
+Deux fois et demie moins cher.
+
+42
+00:01:35,471 --> 00:01:39,152
+Mais l'écran n'est pas présenté
+comme une pièce d'Apple.
+
+43
+00:01:39,364 --> 00:01:41,152
+Et Apple prévient.
+
+44
+00:01:41,272 --> 00:01:44,751
+Une pièce inconnue peut réduire la
+valeur de reprise de votre téléphone.
+
+45
+00:01:45,274 --> 00:01:46,634
+La casse coûte donc très cher.
+
+46
+00:01:46,730 --> 00:01:47,834
+Mais c'est un accident.
+
+47
+00:01:47,993 --> 00:01:49,674
+On ne casse pas son écran tous les mois.
+
+48
+00:01:49,966 --> 00:01:52,153
+Or Apple, lui, encaisse tous les mois.
+
+49
+00:01:53,072 --> 00:01:54,031
+Troisième suspect.
+
+50
+00:01:54,432 --> 00:01:57,712
+La batterie, et le fameux iPhone ralenti.
+
+51
+00:01:58,222 --> 00:02:02,382
+En deux mille vingt, Apple a accepté de
+payer vingt-cinq millions d'euros en France.
+
+52
+00:02:02,436 --> 00:02:03,742
+Le motif exact ?
+
+53
+00:02:03,802 --> 00:02:06,302
+Une pratique commerciale
+trompeuse, par omission.
+
+54
+00:02:06,721 --> 00:02:09,132
+Apple n'avait pas prévenu
+ses clients qu'une mise à
+
+55
+00:02:09,132 --> 00:02:10,882
+jour pouvait ralentir leur téléphone.
+
+56
+00:02:11,282 --> 00:02:13,042
+L'amende punit ce silence.
+
+57
+00:02:13,169 --> 00:02:15,921
+Elle ne prouve pas qu'Apple
+voulait vous en vendre un neuf.
+
+58
+00:02:16,443 --> 00:02:17,963
+Et une batterie usée se remplace.
+
+59
+00:02:18,060 --> 00:02:20,044
+Cent neuf euros pour un iPhone dix-sept.
+
+60
+00:02:20,336 --> 00:02:22,924
+Avant de changer de
+téléphone, commencez par là.
+
+61
+00:02:23,348 --> 00:02:24,068
+Trois suspects.
+
+62
+00:02:24,248 --> 00:02:25,908
+Trois vraies dépenses.
+
+63
+00:02:26,004 --> 00:02:28,308
+Mais aucune n'explique le plus gros.
+
+64
+00:02:29,461 --> 00:02:33,554
+Le plus gros commence par un message
+que vous connaissez peut-être.
+
+65
+00:02:34,044 --> 00:02:36,772
+Votre stockage iCloud est presque saturé.
+
+66
+00:02:37,395 --> 00:02:40,594
+Apple vous offre cinq gigaoctets
+pour sauvegarder vos photos.
+
+67
+00:02:40,754 --> 00:02:42,194
+C'est écrit dans ce communiqué.
+
+68
+00:02:42,435 --> 00:02:43,794
+Regardez la date.
+
+69
+00:02:44,087 --> 00:02:45,634
+Juin deux mille onze.
+
+70
+00:02:46,050 --> 00:02:48,244
+Quinze ans plus tard,
+l'iPhone dix-sept démarre à
+
+71
+00:02:48,244 --> 00:02:49,811
+deux cent cinquante-six gigaoctets.
+
+72
+00:02:49,943 --> 00:02:50,770
+Et le cadeau ?
+
+73
+00:02:50,911 --> 00:02:52,610
+Toujours cinq.
+
+74
+00:02:53,034 --> 00:02:54,395
+Forcément, ça déborde.
+
+75
+00:02:54,421 --> 00:02:55,115
+Alors vous payez.
+
+76
+00:02:55,222 --> 00:02:56,794
+Quatre-vingt-dix-neuf centimes par mois.
+
+77
+00:02:56,995 --> 00:02:58,634
+Puis deux euros quatre-vingt-dix-neuf.
+
+78
+00:02:58,875 --> 00:03:02,235
+Et qui résilie un abonnement
+qui garde ses photos ?
+
+79
+00:03:02,757 --> 00:03:04,197
+Est-ce que ça compte, pour Apple ?
+
+80
+00:03:04,377 --> 00:03:06,037
+Son rapport annuel répond.
+
+81
+00:03:06,236 --> 00:03:10,356
+Les services ont augmenté, surtout grâce
+à la publicité et au stockage en ligne.
+
+82
+00:03:11,259 --> 00:03:11,979
+Deuxième piste.
+
+83
+00:03:12,060 --> 00:03:14,060
+Les abonnements que vous
+prenez dans une application.
+
+84
+00:03:14,581 --> 00:03:15,782
+Prenez YouTube Premium.
+
+85
+00:03:15,846 --> 00:03:19,782
+Dans l'application, sur iPhone, seize
+euros quatre-vingt-dix-neuf par mois.
+
+86
+00:03:20,207 --> 00:03:23,168
+Sur le site, avec un simple navigateur,
+douze euros quatre-vingt-dix-neuf.
+
+87
+00:03:23,275 --> 00:03:24,448
+Le même abonnement.
+
+88
+00:03:24,555 --> 00:03:25,888
+Quatre euros d'écart.
+
+89
+00:03:25,903 --> 00:03:26,927
+Quarante-huit euros par an.
+
+90
+00:03:27,578 --> 00:03:30,217
+C'est Google qui fixe ce prix, pas Apple.
+
+91
+00:03:30,250 --> 00:03:33,337
+Mais quand vous payez dans l'application,
+Apple prend une commission.
+
+92
+00:03:33,525 --> 00:03:37,657
+En Europe, elle est de vingt-six pour
+cent, puis quinze après la première année.
+
+93
+00:03:38,062 --> 00:03:41,427
+Et pendant longtemps, Apple
+limitait le droit des
+
+94
+00:03:41,427 --> 00:03:45,342
+applications à vous dire que
+c'était moins cher ailleurs.
+
+95
+00:03:45,741 --> 00:03:49,867
+En avril deux mille vingt-cinq,
+la Commission européenne lui a
+
+96
+00:03:49,867 --> 00:03:52,861
+infligé cinq cents
+millions d'euros d'amende.
+
+97
+00:03:53,774 --> 00:03:54,653
+Troisième piste.
+
+98
+00:03:54,760 --> 00:03:55,614
+La recherche.
+
+99
+00:03:55,813 --> 00:03:57,054
+Celle-là, vous ne la payez pas.
+
+100
+00:03:57,161 --> 00:03:58,334
+Quelqu'un la paie pour vous.
+
+101
+00:03:58,747 --> 00:04:01,706
+Quand vous cherchez dans
+Safari, vous tombez sur Google.
+
+102
+00:04:01,759 --> 00:04:02,586
+Ce n'est pas un hasard.
+
+103
+00:04:02,747 --> 00:04:06,374
+Selon la justice américaine, Google
+a versé à Apple environ vingt
+
+104
+00:04:06,374 --> 00:04:09,947
+milliards de dollars, pour la
+seule année deux mille vingt-deux.
+
+105
+00:04:10,455 --> 00:04:11,335
+Le téléphone est vendu.
+
+106
+00:04:11,495 --> 00:04:12,694
+Et il rapporte encore.
+
+107
+00:04:13,701 --> 00:04:14,662
+Voici la preuve.
+
+108
+00:04:15,169 --> 00:04:17,730
+Rapport annuel d'Apple,
+deux mille vingt-six.
+
+109
+00:04:17,769 --> 00:04:20,850
+Sur les appareils, la marge brute
+est de trente-neuf pour cent.
+
+110
+00:04:20,889 --> 00:04:22,930
+Sur les services, soixante-seize pour cent.
+
+111
+00:04:23,454 --> 00:04:28,095
+Autrement dit, sur cent euros de téléphone,
+il reste trente-neuf euros à Apple.
+
+112
+00:04:28,355 --> 00:04:32,495
+Sur cent euros de services,
+il en reste soixante-seize.
+
+113
+00:04:32,788 --> 00:04:35,935
+Avant les salaires, la
+recherche et les impôts.
+
+114
+00:04:36,442 --> 00:04:39,707
+Les services, c'est iCloud,
+la musique, l'assurance, la
+
+115
+00:04:39,707 --> 00:04:41,963
+boutique d'applications, la publicité.
+
+116
+00:04:42,069 --> 00:04:43,163
+Un quart des ventes.
+
+117
+00:04:43,290 --> 00:04:45,403
+Mais quarante pour cent de la marge.
+
+118
+00:04:46,043 --> 00:04:46,944
+Voilà la réponse.
+
+119
+00:04:47,130 --> 00:04:51,343
+Ce qui rapporte le plus, à chaque euro,
+ce n'est pas l'objet dans votre poche.
+
+120
+00:04:51,504 --> 00:04:54,384
+C'est ce que vous payez chaque mois
+pour continuer à vous en servir.
+
+121
+00:04:54,995 --> 00:04:56,355
+Et pourquoi ne partez-vous pas ?
+
+122
+00:04:56,675 --> 00:04:59,074
+Relisons ce courriel de deux mille treize.
+
+123
+00:04:59,497 --> 00:05:01,860
+« Qui va acheter un téléphone
+Samsung, s'il a déjà
+
+124
+00:05:01,860 --> 00:05:03,656
+acheté ses applications et ses films ?
+
+125
+00:05:03,896 --> 00:05:07,416
+Il doit dépenser des centaines de plus,
+pour retrouver ce qu'il a aujourd'hui.
+
+126
+00:05:08,017 --> 00:05:09,057
+Tout est dit.
+
+127
+00:05:09,084 --> 00:05:11,298
+Chaque achat rend le
+départ un peu plus cher.
+
+128
+00:05:11,810 --> 00:05:12,529
+Soyons justes.
+
+129
+00:05:12,577 --> 00:05:15,649
+Dans ce procès, la juge n'a pas retenu
+que les clients étaient enfermés.
+
+130
+00:05:15,790 --> 00:05:17,329
+Les preuves ne suffisaient pas.
+
+131
+00:05:17,463 --> 00:05:20,129
+Beaucoup restent, simplement,
+parce qu'ils sont contents.
+
+132
+00:05:21,043 --> 00:05:22,403
+Maintenant, votre portefeuille.
+
+133
+00:05:22,764 --> 00:05:25,043
+Léa et Hugo ont le même iPhone dix-sept.
+
+134
+00:05:25,144 --> 00:05:26,324
+Ils le gardent quatre ans.
+
+135
+00:05:26,747 --> 00:05:27,908
+Léa dit oui à tout.
+
+136
+00:05:27,975 --> 00:05:30,427
+Le stockage, deux cents gigaoctets.
+
+137
+00:05:30,459 --> 00:05:31,387
+Cent quarante-trois euros.
+
+138
+00:05:31,521 --> 00:05:32,668
+Apple Music.
+
+139
+00:05:32,908 --> 00:05:34,507
+Cinq cent soixante-quinze euros.
+
+140
+00:05:34,668 --> 00:05:36,028
+L'assurance AppleCare.
+
+141
+00:05:36,228 --> 00:05:37,228
+Cinq cent vingt euros.
+
+142
+00:05:37,651 --> 00:05:39,651
+Total, mille deux cent trente-neuf euros.
+
+143
+00:05:39,810 --> 00:05:41,331
+Plus que son téléphone.
+
+144
+00:05:41,834 --> 00:05:44,314
+Hugo, lui, sauvegarde ses
+photos sur son ordinateur.
+
+145
+00:05:44,528 --> 00:05:47,834
+Il écoute sa musique gratuitement,
+avec de la publicité.
+
+146
+00:05:48,021 --> 00:05:49,754
+Et il ne prend pas d'assurance.
+
+147
+00:05:50,177 --> 00:05:52,016
+Et si chacun casse son écran une fois ?
+
+148
+00:05:52,497 --> 00:05:54,336
+Léa ajoute vingt-neuf euros.
+
+149
+00:05:54,528 --> 00:05:56,576
+Hugo, quatre cent cinq.
+
+150
+00:05:56,978 --> 00:06:00,418
+Même dans ce cas, Hugo dépense huit
+cent soixante-trois euros de moins.
+
+151
+00:06:00,927 --> 00:06:01,567
+Attention.
+
+152
+00:06:01,779 --> 00:06:05,247
+Si vous cassez souvent votre téléphone,
+l'assurance peut valoir le coup.
+
+153
+00:06:05,567 --> 00:06:08,047
+Au deuxième écran, elle devient rentable.
+
+154
+00:06:08,860 --> 00:06:10,779
+Alors, trois gestes, ce soir.
+
+155
+00:06:11,194 --> 00:06:11,673
+Un.
+
+156
+00:06:11,793 --> 00:06:15,113
+Ouvrez les réglages, touchez
+votre nom, puis abonnements.
+
+157
+00:06:15,177 --> 00:06:15,834
+Tout est là.
+
+158
+00:06:15,973 --> 00:06:18,153
+Supprimez ce que vous n'utilisez plus.
+
+159
+00:06:18,569 --> 00:06:18,889
+Deux.
+
+160
+00:06:19,103 --> 00:06:23,050
+Avant de vous abonner dans une
+application, regardez le prix sur le site.
+
+161
+00:06:23,129 --> 00:06:26,089
+Deux minutes, et parfois
+quarante-huit euros par an.
+
+162
+00:06:26,494 --> 00:06:26,814
+Trois.
+
+163
+00:06:27,107 --> 00:06:28,733
+Le stockage déborde ?
+
+164
+00:06:28,829 --> 00:06:31,454
+Vous pouvez sauvegarder votre
+iPhone sur un ordinateur.
+
+165
+00:06:31,653 --> 00:06:34,173
+C'est gratuit, et c'est
+Apple qui l'explique.
+
+166
+00:06:34,987 --> 00:06:36,694
+Un iPhone ne s'achète pas une fois.
+
+167
+00:06:36,882 --> 00:06:39,415
+Il s'achète un petit peu, tous les mois.
+
+168
+00:06:39,925 --> 00:06:42,485
+Et vous, combien payez-vous
+à Apple chaque mois ?
+
+169
+00:06:42,846 --> 00:06:45,526
+Vérifiez, et dites-le en commentaire.
+
+170
+00:06:46,343 --> 00:06:50,824
+Vendredi, on ouvre les comptes des écoles
+de commerce : où va votre argent ?

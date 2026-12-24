@@ -1,0 +1,2683 @@
+{
+ "accent": [
+  74,
+  163,
+  255
+ ],
+ "scenes": [
+  {
+   "type": "doc",
+   "start": "s0-0.8",
+   "fond": "assets/ph_dos.jpg",
+   "largeur": 1760,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s0/w:accros-0.5",
+   "src": "assets/p_hooked.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s0/w:accros-0.2",
+     "text": "« rendre les gens accros »",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    },
+    {
+     "type": "source",
+     "text": "Source : jugement Epic Games c. Apple, 10 septembre 2021, page 47"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s1-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_dos.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s2-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "largeur": 1300,
+   "hauteur": 850,
+   "dy": -30,
+   "src": "assets/p_epic1.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s2/w:courriel-0.2",
+     "text": "Courriel d’Eddy Cue à Tim Cook, 2013",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 60
+    },
+    {
+     "type": "source",
+     "text": "Source : jugement Epic Games c. Apple, 10 septembre 2021, page 47"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s3-0.1",
+   "debut": 9,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_cartetel.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s3/w:payé-0.2",
+     "text": "Payé une fois ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s4-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s4/w:mille-0.2",
+   "src": "assets/w_prix.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s4/w:mille",
+     "text": "iPhone 17 : 1 119 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 80,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : apple.com/fr, relevé le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s5-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s5/w:trois-0.2",
+     "text": "3 options, 4 ans",
+     "pos": [
+      960,
+      330
+     ],
+     "size": 64,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s5/w:mille-0.2",
+     "text": "1 239 €",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 250,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s6-0.05",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_enerve.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s6",
+     "text": "Plus cher que le téléphone",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s7-0.1",
+   "impact": true,
+   "fond": "assets/ph_dos.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s7",
+     "text": "LES SUSPECTS",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s8",
+       "text": "Les accessoires"
+      },
+      {
+       "at": "s9",
+       "text": "La casse"
+      },
+      {
+       "at": "s10",
+       "text": "La batterie qui fatigue"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s11-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "largeur": 1300,
+   "hauteur": 850,
+   "dy": -30,
+   "src": "assets/n_page.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Apple, rapport annuel 2026 (10-K), sec.gov"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s12-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_tel_table.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s12/w:deux-0.1",
+     "text": "2 pourcentages",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 92,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s13-0.1",
+   "debut": 5.5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_boite.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s13",
+     "text": "Pas dans la boîte",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s14-0.3",
+   "impact": true,
+   "fond": "assets/ph_dos.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s14",
+     "text": "SUSPECT N°1",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s14+0.3",
+     "text": "Les accessoires ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s16-0.1",
+   "debut": 8,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_boite.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s18-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s18",
+   "src": "assets/w_sans.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s18+0.2",
+     "text": "Livré sans chargeur",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70
+    },
+    {
+     "type": "source",
+     "text": "Source : apple.com/fr, relevé le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s19-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s19/w:dixneuf-0.2",
+   "src": "assets/w_chargeur.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s19/w:dixneuf-0.1",
+     "text": "19 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 80
+    },
+    {
+     "type": "source",
+     "text": "Source : apple.com/fr, relevé le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s20-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s21-0.2",
+   "src": "assets/w_coque.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s21-0.1",
+     "text": "59 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 80,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : apple.com/fr, relevé le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s22-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s23-0.2",
+   "src": "assets/w_airpods.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s23-0.1",
+     "text": "149 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 80,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : apple.com/fr, relevé le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s24-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s24-0.1",
+     "kicker": "LES ACCESSOIRES APPLE",
+     "title": "Une seule fois",
+     "premiere": 0.62,
+     "hauteur": 110,
+     "y": 390,
+     "colonnes": [
+      "",
+      "Prix"
+     ],
+     "lignes": [
+      {
+       "at": "s24-0.1",
+       "cells": [
+        "Adaptateur 20 W",
+        "19 €"
+       ]
+      },
+      {
+       "at": "s24",
+       "cells": [
+        "Coque en silicone",
+        "59 €"
+       ]
+      },
+      {
+       "at": "s24+0.1",
+       "cells": [
+        "AirPods 5",
+        "149 €"
+       ]
+      },
+      {
+       "at": "s24/w:deux-0.2",
+       "cells": [
+        "Total",
+        "227 €"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : apple.com/fr, relevé le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s27-0.2",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_marche.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s27",
+     "text": "Rien ne vous y oblige",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s28-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s29-0.2",
+   "src": "assets/n_acc.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s29-0.1",
+     "text": "35,7 → 35,6 milliards $",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : Apple, rapport annuel 2026 (10-K), sec.gov"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s30-0.1",
+   "debut": 4,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_sofa.mp4",
+   "elements": []
+  },
+  {
+   "type": "fond",
+   "start": "s31-0.3",
+   "impact": true,
+   "fond": "assets/ph_dos.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s31",
+     "text": "SUSPECT N°2",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s31+0.3",
+     "text": "La casse ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s33-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.15,
+   "src": "assets/ph_casse.jpg",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s35-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s35/w:quatre-0.2",
+   "src": "assets/w_ecr17.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s35/w:quatre-0.1",
+     "text": "Écran : 405 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 80
+    },
+    {
+     "type": "source",
+     "text": "Source : support.apple.com, relevé le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s36-0.1",
+   "debut": 3,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_tournevis.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s36/w:liphone-0.1",
+     "text": "iPhone 15",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s37-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s37+0.2",
+   "src": "assets/w_ecr15.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s37/w:quatre-0.2",
+     "text": "338,99 € + 109 € = 447,99 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70
+    },
+    {
+     "type": "source",
+     "text": "Source : support.apple.com, relevé le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s38-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "largeur": 1500,
+   "hauteur": 720,
+   "dy": -70,
+   "src": "assets/w_certi_titre.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s38/w:cent-0.2",
+     "text": "Écran + batterie : 179 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 72
+    },
+    {
+     "type": "source",
+     "text": "Source : certideal.com, relevé le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s39-0.1",
+   "debut": 4,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_micro.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s39",
+     "text": "2,5 fois moins cher",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 88,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s40-0.1",
+   "debut": 5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_soudure.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s40/w:pièce-0.3",
+     "text": "Pas une pièce d’Apple",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s41-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s42-0.1",
+   "src": "assets/w_piece.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s42/w:réduire-0.3",
+     "text": "Reprise : valeur réduite",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : support.apple.com, « Historique des pièces et des réparations »"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s43-0.1",
+   "debut": 0.5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_agacee.mp4",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s45-0.1",
+   "debut": 14,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_tournevis.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s45",
+     "text": "Un accident",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s46-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_paie.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s46/w:tous-0.2",
+     "text": "Tous les mois",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s47-0.3",
+   "impact": true,
+   "fond": "assets/ph_dos.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s47",
+     "text": "SUSPECT N°3",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s47+0.3",
+     "text": "La batterie ralentie ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s49-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "largeur": 1500,
+   "hauteur": 760,
+   "dy": -60,
+   "src": "assets/w_ralenti_titre.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s49/w:vingtcinq-0.2",
+     "text": "25 millions d’euros",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 76
+    },
+    {
+     "type": "source",
+     "text": "Source : quechoisir.org, 8 février 2020"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s50-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s51-0.1",
+   "src": "assets/w_ralenti.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s51/w:trompeuse-0.2",
+     "text": "Par omission",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : quechoisir.org, 8 février 2020"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s52-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_lit.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s52/w:mise-0.1",
+     "text": "Ralenti, sans vous prévenir",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s53-0.1",
+   "debut": 5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_tel_table.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s53",
+     "text": "L’amende punit le silence",
+     "pos": [
+      960,
+      840
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s54",
+     "text": "Pas un complot prouvé",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 66,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s55-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s56-0.2",
+   "src": "assets/w_bat17.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s56-0.1",
+     "text": "Batterie : 109 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 80
+    },
+    {
+     "type": "source",
+     "text": "Source : support.apple.com, relevé le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s57-0.1",
+   "debut": 14,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_soudure.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s57",
+     "text": "Commencez par la batterie",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s58-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s58-0.1",
+     "text": "LES SUSPECTS",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s58",
+       "text": "Les accessoires : une fois"
+      },
+      {
+       "at": "s58+0.3",
+       "text": "La casse : un accident"
+      },
+      {
+       "at": "s59",
+       "text": "La batterie : 109 €"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s61-0.5",
+   "debut": 1.5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "impact": true,
+   "src": "assets/v_main_nuit.mp4",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s62-0.2",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_photos.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s62",
+     "text": "« Stockage iCloud",
+     "pos": [
+      960,
+      810
+     ],
+     "size": 92,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    },
+    {
+     "type": "texte",
+     "at": "s62+0.3",
+     "text": "presque saturé »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 92,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s63-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s63/w:cinq-0.2",
+   "src": "assets/w_2011.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s63/w:cinq-0.1",
+     "text": "5 Go gratuits",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 80,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : communiqué d’Apple, 6 juin 2011"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s64-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "largeur": 1500,
+   "hauteur": 760,
+   "dy": -60,
+   "src": "assets/w_2011_titre.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s66-0.1",
+     "text": "6 juin 2011",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 84
+    },
+    {
+     "type": "source",
+     "text": "Source : communiqué d’Apple, 6 juin 2011"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s67-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s67/w:deux-0.2",
+   "src": "assets/w_256.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s67/w:deux-0.1",
+     "text": "256 Go dans le téléphone",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : apple.com/fr, relevé le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s68-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "elements": [
+    {
+     "type": "barres",
+     "at": "s68-0.1",
+     "y": 400,
+     "kicker": "QUINZE ANS PLUS TARD",
+     "title": "Le téléphone et le cadeau",
+     "decimals": 0,
+     "items": [
+      {
+       "at": "s68-0.1",
+       "decimals": 0,
+       "value": 256,
+       "unit": " Go",
+       "label": "iPhone 17, stockage de base",
+       "color": "clair"
+      },
+      {
+       "at": "s69",
+       "decimals": 0,
+       "value": 5,
+       "unit": " Go",
+       "label": "iCloud gratuit, comme en 2011"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : apple.com/fr, relevé le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s70-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_amis.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s72-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s73-0.2",
+   "src": "assets/w_icloud.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s72",
+     "text": "0,99 € par mois",
+     "pos": [
+      620,
+      915
+     ],
+     "size": 64,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s73-0.1",
+     "text": "puis 2,99 €",
+     "pos": [
+      1310,
+      915
+     ],
+     "size": 64,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : apple.com/fr/icloud, relevé le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s74-0.1",
+   "debut": 0.5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_famille.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s74/w:résilie-0.1",
+     "text": "Qui résilie ses photos ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s75-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_baies.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s76-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "largeur": 1760,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s77/w:surtout-0.2",
+   "src": "assets/n_cloud.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s77/w:stockage-0.2",
+     "text": "Publicité et stockage en ligne",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : Apple, rapport annuel 2026 (10-K), sec.gov"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s78-0.3",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "impact": true,
+   "src": "assets/v_insta.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s78",
+     "kicker": "DEUXIÈME PISTE",
+     "title": "Les abonnements dans les applications"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s80-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s81/w:seize-0.2",
+   "src": "assets/w_yt.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s81/w:seize-0.1",
+     "text": "Dans l’app : 16,99 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 76
+    },
+    {
+     "type": "source",
+     "text": "Source : apps.apple.com/fr, YouTube, achats intégrés, relevé le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s82-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s82/w:douze-0.3",
+   "src": "assets/w_isoft.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s82/w:douze-0.1",
+     "text": "Sur le site : 12,99 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 76,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Sources : iphonesoft.fr, 17 juillet 2025 ; prix confirmé par jechange.fr, 9 novembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s83-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s84",
+     "text": "4 € par mois",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s85-0.1",
+     "text": "48 € par an",
+     "pos": [
+      960,
+      620
+     ],
+     "size": 190,
+     "weight": "black",
+     "color": "ambre",
+     "son": "ching"
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business : (16,99 € − 12,99 €) × 12"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s86-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_perdu.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s86/w:google-0.1",
+     "text": "Prix fixé par Google",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s87-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s88/w:vingtsix-0.3",
+   "src": "assets/w_26.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s88/w:vingtsix-0.1",
+     "text": "Commission : 26 %",
+     "pos": [
+      620,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "cartouche",
+     "at": "s88/w:quinze-0.2",
+     "text": "puis 15 %",
+     "pos": [
+      1330,
+      915
+     ],
+     "size": 66,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Apple, 18 août 2026 (Union européenne ; barème réduit pour les petits développeurs)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s89-0.1",
+   "debut": 4,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.12,
+   "src": "assets/v_train_porte.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s89/w:droit-0.3",
+   "fond": "assets/ph_dos.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s89/w:dire-0.2",
+   "src": "assets/w_steer.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Commission européenne, 23 avril 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s90-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s90/w:cinq-0.3",
+   "src": "assets/w_dma.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s90/w:cinq-0.1",
+     "text": "500 millions d’euros d’amende",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : Commission européenne, 23 avril 2025"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s91-0.3",
+   "debut": 3,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "impact": true,
+   "src": "assets/v_silhouette.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s91",
+     "kicker": "TROISIÈME PISTE",
+     "title": "La recherche"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s93-0.1",
+   "debut": 5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_senior.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s94/w:paie-0.1",
+     "text": "Quelqu’un la paie pour vous",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s95-0.1",
+   "debut": 5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_immeubles.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s97-0.4",
+   "fond": "assets/ph_dos.jpg",
+   "largeur": 1300,
+   "hauteur": 850,
+   "dy": -30,
+   "src": "assets/p_goo1.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : États-Unis c. Google, jugement du 5 août 2024"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s97/w:versé-0.2",
+   "fond": "assets/ph_dos.jpg",
+   "largeur": 1760,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s97/w:vingt-0.3",
+   "src": "assets/p_google.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s97/w:vingt-0.1",
+     "text": "20 milliards de dollars en 2022",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 68
+    },
+    {
+     "type": "source",
+     "text": "Source : États-Unis c. Google, 5 août 2024, paragraphe 299 (estimation, monde entier)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s98-0.1",
+   "debut": 12,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_dos.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s98",
+     "text": "Vendu.",
+     "pos": [
+      960,
+      790
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s99",
+     "text": "Et il rapporte encore.",
+     "pos": [
+      960,
+      910
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s100-0.3",
+   "impact": true,
+   "fond": "assets/ph_dos.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s100",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 200,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s101-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "largeur": 1300,
+   "hauteur": 790,
+   "dy": 45,
+   "src": "assets/n_page.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s101-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Apple, rapport annuel 2026 (10-K), sec.gov"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s102-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "largeur": 1760,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s103-0.1",
+   "src": "assets/n_marge.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s102-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      130
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s102/w:trenteneuf-0.2",
+     "text": "Appareils : 39,3 %",
+     "pos": [
+      620,
+      850
+     ],
+     "size": 64,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s103/w:soixanteseize-0.2",
+     "text": "Services : 76,2 %",
+     "pos": [
+      1330,
+      850
+     ],
+     "size": 64,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    },
+    {
+     "type": "source",
+     "text": "Source : Apple, rapport annuel 2026 (10-K), sec.gov ; marge brute"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s104-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "elements": [
+    {
+     "type": "barres",
+     "at": "s104-0.1",
+     "y": 400,
+     "kicker": "SUR 100 € DE VENTES",
+     "title": "Ce qui reste à Apple",
+     "decimals": 0,
+     "items": [
+      {
+       "at": "s104/w:trenteneuf-0.2",
+       "decimals": 0,
+       "value": 39,
+       "unit": " €",
+       "label": "Appareils",
+       "color": "clair"
+      },
+      {
+       "at": "s105/w:soixanteseize-0.2",
+       "decimals": 0,
+       "value": 76,
+       "unit": " €",
+       "label": "Services"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Apple, rapport annuel 2026 (10-K), sec.gov ; marge brute, avant salaires, recherche et impôts"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s107-0.1",
+   "debut": 3,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.3,
+   "src": "assets/v_donnees.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s107+0.3",
+     "text": "iCloud, Apple Music, AppleCare,",
+     "pos": [
+      960,
+      820
+     ],
+     "size": 62,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s107/w:boutique-0.2",
+     "text": "App Store, publicité",
+     "pos": [
+      960,
+      905
+     ],
+     "size": 62,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s108-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "elements": [
+    {
+     "type": "barres",
+     "at": "s108-0.1",
+     "y": 400,
+     "kicker": "LE POIDS DES SERVICES CHEZ APPLE",
+     "title": "Un quart des ventes, 40 % de la marge",
+     "decimals": 0,
+     "items": [
+      {
+       "at": "s108",
+       "decimals": 0,
+       "value": 26,
+       "unit": " %",
+       "label": "Part des ventes",
+       "color": "clair"
+      },
+      {
+       "at": "s109/w:quarante-0.2",
+       "decimals": 0,
+       "value": 40,
+       "unit": " %",
+       "label": "Part de la marge brute"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business, d’après le rapport annuel 2026 : 123,3 sur 478,8 et 93,9 sur 233,6 milliards $"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s110-0.1",
+   "debut": 19,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_dos.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s111/w:pas-0.2",
+     "text": "Pas l’objet",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s112-0.1",
+   "debut": 6,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_main_nuit.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s112/w:chaque-0.2",
+     "text": "Ce que vous payez chaque mois",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s113-0.1",
+   "debut": 9,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_silhouette.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s113",
+     "text": "Pourquoi rester ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s114-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "largeur": 1760,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s115-0.1",
+   "src": "assets/p_samsung.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s115/w:samsung-0.2",
+     "text": "« Qui va acheter un Samsung… »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : jugement Epic Games c. Apple, 10 septembre 2021, page 47"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s116-0.1",
+   "fond": "assets/ph_boite.jpg",
+   "largeur": 1760,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s116-0.1",
+   "src": "assets/p_samsung.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s116/w:centaines-0.2",
+     "text": "« des centaines de plus »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70
+    },
+    {
+     "type": "source",
+     "text": "Source : jugement Epic Games c. Apple, 10 septembre 2021, page 47"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s117-0.1",
+   "debut": 6,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_amis.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s118/w:départ-0.3",
+     "text": "Partir coûte plus cher",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s119-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "largeur": 1760,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s120/w:juge-0.2",
+   "src": "assets/p_juge.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s120/w:enfermés-0.3",
+     "text": "Enfermement : pas prouvé",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : jugement Epic Games c. Apple, 10 septembre 2021, page 51"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s122-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_selfie.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s122/w:contents-0.3",
+     "text": "Ils sont contents",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s123-0.4",
+   "debut": 3,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "impact": true,
+   "src": "assets/v_billets.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s123",
+     "kicker": "LE CALCUL",
+     "title": "Léa et Hugo"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s124-0.1",
+   "fond": "assets/ph_boite.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s124/w:même-0.1",
+   "src": "assets/w_prix.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s125-0.1",
+     "text": "Même iPhone 17, 4 ans",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : apple.com/fr, relevé le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s126-0.1",
+   "debut": 4,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_casque.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s126",
+     "text": "Léa : oui à tout",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s127-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s127-0.1",
+     "kicker": "LÉA, 4 ANS D’OPTIONS APPLE",
+     "title": "Trois « oui »",
+     "premiere": 0.5,
+     "hauteur": 110,
+     "y": 390,
+     "colonnes": [
+      "",
+      "Prix",
+      "4 ans"
+     ],
+     "lignes": [
+      {
+       "at": "s127",
+       "cells": [
+        "iCloud+ 200 Go",
+        "2,99 €/mois",
+        "143,52 €"
+       ]
+      },
+      {
+       "at": "s129",
+       "cells": [
+        "Apple Music",
+        "11,99 €/mois",
+        "575,52 €"
+       ]
+      },
+      {
+       "at": "s131",
+       "cells": [
+        "AppleCare+",
+        "129,99 €/an",
+        "519,96 €"
+       ]
+      },
+      {
+       "at": "s133/w:mille-0.2",
+       "cells": [
+        "Total",
+        "",
+        "1 239 €"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : apple.com/fr, relevé le 24 décembre 2026 ; hypothèse : prix constants"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s134-0.1",
+   "debut": 8,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_enerve.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s134",
+     "text": "Plus que son téléphone",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s135-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s135/w:sauvegarde-0.2",
+   "src": "assets/w_ordi.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s135/w:ordinateur-0.2",
+     "text": "Sur ordinateur : 0 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : support.apple.com, « Méthodes de sauvegarde »"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s136-0.1",
+   "debut": 7,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_marche.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s136/w:gratuitement-0.2",
+     "text": "Musique avec publicité : 0 €",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s137-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s137+0.2",
+   "src": "assets/w_care.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s137/w:pas-0.2",
+     "text": "Pas d’assurance",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : apple.com/fr/applecare, relevé le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s138-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.2,
+   "src": "assets/ph_casse.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s138/w:écran-0.2",
+     "text": "Un écran cassé chacun",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s139-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s139-0.1",
+     "kicker": "QUATRE ANS, UN ÉCRAN CASSÉ",
+     "title": "Après l’achat",
+     "premiere": 0.4,
+     "hauteur": 120,
+     "y": 400,
+     "colonnes": [
+      "",
+      "Options",
+      "Écran",
+      "Total"
+     ],
+     "lignes": [
+      {
+       "at": "s139",
+       "cells": [
+        "Léa",
+        "1 239 €",
+        "29 €",
+        "1 268 €"
+       ]
+      },
+      {
+       "at": "s140",
+       "cells": [
+        "Hugo",
+        "0 €",
+        "405 €",
+        "405 €"
+       ]
+      },
+      {
+       "at": "s141/w:huit-0.3",
+       "cells": [
+        "La différence",
+        "",
+        "",
+        "863 €"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business, prix apple.com/fr du 24 décembre 2026 ; hors accessoires et batterie"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s142-0.1",
+   "debut": 24,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_tournevis.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s143/w:lassurance-0.3",
+     "text": "L’assurance peut valoir le coup",
+     "pos": [
+      960,
+      840
+     ],
+     "size": 68,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s144",
+     "text": "dès le 2e écran",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s145-0.1",
+   "impact": true,
+   "fond": "assets/ph_dos.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s145",
+     "text": "3 gestes, ce soir",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 130,
+     "weight": "black",
+     "color": "blanc",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s146-0.1",
+   "debut": 5.5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_photos.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s146",
+     "kicker": "GESTE N° 1",
+     "title": "Réglages, votre nom, Abonnements"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s148-0.1",
+   "debut": 9,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_perdu.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s149-0.1",
+     "text": "Supprimez l’inutile",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s150-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_sofa.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s150",
+     "kicker": "GESTE N° 2",
+     "title": "Comparez avec le prix du site"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s152-0.1",
+   "debut": 4,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_cartetel.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s152/w:quarantehuit-0.2",
+     "text": "Jusqu’à 48 € par an",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s153-0.1",
+   "fond": "assets/ph_dos.jpg",
+   "largeur": 1300,
+   "hauteur": 640,
+   "dy": -120,
+   "src": "assets/w_ordi_titre.png",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s153",
+     "kicker": "GESTE N° 3",
+     "title": "Sauvegardez sur un ordinateur"
+    },
+    {
+     "type": "source",
+     "text": "Source : support.apple.com, « Méthodes de sauvegarde »"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s156-0.1",
+   "debut": 4,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_comptes.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s156",
+     "text": "Gratuit",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s157-0.3",
+   "debut": 3.3,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_boite.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s157",
+     "text": "Pas une fois.",
+     "pos": [
+      960,
+      790
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s158",
+     "text": "Un petit peu, tous les mois.",
+     "pos": [
+      960,
+      905
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s159-0.1",
+   "debut": 9,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_insta.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s159",
+     "text": "Combien par mois ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s161-0.4",
+   "debut": 3,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_reunion.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s161",
+     "text": "Vendredi : les écoles de commerce",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  }
+ ]
+}
