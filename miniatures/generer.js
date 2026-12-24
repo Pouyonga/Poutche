@@ -27,6 +27,7 @@ const HOMME=(x,y,w)=>`<img src="data:image/png;base64,${fs.readFileSync(path.joi
 const CARTE=(f,x,y,w,r)=>`<img src="${b(f)}" style="position:absolute;left:${x}px;top:${y}px;width:${w}px;transform:rotate(${r}deg);border-radius:10px;box-shadow:0 10px 26px #000c">`;
 // produit détouré (PNG) : fichier, largeur, x, y, rotation
 const PR=(f,w,x,y,r=0)=>`<img src="data:image/png;base64,${fs.readFileSync(path.join(D,'sources',f)).toString('base64')}" style="position:absolute;width:${w}px;left:${x}px;top:${y}px;transform:rotate(${r}deg);filter:saturate(1.15) brightness(1.08) drop-shadow(0 0 5px #fff) drop-shadow(0 12px 16px #000b)">`;
+const ENC=P('imprimantes_encre.jpg',1400,-60,-30,'saturate(1.3) contrast(1.05) brightness(.8)')+O('linear-gradient(0deg,rgba(20,0,14,1) 8%,rgba(20,0,14,.75) 38%,transparent 66%)');
 const TV=(w,x,y)=>`<div style="position:absolute;inset:0;background:radial-gradient(circle at 30% 30%,#7a0a12,#120204 70%)"></div>`+P('netflix_ecran.jpg',w,x,y,'saturate(1.25) contrast(1.15) brightness(.95)')+O('linear-gradient(90deg,transparent 53%,rgba(30,2,5,1) 59%)')+O('linear-gradient(0deg,#120204 40%,rgba(18,2,4,.9) 48%,transparent 57%)');
 const PERS=(f,w,x,y)=>`<img src="data:image/png;base64,${fs.readFileSync(path.join(D,'sources',f)).toString('base64')}" style="position:absolute;width:${w}px;left:${x}px;top:${y}px;filter:saturate(1.25) contrast(1.1) brightness(1.15) drop-shadow(0 0 22px rgba(255,40,50,.75))">`;
 const M={
@@ -68,6 +69,9 @@ medicaments_A_brules:P('medicaments_feu.jpg',1280,0,0,'saturate(1.15) contrast(1
  iphone_A_choc:P('iphone_dos.jpg',1330,-50,-160,'saturate(1.15) contrast(1.05) brightness(1.6)')+O('linear-gradient(0deg,rgba(2,6,20,1) 18%,rgba(2,6,20,.6) 42%,transparent 62%)')+PERS('iphone_homme.png',860,560,54).replace('rgba(255,40,50,.75)','rgba(90,180,255,.9)')+T(36,330,[['1 119 €',130,'b'],['+ 1 239 €',190]]),
  iphone_B_paye:P('iphone_dos.jpg',1330,-50,-160,'saturate(1.15) contrast(1.05) brightness(1.6)')+O('linear-gradient(0deg,rgba(2,6,20,1) 18%,rgba(2,6,20,.6) 42%,transparent 62%)')+PERS('iphone_homme.png',860,560,54).replace('rgba(255,40,50,.75)','rgba(90,180,255,.9)')+T(36,300,[['PAYÉ',160,'b'],['2 FOIS',190]]),
  iphone_C_dos:P('iphone_dos.jpg',1500,-60,-90,'saturate(1.3) contrast(1.12) brightness(1.45)')+O('linear-gradient(0deg,rgba(2,6,20,.9) 5%,transparent 60%)')+T(40,330,[['ET CE N’EST',130,'b'],['PAS FINI',190]]),
+ imprimantes_A_encre:ENC+PERS('netflix_choc.png',830,560,-6).replace('rgba(255,40,50,.75)','rgba(255,70,170,.9)')+PR('imprimante_cartouches.png',560,20,14,-4)+T(36,400,[['102 €',245]]),
+ imprimantes_B_duel:ENC+PR('imprimante_blanche.png',480,40,40,-4)+PR('imprimante_cartouches.png',640,590,20,3)+T(110,470,[['70 €',190,'b']])+T(600,430,[['102 €',245]]),
+ imprimantes_C_visage:ENC+PERS('netflix_choc.png',800,590,0).replace('rgba(255,40,50,.75)','rgba(255,70,170,.9)')+PR('imprimante_blanche.png',330,20,20,-5)+T(350,60,[['70 €',150,'b']])+PR('imprimante_cartouches.png',400,10,350,-4)+T(330,420,[['102 €',200]]),
  netflix_A_plaid:TV(850,-52,-50)+PERS('netflix_plaid.png',900,520,-10)+T(36,318,[['8,99 €',128,'b'],['14,99 €',208]])+BARRE(24,384,360),
  netflix_B_choc:TV(900,-40,-60)+PERS('netflix_choc.png',800,530,-5)+T(36,330,[['+67 %',235]])+T(40,590,[['ET VOUS RESTEZ',84,'r']]),
  netflix_C_encore:TV(900,-40,-60)+PERS('netflix_plaid.png',900,520,-10)+T(36,340,[['ENCORE',150,'b'],['+ CHER ?',165]]),

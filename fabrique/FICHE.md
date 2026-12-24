@@ -74,6 +74,8 @@ Options sur toutes les scènes : `"impact": true` (son grave à la transition), 
 Modèle à suivre : `videos/06_vinted/` (`monter.py` écrit `scenes.json`, `cartes.py` dessine les cartes, et il passe `controle.py`). Ses clips MP4 ne sont pas dans git : s'inspirer du montage, ne pas le relancer. `videos/00_exemple_mcdo/` est ancien : ne plus le copier.
 
 ## 6. Contrôle, musique, aperçus, rendu
+**Clips Mixkit : licence obligatoire à vérifier avant le montage.** Seuls les clips « Video Free License » sont permis ; « Restricted License » interdit une vidéo YouTube monétisée. Noter les numéros dans `mixkit.json`, puis `bash ../../fabrique/licences_mixkit.sh mixkit.json` : aucune ligne « ✗ » ne doit sortir (résultats gardés dans `fabrique/licences_mixkit.txt`). Tri rapide : le fichier 1080p répond pour un clip libre, erreur 403 pour un clip restreint. (Le 24 décembre 2026, Netflix et iPhone ont dû être remontés pour cette raison.)
+
 ```bash
 python3 ../../fabrique/controle.py .                             # répétitions, preuves, bruitages : corriger jusqu'à « tout est bon »
 python3 ../../fabrique/musique.py .                              # mix.wav (-14 LUFS), bruitages compris
@@ -130,3 +132,5 @@ Le nom va dans le champ `playlist` et dans l'étape « Ajouter à la playlist »
 
 Les fichiers du Kit (`fichiers/…`) sont pleins : 256 Mio maximum par version. Mettre les nouvelles vidéos en « assets » (`upload_asset`, 5 morceaux de 12 000 000 octets par appel) et écrire `/_blob/<id>` comme `path` dans la fiche `videos/<nom>`. Exemple : la fiche `videos/vinted`.
 État au 24 décembre 2026 (après V20) : vidéos de V05 Lidl, V09 soldes et V10 Nike retirées avec l'accord du créateur. Il reste environ 7 Mo en assets et 12 Mo dans `fichiers/` : avant V21, lui demander quelle vidéo retirer (V11 banques, ou V06 Vinted une fois sortie). Si un envoi est refusé avec « markup body », les premiers octets du morceau ressemblent par hasard à du texte : avancer la coupe de 1 000 octets et renvoyer les deux morceaux voisins. Une même vidéo peut mélanger des morceaux des deux espaces (fiches `videos/roses` et `videos/parfums`).
+
+Fiche du Kit : remplir `kit.json` (modèle `videos/26_imprimantes/kit.json`), envoyer les morceaux, puis `python3 ../../fabrique/kit.py V26-imprimantes <plan jsonl> <blobs…>`.

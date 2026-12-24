@@ -1,0 +1,2511 @@
+{
+ "accent": [
+  255,
+  92,
+  168
+ ],
+ "scenes": [
+  {
+   "type": "doc",
+   "start": "s0-0.8",
+   "fond": "assets/ph_int2.jpg",
+   "largeur": 1500,
+   "hauteur": 960,
+   "dy": -20,
+   "src": "assets/e_xp.png",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s0/w:soixanteneuf-0.4",
+   "fond": "assets/ph_int2.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s0/w:soixanteneuf-0.1",
+   "src": "assets/w_xp.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s0/w:soixanteneuf-0.1",
+     "text": "L’imprimante : 69,99 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 78,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : epson.fr, relevé le 24 décembre 2026 ; 54,99 € en promotion"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s1-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "largeur": 1500,
+   "hauteur": 800,
+   "dy": -70,
+   "entourer": "s1/w:cent-0.2",
+   "src": "assets/e_604.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s1/w:cent-0.1",
+     "text": "L’encre : 101,99 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 84,
+     "son": "impact"
+    },
+    {
+     "type": "source",
+     "text": "Source : epson.fr, relevé le 24 décembre 2026 ; cartouches 604XL, 4 couleurs"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s2-0.1",
+   "debut": 4,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_ouvre.mp4",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s4-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_encre.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s4",
+     "text": "Plus chère que la machine",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 88,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s5-0.1",
+   "debut": 12,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_epson.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s6-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "largeur": 1500,
+   "hauteur": 800,
+   "dy": -70,
+   "src": "assets/e_b104.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s6/w:bouteille-0.2",
+     "text": "La même marque, en bouteille",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : epson.fr, relevé le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s7-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s7",
+     "text": "Une page couleur",
+     "pos": [
+      960,
+      400
+     ],
+     "size": 84,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s7/w:moins-0.2",
+     "text": "moins de 1 centime",
+     "pos": [
+      960,
+      600
+     ],
+     "size": 170,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business : 4 bouteilles à 11,99 € pour 7 500 pages"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s8-0.1",
+   "impact": true,
+   "fond": "assets/ph_int2.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s8",
+     "text": "LES SUSPECTS",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s9",
+       "text": "La fabrication"
+      },
+      {
+       "at": "s10",
+       "text": "La recherche"
+      },
+      {
+       "at": "s11",
+       "text": "Le magasin"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s12-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "largeur": 1300,
+   "hauteur": 850,
+   "dy": -30,
+   "src": "assets/n_page.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : HP Inc., rapport annuel 2026 (10-K), sec.gov"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s13-0.1",
+   "debut": 5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_homme.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s13/w:phrase-0.2",
+     "text": "Une seule phrase",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s15-0.3",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "impact": true,
+   "src": "assets/v_sacs.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s15",
+     "kicker": "VOTRE TICKET",
+     "title": "Le prix d’une page"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s16-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s16/w:trois-0.2",
+   "src": "assets/w_350.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s16/w:trois",
+     "text": "350 pages au maximum",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : epson.fr, relevé le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s17-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s17",
+     "text": "101,99 € ÷ 350 pages",
+     "pos": [
+      960,
+      400
+     ],
+     "size": 92,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s18-0.1",
+     "text": "29 centimes la page",
+     "pos": [
+      960,
+      600
+     ],
+     "size": 160,
+     "weight": "black",
+     "color": "ambre",
+     "son": "ching"
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business, prix et rendement epson.fr"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s19-0.1",
+   "debut": 0.5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_feuille.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s19/w:papier-0.3",
+     "text": "Sans le papier",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s20-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.3,
+   "src": "assets/ph_int.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s21/w:petit-0.1",
+     "text": "Petit format : moins cher",
+     "pos": [
+      960,
+      820
+     ],
+     "size": 68,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s22/w:moins-0.1",
+     "text": "mais moins de pages",
+     "pos": [
+      960,
+      910
+     ],
+     "size": 68,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s23-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s24-0.1",
+   "src": "assets/w_ts.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s24/w:quaranteneuf-0.1",
+     "text": "L’imprimante : 49,95 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 74,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : ldlc.com, relevé le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s25-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s25/w:soixante-0.1",
+   "src": "assets/w_pg.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s25/w:soixante-0.1",
+     "text": "L’encre : 61,95 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 74
+    },
+    {
+     "type": "source",
+     "text": "Source : ldlc.com, relevé le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s26-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "largeur": 1500,
+   "hauteur": 760,
+   "dy": -60,
+   "src": "assets/w_parfum_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : quechoisir.org, 25 octobre 2021 (étude du magazine anglais Which?)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s28-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s28-0.05",
+   "src": "assets/w_parfum.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s29-0.1",
+     "text": "Parfum : 1,39 € le ml",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : quechoisir.org, 25 octobre 2021 (étude du magazine anglais Which?)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s30-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s30-0.05",
+   "src": "assets/w_mlencre.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s31-0.1",
+     "text": "Encre : 2,82 € le ml",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 76
+    },
+    {
+     "type": "source",
+     "text": "Source : quechoisir.org, 25 octobre 2021 (étude du magazine anglais Which?)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s32-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_encre4.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s32/w:deux-0.1",
+     "text": "2 fois le prix du parfum",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 88,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s33-0.3",
+   "impact": true,
+   "fond": "assets/ph_int2.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s33",
+     "text": "SUSPECT N°1",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s33+0.3",
+     "text": "L’encre, chère à fabriquer ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s35-0.1",
+   "debut": 5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_sacs.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s36-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s36/w:réservoir-0.2",
+   "src": "assets/w_etb.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : epson.fr, relevé le 24 décembre 2026 ; EcoTank ET-2910"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s37-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_encre2.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s37/w:bouteille-0.3",
+     "text": "On verse l’encre",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s38-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s39-0.1",
+   "src": "assets/w_b104.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s39-0.1",
+     "text": "11,99 €",
+     "pos": [
+      620,
+      915
+     ],
+     "size": 74,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s41-0.1",
+     "text": "× 4 = 47,96 €",
+     "pos": [
+      1300,
+      915
+     ],
+     "size": 74,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : epson.fr, relevé le 24 décembre 2026 ; prix hors promotion"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s42-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s42/w:sept-0.1",
+   "src": "assets/w_7500.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s42/w:sept",
+     "text": "7 500 pages en couleur",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70
+    },
+    {
+     "type": "source",
+     "text": "Source : epson.fr, relevé le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s43-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "elements": [
+    {
+     "type": "barres",
+     "at": "s43-0.1",
+     "y": 400,
+     "kicker": "LE PRIX D’UNE PAGE COULEUR",
+     "title": "Même marque, deux emballages",
+     "decimals": 1,
+     "items": [
+      {
+       "at": "s44/w:vingtneuf-0.2",
+       "decimals": 1,
+       "value": 29.1,
+       "unit": " centimes",
+       "label": "En cartouche (604XL)"
+      },
+      {
+       "at": "s45/w:moins-0.2",
+       "decimals": 1,
+       "value": 0.6,
+       "unit": " centime",
+       "label": "En bouteille (EcoTank 104)",
+       "color": "clair"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business, prix et rendements maximaux annoncés sur epson.fr"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s46-0.1",
+   "debut": 36,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_epson.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s48-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s48/w:soixantedouze-0.4",
+   "src": "assets/w_72.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s48/w:soixantedouze-0.2",
+     "text": "1 jeu de bouteilles = 72 cartouches",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : epson.fr, relevé le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s49-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_encre3.mp4",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s50-0.1",
+   "debut": 14,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_homme.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s51",
+     "text": "Suspect n°1 : écarté",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s52-0.3",
+   "impact": true,
+   "fond": "assets/ph_int2.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s52",
+     "text": "SUSPECT N°2",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s52+0.3",
+     "text": "La recherche ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s54-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_labo.mp4",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s55/w:chimie-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_labo2.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s57-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "largeur": 1300,
+   "hauteur": 850,
+   "dy": -30,
+   "src": "assets/n_page.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : HP Inc., rapport annuel 2026 (10-K), sec.gov"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s59-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s59/w:deux#2-0.3",
+   "src": "assets/n_rd.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s59/w:pour-0.3",
+     "text": "Recherche : 2,6 % des ventes",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : HP Inc., rapport annuel 2026 (10-K), sec.gov"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s60-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s60",
+     "text": "Sur 100 € encaissés",
+     "pos": [
+      960,
+      400
+     ],
+     "size": 84,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s60/w:moins-0.2",
+     "text": "2,60 €",
+     "pos": [
+      960,
+      600
+     ],
+     "size": 220,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : HP Inc., rapport annuel 2026 (10-K), sec.gov ; tout le groupe, ordinateurs compris"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s61-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_frustree.mp4",
+   "elements": []
+  },
+  {
+   "type": "photo",
+   "start": "s62-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.25,
+   "src": "assets/ph_int.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s63/w:pas-0.2",
+     "text": "Ça n’explique pas tout",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s64-0.3",
+   "impact": true,
+   "fond": "assets/ph_int2.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s64",
+     "text": "SUSPECT N°3",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s64+0.3",
+     "text": "Le magasin ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s66-0.1",
+   "debut": 11,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_achat.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s67-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s68-0.1",
+   "src": "assets/w_604.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s68/w:site-0.2",
+     "text": "Le site d’Epson, en direct",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : epson.fr, relevé le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s69-0.1",
+   "debut": 7,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_achat.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s69/w:pas-0.1",
+     "text": "Aucun intermédiaire",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s70-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s70-0.1",
+     "kicker": "CHEZ EPSON, SANS MAGASIN",
+     "title": "La machine et sa recharge",
+     "premiere": 0.62,
+     "hauteur": 120,
+     "y": 400,
+     "colonnes": [
+      "",
+      "Prix"
+     ],
+     "lignes": [
+      {
+       "at": "s70-0.1",
+       "cells": [
+        "Imprimante XP-2200",
+        "69,99 €"
+       ]
+      },
+      {
+       "at": "s70/w:chère-0.2",
+       "cells": [
+        "Cartouches 604XL",
+        "101,99 €"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : epson.fr, relevé le 24 décembre 2026 ; hors promotion"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s71-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s71-0.1",
+     "text": "LES SUSPECTS",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s71",
+       "text": "La fabrication : non"
+      },
+      {
+       "at": "s71+0.3",
+       "text": "La recherche : 2,6 %"
+      },
+      {
+       "at": "s72",
+       "text": "Le magasin : non"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s73-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_papiers.mp4",
+   "elements": []
+  },
+  {
+   "type": "photo",
+   "start": "s74-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.35,
+   "src": "assets/ph_int2.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s74/w:trop-0.2",
+     "text": "L’encre, trop chère ?",
+     "pos": [
+      960,
+      800
+     ],
+     "size": 80,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s75-0.05",
+     "text": "L’imprimante, trop peu chère ?",
+     "pos": [
+      960,
+      910
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s76-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s77/w:vendues-0.2",
+   "src": "assets/w_cout.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s77/w:quasiment-0.1",
+     "text": "Presque à prix coûtant",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70
+    },
+    {
+     "type": "source",
+     "text": "Source : quechoisir.org, guide d’achat des cartouches d’encre"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s78-0.1",
+   "debut": 14,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_ouvre.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s78/w:reveniez-0.4",
+     "text": "Il faut que vous reveniez",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s79-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.3,
+   "src": "assets/ph_toner.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s80/w:compatibles-0.2",
+     "text": "Cartouches compatibles",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s81-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s81/w:entre-0.2",
+   "src": "assets/w_3060.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s81/w:trente-0.2",
+     "text": "30 à 60 % d’économie",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 74
+    },
+    {
+     "type": "source",
+     "text": "Source : quechoisir.org, guide d’achat des cartouches d’encre"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s82-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "impact": true,
+   "src": "assets/v_encre5.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s82/w:machine-0.1",
+     "text": "La machine surveille",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 88,
+     "weight": "black",
+     "color": "blanc",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s83-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s83/w:examiné-0.2",
+   "src": "assets/w_10m.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : autorité italienne de la concurrence (AGCM), décembre 2020"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s84-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s85/w:refuser-0.6",
+   "src": "assets/w_italie.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s85/w:refuser-0.2",
+     "text": "Elle peut refuser d’imprimer",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : autorité italienne de la concurrence (AGCM), décembre 2020"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s86-0.1",
+   "debut": 8,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_homme.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s87-0.05",
+     "text": "Acheteurs mal prévenus",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s88-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s88-0.05",
+     "text": "Italie, 2020 : l’amende de HP",
+     "pos": [
+      960,
+      390
+     ],
+     "size": 72,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s88/w:dix-0.2",
+     "text": "10 millions d’euros",
+     "pos": [
+      960,
+      590
+     ],
+     "size": 170,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    },
+    {
+     "type": "source",
+     "text": "Source : autorité italienne de la concurrence (AGCM), décembre 2020, pour l’ensemble des pratiques relevées"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s89-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "largeur": 1500,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s90/w:empêcher-0.4",
+   "src": "assets/n_imit.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s90/w:imitées-0.3",
+     "text": "« Nous pourrions ne pas pouvoir l’empêcher »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 54,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : HP Inc., rapport annuel 2026 (10-K), sec.gov, facteurs de risque"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s91-0.1",
+   "debut": 6,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_homme_tel.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s91",
+     "kicker": "LE VERROU",
+     "title": "L’abonnement à l’encre"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s92-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s92/w:chaque-0.2",
+   "src": "assets/w_abo.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s92/w:chaque-0.1",
+     "text": "Dès 1,79 € par mois",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : HP Instant Ink, relevé le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s94-0.1",
+   "debut": 9,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_papiers.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s94/w:conditions-0.3",
+     "text": "Lisez les conditions",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s95-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "largeur": 1760,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s95/w:désactivera-0.3",
+   "src": "assets/w_ink.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s95/w:distance-0.3",
+     "text": "Désactivées à distance",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 74
+    },
+    {
+     "type": "source",
+     "text": "Source : conditions d’utilisation HP Instant Ink, France, article relevé le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s96-0.1",
+   "debut": 6,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_encre.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s97-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "largeur": 1300,
+   "hauteur": 760,
+   "dy": -60,
+   "src": "assets/w_hop_titre.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s98-0.1",
+     "text": "Tribunal de Nanterre",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : association HOP, plaignante, 6 juillet 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s99-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s99/w:bloquer-0.3",
+   "src": "assets/w_parquet.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : association HOP, plaignante, 6 juillet 2026"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s100-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s100",
+     "text": "Epson, à ce jour",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 72,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s101/w:aucune-0.1",
+     "text": "Aucune condamnation",
+     "pos": [
+      960,
+      570
+     ],
+     "size": 120,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : association HOP, plaignante, 6 juillet 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s102-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "largeur": 1300,
+   "hauteur": 760,
+   "dy": -60,
+   "entourer": "s102/w:vingtcinq-0.2",
+   "src": "assets/w_hop.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s102/w:vingtcinq-0.1",
+     "text": "Audience : 25 février 2027",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : association HOP, 6 juillet 2026"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s103-0.3",
+   "impact": true,
+   "fond": "assets/ph_int2.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s103",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 200,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s104-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "largeur": 1500,
+   "hauteur": 720,
+   "dy": 0,
+   "src": "assets/w_aveu_titre.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s104-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : The Register, 19 mars 2025 ; propos tenus à Davos en janvier 2024"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s106-0.4",
+   "fond": "assets/ph_int2.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s106/w:perdons-0.2",
+   "src": "assets/w_aveu.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s106-0.4",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      90
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s106/w:perdons-0.2",
+     "text": "La machine : on perd",
+     "pos": [
+      560,
+      890
+     ],
+     "size": 64,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s107/w:gagnons-0.2",
+     "text": "L’encre : on gagne",
+     "pos": [
+      1370,
+      890
+     ],
+     "size": 64,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    },
+    {
+     "type": "source",
+     "text": "Source : The Register, 19 mars 2025 ; propos tenus à Davos en janvier 2024"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s108-0.1",
+   "debut": 21,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_ouvre.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s109/w:lappât-0.3",
+     "text": "L’imprimante, c’est l’appât",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s110-0.1",
+   "debut": 7,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_encre2.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s110/w:lencre-0.3",
+     "text": "Le produit, c’est l’encre",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 88,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s111-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "largeur": 1760,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s113-0.1",
+   "src": "assets/n_conso.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s113/w:presque-0.2",
+     "text": "10,8 milliards sur 16,5",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70
+    },
+    {
+     "type": "source",
+     "text": "Source : HP Inc., rapport annuel 2026 (10-K), sec.gov ; ventes de la branche impression"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s114-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "elements": [
+    {
+     "type": "barres",
+     "at": "s114-0.1",
+     "y": 400,
+     "kicker": "LES VENTES D’IMPRESSION DE HP",
+     "title": "D’où vient l’argent",
+     "decimals": 0,
+     "items": [
+      {
+       "at": "s114",
+       "decimals": 0,
+       "value": 65,
+       "unit": " %",
+       "label": "Consommables : encre, toner"
+      },
+      {
+       "at": "s117-0.2",
+       "decimals": 0,
+       "value": 7,
+       "unit": " %",
+       "label": "Imprimantes pour la maison",
+       "color": "clair"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business, d’après le rapport annuel 2026 : 10 806 et 1 137 sur 16 546 millions $"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s118-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "largeur": 1760,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s119-0.1",
+   "src": "assets/n_gpc.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s119/w:ordinateurs-0.1",
+     "text": "Ordinateurs : 44 milliards $ de ventes",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 60,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : HP Inc., rapport annuel 2026 (10-K), sec.gov"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s120-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s120-0.1",
+     "kicker": "HP, 2026, EN MILLIARDS DE DOLLARS",
+     "title": "Qui gagne le plus ?",
+     "premiere": 0.45,
+     "hauteur": 120,
+     "y": 400,
+     "colonnes": [
+      "",
+      "Ventes",
+      "Bénéfice"
+     ],
+     "lignes": [
+      {
+       "at": "s120-0.1",
+       "cells": [
+        "Ordinateurs",
+        "44,0",
+        "1,9"
+       ]
+      },
+      {
+       "at": "s120/w:limpression-0.2",
+       "cells": [
+        "Impression",
+        "16,5",
+        "3,1"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : HP Inc., rapport annuel 2026 (10-K), sec.gov ; bénéfice d’exploitation de chaque branche"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s121-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.1,
+   "src": "assets/ph_femme.jpg",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s122-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s123-0.2",
+   "src": "assets/w_mauvais.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s123/w:mauvais-0.1",
+     "text": "« un mauvais investissement »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : The Register, 19 janvier 2024"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s124-0.3",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "impact": true,
+   "src": "assets/v_carte.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s124",
+     "kicker": "LE CALCUL",
+     "title": "Inès et Marc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s126-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_devoirs.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s126",
+     "text": "1 page couleur par jour, 4 ans",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 74,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s127-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s127-0.1",
+     "kicker": "INÈS, PETITE IMPRIMANTE",
+     "title": "1 460 pages en 4 ans",
+     "premiere": 0.62,
+     "hauteur": 120,
+     "y": 400,
+     "colonnes": [
+      "",
+      "Coût"
+     ],
+     "lignes": [
+      {
+       "at": "s127/w:soixantedix-0.3",
+       "cells": [
+        "Epson XP-2200",
+        "69,99 €"
+       ]
+      },
+      {
+       "at": "s128/w:quatre-0.2",
+       "cells": [
+        "4 jeux 604XL à 101,99 €",
+        "407,96 €"
+       ]
+      },
+      {
+       "at": "s129-0.1",
+       "cells": [
+        "Total",
+        "477,95 €"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business, prix epson.fr hors promotion, 350 pages par jeu ; cartouches de départ comprises"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s130-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "largeur": 1500,
+   "hauteur": 800,
+   "dy": -70,
+   "entourer": "s131-0.1",
+   "src": "assets/e_et.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s131-0.1",
+     "text": "Imprimante à réservoir : 259,99 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : epson.fr, relevé le 24 décembre 2026 ; EcoTank ET-2910"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s132-0.1",
+   "debut": 22,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_epson.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s133-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s133/w:lencre-0.1",
+   "src": "assets/w_etb.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s133/w:suffit-0.2",
+     "text": "7 500 pages livrées, 1 460 imprimées",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 58,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : epson.fr, relevé le 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s134-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s134-0.1",
+     "kicker": "QUATRE ANS, UNE PAGE PAR JOUR",
+     "title": "Même usage",
+     "premiere": 0.62,
+     "hauteur": 120,
+     "y": 400,
+     "colonnes": [
+      "",
+      "Total"
+     ],
+     "lignes": [
+      {
+       "at": "s134-0.1",
+       "cells": [
+        "Inès : cartouches",
+        "477,95 €"
+       ]
+      },
+      {
+       "at": "s134+0.2",
+       "cells": [
+        "Marc : réservoir",
+        "259,99 €"
+       ]
+      },
+      {
+       "at": "s135/w:deux-0.2",
+       "cells": [
+        "La différence",
+        "217,96 €"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business, hors papier et électricité"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s136-0.1",
+   "debut": 8,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_devoirs.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s137/w:trois-0.2",
+     "text": "3 pages par mois ?",
+     "pos": [
+      960,
+      820
+     ],
+     "size": 76,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s137/w:aucun-0.2",
+     "text": "Le réservoir est inutile",
+     "pos": [
+      960,
+      910
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s138-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.2,
+   "src": "assets/ph_femme.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s138/w:photocopies-0.4",
+     "text": "Ou les photocopies",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s139-0.1",
+   "impact": true,
+   "fond": "assets/ph_int2.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s139",
+     "text": "3 gestes avant d’acheter",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 120,
+     "weight": "black",
+     "color": "blanc",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s140-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_achat.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s140",
+     "kicker": "GESTE N° 1",
+     "title": "Regardez le prix de la recharge"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s142-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s142",
+     "text": "Prix de la recharge",
+     "pos": [
+      960,
+      360
+     ],
+     "size": 84,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s142/w:divisez-0.2",
+     "text": "÷ nombre de pages",
+     "pos": [
+      960,
+      490
+     ],
+     "size": 84,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s143-0.1",
+     "text": "= le vrai prix",
+     "pos": [
+      960,
+      670
+     ],
+     "size": 150,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s144-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.2,
+   "src": "assets/ph_toner.jpg",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s144",
+     "kicker": "GESTE N° 2",
+     "title": "Compatibles : vérifiez votre modèle"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s146-0.1",
+   "debut": 4,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_dispute.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s146/w:refusent-0.2",
+     "text": "Certaines les refusent",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s147-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_homme_tel.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s147",
+     "kicker": "GESTE N° 3",
+     "title": "Avant de résilier, ayez une cartouche"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s150-0.1",
+   "fond": "assets/ph_int2.jpg",
+   "largeur": 1760,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s150-0.1",
+   "src": "assets/w_ink.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : conditions d’utilisation HP Instant Ink, France"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s151-0.3",
+   "debut": 9,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_vide.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s151/w:pas-0.1",
+     "text": "Pas une bonne affaire.",
+     "pos": [
+      960,
+      790
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s152",
+     "text": "Le début de la facture.",
+     "pos": [
+      960,
+      905
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s153-0.1",
+   "debut": 9,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_frustree.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s153/w:dernière-0.2",
+     "text": "Votre dernière cartouche ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s155-0.4",
+   "debut": 8,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_sacs.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s155",
+     "text": "Mardi : Decathlon",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  }
+ ]
+}

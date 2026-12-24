@@ -1,0 +1,717 @@
+1
+00:00:00,736 --> 00:00:03,719
+Une imprimante Epson, soixante-neuf
+euros quatre-vingt-dix-neuf.
+
+2
+00:00:03,919 --> 00:00:08,119
+Son jeu de cartouches grand format :
+cent un euros quatre-vingt-dix-neuf.
+
+3
+00:00:08,523 --> 00:00:09,163
+Même marque.
+
+4
+00:00:09,644 --> 00:00:10,763
+Même site.
+
+5
+00:00:11,163 --> 00:00:14,843
+Et l'encre coûte plus cher que la machine.
+
+6
+00:00:15,433 --> 00:00:16,207
+Le plus étonnant ?
+
+7
+00:00:16,500 --> 00:00:20,207
+Cette encre, la même marque
+la vend aussi en bouteille.
+
+8
+00:00:20,367 --> 00:00:22,847
+Et là, une page couleur
+revient à moins d'un centime.
+
+9
+00:00:23,250 --> 00:00:27,170
+Alors, pourquoi l'encre en
+cartouche coûte-t-elle si cher ?
+
+10
+00:00:27,309 --> 00:00:29,010
+Parce qu'elle est difficile à fabriquer ?
+
+11
+00:00:29,449 --> 00:00:31,489
+À cause de la recherche ?
+
+12
+00:00:31,542 --> 00:00:33,250
+Ou du magasin, qui prend sa part ?
+
+13
+00:00:33,655 --> 00:00:36,375
+On a ouvert les comptes
+du géant américain H P.
+
+14
+00:00:36,563 --> 00:00:40,375
+La réponse tient dans une phrase,
+prononcée par son patron de l'époque.
+
+15
+00:00:40,563 --> 00:00:42,536
+Et elle concerne aussi votre bureau.
+
+16
+00:00:43,537 --> 00:00:44,737
+Commençons par votre ticket.
+
+17
+00:00:44,951 --> 00:00:47,832
+Epson annonce trois cent
+cinquante pages en couleur,
+
+18
+00:00:47,832 --> 00:00:49,938
+au maximum, avec ce jeu de cartouches.
+
+19
+00:00:50,338 --> 00:00:53,859
+Cent deux euros, divisés
+par trois cent cinquante.
+
+20
+00:00:54,018 --> 00:00:55,539
+Vingt-neuf centimes la page.
+
+21
+00:00:55,725 --> 00:00:57,219
+Avant même d'avoir payé le papier.
+
+22
+00:00:57,737 --> 00:00:58,536
+Soyons précis.
+
+23
+00:00:58,723 --> 00:01:02,296
+Il existe un petit format,
+moins cher à l'achat.
+
+24
+00:01:02,505 --> 00:01:04,296
+Mais il imprime moins longtemps.
+
+25
+00:01:04,721 --> 00:01:06,320
+Chez Canon, même histoire.
+
+26
+00:01:06,361 --> 00:01:08,641
+L'imprimante, quarante-neuf
+euros quatre-vingt-quinze.
+
+27
+00:01:08,853 --> 00:01:12,801
+Le lot de cartouches grand format,
+soixante et un euros quatre-vingt-quinze.
+
+28
+00:01:13,219 --> 00:01:14,420
+Et ce n'est pas nouveau.
+
+29
+00:01:14,552 --> 00:01:17,620
+En deux mille vingt et un, Que
+Choisir reprenait ce calcul.
+
+30
+00:01:17,887 --> 00:01:20,340
+Un millilitre d'eau de parfum ?
+
+31
+00:01:20,379 --> 00:01:21,299
+Un euro trente-neuf.
+
+32
+00:01:21,540 --> 00:01:23,540
+Un millilitre d'encre ?
+
+33
+00:01:23,552 --> 00:01:24,579
+Deux euros quatre-vingt-deux.
+
+34
+00:01:25,164 --> 00:01:27,463
+L'encre coûtait deux fois
+plus cher que le parfum.
+
+35
+00:01:28,367 --> 00:01:29,167
+Premier suspect.
+
+36
+00:01:29,686 --> 00:01:31,887
+L'encre serait chère à fabriquer.
+
+37
+00:01:32,394 --> 00:01:35,353
+Pour le savoir, il suffit
+de regarder un autre rayon.
+
+38
+00:01:35,373 --> 00:01:38,793
+Chez Epson toujours, il existe
+des imprimantes à réservoir.
+
+39
+00:01:38,853 --> 00:01:41,513
+Pas de cartouche : on verse
+l'encre avec une bouteille.
+
+40
+00:01:41,938 --> 00:01:43,697
+Le prix d'une bouteille ?
+
+41
+00:01:43,724 --> 00:01:44,897
+Onze euros quatre-vingt-dix-neuf.
+
+42
+00:01:44,924 --> 00:01:45,617
+Il en faut quatre.
+
+43
+00:01:45,650 --> 00:01:46,737
+Quarante-huit euros environ.
+
+44
+00:01:47,146 --> 00:01:49,523
+Et avec ces quatre bouteilles,
+Epson annonce jusqu'à
+
+45
+00:01:49,523 --> 00:01:51,305
+sept mille cinq cents pages en couleur.
+
+46
+00:01:51,670 --> 00:01:52,629
+Le calcul est brutal.
+
+47
+00:01:52,843 --> 00:01:55,269
+En cartouche, vingt-neuf centimes la page.
+
+48
+00:01:55,403 --> 00:01:57,430
+En bouteille, moins d'un centime.
+
+49
+00:01:57,843 --> 00:01:59,524
+Et ce n'est pas nous qui le disons le mieux.
+
+50
+00:01:59,843 --> 00:02:00,804
+C'est Epson.
+
+51
+00:02:01,043 --> 00:02:04,644
+Un seul jeu de bouteilles remplace
+jusqu'à soixante-douze cartouches.
+
+52
+00:02:05,162 --> 00:02:08,282
+Si l'encre était un trésor, la
+bouteille serait hors de prix.
+
+53
+00:02:08,411 --> 00:02:09,562
+Elle ne l'est pas.
+
+54
+00:02:09,673 --> 00:02:11,802
+Premier suspect, écarté.
+
+55
+00:02:12,724 --> 00:02:13,525
+Deuxième suspect.
+
+56
+00:02:13,632 --> 00:02:14,564
+La recherche.
+
+57
+00:02:15,080 --> 00:02:16,200
+C'est l'argument classique.
+
+58
+00:02:16,320 --> 00:02:20,681
+Une goutte minuscule, une chimie
+précise, des années de travail.
+
+59
+00:02:20,745 --> 00:02:22,121
+Tout cela existe vraiment.
+
+60
+00:02:22,534 --> 00:02:23,335
+Mais combien ça coûte ?
+
+61
+00:02:23,735 --> 00:02:25,655
+Ouvrons le rapport annuel de H P.
+
+62
+00:02:25,948 --> 00:02:28,418
+En deux mille vingt-six,
+la recherche représente
+
+63
+00:02:28,418 --> 00:02:30,375
+deux virgule six pour cent des ventes.
+
+64
+00:02:30,799 --> 00:02:34,239
+Sur cent euros encaissés,
+moins de trois euros.
+
+65
+00:02:34,265 --> 00:02:36,799
+Et ce chiffre compte aussi les ordinateurs.
+
+66
+00:02:36,931 --> 00:02:38,479
+La recherche existe.
+
+67
+00:02:38,606 --> 00:02:40,799
+Mais elle n'explique pas un prix pareil.
+
+68
+00:02:41,705 --> 00:02:42,664
+Troisième suspect.
+
+69
+00:02:42,852 --> 00:02:43,865
+Le magasin.
+
+70
+00:02:44,373 --> 00:02:45,734
+Il pourrait gonfler l'étiquette.
+
+71
+00:02:45,920 --> 00:02:50,533
+Sauf que nos deux prix, au début de cette
+vidéo, ne viennent pas d'un magasin.
+
+72
+00:02:50,574 --> 00:02:52,933
+Ils viennent du site d'Epson.
+
+73
+00:02:53,343 --> 00:02:55,663
+Pas de rayon, pas de vendeur,
+pas d'intermédiaire.
+
+74
+00:02:55,691 --> 00:02:57,663
+Et la cartouche reste plus
+chère que la machine.
+
+75
+00:02:58,080 --> 00:02:58,800
+Trois suspects.
+
+76
+00:02:59,040 --> 00:02:59,920
+Aucun ne tient.
+
+77
+00:03:00,187 --> 00:03:02,480
+Et si on posait la question à l'envers ?
+
+78
+00:03:03,066 --> 00:03:06,197
+Et si ce n'était pas
+l'encre qui est trop chère…
+
+79
+00:03:06,212 --> 00:03:08,997
+mais l'imprimante qui ne l'est pas assez ?
+
+80
+00:03:10,006 --> 00:03:11,645
+Que Choisir l'écrit.
+
+81
+00:03:11,756 --> 00:03:15,126
+Les imprimantes grand public sont
+vendues quasiment à prix coûtant.
+
+82
+00:03:15,312 --> 00:03:19,126
+Quand on ne gagne rien sur la
+machine, il faut que vous reveniez.
+
+83
+00:03:19,550 --> 00:03:22,110
+Et surtout, que vous ne
+partiez pas chez un autre.
+
+84
+00:03:22,289 --> 00:03:24,750
+Car des cartouches compatibles existent.
+
+85
+00:03:24,849 --> 00:03:27,471
+Selon les tests de Que Choisir,
+elles font économiser entre
+
+86
+00:03:27,471 --> 00:03:29,870
+trente et soixante pour cent,
+dans la plupart des cas.
+
+87
+00:03:30,395 --> 00:03:31,995
+Alors, la machine surveille.
+
+88
+00:03:32,181 --> 00:03:36,395
+En Italie, l'autorité de la concurrence
+a examiné les imprimantes H P.
+
+89
+00:03:36,581 --> 00:03:38,634
+Un logiciel reconnaît la cartouche.
+
+90
+00:03:38,794 --> 00:03:42,155
+Si elle n'est pas d'origine,
+l'imprimante peut refuser d'imprimer.
+
+91
+00:03:42,578 --> 00:03:43,858
+Le problème, pour l'autorité ?
+
+92
+00:03:44,018 --> 00:03:46,018
+Les acheteurs n'étaient pas bien prévenus.
+
+93
+00:03:46,138 --> 00:03:47,937
+L'amende : dix millions d'euros.
+
+94
+00:03:48,460 --> 00:03:52,379
+Dans son rapport annuel, H P l'écrit
+à ses actionnaires, comme un risque.
+
+95
+00:03:52,620 --> 00:03:55,762
+L'entreprise pourrait ne pas
+réussir à empêcher l'usage
+
+96
+00:03:55,762 --> 00:03:58,219
+de cartouches imitées dans ses imprimantes.
+
+97
+00:03:58,730 --> 00:03:59,691
+Il y a aussi l'abonnement.
+
+98
+00:03:59,818 --> 00:04:02,170
+Vous payez chaque mois, et
+l'encre arrive chez vous.
+
+99
+00:04:02,277 --> 00:04:03,290
+Pratique.
+
+100
+00:04:03,354 --> 00:04:05,050
+Mais lisez les conditions.
+
+101
+00:04:05,454 --> 00:04:09,693
+Quand vous résiliez, H P désactivera à
+distance les cartouches d'abonnement.
+
+102
+00:04:09,894 --> 00:04:11,533
+Même s'il reste de l'encre dedans.
+
+103
+00:04:12,040 --> 00:04:13,320
+Et en France ?
+
+104
+00:04:13,373 --> 00:04:15,480
+Epson est poursuivi devant
+le tribunal de Nanterre.
+
+105
+00:04:15,640 --> 00:04:17,992
+Le parquet lui reproche,
+entre autres, de bloquer
+
+106
+00:04:17,992 --> 00:04:20,440
+l'impression alors que la
+cartouche n'est pas vide.
+
+107
+00:04:20,853 --> 00:04:21,413
+Attention.
+
+108
+00:04:21,547 --> 00:04:24,934
+Quand nous préparons cette vidéo,
+aucune condamnation n'est prononcée.
+
+109
+00:04:25,093 --> 00:04:28,213
+L'audience était fixée au vingt-cinq
+février deux mille vingt-sept.
+
+110
+00:04:29,334 --> 00:04:30,401
+Voici la preuve.
+
+111
+00:04:30,901 --> 00:04:32,822
+Janvier deux mille vingt-quatre, à Davos.
+
+112
+00:04:33,141 --> 00:04:37,141
+Le patron de H P à l'époque,
+Enrique Lores, explique son métier.
+
+113
+00:04:37,541 --> 00:04:39,622
+« Nous perdons de l'argent sur la machine.
+
+114
+00:04:39,750 --> 00:04:42,182
+Nous gagnons de l'argent
+sur les consommables.
+
+115
+00:04:42,788 --> 00:04:43,267
+Tout est là.
+
+116
+00:04:43,548 --> 00:04:45,747
+L'imprimante, c'est l'appât.
+
+117
+00:04:45,800 --> 00:04:47,267
+Le produit, c'est l'encre.
+
+118
+00:04:47,781 --> 00:04:49,302
+Et les comptes le confirment.
+
+119
+00:04:49,329 --> 00:04:51,512
+En deux mille vingt-six,
+l'impression rapporte seize
+
+120
+00:04:51,512 --> 00:04:52,982
+milliards et demi de dollars à H P.
+
+121
+00:04:53,161 --> 00:04:57,302
+Les consommables, l'encre et le
+toner, pèsent presque onze milliards.
+
+122
+00:04:57,718 --> 00:04:58,677
+Deux dollars sur trois.
+
+123
+00:04:58,817 --> 00:05:00,677
+Les imprimantes pour la maison ?
+
+124
+00:05:00,704 --> 00:05:01,237
+Un milliard.
+
+125
+00:05:01,302 --> 00:05:02,117
+Sept pour cent.
+
+126
+00:05:02,767 --> 00:05:04,608
+Regardez aussi le bénéfice.
+
+127
+00:05:04,728 --> 00:05:07,887
+Les ordinateurs de H P se
+vendent presque trois fois plus.
+
+128
+00:05:08,127 --> 00:05:10,608
+Et pourtant, c'est l'impression
+qui gagne le plus.
+
+129
+00:05:11,178 --> 00:05:15,351
+Et le client qui imprime peu, ou
+qui achète l'encre ailleurs ?
+
+130
+00:05:15,404 --> 00:05:16,391
+Le même patron l'a dit.
+
+131
+00:05:16,591 --> 00:05:18,312
+C'est un mauvais investissement.
+
+132
+00:05:19,221 --> 00:05:21,060
+Maintenant, votre portefeuille.
+
+133
+00:05:21,113 --> 00:05:23,221
+Inès et Marc impriment la même chose.
+
+134
+00:05:23,281 --> 00:05:25,461
+Une page couleur par
+jour, pendant quatre ans.
+
+135
+00:05:25,865 --> 00:05:28,665
+Inès choisit la petite
+imprimante, à soixante-dix euros.
+
+136
+00:05:28,853 --> 00:05:31,305
+Il lui faudra au moins quatre
+jeux de cartouches grand format.
+
+137
+00:05:31,413 --> 00:05:33,545
+Total, quatre cent soixante-dix-huit euros.
+
+138
+00:05:33,947 --> 00:05:35,786
+Marc choisit l'imprimante à réservoir.
+
+139
+00:05:36,053 --> 00:05:38,427
+Deux cent soixante euros, hors promotion.
+
+140
+00:05:38,747 --> 00:05:40,507
+Ça fait mal, le jour de l'achat.
+
+141
+00:05:40,682 --> 00:05:43,547
+Mais l'encre livrée avec
+suffit pour les quatre ans.
+
+142
+00:05:43,961 --> 00:05:44,680
+Même usage.
+
+143
+00:05:44,841 --> 00:05:47,560
+Marc dépense deux cent
+dix-huit euros de moins.
+
+144
+00:05:48,067 --> 00:05:48,706
+Soyons honnêtes.
+
+145
+00:05:48,920 --> 00:05:53,107
+Si vous imprimez trois pages par
+mois, le réservoir n'a aucun intérêt.
+
+146
+00:05:53,427 --> 00:05:58,387
+La petite imprimante, ou le magasin de
+photocopies, vous coûtera moins cher.
+
+147
+00:05:59,312 --> 00:06:01,552
+Alors, trois gestes avant d'acheter.
+
+148
+00:06:01,959 --> 00:06:02,480
+Un.
+
+149
+00:06:02,620 --> 00:06:04,120
+Oubliez le prix de l'imprimante.
+
+150
+00:06:04,240 --> 00:06:08,199
+Regardez le prix de sa recharge,
+et divisez par le nombre de pages.
+
+151
+00:06:08,360 --> 00:06:09,879
+C'est le seul vrai prix.
+
+152
+00:06:10,302 --> 00:06:10,541
+Deux.
+
+153
+00:06:10,809 --> 00:06:14,004
+Avant d'acheter des cartouches
+compatibles, vérifiez
+
+154
+00:06:14,004 --> 00:06:16,461
+votre modèle exact, et les avis récents.
+
+155
+00:06:16,552 --> 00:06:18,461
+Certaines machines les refusent.
+
+156
+00:06:18,879 --> 00:06:19,279
+Trois.
+
+157
+00:06:19,439 --> 00:06:20,720
+Abonné à l'encre ?
+
+158
+00:06:20,773 --> 00:06:22,800
+Avant de résilier, achetez
+une cartouche normale.
+
+159
+00:06:22,899 --> 00:06:24,639
+Sinon, votre imprimante s'arrête.
+
+160
+00:06:25,389 --> 00:06:28,613
+Une imprimante pas chère, ce
+n'est pas une bonne affaire.
+
+161
+00:06:28,973 --> 00:06:30,774
+C'est le début de la facture.
+
+162
+00:06:31,293 --> 00:06:34,252
+Et vous, combien avez-vous payé
+votre dernière cartouche ?
+
+163
+00:06:34,293 --> 00:06:35,213
+Dites-le en commentaire.
+
+164
+00:06:36,038 --> 00:06:38,117
+Mardi, on ouvre les comptes de Decathlon.

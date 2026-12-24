@@ -17,5 +17,6 @@
  "roses": ["#ff9db4", "#d4103c", "#ffffff"],
  "parfums": ["#d9b8ff", "#7a2fd0", "#ffffff"],
  "mdd": ["#ffd60a", "#0b3fa8", "#ffffff"],
- "iphone": ["#4aa3ff", "#0a5cff", "#ffffff"]
+ "iphone": ["#4aa3ff", "#0a5cff", "#ffffff"],
+ "imprimantes": ["#ff3d9a", "#e0006c", "#ffffff"]
 }

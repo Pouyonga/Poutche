@@ -1,0 +1,6 @@
+// vraie phrase du 10-K, surlignée. usage : node phrase.js <htm> <sortie> <texte>
+const {chromium}=require('playwright'),fs=require('fs');const [h,o,t]=process.argv.slice(2);
+(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1200,height:900},deviceScaleFactor:2});await p.goto('file://'+h);
+const ok=await p.evaluate(t=>{const n=s=>s.replace(/\s+/g,' ');const c=[...document.querySelectorAll('div,p,span')].filter(e=>n(e.textContent).includes(t)).pop();if(!c)return 0;const x=n(c.textContent),i=x.indexOf(t);let a=x.lastIndexOf('. ',i)+2;if(a<2)a=0;a=Math.max(0,x.lastIndexOf('. ',a-3)+2);let e=x.indexOf('. ',i+t.length);e=x.indexOf('. ',e+2)+1||x.length;
+document.body.innerHTML=`<div id=cap style="background:#fff;padding:34px 44px;width:900px;font:24px/1.5 'Times New Roman',serif"></div>`;const d=document.getElementById('cap');d.append((a?'… ':'')+x.slice(a,i));const m=document.createElement('span');m.id='hl';m.style.background='#fff3a0';m.textContent=t;d.append(m,x.slice(i+t.length,e)+' …');return 1},t);if(!ok)throw 'introuvable';
+const c=await p.locator('#cap').boundingBox(),q=await p.locator('#hl').boundingBox();await p.locator('#cap').screenshot({path:o});fs.writeFileSync(o.replace('.png','.json'),JSON.stringify({hl:{x:(q.x-c.x)/c.width,y:(q.y-c.y)/c.height,w:q.width/c.width,h:q.height/c.height}}));await b.close()})()

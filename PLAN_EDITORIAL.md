@@ -80,12 +80,12 @@ Un sujet de saison sort quelques jours avant sa date, avec un titre qui reste va
 | V18 | 2027-02-05 | Saint-Valentin : ce qu'on ne vous dit pas sur vos roses | Saint-Valentin | Prête |
 | V19 | 2027-02-09 | Votre parfum de marque n'est pas fait par la marque | Saint-Valentin | Prête |
 | V20 | 2027-02-12 | IKEA : pourquoi vous repartez avec plus que prévu |  | Prête |
-| V21 | 2027-02-16 | iPhone : tout ce que vous payez après l'achat |  | À faire |
+| V21 | 2027-02-16 | iPhone : tout ce que vous payez après l'achat |  | Prête |
 | V22 | 2027-02-19 | Écoles de commerce : où va votre argent ? | Choix Parcoursup | À faire |
 | V23 | 2027-02-23 | Coca-Cola : ce que vous payez vraiment dans une bouteille |  | À faire |
 | V24 | 2027-02-26 | Tesla : la fin de la folie ? |  | À faire |
 | V25 | 2027-03-02 | Comment Uber Eats et Deliveroo prennent 30 % de votre burger |  | À faire |
-| V26 | 2027-03-05 | Pourquoi les imprimantes sont moins chères que leur encre |  | À faire |
+| V26 | 2027-03-05 | Imprimante : pourquoi l'encre coûte plus cher que la machine |  | Prête |
 | V27 | 2027-03-09 | Le vrai business de Decathlon |  | À faire |
 | V28 | 2027-03-12 | Assurance téléphone : sur 10 €, 2 € servent à vous rembourser |  | À faire |
 | V29 | 2027-03-16 | Le cacao a chuté. Pourquoi vos œufs de Pâques restent chers ? | Pâques, le 28 mars | À faire |

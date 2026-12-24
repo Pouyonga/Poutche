@@ -269,11 +269,11 @@
   {
    "type": "video",
    "start": "s13-0.1",
-   "debut": 1,
+   "debut": 2,
    "sat": 0.95,
    "bri": 0.95,
    "assombrir": 0.2,
-   "src": "assets/v_oeil.mp4",
+   "src": "assets/v_duo_tel2.mp4",
    "elements": [
     {
      "type": "texte",
@@ -583,7 +583,7 @@
    "sat": 0.95,
    "bri": 0.95,
    "assombrir": 0.1,
-   "src": "assets/v_telephone_tv.mp4",
+   "src": "assets/v_duo_tel.mp4",
    "elements": [
     {
      "type": "texte",
@@ -698,11 +698,11 @@
   {
    "type": "video",
    "start": "s33-0.1",
-   "debut": 2,
+   "debut": 1,
    "sat": 0.95,
    "bri": 0.95,
    "assombrir": 0.05,
-   "src": "assets/v_couple_stream.mp4",
+   "src": "assets/v_couple_ordi.mp4",
    "elements": []
   },
   {
@@ -1208,7 +1208,7 @@
   {
    "type": "video",
    "start": "s70-0.1",
-   "debut": 6,
+   "debut": 8,
    "sat": 0.95,
    "bri": 0.95,
    "assombrir": 0.2,
@@ -1272,7 +1272,7 @@
    "sat": 0.95,
    "bri": 0.95,
    "assombrir": 0.2,
-   "src": "assets/v_couple_tv.mp4",
+   "src": "assets/v_homme_tv.mp4",
    "elements": [
     {
      "type": "texte",
@@ -1630,11 +1630,11 @@
   {
    "type": "video",
    "start": "s95-0.1",
-   "debut": 5,
+   "debut": 9,
    "sat": 0.95,
    "bri": 0.95,
    "assombrir": 0.15,
-   "src": "assets/v_telephone_tv.mp4",
+   "src": "assets/v_duo_tel.mp4",
    "elements": [
     {
      "type": "texte",
@@ -1692,11 +1692,11 @@
   {
    "type": "video",
    "start": "s100-0.1",
-   "debut": 1,
+   "debut": 5,
    "sat": 0.95,
    "bri": 0.95,
    "assombrir": 0.1,
-   "src": "assets/v_zappe.mp4",
+   "src": "assets/v_plateau2.mp4",
    "elements": []
   },
   {
@@ -2316,11 +2316,11 @@
   {
    "type": "video",
    "start": "s131-0.1",
-   "debut": 7,
+   "debut": 3,
    "sat": 0.95,
    "bri": 0.95,
    "assombrir": 0.25,
-   "src": "assets/v_couple_stream.mp4",
+   "src": "assets/v_pere_fils.mp4",
    "elements": [
     {
      "type": "texte",
@@ -2563,7 +2563,7 @@
    "sat": 0.95,
    "bri": 0.95,
    "assombrir": 0.2,
-   "src": "assets/v_laptop.mp4",
+   "src": "assets/v_achat_tel.mp4",
    "elements": [
     {
      "type": "texte",
@@ -2662,7 +2662,7 @@
    "sat": 0.95,
    "bri": 0.95,
    "assombrir": 0.35,
-   "src": "assets/v_horreur.mp4",
+   "src": "assets/v_amies_tv.mp4",
    "elements": [
     {
      "type": "texte",
@@ -2722,7 +2722,7 @@
    "sat": 0.95,
    "bri": 0.95,
    "assombrir": 0.45,
-   "src": "assets/v_barre.mp4",
+   "src": "assets/v_homme_repas.mp4",
    "elements": [
     {
      "type": "texte",
@@ -2972,7 +2972,7 @@
    "sat": 0.95,
    "bri": 0.95,
    "assombrir": 0.25,
-   "src": "assets/v_carte.mp4",
+   "src": "assets/v_carte_tel.mp4",
    "elements": [
     {
      "type": "texte",
@@ -3019,11 +3019,11 @@
   {
    "type": "video",
    "start": "s174-0.1",
-   "debut": 1,
+   "debut": 9,
    "sat": 0.95,
    "bri": 0.95,
    "assombrir": 0.3,
-   "src": "assets/v_triste.mp4",
+   "src": "assets/v_message.mp4",
    "elements": [
     {
      "type": "texte",

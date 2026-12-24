@@ -72,11 +72,11 @@
   {
    "type": "video",
    "start": "s3-0.1",
-   "debut": 9,
+   "debut": 5,
    "sat": 0.95,
    "bri": 0.95,
    "assombrir": 0.1,
-   "src": "assets/v_cartetel.mp4",
+   "src": "assets/v_carte_tel.mp4",
    "elements": [
     {
      "type": "texte",
@@ -536,11 +536,11 @@
   {
    "type": "video",
    "start": "s30-0.1",
-   "debut": 4,
+   "debut": 1,
    "sat": 0.95,
    "bri": 0.95,
    "assombrir": 0.15,
-   "src": "assets/v_sofa.mp4",
+   "src": "assets/v_duo_tel.mp4",
    "elements": []
   },
   {
@@ -803,11 +803,11 @@
   {
    "type": "video",
    "start": "s46-0.1",
-   "debut": 2,
+   "debut": 0.5,
    "sat": 0.95,
    "bri": 0.95,
    "assombrir": 0.2,
-   "src": "assets/v_paie.mp4",
+   "src": "assets/v_carte_tel.mp4",
    "elements": [
     {
      "type": "texte",
@@ -1273,11 +1273,11 @@
   {
    "type": "video",
    "start": "s74-0.1",
-   "debut": 0.5,
+   "debut": 3.5,
    "sat": 0.95,
    "bri": 0.95,
    "assombrir": 0.15,
-   "src": "assets/v_famille.mp4",
+   "src": "assets/v_selfie2.mp4",
    "elements": [
     {
      "type": "texte",
@@ -1300,7 +1300,7 @@
    "sat": 0.95,
    "bri": 0.95,
    "assombrir": 0.1,
-   "src": "assets/v_baies.mp4",
+   "src": "assets/v_ecrans.mp4",
    "elements": []
   },
   {
@@ -1332,12 +1332,12 @@
   {
    "type": "video",
    "start": "s78-0.3",
-   "debut": 2,
+   "debut": 1,
    "sat": 0.95,
    "bri": 0.95,
    "assombrir": 0.15,
    "impact": true,
-   "src": "assets/v_insta.mp4",
+   "src": "assets/v_homme_tel.mp4",
    "elements": [
     {
      "type": "bandeau",
@@ -1440,11 +1440,11 @@
   {
    "type": "video",
    "start": "s86-0.1",
-   "debut": 2,
+   "debut": 3,
    "sat": 0.95,
    "bri": 0.95,
    "assombrir": 0.2,
-   "src": "assets/v_perdu.mp4",
+   "src": "assets/v_message.mp4",
    "elements": [
     {
      "type": "texte",
@@ -1501,11 +1501,11 @@
   {
    "type": "video",
    "start": "s89-0.1",
-   "debut": 4,
+   "debut": 8,
    "sat": 0.95,
    "bri": 0.95,
    "assombrir": 0.12,
-   "src": "assets/v_train_porte.mp4",
+   "src": "assets/v_message.mp4",
    "elements": []
   },
   {
@@ -1571,11 +1571,11 @@
   {
    "type": "video",
    "start": "s93-0.1",
-   "debut": 5,
+   "debut": 0.3,
    "sat": 0.95,
    "bri": 0.95,
    "assombrir": 0.15,
-   "src": "assets/v_senior.mp4",
+   "src": "assets/v_costumes.mp4",
    "elements": [
     {
      "type": "texte",
@@ -1825,11 +1825,11 @@
   {
    "type": "video",
    "start": "s107-0.1",
-   "debut": 3,
+   "debut": 7,
    "sat": 0.95,
    "bri": 0.95,
    "assombrir": 0.3,
-   "src": "assets/v_donnees.mp4",
+   "src": "assets/v_tel_table.mp4",
    "elements": [
     {
      "type": "texte",
@@ -2097,12 +2097,12 @@
   {
    "type": "video",
    "start": "s123-0.4",
-   "debut": 3,
+   "debut": 9,
    "sat": 0.95,
    "bri": 0.95,
    "assombrir": 0.15,
    "impact": true,
-   "src": "assets/v_billets.mp4",
+   "src": "assets/v_portefeuille.mp4",
    "elements": [
     {
      "type": "bandeau",
@@ -2487,11 +2487,11 @@
   {
    "type": "video",
    "start": "s148-0.1",
-   "debut": 9,
+   "debut": 8,
    "sat": 0.95,
    "bri": 0.95,
    "assombrir": 0.2,
-   "src": "assets/v_perdu.mp4",
+   "src": "assets/v_achat_tel.mp4",
    "elements": [
     {
      "type": "texte",
@@ -2515,7 +2515,7 @@
    "sat": 0.95,
    "bri": 0.95,
    "assombrir": 0.15,
-   "src": "assets/v_sofa.mp4",
+   "src": "assets/v_achat_tel.mp4",
    "elements": [
     {
      "type": "bandeau",
@@ -2528,11 +2528,11 @@
   {
    "type": "video",
    "start": "s152-0.1",
-   "debut": 4,
+   "debut": 3,
    "sat": 0.95,
    "bri": 0.95,
    "assombrir": 0.15,
-   "src": "assets/v_cartetel.mp4",
+   "src": "assets/v_carte_tel.mp4",
    "elements": [
     {
      "type": "texte",
@@ -2573,11 +2573,11 @@
   {
    "type": "video",
    "start": "s156-0.1",
-   "debut": 4,
+   "debut": 6,
    "sat": 0.95,
    "bri": 0.95,
    "assombrir": 0.2,
-   "src": "assets/v_comptes.mp4",
+   "src": "assets/v_homme_tel.mp4",
    "elements": [
     {
      "type": "texte",
@@ -2634,11 +2634,11 @@
   {
    "type": "video",
    "start": "s159-0.1",
-   "debut": 9,
+   "debut": 10,
    "sat": 0.95,
    "bri": 0.95,
    "assombrir": 0.2,
-   "src": "assets/v_insta.mp4",
+   "src": "assets/v_duo_tel.mp4",
    "elements": [
     {
      "type": "texte",
@@ -2658,11 +2658,11 @@
   {
    "type": "video",
    "start": "s161-0.4",
-   "debut": 3,
+   "debut": 1,
    "sat": 0.95,
    "bri": 0.95,
    "assombrir": 0.2,
-   "src": "assets/v_reunion.mp4",
+   "src": "assets/v_etudiant.mp4",
    "elements": [
     {
      "type": "texte",
