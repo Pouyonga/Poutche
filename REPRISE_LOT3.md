@@ -1,6 +1,6 @@
 # Reprise : lot 3 (écrit le 25 décembre 2026)
 
-**Vidéos à faire** (18 h) : V24 Tesla (ven. 26 février 2027), V28 Assurance téléphone (ven. 12 mars), V29 Œufs de Pâques et cacao (mar. 16 mars, avant Pâques le 28).
+**Vidéos à faire** (18 h) : V24 Tesla (ven. 26 février 2027), V27 Decathlon (mar. 9 mars), V29 Œufs de Pâques et cacao (mar. 16 mars, avant Pâques le 28).
 Stock prêt : V10 à V23, V25, V26, sauf V12 GiFi (autre session, ne pas toucher). Lots 1 et 2 livrés.
 
 ## Étapes, dans cet ordre
@@ -10,7 +10,8 @@ Stock prêt : V10 à V23, V25, V26, sauf V12 GiFi (autre session, ne pas toucher
 
 ## Précautions sur les sujets
 - **V24 Tesla** : la fin de V23 Coca-Cola dit « Vendredi, on ouvre les comptes de Tesla ». Garder ce sujet et cette date, ou prévenir le créateur. L'angle « la fin de la folie » est à refaire : partir de ce que perd l'automobiliste français (prix, revente, assurance), documents à l'appui.
-- **V28 Assurance** : source déjà repérée, ACPR mars 2024 (« sur 10 euros de cotisations, seuls 2 servent… ») ; voir PLAN_EDITORIAL.md. La fin de V26 n'annonce pas V28.
+- **V27 Decathlon** : la fin de V26 dit « Mardi, on ouvre les comptes de Decathlon ». Garder ce sujet et cette date. Titre actuel trop neutre (« le vrai business de… ») : en trouver un dans les deux formats de CLAUDE.md.
+- V28 Assurance téléphone (ven. 12 mars) viendra au lot 4 : source déjà repérée dans PLAN_EDITORIAL.md (ACPR, mars 2024). V27 peut l'annoncer à la fin.
 - **V29 Œufs de Pâques** : ne pas copier « L'étrange chute de Lindt » (Thibaut Dcode) ; angle = le prix payé en rayon.
 
 ## Méthode qui marche (pour économiser les crédits)
