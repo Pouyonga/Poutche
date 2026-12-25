@@ -1,0 +1,115 @@
+# Montage de la vidéo Tesla. Écrit scenes.json.
+import json
+src0=open('../13_netflix/monter.py').read()
+exec(src0[src0.index('import json'):src0.index("L=lambda d")].replace("'tele'","'volant'"))
+BO='Source : Boursorama (Reuters), 13 janvier 2023'
+LA='Source : largus.fr, 13 janvier 2023, mis à jour le 14 avril 2023'
+AS='Source : AutoScout24, 8 pays d’Europe, cité par lautomobiliste.fr, 24 mars 2025'
+TN='Source : tesla-mag.com, 19 novembre 2026'
+TI='Source : tesla-mag.com, 1er décembre 2026 (chiffres PFA)'
+TO='Source : tesla-mag.com, stock d’occasion de Tesla en France, 28 septembre 2026'
+TM='Source : tesla-mag.com, 14 novembre 2026'
+GE='Source : geotab.com, 13 janvier 2026'
+KK='Source : Tesla, rapport annuel 2025 (10-K), déposé le 29 janvier 2026, sec.gov'
+CA='Calcul : L’Envers du Business'
+pre=lambda at:kick(at,'LA PREUVE',(960,60),son='aucun')
+pg=dict(largeur=1300,hauteur=850,dy=-30); ti=dict(largeur=1500,hauteur=760,dy=-60)
+# accroche : aucun plan de plus de 4 s
+pho('s0-0.8','rouge',[am('s0-0.1','− 8 500 €',(960,200),210,son='impact')],.15)
+doc('s1-0.1','w_bourso','s1/w:perdu-0.3',[car('s1/w:seule-0.2','En une seule nuit',size=76,son='aucun'),src(BO)],hauteur=760)
+vid('s2-0.1','face',.3,[tx('s3','Sans accident.',(960,900),84,son='aucun')],.2)
+vid('s4-0.1','parknuit',4,[tx('s4','Sans rouler un kilomètre.',(960,900),84,son='aucun')],.1)
+doc('s5-0.1','w_argus1','s5/w:cinquantetrois-0.2',[car('s5/w:cinquantetrois-0.1','La veille : 53 490 €',size=66,son='aucun'),src(LA)],dy=-75)
+pho('s6-0.1','grise',[],.05)
+doc('s6/w:quarantequatre-0.3','w_bourso','s6/w:quarantequatre-0.1',[car('s6/w:quarantequatre','Le lendemain : 44 990 €',size=70),src(BO)],hauteur=760)
+vid('s7-0.1','cles',.5,[],.05)
+pho('s8-0.1','blanche',[am('s9/w:huit-0.2','8 500 € de moins',(960,150),110,son='aucun')],.15)
+pho('s10-0.1','choc2',[tx('s11/w:moins-0.2','Beaucoup moins que prévu',(960,930),76,son='aucun')],.1)
+fnd('s12-0.1','volant',[kick('s12-0.1','LES SUSPECTS',(130,240),anchor='lm'),dict(type='etapes',y=400,items=[dict(at='s13',text='La batterie'),dict(at='s14',text='L’image d’Elon Musk'),dict(at='s15',text='L’électrique en général')])],impact=True)
+doc('s16-0.1','n_page',None,[src(KK)],**pg)
+vid('s17-0.1','roue',.3,[tx('s17/w:écrite-0.2','Écrit noir sur blanc',(960,900),84,son='aucun')],.2)
+vid('s18-0.1','rue',1,[tx('s18/w:vous-0.1','Et elle vous concerne',(960,900),84,son='aucun')],.2)
+# décor
+vid('s19-0.3','dedans',.3,[ban('s19','LE DÉCOR','Est-ce vraiment moins cher ?')],.15,impact=True)
+doc('s20+0.6','w_as1_titre',None,[src(AS)],**ti)
+doc('s21-0.1','w_as1','s22/w:trentecinq-0.2',[car('s22/w:trentecinq-0.1','2024 : 35 564 €',(560,930),66,son='aucun'),car('s23/w:vingtsept-0.2','2025 : 27 600 €',(1370,930),66),src(AS)],dy=-75)
+pho('s24-0.1','choc1',[am('s24','− 7 964 €',(960,940),130,son='impact')],.15)
+doc('s26-0.1','w_nov_titre',None,[src(TN)],largeur=1600,hauteur=700)
+doc('s27+2.6','w_nov','s28-0.1',[car('s28','59 sur 60 ont baissé',size=76),src(TN+' ; prix affichés les 19 octobre et 19 novembre')],hauteur=720,dy=-75)
+vid('s29-0.1','parknuit',.5,[am('s29','− 2 600 € en médiane',(960,900),84,son='aucun')],.25)
+vid('s30-0.1','bmw',1,[tx('s31/w:direction-0.2','La direction est claire',(960,900),80,son='aucun')],.3)
+# suspect 1
+chap(1,'s32','La batterie ?')
+vid('s34-0.1','trappe',.5,[],.05)
+vid('s36-0.1','prise',.5,[],.05)
+doc('s37-0.1','w_geo_titre',None,[car('s38/w:vingtdeux-0.2','Plus de 22 700 voitures suivies',size=62,son='aucun'),src(GE)],largeur=1500,hauteur=760,dy=-60)
+doc('s39-0.1','w_geo','s39/w:deux-0.3',[car('s39/w:deux-0.1','− 2,3 % par an',size=80),src(GE+' ; moyenne, toutes marques')],largeur=1400,hauteur=640)
+fnd('s40-0.1','volant',[dict(type='barres',at='s40-0.1',y=400,kicker='CAPACITÉ DE LA BATTERIE, MOYENNE',title='Elle vieillit lentement',decimals=0,items=[dict(at='s40',decimals=0,value=100,unit=' %',label='Neuve',color='clair'),dict(at='s40/w:quatrevingtdeux-0.3',decimals=0,value=82,unit=' %',label='Après 8 ans')]),src('Source : geotab.com (81,6 % après huit ans, projection)')])
+vid('s43-0.1','leaf',1,[tx('s43/w:pas-0.1','Pas 8 000 € en une nuit',(960,900),76,son='aucun')],.25)
+# suspect 2
+chap(2,'s45','L’image d’Elon Musk ?')
+vid('s47-0.1','dedans',4.6,[],.05)
+doc('s48-0.1','w_as4','s48/w:vague-0.2',[car('s48/w:vague-0.1','« une vague de communication négative »',size=56),src(AS)],dy=-75)
+pho('s49-0.1','ecran',[tx('s50/w:dates-0.2','Regardez les dates',(960,900),84,son='aucun')],.25)
+fnd('s51-0.1','volant',[dict(type='etapes',y=400,items=[dict(at='s51',text='Janvier 2023 : première grande baisse'),dict(at='s52',text='Janvier 2025 : il entre au gouvernement')]),kick('s51-0.1','L’ORDRE DES FAITS',(130,240),anchor='lm'),src('Sources : largus.fr et lautomobiliste.fr')])
+vid('s53-0.1','concession',.5,[tx('s53/w:revenus-0.2','Les clients sont revenus',(960,900),80,son='aucun')],.2)
+doc('s54-0.1','w_immat','s54/w:mille-0.2',[car('s54/w:mille','Novembre 2025 : 1 591',(560,900),60,son='aucun'),car('s55/w:neuf','Novembre 2026 : 9 211',(1360,900),60),src(TI+' ; voitures neuves, France')],largeur=1750,hauteur=560)
+vid('s56-0.1','face',3.9,[am('s56','× 5,8',(960,890),150,son='aucun')],.3)
+vid('s58-0.1','nuitv2',2,[tx('s58/w:baissent-0.2','L’occasion baisse encore',(960,900),80,son='aucun')],.2)
+# suspect 3
+chap(3,'s60','L’électrique en général ?')
+vid('s62-0.1','bleue',1,[],.05)
+doc('s64-0.1','w_as3','s64/w:sept-0.2',[car('s64/w:sept','Toutes marques : − 7,3 %',size=68,son='aucun'),src(AS)],dy=-75)
+doc('s65-0.1','w_as2','s66-0.1',[car('s66','Tesla : − 18,3 %',size=80),src(AS)],dy=-75)
+fnd('s67-0.1','volant',[dict(type='barres',at='s67-0.1',y=400,kicker='PRIX DE L’OCCASION, FÉVRIER 2024 À FÉVRIER 2025',title='La baisse : plus du double',decimals=1,items=[dict(at='s67',decimals=1,value=7.3,unit=' %',label='Toutes les électriques',color='clair'),dict(at='s67+0.5',decimals=1,value=18.3,unit=' %',label='Tesla')]),src(AS)])
+vid('s71-0.1','roue',3.2,[am('s72/w:Tesla-0.2','Tesla décide, seule',(960,900),84,son='impact')],.25)
+# bascule
+vid('s73-0.3','tunnel',.3,[tx('s73/w:nuit-0.3','Cette nuit de janvier',(960,900),84,son='aucun')],.2,impact=True)
+doc('s74+0.4','w_argus1_titre',None,[src(LA)],largeur=1500,hauteur=700)
+doc('s75+0.6','w_argus2','s76-0.1',[car('s76-0.05','Avril 2023 : 41 990 €',size=70,son='aucun'),src(LA)],hauteur=720,dy=-75)
+fnd('s77-0.1','volant',[dict(type='barres',at='s77-0.1',y=400,kicker='MODEL 3 PROPULSION NEUVE, FRANCE',title='− 11 500 € en trois mois',decimals=0,items=[dict(at='s77',decimals=0,value=53490,unit=' €',label='Fin 2022',color='clair'),dict(at='s77+0.4',decimals=0,value=44990,unit=' €',label='13 janvier 2023'),dict(at='s77+0.8',decimals=0,value=41990,unit=' €',label='14 avril 2023')]),src(LA)])
+doc('s78-0.1','w_argus3','s78/w:revenait-0.2',[car('s79-0.1','Montés, puis redescendus',size=68,son='aucun'),src(LA)],hauteur=720,dy=-75)
+vid('s80-0.1','avion2',2,[tx('s80','Comme un billet d’avion',(960,900),84,son='aucun')],.15)
+vid('s82-0.1','concession',5.2,[tx('s82/w:remise-0.2','Une remise, en silence',(960,900),76,son='aucun')],.2)
+vid('s83-0.1','bureau',1,[tx('s83/w:public-0.2','Chez Tesla : un prix public',(960,900),80,son='aucun')],.25)
+vid('s85-0.1','bmw2',2,[],.0,bri=1.3)
+pho('s86-0.1','rougerue',[tx('s86/w:neuve','Neuve : 42 000 €',(560,900),76,son='aucun'),am('s87-0.1','La vôtre : moins',(1370,900),76)],.25)
+# preuve
+fnd('s88-0.3','volant',[am('s88','LA PREUVE',(960,540),200,son='impact')],impact=True)
+doc('s89-0.1','n_page',None,[pre('s89-0.1'),src(KK)],**{**pg,'hauteur':840,'dy':20})
+vid('s91-0.1','face',2,[tx('s91/w:loue-0.2','Ses voitures en location',(960,900),80,son='aucun')],.25)
+doc('s92-0.1','n_fact','s94-0.1',[pre('s92-0.1'),car('s94','« le prix des voitures neuves »',size=66),src(KK+' ; traduit de l’anglais')],largeur=1600,hauteur=640)
+doc('s95-0.1','n_resid','s98-0.1',[pre('s95-0.1'),car('s97-0.05','« Nous avons ajusté nos prix »',(960,915),62,son='aucun',out='s98-0.1'),car('s98','« peut affecter la valeur résiduelle »',size=62),src(KK+' ; traduit de l’anglais')],largeur=1600,hauteur=660)
+pho('s99-0.1','grise',[am('s99','La valeur résiduelle',(960,800),92,son='aucun'),tx('s100/w:prix-0.2','= le prix à la revente',(960,920),76,'bold',son='aucun')],.35)
+vid('s101-0.1','avenue',3,[tx('s102','La vôtre est la même',(960,900),84,son='aucun')],.2)
+doc('s103-0.1','n_ca','s104/w:ventes-0.2',[pre('s103-0.1'),car('s104/w:soixantedixhuit-0.2','2023 : 78,5 milliards $',(560,900),58,son='aucun'),car('s104/w:moins-0.2','2025 : 65,8 milliards $',(1370,900),58),src(KK)],largeur=1800,hauteur=600)
+vid('s105-0.1','billet',4,[tx('s105/w:cher-0.2','Tesla y perd aussi',(960,900),80,son='aucun')],.25)
+vid('s106-0.1','aube',2,[tx('s107/w:pas-0.2','Ce n’est pas la route',(960,900),84,son='aucun')],.2)
+pho('s108-0.1','rouge',[tx('s108/w:prix-0.2','C’est le prix de la neuve',(960,190),96,son='impact')],.25)
+# calcul
+pho('s110-0.3','blanche',[ban('s110','LE CALCUL','Nadia et Thomas, la même Model 3')],.2,impact=True)
+fnd('s112-0.1','volant',[dict(type='tableau',at='s112-0.1',kicker='MODEL 3 PROPULSION, LA MÊME VOITURE',title='Ce qu’ils ont payé',premiere=.4,hauteur=130,y=410,colonnes=['','Prix','Bonus','Payé'],lignes=[dict(at='s112',cells=['Nadia, décembre 2022','53 490 €','0 €','53 490 €']),dict(at='s115',cells=['Thomas, avril 2023','41 990 €','− 5 000 €','36 990 €'],fort=True)]),src(LA+' ; prix catalogue, version de base')])
+doc('s117-0.1','w_argus4','s118-0.1',[car('s118','36 990 €, bonus déduit',size=70,son='aucun'),src(LA)],hauteur=720,dy=-75)
+doc('s119-0.1','w_med','s120/w:trente-0.3',[car('s120/w:trente-0.1','Environ 30 000 €',size=76,son='aucun'),src(TM+' ; médiane des Model 3 de 2023, toutes versions')],hauteur=660)
+fnd('s121-0.1','volant',[dict(type='barres',at='s121-0.1',y=400,kicker='REVENTE À 30 000 €, POUR LES DEUX',title='Ce qu’ils ont perdu',decimals=0,items=[dict(at='s121',decimals=0,value=6990,unit=' €',label='Thomas',color='clair'),dict(at='s122',decimals=0,value=23490,unit=' €',label='Nadia')]),src(CA+' ; hypothèse : même revente à 30 000 €')])
+vid('s123-0.1','parktoit',.5,[tx('s125','4 mois d’écart',(960,900),90,son='aucun')],.25)
+pho('s126-0.1','choc3',[am('s126/w:seize-0.2','16 500 €',(960,920),170,son='ching')],.2)
+# honnêteté
+vid('s127-0.1','vite',1,[tx('s128/w:heureux-0.3','Des heureux aussi',(960,900),84,son='aucun')],.15)
+vid('s130-0.1','leaf',4.5,[],.05)
+vid('s131-0.1','conduit',2,[am('s132/w:moment-0.2','C’est le moment',(960,900),96,son='aucun')],.2)
+# gestes
+fnd('s133-0.1','volant',[tx('s133','3 gestes avant de signer',(960,540),110,son='impact')],impact=True)
+vid('s134-0.1','bleue',6.5,[ban('s134','GESTE N° 1','Regardez d’abord le prix de la neuve')],.15)
+doc('s136-0.1','w_occ','s136/w:trentesix-0.2',[car('s136/w:trentesix-0.1','Neuve : dès 36 990 €',size=70,son='aucun'),src(TO+' ; avant prime CEE')],hauteur=720,dy=-75)
+doc('s137-0.1','w_occ2','s137/w:trente-0.2',[car('s137/w:trente-0.1','Occasion : 31 300 € (médiane)',size=66,son='aucun'),src(TO)],hauteur=720,dy=-75)
+vid('s138-0.1','cles',4.5,[ban('s138','GESTE N° 2','La location : vous rendez les clés')],.15)
+vid('s142-0.1','signature',1,[tx('s142/w:kilomètres-0.2','Kilomètres et remise en état',(960,900),72,son='aucun')],.2)
+vid('s143-0.1','trappe',9,[ban('s143','GESTE N° 3','Un certificat de santé de la batterie')],.15)
+vid('s145-0.1','prise',3.5,[tx('s145/w:argument-0.2','Votre meilleur argument',(960,900),76,son='aucun')],.2)
+vid('s146-0.3','aube',12,[tx('s146/w:roule-0.2','Quand elle roule.',(960,900),84,son='aucun')],.2)
+vid('s147-0.1','reveil',.5,[am('s147/w:pendant-0.2','Ou pendant que vous dormez.',(960,900),80,son='impact')],.15)
+pho('s148-0.1','rougerue',[tx('s148/w:achetezvous-0.2','Acheter ou louer ?',(960,900),96,son='aucun')],.25)
+vid('s150-0.4','nuitv2',10,[tx('s150','Mardi : Uber Eats',(960,900),90,son='aucun')],.2)
+json.dump(dict(accent=[255,72,72],scenes=S),open('scenes.json','w'),ensure_ascii=False,indent=1)
+print(len(S),'plans')
