@@ -5,3 +5,4 @@
 4. Vérifier que Netflix sort bien le 19 janvier (dernier paragraphe).
 Les clips (mp4), la voix et `sec/` ne sont pas dans le dépôt : les clips viennent de Pexels (3929080, 7308228, 7018667, 6169086, 4440956, 4477613) ; études EY 2025 et 2026 en PDF sur ey.com.
 5. Dans un nouveau conteneur : `tar xzf reserve.tar.gz` remet les 6 clips et la voix déjà payée ; supprimer reserve.tar.gz une fois la vidéo livrée.
+6. Rythme : appliquer la règle de `fabrique/FICHE.md` (partie 2), avec `tempo` à 1.06 et des pauses plus courtes dans `ecrire.py`. Cela ne relance pas la génération des paragraphes inchangés (cache).

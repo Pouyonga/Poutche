@@ -19,9 +19,10 @@ Noter chaque chiffre avec sa ligne exacte dans `SCRIPT.md`.
 ## 2. Script
 `script.json` :
 ```json
-{"voice_id": "998HqMPADqk0al83Y4Uy", "model_id": "eleven_v3", "voice_settings": {"stability": 0.0, "similarity_boost": 0.85, "use_speaker_boost": true}, "paragraphs": ["[dramatic] Accroche…", "Paragraphe 2…"], "pauses": [0.7, 0.5]}
+{"voice_id": "998HqMPADqk0al83Y4Uy", "model_id": "eleven_v3", "voice_settings": {"stability": 0.0, "similarity_boost": 0.85, "use_speaker_boost": true}, "tempo": 1.06, "paragraphs": ["[dramatic] Accroche…", "Paragraphe 2…"], "pauses": [0.9, 0.35]}
 ```
 Voix de la chaîne : « Maxime », la voix du créateur (aussi le réglage par défaut de `voix.py`), jamais une autre. Balises de jeu (`[dramatic]`, `[whispers]`, `[curious]`, `[pause]`) seulement aux moments forts. Vouvoiement partout.
+**Rythme (validé par le créateur le 25 décembre 2026, pour les nouvelles vidéos)** : `"tempo": 1.06` ; pauses ordinaires de 0,3 à 0,4 s, pauses longues (0,8 à 1,2 s) seulement juste avant une révélation ; dans les calculs, dire le résultat et montrer le détail à l'écran. Viser 175 à 185 mots/min et ne jamais descendre sous 150 sur une minute entière. Le style reportage reste. Les vidéos déjà livrées ne sont pas refaites.
 Écrire les nombres en toutes lettres quand la prononciation compte (« dix milliards »). Un paragraphe correspond à une respiration ; viser 2 000 à 2 500 mots (12 à 15 min) si les documents le permettent, moins sinon ; jamais de remplissage.
 Plan : fait daté et énigme (première minute), contexte, 2 ou 3 faux suspects avec un document chacun, un calcul personnel (deux profils de Français, hypothèses affichées), réponse dans le dernier quart, ce que ça change pour le spectateur.
 
