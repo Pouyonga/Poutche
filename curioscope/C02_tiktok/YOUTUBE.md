@@ -20,19 +20,22 @@ Chapitres
 4:14 La réponse
 
 Sources
-Citizen Lab (université de Toronto), « TikTok and Douyin Explained », mars 2021
-TikTok Newsroom, « The Truth About TikTok », avril 2023
-TikTok Newsroom, annonce de la société américaine TikTok USDS, 23 janvier 2026
-Centre d'aide de TikTok, « Temps d'écran »
-Snopes, « Is TikTok Banned in China? », mars 2023
-Freedom House, « Freedom on the Net 2024 : China »
-MIT Technology Review, 8 mars 2023
-Siècle Digital, 20 septembre 2021
-BBC News, 7 juillet 2020
-Engadget, 23 janvier 2026
-Wikipédia (anglais), article « TikTok »
+Citizen Lab (université de Toronto), « TikTok and Douyin Explained », mars 2021 : https://citizenlab.ca/2021/03/tiktok-and-douyin-explained/
+TikTok Newsroom, « The Truth About TikTok », avril 2023 : https://newsroom.tiktok.com/en-us/the-truth-about-tiktok
+TikTok Newsroom, annonce de la société américaine TikTok USDS, 23 janvier 2026 : https://newsroom.tiktok.com/en-us/announcement-from-the-new-tiktok-usds-joint-venture-llc
+Centre d'aide de TikTok, « Temps d'écran » : https://support.tiktok.com/fr/account-and-privacy/account-information/screen-time
+Snopes, « Is TikTok Banned in China? », mars 2023 : https://www.snopes.com/fact-check/is-tiktok-banned-in-china/
+Freedom House, « Freedom on the Net 2024 : China » : https://freedomhouse.org/country/china/freedom-net/2024
+MIT Technology Review, 8 mars 2023 : https://www.technologyreview.com/2023/03/08/1069527/china-tiktok-douyin-teens-privacy/
+Siècle Digital, 20 septembre 2021 : https://siecledigital.fr/2021/09/20/bytedance-limite-temps-ecran-enfants-chine/
+BBC News, 7 juillet 2020 : https://www.bbc.com/news/technology-53319955
+Engadget, 23 janvier 2026 : https://www.engadget.com/big-tech/tiktok-finalizes-deal-for-its-us-entity-010543484.html
+Wikipédia (anglais), article « TikTok » : https://en.wikipedia.org/wiki/TikTok
 
 Une nouvelle question chaque mercredi et chaque samedi à 17 h.
+Images d'illustration : Mixkit.
+
+#tiktok #chine #pourquoi
 
 **Tags** : tiktok, douyin, tiktok chine, pourquoi tiktok n'existe pas en chine, bytedance, chine, tiktok interdit, réseaux sociaux, culture générale, curioscope, pourquoi
 
