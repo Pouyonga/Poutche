@@ -18,6 +18,11 @@ def bande(im,t,bg,fg,zm=172):
 def cadre(src,b,bri,sat,con=1.12,f=.45):
     i=Image.open(src).convert('RGB').crop(b).resize((W,H),Image.LANCZOS).filter(ImageFilter.UnsharpMask(2,60,2)); i=ImageEnhance.Contrast(ImageEnhance.Color(ImageEnhance.Brightness(i).enhance(bri)).enhance(sat)).enhance(con)
     y,x=np.mgrid[-1:1:H*1j,-1:1:W*1j]; return Image.fromarray((np.asarray(i)*(1-f*np.clip(x**2*.7+y**2*.6-.2,0,1))[...,None]).astype(np.uint8))
-A=cadre('fond_canape.png',(660,170,1810,817),.92,1.3); A=plaque(A,655,40,520,-2); bande(A,'EN PLEINE SÉANCE',JA,NO).save('V08-miniature-A.jpg',quality=94)
+def bloc(im,lignes,z,cx,y,bg,fg,pad=34):  # bandeau sur plusieurs lignes, pour laisser libre le coin de la durée YouTube (x > 985 et y > 508)
+    f=F(z); w=int(max(f.getlength(t) for t in lignes))+2*pad; lh=int(z*1.08); h=lh*len(lignes)+int(z*.2)
+    b=Image.new('RGBA',(w,h),bg+(255,)); d=ImageDraw.Draw(b)
+    for i,t in enumerate(lignes): d.text((w//2,int(z*.1)+lh*i+lh//2+int(z*.05)),t,font=f,fill=fg,anchor='mm')
+    b=ImageOps.expand(b,3,(0,0,0,0)).rotate(1.6,expand=True,resample=Image.BICUBIC); assert y+b.height<=508,y+b.height; return colle(im,b,cx-b.width//2,y)
+A=cadre('fond_canape.png',(660,170,1810,817),.92,1.3); A=plaque(A,655,8,520,-2); bloc(A,['EN PLEINE','SÉANCE'],112,935,220,JA,NO).save('V08-miniature-A.jpg',quality=94)
 b=Image.open('fond_salle.png').size; B=cadre('fond_salle.png',(0,int(b[1]*.02),int(b[0]*.98),int(b[1]*1.0)),.85,1.25); B=plaque(B,300,36,600,0); bande(B,'OÙ SONT-ILS ?',RO,BL).save('V08-miniature-B.jpg',quality=94)
 C=cadre('../assets/facade_orange.jpg',(90,15,1700,921),1.08,1.3); bande(C,'PAYER POUR RIEN ?',JA,NO).save('V08-miniature-C.jpg',quality=94)
