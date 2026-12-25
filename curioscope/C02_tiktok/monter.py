@@ -1,0 +1,95 @@
+import json
+S=[];Y='ambre'
+def sc(start,type='video',src=None,els=(),**k):
+    d=dict(start=start,type=type)
+    if src: d['src']='assets/'+src
+    d.update(k); d['elements']=list(els); S.append(d); return d
+def V(start,src,*els,**k): return sc(start,'video',src+'.mp4',els,**k)
+def Fd(start,*els,**k): return sc(start,'fond',None,els,**k)
+def D(start,src,ent,fr,source,**k):
+    els=[]
+    if fr: els.append(dict(type='cartouche',at=ent or start,text=fr,pos=[960,k.pop('yfr',935)],size=k.pop('sfr',46)))
+    if source: els.append(dict(type='source',text=source))
+    k={'largeur':1560,'hauteur':800,'dy':-40,**k}
+    if ent: k['entourer']=ent
+    return sc(start,'doc',src+'.png',els,**k)
+def T(at,text,pos=(960,540),size=90,color='blanc',**k): return dict(type='texte',at=at,text=text,pos=list(pos),size=size,color=color,weight='black',**k)
+def lou(at,x=560,h=800,**k): return dict(type='perso',nom='lou',at=at,pos=[x,1090],hauteur=h,parle=True,**k)
+def globi(at,x=1340,h=460,y=900,**k): return dict(type='perso',nom='globi',at=at,pos=[x,y],hauteur=h,phase=1.3,**k)
+def tel(at,*items,**k): return dict(type='telephones',at=at,items=list(items),**k)
+def it(x,at,label,clips,couleur=Y,**k): return dict(x=x,at=at,label=label,couleur=couleur,clips=[[c[0],f'assets/{c[1]}.mp4',c[2]] for c in clips],**k)
+B=[37,220,225]; RG=[255,86,96]
+ban=lambda at,k,t:dict(type='bandeau',at=at,kicker=k,title=t)
+
+# --- ouverture
+V('s0','u_femme',T('s0/w:TikTok','TikTok en Chine ?',(960,900),96,Y),debut=1)
+D('s1','d_snopes0','s1+0.15','« introuvable dans le magasin d’applications chinois »','Source : Snopes, 23 mars 2023',zoom_hl=1.35)
+V('s2','m31061',T('s2/w:chinoise','Une entreprise chinoise',(960,900),84),debut=0)
+V('s3','m30977',T('s3','Pourquoi les Chinois ne l’ont pas ?',(960,560),86,Y),assombrir=.35)
+Fd('s4',tel('s4',it(560,'s4','Toi',[['s4','m42315',1]],B),it(1360,'s5','En Chine',[['s5','u_femme_v',5]],RG,eteint='s8/w:vingt-deux',heure='22:00')),T('s5','≠',(960,540),200,Y))
+V('s9','m22760',T('s9+0.2','Recherche bloquée',(960,540),110,RG),assombrir=.45)
+V('s10','m12741',T('s10/w:troisième','Un 3e TikTok ?',(960,540),130,Y),assombrir=.25)
+Fd('s12',lou('s12+0.05'),globi('s13'),T('s12+0.1','Lou',(560,150),70,Y),T('s13','Globi',(1340,300),70,Y))
+# --- 1. le jumeau
+sc('s15','photo','carte_douyin.png',[ban('s15+0.2','Septembre 2016','Tout commence à Pékin')],impact=True,zoom=[1.0,1.9],centre=[[.5,.45],[.75,.37]],sat=1.1,bri=1.1)
+V('s16/w:lance','m11433',T('s17','Douyin',(960,540),170,Y),assombrir=.3)
+V('s18','m28609',dict(type='compteur',at='s18/w:atteint',value=100,suffix=' millions',pos=[960,500],size=190,color=Y),T('s18/w:millions','d’utilisateurs en un an',(960,660),64),assombrir=.45)
+D('s19','d_wk2','s20','« La Chine, c’est seulement un cinquième des internautes »','Citation de Zhang Yiming, fondateur de ByteDance (Wikipédia, article TikTok)',zoom_hl=1.3)
+Fd('s21',dict(type='repartition',at='s21',kicker='À l’époque',title='Les internautes du monde',total=5,unit=' sur 5',items=[dict(label='En Chine : Douyin (2016)',value=1,at='s21+0.3',color=RG),dict(label='Ailleurs : TikTok (2017)',value=4,at='s21/w:deux',color=B)]))
+Fd('s22',tel('s22',it(960,'s22','TikTok',[['s22','m42308',3]],B)),globi('s22+0.3',x=1500,h=420,content=True))
+Fd('s24',dict(type='tableau',at='s24',kicker='Deux frères',title='Qui est né le premier ?',colonnes=['Application','Naissance','Pour qui ?'],premiere=.34,lignes=[dict(cells=['Douyin, l’aîné','septembre 2016','la Chine'],at='s24/w:Douyin',fort=True),dict(cells=['TikTok, le petit frère','septembre 2017','l’étranger'],at='s24/w:TikTok')],y=470,hauteur=130))
+D('s25','d_cl1','s26','Une version différente, « pour les marchés hors de Chine »','Source : Citizen Lab, université de Toronto, mars 2021',zoom_hl=1.12)
+V('s27','m34478',debut=3)
+V('s27/w:Chinoise','u_femme',debut=9)
+Fd('s28',tel('s28',it(560,'s28','TikTok',[['s28','m42315',7]],B),it(1360,'s28','Douyin',[['s28','m28611',0]],RG)),T('s28/w:deux#2','2',(960,480),200,Y),T('s28/w:mondes','mondes',(960,640),70,Y))
+# --- 2. la loi
+V('s29','m4891',ban('s29+0.3','La vraie question','Pourquoi pas une seule application ?'),impact=True)
+V('s30','m13312',T('s30/w:interdit','TikTok interdit ?',(960,500),110),T('s32','Pas prouvé.',(960,660),120,Y),debut=2,assombrir=.4)
+D('s33','d_snopes','s33/w:aucune','« aucune preuve officielle » que la Chine ait interdit TikTok','Source : Snopes, 23 mars 2023',zoom_hl=1.12)
+D('s34','d_tiktok_titre',None,None,'Source : TikTok, 17 avril 2023')
+D('s34/w:application','d_tiktok','s34/w:application+0.6','« TikTok, qui n’est pas disponible en Chine continentale »','Source : TikTok, 17 avril 2023',zoom_hl=1.12)
+V('s35','m31010',T('s35/w:loi','La loi',(960,540),180,Y),assombrir=.3)
+Fd('s36',dict(type='etapes',at='s36',y=330,items=[dict(text='Un utilisateur publie une vidéo',at='s36+0.2',n='1'),dict(text='L’application est responsable',at='s36/w:responsable',n='2'),dict(text='Elle doit filtrer et retirer',at='s37/w:filtrer',n='3')]),globi('s36+0.3',x=1560,h=420,y=780))
+D('s38','d_fh','s38+0.3','Presque tous les grands réseaux étrangers sont bloqués','Source : Freedom House, Freedom on the Net 2024',zoom_hl=1.12)
+V('s39','m31510',T('s39/w:seule','1 application pour la planète ?',(960,540),92),assombrir=.3)
+Fd('s40',dict(type='tableau',at='s40',kicker='Le dilemme',title='Avec une seule application',colonnes=['Choix','Conséquence'],premiere=.45,lignes=[dict(cells=['Règles chinoises','pour tout le monde'],at='s40/w:règles'),dict(cells=['Règles d’ailleurs','fermée en Chine'],at='s40/w:porte'),dict(cells=['Deux applications','chacun ses règles'],at='s41',fort=True)],y=450,hauteur=130))
+D('s42','d_cl2_titre',None,None,'Source : Citizen Lab, université de Toronto, mars 2021')
+D('s43/w:tapé','d_cl2','s44','Douyin bloque certains mots, TikTok « aucun de ceux testés »','Source : Citizen Lab, université de Toronto, mars 2021',zoom_hl=1.2)
+V('s45','m7863',T('s45','Mots testés, bloqués sur TikTok',(960,420),66),T('s46','0',(960,610),240,Y),assombrir=.5)
+# --- 3. les enfants
+V('s47','m35954',ban('s47+0.3','La grande différence','Les enfants'),impact=True,debut=6)
+V('s48','u_shanghai',T('s48/w:treize','Tu as 13 ans',(960,480),120,Y),T('s48/w:Shanghai','à Shanghai',(960,630),90),debut=2,assombrir=.15)
+D('s49','d_mit4','s49/w:mode','« mode adolescent obligatoire avant 14 ans » (2021)','Source : MIT Technology Review, 8 mars 2023',zoom_hl=1.12)
+Fd('s50',tel('s50',it(520,'s50','Douyin, 13 ans',[['s50','m4719',2]],RG,eteint='s51/w:vingt-deux',heure='22:00')),dict(type='compteur',at='s50/w:quarante',value=40,suffix=' min',pos=[1330,400],size=210,color=Y),T('s50/w:jour','par jour',(1330,545),70),T('s51/w:vingt-deux','Coupé de 22 h à 6 h',(1330,740),78,RG))
+Fd('s53',tel('s53',it(520,'s53','Mode jeunesse',[['s53','m4719',6],['s54/w:expositions','m31010',2],['s54/w:lhistoire','m28612',1],['s54/w:beaux','m20806',0],['s55/w:farces','m42308',9]],RG,barre='s55/w:écartées')),T('s54/w:expériences','Expériences',(1330,330),76),T('s54/w:expositions','Expositions',(1330,460),76),T('s54/w:lhistoire','Histoire',(1330,590),76),T('s54/w:paysages','Paysages',(1330,720),76),T('s55/w:farces','Farces ✗',(1330,850),76,RG))
+V('s56','m39789',T('s56','Et toi ?',(420,300),130,Y),debut=3)
+D('s57','d_aide','s57/w:limite','13 à 17 ans : 1 heure, réglée par défaut','Source : centre d’aide de TikTok, consulté le 25 décembre 2026',zoom_hl=1.12)
+Fd('s58',dict(type='tableau',at='s58',kicker='Comparaison',title='La limite chez les plus jeunes',colonnes=['','Douyin (moins de 14 ans)','TikTok (13 à 17 ans)'],premiere=.24,lignes=[dict(cells=['Par jour','40 minutes','1 heure'],at='s58+0.1'),dict(cells=['Nuit','coupé 22 h - 6 h','pas de coupure'],at='s58+0.5'),dict(cells=['On peut l’enlever ?','non','oui'],at='s58/w:lenlever',fort=True)],y=470,hauteur=120))
+D('s59','d_sd1_titre',None,None,'Source : Siècle Digital, 20 septembre 2021')
+V('s60','m47002',T('s60/w:parents','Le téléphone des parents…',(960,900),80),debut=8)
+# --- 4. la théorie
+V('s61','m31029',ban('s61+0.3','La théorie','Des épinards pour eux, l’opium pour nous ?'),impact=True)
+D('s61/w:épinards','d_mit1','s61/w:lopium','« la version épinards » chez eux, « la version opium » pour le monde','Tristan Harris, cité par MIT Technology Review, 8 mars 2023',zoom_hl=1.12)
+V('s62/w:ancien','m43385',debut=1)
+D('s64','d_mit1_titre',None,None,'Source : MIT Technology Review, 8 mars 2023')
+D('s65','d_mit3','s65/w:pression','La différence : « la rapidité et la force » du contrôle de l’État','Source : MIT Technology Review, 8 mars 2023',zoom_hl=1.12)
+V('s66','m42111',T('s67/w:télécommande','C’est l’État qui décide',(960,540),110,Y),assombrir=.35)
+V('s68','m28616',T('s68','Pour les enfants',(960,460),80),T('s69','et pour les adultes',(960,590),80,Y),assombrir=.35)
+# --- 5. Hong Kong, États-Unis
+sc('s70','photo','carte_hk.png',[],impact=True,zoom=[1.0,1.35],centre=[[.5,.5],[.56,.58]],sat=1.1,bri=1.1)
+V('s71/w:Chine','m31090',ban('s71/w:Chine','Juillet 2020','Une loi sur la sécurité nationale'))
+D('s72','d_bbc','s72/w:annonce','TikTok annonce son départ de Hong Kong','Source : BBC, 7 juillet 2020',zoom_hl=1.35)
+Fd('s73',globi('s73',x=960,h=600,y=960),T('s73','Et le 3e TikTok ?',(960,190),100,Y))
+sc('s74','photo','carte_monde.png',[],zoom=[1.5,2.3],centre=[[.35,.38],[.23,.34]],sat=1.1,bri=1.1)
+V('s76/w:mette','m23219',T('s76/w:données','Les données des Américains',(960,540),90),assombrir=.35)
+D('s77','d_us1_titre',None,None,'Source : TikTok, 23 janvier 2026')
+Fd('s77/w:contrôlée',dict(type='repartition',at='s77/w:contrôlée',kicker='Janvier 2026',title='À qui est le TikTok américain ?',total=100,unit=' %',decimals=1,items=[dict(label='Investisseurs non chinois',value=80.1,at='s77/w:contrôlée+0.3',color=B),dict(label='ByteDance',value=19.9,at='s78',color=RG)]))[ 'elements'].append(dict(type='source',text='Source : Engadget, 23 janvier 2026'))
+D('s79','d_us1','s79/w:réentraîné','L’algorithme est réentraîné avec les données américaines','Source : TikTok, 23 janvier 2026',zoom_hl=1.12)
+sc('s80','photo','carte_monde.png',[],zoom=[1.05,1.3],centre=[[.5,.4],[.5,.38]],sat=1.1,bri=1.1)
+# --- réponse
+Fd('s83',tel('s83',it(560,'s83','Toi',[['s83','m42316',2]],B),it(1360,'s83','En Chine',[['s83','m11166',5]],RG)),T('s83','≠',(960,540),200,Y))
+V('s84','m28000',T('s84/w:tour','Une vidéo n’a pas de frontières…',(960,540),80),debut=2,assombrir=.2)
+V('s85','m20806',T('s85/w:lois','… les lois, si.',(960,540),130,Y),assombrir=.25)
+Fd('s86',lou('s86',x=480),globi('s86+0.3',x=1500,h=300,y=1040),T('s87/w:quarante','40 minutes par jour',(1260,330),84,Y),T('s87/w:quatorze','avant 14 ans',(1260,440),64),T('s87/w:bonne','Bonne idée ?',(1260,570),70),T('s87/w:sévère','Trop sévère ?',(1260,670),70))
+V('s89','m28902',globi('s89+0.2',x=1560,h=380,y=980,content=True),T('s89+0.3','La prochaine fois',(960,170),64),T('s89/w:lannée','Pourquoi le 1er janvier ?',(960,290),96,Y),assombrir=.2)
+json.dump(dict(accent=[255,210,63],fond=[16,38,74],rendu=dict(sat=1.08,con=1.05,bri=1.0),vignette=90,grain=.02,fondu=.3,musique=dict(serie=2,plan=[[0,'tension'],['s15','enquete'],['s47','tension'],['s70','enquete'],['s83','conclusion']]),scenes=S),open('scenes.json','w'),ensure_ascii=False,indent=1)
