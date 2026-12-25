@@ -2361,39 +2361,6 @@
      "weight": "black"
     }
    ]
-  },
-  {
-   "start": "s173",
-   "type": "video",
-   "src": "assets/m2850.mp4",
-   "debut": 4,
-   "assombrir": 0.4,
-   "elements": [
-    {
-     "type": "texte",
-     "at": "s173/w:Là-bas",
-     "text": "« Là-bas »",
-     "pos": [
-      960,
-      480
-     ],
-     "size": 170,
-     "color": "ambre",
-     "weight": "black"
-    },
-    {
-     "type": "texte",
-     "at": "s174",
-     "text": "Dimanche",
-     "pos": [
-      960,
-      650
-     ],
-     "size": 70,
-     "color": "blanc",
-     "weight": "black"
-    }
-   ]
   }
  ]
 }

@@ -133,6 +133,5 @@ D('s166','d_27','s166/w:classement-1','La version de 1974, n° 27 aux États-Uni
 V('s167',40601,debut=0)
 Fd('s168',T('s168+0.1','Pas ceux qui restent.',(960,430),80),T('s169','Ceux qui s’en vont',(960,570),110,Y),T('s170','et qui aiment quand même.',(960,700),72))
 V('s171',50325,T('s171/w:Dolly','Dolly ?',(420,900),120,Y),T('s171/w:Whitney','Whitney ?',(1450,900),120,Y),debut=2)
-V('s173',2850,T('s173/w:Là-bas','« Là-bas »',(960,480),170,Y),T('s174','Dimanche',(960,650),70),debut=4,assombrir=.4)
 json.dump(dict(accent=[255,150,170],musique=dict(serie=1,plan=[[0,'tension'],['s21','enquete'],['s74','tension'],['s110','enquete'],['s146','conclusion']]),scenes=S),open('scenes.json','w'),ensure_ascii=False,indent=1)
 json.dump(M,open('mixkit.json','w'),indent=1)

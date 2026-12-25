@@ -1,4 +1,4 @@
-voix : 448.4 s, 175 phrases
+voix : 442.3 s, 173 phrases
 s0      0.76  Mille neuf cent soixante-treize, Nashville.
 s1      3.23  Un homme pleure dans son bureau.
 s2      4.82  En face de lui, une jeune femme de vingt-sept ans vient de lui chanter
@@ -172,5 +172,3 @@ s169  431.53  C'est celle de ceux qui s'en vont…
 s170  433.59  et qui aiment quand même.
 s171  434.98  Et vous, quelle version vous touche le plus : celle de Dolly, ou celle
 s172  438.60  Dites-le en commentaire.
-s173  440.47  Dimanche, une autre chanson que vous croyez connaître : Là-bas.
-s174  444.27  Et la voix que la France a perdue.
