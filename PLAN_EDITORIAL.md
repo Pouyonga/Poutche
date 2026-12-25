@@ -83,7 +83,7 @@ Un sujet de saison sort quelques jours avant sa date, avec un titre qui reste va
 | V21 | 2027-02-16 | iPhone : tout ce que vous payez après l'achat |  | Prête |
 | V22 | 2027-02-19 | Écoles de commerce privées : où part vraiment votre argent ? | Choix Parcoursup | Prête |
 | V23 | 2027-02-23 | Qui fabrique vraiment votre Coca-Cola ? |  | Prête |
-| V24 | 2027-02-26 | Tesla : pourquoi votre voiture peut perdre des milliers d’euros en une nuit |  | À faire |
+| V24 | 2027-02-26 | Tesla : ce que les propriétaires n’ont pas vu venir |  | À faire |
 | V25 | 2027-03-02 | Uber Eats : pourquoi votre burger coûte plus cher qu'au comptoir |  | Prête |
 | V26 | 2027-03-05 | Imprimante : pourquoi l'encre coûte plus cher que la machine |  | Prête |
 | V27 | 2027-03-09 | Qui fabrique vraiment vos affaires Decathlon ? |  | À faire |

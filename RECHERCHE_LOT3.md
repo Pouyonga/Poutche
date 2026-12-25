@@ -4,7 +4,7 @@ En attente des images du créateur (liste donnée dans le chat). Ensuite : scrip
 Pexels bloque les accès automatiques : les liens donnés n'ont pas pu être ouverts d'ici.
 
 ## V24 Tesla (26 février)
-Titre : « Tesla : pourquoi votre voiture peut perdre des milliers d'euros en une nuit ». Miniature : « −8 500 € ».
+Titre : « Tesla : ce que les propriétaires n'ont pas vu venir ». Miniature : « −8 500 € », choc_pull_blanc.jpg et tesla_blanche.jpg. Images reçues (les MP4 ne sont pas dans git). Baisse de 53 490 à 44 990 € : Boursorama et Phonandroid.
 « La fin de la folie » est FAUX : 56 820 Tesla neuves en France de janvier à novembre 2026, contre 23 518 un an plus tôt (tesla-mag.com, d'après la PFA) ; novembre : 9 211 contre 1 591. À reprendre à la PFA.
 - Preuve d'ouverture, 10-K 2025 (déposé le 29/01/2026) : « We have made in the past and may make in the future certain adjustments to our prices […] which may impact the residual values of our vehicles ». Attention : la phrase parle du risque pour Tesla sur ses voitures en leasing ; le dire honnêtement.
 - 10-K : ventes auto 65 821 M$ (2025), 72 480 (2024), 78 509 (2023). Crédits réglementaires 1 993 M$ (2025), 2 763 (2024).
