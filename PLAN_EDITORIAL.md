@@ -87,7 +87,7 @@ Un sujet de saison sort quelques jours avant sa date, avec un titre qui reste va
 | V25 | 2027-03-02 | Uber Eats : pourquoi votre burger coûte plus cher qu'au comptoir |  | Prête |
 | V26 | 2027-03-05 | Imprimante : pourquoi l'encre coûte plus cher que la machine |  | Prête |
 | V27 | 2027-03-09 | Qui fabrique vraiment vos affaires Decathlon ? |  | Prête |
-| V28 | 2027-03-12 | Assurance téléphone : sur 10 €, 2 € servent à vous rembourser |  | À faire |
+| V28 | 2027-03-12 | Assurance téléphone : ce que le vendeur ne vous dit pas |  | Prête |
 | V29 | 2027-03-16 | Le cacao a chuté. Pourquoi vos œufs de Pâques restent chers ? | Pâques, le 28 mars | Prête |
 | V30 | 2027-03-19 | Lidl, version documentaire (nouveau titre à mettre) |  | Programmée |
 | V31 | 2027-03-23 | Lunettes : pourquoi si cher ? |  | À faire |

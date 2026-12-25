@@ -1,0 +1,615 @@
+1
+00:00:00,623 --> 00:00:02,075
+« Totalement anormal. »
+
+2
+00:00:02,975 --> 00:00:04,610
+Ce n'est pas un client en colère qui parle.
+
+3
+00:00:04,799 --> 00:00:06,346
+C'est le gendarme des assurances.
+
+4
+00:00:06,817 --> 00:00:08,903
+Sur dix euros de cotisations,
+dit-il, seuls deux
+
+5
+00:00:08,903 --> 00:00:10,817
+servent à couvrir les sinistres des clients.
+
+6
+00:00:11,018 --> 00:00:12,930
+Voire moins.
+
+7
+00:00:13,285 --> 00:00:15,360
+Et parmi les contrats visés,
+il y a celui qu'on vous
+
+8
+00:00:15,360 --> 00:00:16,757
+propose avec chaque téléphone neuf.
+
+9
+00:00:17,266 --> 00:00:19,204
+Alors, où passent les huit autres euros ?
+
+10
+00:00:19,588 --> 00:00:20,417
+Les écrans cassés ?
+
+11
+00:00:20,606 --> 00:00:22,153
+Les petites lignes ?
+
+12
+00:00:22,179 --> 00:00:23,059
+Un courtier voyou ?
+
+13
+00:00:23,335 --> 00:00:24,946
+On a trois suspects.
+
+14
+00:00:25,071 --> 00:00:28,117
+Et une phrase, dans un rapport
+officiel, qui donne la réponse.
+
+15
+00:00:28,989 --> 00:00:29,820
+D'abord, la scène.
+
+16
+00:00:29,896 --> 00:00:30,800
+Vous la connaissez.
+
+17
+00:00:31,097 --> 00:00:32,682
+Vous venez de choisir votre téléphone.
+
+18
+00:00:32,878 --> 00:00:34,569
+Vous avez la boîte en main.
+
+19
+00:00:34,746 --> 00:00:37,436
+Et là, on vous demande : « Et s'il tombe ?
+
+20
+00:00:37,786 --> 00:00:41,636
+Chez SFR, l'assurance va de deux à
+dix-neuf euros par mois, selon le modèle.
+
+21
+00:00:41,899 --> 00:00:43,825
+Prenons la formule à quinze euros.
+
+22
+00:00:44,155 --> 00:00:45,515
+Quinze euros, ça ne fait pas peur.
+
+23
+00:00:45,683 --> 00:00:48,081
+Sur deux ans, cela fait trois cent soixante.
+
+24
+00:00:48,430 --> 00:00:52,582
+Pour une assurance auto ou habitation,
+le même gendarme donne un autre chiffre.
+
+25
+00:00:52,618 --> 00:00:55,524
+Sur dix euros, environ huit et
+demi reviennent aux clients.
+
+26
+00:00:55,600 --> 00:00:56,280
+Ici, deux.
+
+27
+00:00:56,622 --> 00:01:00,472
+Précision importante : il parle des
+assurances vendues avec un produit.
+
+28
+00:01:00,649 --> 00:01:02,509
+Le téléphone, mais aussi le voyage.
+
+29
+00:01:02,698 --> 00:01:05,227
+C'est un ordre de grandeur,
+pas le chiffre de SFR.
+
+30
+00:01:06,099 --> 00:01:06,929
+Premier suspect.
+
+31
+00:01:07,042 --> 00:01:08,135
+Les écrans cassés.
+
+32
+00:01:08,474 --> 00:01:10,210
+Réparer coûte cher, c'est vrai.
+
+33
+00:01:10,248 --> 00:01:16,097
+L'écran d'un iPhone dix-sept, chez
+Apple : quatre cent cinq euros.
+
+34
+00:01:16,445 --> 00:01:18,936
+On se dit donc que l'argent
+part en réparations.
+
+35
+00:01:19,072 --> 00:01:20,521
+Mais relisez la phrase.
+
+36
+00:01:20,728 --> 00:01:26,332
+Les réparations, les remplacements, les
+vols : tout cela, ce sont les deux euros.
+
+37
+00:01:26,811 --> 00:01:28,721
+Les huit autres ne réparent rien.
+
+38
+00:01:29,578 --> 00:01:30,334
+Deuxième suspect.
+
+39
+00:01:30,483 --> 00:01:31,691
+Les petites lignes.
+
+40
+00:01:32,030 --> 00:01:33,010
+On a ouvert une notice.
+
+41
+00:01:33,162 --> 00:01:35,426
+Celle de SFR, avec l'assureur Chubb.
+
+42
+00:01:35,475 --> 00:01:38,143
+Il faut être juste : la casse est couverte,
+et il n'y a aucune franchise à payer.
+
+43
+00:01:38,498 --> 00:01:39,855
+Mais regardez ce qui ne l'est pas.
+
+44
+00:01:39,947 --> 00:01:41,441
+Vous perdez votre téléphone ?
+
+45
+00:01:41,490 --> 00:01:41,894
+Exclu.
+
+46
+00:01:42,069 --> 00:01:43,781
+Il disparaît sans explication ?
+
+47
+00:01:43,932 --> 00:01:44,912
+Exclu.
+
+48
+00:01:45,260 --> 00:01:48,581
+On vous le vole, alors que vous l'aviez
+laissé visible dans un lieu public ?
+
+49
+00:01:48,808 --> 00:01:49,864
+Exclu aussi.
+
+50
+00:01:50,203 --> 00:01:51,751
+Pensez à la table d'un café.
+
+51
+00:01:52,097 --> 00:01:53,606
+Et parfois, l'histoire devient absurde.
+
+52
+00:01:54,135 --> 00:01:58,361
+Celle-ci est racontée par le médiateur de
+l'assurance, à propos d'un autre contrat.
+
+53
+00:01:58,564 --> 00:02:01,281
+Un assuré fait tomber son
+téléphone dans le métro.
+
+54
+00:02:01,331 --> 00:02:04,224
+Il l'envoie en réparation,
+comme son contrat le demande.
+
+55
+00:02:04,250 --> 00:02:06,489
+Le colis arrive.
+
+56
+00:02:06,552 --> 00:02:07,243
+Il est vide.
+
+57
+00:02:07,643 --> 00:02:09,115
+L'assureur refuse.
+
+58
+00:02:09,228 --> 00:02:11,377
+Et le médiateur lui donne
+raison : le contrat ne
+
+59
+00:02:11,377 --> 00:02:13,302
+couvrait pas la perte pendant le transport.
+
+60
+00:02:13,641 --> 00:02:17,114
+Les petites lignes expliquent pourquoi deux
+euros seulement reviennent aux clients.
+
+61
+00:02:17,289 --> 00:02:19,075
+Elles ne disent pas qui garde le reste.
+
+62
+00:02:19,937 --> 00:02:20,768
+Troisième suspect.
+
+63
+00:02:20,995 --> 00:02:22,353
+Le courtier voyou.
+
+64
+00:02:22,683 --> 00:02:23,590
+Souvenez-vous de la Sfam.
+
+65
+00:02:23,691 --> 00:02:25,754
+Trente euros de remise à la Fnac, contre une
+
+66
+00:02:25,754 --> 00:02:27,817
+assurance présentée comme facile à résilier.
+
+67
+00:02:28,167 --> 00:02:30,959
+En deux mille dix-neuf, amende
+de dix millions d'euros.
+
+68
+00:02:30,984 --> 00:02:33,974
+En décembre deux mille vingt-quatre,
+son patron est condamné
+
+69
+00:02:33,974 --> 00:02:36,167
+à deux ans de prison, dont seize mois ferme.
+
+70
+00:02:36,192 --> 00:02:36,920
+Il a fait appel.
+
+71
+00:02:37,072 --> 00:02:38,733
+Il reste donc présumé innocent.
+
+72
+00:02:39,068 --> 00:02:40,050
+Le coupable idéal ?
+
+73
+00:02:40,262 --> 00:02:41,334
+Presque.
+
+74
+00:02:41,484 --> 00:02:44,502
+Car la société est en liquidation
+depuis avril deux mille vingt-quatre.
+
+75
+00:02:44,848 --> 00:02:47,719
+Or, un an plus tard, en mars deux
+mille vingt-cinq, le gendarme
+
+76
+00:02:47,719 --> 00:02:49,907
+des assurances tire encore
+la sonnette d'alarme.
+
+77
+00:02:50,084 --> 00:02:51,265
+La Sfam n'est plus là.
+
+78
+00:02:51,417 --> 00:02:52,473
+Le problème, si.
+
+79
+00:02:53,372 --> 00:02:54,304
+Voici la preuve.
+
+80
+00:02:54,704 --> 00:02:57,194
+Rapport du médiateur de
+l'assurance, page seize.
+
+81
+00:02:57,521 --> 00:02:59,685
+Il cite le numéro deux du gendarme.
+
+82
+00:03:00,037 --> 00:03:03,325
+« Il arrive que le produit constitue
+principalement une source de revenus pour la
+
+83
+00:03:03,325 --> 00:03:06,451
+chaîne de distribution, et ne présente
+qu'un intérêt marginal pour le client.
+
+84
+00:03:07,352 --> 00:03:08,408
+La chaîne de distribution.
+
+85
+00:03:08,560 --> 00:03:10,597
+En clair : ceux qui vous vendent le contrat.
+
+86
+00:03:10,936 --> 00:03:12,823
+Et il fixe une limite à ne pas dépasser.
+
+87
+00:03:12,992 --> 00:03:15,389
+Une commission de soixante-quinze pour cent.
+
+88
+00:03:15,975 --> 00:03:16,981
+Soixante-quinze pour cent.
+
+89
+00:03:17,094 --> 00:03:21,133
+Sur dix euros, sept euros
+cinquante pour ceux qui vendent.
+
+90
+00:03:21,478 --> 00:03:22,686
+Tous les contrats n'en sont pas là.
+
+91
+00:03:22,887 --> 00:03:24,346
+Il vise les pires.
+
+92
+00:03:24,391 --> 00:03:28,045
+Mais dès deux mille quinze, l'autorité
+européenne des assurances donnait
+
+93
+00:03:28,045 --> 00:03:30,987
+une moyenne, pour l'assurance
+mobile : quarante pour cent.
+
+94
+00:03:31,322 --> 00:03:32,604
+Quatre euros sur dix pour vendre.
+
+95
+00:03:32,806 --> 00:03:34,114
+Deux pour vous dépanner.
+
+96
+00:03:34,341 --> 00:03:37,661
+Le reste couvre la gestion, les
+taxes et la marge de l'assureur.
+
+97
+00:03:38,058 --> 00:03:39,417
+Voilà pourquoi on insiste autant.
+
+98
+00:03:39,644 --> 00:03:42,947
+En deux mille dix-sept, un délégué
+syndical de la Fnac le racontait à
+
+99
+00:03:42,947 --> 00:03:46,250
+Que Choisir : cinq euros de commission
+pour le vendeur, dans certains
+
+100
+00:03:46,250 --> 00:03:48,549
+magasins, à chaque contrat
+gardé plus d'un mois.
+
+101
+00:03:48,888 --> 00:03:50,396
+Le vendeur n'est pas le
+méchant de l'histoire.
+
+102
+00:03:50,548 --> 00:03:52,283
+Il est payé pour poser la question.
+
+103
+00:03:52,620 --> 00:03:55,713
+Et la question marche si bien que
+certains signent sans le savoir.
+
+104
+00:03:55,865 --> 00:03:59,584
+Dans l'assurance mobile, environ six
+réclamations sur dix portent sur
+
+105
+00:03:59,584 --> 00:04:02,657
+ce point : le client dit qu'il
+n'a pas vraiment consenti.
+
+106
+00:04:03,525 --> 00:04:04,580
+Et vous, alors ?
+
+107
+00:04:04,618 --> 00:04:05,411
+Faut-il la prendre ?
+
+108
+00:04:05,788 --> 00:04:07,298
+Prenons Julie et Karim.
+
+109
+00:04:07,562 --> 00:04:09,486
+Même téléphone, pendant deux ans.
+
+110
+00:04:09,819 --> 00:04:11,479
+Julie paie l'assurance à quinze euros.
+
+111
+00:04:11,706 --> 00:04:13,292
+Karim ne paie rien.
+
+112
+00:04:13,366 --> 00:04:14,725
+Il met la même somme de côté.
+
+113
+00:04:15,079 --> 00:04:16,437
+Personne ne casse son écran.
+
+114
+00:04:16,562 --> 00:04:19,154
+Julie a dépensé trois cent soixante euros.
+
+115
+00:04:19,192 --> 00:04:20,136
+Karim les a toujours.
+
+116
+00:04:20,487 --> 00:04:22,072
+Maintenant, chacun le casse une fois.
+
+117
+00:04:22,146 --> 00:04:23,505
+Julie ne paie rien de plus.
+
+118
+00:04:23,675 --> 00:04:25,468
+Karim sort quatre cent cinq euros.
+
+119
+00:04:25,821 --> 00:04:28,160
+L'assurance gagne.
+
+120
+00:04:29,060 --> 00:04:30,132
+De quarante-cinq euros.
+
+121
+00:04:30,523 --> 00:04:31,428
+Voilà le vrai calcul.
+
+122
+00:04:31,454 --> 00:04:34,221
+Si vous cassez un téléphone tous
+les ans, elle peut valoir le coup.
+
+123
+00:04:34,259 --> 00:04:36,182
+Sinon, vous payez surtout
+pour qu'on vous la vende.
+
+124
+00:04:37,040 --> 00:04:39,002
+Alors, trois réflexes.
+
+125
+00:04:39,297 --> 00:04:39,523
+Un.
+
+126
+00:04:39,654 --> 00:04:41,259
+Regardez ce que vous avez déjà.
+
+127
+00:04:41,560 --> 00:04:45,693
+Au Crédit Agricole, par exemple, la
+carte Visa Premier couvre vos achats
+
+128
+00:04:45,693 --> 00:04:49,711
+soixante jours, contre la casse
+accidentelle et le vol avec agression.
+
+129
+00:04:50,052 --> 00:04:50,543
+Deux.
+
+130
+00:04:50,596 --> 00:04:51,713
+Vous avez signé trop vite ?
+
+131
+00:04:51,817 --> 00:04:54,345
+Vous avez trente jours pour
+renoncer, sans pénalité,
+
+132
+00:04:54,345 --> 00:04:56,240
+si vous n'avez pas déclaré de sinistre.
+
+133
+00:04:56,593 --> 00:04:56,896
+Trois.
+
+134
+00:04:57,084 --> 00:04:58,480
+Ouvrez votre relevé bancaire.
+
+135
+00:04:58,600 --> 00:05:00,672
+Cherchez une petite ligne,
+chaque mois, pour un
+
+136
+00:05:00,672 --> 00:05:02,480
+téléphone que vous n'avez peut-être plus.
+
+137
+00:05:02,668 --> 00:05:05,348
+Après un an, vous pouvez
+résilier quand vous voulez.
+
+138
+00:05:05,997 --> 00:05:08,951
+On vous demande toujours
+: « Et s'il tombe ? »
+
+139
+00:05:09,047 --> 00:05:11,668
+Demandez plutôt : « Et vous,
+combien vous touchez ?
+
+140
+00:05:12,148 --> 00:05:14,035
+Et vous, votre téléphone est-il assuré ?
+
+141
+00:05:14,336 --> 00:05:16,600
+Dites-nous combien vous
+payez, en commentaire.
+
+142
+00:05:17,363 --> 00:05:19,779
+Mardi, on s'attaque au prix
+de vos œufs de Pâques.

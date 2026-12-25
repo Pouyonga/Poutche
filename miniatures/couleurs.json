@@ -24,5 +24,6 @@
  "tesla": ["#ffffff", "#e31937", "#ffffff"],
  "decathlon": ["#6fc3ff", "#3643ba", "#ffffff"],
  "paques": ["#ffd76a", "#7a3b12", "#ffffff"],
- "ubereats": ["#2fe07f", "#06c167", "#000000"]
+ "ubereats": ["#2fe07f", "#06c167", "#000000"],
+ "assurance": ["#ffe14a", "#e5480f", "#ffffff"]
 }
