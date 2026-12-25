@@ -1,0 +1,2227 @@
+{
+ "accent": [
+  255,
+  190,
+  70
+ ],
+ "scenes": [
+  {
+   "type": "video",
+   "start": "s0-0.8",
+   "debut": 0.2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_lapin.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s0",
+     "text": "Deux chiffres",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 96,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s1-0.1",
+   "fond": "assets/ph_dores.jpg",
+   "largeur": 1500,
+   "hauteur": 760,
+   "dy": -90,
+   "entourer": "s1/w:cacao-0.3",
+   "src": "assets/d_pink.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s1/w:moitié-0.1",
+     "text": "Le cacao : −50 %",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 84
+    },
+    {
+     "type": "source",
+     "text": "Source : Banque mondiale, Pink Sheet, 2 décembre 2026 ; janvier 2025 à novembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s2-0.1",
+   "fond": "assets/ph_dores.jpg",
+   "largeur": 1500,
+   "hauteur": 720,
+   "dy": -70,
+   "entourer": "s2/w:chocolat-0.3",
+   "src": "assets/w_insee.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s2/w:seize-0.1",
+     "text": "Le chocolat : +16 %",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 84
+    },
+    {
+     "type": "source",
+     "text": "Source : Insee, indice des prix du chocolat, série 011815140, 11 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s3-0.1",
+   "fond": "assets/ph_dores.jpg",
+   "elements": [
+    {
+     "type": "barres",
+     "at": "s3-0.1",
+     "y": 400,
+     "kicker": "DE JANVIER 2025 À NOVEMBRE 2026 · BASE 100 EN JANVIER 2025",
+     "title": "Deux courbes qui se tournent le dos",
+     "decimals": 0,
+     "items": [
+      {
+       "at": "s3",
+       "decimals": 0,
+       "value": 50,
+       "unit": "",
+       "label": "Le cacao",
+       "color": "clair"
+      },
+      {
+       "at": "s4",
+       "decimals": 0,
+       "value": 116,
+       "unit": "",
+       "label": "Le chocolat"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Sources : Banque mondiale ; Insee"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s6-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.1,
+   "src": "assets/ph_boucles.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s6",
+     "text": "Qui garde la différence ?",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 92,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s7-0.1",
+   "debut": 0.3,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_panier.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s8-0.1",
+   "fond": "assets/ph_dores.jpg",
+   "largeur": 1400,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s8/w:cent-0.2",
+   "src": "assets/w_100.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s8/w:cent-0.1",
+     "text": "100 € le kilo",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 84
+    },
+    {
+     "type": "source",
+     "text": "Source : Le Tribunal du Net, 3 avril 2026, d’après le test de Que Choisir"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s9-0.1",
+   "impact": true,
+   "fond": "assets/ph_dores.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s9-0.1",
+     "text": "LES SUSPECTS",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s9",
+       "text": "Le cacao"
+      },
+      {
+       "at": "s10",
+       "text": "Les taxes"
+      },
+      {
+       "at": "s11",
+       "text": "Votre supermarché"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s12+0.6",
+   "fond": "assets/ph_dores.jpg",
+   "largeur": 700,
+   "hauteur": 900,
+   "dy": -10,
+   "src": "assets/d_une.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Lindt & Sprüngli, présentation du 21 juillet 2026, transcription officielle"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s13/w:document-0.1",
+   "fond": "assets/ph_dores.jpg",
+   "largeur": 1500,
+   "hauteur": 780,
+   "dy": -95,
+   "src": "assets/d_excpage.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s13/w:change-0.2",
+     "text": "Une seule phrase",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Lindt & Sprüngli, présentation du 21 juillet 2026, transcription officielle"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s14-0.3",
+   "debut": 0.2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "impact": true,
+   "illustration": true,
+   "src": "assets/v_magasin.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s14",
+     "kicker": "LE DÉCOR",
+     "title": "L’addition de Pâques"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s16-0.1",
+   "fond": "assets/ph_oeufs.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s16-0.1",
+     "kicker": "LES CHOCOLATS DE PÂQUES EN FRANCE",
+     "title": "La hausse, année après année",
+     "premiere": 0.5,
+     "hauteur": 105,
+     "y": 370,
+     "colonnes": [
+      "",
+      "Hausse sur un an"
+     ],
+     "lignes": [
+      {
+       "at": "s16",
+       "cells": [
+        "2023",
+        "+9 %"
+       ]
+      },
+      {
+       "at": "s17",
+       "cells": [
+        "2024",
+        "+5 %"
+       ]
+      },
+      {
+       "at": "s18",
+       "cells": [
+        "2025",
+        "+14 %"
+       ]
+      },
+      {
+       "at": "s19",
+       "cells": [
+        "2026",
+        "+4 %"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Que Choisir, 1er avril 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s20-0.1",
+   "fond": "assets/ph_dores.jpg",
+   "largeur": 1500,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s20-0.05",
+   "src": "assets/w_36.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s20/w:trentesix-0.1",
+     "text": "+36 % en 4 ans",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 80
+    },
+    {
+     "type": "source",
+     "text": "Source : Que Choisir, 1er avril 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s22-0.1",
+   "debut": 0.3,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_tulipes.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s23-0.1",
+   "fond": "assets/ph_dores.jpg",
+   "largeur": 1500,
+   "hauteur": 640,
+   "dy": -80,
+   "entourer": "s23-0.05",
+   "src": "assets/w_marques.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s23/w:dix-0.2",
+     "text": "Ferrero Rocher +10 %",
+     "pos": [
+      480,
+      930
+     ],
+     "size": 56,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s24",
+     "text": "Milka +8 %",
+     "pos": [
+      990,
+      930
+     ],
+     "size": 56,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s25",
+     "text": "Lindt, Kinder +7 %",
+     "pos": [
+      1470,
+      930
+     ],
+     "size": 56,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Que Choisir, 1er avril 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s26-0.1",
+   "debut": 0.3,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_fondu.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s27",
+     "text": "Le cacao",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s28-0.3",
+   "impact": true,
+   "fond": "assets/ph_dores.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s28",
+     "text": "SUSPECT N°1",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s28+0.3",
+     "text": "Le cacao ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s30-0.1",
+   "debut": 0.3,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.0,
+   "src": "assets/v_feves.mp4",
+   "elements": []
+  },
+  {
+   "type": "fond",
+   "start": "s32-0.1",
+   "fond": "assets/ph_boite.jpg",
+   "elements": [
+    {
+     "type": "courbe",
+     "at": "s32-0.1",
+     "duree": 11,
+     "kicker": "LE CACAO SUR LE MARCHÉ MONDIAL",
+     "title": "En dollars par kilo",
+     "decimals": 2,
+     "points": [
+      {
+       "label": "Janv. 2023",
+       "value": 2.62
+      },
+      {
+       "label": "Janv. 2024",
+       "value": 4.4
+      },
+      {
+       "label": "Janv. 2025",
+       "value": 10.75
+      },
+      {
+       "label": "Sept. 2025",
+       "value": 7.03
+      },
+      {
+       "label": "Mars 2026",
+       "value": 3.24
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Banque mondiale, prix mensuels"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s36-0.1",
+   "debut": 7,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_feves.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s37",
+     "text": "5,34 $ en novembre",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s38-0.1",
+   "fond": "assets/ph_dores.jpg",
+   "largeur": 1500,
+   "hauteur": 800,
+   "dy": -30,
+   "entourer": "s38+0.2",
+   "src": "assets/d_pink.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Banque mondiale, Pink Sheet, 2 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s39-0.1",
+   "fond": "assets/ph_dores.jpg",
+   "largeur": 1500,
+   "hauteur": 640,
+   "dy": -65,
+   "entourer": "s40-0.05",
+   "src": "assets/w_delai.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s39/w:délai-0.1",
+     "text": "La réponse : le délai",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 68,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Que Choisir, 1er avril 2026, citant le Syndicat du chocolat"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s42-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.15,
+   "src": "assets/ph_bleu.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s43/w:cent-0.2",
+     "text": "Un lapin au lait de 100 g",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s44-0.1",
+   "debut": 5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_fondu.mp4",
+   "elements": []
+  },
+  {
+   "type": "fond",
+   "start": "s45-0.1",
+   "fond": "assets/ph_boite.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s45",
+     "text": "≈ 20 centimes",
+     "pos": [
+      960,
+      520
+     ],
+     "size": 190,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "texte",
+     "at": "s46-0.1",
+     "text": "de fèves de cacao",
+     "pos": [
+      960,
+      690
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business ; hypothèse : 30 % de cacao, soit 37 g de fèves, 5,34 $ le kilo"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s47-0.1",
+   "fond": "assets/ph_boite.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s47-0.1",
+     "kicker": "UN LAPIN AU LAIT DE 100 G",
+     "title": "Les fèves, et le prix en rayon",
+     "premiere": 0.4,
+     "hauteur": 115,
+     "y": 390,
+     "colonnes": [
+      "",
+      "Prix"
+     ],
+     "lignes": [
+      {
+       "at": "s47-0.05",
+       "cells": [
+        "Les fèves, au cours de novembre 2026",
+        "≈ 0,20 €"
+       ]
+      },
+      {
+       "at": "s47/w:environ-0.2",
+       "cells": [
+        "Les fèves, au plus haut (janvier 2025)",
+        "≈ 0,40 €"
+       ]
+      },
+      {
+       "at": "s48/w:Lindt-0.2",
+       "cells": [
+        "Le lapin Lindt en rayon, en 2025",
+        "4,38 €"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business ; prix du lapin : Que Choisir, mars 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s48/w:deux-0.2",
+   "fond": "assets/ph_dores.jpg",
+   "largeur": 1500,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s48/w:quatre-0.2",
+   "src": "assets/w_438.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s48/w:quatre-0.1",
+     "text": "4,38 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 88,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Que Choisir, relevé du 31 mars 2025"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s49-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.1,
+   "src": "assets/ph_lindt.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s50",
+     "text": "Encore plus de 4 €",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s51-0.1",
+   "debut": 0.3,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_biscuits.mp4",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s52-0.1",
+   "debut": 9.6,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_feves.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s52/w:nexplique-0.2",
+     "text": "La fève n’explique pas tout",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s53-0.3",
+   "impact": true,
+   "fond": "assets/ph_dores.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s53",
+     "text": "SUSPECT N°2",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s53+0.3",
+     "text": "Les taxes ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s55-0.1",
+   "fond": "assets/ph_dores.jpg",
+   "largeur": 1400,
+   "hauteur": 740,
+   "dy": -65,
+   "entourer": "s56/w:lapin-0.2",
+   "src": "assets/w_tva.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s56/w:cinq-0.1",
+     "text": "Lapin noir : 5,5 %",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 76,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : impots.gouv.fr, BOFiP, BOI-TVA-LIQ-30-10-10"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s57-0.1",
+   "fond": "assets/ph_dores.jpg",
+   "largeur": 1450,
+   "hauteur": 700,
+   "dy": -65,
+   "entourer": "s57+0.1",
+   "src": "assets/w_tva2.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s57/w:vingt-0.1",
+     "text": "Lapin au lait : 20 %",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 76,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : impots.gouv.fr, BOFiP, BOI-TVA-LIQ-30-10-10"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s58-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.1,
+   "src": "assets/ph_dores.jpg",
+   "elements": []
+  },
+  {
+   "type": "fond",
+   "start": "s59-0.1",
+   "fond": "assets/ph_boite.jpg",
+   "elements": [
+    {
+     "type": "repartition",
+     "at": "s59-0.1",
+     "kicker": "UN LAPIN AU LAIT À 4,38 €",
+     "title": "La TVA, plus lourde que le cacao",
+     "decimals": 2,
+     "y": 400,
+     "items": [
+      {
+       "at": "s59/w:TVA-0.2",
+       "value": 0.73,
+       "label": "La TVA (20 %)",
+       "color": [
+        240,
+        160,
+        60
+       ]
+      },
+      {
+       "at": "s60/w:cacao-0.3",
+       "value": 0.2,
+       "label": "Les fèves de cacao, environ",
+       "color": [
+        150,
+        90,
+        50
+       ]
+      },
+      {
+       "at": "s60+0.8",
+       "value": 3.45,
+       "label": "Tout le reste : lait, sucre, usine, transport, marges",
+       "color": [
+        112,
+        120,
+        140
+       ]
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business ; TVA à 20 % incluse dans le prix, fèves au cours de novembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s61-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.15,
+   "src": "assets/ph_blonde.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s64",
+     "text": "Non.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 190,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s65-0.1",
+   "debut": 0.3,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_carte.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s65",
+     "text": "Des taux inchangés",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s67-0.3",
+   "impact": true,
+   "fond": "assets/ph_dores.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s67",
+     "text": "SUSPECT N°3",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s67+0.3",
+     "text": "Votre supermarché ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s69-0.1",
+   "fond": "assets/ph_dores.jpg",
+   "largeur": 1400,
+   "hauteur": 800,
+   "dy": -30,
+   "src": "assets/w_senat_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Public Sénat, 17 février 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s70-0.1",
+   "debut": 3,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "illustration": true,
+   "src": "assets/v_magasin.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s71-0.1",
+   "fond": "assets/ph_dores.jpg",
+   "largeur": 1450,
+   "hauteur": 700,
+   "dy": -70,
+   "entourer": "s71/w:huit-0.2",
+   "src": "assets/w_senat.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s71/w:huit-0.1",
+     "text": "Demandé : +8 à +10 %",
+     "pos": [
+      560,
+      930
+     ],
+     "size": 60,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s71/w:trente-0.1",
+     "text": "Cacao : −30 à −40 %",
+     "pos": [
+      1370,
+      930
+     ],
+     "size": 60,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Public Sénat, 17 février 2026, audition de Carrefour"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s72-0.1",
+   "fond": "assets/ph_dores.jpg",
+   "largeur": 1450,
+   "hauteur": 720,
+   "dy": -40,
+   "entourer": "s73/w:Lindt-0.3",
+   "src": "assets/w_senat2.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s73/w:Lindt-0.1",
+     "text": "Lindt et Ferrero",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 80
+    },
+    {
+     "type": "source",
+     "text": "Source : Public Sénat, 17 février 2026, audition d’Aura Retail"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s74-0.1",
+   "debut": 0.3,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_coffre.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s75-0.1",
+   "fond": "assets/ph_dores.jpg",
+   "largeur": 1450,
+   "hauteur": 700,
+   "dy": -70,
+   "entourer": "s76-0.05",
+   "src": "assets/w_mdd.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s76",
+     "text": "Marques du magasin : stables",
+     "pos": [
+      560,
+      930
+     ],
+     "size": 54,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s77",
+     "text": "Grandes marques : +5 %",
+     "pos": [
+      1390,
+      930
+     ],
+     "size": 54,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Que Choisir, 1er avril 2026"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s78-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.3,
+   "src": "assets/ph_paniers.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s78",
+     "text": "2025 : +23 % contre +11 %",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Que Choisir, relevé du 31 mars 2025"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s79-0.3",
+   "impact": true,
+   "fond": "assets/ph_dores.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s79",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 200,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s80-0.1",
+   "fond": "assets/ph_dores.jpg",
+   "largeur": 1600,
+   "hauteur": 850,
+   "dy": 20,
+   "src": "assets/d_une.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s80-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Lindt & Sprüngli, présentation du 21 juillet 2026, transcription officielle"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s82-0.1",
+   "debut": 0.5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "illustration": true,
+   "src": "assets/v_reunion.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s83-0.1",
+   "fond": "assets/ph_dores.jpg",
+   "largeur": 1600,
+   "hauteur": 850,
+   "dy": 20,
+   "src": "assets/d_excpage.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s83-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Lindt & Sprüngli, présentation du 21 juillet 2026, transcription officielle"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s85-0.1",
+   "fond": "assets/ph_dores.jpg",
+   "largeur": 1650,
+   "hauteur": 640,
+   "dy": -65,
+   "entourer": "s85/w:Lexception-0.2",
+   "src": "assets/d_exc.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s85-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s85/w:nous-0.1",
+     "text": "« nous avons augmenté les prix »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66
+    },
+    {
+     "type": "source",
+     "text": "Source : Lindt & Sprüngli, présentation du 21 juillet 2026, transcription officielle, partie 17"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s86-0.1",
+   "debut": 4.5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_panier.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s87",
+     "text": "Le cacao était à 3,24 $, son plus bas",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Banque mondiale, Pink Sheet, 2 décembre 2026 ; mars 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s88-0.1",
+   "fond": "assets/ph_dores.jpg",
+   "largeur": 1650,
+   "hauteur": 600,
+   "dy": -65,
+   "entourer": "s88/w:prix-0.2",
+   "src": "assets/d_hy.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s88-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s88/w:onze-0.1",
+     "text": "Prix : +11,8 %",
+     "pos": [
+      560,
+      915
+     ],
+     "size": 70,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s89/w:sept-0.1",
+     "text": "Volumes : −7,5 %",
+     "pos": [
+      1370,
+      915
+     ],
+     "size": 70,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Lindt & Sprüngli, communiqué du 21 juillet 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s90-0.1",
+   "fond": "assets/ph_dores.jpg",
+   "largeur": 1650,
+   "hauteur": 600,
+   "dy": -65,
+   "entourer": "s91-0.05",
+   "src": "assets/d_marge.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s90-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s91/w:onze-0.1",
+     "text": "Marge : 11,0 % → 11,2 %",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 72
+    },
+    {
+     "type": "source",
+     "text": "Source : Lindt & Sprüngli, communiqué du 21 juillet 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s92-0.1",
+   "fond": "assets/ph_dores.jpg",
+   "largeur": 1650,
+   "hauteur": 600,
+   "dy": -65,
+   "entourer": "s92/w:payé-0.2",
+   "src": "assets/d_maj.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s92/w:payé-0.1",
+     "text": "Lindt : un cacao payé plus cher",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Lindt & Sprüngli, présentation du 21 juillet 2026, transcription officielle, partie 17"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s92/w:profiter-0.3",
+   "fond": "assets/ph_dores.jpg",
+   "largeur": 1650,
+   "hauteur": 600,
+   "dy": -65,
+   "entourer": "s92/w:profiter-0.1",
+   "src": "assets/d_cout.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s92/w:deux-0.1",
+     "text": "Effet attendu en 2027",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 68,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Lindt & Sprüngli, présentation du 21 juillet 2026, transcription officielle, partie 19"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s94-0.2",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.1,
+   "src": "assets/ph_verts.jpg",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s95/w:quelque-0.1",
+   "debut": 0.5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_sacs.mp4",
+   "elements": []
+  },
+  {
+   "type": "photo",
+   "start": "s96-0.1",
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.2,
+   "src": "assets/ph_lindt.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s96",
+     "text": "Reposé en rayon",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s97-0.1",
+   "fond": "assets/ph_dores.jpg",
+   "largeur": 1450,
+   "hauteur": 720,
+   "dy": -30,
+   "entourer": "s97/w:retiré-0.2",
+   "src": "assets/w_hamb.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : 24 heures, 24 mars 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s99-0.1",
+   "fond": "assets/ph_dores.jpg",
+   "largeur": 1300,
+   "hauteur": 720,
+   "dy": -70,
+   "entourer": "s99/w:restait-0.2",
+   "src": "assets/w_blick.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s100-0.05",
+     "text": "Même à −75 %",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 84,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Blick, 11 mai 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s101-0.1",
+   "debut": 1.6,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_surprise.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s102-0.1",
+   "fond": "assets/ph_dores.jpg",
+   "largeur": 1450,
+   "hauteur": 720,
+   "dy": -60,
+   "entourer": "s103-0.05",
+   "src": "assets/w_baisse.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s103/w:vingt-0.1",
+     "text": "Jusqu’à −20 %",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 84,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : 24 heures, 15 juin 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s104-0.1",
+   "fond": "assets/ph_dores.jpg",
+   "largeur": 1400,
+   "hauteur": 720,
+   "dy": -60,
+   "entourer": "s104/w:lAllemagne-0.2",
+   "src": "assets/w_jf.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s104/w:lAllemagne-0.1",
+     "text": "Allemagne, Suisse, Autriche",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Just Food, 29 septembre 2026, porte-parole de Lindt"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s105-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.3,
+   "src": "assets/ph_rayon.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s105",
+     "text": "La France n’est pas citée",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s106-0.1",
+   "fond": "assets/ph_dores.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s107",
+     "text": "Le prix suit",
+     "pos": [
+      960,
+      400
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s108-0.05",
+     "text": "ce que vous acceptez de payer",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 112,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s109-0.1",
+   "debut": 5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_coffre.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s109/w:non-0.2",
+     "text": "Les clients disent non : le prix baisse",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s110-0.3",
+   "debut": 0.4,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "impact": true,
+   "src": "assets/v_portefeuille.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s110",
+     "kicker": "LE CALCUL",
+     "title": "Sophie et Marc, 24 € chacun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s112-0.1",
+   "fond": "assets/ph_dores.jpg",
+   "largeur": 1500,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s112/w:dépense-0.2",
+   "src": "assets/w_24.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s112/w:moyenne-0.1",
+     "text": "24 € par foyer",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 80,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Que Choisir, relevé du 31 mars 2025, citant le Syndicat du chocolat"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s113-0.1",
+   "fond": "assets/ph_dores.jpg",
+   "largeur": 1500,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s114-0.05",
+   "src": "assets/w_kinder.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s114/w:soixante-0.1",
+     "text": "Plus de 60 € le kilo",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 76,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Que Choisir, 1er avril 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s115-0.1",
+   "debut": 0.5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_mains.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s115/w:quatre-0.1",
+     "text": "24 € = 400 g",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 120,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s116-0.1",
+   "fond": "assets/ph_dores.jpg",
+   "largeur": 1400,
+   "hauteur": 720,
+   "dy": -60,
+   "entourer": "s117-0.05",
+   "src": "assets/w_canard.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s117/w:vingt-0.1",
+     "text": "19,90 € le kilo",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 76,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Le Tribunal du Net, 3 avril 2026, d’après le test de Que Choisir"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s118-0.1",
+   "fond": "assets/ph_oeufs.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s118-0.1",
+     "kicker": "AVEC 24 €",
+     "title": "Combien de chocolat ?",
+     "premiere": 0.4,
+     "hauteur": 130,
+     "y": 410,
+     "colonnes": [
+      "",
+      "Au kilo",
+      "Dans le panier"
+     ],
+     "lignes": [
+      {
+       "at": "s118-0.05",
+       "cells": [
+        "Sophie, Kinder Surprise",
+        "60 €",
+        "400 g"
+       ]
+      },
+      {
+       "at": "s118+0.4",
+       "cells": [
+        "Marc, canard de Lidl",
+        "19,90 €",
+        "1,2 kg"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business ; prix de 2026 relevés par Que Choisir"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s120-0.1",
+   "debut": 8.2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_casse.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s120/w:tête-0.2",
+     "text": "Premier du test",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s121-0.1",
+   "fond": "assets/ph_dores.jpg",
+   "largeur": 1400,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s121+0.1",
+   "src": "assets/w_100.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s122",
+     "text": "Dernier du classement",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 76,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Le Tribunal du Net, 3 avril 2026, d’après le test de Que Choisir"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s123-0.1",
+   "impact": true,
+   "fond": "assets/ph_oeufs.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s123",
+     "text": "3 gestes avant la chasse",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "blanc",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s124-0.1",
+   "debut": 6.5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_biscuits.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s124",
+     "kicker": "GESTE N° 1",
+     "title": "Le prix au kilo"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s127-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.2,
+   "src": "assets/ph_violet.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s127/w:tout-0.2",
+     "text": "En tout petit, sur l’étiquette",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s128-0.1",
+   "debut": 15.5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_casse.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s128",
+     "kicker": "GESTE N° 2",
+     "title": "Comparez avec une tablette"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s130-0.1",
+   "fond": "assets/ph_dores.jpg",
+   "largeur": 1500,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s130/w:six-0.4",
+   "src": "assets/w_kinder.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s130/w:six-0.1",
+     "text": "6 fois plus cher",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 80,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Que Choisir, 1er avril 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s131-0.1",
+   "debut": 3,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_carte.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s131",
+     "kicker": "GESTE N° 3",
+     "title": "Attendez le lendemain"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s133-0.1",
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.2,
+   "src": "assets/ph_verts.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s134",
+     "text": "Le même chocolat",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s135-0.1",
+   "debut": 7.9,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_fondu.mp4",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s136-0.1",
+   "debut": 5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_sacs.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s136/w:votez-0.3",
+     "text": "C’est vous qui votez",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s137-0.1",
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.3,
+   "src": "assets/ph_paniers.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s137/w:grande-0.2",
+     "text": "Grande marque, ou marque du magasin ?",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 68,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s139-0.4",
+   "debut": 3.5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_tulipes.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s139",
+     "text": "Vendredi : les comptes de Lidl",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+# Montage de la vidéo Œufs de Pâques. Écrit scenes.json.
+import json
+src0=open('../13_netflix/monter.py').read()
+exec(src0[src0.index('import json'):src0.index("L=lambda d")].replace("'tele'","'dores'"))
+QC='Source : Que Choisir, 1er avril 2026'
+Q5='Source : Que Choisir, relevé du 31 mars 2025'
+BM='Source : Banque mondiale, Pink Sheet, 2 décembre 2026'
+IN='Source : Insee, indice des prix du chocolat, série 011815140, 11 décembre 2026'
+SE='Source : Public Sénat, 17 février 2026'
+BO='Source : impots.gouv.fr, BOFiP, BOI-TVA-LIQ-30-10-10'
+LT='Source : Lindt & Sprüngli, présentation du 21 juillet 2026, transcription officielle'
+LP='Source : Lindt & Sprüngli, communiqué du 21 juillet 2026'
+TD='Source : Le Tribunal du Net, 3 avril 2026, d’après le test de Que Choisir'
+CA='Calcul : L’Envers du Business'
+pre=lambda at:kick(at,'LA PREUVE',(960,60),son='aucun')
+# accroche
+vid('s0-0.8','lapin',.2,[tx('s0','Deux chiffres',(960,900),96,son='aucun')],.1)
+doc('s1-0.1','d_pink','s1/w:cacao-0.3',[car('s1/w:moitié-0.1','Le cacao : −50 %',size=84),src(BM+' ; janvier 2025 à novembre 2026')],largeur=1500,hauteur=760,dy=-90)
+doc('s2-0.1','w_insee','s2/w:chocolat-0.3',[car('s2/w:seize-0.1','Le chocolat : +16 %',size=84),src(IN)],largeur=1500,hauteur=720,dy=-70)
+fnd('s3-0.1','dores',[dict(type='barres',at='s3-0.1',y=400,kicker='DE JANVIER 2025 À NOVEMBRE 2026 · BASE 100 EN JANVIER 2025',title='Deux courbes qui se tournent le dos',decimals=0,items=[dict(at='s3',decimals=0,value=50,unit='',label='Le cacao',color='clair'),dict(at='s4',decimals=0,value=116,unit='',label='Le chocolat')]),src('Sources : Banque mondiale ; Insee')])
+pho('s6-0.1','boucles',[am('s6','Qui garde la différence ?',(960,930),92,son='aucun')],.1)
+vid('s7-0.1','panier',.3,[],.05)
+doc('s8-0.1','w_100','s8/w:cent-0.2',[car('s8/w:cent-0.1','100 € le kilo',size=84),src(TD)],largeur=1400)
+fnd('s9-0.1','dores',[kick('s9-0.1','LES SUSPECTS',(130,240),anchor='lm'),dict(type='etapes',y=400,items=[dict(at='s9',text='Le cacao'),dict(at='s10',text='Les taxes'),dict(at='s11',text='Votre supermarché')])],impact=True)
+doc('s12+0.6','d_une',None,[src(LT)],largeur=700,hauteur=900,dy=-10)
+doc('s13/w:document-0.1','d_excpage',None,[car('s13/w:change-0.2','Une seule phrase',size=70,son='aucun'),src(LT)],largeur=1500,hauteur=780,dy=-95)
+# décor
+vid('s14-0.3','magasin',.2,[ban('s14','LE DÉCOR','L’addition de Pâques')],.15,impact=True,illustration=True)
+fnd('s16-0.1','oeufs',[dict(type='tableau',at='s16-0.1',kicker='LES CHOCOLATS DE PÂQUES EN FRANCE',title='La hausse, année après année',premiere=.5,hauteur=105,y=370,colonnes=['','Hausse sur un an'],lignes=[dict(at='s16',cells=['2023','+9 %']),dict(at='s17',cells=['2024','+5 %']),dict(at='s18',cells=['2025','+14 %']),dict(at='s19',cells=['2026','+4 %'])]),src(QC)])
+doc('s20-0.1','w_36','s20-0.05',[car('s20/w:trentesix-0.1','+36 % en 4 ans',size=80),src(QC)],largeur=1500)
+vid('s22-0.1','tulipes',.3,[],.05)
+doc('s23-0.1','w_marques','s23-0.05',[car('s23/w:dix-0.2','Ferrero Rocher +10 %',(480,930),56,son='aucun'),car('s24','Milka +8 %',(990,930),56,son='aucun'),car('s25','Lindt, Kinder +7 %',(1470,930),56,son='aucun'),src(QC)],largeur=1500,hauteur=640,dy=-80)
+vid('s26-0.1','fondu',.3,[tx('s27','Le cacao',(960,900),110,son='aucun')],.1)
+# suspect 1
+chap(1,'s28','Le cacao ?')
+vid('s30-0.1','feves',.3,[],.0)
+fnd('s32-0.1','boite',[dict(type='courbe',at='s32-0.1',duree=11,kicker='LE CACAO SUR LE MARCHÉ MONDIAL',title='En dollars par kilo',decimals=2,points=[dict(label='Janv. 2023',value=2.62),dict(label='Janv. 2024',value=4.40),dict(label='Janv. 2025',value=10.75),dict(label='Sept. 2025',value=7.03),dict(label='Mars 2026',value=3.24)]),src('Source : Banque mondiale, prix mensuels')])
+vid('s36-0.1','feves',7,[tx('s37','5,34 $ en novembre',(960,900),84,son='aucun')],.15)
+doc('s38-0.1','d_pink','s38+0.2',[src(BM)],largeur=1500,hauteur=800,dy=-30)
+doc('s39-0.1','w_delai','s40-0.05',[car('s39/w:délai-0.1','La réponse : le délai',size=68,son='aucun'),src(QC+', citant le Syndicat du chocolat')],largeur=1500,hauteur=640)
+pho('s42-0.1','bleu',[tx('s43/w:cent-0.2','Un lapin au lait de 100 g',(960,930),76,son='aucun')],.15)
+vid('s44-0.1','fondu',5,[],.1)
+fnd('s45-0.1','boite',[am('s45','≈ 20 centimes',(960,520),190),tx('s46-0.1','de fèves de cacao',(960,690),76,son='aucun'),src(CA+' ; hypothèse : 30 % de cacao, soit 37 g de fèves, 5,34 $ le kilo')])
+fnd('s47-0.1','boite',[dict(type='tableau',at='s47-0.1',kicker='UN LAPIN AU LAIT DE 100 G',title='Les fèves, et le prix en rayon',premiere=.4,hauteur=115,y=390,colonnes=['','Prix'],lignes=[dict(at='s47-0.05',cells=['Les fèves, au cours de novembre 2026','≈ 0,20 €']),dict(at='s47/w:environ-0.2',cells=['Les fèves, au plus haut (janvier 2025)','≈ 0,40 €']),dict(at='s48/w:Lindt-0.2',cells=['Le lapin Lindt en rayon, en 2025','4,38 €'],fort=True)]),src(CA+' ; prix du lapin : Que Choisir, mars 2025')])
+doc('s48/w:deux-0.2','w_438','s48/w:quatre-0.2',[car('s48/w:quatre-0.1','4,38 €',size=88,son='aucun'),src(Q5)],largeur=1500)
+pho('s49-0.1','lindt',[tx('s50','Encore plus de 4 €',(960,930),90,son='aucun')],.1)
+vid('s51-0.1','biscuits',.3,[],.1)
+vid('s52-0.1','feves',9.6,[tx('s52/w:nexplique-0.2','La fève n’explique pas tout',(960,900),80,son='aucun')],.2)
+# suspect 2
+chap(2,'s53','Les taxes ?')
+doc('s55-0.1','w_tva','s56/w:lapin-0.2',[car('s56/w:cinq-0.1','Lapin noir : 5,5 %',size=76,son='aucun'),src(BO)],largeur=1400,hauteur=740)
+doc('s57-0.1','w_tva2','s57+0.1',[car('s57/w:vingt-0.1','Lapin au lait : 20 %',size=76,son='aucun'),src(BO)],largeur=1450,hauteur=700)
+pho('s58-0.1','dores',[],.1)
+fnd('s59-0.1','boite',[dict(type='repartition',at='s59-0.1',kicker='UN LAPIN AU LAIT À 4,38 €',title='La TVA, plus lourde que le cacao',decimals=2,y=400,items=[dict(at='s59/w:TVA-0.2',value=.73,label='La TVA (20 %)',color=[240,160,60]),dict(at='s60/w:cacao-0.3',value=.20,label='Les fèves de cacao, environ',color=[150,90,50]),dict(at='s60+0.8',value=3.45,label='Tout le reste : lait, sucre, usine, transport, marges',color=[112,120,140])]),src(CA+' ; TVA à 20 % incluse dans le prix, fèves au cours de novembre 2026')])
+pho('s61-0.1','blonde',[am('s64','Non.',(960,900),190,son='impact')],.15)
+vid('s65-0.1','carte',.3,[tx('s65','Des taux inchangés',(960,900),80,son='aucun')],.2)
+# suspect 3
+chap(3,'s67','Votre supermarché ?')
+doc('s69-0.1','w_senat_titre',None,[src(SE)],largeur=1400,hauteur=800,dy=-30)
+vid('s70-0.1','magasin',3,[],.1,illustration=True)
+doc('s71-0.1','w_senat','s71/w:huit-0.2',[car('s71/w:huit-0.1','Demandé : +8 à +10 %',(560,930),60,son='aucun'),car('s71/w:trente-0.1','Cacao : −30 à −40 %',(1370,930),60,son='aucun'),src(SE+', audition de Carrefour')],largeur=1450,hauteur=700,dy=-70)
+doc('s72-0.1','w_senat2','s73/w:Lindt-0.3',[car('s73/w:Lindt-0.1','Lindt et Ferrero',size=80),src(SE+', audition d’Aura Retail')],largeur=1450,hauteur=720,dy=-40)
+vid('s74-0.1','coffre',.3,[],.1)
+doc('s75-0.1','w_mdd','s76-0.05',[car('s76','Marques du magasin : stables',(560,930),54,son='aucun'),car('s77','Grandes marques : +5 %',(1390,930),54,son='aucun'),src(QC)],largeur=1450,hauteur=700,dy=-70)
+pho('s78-0.1','paniers',[tx('s78','2025 : +23 % contre +11 %',(960,930),76,son='aucun'),src(Q5)],.3)
+# preuve
+fnd('s79-0.3','dores',[am('s79','LA PREUVE',(960,540),200,son='impact')],impact=True)
+doc('s80-0.1','d_une',None,[pre('s80-0.1'),src(LT)],largeur=1600,hauteur=850,dy=20)
+vid('s82-0.1','reunion',.5,[],.15,illustration=True)
+doc('s83-0.1','d_excpage',None,[pre('s83-0.1'),src(LT)],largeur=1600,hauteur=850,dy=20)
+doc('s85-0.1','d_exc','s85/w:Lexception-0.2',[pre('s85-0.1'),car('s85/w:nous-0.1','« nous avons augmenté les prix »',size=66),src(LT+', partie 17')],hauteur=640)
+vid('s86-0.1','panier',4.5,[tx('s87','Le cacao était à 3,24 $, son plus bas',(960,900),70,son='aucun'),src(BM+' ; mars 2026')],.25)
+doc('s88-0.1','d_hy','s88/w:prix-0.2',[pre('s88-0.1'),car('s88/w:onze-0.1','Prix : +11,8 %',(560,915),70,son='aucun'),car('s89/w:sept-0.1','Volumes : −7,5 %',(1370,915),70,son='aucun'),src(LP)],hauteur=600)
+doc('s90-0.1','d_marge','s91-0.05',[pre('s90-0.1'),car('s91/w:onze-0.1','Marge : 11,0 % → 11,2 %',size=72),src(LP)],hauteur=600)
+doc('s92-0.1','d_maj','s92/w:payé-0.2',[car('s92/w:payé-0.1','Lindt : un cacao payé plus cher',size=62,son='aucun'),src(LT+', partie 17')],hauteur=600)
+doc('s92/w:profiter-0.3','d_cout','s92/w:profiter-0.1',[car('s92/w:deux-0.1','Effet attendu en 2027',size=68,son='aucun'),src(LT+', partie 19')],hauteur=600)
+# retournement
+pho('s94-0.2','verts',[],.1)
+vid('s95/w:quelque-0.1','sacs',.5,[],.15)
+pho('s96-0.1','lindt',[am('s96','Reposé en rayon',(960,930),110,son='aucun')],.2,zoom=[1.12,1.0])
+doc('s97-0.1','w_hamb','s97/w:retiré-0.2',[src('Source : 24 heures, 24 mars 2026')],largeur=1450,hauteur=720,dy=-30)
+doc('s99-0.1','w_blick','s99/w:restait-0.2',[car('s100-0.05','Même à −75 %',size=84,son='aucun'),src('Source : Blick, 11 mai 2026')],largeur=1300,hauteur=720,dy=-70)
+vid('s101-0.1','surprise',1.6,[],.05)
+doc('s102-0.1','w_baisse','s103-0.05',[car('s103/w:vingt-0.1','Jusqu’à −20 %',size=84,son='aucun'),src('Source : 24 heures, 15 juin 2026')],largeur=1450,hauteur=720,dy=-60)
+doc('s104-0.1','w_jf','s104/w:lAllemagne-0.2',[car('s104/w:lAllemagne-0.1','Allemagne, Suisse, Autriche',size=66,son='aucun'),src('Source : Just Food, 29 septembre 2026, porte-parole de Lindt')],largeur=1400,hauteur=720,dy=-60)
+pho('s105-0.1','rayon',[tx('s105','La France n’est pas citée',(960,930),84,son='aucun')],.3)
+fnd('s106-0.1','dores',[tx('s107','Le prix suit',(960,400),84,son='aucun'),am('s108-0.05','ce que vous acceptez de payer',(960,560),112,son='impact')])
+vid('s109-0.1','coffre',5,[tx('s109/w:non-0.2','Les clients disent non : le prix baisse',(960,900),70,son='aucun')],.2)
+# calcul
+vid('s110-0.3','portefeuille',.4,[ban('s110','LE CALCUL','Sophie et Marc, 24 € chacun')],.15,impact=True)
+doc('s112-0.1','w_24','s112/w:dépense-0.2',[car('s112/w:moyenne-0.1','24 € par foyer',size=80,son='aucun'),src(Q5+', citant le Syndicat du chocolat')],largeur=1500)
+doc('s113-0.1','w_kinder','s114-0.05',[car('s114/w:soixante-0.1','Plus de 60 € le kilo',size=76,son='aucun'),src(QC)],largeur=1500)
+vid('s115-0.1','mains',.5,[am('s115/w:quatre-0.1','24 € = 400 g',(960,900),120,son='aucun')],.2)
+doc('s116-0.1','w_canard','s117-0.05',[car('s117/w:vingt-0.1','19,90 € le kilo',size=76,son='aucun'),src(TD)],largeur=1400,hauteur=720,dy=-60)
+fnd('s118-0.1','oeufs',[dict(type='tableau',at='s118-0.1',kicker='AVEC 24 €',title='Combien de chocolat ?',premiere=.4,hauteur=130,y=410,colonnes=['','Au kilo','Dans le panier'],lignes=[dict(at='s118-0.05',cells=['Sophie, Kinder Surprise','60 €','400 g']),dict(at='s118+0.4',cells=['Marc, canard de Lidl','19,90 €','1,2 kg'],fort=True)]),src(CA+' ; prix de 2026 relevés par Que Choisir')])
+vid('s120-0.1','casse',8.2,[tx('s120/w:tête-0.2','Premier du test',(960,900),84,son='aucun')],.15)
+doc('s121-0.1','w_100','s121+0.1',[car('s122','Dernier du classement',size=76,son='aucun'),src(TD)],largeur=1400)
+# gestes
+fnd('s123-0.1','oeufs',[tx('s123','3 gestes avant la chasse',(960,540),110,son='impact')],impact=True)
+vid('s124-0.1','biscuits',6.5,[ban('s124','GESTE N° 1','Le prix au kilo')],.2)
+pho('s127-0.1','violet',[tx('s127/w:tout-0.2','En tout petit, sur l’étiquette',(960,930),76,son='aucun')],.2)
+vid('s128-0.1','casse',15.5,[ban('s128','GESTE N° 2','Comparez avec une tablette')],.2)
+doc('s130-0.1','w_kinder','s130/w:six-0.4',[car('s130/w:six-0.1','6 fois plus cher',size=80,son='aucun'),src(QC)],largeur=1500)
+vid('s131-0.1','carte',3,[ban('s131','GESTE N° 3','Attendez le lendemain')],.2)
+pho('s133-0.1','verts',[tx('s134','Le même chocolat',(960,930),84,son='aucun')],.2,zoom=[1.12,1.0])
+vid('s135-0.1','fondu',7.9,[],.1)
+vid('s136-0.1','sacs',5,[am('s136/w:votez-0.3','C’est vous qui votez',(960,900),110,son='impact')],.25)
+pho('s137-0.1','paniers',[tx('s137/w:grande-0.2','Grande marque, ou marque du magasin ?',(960,930),68,son='aucun')],.3,zoom=[1.12,1.0])
+vid('s139-0.4','tulipes',3.5,[tx('s139','Vendredi : les comptes de Lidl',(960,900),76,son='aucun')],.25)
+json.dump(dict(accent=[255,190,70],scenes=S),open('scenes.json','w'),ensure_ascii=False,indent=1)
+print(len(S),'plans')

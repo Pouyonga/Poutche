@@ -83,12 +83,12 @@ Un sujet de saison sort quelques jours avant sa date, avec un titre qui reste va
 | V21 | 2027-02-16 | iPhone : tout ce que vous payez après l'achat |  | Prête |
 | V22 | 2027-02-19 | Écoles de commerce privées : où part vraiment votre argent ? | Choix Parcoursup | Prête |
 | V23 | 2027-02-23 | Qui fabrique vraiment votre Coca-Cola ? |  | Prête |
-| V24 | 2027-02-26 | Tesla : ce que les propriétaires n’ont pas vu venir |  | À faire |
+| V24 | 2027-02-26 | Tesla : ce que les propriétaires n’ont pas vu venir |  | Prête |
 | V25 | 2027-03-02 | Uber Eats : pourquoi votre burger coûte plus cher qu'au comptoir |  | Prête |
 | V26 | 2027-03-05 | Imprimante : pourquoi l'encre coûte plus cher que la machine |  | Prête |
-| V27 | 2027-03-09 | Qui fabrique vraiment vos affaires Decathlon ? |  | À faire |
+| V27 | 2027-03-09 | Qui fabrique vraiment vos affaires Decathlon ? |  | Prête |
 | V28 | 2027-03-12 | Assurance téléphone : sur 10 €, 2 € servent à vous rembourser |  | À faire |
-| V29 | 2027-03-16 | Le cacao a chuté. Pourquoi vos œufs de Pâques restent chers ? | Pâques, le 28 mars | À faire |
+| V29 | 2027-03-16 | Le cacao a chuté. Pourquoi vos œufs de Pâques restent chers ? | Pâques, le 28 mars | Prête |
 | V30 | 2027-03-19 | Lidl, version documentaire (nouveau titre à mettre) |  | Programmée |
 | V31 | 2027-03-23 | Lunettes : pourquoi si cher ? |  | À faire |
 | V32 | 2027-03-26 | Pourquoi Temu perd de l'argent sur chaque colis |  | À faire |
