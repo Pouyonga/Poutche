@@ -1,0 +1,658 @@
+1
+00:00:00,810 --> 00:00:02,680
+Regardez ces deux chiffres.
+
+2
+00:00:02,720 --> 00:00:07,400
+Depuis janvier deux mille vingt-cinq, le
+cacao a perdu la moitié de sa valeur.
+
+3
+00:00:07,426 --> 00:00:10,759
+Et dans les magasins français, le
+chocolat a pris seize pour cent.
+
+4
+00:00:11,262 --> 00:00:13,983
+Le premier chiffre vient
+de la Banque mondiale.
+
+5
+00:00:14,009 --> 00:00:15,262
+Le second, de l'Insee.
+
+6
+00:00:15,583 --> 00:00:19,422
+Deux sources officielles, et deux
+courbes qui se tournent le dos.
+
+7
+00:00:19,902 --> 00:00:21,679
+Alors, qui garde la différence ?
+
+8
+00:00:22,196 --> 00:00:25,795
+Dans quelques jours, vous allez acheter
+des œufs, des lapins, des poules.
+
+9
+00:00:25,835 --> 00:00:27,795
+L'an dernier, l'un d'eux
+coûtait cent euros le kilo.
+
+10
+00:00:28,213 --> 00:00:29,573
+Le cacao ?
+
+11
+00:00:29,612 --> 00:00:30,932
+Les taxes ?
+
+12
+00:00:30,972 --> 00:00:32,052
+Votre supermarché ?
+
+13
+00:00:32,292 --> 00:00:33,652
+On a trois suspects.
+
+14
+00:00:33,920 --> 00:00:37,652
+Et une phrase, dans un document
+de Lindt, qui change tout.
+
+15
+00:00:38,670 --> 00:00:39,871
+D'abord, l'addition.
+
+16
+00:00:40,030 --> 00:00:43,072
+Depuis quatre ans, Que Choisir relève
+les prix des chocolats de Pâques.
+
+17
+00:00:43,621 --> 00:00:46,262
+Neuf pour cent de hausse
+en deux mille vingt-trois.
+
+18
+00:00:46,301 --> 00:00:47,621
+Cinq pour cent l'année suivante.
+
+19
+00:00:47,942 --> 00:00:48,981
+Puis quatorze.
+
+20
+00:00:49,381 --> 00:00:50,421
+Puis quatre.
+
+21
+00:00:50,841 --> 00:00:53,161
+En tout, trente-six pour cent en quatre ans.
+
+22
+00:00:53,420 --> 00:00:56,280
+Sur la même période,
+l'inflation, c'est quatorze.
+
+23
+00:00:56,701 --> 00:00:57,901
+Et les grandes marques sont devant.
+
+24
+00:00:58,140 --> 00:01:01,100
+L'an dernier : Ferrero
+Rocher, plus dix pour cent.
+
+25
+00:01:01,261 --> 00:01:02,860
+Milka, plus huit.
+
+26
+00:01:02,988 --> 00:01:05,100
+Lindt et Kinder, plus sept.
+
+27
+00:01:05,513 --> 00:01:07,674
+À chaque fois, on vous a
+donné la même explication.
+
+28
+00:01:07,887 --> 00:01:08,953
+Le cacao.
+
+29
+00:01:09,862 --> 00:01:10,662
+Premier suspect.
+
+30
+00:01:10,796 --> 00:01:11,623
+Le cacao.
+
+31
+00:01:12,140 --> 00:01:13,019
+Et au départ, c'est vrai.
+
+32
+00:01:13,180 --> 00:01:15,980
+Les récoltes ont été mauvaises
+en Afrique de l'Ouest.
+
+33
+00:01:16,112 --> 00:01:19,900
+Début deux mille vingt-trois, le kilo
+de fèves valait moins de trois dollars.
+
+34
+00:01:19,927 --> 00:01:21,659
+Deux ans plus tard, presque onze.
+
+35
+00:01:22,075 --> 00:01:23,195
+Puis tout s'est retourné.
+
+36
+00:01:23,328 --> 00:01:27,115
+En mars deux mille vingt-six, il était
+retombé à trois dollars vingt-quatre.
+
+37
+00:01:27,519 --> 00:01:29,599
+Soyons précis : depuis, il est remonté.
+
+38
+00:01:29,838 --> 00:01:31,438
+Cinq dollars trente-quatre en novembre.
+
+39
+00:01:31,566 --> 00:01:33,998
+Mais cela reste moitié moins qu'au sommet.
+
+40
+00:01:34,424 --> 00:01:36,584
+Les fabricants ont une réponse : le délai.
+
+41
+00:01:36,876 --> 00:01:39,806
+Le chocolat de Pâques est
+fait avec du cacao acheté
+
+42
+00:01:39,806 --> 00:01:42,103
+des mois plus tôt, parfois au plus haut.
+
+43
+00:01:42,144 --> 00:01:42,823
+C'est exact.
+
+44
+00:01:43,236 --> 00:01:45,716
+Mais savez-vous combien il y
+a de cacao dans votre lapin ?
+
+45
+00:01:46,117 --> 00:01:48,197
+Prenons un lapin au lait de cent grammes.
+
+46
+00:01:48,384 --> 00:01:49,716
+On a fait le calcul.
+
+47
+00:01:50,341 --> 00:01:52,221
+Une vingtaine de centimes.
+
+48
+00:01:52,733 --> 00:01:55,173
+Vingt centimes de fèves,
+au cours de novembre.
+
+49
+00:01:55,293 --> 00:01:58,173
+Au plus haut, c'était environ quarante.
+
+50
+00:01:58,225 --> 00:02:01,204
+Or le lapin Lindt de cent
+grammes coûtait déjà, en deux
+
+51
+00:02:01,204 --> 00:02:03,532
+mille vingt-cinq, quatre euros trente-huit.
+
+52
+00:02:04,224 --> 00:02:05,549
+Retirez ces vingt centimes.
+
+53
+00:02:06,081 --> 00:02:09,628
+Le lapin reste au-dessus de quatre euros.
+
+54
+00:02:10,145 --> 00:02:14,784
+Il y a aussi le lait, le sucre,
+l'usine, l'emballage, le transport.
+
+55
+00:02:14,961 --> 00:02:18,224
+Mais la fève, à elle seule,
+n'explique pas l'étiquette.
+
+56
+00:02:19,144 --> 00:02:20,024
+Deuxième suspect.
+
+57
+00:02:20,283 --> 00:02:21,623
+Les taxes.
+
+58
+00:02:22,127 --> 00:02:23,407
+Et là, il y a une vraie bizarrerie.
+
+59
+00:02:23,593 --> 00:02:26,926
+Un lapin en chocolat noir est
+taxé à cinq et demi pour cent.
+
+60
+00:02:26,954 --> 00:02:29,167
+Le même lapin, au lait : vingt pour cent.
+
+61
+00:02:29,580 --> 00:02:32,300
+C'est écrit noir sur blanc
+par l'administration fiscale.
+
+62
+00:02:32,381 --> 00:02:36,941
+Sur votre lapin à quatre euros trente-huit,
+la TVA pèse soixante-treize centimes.
+
+63
+00:02:37,068 --> 00:02:38,860
+Plus de trois fois le cacao.
+
+64
+00:02:39,281 --> 00:02:40,001
+Surprenant ?
+
+65
+00:02:40,040 --> 00:02:40,320
+Oui.
+
+66
+00:02:40,640 --> 00:02:41,600
+Coupable ?
+
+67
+00:02:41,640 --> 00:02:41,920
+Non.
+
+68
+00:02:42,100 --> 00:02:43,600
+Ces taux n'ont pas changé.
+
+69
+00:02:43,741 --> 00:02:45,441
+Ils n'expliquent donc pas la hausse.
+
+70
+00:02:46,347 --> 00:02:47,306
+Troisième suspect.
+
+71
+00:02:47,586 --> 00:02:48,907
+Votre supermarché.
+
+72
+00:02:49,407 --> 00:02:51,924
+Le dix-sept février deux
+mille vingt-six, Carrefour et
+
+73
+00:02:51,924 --> 00:02:53,647
+Intermarché sont interrogés au Sénat.
+
+74
+00:02:53,860 --> 00:02:55,568
+Et ils accusent les grandes marques.
+
+75
+00:02:55,973 --> 00:02:59,258
+Un directeur de Carrefour raconte
+: des industriels demandent huit
+
+76
+00:02:59,258 --> 00:03:02,294
+à plus de dix pour cent de hausse,
+alors que le cacao a perdu
+
+77
+00:03:02,294 --> 00:03:04,533
+trente à quarante pour
+cent en quelques mois.
+
+78
+00:03:04,943 --> 00:03:08,383
+La centrale d'achat d'Intermarché
+parle de hausses abusives.
+
+79
+00:03:08,411 --> 00:03:10,864
+Et elle donne deux noms : Lindt et Ferrero.
+
+80
+00:03:11,274 --> 00:03:14,954
+Bien sûr, les supermarchés
+prêchent pour leur paroisse.
+
+81
+00:03:15,002 --> 00:03:16,633
+Mais un relevé leur donne plutôt raison.
+
+82
+00:03:16,913 --> 00:03:19,753
+L'an dernier, les chocolats à
+leur marque sont restés stables.
+
+83
+00:03:19,941 --> 00:03:21,993
+Ceux des grandes marques
+ont pris cinq pour cent.
+
+84
+00:03:22,394 --> 00:03:25,033
+À nuancer : l'année
+d'avant, c'était l'inverse.
+
+85
+00:03:26,010 --> 00:03:26,901
+Voici la preuve.
+
+86
+00:03:27,409 --> 00:03:29,009
+Juillet deux mille vingt-six.
+
+87
+00:03:29,105 --> 00:03:31,169
+Lindt présente ses résultats
+aux investisseurs.
+
+88
+00:03:31,516 --> 00:03:33,729
+Et explique ses hausses de prix.
+
+89
+00:03:34,132 --> 00:03:37,651
+La plupart, dit le groupe, avaient été
+décidées en deux mille vingt-cinq.
+
+90
+00:03:37,764 --> 00:03:39,252
+Avec une exception.
+
+91
+00:03:39,752 --> 00:03:42,854
+Je traduis : « L'exception,
+c'était Pâques, où nous avons
+
+92
+00:03:42,854 --> 00:03:45,793
+augmenté les prix pour la
+saison deux mille vingt-six.
+
+93
+00:03:46,937 --> 00:03:47,417
+Pâques.
+
+94
+00:03:47,550 --> 00:03:49,977
+Au moment même où le cacao
+touchait son plus bas.
+
+95
+00:03:50,495 --> 00:03:54,414
+Résultat du semestre : des prix en
+hausse de onze virgule huit pour cent.
+
+96
+00:03:54,435 --> 00:03:56,254
+Des volumes en baisse de sept et demi.
+
+97
+00:03:56,282 --> 00:03:57,534
+Et une marge qui ne recule pas.
+
+98
+00:03:57,598 --> 00:04:00,335
+Elle monte un peu : de
+onze à onze virgule deux.
+
+99
+00:04:00,743 --> 00:04:03,894
+Lindt se défend : le groupe dit
+avoir payé son cacao plus cher, et
+
+100
+00:04:03,894 --> 00:04:06,424
+ne profiter de la baisse
+qu'en deux mille vingt-sept.
+
+101
+00:04:06,623 --> 00:04:09,304
+C'est sa version, et elle est
+écrite dans le même document.
+
+102
+00:04:10,212 --> 00:04:11,332
+Mais l'histoire ne s'arrête pas là.
+
+103
+00:04:11,552 --> 00:04:15,812
+Car à Pâques, il s'est passé quelque
+chose que toutes les marques redoutent.
+
+104
+00:04:16,360 --> 00:04:18,391
+Les clients ont reposé le lapin.
+
+105
+00:04:18,899 --> 00:04:21,220
+En Allemagne, un commerçant
+l'a retiré de ses rayons.
+
+106
+00:04:21,420 --> 00:04:22,660
+Trop cher, disait-il.
+
+107
+00:04:22,846 --> 00:04:26,180
+En Suisse, plus d'un mois après
+Pâques, il en restait des piles.
+
+108
+00:04:26,300 --> 00:04:28,100
+Même à moins soixante-quinze pour cent.
+
+109
+00:04:28,521 --> 00:04:29,562
+Et devinez la suite.
+
+110
+00:04:29,673 --> 00:04:31,161
+Lindt a baissé des prix.
+
+111
+00:04:31,428 --> 00:04:34,362
+En Suisse, jusqu'à vingt pour
+cent sur certains chocolats.
+
+112
+00:04:34,774 --> 00:04:38,257
+Fin septembre, le groupe a cité
+les pays où il a ajusté ses
+
+113
+00:04:38,257 --> 00:04:40,855
+tarifs : l'Allemagne, la Suisse, l'Autriche.
+
+114
+00:04:40,882 --> 00:04:42,295
+La France n'est pas dans cette liste.
+
+115
+00:04:42,937 --> 00:04:43,918
+Voilà la réponse.
+
+116
+00:04:44,185 --> 00:04:47,038
+Le prix de votre lapin ne
+suit pas seulement le cacao.
+
+117
+00:04:47,278 --> 00:04:49,519
+Il suit ce que vous acceptez de payer.
+
+118
+00:04:49,939 --> 00:04:52,100
+Là où les clients ont dit
+non, le prix a baissé.
+
+119
+00:04:53,009 --> 00:04:54,928
+Et pour vous, qu'est-ce que ça change ?
+
+120
+00:04:54,968 --> 00:04:57,889
+Prenons deux familles, et le même
+budget : vingt-quatre euros.
+
+121
+00:04:58,129 --> 00:05:01,329
+C'est la dépense moyenne d'un foyer à
+Pâques, selon le Syndicat du chocolat.
+
+122
+00:05:01,742 --> 00:05:03,502
+Sophie achète des Kinder Surprise.
+
+123
+00:05:03,630 --> 00:05:05,423
+Plus de soixante euros le kilo.
+
+124
+00:05:05,598 --> 00:05:09,343
+Avec son budget, elle repart avec
+quatre cents grammes, pas plus.
+
+125
+00:05:09,745 --> 00:05:11,906
+Marc prend le canard en
+chocolat au lait de Lidl.
+
+126
+00:05:12,038 --> 00:05:13,425
+Moins de vingt euros le kilo.
+
+127
+00:05:13,586 --> 00:05:15,425
+Il repart avec un kilo deux cents.
+
+128
+00:05:15,841 --> 00:05:18,240
+Trois fois plus de chocolat,
+pour le même prix.
+
+129
+00:05:18,533 --> 00:05:23,040
+Et ce canard à petit prix, c'est lui qui
+arrive en tête du test de Que Choisir.
+
+130
+00:05:23,494 --> 00:05:25,841
+Le lapin à cent euros le kilo ?
+
+131
+00:05:26,201 --> 00:05:26,961
+Dernier.
+
+132
+00:05:27,870 --> 00:05:30,190
+Alors, trois gestes avant
+la chasse aux œufs.
+
+133
+00:05:30,596 --> 00:05:31,476
+Un.
+
+134
+00:05:31,504 --> 00:05:32,516
+Ne regardez pas le prix.
+
+135
+00:05:32,677 --> 00:05:34,677
+Regardez le prix au kilo.
+
+136
+00:05:34,704 --> 00:05:38,036
+Il est obligatoire, en tout
+petit, sur l'étiquette du rayon.
+
+137
+00:05:38,442 --> 00:05:38,762
+Deux.
+
+138
+00:05:38,872 --> 00:05:40,923
+Comparez avec une simple tablette.
+
+139
+00:05:41,029 --> 00:05:43,579
+Au kilo, un Kinder Surprise
+coûte six fois plus cher
+
+140
+00:05:43,579 --> 00:05:45,882
+qu'une tablette au lait
+de marque distributeur.
+
+141
+00:05:46,288 --> 00:05:46,608
+Trois.
+
+142
+00:05:46,769 --> 00:05:48,769
+Si vous pouvez, attendez le lendemain.
+
+143
+00:05:48,988 --> 00:05:52,048
+Après Pâques, un lapin invendu
+ne vaut plus le même prix.
+
+144
+00:05:52,235 --> 00:05:54,209
+Le chocolat, lui, n'a pas changé.
+
+145
+00:05:54,964 --> 00:05:57,071
+Vous pensiez subir le prix du cacao.
+
+146
+00:05:57,230 --> 00:06:01,471
+En réalité, à chaque passage en
+caisse, c'est vous qui votez.
+
+147
+00:06:01,992 --> 00:06:05,273
+Et chez vous, à Pâques : grande
+marque, ou marque du supermarché ?
+
+148
+00:06:05,552 --> 00:06:06,952
+Dites-le-nous en commentaire.
+
+149
+00:06:07,757 --> 00:06:09,916
+Vendredi, on ouvre les comptes de Lidl.
