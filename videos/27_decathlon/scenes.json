@@ -1,0 +1,2276 @@
+{
+ "accent": [
+  96,
+  160,
+  255
+ ],
+ "scenes": [
+  {
+   "type": "video",
+   "start": "s0-0.8",
+   "debut": 0.3,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_pas.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s0",
+     "text": "13 €",
+     "pos": [
+      960,
+      220
+     ],
+     "size": 230,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s1-0.1",
+   "fond": "assets/ph_foret.jpg",
+   "largeur": 1500,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s1/w:prix-0.1",
+   "src": "assets/w_vend.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s1/w:prix",
+     "text": "En magasin : 13 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 76,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Disclose, 4 février 2025"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s2-0.1",
+   "debut": 5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_pas.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s2/w:payée-0.6",
+   "fond": "assets/ph_foret.jpg",
+   "largeur": 1500,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s2/w:six-0.2",
+   "src": "assets/w_prix.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s2/w:six",
+     "text": "À l’usine : 6,41 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 80
+    },
+    {
+     "type": "source",
+     "text": "Source : Disclose, 4 février 2025, documents internes de Decathlon"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s3-0.1",
+   "fond": "assets/ph_foret.jpg",
+   "largeur": 1400,
+   "hauteur": 780,
+   "dy": -50,
+   "src": "assets/w_docs_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Disclose, 4 février 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s4+0.4",
+   "fond": "assets/ph_foret.jpg",
+   "largeur": 1500,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s4/w:obtenus-0.2",
+   "src": "assets/w_docs.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s4/w:obtenus",
+     "text": "Des documents confidentiels",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Disclose, 4 février 2025"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s5-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.1,
+   "src": "assets/ph_roux.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s5",
+     "text": "Qui l’a fabriquée ?",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s7-0.1",
+   "debut": 0.3,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "illustration": true,
+   "src": "assets/v_usine.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s7/w:Bangladesh-0.2",
+     "text": "Une usine du Bangladesh",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s8-0.1",
+   "debut": 0.5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_tente.mp4",
+   "elements": []
+  },
+  {
+   "type": "photo",
+   "start": "s9-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.15,
+   "src": "assets/ph_montagne.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s10-0.1",
+     "text": "Qui les fabrique vraiment ?",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s11-0.1",
+   "impact": true,
+   "fond": "assets/ph_foret.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s11-0.1",
+     "text": "LES SUSPECTS",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s11",
+       "text": "Les usines de Decathlon"
+      },
+      {
+       "at": "s12",
+       "text": "Des ateliers en France"
+      },
+      {
+       "at": "s13",
+       "text": "La Chine"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s14-0.1",
+   "fond": "assets/ph_foret.jpg",
+   "largeur": 700,
+   "hauteur": 900,
+   "dy": -10,
+   "src": "assets/d_une.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Decathlon, rapport ESG 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s15-0.1",
+   "fond": "assets/ph_foret.jpg",
+   "largeur": 1500,
+   "hauteur": 780,
+   "dy": -95,
+   "src": "assets/d_page.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s15/w:seul-0.2",
+     "text": "Un seul tableau",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Decathlon, rapport ESG 2025"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s16-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.1,
+   "src": "assets/ph_vert.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s16/w:létiquette-0.2",
+     "text": "Et l’étiquette ?",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s17-0.3",
+   "debut": 0.3,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "impact": true,
+   "src": "assets/v_marcheurs.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s17",
+     "kicker": "LE DÉCOR",
+     "title": "Le géant du sport"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s18+0.5",
+   "fond": "assets/ph_foret.jpg",
+   "largeur": 1650,
+   "hauteur": 620,
+   "dy": -65,
+   "entourer": "s18/w:milliard-0.2",
+   "src": "assets/d_vendus.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s18/w:milliard",
+     "text": "1,23 milliard de produits",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 76,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Decathlon, rapport ESG 2025, page 34"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s20-0.1",
+   "debut": 0.5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_course2.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s20/w:trenteneuf-0.2",
+     "text": "39 articles par seconde",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 92,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s22-0.1",
+   "debut": 4,
+   "sat": 0.95,
+   "bri": 1.6,
+   "assombrir": 0.0,
+   "src": "assets/v_rando.mp4",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s23-0.1",
+   "debut": 3,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_arceau.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s23",
+     "text": "Quechua : la montagne",
+     "pos": [
+      960,
+      820
+     ],
+     "size": 64,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s24",
+     "text": "Tribord : l’eau",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 64,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s26-0.1",
+   "debut": 15,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_arceau.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s27",
+     "text": "Dessiner n’est pas coudre",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s28-0.3",
+   "impact": true,
+   "fond": "assets/ph_foret.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s28",
+     "text": "SUSPECT N°1",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s28+0.3",
+     "text": "Les usines de Decathlon ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s30-0.1",
+   "fond": "assets/ph_foret.jpg",
+   "largeur": 1650,
+   "hauteur": 620,
+   "dy": -65,
+   "entourer": "s31/w:possède-0.2",
+   "src": "assets/d_sites.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s31/w:certains-0.2",
+     "text": "« certains de ses articles »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 68,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Decathlon, rapport ESG 2025, page 27"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s32-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.15,
+   "src": "assets/ph_gris.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s33",
+     "text": "Combien d’usines ?",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s34-0.1",
+   "fond": "assets/ph_foret.jpg",
+   "largeur": 1650,
+   "hauteur": 620,
+   "dy": -65,
+   "entourer": "s35-0.1",
+   "src": "assets/d_six.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s34",
+     "text": "2024 : 9",
+     "pos": [
+      620,
+      915
+     ],
+     "size": 72,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s36-0.05",
+     "text": "2025 : 6",
+     "pos": [
+      1300,
+      915
+     ],
+     "size": 72,
+     "son": "impact"
+    },
+    {
+     "type": "source",
+     "text": "Source : Decathlon, rapport ESG 2025, page 35"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s37-0.1",
+   "fond": "assets/ph_foret.jpg",
+   "largeur": 1800,
+   "hauteur": 560,
+   "dy": -65,
+   "entourer": "s38-0.1",
+   "src": "assets/d_deux.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s38",
+     "text": "4 en Chine",
+     "pos": [
+      620,
+      915
+     ],
+     "size": 66,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s39",
+     "text": "2 en France",
+     "pos": [
+      1300,
+      915
+     ],
+     "size": 66,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Decathlon, rapport ESG 2025, page 27"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s40-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "illustration": true,
+   "src": "assets/v_plieuse.mp4",
+   "elements": []
+  },
+  {
+   "type": "fond",
+   "start": "s41-0.3",
+   "impact": true,
+   "fond": "assets/ph_foret.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s41",
+     "text": "SUSPECT N°2",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s41+0.3",
+     "text": "La France ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s43-0.1",
+   "fond": "assets/ph_montagne.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s43-0.1",
+     "text": "DEUX ATELIERS FRANÇAIS",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 430,
+     "items": [
+      {
+       "at": "s44",
+       "text": "Lille : l’atelier AML"
+      },
+      {
+       "at": "s45",
+       "text": "Chamonix : Simond, l’alpinisme"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Decathlon, rapport ESG 2025, page 27"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s46+0.4",
+   "fond": "assets/ph_foret.jpg",
+   "largeur": 1500,
+   "hauteur": 900,
+   "dy": -10,
+   "src": "assets/d_simond.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Decathlon, rapport ESG 2025, page 135"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s49-0.1",
+   "fond": "assets/ph_foret.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s49-0.1",
+     "kicker": "CE QUE DECATHLON ACHÈTE, MÉTIER PAR MÉTIER",
+     "title": "Et la marque de Chamonix ?",
+     "premiere": 0.5,
+     "hauteur": 105,
+     "y": 370,
+     "colonnes": [
+      "",
+      "Part des achats"
+     ],
+     "lignes": [
+      {
+       "at": "s49",
+       "cells": [
+        "Textile",
+        "37,6 %"
+       ]
+      },
+      {
+       "at": "s50",
+       "cells": [
+        "Vélos",
+        "13,5 %"
+       ]
+      },
+      {
+       "at": "s51",
+       "cells": [
+        "Chaussures",
+        "13,2 %"
+       ]
+      },
+      {
+       "at": "s53-0.1",
+       "cells": [
+        "Simond (alpinisme et escalade)",
+        "0,1 %"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Decathlon, rapport ESG 2025, page 135 ; volumes d’achat direct 2025, hors autres marques"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s54-0.1",
+   "fond": "assets/ph_foret.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s54",
+     "text": "1 € sur 1 000",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 190,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s55-0.1",
+   "debut": 0.3,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_duo.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s56/w:nulle-0.3",
+     "text": "Part de la France : non précisée",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s57-0.3",
+   "impact": true,
+   "fond": "assets/ph_foret.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s57",
+     "text": "SUSPECT N°3",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s57+0.3",
+     "text": "La Chine ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s59-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_docker.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s61-0.1",
+   "fond": "assets/ph_foret.jpg",
+   "largeur": 1800,
+   "hauteur": 560,
+   "dy": -65,
+   "entourer": "s62-0.1",
+   "src": "assets/d_bur.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s62",
+     "text": "10 bureaux sur 40",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 76
+    },
+    {
+     "type": "source",
+     "text": "Source : Decathlon, rapport ESG 2025, page 35, note 16"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s64-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_cargo.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s65-0.1",
+   "fond": "assets/ph_foret.jpg",
+   "largeur": 1350,
+   "hauteur": 720,
+   "dy": -105,
+   "entourer": "s65/w:quarantecinq-0.2",
+   "src": "assets/d_1210.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s65/w:quarantecinq",
+     "text": "45 pays et régions",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 74,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Decathlon, rapport ESG 2025, page 27"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s66-0.1",
+   "fond": "assets/ph_foret.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s66-0.1",
+     "text": "ON Y FABRIQUE POUR DECATHLON",
+     "pos": [
+      130,
+      140
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 265,
+     "items": [
+      {
+       "at": "s66",
+       "text": "Vietnam"
+      },
+      {
+       "at": "s67",
+       "text": "Bangladesh"
+      },
+      {
+       "at": "s68",
+       "text": "Turquie"
+      },
+      {
+       "at": "s69",
+       "text": "Portugal"
+      },
+      {
+       "at": "s70",
+       "text": "Inde"
+      },
+      {
+       "at": "s71",
+       "text": "Roumanie"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Decathlon, rapport ESG 2025, page 27"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s72-0.1",
+   "debut": 0.3,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "illustration": true,
+   "src": "assets/v_atelier.mp4",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s73-0.1",
+   "debut": 9,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.3,
+   "src": "assets/v_cargo.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s75-0.1",
+     "text": "La part de chaque pays ? Introuvable.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 66,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s76-0.3",
+   "impact": true,
+   "fond": "assets/ph_foret.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s76",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 200,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s77-0.1",
+   "fond": "assets/ph_foret.jpg",
+   "largeur": 1600,
+   "hauteur": 800,
+   "dy": 20,
+   "entourer": "s78/w:tout-0.2",
+   "src": "assets/d_page.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s77-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Decathlon, rapport ESG 2025, page 35"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s79-0.1",
+   "fond": "assets/ph_foret.jpg",
+   "largeur": 1650,
+   "hauteur": 620,
+   "dy": -65,
+   "entourer": "s79/w:six-0.4",
+   "src": "assets/d_six.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s79-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s79/w:six-0.1",
+     "text": "6 usines en propre",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 80
+    },
+    {
+     "type": "source",
+     "text": "Source : Decathlon, rapport ESG 2025, page 35"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s80-0.1",
+   "fond": "assets/ph_foret.jpg",
+   "largeur": 1650,
+   "hauteur": 620,
+   "dy": -65,
+   "src": "assets/d_fourn.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s80-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s82",
+     "text": "676",
+     "pos": [
+      560,
+      915
+     ],
+     "size": 76,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s83",
+     "text": "235",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 76,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s84",
+     "text": "299",
+     "pos": [
+      1360,
+      915
+     ],
+     "size": 76,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Decathlon, rapport ESG 2025, page 35"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s85-0.1",
+   "debut": 5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.3,
+   "illustration": true,
+   "src": "assets/v_plieuse.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s85/w:mille-0.2",
+     "text": "1 210 entreprises",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 120,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s87-0.1",
+   "fond": "assets/ph_foret.jpg",
+   "largeur": 1500,
+   "hauteur": 800,
+   "dy": 20,
+   "entourer": "s87/w:mille-0.1",
+   "src": "assets/d_1210.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s87-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Decathlon, rapport ESG 2025, page 27"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s88-0.1",
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.15,
+   "src": "assets/ph_roux.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s88/w:noms-0.2",
+     "text": "Leurs noms ?",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 96,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s90-0.1",
+   "fond": "assets/ph_foret.jpg",
+   "largeur": 1500,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s90/w:refuse-0.2",
+   "src": "assets/w_noms.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s90/w:nom-0.2",
+     "text": "« se refuse à communiquer le nom »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : Disclose, 4 février 2025"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s91-0.1",
+   "debut": 0.3,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_toile.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s92",
+     "text": "Il reste l’étiquette",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s94-0.4",
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.2,
+   "src": "assets/ph_vert.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s94",
+     "text": "Non.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 190,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s95-0.1",
+   "fond": "assets/ph_foret.jpg",
+   "largeur": 1400,
+   "hauteur": 780,
+   "dy": -50,
+   "src": "assets/w_douane_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : douane.gouv.fr, page mise à jour le 18 mai 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s96-0.1",
+   "fond": "assets/ph_foret.jpg",
+   "largeur": 1400,
+   "hauteur": 720,
+   "dy": -65,
+   "entourer": "s96-0.05",
+   "src": "assets/w_douane.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s96/w:obligatoire-0.4",
+     "text": "Pas obligatoire",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 80
+    },
+    {
+     "type": "source",
+     "text": "Source : douane.gouv.fr, page mise à jour le 18 mai 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s98-0.1",
+   "debut": 14,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_tente.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s98",
+     "text": "Ni pour une tente, ni pour un tee-shirt",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 64,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s99-0.1",
+   "fond": "assets/ph_foret.jpg",
+   "largeur": 1400,
+   "hauteur": 740,
+   "dy": -65,
+   "entourer": "s99/w:doit-0.2",
+   "src": "assets/w_douane2.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s99/w:vrai-0.2",
+     "text": "Écrite : elle doit être vraie",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62,
+     "son": "aucun",
+     "out": "s100-0.1"
+    },
+    {
+     "type": "cartouche",
+     "at": "s100",
+     "text": "Pas écrite : c’est permis",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : douane.gouv.fr, page mise à jour le 18 mai 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s101-0.1",
+   "debut": 7,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_course2.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s101/w:toutes-0.2",
+     "text": "Vrai pour toutes les marques",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s102-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_parc.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s103",
+     "text": "13 €",
+     "pos": [
+      960,
+      890
+     ],
+     "size": 170,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s104-0.1",
+   "fond": "assets/ph_foret.jpg",
+   "elements": [
+    {
+     "type": "repartition",
+     "at": "s104-0.1",
+     "kicker": "UNE PAIRE À 13 €",
+     "title": "Où va votre argent ?",
+     "decimals": 2,
+     "y": 400,
+     "items": [
+      {
+       "at": "s105",
+       "value": 2.17,
+       "label": "La TVA",
+       "color": [
+        176,
+        172,
+        163
+       ]
+      },
+      {
+       "at": "s106",
+       "value": 6.41,
+       "label": "L’usine",
+       "color": [
+        96,
+        160,
+        255
+       ]
+      },
+      {
+       "at": "s107",
+       "value": 4.42,
+       "label": "Transport, magasin, salaires, bénéfice",
+       "color": [
+        112,
+        120,
+        140
+       ]
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business ; prix d’achat 2021 (modèle homme) : Disclose"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s108-0.1",
+   "fond": "assets/ph_foret.jpg",
+   "largeur": 1450,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s108/w:quatrevingtsept-0.2",
+   "src": "assets/w_paie.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s108/w:quatrevingtsept-0.1",
+     "text": "87 € par mois, en 2020",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 74
+    },
+    {
+     "type": "source",
+     "text": "Source : Disclose, 4 février 2025, documents internes de Decathlon"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s109-0.1",
+   "fond": "assets/ph_foret.jpg",
+   "largeur": 1450,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s109-0.05",
+   "src": "assets/w_heures.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s109",
+     "text": "10 h par jour, 6 jours par semaine",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 60,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Disclose, 4 février 2025, documents internes de Decathlon"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s110-0.1",
+   "debut": 5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.3,
+   "illustration": true,
+   "src": "assets/v_usine.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s111-0.1",
+     "text": "Moins de 7 paires à 13 €",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s112-0.1",
+   "fond": "assets/ph_foret.jpg",
+   "largeur": 1450,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s114-0.1",
+   "src": "assets/w_rep.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s114",
+     "text": "« qui ont été corrigées »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 68,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : réponse de Decathlon à Disclose, 4 février 2025"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s115-0.1",
+   "debut": 4,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "illustration": true,
+   "src": "assets/v_atelier.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s117",
+     "text": "Regardez les chiffres",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s118-0.1",
+   "fond": "assets/ph_foret.jpg",
+   "largeur": 1800,
+   "hauteur": 620,
+   "dy": -65,
+   "entourer": "s119-0.1",
+   "src": "assets/d_aud.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s118/w:huit-0.1",
+     "text": "2024 : 842 audits",
+     "pos": [
+      560,
+      915
+     ],
+     "size": 62,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s119/w:cinq-0.1",
+     "text": "2025 : 554 audits",
+     "pos": [
+      1370,
+      915
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : Decathlon, plan de vigilance 2025, page 24"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s120-0.1",
+   "fond": "assets/ph_foret.jpg",
+   "elements": [
+    {
+     "type": "barres",
+     "at": "s120-0.1",
+     "y": 400,
+     "kicker": "CONTRÔLES SOCIAUX DANS LES USINES",
+     "title": "Un tiers de moins",
+     "decimals": 0,
+     "items": [
+      {
+       "at": "s120-0.05",
+       "decimals": 0,
+       "value": 842,
+       "unit": "",
+       "label": "2024",
+       "color": "clair"
+      },
+      {
+       "at": "s120+0.2",
+       "decimals": 0,
+       "value": 554,
+       "unit": "",
+       "label": "2025"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Decathlon, plan de vigilance 2025, page 24 ; usines concernées : 954, puis 899"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s123-0.1",
+   "fond": "assets/ph_foret.jpg",
+   "largeur": 1800,
+   "hauteur": 620,
+   "dy": -65,
+   "src": "assets/d_aud.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s123/w:quatrevingtquatorze-0.2",
+     "text": "93,7 % notées A, B ou C",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 68,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Decathlon, plan de vigilance 2025, page 24"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s124-0.3",
+   "debut": 5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "impact": true,
+   "src": "assets/v_lacets.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s124",
+     "kicker": "LE CALCUL",
+     "title": "Julie : 13 €. Karim : 240 €."
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s127-0.1",
+   "debut": 0.5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_course.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s127/w:deux-0.2",
+     "text": "La famille : 240 €",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s128-0.1",
+   "fond": "assets/ph_foret.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s128",
+     "text": "100 € de ventes",
+     "pos": [
+      960,
+      400
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s128/w:cinq-0.2",
+     "text": "5,40 €",
+     "pos": [
+      960,
+      570
+     ],
+     "size": 200,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s128/w:bénéfice-0.2",
+     "text": "de bénéfice",
+     "pos": [
+      960,
+      740
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business ; 910 M€ de résultat net pour 16 869 M€ de chiffre d’affaires, hors taxes, monde"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s129-0.1",
+   "fond": "assets/ph_foret.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s129-0.1",
+     "kicker": "SUR LEUR TICKET",
+     "title": "Qui gagne quoi ?",
+     "premiere": 0.4,
+     "hauteur": 130,
+     "y": 410,
+     "colonnes": [
+      "",
+      "Ticket",
+      "Decathlon",
+      "TVA"
+     ],
+     "lignes": [
+      {
+       "at": "s129",
+       "cells": [
+        "Julie, une paire",
+        "13 €",
+        "0,58 €",
+        "2,17 €"
+       ]
+      },
+      {
+       "at": "s130",
+       "cells": [
+        "Karim, toute la famille",
+        "240 €",
+        "10,80 €",
+        "40 €"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business ; hypothèse : bénéfice moyen mondial appliqué à un ticket français, TVA à 20 %"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s133-0.1",
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.2,
+   "src": "assets/ph_gris.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s134/w:quatre-0.3",
+     "text": "L’État : presque 4 fois plus",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s135-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_piste.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s136/w:peu-0.2",
+     "text": "Un peu, un milliard de fois",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s137-0.1",
+   "fond": "assets/ph_foret.jpg",
+   "largeur": 1650,
+   "hauteur": 640,
+   "dy": -65,
+   "entourer": "s137/w:neuf-0.2",
+   "src": "assets/d_res.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s137/w:neuf-0.1",
+     "text": "910 millions d’euros",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 80,
+     "son": "ching"
+    },
+    {
+     "type": "source",
+     "text": "Source : Decathlon, communiqué du 2 avril 2026"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s138-0.3",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.2,
+   "src": "assets/ph_montagne.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s138",
+     "text": "Faut-il arrêter d’y aller ?",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s141-0.1",
+   "impact": true,
+   "fond": "assets/ph_foret.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s141",
+     "text": "3 gestes simples",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 120,
+     "weight": "black",
+     "color": "blanc",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s142-0.1",
+   "debut": 4.5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_toile.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s142",
+     "kicker": "GESTE N° 1",
+     "title": "Retournez l’étiquette"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s145-0.1",
+   "debut": 3,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_marcheurs.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s145/w:demandezle-0.1",
+     "text": "Demandez au magasin",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s146-0.1",
+   "fond": "assets/ph_foret.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s146-0.1",
+     "text": "GESTE N° 2",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 420,
+     "items": [
+      {
+       "at": "s148/w:fabriqué-0.2",
+       "text": "OUI : « fabriqué en France »"
+      },
+      {
+       "at": "s149",
+       "text": "NON : « conçu en France »"
+      },
+      {
+       "at": "s149/w:petit-0.2",
+       "text": "NON : un petit drapeau"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s151-0.1",
+   "debut": 6,
+   "sat": 0.95,
+   "bri": 1.6,
+   "assombrir": 0.0,
+   "src": "assets/v_rando.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s151",
+     "kicker": "GESTE N° 3",
+     "title": "Réparez avant de racheter"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s153-0.1",
+   "debut": 21,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_arceau.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s153/w:mille-0.2",
+     "text": "1 746 ateliers de réparation",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Decathlon, communiqué du 2 avril 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s154-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_trail.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s154/w:gardez-0.3",
+     "text": "Celle que vous gardez",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s155-0.3",
+   "fond": "assets/ph_foret.jpg",
+   "largeur": 1500,
+   "hauteur": 780,
+   "dy": -95,
+   "entourer": "s157-0.1",
+   "src": "assets/d_page.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s157-0.05",
+     "text": "Page 35",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 76,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Decathlon, rapport ESG 2025"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s158-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.25,
+   "src": "assets/ph_coureurs.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s158/w:létiquette-0.2",
+     "text": "Et sur la vôtre ?",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 96,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s160-0.4",
+   "debut": 0.5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_lacets.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s160",
+     "text": "Vendredi : l’assurance du téléphone",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 72,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  }
+ ]
+}
