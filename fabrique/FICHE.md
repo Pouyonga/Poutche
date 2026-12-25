@@ -117,6 +117,7 @@ Règles : une vraie photo, 2 à 4 mots, un seul élément graphique (cercle, cro
 Les MP4 ne vont pas dans git (trop lourds) ; tout le reste oui.
 
 ### Mettre une vidéo dans le Kit
+Le Kit est limité à 1 Go. S'il manque de place, y mettre une version de 40 Mo (deux passes, `-vf hqdn3d=3:2:4:3 -preset slow -b:v 760k`, qualité vérifiée sur V31) et envoyer la version complète dans le chat ; ne supprimer une ancienne vidéo du Kit qu'avec l'accord du créateur.
 `python3 ../../fabrique/livrer.py . V09-soldes` (en arrière-plan, environ 1 min par minute de vidéo) écrit une version allégée `V09-soldes.mp4`, à envoyer dans le chat, et ses morceaux dans `kit/`.
 
 Place : 1 Gio au total pour les « assets » du Kit, soit environ 6 vidéos. `list_assets` donne la place prise. Quand il reste moins de 300 Mio, proposer au créateur de retirer les vidéos déjà publiées, et ne rien supprimer sans son accord.
