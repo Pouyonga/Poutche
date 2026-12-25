@@ -90,7 +90,7 @@ Un sujet de saison sort quelques jours avant sa date, avec un titre qui reste va
 | V28 | 2027-03-12 | Assurance téléphone : ce que le vendeur ne vous dit pas |  | Prête |
 | V29 | 2027-03-16 | Le cacao a chuté. Pourquoi vos œufs de Pâques restent chers ? | Pâques, le 28 mars | Prête |
 | V30 | 2027-03-19 | Lidl, version documentaire (nouveau titre à mettre) |  | Programmée |
-| V31 | 2027-03-23 | Lunettes : pourquoi si cher ? |  | À faire |
+| V31 | 2027-03-23 | Ray-Ban, Prada, Oakley : à qui achetez-vous vraiment vos lunettes ? |  | Prête |
 | V32 | 2027-03-26 | Pourquoi Temu perd de l'argent sur chaque colis |  | À faire |
 | V33 | 2027-03-30 | Ryanair : comment un billet à 15 € peut être rentable | Vacances de printemps, dès le 3 avril | À faire |
 | V34 | 2027-04-02 | Carte bancaire : ce que Visa gagne sur vos achats |  | À faire |

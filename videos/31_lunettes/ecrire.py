@@ -1,0 +1,70 @@
+import json
+P=[
+("[dramatic] « J'aimerais pratiquer les prix Internet, mais tous les fabricants m'en empêchent. »",.35),
+("Ce n'est pas un client qui parle. C'est le responsable des achats d'un groupe d'opticiens, devant des enquêteurs.",.35),
+("Il ajoute : « Je souhaiterais baisser mes marges. »",.35),
+("[curious] Un commerçant qui veut vous vendre moins cher, et qui n'y arrive pas. Alors, qui décide du prix de vos lunettes ?",.4),
+("L'opticien ? La marque de luxe sur la branche ? La fabrication ? On a trois suspects. Et une décision officielle de trois cent cinq pages, qui donne un nom.",.9),
+# décor
+("D'abord, la note.",.3),
+("En France, une paire simple, monture et verres compris, coûte en moyenne trois cent quarante euros. Avec des verres progressifs, six cent neuf.",.35),
+("Ce sont les derniers chiffres détaillés du ministère de la Santé, hors offre cent pour cent santé. Ils datent de deux mille vingt et un, et depuis, les prix n'ont pas baissé.",.35),
+("Car cette offre existe. Avec la même ordonnance, et une bonne mutuelle, vous pouvez repartir avec une paire à zéro euro.",.35),
+("Zéro, ou trois cent quarante. Pour voir pareil. D'où vient l'écart ?",.9),
+# suspect 1
+("Premier suspect. L'opticien.",.35),
+("Dans la décision, un responsable d'enseigne donne sa recette. On prend le prix d'achat de la monture, et on le multiplie. Pour les lunettes de vue, par deux et demi environ.",.35),
+("Une monture achetée quarante euros est donc affichée cent.",.35),
+("Là-dedans, il y a la TVA, le loyer, les salaires. Mais oui, l'opticien prend sa part.",.35),
+("Affaire classée ? Non. Lisez la phrase suivante. « Ces coefficients sont très fortement conseillés par les fabricants. »",.4),
+("[whispers] L'opticien tient la calculette. Quelqu'un d'autre lui souffle le chiffre.",.9),
+# suspect 2
+("Deuxième suspect. La marque de luxe.",.35),
+("Vous choisissez une monture Prada. Vous pensez acheter à Prada. En réalité, ce n'est pas Prada qui la fabrique.",.35),
+("C'est un groupe spécialisé, qui loue le nom. Il produit les lunettes, il les distribue, et il verse à la marque une redevance.",.35),
+("Combien ? C'est écrit dans son rapport annuel. Entre six et treize pour cent du chiffre d'affaires de la collection.",.4),
+("Sur cent euros encaissés par ce groupe, la marque de luxe en touche donc treize, au maximum.",.35),
+("Et il n'y a pas que Prada. Chanel, Armani, Versace, Burberry, Ralph Lauren, Michael Kors : les noms changent. Le fabricant, non.",.9),
+# suspect 3
+("Troisième suspect. La fabrication.",.35),
+("Des verres sur mesure, des montures italiennes : cela doit coûter une fortune.",.35),
+("On a ouvert les comptes du même groupe. Sur cent euros de ventes, produire et acheter ses produits lui coûte trente-neuf euros.",.35),
+("Il en reste soixante et un. [pause] Attention, ce n'est pas son bénéfice. Il faut encore payer les boutiques, les salaires, la publicité. À la fin, il garde un peu plus de huit euros.",.35),
+("Mais la fabrication n'explique pas tout. Loin de là.",1.0),
+# preuve
+("[dramatic] Voici la preuve.",.4),
+("Ce groupe s'appelle EssilorLuxottica.",.35),
+("Il fabrique les verres : Essilor, Varilux. Il possède les marques : Ray-Ban, Oakley, Persol. Il loue celles du luxe.",.35),
+("Et il possède aussi des enseignes d'opticiens. Générale d'Optique, c'est lui. GrandOptical, c'est lui.",.4),
+("Une monture Ray-Ban, des verres Essilor, une enseigne Générale d'Optique. Vous croyez voir trois entreprises. [whispers] Il n'y en a qu'une.",.6),
+("Maintenant, la décision. Juillet deux mille vingt et un. L'Autorité de la concurrence inflige à Luxottica une amende de cent vingt-cinq millions d'euros.",.35),
+("Entre deux mille cinq et deux mille quatorze, elle lui reproche d'avoir poussé les opticiens à tenir les prix. Des tarifs « conseillés ». Des remises limitées. Et une surveillance.",.35),
+("Des opticiens font remonter les devis de leurs concurrents. À Toulouse, une gérante parle d'une « véritable police des prix ».",.35),
+("Le patron d'un site de vente en ligne raconte la même chose. Pour être livré en Ray-Ban, on lui conseille d'afficher les modèles phares autour de quatre-vingt-dix euros, minimum.",.35),
+("Et pour ceux qui insistent ? Des livraisons en retard, ou suspendues. Des comptes bloqués.",.35),
+("Regardez ce courriel interne, de deux mille cinq. « Jusqu'à nouvel ordre, les comptes Chanel des magasins suivants sont bloqués. »",.35),
+("Le motif, noté à côté d'un magasin des Champs-Élysées ? [pause] Un devis « deux pour un ».",.5),
+("Ce n'est pas tout. En octobre deux mille vingt-deux, deuxième amende. Quatre-vingt-un millions d'euros, cette fois pour Essilor, qui freinait les vendeurs de lunettes sur Internet.",.5),
+("Soyons justes. Une vingtaine de distributeurs disent n'avoir reçu aucune remarque. Et pour les prix, les faits s'arrêtent en deux mille quatorze.",.35),
+("La cour d'appel a confirmé les deux amendes, fin deux mille vingt-quatre. Le groupe conteste toujours : il est allé en cassation.",.9),
+# mutuelle
+("Reste une question. Si c'est si cher, pourquoi personne ne se fâche ?",.35),
+("Parce que vous ne voyez pas la facture. En deux mille vingt-cinq, les complémentaires santé ont payé soixante-neuf pour cent des dépenses d'optique.",.35),
+("La mutuelle rembourse, alors on compare moins. Sauf que la mutuelle, c'est vous. Ce sont vos cotisations.",.9),
+# calcul
+("Faisons le calcul. Nadia et Marc ont la même ordonnance, une correction simple, et une bonne mutuelle.",.35),
+("Marc choisit au prix libre. Trois cent quarante euros. En moyenne, vingt-huit pour cent restent à la charge des ménages. Pour lui, environ quatre-vingt-quinze euros.",.35),
+("Nadia demande le cent pour cent santé. Sa paire coûte quatre-vingt-quinze euros au maximum. Sa part à elle : zéro.",.4),
+("[whispers] Marc sort de sa poche le prix complet des lunettes de Nadia.",.5),
+("Le choix de montures est plus réduit, c'est vrai. Mais cette offre ne pèse que six pour cent des dépenses. Beaucoup de Français passent à côté.",.9),
+# gestes
+("Alors, trois réflexes.",.3),
+("Un. Lisez le devis. L'opticien doit toujours y faire figurer une offre cent pour cent santé. La répression des fraudes a contrôlé des opticiens signalés par des clients : près de huit sur dix avaient au moins une anomalie.",.35),
+("Deux. Mélangez. Vous tenez à une belle monture ? Prenez-la au prix libre, avec des verres cent pour cent santé. C'est autorisé.",.35),
+("Trois. Repartez avec votre ordonnance, et demandez un deuxième devis ailleurs. Elle est valable trois ans après quarante-deux ans, et cinq ans pour les plus jeunes, à partir de seize ans.",.6),
+("[whispers] Avant de demander le prix d'une paire de lunettes, demandez donc à qui appartient le magasin.",.5),
+("Et vous, combien avez-vous payé votre dernière paire ? Dites-le-nous en commentaire.",.8),
+("Vendredi, on ouvre un colis Temu.",.6),
+]
+json.dump(dict(voice_id='998HqMPADqk0al83Y4Uy',model_id='eleven_v3',voice_settings=dict(stability=0.0,similarity_boost=.85,use_speaker_boost=True),tempo=1.06,paragraphs=[p for p,_ in P],pauses=[q for _,q in P]),open('script.json','w'),ensure_ascii=False,indent=1)
+print(len(P),sum(len(p.split()) for p,_ in P),'mots',sum(len(p) for p,_ in P),'caractères')

@@ -1,0 +1,2807 @@
+{
+ "accent": [
+  70,
+  190,
+  215
+ ],
+ "scenes": [
+  {
+   "type": "doc",
+   "start": "s0-0.8",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1700,
+   "hauteur": 620,
+   "dy": -65,
+   "entourer": "s0/w:empêchent-1.6",
+   "src": "assets/d_internet.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s0/w:fabricants-0.2",
+     "text": "« Tous les fabricants m’en empêchent »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 72,
+     "son": "impact"
+    },
+    {
+     "type": "source",
+     "text": "Source : Autorité de la concurrence, décision 21-D-20, page 134"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s1-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.05,
+   "src": "assets/ph_blonde.jpg",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s2-0.1",
+   "debut": 3,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_ote.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s2/w:enquêteurs-0.5",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 720,
+   "hauteur": 880,
+   "dy": -10,
+   "src": "assets/d_page.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Autorité de la concurrence, décision 21-D-20, page 134"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s3-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1700,
+   "hauteur": 620,
+   "dy": -65,
+   "entourer": "s3/w:baisser-0.3",
+   "src": "assets/d_marges.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Autorité de la concurrence, décision 21-D-20, page 134"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s4-0.1",
+   "debut": 0.3,
+   "sat": 0.95,
+   "bri": 1.25,
+   "assombrir": 0.1,
+   "src": "assets/v_boucle.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s4/w:arrive-0.4",
+     "text": "Et il n’y arrive pas",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 88,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s5-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.3,
+   "src": "assets/ph_cliente.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s5/w:décide-0.2",
+     "text": "Qui décide du prix ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s6-0.1",
+   "impact": true,
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s6-0.1",
+     "text": "LES SUSPECTS",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s6",
+       "text": "L’opticien"
+      },
+      {
+       "at": "s7",
+       "text": "La marque de luxe"
+      },
+      {
+       "at": "s8",
+       "text": "La fabrication"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s10-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 700,
+   "hauteur": 900,
+   "dy": -10,
+   "src": "assets/d_une.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Autorité de la concurrence, décision 21-D-20, 22 juillet 2021"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s11-0.3",
+   "debut": 0.2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "impact": true,
+   "src": "assets/v_essai.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s11",
+     "kicker": "LE DÉCOR",
+     "title": "La note"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s12/w:coûte-0.5",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1600,
+   "hauteur": 640,
+   "dy": -65,
+   "entourer": "s12/w:trois-0.4",
+   "src": "assets/w_340.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s12/w:trois",
+     "text": "Paire simple : 340 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 80
+    },
+    {
+     "type": "source",
+     "text": "Source : Drees, prix moyens 2021, cités par Je-Simule, hors 100 % santé"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s13-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1450,
+   "hauteur": 700,
+   "dy": -65,
+   "entourer": "s13/w:six-0.3",
+   "src": "assets/w_609.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s13/w:six",
+     "text": "Progressifs : 609 €",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 80,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Drees, prix moyens 2021, cités par Je-Simule, hors 100 % santé"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s14-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1400,
+   "hauteur": 780,
+   "dy": -50,
+   "src": "assets/w_609_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Drees, prix moyens 2021, cités par Je-Simule"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s15-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1300,
+   "hauteur": 720,
+   "dy": -65,
+   "entourer": "s15/w:baissé-1.0",
+   "src": "assets/d_prix.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s15/w:baissé-0.4",
+     "text": "2022 à 2025 : aucune baisse",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Drees, Les dépenses de santé en 2025, page 152"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s16-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.05,
+   "src": "assets/ph_famille.jpg",
+   "elements": []
+  },
+  {
+   "type": "fond",
+   "start": "s17/w:mutuelle-0.3",
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s17/w:mutuelle-0.3",
+     "text": "100 % santé",
+     "pos": [
+      960,
+      380
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s17/w:zéro-0.2",
+     "text": "0 €",
+     "pos": [
+      960,
+      590
+     ],
+     "size": 270,
+     "weight": "black",
+     "color": "ambre",
+     "son": "ching"
+    },
+    {
+     "type": "source",
+     "text": "Source : Drees, prix moyens 2021, cités par Je-Simule ; reste à charge nul avec une mutuelle responsable"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s18-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "barres",
+     "at": "s18-0.1",
+     "y": 400,
+     "kicker": "MÊME ORDONNANCE, CORRECTION SIMPLE",
+     "title": "Prix de la paire",
+     "decimals": 0,
+     "items": [
+      {
+       "at": "s18+0.6",
+       "decimals": 0,
+       "value": 340,
+       "unit": " €",
+       "label": "Prix libre, en moyenne"
+      },
+      {
+       "at": "s18",
+       "decimals": 0,
+       "value": 95,
+       "unit": " €",
+       "label": "100 % santé, au maximum",
+       "color": "clair"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Drees, prix moyens 2021, cités par Je-Simule"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s20-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_refra.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s20",
+     "text": "D’où vient l’écart ?",
+     "pos": [
+      960,
+      910
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s21-0.3",
+   "impact": true,
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s21",
+     "text": "SUSPECT N°1",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s21+0.3",
+     "text": "L’opticien ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s23-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.1,
+   "src": "assets/ph_mur.jpg",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s24-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1650,
+   "hauteur": 700,
+   "dy": -65,
+   "src": "assets/d_coef.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Autorité de la concurrence, décision 21-D-20, page 74"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s25-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1650,
+   "hauteur": 700,
+   "dy": -65,
+   "entourer": "s25/w:deux-0.3",
+   "src": "assets/d_coef.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s25/w:deux-0.1",
+     "text": "Prix d’achat × 2,5",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 84
+    },
+    {
+     "type": "source",
+     "text": "Source : Autorité de la concurrence, décision 21-D-20, page 74"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s26-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.15,
+   "src": "assets/ph_noire.jpg",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s26/w:quarante-0.2",
+     "text": "Achetée 40 €",
+     "pos": [
+      560,
+      930
+     ],
+     "size": 68,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s26/w:cent-0.2",
+     "text": "Affichée 100 €",
+     "pos": [
+      1360,
+      930
+     ],
+     "size": 68,
+     "son": "ching"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s27-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s27-0.1",
+     "text": "CE QUE CET ÉCART PAIE AUSSI",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s27/w:TVA-0.1",
+       "text": "La TVA"
+      },
+      {
+       "at": "s27/w:loyer-0.1",
+       "text": "Le loyer"
+      },
+      {
+       "at": "s27/w:salaires-0.1",
+       "text": "Les salaires"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s28-0.1",
+   "debut": 5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_comptes.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s29",
+     "text": "Affaire classée ?",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s30-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.1,
+   "src": "assets/ph_barbu.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s30",
+     "text": "Non.",
+     "pos": [
+      1560,
+      560
+     ],
+     "size": 190,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s32-0.3",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1650,
+   "hauteur": 700,
+   "dy": -65,
+   "entourer": "s32/w:fortement-0.3",
+   "src": "assets/d_coef2.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s32/w:fortement-0.1",
+     "text": "« Très fortement conseillés »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 80
+    },
+    {
+     "type": "source",
+     "text": "Source : Autorité de la concurrence, décision 21-D-20, page 74"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s33-0.1",
+   "debut": 12,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_comptes.mp4",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s34-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_message.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s34/w:souffle-0.2",
+     "text": "Qui lui souffle le chiffre ?",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s35-0.3",
+   "impact": true,
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s35",
+     "text": "SUSPECT N°2",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s35+0.3",
+     "text": "La marque de luxe ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s37-0.1",
+   "debut": 2.5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_essai.mp4",
+   "elements": []
+  },
+  {
+   "type": "photo",
+   "start": "s38-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.05,
+   "src": "assets/ph_laser.jpg",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s39-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1500,
+   "hauteur": 720,
+   "dy": -65,
+   "entourer": "s39/w:fabrique-0.9",
+   "src": "assets/d_licence.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : EssilorLuxottica, document d’enregistrement universel 2025, page 56"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s40-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_signature.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s40/w:loue-0.2",
+     "text": "Il loue le nom",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 96,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s41-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s41-0.1",
+     "text": "LE GROUPE SPÉCIALISÉ",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s41",
+       "text": "Produit les lunettes"
+      },
+      {
+       "at": "s41/w:distribue-0.2",
+       "text": "Les distribue"
+      },
+      {
+       "at": "s41/w:verse-0.2",
+       "text": "Verse une redevance"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s42-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 700,
+   "hauteur": 900,
+   "dy": -10,
+   "src": "assets/d_urd.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : EssilorLuxottica, document d’enregistrement universel 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s44-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1500,
+   "hauteur": 720,
+   "dy": -65,
+   "entourer": "s44/w:six-0.2",
+   "src": "assets/d_redev.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s44/w:six-0.1",
+     "text": "De 6 à 13 %",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 84
+    },
+    {
+     "type": "source",
+     "text": "Source : EssilorLuxottica, document d’enregistrement universel 2025, page 56"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s45-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "repartition",
+     "at": "s45-0.1",
+     "kicker": "SUR 100 € ENCAISSÉS PAR LE GROUPE",
+     "title": "La part de la marque de luxe",
+     "decimals": 0,
+     "y": 400,
+     "items": [
+      {
+       "at": "s45/w:treize-0.3",
+       "value": 13,
+       "label": "La marque de luxe, au maximum",
+       "color": "ambre"
+      },
+      {
+       "at": "s45/w:treize+0.7",
+       "value": 87,
+       "label": "Le groupe et ses coûts",
+       "color": [
+        122,
+        119,
+        112
+       ]
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business, redevance maximale de 13 % ; EssilorLuxottica, document d’enregistrement universel 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s46-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1400,
+   "hauteur": 850,
+   "dy": -30,
+   "src": "assets/g_marques.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : EssilorLuxottica, document d’enregistrement universel 2025, page 10"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s47-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1500,
+   "hauteur": 880,
+   "dy": -20,
+   "src": "assets/g_luxe.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : EssilorLuxottica, document d’enregistrement universel 2025, page 10"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s48-0.1",
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.25,
+   "src": "assets/ph_laser.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s48",
+     "text": "Le fabricant, non.",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s49-0.3",
+   "impact": true,
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s49",
+     "text": "SUSPECT N°3",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s49+0.3",
+     "text": "La fabrication ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s51-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.05,
+   "src": "assets/ph_ecaille.jpg",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s51/w:montures-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_labo.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s52-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 700,
+   "hauteur": 900,
+   "dy": -10,
+   "src": "assets/d_urd.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : EssilorLuxottica, document d’enregistrement universel 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s53-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1550,
+   "hauteur": 720,
+   "dy": -65,
+   "src": "assets/d_brute.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : EssilorLuxottica, document d’enregistrement universel 2025, page 133"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s53/w:lui-0.4",
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "repartition",
+     "at": "s53/w:lui-0.4",
+     "kicker": "SUR 100 € DE VENTES D’ESSILORLUXOTTICA, 2025",
+     "title": "Produire ne coûte que 39 €",
+     "decimals": 0,
+     "y": 400,
+     "items": [
+      {
+       "at": "s53/w:trente-0.2",
+       "value": 39,
+       "label": "Coût des produits vendus",
+       "color": [
+        122,
+        119,
+        112
+       ]
+      },
+      {
+       "at": "s54/w:soixante-0.2",
+       "value": 61,
+       "label": "Ce qu’il en reste",
+       "color": "ambre"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business, marge brute 60,6 % ; EssilorLuxottica, document d’enregistrement universel 2025, page 133"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s55-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_reunion.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s55/w:bénéfice-0.6",
+     "text": "Pas encore un bénéfice",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s56-0.1",
+   "debut": 12,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_rue.mp4",
+   "elements": []
+  },
+  {
+   "type": "fond",
+   "start": "s57-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s57-0.1",
+     "text": "Bénéfice net, sur 100 € de ventes",
+     "pos": [
+      960,
+      390
+     ],
+     "size": 64,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s57/w:huit-0.2",
+     "text": "8,60 €",
+     "pos": [
+      960,
+      590
+     ],
+     "size": 230,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business ; EssilorLuxottica, document d’enregistrement universel 2025, page 133"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s58-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.2,
+   "src": "assets/ph_verte.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s59",
+     "text": "Loin de là.",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s60-0.3",
+   "impact": true,
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s60",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 200,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s61-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 660,
+   "hauteur": 820,
+   "dy": 35,
+   "src": "assets/d_urd.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s61-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : EssilorLuxottica, document d’enregistrement universel 2025"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s62-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.15,
+   "src": "assets/ph_fine.jpg",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s62/w:Essilor-0.2",
+     "text": "Les verres : Essilor, Varilux",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 76,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : EssilorLuxottica, document d’enregistrement universel 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s63-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1400,
+   "hauteur": 800,
+   "dy": 20,
+   "src": "assets/g_maison.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s63-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : EssilorLuxottica, document d’enregistrement universel 2025, page 10"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s64-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1400,
+   "hauteur": 800,
+   "dy": 20,
+   "src": "assets/g_luxe.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s64-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : EssilorLuxottica, document d’enregistrement universel 2025, page 10"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s65-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1550,
+   "hauteur": 800,
+   "dy": 20,
+   "src": "assets/g_enseignes.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s65-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : EssilorLuxottica, document d’enregistrement universel 2025, page 12"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s66-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1450,
+   "hauteur": 720,
+   "dy": -40,
+   "src": "assets/g_go.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s66-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s66",
+     "text": "Générale d’Optique : 668 magasins",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 60,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : EssilorLuxottica, document d’enregistrement universel 2025, page 14, franchises comprises"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s67-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1450,
+   "hauteur": 720,
+   "dy": -40,
+   "src": "assets/g_grand.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s67-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s67",
+     "text": "GrandOptical : 364 magasins",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 60,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : EssilorLuxottica, document d’enregistrement universel 2025, page 14, franchises comprises"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s68-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s68-0.1",
+     "text": "VOTRE PAIRE DE LUNETTES",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s68",
+       "text": "La monture : Ray-Ban"
+      },
+      {
+       "at": "s68/w:verres-0.2",
+       "text": "Les verres : Essilor"
+      },
+      {
+       "at": "s68/w:enseigne-0.2",
+       "text": "Le magasin : Générale d’Optique"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s69-0.1",
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.25,
+   "src": "assets/ph_cliente.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s69/w:trois-0.2",
+     "text": "Trois entreprises ?",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s70-0.1",
+   "impact": true,
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s70+0.5",
+     "text": "UNE SEULE",
+     "pos": [
+      960,
+      500
+     ],
+     "size": 220,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    },
+    {
+     "type": "texte",
+     "at": "s70+1.1",
+     "text": "EssilorLuxottica",
+     "pos": [
+      960,
+      700
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s71-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1300,
+   "hauteur": 800,
+   "dy": 20,
+   "src": "assets/w_conseil_titre.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s71-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : autoritedelaconcurrence.fr, 22 juillet 2021"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s73-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1400,
+   "hauteur": 700,
+   "dy": 10,
+   "src": "assets/w_fn_titre.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s73-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : FashionNetwork avec l’AFP, 22 juillet 2021"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s73/w:Luxottica-0.2",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1500,
+   "hauteur": 600,
+   "dy": -20,
+   "entourer": "s73/w:amende-0.1",
+   "src": "assets/w_fn.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s73/w:Luxottica-0.2",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s73/w:cent-0.2",
+     "text": "125 millions d’euros",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 80
+    },
+    {
+     "type": "source",
+     "text": "Source : FashionNetwork avec l’AFP, 22 juillet 2021"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s74-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_calendrier.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s74",
+     "text": "2005 à 2014",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s75-0.4",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1550,
+   "hauteur": 640,
+   "dy": -65,
+   "entourer": "s75-0.3",
+   "src": "assets/w_conseil.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s75-0.4",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : autoritedelaconcurrence.fr, 22 juillet 2021"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s76-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1550,
+   "hauteur": 640,
+   "dy": -65,
+   "entourer": "s76-0.05",
+   "src": "assets/w_remise.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s76-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : autoritedelaconcurrence.fr, 22 juillet 2021"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s77-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_clic.mp4",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s78-0.1",
+   "debut": 4,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_papiers.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s78/w:devis-0.2",
+     "text": "Les devis des concurrents",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s79-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1650,
+   "hauteur": 700,
+   "dy": -65,
+   "entourer": "s79/w:véritable-0.3",
+   "src": "assets/d_police.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s79-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s79/w:véritable-0.1",
+     "text": "« Véritable police des prix »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 76
+    },
+    {
+     "type": "source",
+     "text": "Source : Autorité de la concurrence, décision 21-D-20, page 115"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s80-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 1.3,
+   "assombrir": 0.0,
+   "src": "assets/v_enerve.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s81-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1700,
+   "hauteur": 620,
+   "dy": -65,
+   "entourer": "s81/w:quatre-0.4",
+   "src": "assets/d_90.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s81-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s81/w:quatre-0.1",
+     "text": "Autour de 90 € minimum",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 76
+    },
+    {
+     "type": "source",
+     "text": "Source : Autorité de la concurrence, décision 21-D-20, page 109"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s82-0.1",
+   "debut": 5,
+   "sat": 0.95,
+   "bri": 1.25,
+   "assombrir": 0.1,
+   "src": "assets/v_boucle.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s83-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1600,
+   "hauteur": 660,
+   "dy": -65,
+   "entourer": "s83/w:retard-0.2",
+   "src": "assets/w_retor.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s83-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : autoritedelaconcurrence.fr, 22 juillet 2021"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s84-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_cartons.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s84",
+     "text": "Comptes bloqués",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 88,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s85-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1650,
+   "hauteur": 700,
+   "dy": -65,
+   "entourer": "s86/w:comptes-0.2",
+   "src": "assets/d_comptes.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s85-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Autorité de la concurrence, décision 21-D-20, page 138, courriel du 3 juin 2005"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s87-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1650,
+   "hauteur": 620,
+   "dy": -65,
+   "entourer": "s88-0.1",
+   "src": "assets/d_2x1.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s87-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s88/w:deux-0.1",
+     "text": "Le tort : un devis « 2 pour 1 »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 72
+    },
+    {
+     "type": "source",
+     "text": "Source : Autorité de la concurrence, décision 21-D-20, page 138"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s89-0.1",
+   "debut": 7.5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_ote.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s90-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1400,
+   "hauteur": 780,
+   "dy": -50,
+   "src": "assets/w_essilor_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : autoritedelaconcurrence.fr, 8 novembre 2022"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s91-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1300,
+   "hauteur": 740,
+   "dy": -65,
+   "entourer": "s91/w:millions-0.3",
+   "src": "assets/w_essilor.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s91/w:quatre-0.1",
+     "text": "81 millions d’euros",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 80
+    },
+    {
+     "type": "source",
+     "text": "Source : autoritedelaconcurrence.fr, 8 novembre 2022"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s91/w:freinait-0.3",
+   "debut": 5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_clic.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s91/w:Internet-0.4",
+     "text": "La vente en ligne, freinée",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s92-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1650,
+   "hauteur": 660,
+   "dy": -65,
+   "entourer": "s93-0.1",
+   "src": "assets/d_vingt.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s93",
+     "text": "20 distributeurs : aucune remarque",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Autorité de la concurrence, décision 21-D-20, page 134"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s94-0.1",
+   "debut": 6,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_calendrier.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s94+0.8",
+     "text": "Prix : faits arrêtés en 2014",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s95-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1500,
+   "hauteur": 720,
+   "dy": -65,
+   "entourer": "s95/w:confirmé-0.2",
+   "src": "assets/d_appel.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : EssilorLuxottica, document d’enregistrement universel 2025, page 102"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s96-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1500,
+   "hauteur": 720,
+   "dy": -65,
+   "entourer": "s96/w:cassation-0.7",
+   "src": "assets/d_cass.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s96/w:cassation-0.3",
+     "text": "Affaire en cassation",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : EssilorLuxottica, document d’enregistrement universel 2025, page 102"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s97-0.1",
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.2,
+   "src": "assets/ph_barbu.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s98",
+     "text": "Pourquoi personne ne se fâche ?",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 78,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s99-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_carte_tel.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s100-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1600,
+   "hauteur": 600,
+   "dy": -65,
+   "entourer": "s100/w:soixante-0.5",
+   "src": "assets/w_acuite.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s100/w:soixante-0.1",
+     "text": "Mutuelles : 69 %",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 84
+    },
+    {
+     "type": "source",
+     "text": "Source : Acuité, 5 octobre 2026, d’après la Drees"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s101-0.1",
+   "debut": 8,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_enfant.mp4",
+   "elements": []
+  },
+  {
+   "type": "photo",
+   "start": "s102-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.15,
+   "src": "assets/ph_neon.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s102/w:vous-0.2",
+     "text": "La mutuelle, c’est vous",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 90,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s104-0.3",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "impact": true,
+   "src": "assets/v_pieces.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s104",
+     "kicker": "LE CALCUL",
+     "title": "Nadia et Marc"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s105-0.1",
+   "debut": 4.5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_refra.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s105/w:même-0.2",
+     "text": "Même ordonnance",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s106-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s106-0.1",
+     "kicker": "MÊME ORDONNANCE, CORRECTION SIMPLE",
+     "title": "Marc ou Nadia ?",
+     "premiere": 0.4,
+     "hauteur": 120,
+     "y": 400,
+     "colonnes": [
+      "",
+      "Marc, prix libre",
+      "Nadia, 100 % santé"
+     ],
+     "lignes": [
+      {
+       "at": "s107",
+       "cells": [
+        "Prix de la paire",
+        "340 €",
+        "95 € maximum"
+       ]
+      },
+      {
+       "at": "s108",
+       "cells": [
+        "Reste à charge",
+        "28 % en moyenne",
+        "0 %"
+       ]
+      },
+      {
+       "at": "s109",
+       "cells": [
+        "De sa poche",
+        "95 €",
+        "0 €"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business ; 28,1 % de 340 € (Drees), correction simple, prix moyens et mutuelle responsable"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s110-0.1",
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.25,
+   "src": "assets/ph_mur.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s110/w:cent-0.2",
+     "text": "« Le 100 % santé, svp »",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s111-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1450,
+   "hauteur": 720,
+   "dy": -65,
+   "entourer": "s111/w:quatre-0.3",
+   "src": "assets/w_95.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s111/w:quatre",
+     "text": "95 € au maximum",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 80,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : prix limite de vente, Drees, cité par Je-Simule"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s112-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s112",
+     "text": "Nadia paie",
+     "pos": [
+      960,
+      390
+     ],
+     "size": 70,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s112/w:zéro-0.2",
+     "text": "0 €",
+     "pos": [
+      960,
+      590
+     ],
+     "size": 270,
+     "weight": "black",
+     "color": "ambre",
+     "son": "ching"
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business ; 28,1 % de 340 € (Drees), correction simple, prix moyens et mutuelle responsable"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s113-0.1",
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.2,
+   "src": "assets/ph_blonde.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s113/w:prix-0.2",
+     "text": "95 € : le prix entier de l’autre paire",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s114-0.1",
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.05,
+   "src": "assets/ph_famille.jpg",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s115-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1550,
+   "hauteur": 620,
+   "dy": -65,
+   "entourer": "s115/w:six-0.4",
+   "src": "assets/d_58.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s115/w:six-0.1",
+     "text": "6 % des dépenses d’optique",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 74,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Drees, Les dépenses de santé en 2025, page 151"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s116-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_rue.mp4",
+   "elements": []
+  },
+  {
+   "type": "fond",
+   "start": "s117-0.1",
+   "impact": true,
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s117",
+     "text": "3 réflexes",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 130,
+     "weight": "black",
+     "color": "blanc",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s118-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1400,
+   "hauteur": 700,
+   "dy": -120,
+   "src": "assets/w_devis_titre.png",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s118",
+     "kicker": "RÉFLEXE N° 1",
+     "title": "Lisez le devis"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s120-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1550,
+   "hauteur": 640,
+   "dy": -65,
+   "entourer": "s120/w:toujours-0.2",
+   "src": "assets/w_devis.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : SignalConso et DGCCRF, 21 avril 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s121-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1600,
+   "hauteur": 620,
+   "dy": -65,
+   "entourer": "s121/w:signalés-0.4",
+   "src": "assets/w_cible.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : SignalConso et DGCCRF, 21 avril 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s121/w:près-0.3",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1600,
+   "hauteur": 640,
+   "dy": -65,
+   "entourer": "s121/w:près-0.1",
+   "src": "assets/w_79.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s121/w:huit-0.2",
+     "text": "79 % avec au moins une anomalie",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 68
+    },
+    {
+     "type": "source",
+     "text": "Source : SignalConso et DGCCRF, 21 avril 2025 ; opticiens visés après signalements"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s122-0.1",
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.2,
+   "src": "assets/ph_noire.jpg",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s122",
+     "kicker": "RÉFLEXE N° 2",
+     "title": "Mélangez"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s125-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1550,
+   "hauteur": 660,
+   "dy": -65,
+   "entourer": "s125/w:avec-0.2",
+   "src": "assets/d_mix.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s126",
+     "text": "C’est autorisé",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 80,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : France Assos Santé, fiche C.2.3"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s127-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_enfant.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s127",
+     "kicker": "RÉFLEXE N° 3",
+     "title": "Un deuxième devis"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s129-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1400,
+   "hauteur": 760,
+   "dy": -50,
+   "src": "assets/w_5ans_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : service-public.gouv.fr"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s129/w:cinq-0.6",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1450,
+   "hauteur": 660,
+   "dy": -90,
+   "entourer": "s129/w:cinq-0.2",
+   "src": "assets/w_5ans.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s129/w:cinq",
+     "text": "16 à 42 ans : 5 ans",
+     "pos": [
+      620,
+      930
+     ],
+     "size": 58,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s129/w:cinq+0.5",
+     "text": "Ensuite : 3 ans",
+     "pos": [
+      1360,
+      930
+     ],
+     "size": 58,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : service-public.gouv.fr, ordonnance médicale"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s130-0.1",
+   "debut": 7.5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_essai.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s130/w:appartient-0.3",
+     "text": "À qui appartient le magasin ?",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "ambre"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s131-0.1",
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.2,
+   "src": "assets/ph_neon.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s131/w:combien-0.2",
+     "text": "Combien, votre dernière paire ?",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s133-0.3",
+   "debut": 7,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_cartons.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s133",
+     "text": "Vendredi : un colis Temu",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  }
+ ]
+}

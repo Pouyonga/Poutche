@@ -25,5 +25,6 @@
  "decathlon": ["#6fc3ff", "#3643ba", "#ffffff"],
  "paques": ["#ffd76a", "#7a3b12", "#ffffff"],
  "ubereats": ["#2fe07f", "#06c167", "#000000"],
- "assurance": ["#ffe14a", "#e5480f", "#ffffff"]
+ "assurance": ["#ffe14a", "#e5480f", "#ffffff"],
+ "lunettes": ["#ffffff", "#0a7fa6", "#ffffff"]
 }
