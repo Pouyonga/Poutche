@@ -94,7 +94,7 @@ Un sujet de saison sort quelques jours avant sa date, avec un titre qui reste va
 | V32 | 2027-03-26 | Pourquoi Temu perd de l'argent sur chaque colis |  | À faire |
 | V33 | 2027-03-30 | Ryanair : comment un billet à 15 € peut être rentable | Vacances de printemps, dès le 3 avril | À faire |
 | V34 | 2027-04-02 | Carte bancaire : ce que Visa gagne sur vos achats |  | À faire |
-| V35 | 2027-04-06 | Pourquoi Amazon perd de l'argent sur Prime |  | À faire |
+| V35 | 2027-04-06 | Présidentielle : qui paie vraiment la campagne ? | Présidentielle, les 11 et 25 avril | À faire |
 |  | 2027-04-09 | Pourquoi Starbucks est en réalité une banque |  | À faire |
 |  | 2027-04-13 | Payer en 4 fois « sans frais » : qui paie ? |  | À faire |
 |  | 2027-04-16 | Spotify a mis 18 ans à gagner de l'argent |  | À faire |
@@ -103,9 +103,12 @@ Un sujet de saison sort quelques jours avant sa date, avec un titre qui reste va
 |  | 2027-04-27 | Le business du permis de conduire |  | À faire |
 |  | 2027-04-30 | Pourquoi les Chinois quittent les châteaux bordelais |  | À faire |
 |  | 2027-05-04 | Airbnb : qui gagne vraiment ? |  | À faire |
+|  | 2027-05-07 | Pourquoi Amazon perd de l'argent sur Prime |  | À faire |
+|  | 2027-05-11 | Envoyer de l'argent au pays : qui se sert au passage ? | Tabaski, vers le 16 mai | À faire |
 |  | 2027-05-18 | Roland-Garros : la machine à cash | Roland-Garros | À faire |
 |  | 2027-05-21 | Interflora : à qui profite votre bouquet ? | Fête des mères, le 30 mai | À faire |
 |  | 2027-06-04 | Prêt étudiant : le client que les banques s'arrachent | Résultats Parcoursup | À faire |
+|  | 2027-06-11 | Vols vers l'Afrique : pourquoi c'est si cher ? | Départs d'été et CAN, dès le 19 juin | À faire |
 |  | 2027-06-15 | Campings : pourquoi c'est devenu si cher | Été | À faire |
 |  | 2027-06-18 | Disney et Parc Astérix : le vrai business des parcs | Été | À faire |
 |  | 2027-06-29 | Tour de France : gratuit pour vous, qui paie ? | Tour de France | À faire |
@@ -134,6 +137,13 @@ D'avril à décembre, environ une vidéo par semaine : l'autre créneau reste li
 - **Médicaments** : étude PERIMED (ANSM, Assurance maladie, Cyclamed), 24 juin 2026 : 517 M€ par an remboursés pour des médicaments non utilisés (estimation) ; environ 4 boîtes rapportées sur 10 non périmées.
 - **Assurance téléphone** : ACPR, mars 2024 : « sur 10 euros de cotisations, seuls 2 servent effectivement à la couverture des sinistres clients, voire moins ». Affaire Sfam et Fnac.
 - **Noz** : 793 M€ de ventes en 2024, 336 magasins (interview de l'enseigne, avril 2025). Marges non publiées. Y citer Mistigriff et Degrif si une source existe.
+
+**Points de départ des 3 sujets ajoutés le 25 décembre 2026 (à revérifier avant le script) :**
+- **Présidentielle** : rapport 2022 de la CNCCFP : 83,5 M€ de dépenses déclarées par les candidats, 42,2 M€ remboursés par l'État. Rester neutre : aucun candidat mis en avant.
+- **Envoi d'argent** : environ 8 % de frais en moyenne vers l'Afrique subsaharienne en 2024 (Banque mondiale, Banque de France). Base officielle à relever : Remittance Prices Worldwide. Ne pas oublier la marge cachée dans le taux de change.
+- **Vols vers l'Afrique** : document officiel encore à trouver (recettes par zone d'Air France-KLM, fiche des taxes, étude de l'AFRAA). Sans preuve solide, changer d'angle.
+
+Écartés pour l'instant : la CAN et la Coupe du monde de rugby comme sujets entiers, car le spectateur n'y perd pas d'argent (filtre du CLAUDE.md).
 
 **Réserve d'idées (vendredis libres à partir de mai) :** cliniques vétérinaires (qui possède la vôtre ?), serruriers et dépannage, Ehpad, hausses de l'assurance auto et habitation, syndics de copropriété, colis perdus vendus au kilo (sources faibles), coffrets cadeaux Smartbox, matelas chinois à bas prix.
 

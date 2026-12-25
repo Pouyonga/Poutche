@@ -126,6 +126,7 @@ Un seul titre dans la fiche (`titles` = [`title`]), et mettre à jour `channel/p
 **Playlists** (noms exacts sur YouTube depuis le 22 décembre 2026 ; ne plus recopier « Comment ils gagnent leur argent » ni « Les pièges de la conso ») :
 - « Le vrai business des grandes marques » : comment une marque ou un secteur gagne son argent ;
 - « Ce que vous payez vraiment » : soldes, Black Friday, loisirs, cadeaux, où va l'argent du spectateur.
+- « Qui fabrique vraiment vos produits ? » (validée le 25 décembre 2026, à créer sur YouTube par le créateur) : V15, V16, V19, V23, V27 et les prochains sujets « qui fabrique ».
 
 Le nom va dans le champ `playlist` et dans l'étape « Ajouter à la playlist » de `checklist`. `status` : `programmée` = prête, à programmer par le créateur ; `Programmée` = déjà programmée sur YouTube ; `publiée` = en ligne.
 
