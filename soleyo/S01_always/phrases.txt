@@ -1,0 +1,176 @@
+voix : 448.4 s, 175 phrases
+s0      0.76  Mille neuf cent soixante-treize, Nashville.
+s1      3.23  Un homme pleure dans son bureau.
+s2      4.82  En face de lui, une jeune femme de vingt-sept ans vient de lui chanter
+s3      9.28  Cette chanson, vous la connaissez.
+s4     10.70  Elle s'appelle I Will Always Love You.
+s5     13.05  Je t'aimerai toujours.
+s6     14.54  Vous l'avez peut-être entendue à un mariage.
+s7     16.38  Vous avez peut-être dansé dessus.
+s8     18.91  Seulement voilà.
+s9     20.16  Cet homme n'était pas son mari.
+s10    21.91  Ce n'était pas son amant.
+s11    23.36  C'était son patron.
+s12    24.72  Et elle venait lui dire…
+s13    26.86  qu'elle s'en allait.
+s14    28.39  Six ans plus tard, ce même homme la poursuit en justice.
+s15    31.10  Il lui réclame trois millions de dollars.
+s16    33.59  Alors, comment une lettre de démission est-elle devenue la chanson d'a
+s17    38.15  Pourquoi Elvis Presley ne l'a-t-il jamais enregistrée ?
+s18    41.02  Et surtout : comment s'est terminée l'histoire, entre elle et lui ?
+s19    44.72  Parce que cette chanson, elle la lui a chantée une dernière fois.
+s20    47.74  Et ce jour-là, il était en train de mourir.
+s21    51.48  Pour comprendre, il faut remonter au Tennessee, en mille neuf cent qua
+s22    55.29  Dolly Parton naît dans une cabane d'une seule pièce.
+s23    58.00  Quatrième de douze enfants.
+s24    60.19  Le lendemain de son diplôme, à dix-huit ans, elle part pour Nashville.
+s25    64.01  La capitale de la country.
+s26    65.70  Et elle n'arrive pas les mains vides : elle écrit des chansons.
+s27    68.68  Trois ans plus tard, un homme lui tend la main.
+s28    70.72  Porter Wagoner.
+s29    72.57  À l'époque, c'est une énorme vedette.
+s30    74.81  Costumes à paillettes, tournées, et sa propre émission de télévision.
+s31    78.45  Il cherche une nouvelle chanteuse.
+s32    79.76  Il choisit Dolly.
+s33    81.12  Au début, c'est terrible.
+s34    82.13  Le public réclame l'ancienne chanteuse, Norma Jean.
+s35    84.79  Dans la salle, certains scandent son nom…
+s36    87.88  pendant que Dolly est sur scène.
+s37    89.61  Porter ne la lâche pas.
+s38    90.77  Il chante avec elle, en duo.
+s39    92.96  Il convainc sa maison de disques de la signer.
+s40    95.50  Et petit à petit, le public l'adopte.
+s41    98.57  Il lui a ouvert toutes les portes.
+s42   100.03  Et c'est exactement ça, le problème.
+s43   103.12  Car Dolly ne veut pas rester la chanteuse de Porter.
+s44   105.17  Elle veut être Dolly Parton.
+s45   107.24  Au bout de sept ans, elle essaie de partir.
+s46   109.17  Ils se disputent, encore et encore.
+s47   111.77  Elle le racontera plus tard : il ne voulait rien entendre.
+s48   115.07  Alors un soir, elle rentre chez elle.
+s49   116.86  Elle s'assoit près de la cheminée.
+s50   118.66  Et elle se dit : la seule façon de me faire comprendre…
+s51   122.58  c'est d'écrire une chanson.
+s52   124.32  En deux heures, c'est fini.
+s53   125.53  Et le plus fou, c'est que ce soir-là, elle dit avoir écrit une autre c
+s54   129.15  Son titre ?
+s55   130.81  Jolene.
+s56   131.99  Elle précisera ensuite que c'était peut-être à quelques jours d'écart.
+s57   135.54  Mais tout de même.
+s58   137.15  Deux des plus grandes chansons du siècle, presque d'un seul coup.
+s59   141.07  Relisez le titre avec ça en tête.
+s60   142.81  Je t'aimerai toujours…
+s61   144.16  mais je pars.
+s62   145.95  Ce n'est pas une déclaration d'amour.
+s63   148.24  C'est un adieu.
+s64   149.85  Le lendemain matin, elle entre dans le bureau de Porter.
+s65   153.00  Et elle chante.
+s66   154.83  Voici ce qu'elle a raconté.
+s67   156.21  Je l'ai chantée, et il pleurait.
+s68   158.65  Et il m'a dit : d'accord, tu peux partir.
+s69   161.43  À condition que ce soit moi qui produise ce disque.
+s70   164.65  En juin mille neuf cent soixante-quatorze, la chanson est numéro un de
+s71   168.53  Tout est bien qui finit bien.
+s72   170.16  Enfin…
+s73   171.48  c'est ce qu'on croit.
+s74   172.89  La même année, Dolly reçoit un appel.
+s75   175.18  Quelqu'un adore sa chanson, et veut l'enregistrer.
+s76   178.25  Ce quelqu'un, c'est Elvis Presley.
+s77   181.16  Pour une autrice, on ne peut pas rêver mieux.
+s78   183.05  Tout est prêt.
+s79   183.94  Mais la veille de l'enregistrement, le téléphone sonne encore.
+s80   187.46  C'est le colonel Parker, l'impresario d'Elvis.
+s81   190.56  Il lui explique la règle de la maison : Elvis n'enregistre rien, sans 
+s82   197.10  Les droits d'édition, c'est simple.
+s83   198.67  À chaque fois qu'une chanson est vendue, ou diffusée, son auteur touch
+s84   202.86  Le colonel en veut la moitié.
+s85   204.23  Pour toujours.
+s86   205.44  Que feriez-vous ?
+s87   206.27  Dire non à Elvis ?
+s88   207.91  Autour d'elle, on lui répète qu'elle est folle.
+s89   211.03  Elle a dit non.
+s90   212.04  Et elle a pleuré toute la nuit.
+s91   213.51  Parce qu'elle l'imaginait déjà, Elvis, en train de la chanter.
+s92   217.20  Elvis est mort trois ans plus tard, sans jamais l'avoir enregistrée.
+s93   220.60  À ce moment-là, ce refus ressemble à l'erreur de sa vie.
+s94   223.77  Retenez-le bien.
+s95   227.25  Car entre-temps, Dolly est devenue une star.
+s96   229.84  Et Porter, lui, regarde ça de loin.
+s97   232.41  Le vingt et un mars mille neuf cent soixante-dix-neuf, il l'attaque en
+s98   235.98  Trois millions de dollars, pour rupture de contrat.
+s99   238.95  Dans le détail, il réclame quinze pour cent de ce qu'elle a gagné depu
+s100  242.83  Et quinze pour cent des ventes de ses disques.
+s101  244.81  L'homme qui pleurait en écoutant cette chanson…
+s102  247.07  veut maintenant être payé pour son départ.
+s103  250.11  L'affaire se règle sans procès.
+s104  251.65  Et Dolly aura cette phrase : j'ai mis du temps à le rembourser, mais i
+s105  257.24  En mille neuf cent quatre-vingt sort un dernier album de duos.
+s106  259.94  Sur la pochette, ils sont côte à côte.
+s107  261.95  Sauf que c'est un montage.
+s108  263.45  Ils ne se parlaient plus.
+s109  264.77  On a collé deux photos.
+s110  266.70  Douze ans passent.
+s111  267.94  Hollywood prépare un film : Bodyguard.
+s112  270.62  L'histoire d'une chanteuse et de son garde du corps.
+s113  273.45  Dans les rôles principaux, Kevin Costner, et une femme qui n'a encore 
+s114  280.78  Il manque la grande chanson du film.
+s115  282.37  Costner en propose une.
+s116  283.97  Elle tombe à plat.
+s117  285.56  Alors il en propose une autre.
+s118  286.84  Une vieille chanson country : I Will Always Love You.
+s119  290.70  Et il a une deuxième idée.
+s120  291.91  Il veut que Whitney commence seule.
+s121  294.43  Sans aucun instrument.
+s122  295.86  Le producteur, David Foster, trouve ça ridicule.
+s123  298.45  Il l'avouera lui-même : j'ai pensé que commencer sans musique, c'était
+s124  303.36  Il avait tort.
+s125  304.12  Aujourd'hui, c'est ce silence que tout le monde reconnaît.
+s126  308.06  De son côté, Dolly a donné son accord…
+s127  311.50  puis plus rien.
+s128  312.43  Pas de nouvelles.
+s129  313.90  Jusqu'au jour où elle est au volant, et où elle allume la radio.
+s130  317.38  Une voix, seule.
+s131  319.30  Elle met un moment à comprendre.
+s132  321.53  Et quand elle reconnaît sa chanson, elle dit avoir failli avoir un acc
+s133  325.57  La suite, ce sont des chiffres.
+s134  327.41  Quatorze semaines numéro un aux États-Unis.
+s135  329.73  Huit semaines en France.
+s136  331.20  Plus de vingt-quatre millions d'exemplaires.
+s137  333.62  Le single le plus vendu au monde par une chanteuse.
+s138  336.61  Et maintenant, souvenez-vous du colonel Parker, et de cette moitié des
+s139  342.38  Selon le magazine Forbes, la chanson lui a rapporté dix millions de do
+s140  348.27  Si elle avait dit oui à Elvis, elle aurait dû partager.
+s141  351.56  Elle en a fait une blague : quand la version de Whitney est sortie, j'
+s142  358.91  Graceland, c'est la maison d'Elvis.
+s143  360.96  Avec une partie de cet argent, elle a acheté un immeuble, dans un quar
+s144  365.36  En hommage à Whitney.
+s145  366.68  Elle l'appelait : la maison que Whitney a construite.
+s146  370.44  Il reste une question.
+s147  372.04  Porter.
+s148  373.18  Mai deux mille sept.
+s149  374.64  Le Grand Ole Opry, la scène la plus célèbre de la country, fête les ci
+s150  381.98  Il a soixante-dix-neuf ans.
+s151  383.56  Dolly est là.
+s152  384.47  Elle s'avance, et elle dit au public : cette chanson, c'était mon adie
+s153  389.93  Et elle la chante.
+s154  391.09  Devant lui.
+s155  392.57  Cinq mois plus tard, un cancer du poumon l'emporte.
+s156  395.21  Dolly était venue le voir ce jour-là.
+s157  396.69  Elle a raconté : j'étais avec lui et ses enfants, quelques heures avan
+s158  401.25  Et je lui ai chanté un peu de I Will Always Love You.
+s159  405.30  La même chanson.
+s160  406.30  Le même homme.
+s161  407.51  Trente-quatre ans plus tard.
+s162  410.09  La première fois, elle la chantait pour partir.
+s163  412.21  La dernière fois, c'est lui qui partait.
+s164  415.13  Dolly Parton s'est éteinte à son tour, le vingt-cinq août deux mille v
+s165  418.81  Elle avait quatre-vingts ans.
+s166  420.18  Et dans les jours qui ont suivi, sa version de mille neuf cent soixant
+s167  426.55  Alors la prochaine fois que vous l'entendrez à un mariage, vous saurez
+s168  429.54  Ce n'est pas la chanson de ceux qui restent.
+s169  431.53  C'est celle de ceux qui s'en vont…
+s170  433.59  et qui aiment quand même.
+s171  434.98  Et vous, quelle version vous touche le plus : celle de Dolly, ou celle
+s172  438.60  Dites-le en commentaire.
+s173  440.47  Dimanche, une autre chanson que vous croyez connaître : Là-bas.
+s174  444.27  Et la voix que la France a perdue.

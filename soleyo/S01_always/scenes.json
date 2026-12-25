@@ -1,0 +1,2399 @@
+{
+ "accent": [
+  255,
+  150,
+  170
+ ],
+ "musique": {
+  "serie": 1,
+  "plan": [
+   [
+    0,
+    "tension"
+   ],
+   [
+    "s21",
+    "enquete"
+   ],
+   [
+    "s74",
+    "tension"
+   ],
+   [
+    "s110",
+    "enquete"
+   ],
+   [
+    "s146",
+    "conclusion"
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "start": "s0",
+   "type": "doc",
+   "src": "assets/d_crying.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.35,
+   "entourer": "s1+0.2",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s1+0.2",
+     "text": "« Je l’ai chantée, et il pleurait »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : MusicRadar, 30 août 2026"
+    }
+   ]
+  },
+  {
+   "start": "s2",
+   "type": "photo",
+   "src": "assets/p_dollyjean.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s2/w:vingt-sept",
+     "text": "27 ans",
+     "pos": [
+      1560,
+      900
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s2/w:chanter",
+   "type": "video",
+   "src": "assets/m44161.mp4",
+   "debut": 1,
+   "elements": []
+  },
+  {
+   "start": "s3+0.2",
+   "type": "photo",
+   "src": "assets/p_whit91.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s4+0.1",
+     "text": "I Will Always",
+     "pos": [
+      1330,
+      470
+     ],
+     "size": 88,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s4+0.4",
+     "text": "Love You",
+     "pos": [
+      1330,
+      590
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s5+0.3",
+   "type": "video",
+   "src": "assets/m40627.mp4",
+   "debut": 1,
+   "elements": []
+  },
+  {
+   "start": "s7",
+   "type": "video",
+   "src": "assets/m5206.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s8",
+   "type": "photo",
+   "src": "assets/p_porter.jpg",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s9/w:mari",
+     "text": "Son mari ?",
+     "pos": [
+      560,
+      380
+     ],
+     "size": 92,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s10/w:amant",
+     "text": "Son amant ?",
+     "pos": [
+      560,
+      530
+     ],
+     "size": 92,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s11/w:patron",
+     "text": "Son patron.",
+     "pos": [
+      560,
+      700
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s12",
+   "type": "photo",
+   "src": "assets/p_duo69.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "elements": []
+  },
+  {
+   "start": "s14",
+   "type": "doc",
+   "src": "assets/d_wk.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.25,
+   "entourer": "s15",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s15",
+     "text": "Il lui réclame 3 millions de dollars",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (anglais), album « Porter & Dolly »"
+    }
+   ]
+  },
+  {
+   "start": "s16",
+   "type": "video",
+   "src": "assets/m50326.mp4",
+   "debut": 0,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s16/w:démission",
+     "text": "Une lettre de démission ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 88,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s17",
+   "type": "photo",
+   "src": "assets/p_elvis.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s17+0.2",
+     "text": "Pourquoi",
+     "pos": [
+      480,
+      480
+     ],
+     "size": 84,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s17+0.4",
+     "text": "pas Elvis ?",
+     "pos": [
+      480,
+      600
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s18",
+   "type": "photo",
+   "src": "assets/p_duo71.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "elements": []
+  },
+  {
+   "start": "s19",
+   "type": "video",
+   "src": "assets/m3458.mp4",
+   "debut": 0,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s20/w:mourir",
+     "text": "Une dernière fois.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 92,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s21",
+   "type": "video",
+   "src": "assets/m2788.mp4",
+   "debut": 0,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s21+0.3",
+     "kicker": "Tennessee, 1946",
+     "title": "Une cabane d’une seule pièce"
+    }
+   ]
+  },
+  {
+   "start": "s22",
+   "type": "video",
+   "src": "assets/m5289.mp4",
+   "debut": 2,
+   "elements": []
+  },
+  {
+   "start": "s23",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "compteur",
+     "at": "s23",
+     "value": 12,
+     "suffix": " enfants",
+     "pos": [
+      960,
+      500
+     ],
+     "size": 190,
+     "color": "ambre",
+     "duree": 0.7
+    },
+    {
+     "type": "texte",
+     "at": "s23/w:quatrième",
+     "text": "Dolly est la quatrième",
+     "pos": [
+      960,
+      680
+     ],
+     "size": 62,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s24",
+   "type": "video",
+   "src": "assets/m50267.mp4",
+   "debut": 1,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s24/w:dix-huit",
+     "text": "18 ans : direction Nashville",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s25",
+   "type": "photo",
+   "src": "assets/p_ryman.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "elements": []
+  },
+  {
+   "start": "s26",
+   "type": "video",
+   "src": "assets/m41678.mp4",
+   "debut": 1,
+   "elements": []
+  },
+  {
+   "start": "s27",
+   "type": "photo",
+   "src": "assets/p_porter.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.6,
+     0.5
+    ],
+    [
+     0.75,
+     0.4
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s28",
+     "text": "Porter Wagoner",
+     "pos": [
+      420,
+      480
+     ],
+     "size": 72,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s29",
+     "text": "vedette de la télévision",
+     "pos": [
+      420,
+      575
+     ],
+     "size": 44,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s30",
+   "type": "photo",
+   "src": "assets/p_duo69b.jpg",
+   "zoom": [
+    1.0,
+    1.35
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.35
+    ]
+   ],
+   "elements": []
+  },
+  {
+   "start": "s31",
+   "type": "video",
+   "src": "assets/m4632.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s32",
+   "type": "photo",
+   "src": "assets/p_dollyjean2.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s32/w:Dolly",
+     "text": "Dolly",
+     "pos": [
+      560,
+      540
+     ],
+     "size": 170,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s33",
+   "type": "video",
+   "src": "assets/m4269.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s34",
+   "type": "doc",
+   "src": "assets/d_norma.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.12,
+   "entourer": "s35",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s35",
+     "text": "Le public scande « Norma Jean ! »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (anglais), « Dolly Parton »"
+    }
+   ]
+  },
+  {
+   "start": "s37",
+   "type": "photo",
+   "src": "assets/p_duo69.jpg",
+   "zoom": [
+    1.25,
+    1.0
+   ],
+   "centre": [
+    [
+     0.35,
+     0.35
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": []
+  },
+  {
+   "start": "s39",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s39",
+     "text": "Ce que Porter lui a donné",
+     "pos": [
+      130,
+      190
+     ],
+     "size": 64,
+     "color": "ambre",
+     "weight": "black",
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "at": "s39",
+     "y": 340,
+     "items": [
+      {
+       "text": "Une émission de télévision",
+       "at": "s39",
+       "n": "1"
+      },
+      {
+       "text": "Des duos",
+       "at": "s39+0.5",
+       "n": "2"
+      },
+      {
+       "text": "Un contrat avec RCA",
+       "at": "s39/w:signer",
+       "n": "3"
+      },
+      {
+       "text": "Un public",
+       "at": "s40",
+       "n": "4"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (anglais), « Dolly Parton »"
+    }
+   ]
+  },
+  {
+   "start": "s41",
+   "type": "video",
+   "src": "assets/m478.mp4",
+   "debut": 1,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s42",
+     "text": "Voilà le problème.",
+     "pos": [
+      620,
+      540
+     ],
+     "size": 92,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s43",
+   "type": "photo",
+   "src": "assets/p_dolly70b.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s43+0.2",
+     "kicker": "1973",
+     "title": "Elle veut partir"
+    }
+   ]
+  },
+  {
+   "start": "s45",
+   "type": "video",
+   "src": "assets/m241.mp4",
+   "debut": 1,
+   "assombrir": 0.45,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s45/w:sept",
+     "text": "7 ans",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 190,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s47",
+   "type": "doc",
+   "src": "assets/d_crying_t.png",
+   "largeur": 1560,
+   "hauteur": 760,
+   "dy": -50,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s47",
+     "text": "« Il n’écoutait rien de ce que j’avais à dire »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : MusicRadar, 30 août 2026"
+    }
+   ]
+  },
+  {
+   "start": "s48",
+   "type": "video",
+   "src": "assets/m42781.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s49",
+   "type": "video",
+   "src": "assets/m1242.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s50",
+   "type": "video",
+   "src": "assets/m44159.mp4",
+   "debut": 1,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s51",
+     "text": "écrire une chanson",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 92,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s52",
+   "type": "doc",
+   "src": "assets/d_heures.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.12,
+   "entourer": "s52+0.1",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s52+0.1",
+     "text": "« Je l’ai écrite en deux heures environ »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (anglais), album « Porter & Dolly »"
+    }
+   ]
+  },
+  {
+   "start": "s54",
+   "type": "video",
+   "src": "assets/m41667.mp4",
+   "debut": 0,
+   "assombrir": 0.5,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s55",
+     "text": "Jolene",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 220,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s56",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s56",
+     "kicker": "Presque d’un seul coup",
+     "title": "Deux chansons, une autrice",
+     "colonnes": [
+      "Chanson",
+      "Sortie",
+      "Classement country"
+     ],
+     "premiere": 0.46,
+     "lignes": [
+      {
+       "cells": [
+        "Jolene",
+        "1973",
+        "n° 1"
+       ],
+       "at": "s56+0.4"
+      },
+      {
+       "cells": [
+        "I Will Always Love You",
+        "1974",
+        "n° 1"
+       ],
+       "at": "s58",
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (anglais), « Dolly Parton »"
+    }
+   ]
+  },
+  {
+   "start": "s59",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s60",
+     "text": "I will always love you",
+     "pos": [
+      960,
+      420
+     ],
+     "size": 110,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s61",
+     "text": "Je t’aimerai toujours…",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 64,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s61+0.8",
+     "text": "… mais je pars.",
+     "pos": [
+      960,
+      680
+     ],
+     "size": 96,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s62",
+   "type": "video",
+   "src": "assets/m525.mp4",
+   "debut": 0,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s63",
+     "text": "Un adieu.",
+     "pos": [
+      560,
+      540
+     ],
+     "size": 150,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s64",
+   "type": "photo",
+   "src": "assets/p_dolly70.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.35,
+     0.4
+    ]
+   ],
+   "elements": []
+  },
+  {
+   "start": "s66",
+   "type": "doc",
+   "src": "assets/d_crying.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.35,
+   "sujet": "preuve1",
+   "entourer": "s67",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s67",
+     "text": "« Je l’ai chantée, et il pleurait »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : MusicRadar, 30 août 2026"
+    }
+   ]
+  },
+  {
+   "start": "s68",
+   "type": "doc",
+   "src": "assets/d_ok.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.12,
+   "entourer": "s68+0.5",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s68+0.5",
+     "text": "« D’accord, tu peux partir, si je produis ce disque »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : MusicRadar, 30 août 2026"
+    }
+   ]
+  },
+  {
+   "start": "s70",
+   "type": "video",
+   "src": "assets/m50309.mp4",
+   "debut": 0,
+   "elements": [
+    {
+     "type": "compteur",
+     "at": "s70/w:numéro",
+     "value": 1,
+     "prefix": "N° ",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 170,
+     "color": "ambre",
+     "duree": 0.3
+    },
+    {
+     "type": "texte",
+     "at": "s70/w:country",
+     "text": "du classement country, juin 1974",
+     "pos": [
+      960,
+      980
+     ],
+     "size": 46,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s71",
+   "type": "video",
+   "src": "assets/m42830.mp4",
+   "debut": 2,
+   "elements": []
+  },
+  {
+   "start": "s74",
+   "type": "photo",
+   "src": "assets/p_elvis_costumes.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s74+0.2",
+     "kicker": "1974",
+     "title": "L’appel d’Elvis"
+    }
+   ]
+  },
+  {
+   "start": "s76",
+   "type": "photo",
+   "src": "assets/p_elvis.jpg",
+   "zoom": [
+    1.05,
+    1.25
+   ],
+   "centre": [
+    [
+     0.6,
+     0.5
+    ],
+    [
+     0.7,
+     0.4
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s76/w:Elvis",
+     "text": "Elvis Presley",
+     "pos": [
+      480,
+      540
+     ],
+     "size": 92,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s77",
+   "type": "video",
+   "src": "assets/m2850.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s80",
+   "type": "photo",
+   "src": "assets/p_parker.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s80+0.3",
+     "text": "Le colonel Parker",
+     "pos": [
+      420,
+      470
+     ],
+     "size": 66,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s80/w:limpresario",
+     "text": "impresario d’Elvis",
+     "pos": [
+      420,
+      560
+     ],
+     "size": 46,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s81",
+   "type": "doc",
+   "src": "assets/d_half.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "entourer": "s81+0.4",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s81+0.4",
+     "text": "« Rien n’est enregistré sans la moitié des droits »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Taste of Country, 28 août 2026"
+    }
+   ]
+  },
+  {
+   "start": "s82",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "repartition",
+     "at": "s82",
+     "kicker": "Les droits d’édition",
+     "title": "À chaque vente, à chaque diffusion",
+     "total": 100,
+     "unit": " %",
+     "items": [
+      {
+       "label": "Dolly Parton, l’autrice",
+       "value": 50,
+       "at": "s83/w:auteur"
+      },
+      {
+       "label": "Exigé par le clan Elvis",
+       "value": 50,
+       "at": "s84/w:colonel",
+       "color": [
+        255,
+        96,
+        96
+       ]
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Taste of Country, 28 août 2026"
+    }
+   ]
+  },
+  {
+   "start": "s86",
+   "type": "video",
+   "src": "assets/m307.mp4",
+   "debut": 1,
+   "assombrir": 0.4,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s86",
+     "text": "Que feriez-vous ?",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s88",
+   "type": "photo",
+   "src": "assets/p_dollyjean2.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.6,
+     0.45
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s89",
+     "text": "Non.",
+     "pos": [
+      480,
+      540
+     ],
+     "size": 230,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s90",
+   "type": "doc",
+   "src": "assets/d_elvis.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.25,
+   "entourer": "s90+0.2",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s90+0.2",
+     "text": "« Et j’ai pleuré toute la nuit »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Taste of Country, 28 août 2026"
+    }
+   ]
+  },
+  {
+   "start": "s92",
+   "type": "photo",
+   "src": "assets/p_graceland2.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s92/w:mort",
+     "text": "16 août 1977",
+     "pos": [
+      460,
+      980
+     ],
+     "size": 76,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s93",
+   "type": "video",
+   "src": "assets/m44167.mp4",
+   "debut": 1,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s93/w:lerreur",
+     "text": "L’erreur de sa vie ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 92,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s95",
+   "type": "photo",
+   "src": "assets/p_dolly88.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s95+0.3",
+     "text": "Une star",
+     "pos": [
+      1300,
+      540
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s97",
+   "type": "doc",
+   "src": "assets/d_suit_titre.png",
+   "largeur": 1560,
+   "hauteur": 700,
+   "dy": -50,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : American Songwriter, 15 mai 2025"
+    }
+   ]
+  },
+  {
+   "start": "s97/w:justice",
+   "type": "doc",
+   "src": "assets/d_wk.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.25,
+   "entourer": "s98",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s98",
+     "text": "21 mars 1979 : 3 millions de dollars",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (anglais), album « Porter & Dolly »"
+    }
+   ]
+  },
+  {
+   "start": "s99",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s99",
+     "kicker": "La plainte de Porter Wagoner",
+     "title": "Ce qu’il réclame",
+     "colonnes": [
+      "Sur quoi ?",
+      "Part"
+     ],
+     "premiere": 0.72,
+     "lignes": [
+      {
+       "cells": [
+        "Ses revenus, de juin 1974 à juin 1979",
+        "15 %"
+       ],
+       "at": "s99/w:quinze",
+       "fort": true
+      },
+      {
+       "cells": [
+        "Ses droits sur les ventes de disques",
+        "15 %"
+       ],
+       "at": "s100",
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (anglais), album « Porter & Dolly »"
+    }
+   ]
+  },
+  {
+   "start": "s101",
+   "type": "video",
+   "src": "assets/m18304.mp4",
+   "debut": 0,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s102/w:payé",
+     "text": "Payé pour son départ",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s103",
+   "type": "doc",
+   "src": "assets/d_mill.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.2,
+   "entourer": "s104",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s104",
+     "text": "« Il a eu le premier million que j’ai gagné »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (anglais), album « Porter & Dolly »"
+    }
+   ]
+  },
+  {
+   "start": "s105",
+   "type": "photo",
+   "src": "assets/p_duo71.jpg",
+   "zoom": [
+    1.0,
+    1.25
+   ],
+   "elements": []
+  },
+  {
+   "start": "s107",
+   "type": "doc",
+   "src": "assets/d_collage.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.2,
+   "entourer": "s107",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s107",
+     "text": "La pochette est un montage de deux photos",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (anglais), album « Porter & Dolly »"
+    }
+   ]
+  },
+  {
+   "start": "s110",
+   "type": "video",
+   "src": "assets/m2860.mp4",
+   "debut": 0,
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s110+0.2",
+     "kicker": "1992",
+     "title": "Bodyguard"
+    }
+   ]
+  },
+  {
+   "start": "s112",
+   "type": "video",
+   "src": "assets/m42039.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s113",
+   "type": "photo",
+   "src": "assets/p_costner.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s113/w:Costner",
+     "text": "Kevin Costner",
+     "pos": [
+      560,
+      500
+     ],
+     "size": 88,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s113/w:femme",
+     "text": "et une débutante au cinéma…",
+     "pos": [
+      560,
+      610
+     ],
+     "size": 50,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s113/w:Whitney",
+   "type": "photo",
+   "src": "assets/p_whit99.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s113/w:Houston",
+     "text": "Whitney Houston",
+     "pos": [
+      480,
+      540
+     ],
+     "size": 76,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s114",
+   "type": "video",
+   "src": "assets/m10396.mp4",
+   "debut": 0,
+   "assombrir": 0.35,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s116",
+     "text": "Raté.",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 200,
+     "color": [
+      255,
+      96,
+      96
+     ],
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s117",
+   "type": "video",
+   "src": "assets/m43374.mp4",
+   "debut": 0,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s118/w:Will",
+     "text": "I Will Always Love You",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 92,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s119",
+   "type": "doc",
+   "src": "assets/d_acap.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.2,
+   "entourer": "s120",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s120",
+     "text": "« On va la chanter a cappella au début »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Biography, 25 août 2026"
+    }
+   ]
+  },
+  {
+   "start": "s121",
+   "type": "video",
+   "src": "assets/m4743.mp4",
+   "debut": 0,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s121",
+     "text": "Sans aucun instrument",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s122",
+   "type": "doc",
+   "src": "assets/d_foster_titre.png",
+   "largeur": 1560,
+   "hauteur": 720,
+   "dy": -50,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Good Morning America (ABC), 13 février 2012"
+    }
+   ]
+  },
+  {
+   "start": "s123",
+   "type": "doc",
+   "src": "assets/d_foster.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -50,
+   "zoom_hl": 1.3,
+   "entourer": "s123/w:stupide-1",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s123/w:stupide-1",
+     "text": "« Sans musique au début ? Une idée stupide »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Good Morning America (ABC), 13 février 2012"
+    }
+   ]
+  },
+  {
+   "start": "s124",
+   "type": "photo",
+   "src": "assets/p_whit91.jpg",
+   "zoom": [
+    1.1,
+    1.3
+   ],
+   "centre": [
+    [
+     0.4,
+     0.4
+    ],
+    [
+     0.3,
+     0.35
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s125/w:silence",
+     "text": "Ce silence.",
+     "pos": [
+      1330,
+      540
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s126",
+   "type": "video",
+   "src": "assets/m4521.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s129",
+   "type": "video",
+   "src": "assets/m43370.mp4",
+   "debut": 1,
+   "elements": []
+  },
+  {
+   "start": "s130",
+   "type": "photo",
+   "src": "assets/p_whit94.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.62,
+     0.3
+    ]
+   ],
+   "elements": []
+  },
+  {
+   "start": "s132",
+   "type": "doc",
+   "src": "assets/d_car.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.2,
+   "entourer": "s132/w:accident-0.8",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s132/w:accident-0.8",
+     "text": "« J’ai failli planter la voiture »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Biography, 25 août 2026"
+    }
+   ]
+  },
+  {
+   "start": "s133",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "barres",
+     "at": "s133",
+     "kicker": "Whitney Houston, 1992-1993",
+     "title": "Semaines passées à la première place",
+     "items": [
+      {
+       "label": "États-Unis",
+       "value": 14,
+       "decimals": 0,
+       "at": "s134"
+      },
+      {
+       "label": "France",
+       "value": 8,
+       "decimals": 0,
+       "at": "s135",
+       "color": [
+        176,
+        172,
+        163
+       ]
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (anglais), « I Will Always Love You »"
+    }
+   ]
+  },
+  {
+   "start": "s136",
+   "type": "doc",
+   "src": "assets/d_24.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.12,
+   "entourer": "s136/w:millions",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s136/w:millions",
+     "text": "Plus de 24 millions d’exemplaires",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (anglais), « I Will Always Love You »"
+    }
+   ]
+  },
+  {
+   "start": "s138",
+   "type": "video",
+   "src": "assets/m18296.mp4",
+   "debut": 0,
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s138+0.2",
+     "kicker": "Le refus de 1974",
+     "title": "Souvenez-vous de la moitié"
+    }
+   ]
+  },
+  {
+   "start": "s139",
+   "type": "doc",
+   "src": "assets/d_10m.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.25,
+   "entourer": "s139/w:dix",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s139/w:dix",
+     "text": "10 millions de dollars de droits dans les années 1990",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : ABC7 New York, d’après Forbes"
+    }
+   ]
+  },
+  {
+   "start": "s140",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "repartition",
+     "at": "s140",
+     "kicker": "Estimation Forbes, années 1990",
+     "title": "Si elle avait dit oui",
+     "total": 10,
+     "unit": " M$",
+     "items": [
+      {
+       "label": "Pour Dolly",
+       "value": 5,
+       "at": "s140+0.2"
+      },
+      {
+       "label": "Pour le clan Elvis",
+       "value": 5,
+       "at": "s140/w:partager",
+       "color": [
+        255,
+        96,
+        96
+       ]
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Calcul : la moitié de l’estimation de Forbes (10 millions de dollars)"
+    }
+   ]
+  },
+  {
+   "start": "s141",
+   "type": "photo",
+   "src": "assets/p_dolly05b.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.6,
+     0.45
+    ]
+   ],
+   "elements": []
+  },
+  {
+   "start": "s141/w:gagné",
+   "type": "photo",
+   "src": "assets/p_graceland.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s142",
+     "text": "Graceland, la maison d’Elvis",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 74,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s143",
+   "type": "doc",
+   "src": "assets/d_house.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.12,
+   "entourer": "s143/w:immeuble",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s143/w:immeuble",
+     "text": "Un immeuble payé avec les droits de la version de Whitney",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 42
+    },
+    {
+     "type": "source",
+     "text": "Source : WSMV Nashville, 28 août 2026"
+    }
+   ]
+  },
+  {
+   "start": "s144",
+   "type": "doc",
+   "src": "assets/d_house_t.png",
+   "largeur": 1560,
+   "hauteur": 700,
+   "dy": -50,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s144",
+     "text": "« La maison que Whitney a construite »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : WSMV Nashville, 28 août 2026"
+    }
+   ]
+  },
+  {
+   "start": "s146",
+   "type": "photo",
+   "src": "assets/p_porter_vieux.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s147",
+     "text": "Et Porter ?",
+     "pos": [
+      1300,
+      540
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s148",
+   "type": "photo",
+   "src": "assets/p_opry_entree.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s148+0.1",
+     "kicker": "19 mai 2007",
+     "title": "Grand Ole Opry, Nashville"
+    }
+   ]
+  },
+  {
+   "start": "s149/w:scène",
+   "type": "photo",
+   "src": "assets/p_opry.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "elements": []
+  },
+  {
+   "start": "s149/w:cinquante",
+   "type": "photo",
+   "src": "assets/p_porter_vieux.jpg",
+   "zoom": [
+    1.1,
+    1.2
+   ],
+   "centre": [
+    [
+     0.4,
+     0.45
+    ],
+    [
+     0.35,
+     0.4
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s150",
+     "text": "79 ans",
+     "pos": [
+      1480,
+      540
+     ],
+     "size": 150,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s151",
+   "type": "photo",
+   "src": "assets/p_dolly05.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s151",
+     "text": "Dolly est là.",
+     "pos": [
+      560,
+      540
+     ],
+     "size": 96,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s152",
+   "type": "doc",
+   "src": "assets/d_opry.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.5,
+   "entourer": "s152/w:adieu-0.6",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s152/w:adieu-0.6",
+     "text": "« C’était ma chanson d’adieu à Porter »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Songfacts"
+    }
+   ]
+  },
+  {
+   "start": "s153",
+   "type": "photo",
+   "src": "assets/p_opry_salle.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "elements": []
+  },
+  {
+   "start": "s155",
+   "type": "video",
+   "src": "assets/m3461.mp4",
+   "debut": 0,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s155+0.3",
+     "text": "28 octobre 2007",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 92,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s156",
+   "type": "video",
+   "src": "assets/m4119.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s157",
+   "type": "doc",
+   "src": "assets/d_hours.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.15,
+   "entourer": "s157/w:enfants",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s157/w:enfants",
+     "text": "« J’étais avec ses enfants et lui, quelques heures avant »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : American Songwriter, « Celebrating Porter Wagoner at 98 »"
+    }
+   ]
+  },
+  {
+   "start": "s159",
+   "type": "photo",
+   "src": "assets/p_duo69b.jpg",
+   "zoom": [
+    1.3,
+    1.0
+   ],
+   "centre": [
+    [
+     0.5,
+     0.35
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s161",
+     "text": "34 ans plus tard",
+     "pos": [
+      960,
+      960
+     ],
+     "size": 62
+    }
+   ]
+  },
+  {
+   "start": "s162",
+   "type": "video",
+   "src": "assets/m50134.mp4",
+   "debut": 0,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s163",
+     "text": "Cette fois, c’est lui qui part.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s164",
+   "type": "photo",
+   "src": "assets/p_dolly05b.jpg",
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "centre": [
+    [
+     0.6,
+     0.4
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s164/w:vingt-cinq",
+     "text": "25 août 2026",
+     "pos": [
+      400,
+      860
+     ],
+     "size": 76,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s165",
+     "text": "80 ans",
+     "pos": [
+      400,
+      960
+     ],
+     "size": 56,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s166",
+   "type": "doc",
+   "src": "assets/d_27.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.12,
+   "entourer": "s166/w:classement-1",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s166/w:classement-1",
+     "text": "La version de 1974, n° 27 aux États-Unis",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (anglais), « I Will Always Love You »"
+    }
+   ]
+  },
+  {
+   "start": "s167",
+   "type": "video",
+   "src": "assets/m40601.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s168",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s168+0.1",
+     "text": "Pas ceux qui restent.",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 80,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s169",
+     "text": "Ceux qui s’en vont",
+     "pos": [
+      960,
+      570
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s170",
+     "text": "et qui aiment quand même.",
+     "pos": [
+      960,
+      700
+     ],
+     "size": 72,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s171",
+   "type": "video",
+   "src": "assets/m50325.mp4",
+   "debut": 2,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s171/w:Dolly",
+     "text": "Dolly ?",
+     "pos": [
+      420,
+      900
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s171/w:Whitney",
+     "text": "Whitney ?",
+     "pos": [
+      1450,
+      900
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s173",
+   "type": "video",
+   "src": "assets/m2850.mp4",
+   "debut": 4,
+   "assombrir": 0.4,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s173/w:Là-bas",
+     "text": "« Là-bas »",
+     "pos": [
+      960,
+      480
+     ],
+     "size": 170,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s174",
+     "text": "Dimanche",
+     "pos": [
+      960,
+      650
+     ],
+     "size": 70,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  }
+ ]
+}

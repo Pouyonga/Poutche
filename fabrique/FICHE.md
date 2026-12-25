@@ -19,9 +19,10 @@ Noter chaque chiffre avec sa ligne exacte dans `SCRIPT.md`.
 ## 2. Script
 `script.json` :
 ```json
-{"voice_id": "998HqMPADqk0al83Y4Uy", "model_id": "eleven_v3", "voice_settings": {"stability": 0.0, "similarity_boost": 0.85, "use_speaker_boost": true}, "paragraphs": ["[dramatic] Accroche…", "Paragraphe 2…"], "pauses": [0.7, 0.5]}
+{"voice_id": "998HqMPADqk0al83Y4Uy", "model_id": "eleven_v3", "voice_settings": {"stability": 0.0, "similarity_boost": 0.85, "use_speaker_boost": true}, "tempo": 1.06, "paragraphs": ["[dramatic] Accroche…", "Paragraphe 2…"], "pauses": [0.9, 0.35]}
 ```
 Voix de la chaîne : « Maxime », la voix du créateur (aussi le réglage par défaut de `voix.py`), jamais une autre. Balises de jeu (`[dramatic]`, `[whispers]`, `[curious]`, `[pause]`) seulement aux moments forts. Vouvoiement partout.
+**Rythme (validé par le créateur le 25 décembre 2026, pour les nouvelles vidéos)** : `"tempo": 1.06` ; pauses ordinaires de 0,3 à 0,4 s, pauses longues (0,8 à 1,2 s) seulement juste avant une révélation ; dans les calculs, dire le résultat et montrer le détail à l'écran. Viser 175 à 185 mots/min et ne jamais descendre sous 150 sur une minute entière. Le style reportage reste. Les vidéos déjà livrées ne sont pas refaites.
 Écrire les nombres en toutes lettres quand la prononciation compte (« dix milliards »). Un paragraphe correspond à une respiration ; viser 2 000 à 2 500 mots (12 à 15 min) si les documents le permettent, moins sinon ; jamais de remplissage.
 Plan : fait daté et énigme (première minute), contexte, 2 ou 3 faux suspects avec un document chacun, un calcul personnel (deux profils de Français, hypothèses affichées), réponse dans le dernier quart, ce que ça change pour le spectateur.
 
@@ -74,6 +75,8 @@ Options sur toutes les scènes : `"impact": true` (son grave à la transition), 
 Modèle à suivre : `videos/06_vinted/` (`monter.py` écrit `scenes.json`, `cartes.py` dessine les cartes, et il passe `controle.py`). Ses clips MP4 ne sont pas dans git : s'inspirer du montage, ne pas le relancer. `videos/00_exemple_mcdo/` est ancien : ne plus le copier.
 
 ## 6. Contrôle, musique, aperçus, rendu
+**Clips Mixkit : licence obligatoire à vérifier avant le montage.** Seuls les clips « Video Free License » sont permis ; « Restricted License » interdit une vidéo YouTube monétisée. Noter les numéros dans `mixkit.json`, puis `bash ../../fabrique/licences_mixkit.sh mixkit.json` : aucune ligne « ✗ » ne doit sortir (résultats gardés dans `fabrique/licences_mixkit.txt`). Tri rapide : le fichier 1080p répond pour un clip libre, erreur 403 pour un clip restreint. (Le 24 décembre 2026, Netflix et iPhone ont dû être remontés pour cette raison.)
+
 ```bash
 python3 ../../fabrique/controle.py .                             # répétitions, preuves, bruitages : corriger jusqu'à « tout est bon »
 python3 ../../fabrique/musique.py .                              # mix.wav (-14 LUFS), bruitages compris
@@ -117,14 +120,19 @@ Les MP4 ne vont pas dans git (trop lourds) ; tout le reste oui.
 `python3 ../../fabrique/livrer.py . V09-soldes` (en arrière-plan, environ 1 min par minute de vidéo) écrit une version allégée `V09-soldes.mp4`, à envoyer dans le chat, et ses morceaux dans `kit/`.
 
 Place : 1 Gio au total pour les « assets » du Kit, soit environ 6 vidéos. `list_assets` donne la place prise. Quand il reste moins de 300 Mio, proposer au créateur de retirer les vidéos déjà publiées, et ne rien supprimer sans son accord.
+Le Kit a deux espaces séparés : les « assets » (1 Gio, chemins `/_blob/…`, V06 et suivantes) et les fichiers de la page (256 Mio, chemins `fichiers/…`, envoyés par `publish_files`, 4 morceaux de 12 Mo par appel ; V05 et V15). Supprimer dans l'un ne libère rien dans l'autre : regarder les chemins dans la fiche de la vidéo avant de proposer quoi retirer. Vidéo retirée : enlever `kitFiles.video` et mettre une `videoNote`. Ordre : fiche d'abord, fichiers ensuite. Le 24 décembre 2026, V11 et V14 à V20 ont été retirées (déjà programmées sur YouTube).
 Un seul titre dans la fiche (`titles` = [`title`]), et mettre à jour `channel/plan` (état, titre).
 
 **Playlists** (noms exacts sur YouTube depuis le 22 décembre 2026 ; ne plus recopier « Comment ils gagnent leur argent » ni « Les pièges de la conso ») :
 - « Le vrai business des grandes marques » : comment une marque ou un secteur gagne son argent ;
 - « Ce que vous payez vraiment » : soldes, Black Friday, loisirs, cadeaux, où va l'argent du spectateur.
+- « Qui fabrique vraiment vos produits ? » (validée le 25 décembre 2026, à créer sur YouTube par le créateur) : V15, V16, V19, V23, V27 et les prochains sujets « qui fabrique ».
 
 Le nom va dans le champ `playlist` et dans l'étape « Ajouter à la playlist » de `checklist`. `status` : `programmée` = prête, à programmer par le créateur ; `Programmée` = déjà programmée sur YouTube ; `publiée` = en ligne.
 
 **Statistiques** : par vidéo dans `videos/<nom>/stats/<J28>` (`label`, `order`, `date`, `views`, `ctr`, `avgViewSec`, `note`…), pour toute la chaîne dans `channel/stats` (`items`, le plus récent en premier) et les totaux dans `channel/main` (vidéos longues seulement pour les vues).
 
 Les fichiers du Kit (`fichiers/…`) sont pleins : 256 Mio maximum par version. Mettre les nouvelles vidéos en « assets » (`upload_asset`, 5 morceaux de 12 000 000 octets par appel) et écrire `/_blob/<id>` comme `path` dans la fiche `videos/<nom>`. Exemple : la fiche `videos/vinted`.
+État au 24 décembre 2026 (après V20) : vidéos de V05 Lidl, V09 soldes et V10 Nike retirées avec l'accord du créateur. Il reste environ 7 Mo en assets et 12 Mo dans `fichiers/` : avant V21, lui demander quelle vidéo retirer (V11 banques, ou V06 Vinted une fois sortie). Si un envoi est refusé avec « markup body », les premiers octets du morceau ressemblent par hasard à du texte : avancer la coupe de 1 000 octets et renvoyer les deux morceaux voisins. Une même vidéo peut mélanger des morceaux des deux espaces (fiches `videos/roses` et `videos/parfums`).
+
+Fiche du Kit : remplir `kit.json` (modèle `videos/26_imprimantes/kit.json`), envoyer les morceaux, puis `python3 ../../fabrique/kit.py V26-imprimantes <plan jsonl> <blobs…>`.

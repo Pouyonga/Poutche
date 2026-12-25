@@ -23,7 +23,7 @@ def F(w, s):
 COL = {'blanc': (244, 242, 238), 'ambre': (232, 176, 75), 'gris': (160, 158, 152), 'clair': (225, 222, 215), 'rouge': (226, 60, 50)}
 # Couleur d'accent du sujet : "marque": "vinted" ou "accent": [r, v, b] à la racine de scenes.json. Elle remplace l'ambre partout ("ambre" = accent).
 # Toujours une teinte claire et lisible sur fond noir, proche de la marque ; le reste (fond sombre, texte blanc) ne change jamais.
-MARQUES = {'vinted': (45, 190, 190), 'basicfit': (255, 128, 32), 'lidl': (255, 214, 10), 'costco': (240, 72, 78), 'nike': (255, 96, 32), 'banques': (84, 160, 255), 'gifi': (255, 210, 20), 'medicaments': (52, 211, 120)}
+MARQUES = {'vinted': (45, 190, 190), 'basicfit': (255, 128, 32), 'lidl': (255, 214, 10), 'costco': (240, 72, 78), 'nike': (255, 96, 32), 'banques': (84, 160, 255), 'medicaments': (52, 211, 120), 'mdd': (196, 226, 58), 'gifi': (255, 210, 20), 'marques': (255, 92, 122)}
 if SPEC.get('marque') and SPEC['marque'] not in MARQUES: sys.exit(f"marque inconnue : {SPEC['marque']} (l'ajouter à MARQUES ou utiliser \"accent\")")
 COL['ambre'] = tuple(SPEC.get('accent') or MARQUES.get(SPEC.get('marque'), COL['ambre']))
 C = lambda c: COL.get(c, c) if isinstance(c, str) else tuple(c)
@@ -53,6 +53,7 @@ def photo(src, **g):
 _blur = {}
 def blurbg(src=None):
     if src not in _blur:
+        if not src and SPEC.get('fond'): _blur[src] = Image.new('RGB', (W, H), tuple(SPEC['fond'])); return _blur[src]
         im = Image.open(P(src)) if src else Image.new('RGB', (W, H), (20, 20, 24))
         _blur[src] = cover(grade(im, sat=.3, bri=.35), W, H).filter(ImageFilter.GaussianBlur(28))
     return _blur[src]
@@ -62,19 +63,22 @@ def kb(img, t, a, b, z0, z1, c0, c1):
     x0 = clamp(cx * bw - cw / 2, 0, bw - cw); y0 = clamp(cy * bh - ch / 2, 0, bh - ch)
     return img.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + cw, y0 + ch))
 class Video:
-    def __init__(s, src, off=0., g=None): s.src, s.off, s.g, s.p, s.i = P(src), off, g or {}, None, -1
+    ouverts = []   # 3 lecteurs ouverts au maximum : sinon la mémoire se remplit et le rendu est tué
+    def __init__(s, src, off=0., g=None, w=0, h=0): s.w, s.h = w or W, h or H; s.src, s.off, s.g, s.p, s.i = P(src), off, g or {}, None, -1
     def _open(s):
-        if s.p: s.p.kill()
+        if s.p: s.p.kill(); s.p.wait()
+        Video.ouverts = [v for v in Video.ouverts if v is not s] + [s]
+        while len(Video.ouverts) > 3: v = Video.ouverts.pop(0); v.p.kill(); v.p.stdout.close(); v.p.wait(); v.p = None
         s.p = subprocess.Popen(['ffmpeg', '-loglevel', 'error', '-ss', str(s.off), '-stream_loop', '-1', '-i', s.src, '-vf',
-            f'scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'],
+            f'scale={s.w}:{s.h}:force_original_aspect_ratio=increase,crop={s.w}:{s.h},fps={FPS}', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'],
             stdout=subprocess.PIPE, stderr=subprocess.DEVNULL); s.i = -1
     def frame(s, k):
         if s.p is None or k <= s.i: s._open()
         while s.i < k:
-            buf = s.p.stdout.read(W * H * 3); s.i += 1
-            if len(buf) < W * H * 3: s._open(); continue
+            buf = s.p.stdout.read(s.w * s.h * 3); s.i += 1
+            if len(buf) < s.w * s.h * 3: s._open(); continue
             s.last = buf
-        im = Image.frombytes('RGB', (W, H), s.last)
+        im = Image.frombytes('RGB', (s.w, s.h), s.last)
         return grade(im, **s.g) if s.g else im
 
 # ---------- texte (sprites en cache) ----------
@@ -255,11 +259,51 @@ def el_repartition(lay, e, t):
             put(lay, it['label'], (x0 + 60, ly), 'semibold', 40, 'blanc', 'lm', al)
             put(lay, f"{it['value']:,.{dec}f}".replace(',', ' ').replace('.', ',') + e.get('unit', ' €'), (x1, ly), 'black', 44, 'ambre' if c == COL['ambre'] else 'blanc', 'rm', al)
         x += w
+# personnages (CurioScope) : la bouche suit la voix, les yeux clignent, léger balancement
+_pers, _env = {}, []
+def voix_niveau(t):
+    if not _env:
+        y, sr = sf.read(P('voice.wav'), dtype='float32'); p = sr // FPS; e = np.sqrt((y[:len(y) // p * p].reshape(-1, p) ** 2).mean(1)); _env.append(e / np.percentile(e, 95))
+    e = _env[0]; return float(e[min(len(e) - 1, max(0, int(t * FPS)))])
+def el_perso(lay, e, t):
+    """{"type":"perso","nom":"lou","at":…,"out":…,"pos":[x,bas],"hauteur":760,"parle":true,"cote":"bas"}"""
+    a = R(e['at']); o = R(e['out']) if 'out' in e else None
+    p = eo(prog(t, a, a + .55)) * (1 - (eio(prog(t, o, o + .4)) if o is not None else 0))
+    if p <= 0: return
+    n = voix_niveau(t) if e.get('parle') else 0; b = 'ouvert' if n > .62 or e.get('content') else 'mi' if n > .28 else 'ferme'
+    y = 'clos' if (t + e.get('phase', 0)) % 3.7 < .14 else 'ouvert'; h = e.get('hauteur', 760); k = (e['nom'], y, b, h)
+    if k not in _pers:
+        im = Image.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'curioscope', 'persos', f'{e["nom"]}_{y}_{b}.png')); _pers[k] = im.resize((int(im.width * h / im.height), h), Image.LANCZOS)
+    im = _pers[k]; ph = t + e.get('phase', 0); ang = (3.0 if e['nom'] == 'globi' else .9) * np.sin(ph * 2.1); im = im.rotate(ang, Image.BICUBIC, center=(im.width / 2, im.height))
+    bob = (12 if e['nom'] == 'globi' else 3) * np.sin(ph * 2.6); x, yb = e['pos']; yy_ = int(yb - h + bob + (1 - p) * (h + 60)); xx_ = int(x - im.width / 2)
+    if yy_ < H: lay.alpha_composite(im.crop((0, 0, im.width, min(im.height, H - yy_))), (max(0, xx_), max(0, yy_)))
+_tel = {}
+def el_telephones(lay, e, t):
+    """téléphones dessinés avec de vrais clips dedans ; items : {x, at, label, couleur, clips:[[t, src, debut], …], eteint, heure}"""
+    d = ImageDraw.Draw(lay); h = e.get('hauteur', 800); w = int(h * .5); y0 = e.get('y', 150); b = 14
+    for i, it in enumerate(e['items']):
+        a = R(it['at']); p = ap(t, a, d=.6)
+        if p <= 0: continue
+        x0 = int(it['x'] - w / 2); y = int(y0 + (1 - p) * 140); c = C(it.get('couleur', 'ambre'))
+        d.rounded_rectangle((x0 - b, y - b, x0 + w + b, y + h + b), 62, fill=(8, 9, 12, int(255 * p)), outline=c + (int(255 * p),), width=6)
+        cl = it['clips']; j = max([m for m, q in enumerate(cl) if R(q[0]) <= t] or [0]); k = (id(it), j)
+        if k not in _tel: _tel[k] = (Video(cl[j][1], cl[j][2], {'sat': 1.1, 'bri': 1.0}, w // 2 * 2, h // 2 * 2), Image.new('L', (w // 2 * 2, h // 2 * 2), 0)); ImageDraw.Draw(_tel[k][1]).rounded_rectangle((0, 0, w - 1, h - 1), 48, fill=255)
+        v, m = _tel[k]; im = v.frame(max(0, int((t - max(a, R(cl[j][0]) if j else a)) * FPS))).convert('RGB'); q = 0
+        if 'eteint' in it: q = eio(prog(t, R(it['eteint']), R(it['eteint']) + .35)); im = Image.blend(im, Image.new('RGB', im.size), .97 * q)
+        lay.paste(im, (x0, y), m.point(lambda z: int(z * p)))
+        d.rounded_rectangle((x0 + w / 2 - 52, y + 16, x0 + w / 2 + 52, y + 42), 13, fill=(5, 5, 7, int(255 * p)))
+        if q < 1 and p == 1:   # boutons de l'application (dessin neutre)
+            al = int(235 * (1 - q)); cx = x0 + w - 44; cy = y + h - 250; pul = 1 + .12 * max(0, np.sin(t * 5)); r = 13 * pul
+            d.ellipse((cx - 2 * r + 1, cy - r, cx + 1, cy + r), fill=(255, 70, 90, al)); d.ellipse((cx - 1, cy - r, cx + 2 * r - 1, cy + r), fill=(255, 70, 90, al)); d.polygon([(cx - 1.9 * r, cy + .5 * r), (cx + 1.9 * r, cy + .5 * r), (cx, cy + 2.3 * r)], fill=(255, 70, 90, al))
+            d.rounded_rectangle((cx - 22, cy + 62, cx + 22, cy + 94), 12, fill=(255, 255, 255, al)); d.polygon([(cx - 12, cy + 92), (cx + 2, cy + 92), (cx - 14, cy + 106)], fill=(255, 255, 255, al)); d.polygon([(cx - 20, cy + 158), (cx - 20, cy + 134), (cx + 22, cy + 146)], fill=(255, 255, 255, al))
+        if q > 0 and it.get('heure'): put(lay, it['heure'], (it['x'], y + h / 2), 'black', 84, 'blanc', 'mm', q)
+        if it.get('barre'): bq = ap(t, R(it['barre'])); L = w * .42 * bq; cy = y + h / 2; [d.line((it['x'] - s_ * L, cy - L, it['x'] + s_ * L, cy + L), fill=(235, 60, 50, int(255 * bq)), width=26) for s_ in (1, -1)] if bq > 0 else None
+        put(lay, it.get('label', ''), (it['x'], y0 - 62), 'black', 58, it.get('couleur', 'ambre'), 'mm', p)
 GRAD = Image.fromarray(np.tile((np.clip(1.25 - np.linspace(0, 1, W) * 1.7, 0, 1) * 235).astype(np.uint8), (H, 1)), 'L')
 OMBRE = Image.fromarray(np.tile((np.clip((np.arange(H) - (H - 420)) / 260, 0, 1)[:, None] * 205).astype(np.uint8), (1, W)), 'L')
 EL = dict(texte=el_texte, compteur=el_compteur, bandeau=el_bandeau, etapes=el_etapes, stats=el_stats, barres=el_barres,
           citation=el_citation, source=el_source, tag=el_tag, final=el_final, soustitres=el_soustitres, cartouche=el_cartouche,
-          tableau=el_tableau, courbe=el_courbe, repartition=el_repartition)
+          tableau=el_tableau, courbe=el_courbe, repartition=el_repartition, perso=el_perso, telephones=el_telephones)
 
 # ---------- scènes ----------
 _docs = {}
@@ -276,7 +320,7 @@ def doc_card(src, maxw, maxh=520, net=1):   # net : résolution multipliée (tex
 _vids = {}
 def scene_frame(sc, t, a, b):
     typ = sc.get('type', 'photo'); lay = Image.new('RGBA', (W, H), (0, 0, 0, 0))
-    g = {k: sc[k] for k in ('sat', 'con', 'bri', 'warm', 'bw') if k in sc}
+    g = dict(SPEC.get('rendu', {})) if typ != 'fond' else {}; g |= {k: sc[k] for k in ('sat', 'con', 'bri', 'warm', 'bw') if k in sc}
     if typ == 'photo':
         z = sc.get('zoom', [1.0, 1.15]); c = sc.get('centre', [[.5, .5], [.5, .5]])
         img = kb(photo(sc['src'], **g), t, a, b + .5, z[0], z[1], c[0], c[1])
@@ -319,14 +363,14 @@ def scene_frame(sc, t, a, b):
 SC = SPEC['scenes']; ST = [R(s['start']) for s in SC] + [DUR + 1]; ST[0] = 0.0
 XF = SPEC.get('fondu', .5)
 yy, xx = np.mgrid[0:H, 0:W]; rr = np.sqrt(((xx - W / 2) / (W / 2)) ** 2 + ((yy - H / 2) / (H / 2)) ** 2)
-VIG = Image.fromarray((np.clip((rr - .55) / .9, 0, 1) ** 1.6 * 200).astype(np.uint8), 'L')
+VIG = Image.fromarray((np.clip((rr - .55) / .9, 0, 1) ** 1.6 * SPEC.get('vignette', 200)).astype(np.uint8), 'L')
 rng = np.random.default_rng(1)
 GRAIN = [Image.fromarray((128 + rng.normal(0, 22, (H // 2, W // 2))).clip(0, 255).astype(np.uint8), 'L').resize((W, H)).convert('RGB') for _ in range(6)]
 def frame(t):
     i = max(k for k in range(len(SC)) if ST[k] <= t)
     im = scene_frame(SC[i], t, ST[i], ST[i + 1])
     if i > 0 and t < ST[i] + XF: im = Image.blend(scene_frame(SC[i - 1], t, ST[i - 1], ST[i]), im, eio((t - ST[i]) / XF))
-    im = Image.composite(BLACK, im, VIG); im = Image.blend(im, GRAIN[int(t * FPS) % 6], .06)
+    im = Image.composite(BLACK, im, VIG); im = Image.blend(im, GRAIN[int(t * FPS) % 6], SPEC.get('grain', .06))
     f = min(prog(t, 0, .6), 1 - prog(t, DUR - 1.4, DUR - .2))
     return Image.blend(BLACK, im, clamp(f)) if f < 1 else im
 

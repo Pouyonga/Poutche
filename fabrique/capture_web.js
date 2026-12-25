@@ -17,7 +17,8 @@ const REFUS=/^(continuer sans accepter|tout refuser|refuser( tout| et continuer|
   const rep=await p.goto(url,{waitUntil:'domcontentloaded',timeout:45000});
   if(rep&&rep.status()>=400) throw new Error('le site refuse la page ('+rep.status()+')');
   await p.waitForTimeout(3500);
-  for(const f of p.frames()) for(const b of await f.locator('button,a,[role=button],span').filter({hasText:REFUS}).all().catch(()=>[]))
+  // un cadre intégré (lecteur vidéo) peut ne jamais répondre : 6 s maximum par cadre
+  for(const f of p.frames()) for(const b of await Promise.race([f.locator('button,a,[role=button],span').filter({hasText:REFUS}).all().catch(()=>[]),new Promise(k=>setTimeout(()=>k([]),6000))]))
    if(await b.isVisible().catch(()=>false)){ await b.click({timeout:2000}).catch(()=>{}); await p.waitForTimeout(1200); break; }
   // chargement des images différées, puis retour en haut
   for(let y=0;y<6000;y+=900){ await p.evaluate(y=>scrollTo(0,y),y); await p.waitForTimeout(120); }
