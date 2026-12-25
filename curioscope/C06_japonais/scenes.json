@@ -1,0 +1,3009 @@
+{
+ "accent": [
+  255,
+  210,
+  63
+ ],
+ "fond": [
+  16,
+  38,
+  74
+ ],
+ "rendu": {
+  "sat": 1.08,
+  "con": 1.05,
+  "bri": 1.0
+ },
+ "vignette": 90,
+ "grain": 0.02,
+ "fondu": 0.3,
+ "musique": {
+  "serie": 1,
+  "plan": [
+   [
+    0,
+    "tension"
+   ],
+   [
+    "s15",
+    "enquete"
+   ],
+   [
+    "s36",
+    "tension"
+   ],
+   [
+    "s51",
+    "enquete"
+   ],
+   [
+    "s84",
+    "tension"
+   ],
+   [
+    "s92",
+    "enquete"
+   ],
+   [
+    "s128",
+    "tension"
+   ],
+   [
+    "s146",
+    "enquete"
+   ],
+   [
+    "s154",
+    "conclusion"
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "start": "s0",
+   "type": "video",
+   "src": "assets/m4401.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s0/w:Imagine",
+     "text": "Tokyo",
+     "pos": [
+      960,
+      200
+     ],
+     "size": 150,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Images d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s2",
+   "type": "video",
+   "src": "assets/m6636.mp4",
+   "assombrir": 0.25,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s2/w:chose",
+     "text": "Quelque chose cloche…",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 100,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s4",
+   "type": "doc",
+   "src": "assets/d_none.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.1,
+   "entourer": "s5/w:pas",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s5/w:pas",
+     "text": "« Aucun enfant en surpoids. Aucun. »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Time, 25 avril 2024 (reportage de Johann Hari)"
+    }
+   ]
+  },
+  {
+   "start": "s7",
+   "type": "video",
+   "src": "assets/m30137.mp4",
+   "assombrir": 0.2,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s7/w:hasard",
+     "text": "Pas un hasard !",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s8",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "barres",
+     "at": "s8",
+     "kicker": "Adultes obèses en 2024",
+     "title": "Sur 100 adultes",
+     "items": [
+      {
+       "label": "États-Unis",
+       "value": 42,
+       "decimals": 0,
+       "unit": "",
+       "at": "s8/w:quatre"
+      },
+      {
+       "label": "France",
+       "value": 13,
+       "decimals": 0,
+       "unit": "",
+       "at": "s9"
+      },
+      {
+       "label": "Japon",
+       "value": 5,
+       "decimals": 0,
+       "unit": "",
+       "at": "s9+1.1"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Our World in Data (chiffres OMS, 2024)"
+    }
+   ]
+  },
+  {
+   "start": "s11",
+   "type": "doc",
+   "src": "assets/d_oob.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Our World in Data (chiffres OMS)"
+    }
+   ]
+  },
+  {
+   "start": "s12",
+   "type": "video",
+   "src": "assets/m46401.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s12/w:nouilles",
+     "text": "Des nouilles…",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s12/w:fritures",
+   "type": "video",
+   "src": "assets/m26263.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s12/w:fritures",
+     "text": "des fritures…",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s13",
+   "type": "video",
+   "src": "assets/m4447.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s13/w:McDonald",
+     "text": "et des McDonald’s partout !",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 92,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s14",
+   "type": "video",
+   "src": "assets/m4437.mp4",
+   "assombrir": 0.4,
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s14/w:Japonais",
+     "text": "Pourquoi ils ne",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 110,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s14/w:grossissent",
+     "text": "grossissent pas ?",
+     "pos": [
+      960,
+      580
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s15",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s15+0.05",
+     "pos": [
+      560,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s16",
+     "pos": [
+      1340,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "texte",
+     "at": "s15+0.1",
+     "text": "Lou",
+     "pos": [
+      560,
+      150
+     ],
+     "size": 70,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s16",
+     "text": "Globi",
+     "pos": [
+      1340,
+      300
+     ],
+     "size": 70,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s17",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "etapes",
+     "at": "s17",
+     "y": 300,
+     "items": [
+      {
+       "text": "Suspect 1 : les gènes",
+       "at": "s17+0.3",
+       "n": "1"
+      },
+      {
+       "text": "Suspect 2 : la loi",
+       "at": "s18/w:trois",
+       "n": "2"
+      },
+      {
+       "text": "Suspect 3 : l’assiette",
+       "at": "s18/w:suspects",
+       "n": "3"
+      }
+     ]
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s17+0.3",
+     "pos": [
+      1660,
+      1010
+     ],
+     "hauteur": 330,
+     "phase": 1.3
+    }
+   ]
+  },
+  {
+   "start": "s19",
+   "type": "video",
+   "src": "assets/m5369.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s19/w:île",
+     "text": "Une île…",
+     "pos": [
+      960,
+      200
+     ],
+     "size": 120,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s20/w:tourné",
+     "text": "où tout a mal tourné",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s21",
+   "type": "video",
+   "src": "assets/m47780.mp4",
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s21+0.2",
+     "kicker": "Suspect numéro 1",
+     "title": "Les gènes"
+    }
+   ]
+  },
+  {
+   "start": "s22",
+   "type": "video",
+   "src": "assets/m42108.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s22/w:nés",
+     "text": "Nés comme ça ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s23",
+   "type": "photo",
+   "src": "assets/k_hawai.png",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.4,
+     0.45
+    ],
+    [
+     0.55,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Carte simplifiée CurioScope"
+    }
+   ]
+  },
+  {
+   "start": "s25",
+   "type": "video",
+   "src": "assets/m33829.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s25/w:cent",
+     "text": "Il y a plus de 100 ans",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 92,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s25/w:Hawaï",
+     "text": "Hawaï",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 150,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s26",
+   "type": "video",
+   "src": "assets/m19301.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s26/w:toujours",
+     "text": "Ils y vivent toujours",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 92,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s27",
+   "type": "video",
+   "src": "assets/m1564.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s27/w:gènes",
+     "text": "presque les mêmes gènes",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 92,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s28",
+   "type": "doc",
+   "src": "assets/d_4x.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.1,
+   "entourer": "s29/w:quatre",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s29/w:quatre",
+     "text": "« quatre fois plus de risque d’être obèses »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Time, 25 avril 2024 (reportage de Johann Hari)"
+    }
+   ]
+  },
+  {
+   "start": "s31",
+   "type": "video",
+   "src": "assets/m28149.mp4",
+   "assombrir": 0.25,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s31/w:mille",
+     "text": "Étude de 1965",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s31/w:douze",
+     "text": "12 000 hommes",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s32",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s32",
+     "kicker": "Des Japonais… dans deux pays",
+     "title": "Dans l’assiette",
+     "colonnes": [
+      "",
+      "Au Japon",
+      "À Hawaï"
+     ],
+     "premiere": 0.36,
+     "lignes": [
+      {
+       "cells": [
+        "Calories",
+        "presque pareil",
+        "presque pareil"
+       ],
+       "at": "s32/w:calories"
+      },
+      {
+       "cells": [
+        "Part de gras",
+        "1",
+        "2 fois plus"
+       ],
+       "at": "s33/w:deux",
+       "fort": true
+      }
+     ],
+     "y": 430,
+     "hauteur": 130
+    },
+    {
+     "type": "source",
+     "text": "Source : Curb et Marcus, American Journal of Clinical Nutrition, 1991"
+    }
+   ]
+  },
+  {
+   "start": "s34",
+   "type": "video",
+   "src": "assets/m48385.mp4",
+   "assombrir": 0.45,
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s35/w:innocent",
+     "text": "INNOCENT !",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 190,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s36",
+   "type": "video",
+   "src": "assets/m46085.mp4",
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s36+0.2",
+     "kicker": "Suspect numéro 2",
+     "title": "La loi"
+    }
+   ]
+  },
+  {
+   "start": "s38",
+   "type": "video",
+   "src": "assets/m46088.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s38/w:mesure",
+     "text": "1 fois par an",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s39",
+   "type": "video",
+   "src": "assets/m48692.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s39/w:deux",
+     "text": "Depuis 2008",
+     "pos": [
+      1330,
+      170
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s39/w:quarante",
+     "text": "de 40 à 74 ans",
+     "pos": [
+      1330,
+      290
+     ],
+     "size": 84,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s40",
+   "type": "doc",
+   "src": "assets/d_waist.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.08,
+   "entourer": "s40/w:quatre-vingt-cinq",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s40/w:quatre-vingt-cinq",
+     "text": "85 cm pour les hommes, 90 cm pour les femmes",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : The World (GlobalPost)"
+    }
+   ]
+  },
+  {
+   "start": "s41",
+   "type": "video",
+   "src": "assets/m4832.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s41/w:prison",
+     "text": "Pas de prison !",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s42",
+   "type": "video",
+   "src": "assets/m17540.mp4",
+   "assombrir": 0.15,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s42/w:conseiller",
+     "text": "un conseiller",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s43",
+   "type": "doc",
+   "src": "assets/d_fine.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.1,
+   "entourer": "s43/w:amende",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s43/w:amende",
+     "text": "Les entreprises « peuvent recevoir une amende »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Time, 25 avril 2024 (reportage de Johann Hari)"
+    }
+   ]
+  },
+  {
+   "start": "s44",
+   "type": "video",
+   "src": "assets/m46087.mp4",
+   "assombrir": 0.2,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s44/w:secret",
+     "text": "C’est ça, le secret ?",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s45",
+   "type": "video",
+   "src": "assets/m914.mp4",
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s45/w:soixante-quatorze",
+     "text": "74 693 hommes suivis",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s46",
+   "type": "video",
+   "src": "assets/m24849.mp4",
+   "assombrir": 0.15,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s46/w:perdre",
+     "text": "Combien de kilos ?",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 110,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s47",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "compteur",
+     "at": "s47",
+     "value": 290,
+     "decimals": 0,
+     "prefix": "− ",
+     "suffix": " g",
+     "pos": [
+      960,
+      480
+     ],
+     "size": 280,
+     "color": "ambre"
+    },
+    {
+     "type": "texte",
+     "at": "s47/w:grammes",
+     "text": "en moyenne, un an après",
+     "pos": [
+      960,
+      730
+     ],
+     "size": 70,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Source : Fukuma et ses collègues, JAMA Internal Medicine, 2020"
+    }
+   ]
+  },
+  {
+   "start": "s48",
+   "type": "video",
+   "src": "assets/m12456.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s48/w:pomme",
+     "text": "une pomme et demie !",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s49",
+   "type": "video",
+   "src": "assets/m12460.mp4",
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s49/w:rien",
+     "text": "3 ans après : presque plus rien",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s50",
+   "type": "video",
+   "src": "assets/m46086.mp4",
+   "assombrir": 0.4,
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s50/w:innocent",
+     "text": "INNOCENT !",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 190,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s51",
+   "type": "video",
+   "src": "assets/m45915.mp4",
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s51+0.2",
+     "kicker": "Suspect numéro 3",
+     "title": "L’assiette"
+    }
+   ]
+  },
+  {
+   "start": "s53",
+   "type": "doc",
+   "src": "assets/d_okcal.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s54/w:trois",
+     "text": "France : 3 421 calories. Japon : 2 933.",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Our World in Data (chiffres FAO, 2024 : nourriture disponible, gaspillage compris)"
+    }
+   ]
+  },
+  {
+   "start": "s56",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "compteur",
+     "at": "s56",
+     "value": 488,
+     "decimals": 0,
+     "prefix": "− ",
+     "suffix": " kcal",
+     "pos": [
+      960,
+      480
+     ],
+     "size": 230,
+     "color": "ambre"
+    },
+    {
+     "type": "texte",
+     "at": "s56/w:jour",
+     "text": "par jour et par personne",
+     "pos": [
+      960,
+      720
+     ],
+     "size": 70,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Source : Our World in Data (chiffres FAO, 2024)"
+    }
+   ]
+  },
+  {
+   "start": "s57",
+   "type": "video",
+   "src": "assets/m46697.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s57/w:Big",
+     "text": "≈ 1 Big Mac en moins",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s58",
+     "text": "tous les jours !",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 100,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Big Mac : environ 508 kcal (McDonald’s France, cité par Wikipédia)"
+    }
+   ]
+  },
+  {
+   "start": "s59",
+   "type": "doc",
+   "src": "assets/d_ofat.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s59/w:cent",
+     "text": "Gras : 148 g en France, 87 g au Japon",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Our World in Data (chiffres FAO, 2024 : nourriture disponible)"
+    }
+   ]
+  },
+  {
+   "start": "s60",
+   "type": "video",
+   "src": "assets/m51238.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s60/w:privent",
+     "text": "Ils ne se privent pas !",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 96,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s61",
+   "type": "video",
+   "src": "assets/m46007.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s61/w:autrement",
+     "text": "Ils mangent autrement",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 96,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s62/w:trois",
+     "text": "3 indices",
+     "pos": [
+      960,
+      200
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s63",
+   "type": "doc",
+   "src": "assets/d_five.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.08,
+   "entourer": "s63/w:cinq",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s63/w:cinq",
+     "text": "« de très petites portions, mais cinq par repas »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Time, 25 avril 2024 (reportage de Johann Hari)"
+    }
+   ]
+  },
+  {
+   "start": "s64",
+   "type": "photo",
+   "src": "assets/k_plats.png",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Images d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s65",
+   "type": "video",
+   "src": "assets/m46790.mp4",
+   "assombrir": 0.35,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s65/w:suivant",
+     "text": "Un plat après l’autre ? Non !",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 92,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s66",
+   "type": "photo",
+   "src": "assets/k_triangle.png",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s68/w:triangle",
+     "text": "Manger en triangle",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 76,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s69",
+   "type": "video",
+   "src": "assets/m26259.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s69/w:règle",
+     "text": "Indice 2 : une vieille règle",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 88,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s70",
+   "type": "doc",
+   "src": "assets/d_80.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.1,
+   "entourer": "s71/w:quatre-vingts",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s71/w:quatre-vingts",
+     "text": "« jusqu’à être plein à 80 pour cent »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (anglais), Hara hachi bun me"
+    }
+   ]
+  },
+  {
+   "start": "s72",
+   "type": "video",
+   "src": "assets/m26087.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s72/w:temps",
+     "text": "Le corps a du retard",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 96,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s73",
+   "type": "video",
+   "src": "assets/m45977.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s73/w:trop",
+     "text": "trop mangé !",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s74",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s74",
+     "pos": [
+      480,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "texte",
+     "at": "s74/w:test",
+     "text": "Le test de ce soir",
+     "pos": [
+      1240,
+      300
+     ],
+     "size": 92,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s74/w:avant",
+     "text": "stop juste avant",
+     "pos": [
+      1240,
+      460
+     ],
+     "size": 84,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s74/w:ventre",
+     "text": "d’avoir le ventre plein",
+     "pos": [
+      1240,
+      570
+     ],
+     "size": 84,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s76",
+   "type": "video",
+   "src": "assets/m23543.mp4",
+   "assombrir": 0.2,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s76/w:portions",
+     "text": "Indice 3 : les portions",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 92,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s78",
+   "type": "doc",
+   "src": "assets/d_cup.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.1,
+   "entourer": "s78/w:une",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s78/w:une",
+     "text": "« une fois et demie plus grand » qu’au Japon",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : HuffPost, d’après une comparaison de BuzzFeed"
+    }
+   ]
+  },
+  {
+   "start": "s79",
+   "type": "video",
+   "src": "assets/m50522.mp4",
+   "assombrir": 0.4,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s79/w:grand",
+     "text": "Grand au Japon",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 110,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s80/w:moyen",
+     "text": "< moyen aux États-Unis",
+     "pos": [
+      960,
+      590
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s81",
+   "type": "video",
+   "src": "assets/m5091.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s81/w:moins",
+     "text": "plus petit verre = tu bois moins",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 80,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s82",
+   "type": "fond",
+   "impact": true,
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s82",
+     "pos": [
+      960,
+      1010
+     ],
+     "hauteur": 420,
+     "phase": 1.3
+    },
+    {
+     "type": "texte",
+     "at": "s82/w:sans",
+     "text": "« sans y penser »",
+     "pos": [
+      960,
+      260
+     ],
+     "size": 150,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s84",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s84",
+     "pos": [
+      560,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s85/w:sumos",
+     "pos": [
+      1340,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "texte",
+     "at": "s85/w:sumos",
+     "text": "Et les sumos ?!",
+     "pos": [
+      960,
+      160
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s86",
+   "type": "video",
+   "src": "assets/m4403.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s87/w:deux",
+     "text": "ça marche dans les deux sens",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s88",
+   "type": "doc",
+   "src": "assets/d_sumo.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.1,
+   "entourer": "s88/w:pas",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s88/w:pas",
+     "text": "« pas de petit déjeuner, un énorme repas, une longue sieste »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 40
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (anglais), Sumo"
+    }
+   ]
+  },
+  {
+   "start": "s90",
+   "type": "video",
+   "src": "assets/m4231.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s90/w:autres",
+     "text": "des Japonais comme les autres",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 84,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s91",
+   "type": "video",
+   "src": "assets/m47555.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s91/w:habitudes",
+     "text": "Change les habitudes…",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 92,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s91/w:corps",
+     "text": "tu changes le corps",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s92",
+   "type": "video",
+   "src": "assets/m4893.mp4",
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s92+0.2",
+     "kicker": "L’indice caché",
+     "title": "Les pieds !"
+    }
+   ]
+  },
+  {
+   "start": "s93",
+   "type": "doc",
+   "src": "assets/d_steps.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.08,
+   "entourer": "s93/w:sept",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s93/w:sept",
+     "text": "Hommes : 6 846 pas par jour. Femmes : 5 867.",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Nippon.com, enquête nationale de santé (2016)"
+    }
+   ]
+  },
+  {
+   "start": "s95",
+   "type": "video",
+   "src": "assets/m4449.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s95/w:train",
+     "text": "juste pour prendre le train",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 92,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s96",
+   "type": "video",
+   "src": "assets/m4454.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s96/w:plus",
+     "text": "Beaucoup de trains = plus de pas",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s97",
+   "type": "video",
+   "src": "assets/m30148.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s97/w:moins",
+     "text": "À la campagne : moins de pas",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s98",
+   "type": "video",
+   "src": "assets/m25890.mp4",
+   "assombrir": 0.25,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s98/w:sept",
+     "text": "700 000 téléphones",
+     "pos": [
+      960,
+      200
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s99",
+   "type": "doc",
+   "src": "assets/d_stan.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.08,
+   "entourer": "s99/w:monde",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s99/w:monde",
+     "text": "« les gens marchaient à peu près autant »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : université Stanford, 10 juillet 2017"
+    }
+   ]
+  },
+  {
+   "start": "s100",
+   "type": "video",
+   "src": "assets/m4453.mp4",
+   "assombrir": 0.25,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s100/w:sportifs",
+     "text": "les sportifs…",
+     "pos": [
+      480,
+      200
+     ],
+     "size": 84,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s100/w:bougent",
+     "text": "les immobiles ?",
+     "pos": [
+      1420,
+      200
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s101",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "etapes",
+     "at": "s101",
+     "y": 300,
+     "items": [
+      {
+       "text": "De petits plats",
+       "at": "s102",
+       "n": "1"
+      },
+      {
+       "text": "La règle des 80 %",
+       "at": "s102/w:règle",
+       "n": "2"
+      },
+      {
+       "text": "Des trains",
+       "at": "s102/w:trains",
+       "n": "3"
+      }
+     ]
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s101+0.3",
+     "pos": [
+      1660,
+      1010
+     ],
+     "hauteur": 330,
+     "phase": 1.3
+    }
+   ]
+  },
+  {
+   "start": "s103",
+   "type": "video",
+   "src": "assets/m30141.mp4",
+   "assombrir": 0.35,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s103/w:apprend",
+     "text": "Mais qui leur apprend ?",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s104",
+   "type": "video",
+   "src": "assets/m15016.mp4",
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s104+0.2",
+     "kicker": "Retour à l’école",
+     "title": "La cantine japonaise"
+    }
+   ]
+  },
+  {
+   "start": "s106",
+   "type": "video",
+   "src": "assets/m22022.mp4",
+   "debut": 4,
+   "assombrir": 0.2,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s106/w:self",
+     "text": "Pas de self",
+     "pos": [
+      500,
+      170
+     ],
+     "size": 92,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s106/w:sandwich",
+     "text": "pas de sandwich",
+     "pos": [
+      1380,
+      170
+     ],
+     "size": 92,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s107",
+   "type": "doc",
+   "src": "assets/d_serve.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.08,
+   "entourer": "s107/w:servent",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s107/w:servent",
+     "text": "« c’est leur tour de servir leurs camarades »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : gouvernement du Japon, japan.go.jp"
+    }
+   ]
+  },
+  {
+   "start": "s108",
+   "type": "video",
+   "src": "assets/m49371.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s108/w:même",
+     "text": "Le même repas pour tous",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 92,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s109",
+   "type": "doc",
+   "src": "assets/d_650.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.1,
+   "entourer": "s109/w:six",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s109/w:six",
+     "text": "« 650 calories pour chaque repas »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Nippon.com, reportage dans une école de Hino (Tokyo)"
+    }
+   ]
+  },
+  {
+   "start": "s110",
+   "type": "video",
+   "src": "assets/m24703.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s110/w:premier",
+     "text": "Qui goûte en premier ?",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 96,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s111/w:directeur",
+     "text": "Le directeur !",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s112",
+   "type": "video",
+   "src": "assets/m35954.mp4",
+   "assombrir": 0.1,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s112/w:sert",
+     "text": "À quoi sert chaque aliment ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s113",
+   "type": "video",
+   "src": "assets/m36046.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s113/w:préfère",
+     "text": "Ton plat préféré ?",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 96,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s114",
+   "type": "doc",
+   "src": "assets/d_broc.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.1,
+   "entourer": "s115",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s115",
+     "text": "« J’aime les légumes verts, comme le brocoli »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Time, 25 avril 2024 (reportage de Johann Hari)"
+    }
+   ]
+  },
+  {
+   "start": "s118",
+   "type": "video",
+   "src": "assets/m46354.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s118/w:fort",
+     "text": "le riz, ça rend fort !",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 96,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s119",
+   "type": "video",
+   "src": "assets/m48129.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s119/w:blague",
+     "text": "Une blague ?!",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s120",
+   "type": "video",
+   "src": "assets/m5850.mp4",
+   "assombrir": 0.25,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s120/w:marche",
+     "text": "Est-ce que ça marche ?",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s121",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s121",
+     "kicker": "Collèges avec ou sans cantine",
+     "title": "L’effet sur le poids",
+     "colonnes": [
+      "",
+      "Effet mesuré"
+     ],
+     "premiere": 0.5,
+     "lignes": [
+      {
+       "cells": [
+        "Tous les élèves",
+        "pas clair"
+       ],
+       "at": "s122/w:élèves"
+      },
+      {
+       "cells": [
+        "Familles modestes",
+        "− 0,8 à − 1 kg"
+       ],
+       "at": "s123/w:familles",
+       "fort": true
+      }
+     ],
+     "y": 430,
+     "hauteur": 130
+    },
+    {
+     "type": "source",
+     "text": "Source : Maruyama et Nakamura, Health Economics, 2025 (élèves de 1975 à 1994)"
+    }
+   ]
+  },
+  {
+   "start": "s124",
+   "type": "doc",
+   "src": "assets/d_lunch.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.05,
+   "entourer": "s124+0.2",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s124+0.2",
+     "text": "Effet plus fort chez les enfants « de milieux modestes »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : université Sophia (Tokyo), 2025"
+    }
+   ]
+  },
+  {
+   "start": "s125",
+   "type": "video",
+   "src": "assets/m4452.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s125/w:récent",
+     "text": "Et c’est récent !",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s126",
+   "type": "doc",
+   "src": "assets/d_43.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.1,
+   "entourer": "s126/w:quarante-trois",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s126/w:quarante-trois",
+     "text": "« L’espérance de vie n’était que de 43 ans »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Time, 25 avril 2024 (reportage de Johann Hari)"
+    }
+   ]
+  },
+  {
+   "start": "s127",
+   "type": "video",
+   "src": "assets/m20170.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s127/w:guerre",
+     "text": "Après la guerre",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 100,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s127/w:bien",
+     "text": "tout un pays apprend à bien manger",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s128",
+   "type": "video",
+   "src": "assets/m26619.mp4",
+   "assombrir": 0.15,
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s128/w:perdre",
+     "text": "Une habitude, ça se perd…",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 92,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s129",
+   "type": "photo",
+   "src": "assets/k_oki.png",
+   "zoom": [
+    1.0,
+    1.22
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.42,
+     0.7
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Carte simplifiée CurioScope"
+    }
+   ]
+  },
+  {
+   "start": "s131",
+   "type": "video",
+   "src": "assets/m5369.mp4",
+   "debut": 6,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s131/w:centenaires",
+     "text": "L’île des centenaires",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s132",
+   "type": "video",
+   "src": "assets/m1564.mp4",
+   "debut": 5,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s132/w:vieux",
+     "text": "On y vivait plus vieux qu’ailleurs",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 80,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s133",
+   "type": "video",
+   "src": "assets/m4645.mp4",
+   "assombrir": 0.35,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s133/w:américain",
+     "text": "Sous contrôle américain",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 100,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s133/w:mille",
+     "text": "1945 – 1972",
+     "pos": [
+      960,
+      590
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s134",
+   "type": "doc",
+   "src": "assets/d_oki.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.05,
+   "entourer": "s135/w:hamburgers",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s135/w:hamburgers",
+     "text": "Des hamburgers « plus tôt que dans le reste du Japon »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (anglais), Okinawan cuisine"
+    }
+   ]
+  },
+  {
+   "start": "s136",
+   "type": "video",
+   "src": "assets/m24105.mp4",
+   "assombrir": 0.15,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s136/w:changé",
+     "text": "L’assiette change",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s137",
+   "type": "doc",
+   "src": "assets/d_veg.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.1,
+   "entourer": "s137/w:légumes",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s137/w:légumes",
+     "text": "« bons derniers du Japon » pour les légumes",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : The World, 10 décembre 2024"
+    }
+   ]
+  },
+  {
+   "start": "s138",
+   "type": "video",
+   "src": "assets/m5016.mp4",
+   "assombrir": 0.4,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s138/w:poids",
+     "text": "L’indice de poids le plus élevé ?",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 88,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s138/w:quarante-sept",
+     "text": "sur 47 régions",
+     "pos": [
+      960,
+      580
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s139",
+   "type": "doc",
+   "src": "assets/d_bmi.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s139",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s139",
+     "text": "Okinawa : l’indice de poids « le plus élevé » du Japon",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : The World, 10 décembre 2024"
+    }
+   ]
+  },
+  {
+   "start": "s141",
+   "type": "doc",
+   "src": "assets/d_26.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.1,
+   "entourer": "s141/w:quatrième",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s141/w:quatrième",
+     "text": "Espérance de vie : « de la 4e à la 26e place »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Tokyo Weekender, d’après le journal Asahi"
+    }
+   ]
+  },
+  {
+   "start": "s143",
+   "type": "fond",
+   "impact": true,
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s143",
+     "kicker": "La preuve",
+     "title": "Okinawa, avant et après",
+     "colonnes": [
+      "",
+      "A changé ?"
+     ],
+     "premiere": 0.6,
+     "lignes": [
+      {
+       "cells": [
+        "L’île",
+        "non"
+       ],
+       "at": "s143/w:île"
+      },
+      {
+       "cells": [
+        "Les familles",
+        "non"
+       ],
+       "at": "s143/w:familles"
+      },
+      {
+       "cells": [
+        "La façon de vivre et de manger",
+        "OUI"
+       ],
+       "at": "s144/w:façon",
+       "fort": true
+      }
+     ],
+     "y": 400,
+     "hauteur": 120
+    },
+    {
+     "type": "source",
+     "text": "Synthèse CurioScope"
+    }
+   ]
+  },
+  {
+   "start": "s146",
+   "type": "video",
+   "src": "assets/m22600.mp4",
+   "assombrir": 0.2,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s147/w:paradis",
+     "text": "Le Japon n’est pas un paradis",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s148",
+   "type": "video",
+   "src": "assets/m26090.mp4",
+   "assombrir": 0.15,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s148/w:aussi",
+     "text": "Des Japonais grossissent aussi",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 84,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Images d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s149",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s149",
+     "kicker": "Au Japon",
+     "title": "L’autre côté des chiffres",
+     "colonnes": [
+      "",
+      "Part"
+     ],
+     "premiere": 0.7,
+     "lignes": [
+      {
+       "cells": [
+        "Hommes de 40 à 49 ans au-dessus de la limite",
+        "39,7 %"
+       ],
+       "at": "s149/w:quatre"
+      },
+      {
+       "cells": [
+        "Femmes de 20 à 29 ans trop maigres",
+        "20,7 %"
+       ],
+       "at": "s150/w:cinq",
+       "fort": true
+      }
+     ],
+     "y": 430,
+     "hauteur": 130
+    },
+    {
+     "type": "source",
+     "text": "Source : enquête nationale de santé 2019 (limite japonaise : IMC de 25 ; en France : 30)"
+    }
+   ]
+  },
+  {
+   "start": "s151",
+   "type": "video",
+   "src": "assets/m48898.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s151/w:mal",
+     "text": "La pression fait du mal aussi",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s152",
+   "type": "doc",
+   "src": "assets/d_olife.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s152/w:quatre-vingt-trois",
+     "text": "France : 83,3 ans. Japon : 84,7 ans.",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Our World in Data (chiffres 2023)"
+    }
+   ]
+  },
+  {
+   "start": "s154",
+   "type": "video",
+   "src": "assets/m30137.mp4",
+   "debut": 4,
+   "assombrir": 0.4,
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s154/w:moins",
+     "text": "Alors, pourquoi ?",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 150,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s155",
+   "type": "video",
+   "src": "assets/m47780.mp4",
+   "debut": 7,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s155/w:gènes",
+     "text": "Pas les gènes",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s156",
+   "type": "video",
+   "src": "assets/m46088.mp4",
+   "debut": 6,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s156/w:mètre",
+     "text": "Pas le mètre ruban",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s157",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "etapes",
+     "at": "s157",
+     "y": 300,
+     "items": [
+      {
+       "text": "De petites portions",
+       "at": "s157/w:petites",
+       "n": "1"
+      },
+      {
+       "text": "Des repas variés",
+       "at": "s157/w:repas",
+       "n": "2"
+      },
+      {
+       "text": "Un train à prendre à pied",
+       "at": "s157/w:train",
+       "n": "3"
+      }
+     ]
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s157+0.3",
+     "pos": [
+      1660,
+      1010
+     ],
+     "hauteur": 330,
+     "phase": 1.3
+    }
+   ]
+  },
+  {
+   "start": "s158",
+   "type": "video",
+   "src": "assets/m4401.mp4",
+   "debut": 10,
+   "assombrir": 0.4,
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s158/w:volonté",
+     "text": "Pas la volonté…",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 110,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s159/w:décor",
+     "text": "le décor !",
+     "pos": [
+      960,
+      600
+     ],
+     "size": 160,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s160",
+   "type": "video",
+   "src": "assets/m21341.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s160/w:brocoli",
+     "text": "Brocoli ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 140,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s161",
+   "type": "video",
+   "src": "assets/m14504.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s161/w:frites",
+     "text": "Frites ?",
+     "pos": [
+      1400,
+      200
+     ],
+     "size": 140,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s162",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s162",
+     "pos": [
+      560,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s162+0.2",
+     "pos": [
+      1340,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "texte",
+     "at": "s162/w:commentaire",
+     "text": "Raconte-moi !",
+     "pos": [
+      960,
+      150
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s163",
+   "type": "photo",
+   "src": "assets/k_pacif.png",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s163/w:mercredi",
+     "text": "Mercredi",
+     "pos": [
+      960,
+      130
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Carte simplifiée CurioScope"
+    }
+   ]
+  }
+ ]
+}
