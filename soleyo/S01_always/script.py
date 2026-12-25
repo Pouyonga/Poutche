@@ -67,5 +67,13 @@ P=[ # (texte, pause après)
 ("Alors la prochaine fois que vous l'entendrez à un mariage, vous saurez. Ce n'est pas la chanson de ceux qui restent. C'est celle de ceux qui s'en vont… et qui aiment quand même.",.6),
 ("Et vous, quelle version vous touche le plus : celle de Dolly, ou celle de Whitney ? Dites-le en commentaire.",.6),
 ]
+# on laisse respirer le procès (chiffres) et surtout la fin (émotion)
+_z=None; _Q=[]
+for a,b in P:
+    if a.startswith("Le vingt et un mars"): _z=.2
+    elif a.startswith("Douze ans passent"): _z=None
+    elif a.startswith("Mai deux mille sept"): _z=.3
+    _Q.append((a,round(b+(_z or 0),2)))
+P=_Q
 json.dump(dict(voice_id="998HqMPADqk0al83Y4Uy",model_id="eleven_v3",voice_settings=dict(stability=0.0,similarity_boost=.85,use_speaker_boost=True),tempo=1.06,paragraphs=[a for a,_ in P],pauses=[b for _,b in P]),open('script.json','w'),ensure_ascii=False,indent=1)
 print(len(P),sum(len(a) for a,_ in P),sum(len(a.split()) for a,_ in P))

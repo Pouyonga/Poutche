@@ -1,4 +1,4 @@
-voix : 442.3 s, 173 phrases
+voix : 445.8 s, 173 phrases
 s0      0.76  Mille neuf cent soixante-treize, Nashville.
 s1      3.23  Un homme pleure dans son bureau.
 s2      4.82  En face de lui, une jeune femme de vingt-sept ans vient de lui chanter
@@ -98,77 +98,77 @@ s95   227.25  Car entre-temps, Dolly est devenue une star.
 s96   229.84  Et Porter, lui, regarde ça de loin.
 s97   232.41  Le vingt et un mars mille neuf cent soixante-dix-neuf, il l'attaque en
 s98   235.98  Trois millions de dollars, pour rupture de contrat.
-s99   238.95  Dans le détail, il réclame quinze pour cent de ce qu'elle a gagné depu
-s100  242.83  Et quinze pour cent des ventes de ses disques.
-s101  244.81  L'homme qui pleurait en écoutant cette chanson…
-s102  247.07  veut maintenant être payé pour son départ.
-s103  250.11  L'affaire se règle sans procès.
-s104  251.65  Et Dolly aura cette phrase : j'ai mis du temps à le rembourser, mais i
-s105  257.24  En mille neuf cent quatre-vingt sort un dernier album de duos.
-s106  259.94  Sur la pochette, ils sont côte à côte.
-s107  261.95  Sauf que c'est un montage.
-s108  263.45  Ils ne se parlaient plus.
-s109  264.77  On a collé deux photos.
-s110  266.70  Douze ans passent.
-s111  267.94  Hollywood prépare un film : Bodyguard.
-s112  270.62  L'histoire d'une chanteuse et de son garde du corps.
-s113  273.45  Dans les rôles principaux, Kevin Costner, et une femme qui n'a encore 
-s114  280.78  Il manque la grande chanson du film.
-s115  282.37  Costner en propose une.
-s116  283.97  Elle tombe à plat.
-s117  285.56  Alors il en propose une autre.
-s118  286.84  Une vieille chanson country : I Will Always Love You.
-s119  290.70  Et il a une deuxième idée.
-s120  291.91  Il veut que Whitney commence seule.
-s121  294.43  Sans aucun instrument.
-s122  295.86  Le producteur, David Foster, trouve ça ridicule.
-s123  298.45  Il l'avouera lui-même : j'ai pensé que commencer sans musique, c'était
-s124  303.36  Il avait tort.
-s125  304.12  Aujourd'hui, c'est ce silence que tout le monde reconnaît.
-s126  308.06  De son côté, Dolly a donné son accord…
-s127  311.50  puis plus rien.
-s128  312.43  Pas de nouvelles.
-s129  313.90  Jusqu'au jour où elle est au volant, et où elle allume la radio.
-s130  317.38  Une voix, seule.
-s131  319.30  Elle met un moment à comprendre.
-s132  321.53  Et quand elle reconnaît sa chanson, elle dit avoir failli avoir un acc
-s133  325.57  La suite, ce sont des chiffres.
-s134  327.41  Quatorze semaines numéro un aux États-Unis.
-s135  329.73  Huit semaines en France.
-s136  331.20  Plus de vingt-quatre millions d'exemplaires.
-s137  333.62  Le single le plus vendu au monde par une chanteuse.
-s138  336.61  Et maintenant, souvenez-vous du colonel Parker, et de cette moitié des
-s139  342.38  Selon le magazine Forbes, la chanson lui a rapporté dix millions de do
-s140  348.27  Si elle avait dit oui à Elvis, elle aurait dû partager.
-s141  351.56  Elle en a fait une blague : quand la version de Whitney est sortie, j'
-s142  358.91  Graceland, c'est la maison d'Elvis.
-s143  360.96  Avec une partie de cet argent, elle a acheté un immeuble, dans un quar
-s144  365.36  En hommage à Whitney.
-s145  366.68  Elle l'appelait : la maison que Whitney a construite.
-s146  370.44  Il reste une question.
-s147  372.04  Porter.
-s148  373.18  Mai deux mille sept.
-s149  374.64  Le Grand Ole Opry, la scène la plus célèbre de la country, fête les ci
-s150  381.98  Il a soixante-dix-neuf ans.
-s151  383.56  Dolly est là.
-s152  384.47  Elle s'avance, et elle dit au public : cette chanson, c'était mon adie
-s153  389.93  Et elle la chante.
-s154  391.09  Devant lui.
-s155  392.57  Cinq mois plus tard, un cancer du poumon l'emporte.
-s156  395.21  Dolly était venue le voir ce jour-là.
-s157  396.69  Elle a raconté : j'étais avec lui et ses enfants, quelques heures avan
-s158  401.25  Et je lui ai chanté un peu de I Will Always Love You.
-s159  405.30  La même chanson.
-s160  406.30  Le même homme.
-s161  407.51  Trente-quatre ans plus tard.
-s162  410.09  La première fois, elle la chantait pour partir.
-s163  412.21  La dernière fois, c'est lui qui partait.
-s164  415.13  Dolly Parton s'est éteinte à son tour, le vingt-cinq août deux mille v
-s165  418.81  Elle avait quatre-vingts ans.
-s166  420.18  Et dans les jours qui ont suivi, sa version de mille neuf cent soixant
-s167  426.55  Alors la prochaine fois que vous l'entendrez à un mariage, vous saurez
-s168  429.54  Ce n'est pas la chanson de ceux qui restent.
-s169  431.53  C'est celle de ceux qui s'en vont…
-s170  433.59  et qui aiment quand même.
-s171  434.98  Et vous, quelle version vous touche le plus : celle de Dolly, ou celle
-s172  438.60  Dites-le en commentaire.
+s99   239.14  Dans le détail, il réclame quinze pour cent de ce qu'elle a gagné depu
+s100  243.02  Et quinze pour cent des ventes de ses disques.
+s101  245.18  L'homme qui pleurait en écoutant cette chanson…
+s102  247.45  veut maintenant être payé pour son départ.
+s103  250.68  L'affaire se règle sans procès.
+s104  252.21  Et Dolly aura cette phrase : j'ai mis du temps à le rembourser, mais i
+s105  258.00  En mille neuf cent quatre-vingt sort un dernier album de duos.
+s106  260.70  Sur la pochette, ils sont côte à côte.
+s107  262.70  Sauf que c'est un montage.
+s108  264.21  Ils ne se parlaient plus.
+s109  265.52  On a collé deux photos.
+s110  267.64  Douze ans passent.
+s111  268.89  Hollywood prépare un film : Bodyguard.
+s112  271.57  L'histoire d'une chanteuse et de son garde du corps.
+s113  274.39  Dans les rôles principaux, Kevin Costner, et une femme qui n'a encore 
+s114  281.73  Il manque la grande chanson du film.
+s115  283.31  Costner en propose une.
+s116  284.91  Elle tombe à plat.
+s117  286.51  Alors il en propose une autre.
+s118  287.78  Une vieille chanson country : I Will Always Love You.
+s119  291.64  Et il a une deuxième idée.
+s120  292.85  Il veut que Whitney commence seule.
+s121  295.37  Sans aucun instrument.
+s122  296.81  Le producteur, David Foster, trouve ça ridicule.
+s123  299.40  Il l'avouera lui-même : j'ai pensé que commencer sans musique, c'était
+s124  304.31  Il avait tort.
+s125  305.06  Aujourd'hui, c'est ce silence que tout le monde reconnaît.
+s126  309.00  De son côté, Dolly a donné son accord…
+s127  312.44  puis plus rien.
+s128  313.38  Pas de nouvelles.
+s129  314.85  Jusqu'au jour où elle est au volant, et où elle allume la radio.
+s130  318.32  Une voix, seule.
+s131  320.24  Elle met un moment à comprendre.
+s132  322.48  Et quand elle reconnaît sa chanson, elle dit avoir failli avoir un acc
+s133  326.52  La suite, ce sont des chiffres.
+s134  328.35  Quatorze semaines numéro un aux États-Unis.
+s135  330.67  Huit semaines en France.
+s136  332.15  Plus de vingt-quatre millions d'exemplaires.
+s137  334.57  Le single le plus vendu au monde par une chanteuse.
+s138  337.55  Et maintenant, souvenez-vous du colonel Parker, et de cette moitié des
+s139  343.33  Selon le magazine Forbes, la chanson lui a rapporté dix millions de do
+s140  349.21  Si elle avait dit oui à Elvis, elle aurait dû partager.
+s141  352.50  Elle en a fait une blague : quand la version de Whitney est sortie, j'
+s142  359.85  Graceland, c'est la maison d'Elvis.
+s143  361.90  Avec une partie de cet argent, elle a acheté un immeuble, dans un quar
+s144  366.31  En hommage à Whitney.
+s145  367.62  Elle l'appelait : la maison que Whitney a construite.
+s146  371.38  Il reste une question.
+s147  372.99  Porter.
+s148  374.12  Mai deux mille sept.
+s149  375.58  Le Grand Ole Opry, la scène la plus célèbre de la country, fête les ci
+s150  382.93  Il a soixante-dix-neuf ans.
+s151  384.79  Dolly est là.
+s152  385.69  Elle s'avance, et elle dit au public : cette chanson, c'était mon adie
+s153  391.15  Et elle la chante.
+s154  392.32  Devant lui.
+s155  394.08  Cinq mois plus tard, un cancer du poumon l'emporte.
+s156  397.00  Dolly était venue le voir ce jour-là.
+s157  398.48  Elle a raconté : j'étais avec lui et ses enfants, quelques heures avan
+s158  403.04  Et je lui ai chanté un peu de I Will Always Love You.
+s159  407.38  La même chanson.
+s160  408.38  Le même homme.
+s161  409.59  Trente-quatre ans plus tard.
+s162  412.45  La première fois, elle la chantait pour partir.
+s163  414.56  La dernière fois, c'est lui qui partait.
+s164  417.77  Dolly Parton s'est éteinte à son tour, le vingt-cinq août deux mille v
+s165  421.45  Elle avait quatre-vingts ans.
+s166  422.82  Et dans les jours qui ont suivi, sa version de mille neuf cent soixant
+s167  429.47  Alors la prochaine fois que vous l'entendrez à un mariage, vous saurez
+s168  432.46  Ce n'est pas la chanson de ceux qui restent.
+s169  434.45  C'est celle de ceux qui s'en vont…
+s170  436.51  et qui aiment quand même.
+s171  438.18  Et vous, quelle version vous touche le plus : celle de Dolly, ou celle
+s172  441.81  Dites-le en commentaire.
