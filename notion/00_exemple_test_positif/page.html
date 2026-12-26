@@ -1,0 +1,73 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:P;font-weight:500;src:url(Poppins-Medium.ttf)}@font-face{font-family:P;font-weight:600;src:url(Poppins-SemiBold.ttf)}
+@font-face{font-family:P;font-weight:700;src:url(Poppins-Bold.ttf)}@font-face{font-family:P;font-weight:900;src:url(Poppins-Black.ttf)}body{margin:0}</style>
+<canvas id=c width=1920 height=1080></canvas><script>
+const c=document.getElementById('c').getContext('2d'),INK='#14213D',SOFT='#5B6B86',COR='#F0443A',AMB='#F2A019',GR='#AFBED3';
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),E=x=>{x=cl(x);return x*x*(3-2*x)},O=x=>1-Math.pow(1-cl(x),3),k=(t,a,d=.5)=>O((t-a)/d),L=(a,b,x)=>a+(b-a)*x;
+const vis=(t,a,b,d=.35)=>Math.min(k(t,a,d),1-E((t-b)/d));
+let s=7;const R=()=>(s=(s*16807)%2147483647)/2147483647;
+const NC=125,NR=80,PI=10.6,GX=90,GY=112,N=NC*NR,pts=[];
+for(let i=0;i<N;i++){const x=GX+(i%NC)*PI,y=GY+(i/NC|0)*PI;pts.push({x,y,k:0,r:R(),d:Math.hypot(x-750,y-530)/900})}
+// tirage espacé pour rester lisible
+const pick=(n,kind,min)=>{const o=[];while(o.length<n){const i=R()*N|0,p=pts[i],cx=i%NC,cy=i/NC|0;if(p.k||cx<4||cy<4||cx>NC-5||cy>NR-5)continue;if([...o,...(kind==2?sick:[])].some(q=>Math.hypot(q.x-p.x,q.y-p.y)<min))continue;p.k=kind;p.i=o.length;o.push(p)}return o};
+let sick=[];sick=pick(10,1,170);const fp=pick(100,2,42);
+const pos=[...sick,...fp],slot=[...Array(110).keys()];for(let i=109;i>0;i--){const j=R()*(i+1)|0;[slot[i],slot[j]]=[slot[j],slot[i]]}
+const S=82,BX=300,BY=165,cell=(a)=>[BX+(a%11)*S,BY+(a/11|0)*S];
+pos.forEach((p,i)=>{p.a=cell(slot[i])});sick.forEach((p,i)=>p.b=cell(i*11));{let m=0;fp.forEach(p=>{if(m%11==0)m++;p.b=cell(m++)})}
+function T(x,X,Y,z,w=700,col=INK,al=1,align='left'){if(al<=.003)return;c.globalAlpha=al;c.font=`${w} ${z}px P`;c.fillStyle=col;c.textAlign=align;c.textBaseline='middle';c.fillText(x,X,Y);c.globalAlpha=1}
+function dot(x,y,r,col,al=1){if(al<=.003||r<=0)return;c.globalAlpha=al;c.fillStyle=col;c.beginPath();c.arc(x,y,r,0,7);c.fill();c.globalAlpha=1}
+function box(x,y,w,h,r,col,al){if(al<=.003)return;c.globalAlpha=al;c.fillStyle=col;c.shadowColor='rgba(20,33,61,.13)';c.shadowBlur=50;c.shadowOffsetY=18;c.beginPath();c.roundRect(x,y,w,h,r);c.fill();c.shadowColor='transparent';c.globalAlpha=1}
+function mix(a,b,x){const h=q=>[1,3,5].map(i=>parseInt(q.substr(i,2),16)),A=h(a),B=h(b);return`rgb(${A.map((v,i)=>L(v,B[i],x)|0)})`}
+function scale(X,Y,z,f){c.save();c.translate(X,Y);c.scale(z,z);f();c.restore()}
+function render(t){
+ const g=c.createLinearGradient(0,0,0,1080);g.addColorStop(0,'#E6F1FB');g.addColorStop(1,'#FFFDF8');c.fillStyle=g;c.fillRect(0,0,1920,1080);
+ // 1. le test
+ let a=vis(t,.1,7.0);if(a>0){const y=L(40,0,k(t,.1,.7));box(510,250+y,900,580,44,'#fff',a);T('TEST DE DÉPISTAGE',960,330+y,40,600,SOFT,a,'center');
+  T('99 %',960,L(545,480,k(t,4.6,.5))+y,190,900,INK,a*k(t,2.7),'center');T('fiable',960,L(680,612,k(t,4.6,.5))+y,48,600,SOFT,a*k(t,2.9),'center');
+  const q=k(t,5.15,.35);if(q>0)scale(960,735,L(1.6,1,q),()=>{box(-250,-55,500,110,55,COR,a*q);T('POSITIF',0,4,64,900,'#fff',a*q,'center')})}
+ // 2. la question
+ a=vis(t,7.3,17.5);if(a>0){T('Vraiment malade ?',960,215,84,700,INK,a,'center');
+  const b=k(t,11.6,.4),d=E((t-15.7)/.5);T('99 %',L(960,480,d),570,L(330,170,d),900,mix(INK,GR.length?'#AFBED3':'',d),a*b,'center');
+  T('ce que presque tout le monde répond',960,790,44,600,SOFT,a*b*(1-d),'center');
+  if(d>0){c.globalAlpha=a*d;c.strokeStyle=COR;c.lineWidth=14;c.lineCap='round';c.beginPath();c.moveTo(270,610);c.lineTo(270+420*d,610-80*d);c.stroke();c.globalAlpha=1}
+  const e=k(t,16.2,.45);if(e>0)scale(1230,570,L(1.5,1,e),()=>T('9 %',0,0,400,900,COR,a*e,'center'))}
+ a=vis(t,18.8,19.7,.2);T('Regarde.',960,540,130,900,INK,a,'center');
+ // 3. les 10 000 points
+ if(t>19.6&&t<52){const out=1-E((t-51.4)/.5),gone=t-40.3,fly=E((t-40.9)/1.1),re=E((t-43.2)/1.1);
+  for(const p of pts){const z=O((t-19.7-p.d*1.1)/.55);if(z<=0)continue;
+   if(!p.k){const f=cl((gone-p.r*.5)/.7);if(f<1)dot(L(750,p.x,z),L(530,p.y,z)+f*f*120,3.5,GR,z*(1-f))}}
+  for(const p of pos){const z=O((t-19.7-p.d*1.1)/.55);if(z<=0)continue;let x=L(750,p.x,z),y=L(530,p.y,z);
+   const at=p.k==1?26.9+p.i*.09:36.1+p.i*.026,h=k(t,at,.45),col=mix(GR,p.k==1?COR:AMB,h);
+   let r=L(3.5,p.k==1?12:8,h)+(h>0&&h<1?Math.sin(h*3.14)*5:0);r=L(r,26,fly);
+   x=L(x,p.a[0],fly);y=L(y,p.a[1],fly);x=L(x,p.b[0],re);y=L(y,p.b[1],re);
+   if(p.k==1){const q=vis(t,28.5+p.i*.05,40.4);if(q>0){c.globalAlpha=q;c.strokeStyle=COR;c.lineWidth=4;c.beginPath();c.arc(x,y,L(60,23,q),0,7);c.stroke();c.globalAlpha=1}}
+   dot(x,y,r,col,z*out)}
+  // une personne
+  a=vis(t,21.9,23.7);if(a>0){const p=pts[40*NC+62];dot(p.x,p.y,L(4,20,a),INK,a);box(p.x-150,p.y-120,300,76,38,'#fff',a);T('une personne',p.x,p.y-80,34,600,INK,a,'center')}
+  // colonne de droite
+  const X=1495;a=vis(t,19.9,40.3);T(Math.round(10000*O((t-19.8)/1.4)).toLocaleString('fr-FR').replace(/\s/g,' '),X,190,92,900,INK,a);T('personnes',X,262,38,600,SOFT,a);
+  a=vis(t,26.9,40.3);T(''+Math.round(cl((t-26.9)/.95)*10),X,425,92,900,COR,a);T('malades',X,497,38,600,SOFT,a);T('repérés par le test',X,543,30,500,COR,a*k(t,28.6));
+  a=vis(t,36.1,40.3);T(''+Math.round(cl((t-36.1)/2.7)*100),X,705,92,900,AMB,a);T('positifs… par erreur',X,777,38,600,SOFT,a);
+  a=vis(t,24.4,26.75);T('1 sur 1 000',X,425,64,900,COR,a);T('est malade',X,490,38,600,SOFT,a);
+  a=vis(t,33.6,36.0);T('1 erreur',X,690,64,900,AMB,a);T('sur 100 tests',X,755,38,600,SOFT,a);
+  // toi
+  a=vis(t,45.6,48.2);if(a>0){const list=[38,71,15,93,57,82,49],q=cl((t-45.7)/2.3)*6,i=q|0,f=E((q-i)*1.6),A=cell(list[i]),B=cell(list[Math.min(6,i+1)]),x=L(A[0],B[0],f),y=L(A[1],B[1],f);c.globalAlpha=a;c.strokeStyle=INK;c.lineWidth=8;c.beginPath();c.arc(x,y,37,0,7);c.stroke();c.globalAlpha=1;box(x-65,y-118,130,64,32,INK,a);T('toi ?',x,y-84,34,700,'#fff',a,'center')}
+  const Y=1330;a=vis(t,42.0,48.2);T('110',Y,340,130,900,INK,a);T('tests positifs',Y,430,42,600,SOFT,a);a=vis(t,43.9,48.2);T('10',Y,600,130,900,COR,a);T('vrais malades',Y,690,42,600,SOFT,a);
+  a=vis(t,48.3,51.4);if(a>0){T('10',1500,300,150,900,COR,a,'center');c.globalAlpha=a;c.fillStyle=INK;c.fillRect(1380,390,240,10);c.globalAlpha=1;T('110',1500,490,150,900,INK,a,'center');const e=k(t,49.9,.4);if(e>0)scale(1500,740,L(1.4,1,e),()=>T('≈ 9 %',0,0,170,900,COR,a*e,'center'))}
+  T('Exemple chiffré inventé : 1 malade sur 1 000, test fiable à 99 % (malades et non-malades), personnes prises au hasard. Nombres arrondis.',90,1035,23,500,SOFT,vis(t,24.4,51.3));
+ }
+ // 4. la formule
+ a=vis(t,52.1,59.3);if(a>0){const u=E((t-54.9)/.6),y=L(540,185,u),z=L(.86,.5,u);scale(960,y,z,()=>{
+   const seg=(x,Y,l)=>{for(const [m,z,dy] of l){T(m,x,Y+dy,z,z>50?700:600,INK,a);c.font=`${z>50?700:600} ${z}px P`;x+=c.measureText(m).width+4}return x};
+   const x=seg(-960,0,[['P',110,0],['positif',46,42],['(malade) =',110,0]])+30;
+   const e=seg(x+20,-75,[['P(malade) × P',72,0],['malade',34,28],['(positif)',72,0]]);
+   c.globalAlpha=a;c.fillStyle=INK;c.fillRect(x,-4,e-x+20,8);c.globalAlpha=1;T('P(positif)',(x+e)/2+10,80,72,700,INK,a,'center')});
+  let b=a*k(t,55.3);T('vrais positifs',290,500,58,700,COR,b);b=a*k(t,57.1);T('tous les positifs',290,790,58,700,INK,b);
+  c.globalAlpha=a*k(t,55.3);c.fillStyle=INK;c.fillRect(290,600,1340*k(t,55.5,.8),8);c.globalAlpha=1;
+  for(let i=0;i<10;i++)dot(960+i*40,500,15,COR,a*k(t,55.6+i*.05,.3));
+  for(let i=0;i<110;i++)dot(960+(i%22)*31,700+(i/22|0)*42,12,i<10?COR:AMB,a*k(t,57.2+i*.01,.3))}
+ a=k(t,59.6);if(a>0){T('Probabilité conditionnelle',960,L(480,440,a),104,900,INK,a,'center');const b=k(t,60.7);T('la probabilité d’être malade, sachant que le test est positif',960,560,44,600,SOFT,b,'center');
+  const e=k(t,62.1);for(let i=0;i<11;i++)dot(960+(i-5)*62,710,22,i?AMB:COR,k(t,62.0+i*.05,.3));T('1 malade pour 10 fausses alertes',960,790,38,600,SOFT,e,'center');T('En vrai, un test positif se confirme toujours avec un médecin.',960,1035,24,500,SOFT,e,'center')}
+}
+window.go=async()=>{await Promise.all([500,600,700,900].map(w=>document.fonts.load(w+' 40px P')))}
+</script>

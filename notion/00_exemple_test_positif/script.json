@@ -1,0 +1,12 @@
+{"tempo":1.06,"paragraphs":[
+"Tu passes un test de dépistage. Il est fiable à quatre-vingt-dix-neuf pour cent. Résultat : positif.",
+"[curious] Quelle est la probabilité que tu sois vraiment malade ? Presque tout le monde répond : quatre-vingt-dix-neuf pour cent.",
+"La vraie réponse, ici ? Neuf pour cent.",
+"Oublie les formules. Regarde. Voici dix mille personnes. Chaque point, c'est quelqu'un.",
+"La maladie est rare : elle touche une personne sur mille. Donc ici, dix malades. Et le test les repère presque tous.",
+"Maintenant, regarde tous les autres. Ils sont en bonne santé. Mais le test se trompe une fois sur cent. Ça fait une centaine de personnes, positives... par erreur.",
+"Ne gardons que les positifs. Cent dix personnes. Et parmi elles, seulement dix malades. Toi, tu es l'un de ces points.",
+"Dix sur cent dix. Environ neuf pour cent.",
+"Et la formule qui fait peur ? Elle dit exactement ça : les vrais positifs, divisés par tous les positifs.",
+"Ça s'appelle une probabilité conditionnelle. Et maintenant, tu sais ce que ça veut dire."],
+"pauses":[0.4,0.7,0.9,0.4,0.4,0.5,0.4,0.8,0.5,0.6]}
