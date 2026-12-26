@@ -147,19 +147,20 @@
   {
    "start": "s8-0.1",
    "type": "photo",
-   "src": "assets/p_gold.jpg",
+   "src": "assets/p_sirduo.jpg",
    "zoom": [
     1.0,
-    1.09
+    1.06
    ],
+   "credit": "Photo : droits réservés",
    "elements": [
     {
      "type": "texte",
-     "at": "s8/w:Là-bas",
+     "at": "s8/w:Là-bas-0.3",
      "text": "Là-bas",
      "pos": [
-      480,
-      500
+      470,
+      480
      ],
      "size": 150,
      "color": "ambre",
@@ -167,11 +168,11 @@
     },
     {
      "type": "texte",
-     "at": "s8/w:Là-bas+0.2",
+     "at": "s8/w:Là-bas",
      "text": "1987",
      "pos": [
-      480,
-      640
+      470,
+      620
      ],
      "size": 70,
      "color": "blanc",
@@ -181,20 +182,23 @@
   },
   {
    "start": "s9",
-   "type": "video",
-   "src": "assets/m4632.mp4",
-   "debut": 0,
-   "assombrir": 0.35,
+   "type": "photo",
+   "src": "assets/p_sirsourire.jpg",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "credit": "Photo : droits réservés",
    "elements": [
     {
      "type": "texte",
      "at": "s9",
      "text": "Sirima",
      "pos": [
-      960,
+      400,
       540
      ],
-     "size": 190,
+     "size": 130,
      "color": "ambre",
      "weight": "black"
     }
@@ -349,9 +353,13 @@
   },
   {
    "start": "s16",
-   "type": "video",
-   "src": "assets/m4511.mp4",
-   "debut": 0,
+   "type": "photo",
+   "src": "assets/p_sirclip1.jpg",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "credit": "Image du clip « Là-bas », 1987, droits réservés",
    "elements": [
     {
      "type": "texte",
@@ -359,9 +367,9 @@
      "text": "Elle le supplie de rester.",
      "pos": [
       960,
-      900
+      985
      ],
-     "size": 84,
+     "size": 62,
      "color": "ambre",
      "weight": "black"
     }
@@ -1094,19 +1102,23 @@
   },
   {
    "start": "s62",
-   "type": "video",
-   "src": "assets/m4269.mp4",
-   "debut": 0,
+   "type": "photo",
+   "src": "assets/p_sirclip2.jpg",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "credit": "Image du clip « Là-bas », 1987, droits réservés",
    "elements": [
     {
      "type": "texte",
      "at": "s62/w:quatre-vingt-sept",
      "text": "Fin 1987",
      "pos": [
-      960,
-      900
+      330,
+      540
      ],
-     "size": 110,
+     "size": 90,
      "color": "ambre",
      "weight": "black"
     }
@@ -1281,20 +1293,36 @@
   },
   {
    "start": "s74",
-   "type": "video",
-   "src": "assets/m50109.mp4",
-   "debut": 0,
+   "type": "photo",
+   "src": "assets/p_sirguitare.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "credit": "Photo : droits réservés",
    "elements": [
     {
      "type": "texte",
      "at": "s75",
-     "text": "Son disque à elle.",
+     "text": "Son disque à elle",
      "pos": [
-      960,
-      900
+      420,
+      480
      ],
-     "size": 84,
+     "size": 68,
      "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s76",
+     "text": "avec ses mots",
+     "pos": [
+      420,
+      580
+     ],
+     "size": 56,
+     "color": "blanc",
      "weight": "black"
     }
    ]
@@ -1412,10 +1440,27 @@
   },
   {
    "start": "s85-0.2",
-   "type": "video",
-   "src": "assets/m3288.mp4",
-   "debut": 0,
-   "elements": []
+   "type": "photo",
+   "src": "assets/p_sirsourire.jpg",
+   "zoom": [
+    1.05,
+    1.12
+   ],
+   "credit": "Photo : droits réservés",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s86",
+     "text": "Elle sourit.",
+     "pos": [
+      400,
+      540
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
   },
   {
    "start": "s87",
@@ -2532,22 +2577,35 @@
   {
    "start": "s160-0.4",
    "type": "photo",
-   "src": "assets/p_valmy.jpg",
+   "src": "assets/p_sirguitare.jpg",
    "zoom": [
-    1.15,
+    1.08,
     1.0
    ],
+   "credit": "Photo : droits réservés",
    "elements": [
     {
      "type": "texte",
-     "at": "s160",
+     "at": "s160-0.1",
      "text": "Sirima",
      "pos": [
-      960,
-      540
+      420,
+      480
      ],
-     "size": 200,
+     "size": 130,
      "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s160+0.7",
+     "text": "1964 – 1989",
+     "pos": [
+      420,
+      620
+     ],
+     "size": 70,
+     "color": "blanc",
      "weight": "black"
     }
    ]

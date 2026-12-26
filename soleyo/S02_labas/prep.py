@@ -37,6 +37,12 @@ L=[
  (cadre,'Céline_Dion_2012.jpg','p_celine',dict(x=.7,crop=(0,0,1,.75))),
  (scene,'gold2002.jpg','p_gold',dict(x=.68,h=1.25,y=.35)),
  (scene,'gold2002.jpg','p_gold2',dict(x=.28,h=1.9,y=.2)),
+ # photos envoyées par le créateur (droits réservés) : toujours encadrées, petites, créditées
+ (cadre,'sir_duo.jpg','p_sirduo',dict(x=.66,h=.78)),
+ (cadre,'sir_sourire.jpg','p_sirsourire',dict(x=.64,h=.72)),
+ (cadre,'sir_clip1.jpg','p_sirclip1',dict(x=.5,h=.66)),
+ (cadre,'sir_clip2.jpg','p_sirclip2',dict(x=.62,h=.66)),
+ (cadre,'sir_guitare.jpg','p_sirguitare',dict(x=.66,h=.72)),
 ]
 for f,s,o,k in L:
     try: f(s,o,**k)

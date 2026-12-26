@@ -6,4 +6,4 @@
 - Sri Lanka : Tuan Rahim (CC BY-SA 4.0), Daibo Taku (CC BY 3.0)
 - Céline Dion, 2012 : Georges Biard (CC BY-SA 3.0)
 - Clips vidéo : Mixkit (Video Free License, voir mixkit.json) ; chariot : Pexels
-- Aucune photo de Sirima : toutes sont sous droits (Claude Gassian, Bernard Schmitt). Aucun extrait de la chanson.
+- Photos de Sirima et images du clip « Là-bas » (1987) : droits réservés, envoyées par le créateur (non libres, absentes du dépôt). Aucun extrait de la chanson n'est utilisé.
