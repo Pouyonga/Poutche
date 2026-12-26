@@ -30,7 +30,7 @@ Son effet réel sur 74 693 hommes (JAMA Internal Medicine, 2020) : https://pmc.n
 La règle des 80 % (Wikipédia, anglais) : https://en.wikipedia.org/wiki/Hara_hachi_bun_me
 La taille des sodas (HuffPost) : https://www.huffpost.com/entry/mcdonalds-cup-size-video_n_6052906
 Le régime des sumos (Wikipédia, anglais) : https://en.wikipedia.org/wiki/Sumo
-Les pas par jour (Nippon.com) : https://www.nippon.com/en/japan-data/h00372/
+Les pas par jour (Nippon.com) : https://www.nippon.com/en/japan-data/h00372/keeping-a-step-ahead-men-in-osaka-and-women-in-kanagawa-score-top-for-walking.html
 L'étude des 700 000 téléphones (université Stanford, 2017) : https://med.stanford.edu/news/all-news/2017/07/counting-steps-via-smartphones-leads-to-clues-about-obesity.html
 La cantine japonaise (gouvernement du Japon) : https://www.japan.go.jp/kizuna/2021/11/school_lunches.html
 Le repas de 650 calories (Nippon.com) : https://www.nippon.com/en/views/b00202/
