@@ -6,7 +6,7 @@ Mercredi et dimanche, 19 h. Test de six vidéos, bilan fin janvier 2027. Kit : h
 ## Programme validé le 26 décembre 2026 (avancé d'un cran le même jour)
 | N° | Date | Titre |
 |---|---|---|
-| V01 | sam. 26 décembre 2026 | « I Will Always Love You » n'a jamais été écrite pour un amoureux (livrée) |
+| V01 | sam. 26 décembre 2026 | « I Will Always Love You » n'a jamais été écrite pour un amoureux (programmée sur YouTube) |
 | V02 | mer. 30 décembre 2026 | Elle chantait « Là-bas » avec Goldman. À 25 ans, elle a été tuée |
 | V03 | dim. 3 janvier 2027 | Indila : 1,5 milliard de vues, puis elle a disparu |
 | V04 | mer. 6 janvier | Susan Boyle : ils ont ri d'elle. Sept semaines plus tard, l'hôpital |
