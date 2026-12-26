@@ -3,15 +3,15 @@
 Documentaires sur la musique, voix « Maxime », même fabrique que L'Envers du Business (`fabrique/`). « Vous connaissez la chanson. Pas ce qu'elle cache. »
 Mercredi et dimanche, 19 h. Test de six vidéos, bilan fin janvier 2027. Kit : https://claude.ai/artifact/R4fxqyEH6MCAERMAT9yT3F
 
-## Programme validé le 26 décembre 2026
+## Programme validé le 26 décembre 2026 (avancé d'un cran le même jour)
 | N° | Date | Titre |
 |---|---|---|
-| V01 | mer. 30 décembre 2026 | « I Will Always Love You » n'a jamais été écrite pour un amoureux (livrée) |
-| V02 | dim. 3 janvier 2027 | Elle chantait « Là-bas » avec Goldman. À 25 ans, elle a été tuée |
-| V03 | mer. 6 janvier | Indila : 1,5 milliard de vues, puis elle a disparu |
-| V04 | dim. 10 janvier | Susan Boyle : ils ont ri d'elle. Sept semaines plus tard, l'hôpital |
-| V05 | mer. 13 janvier | Stromae chantait « Papaoutai ». Son père avait été tué au Rwanda |
-| V06 | dim. 17 janvier | Kanye West lui prend le micro. Elle a 19 ans, elle s'appelle Taylor Swift |
+| V01 | sam. 26 décembre 2026 | « I Will Always Love You » n'a jamais été écrite pour un amoureux (livrée) |
+| V02 | mer. 30 décembre 2026 | Elle chantait « Là-bas » avec Goldman. À 25 ans, elle a été tuée |
+| V03 | dim. 3 janvier 2027 | Indila : 1,5 milliard de vues, puis elle a disparu |
+| V04 | mer. 6 janvier | Susan Boyle : ils ont ri d'elle. Sept semaines plus tard, l'hôpital |
+| V05 | dim. 10 janvier | Stromae chantait « Papaoutai ». Son père avait été tué au Rwanda |
+| V06 | mer. 13 janvier | Kanye West lui prend le micro. Elle a 19 ans, elle s'appelle Taylor Swift |
 
 Réserve : Louane, Star Academy, Katy Perry aux NRJ Music Awards 2009, les musiciens inconnus des tubes, Zombie, Balavoine, Lambada, Milli Vanilli.
 Écarté par le créateur le 26 décembre 2026 : la fraude à la musique IA (ne plus la proposer).
