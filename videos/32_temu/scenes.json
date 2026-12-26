@@ -1,0 +1,2250 @@
+{
+ "accent": [
+  251,
+  119,
+  1
+ ],
+ "scenes": [
+  {
+   "type": "doc",
+   "start": "s0-0.8",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1650,
+   "hauteur": 660,
+   "dy": -95,
+   "src": "assets/q_charg_haut.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s0/w:chargeurs-0.2",
+     "text": "27 chargeurs Temu",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    },
+    {
+     "type": "source",
+     "text": "Chargeurs testés par Que Choisir (Temu et Shein), 30 octobre 2025"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s1-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_labo2.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s2-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1650,
+   "hauteur": 660,
+   "dy": -65,
+   "entourer": "s2/w:respecte-0.6",
+   "src": "assets/w_qc2.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s2/w:seul-0.1",
+     "text": "1 sur 27",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 100
+    },
+    {
+     "type": "source",
+     "text": "Source : Que Choisir, 30 octobre 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s4-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 860,
+   "hauteur": 880,
+   "dy": -10,
+   "src": "assets/q_charg.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Que Choisir, 30 octobre 2025"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s5-0.1",
+   "debut": 3.4,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_ciseaux.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s6-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1400,
+   "hauteur": 760,
+   "dy": -50,
+   "src": "assets/w_amende_titre.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s6/w:deux-0.1",
+     "text": "200 millions d’euros",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 84
+    },
+    {
+     "type": "source",
+     "text": "Source : Commission européenne, 28 mai 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s7-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_recoit.mp4",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s8-0.1",
+   "debut": 0.5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_tapis.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s8",
+     "text": "Qui les laisse passer ?",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 88,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s9-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.05,
+   "src": "assets/ph_feu.jpg",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Image d’illustration (montage)"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s10-0.1",
+   "impact": true,
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s10-0.1",
+     "text": "LES SUSPECTS",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s10",
+       "text": "Le vendeur"
+      },
+      {
+       "at": "s11",
+       "text": "La douane"
+      },
+      {
+       "at": "s12",
+       "text": "Temu"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s14-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1400,
+   "hauteur": 760,
+   "dy": -50,
+   "src": "assets/w_cgimp_titre.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s14/w:acceptées-0.2",
+     "text": "Acceptées sans les lire ?",
+     "pos": [
+      960,
+      910
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : temu.com, conditions d’utilisation, France, 23 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s15-0.3",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.05,
+   "impact": true,
+   "src": "assets/ph_boite.jpg",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s15",
+     "kicker": "LE CONTENU",
+     "title": "Dans les colis"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s16-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1400,
+   "hauteur": 760,
+   "dy": -50,
+   "src": "assets/w_charg_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Commission européenne, 28 mai 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s18-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1650,
+   "hauteur": 660,
+   "dy": -65,
+   "entourer": "s18/w:pourcentage-0.3",
+   "src": "assets/w_charg.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Commission européenne, 28 mai 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s18/w:satisfaisaient+0.3",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_labo.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s18/w:essais-0.2",
+     "text": "Tests de sécurité : ratés",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s19-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_arche.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s20-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1650,
+   "hauteur": 660,
+   "dy": -65,
+   "entourer": "s20/w:proportion-0.2",
+   "src": "assets/w_jouets.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Commission européenne, 28 mai 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s21-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1700,
+   "hauteur": 700,
+   "dy": -50,
+   "src": "assets/q_jouet_haut.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Jouets testés par Que Choisir (Temu et Shein), 30 octobre 2025"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s22-0.1",
+   "debut": 1.2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_bebe.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s23-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1250,
+   "hauteur": 850,
+   "dy": -30,
+   "src": "assets/r_page.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : rappel.conso.gouv.fr, 9 décembre 2024"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s24/w:rappelé-0.4",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1600,
+   "hauteur": 760,
+   "dy": -50,
+   "src": "assets/r_fiche.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s24/w:rappelé-0.2",
+     "text": "Rappelé",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 84
+    },
+    {
+     "type": "source",
+     "text": "Source : rappel.conso.gouv.fr, 9 décembre 2024"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s25-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1550,
+   "hauteur": 660,
+   "dy": -65,
+   "entourer": "s25-0.05",
+   "src": "assets/w_rc.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s26/w:soixante-0.2",
+     "text": "Jusqu’à 75 °C",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 84
+    },
+    {
+     "type": "source",
+     "text": "Source : rappel.conso.gouv.fr, 9 décembre 2024"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s27-0.1",
+   "debut": 7,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_arche.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s28-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1650,
+   "hauteur": 660,
+   "dy": -65,
+   "entourer": "s28/w:monté-0.4",
+   "src": "assets/w_qc102.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s28/w:cent-0.2",
+     "text": "102 °C",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 150,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    },
+    {
+     "type": "source",
+     "text": "Source : Que Choisir, 30 octobre 2025, plateforme non précisée"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s29-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1400,
+   "hauteur": 760,
+   "dy": -50,
+   "src": "assets/w_dg_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : ici.fr, d’après la DGCCRF, 29 avril 2026"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s30-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s30",
+     "text": "650 produits testés",
+     "pos": [
+      960,
+      420
+     ],
+     "size": 96,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s30/w:sept-0.2",
+     "text": "7 plateformes étrangères",
+     "pos": [
+      960,
+      570
+     ],
+     "size": 76,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : ici.fr, d’après la DGCCRF, 29 avril 2026 ; plateformes non nommées"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s31-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1650,
+   "hauteur": 660,
+   "dy": -65,
+   "entourer": "s31-0.05",
+   "src": "assets/w_dg.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s32/w:moitié-0.2",
+     "text": "43 % : un risque pour la santé",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 68
+    },
+    {
+     "type": "source",
+     "text": "Source : ici.fr, d’après la DGCCRF, 29 avril 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s33-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1650,
+   "hauteur": 660,
+   "dy": -65,
+   "entourer": "s34-0.05",
+   "src": "assets/w_cible.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : La Clé Publique, 1er novembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s35-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 860,
+   "hauteur": 760,
+   "dy": -70,
+   "src": "assets/q_bijou.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s35/w:seul-0.2",
+     "text": "Colliers Temu : 96 % conformes",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Que Choisir, 30 octobre 2025"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s36-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_lit.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s37",
+     "text": "Qui l’a laissé entrer ?",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 88,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s38-0.3",
+   "impact": true,
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s38",
+     "text": "SUSPECT N°1",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s38+0.3",
+     "text": "Le vendeur ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s40-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_achat_tel.mp4",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s41-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_homme_tel.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s42",
+     "text": "Vous l’avez déjà regardé ?",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s43-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.1,
+   "src": "assets/ph_cartons.jpg",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s44-0.1",
+   "debut": 0.3,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_porte.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s46",
+     "text": "Non.",
+     "pos": [
+      1500,
+      540
+     ],
+     "size": 190,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s47-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1400,
+   "hauteur": 760,
+   "dy": -50,
+   "src": "assets/w_enseigne_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Commission européenne, 17 novembre 2026, conclusions préliminaires"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s49-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1650,
+   "hauteur": 660,
+   "dy": -65,
+   "entourer": "s49/w:boutique-0.5",
+   "src": "assets/w_enseigne.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Commission européenne, 17 novembre 2026, conclusions préliminaires"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s50-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s50-0.1",
+     "text": "LE MÊME VENDEUR",
+     "pos": [
+      130,
+      240
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "y": 400,
+     "items": [
+      {
+       "at": "s50",
+       "text": "Boutique A : fermée"
+      },
+      {
+       "at": "s51",
+       "text": "Boutique B : ouverte"
+      },
+      {
+       "at": "s51+0.5",
+       "text": "Boutique C : ouverte"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s52-0.3",
+   "impact": true,
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s52",
+     "text": "SUSPECT N°2",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s52+0.3",
+     "text": "La douane ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s54-0.1",
+   "debut": 5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_atterrit.mp4",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s55-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_docker.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s55/w:six-0.2",
+     "text": "Près de 6 milliards d’articles",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Commission européenne, 1er juillet 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s56-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_tapis2.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s56/w:seize-0.2",
+     "text": "16 millions de colis par jour",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 88,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "source",
+     "text": "Source : Commission européenne, 1er juillet 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s57-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_carton.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s58-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1550,
+   "hauteur": 640,
+   "dy": -90,
+   "entourer": "s59-0.15",
+   "src": "assets/w_82.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s59-0.05",
+     "text": "82 sur 1 million",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 130,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    },
+    {
+     "type": "source",
+     "text": "Source : La Clé Publique, 1er novembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s60-0.1",
+   "debut": 5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_tri.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s61-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1650,
+   "hauteur": 660,
+   "dy": -65,
+   "entourer": "s61/w:vingt-0.3",
+   "src": "assets/w_69.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s62/w:sept-0.2",
+     "text": "69 % de non-conformité",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 76
+    },
+    {
+     "type": "source",
+     "text": "Source : La Clé Publique, 1er novembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s63-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_chariot.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s64",
+     "text": "Débordée",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s65-0.3",
+   "impact": true,
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s65",
+     "text": "SUSPECT N°3",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6
+    },
+    {
+     "type": "texte",
+     "at": "s65+0.3",
+     "text": "Temu ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 100,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s67-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1550,
+   "hauteur": 700,
+   "dy": -65,
+   "entourer": "s67/w:infligé-0.2",
+   "src": "assets/w_amende.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Commission européenne, 28 mai 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s68-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_reunion.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s69/w:sous-estimé-0.3",
+     "text": "Un risque sous-estimé",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Commission européenne, 28 mai 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s70-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1400,
+   "hauteur": 760,
+   "dy": -50,
+   "src": "assets/w_nov_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Commission européenne, 17 novembre 2026, conclusions préliminaires"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s71-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1650,
+   "hauteur": 660,
+   "dy": -65,
+   "entourer": "s71/w:très-0.4",
+   "src": "assets/w_nov.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Commission européenne, 17 novembre 2026, conclusions préliminaires"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s72-0.1",
+   "debut": 0.5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_feuille.mp4",
+   "elements": []
+  },
+  {
+   "type": "fond",
+   "start": "s73-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s73",
+     "text": "Avis provisoire",
+     "pos": [
+      960,
+      480
+     ],
+     "size": 130,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s74",
+     "text": "Temu peut encore se défendre",
+     "pos": [
+      960,
+      640
+     ],
+     "size": 64,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Commission européenne, 17 novembre 2026, conclusions préliminaires"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s75-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1650,
+   "hauteur": 660,
+   "dy": -65,
+   "entourer": "s75/w:rapidement-0.2",
+   "src": "assets/w_rep.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : francebleu.fr, 30 octobre 2025"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s76-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1650,
+   "hauteur": 660,
+   "dy": -65,
+   "entourer": "s76/w:produits-0.3",
+   "src": "assets/w_qcsim.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Que Choisir, 30 octobre 2025"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s77-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_pieces.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s77/w:mal-0.3",
+     "text": "Est-ce que cela fait mal ?",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s78-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1650,
+   "hauteur": 560,
+   "dy": -90,
+   "src": "assets/d_rev.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s78/w:soixante-0.2",
+     "text": "61,75 milliards de dollars",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 74
+    },
+    {
+     "type": "source",
+     "text": "Source : PDD Holdings, rapport annuel 2025 (20-F), sec.gov"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s79-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s79",
+     "text": "L’amende de 200 millions",
+     "pos": [
+      960,
+      390
+     ],
+     "size": 70,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s79/w:moins-0.2",
+     "text": "< 2 jours",
+     "pos": [
+      960,
+      570
+     ],
+     "size": 220,
+     "weight": "black",
+     "color": "ambre"
+    },
+    {
+     "type": "texte",
+     "at": "s79/w:jours",
+     "text": "de ventes du groupe",
+     "pos": [
+      960,
+      740
+     ],
+     "size": 64,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business ; chiffre d’affaires 2025 ÷ 365 ; PDD Holdings, rapport annuel 2025 (20-F), sec.gov"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s80-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.05,
+   "src": "assets/v_papiers.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s81-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1100,
+   "hauteur": 1000,
+   "dy": 0,
+   "entourer": "s82-0.2",
+   "src": "assets/d_20f.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s82/w:vendeur-0.6",
+     "text": "« Ni le vendeur, ni le fabricant »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 72
+    },
+    {
+     "type": "source",
+     "text": "Source : PDD Holdings, rapport annuel 2025 (20-F), sec.gov (traduit)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s83-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_enerve.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s84",
+     "text": "Alors, qui ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 120,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s85-0.4",
+   "impact": true,
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s85",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 200,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s86-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1400,
+   "hauteur": 760,
+   "dy": 20,
+   "src": "assets/w_cgimp_titre.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s86-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : temu.com, conditions d’utilisation, France, 23 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s87-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1650,
+   "hauteur": 640,
+   "dy": -20,
+   "entourer": "s88/w:conclu-0.2",
+   "src": "assets/w_cgcon.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s87-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s88/w:uniquement-0.2",
+     "text": "« Uniquement entre vous et le vendeur »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 62
+    },
+    {
+     "type": "source",
+     "text": "Source : temu.com, conditions d’utilisation, France, 23 décembre 2026, article 13.2"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s89-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1700,
+   "hauteur": 640,
+   "dy": -20,
+   "entourer": "s90-0.1",
+   "src": "assets/w_cgimp.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s89-0.1",
+     "text": "LA PREUVE",
+     "pos": [
+      960,
+      60
+     ],
+     "size": 34,
+     "weight": "kicker",
+     "color": "ambre",
+     "track": 6,
+     "son": "aucun"
+    },
+    {
+     "type": "cartouche",
+     "at": "s90/w:tant-0.2",
+     "text": "« En tant qu’importateur »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 84
+    },
+    {
+     "type": "source",
+     "text": "Source : temu.com, conditions d’utilisation, France, 23 décembre 2026, article 13.2"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s91-0.1",
+   "impact": true,
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s91",
+     "text": "Pour certains produits,",
+     "pos": [
+      960,
+      380
+     ],
+     "size": 76,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s92+1.3",
+     "text": "L’IMPORTATEUR,",
+     "pos": [
+      960,
+      530
+     ],
+     "size": 150,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s92/w:vous-0.2",
+     "text": "C’EST VOUS",
+     "pos": [
+      960,
+      700
+     ],
+     "size": 170,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    },
+    {
+     "type": "source",
+     "text": "Source : temu.com, conditions d’utilisation, France, 23 décembre 2026, article 13.2"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s93-0.1",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.15,
+   "src": "assets/ph_boite2.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s94/w:entrer-0.3",
+     "text": "Entré en Europe par vous ?",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s95-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s95-0.1",
+     "kicker": "UN PRODUIT FABRIQUÉ EN CHINE",
+     "title": "Qui répond de la conformité ?",
+     "premiere": 0.36,
+     "hauteur": 120,
+     "y": 400,
+     "colonnes": [
+      "",
+      "En magasin",
+      "Sur Temu"
+     ],
+     "lignes": [
+      {
+       "at": "s95/w:magasin-0.2",
+       "cells": [
+        "Vendeur",
+        "Le magasin",
+        "Une boutique tierce"
+       ]
+      },
+      {
+       "at": "s95/w:importateur-0.2",
+       "cells": [
+        "Importateur",
+        "Une entreprise",
+        "Parfois vous"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : temu.com, conditions d’utilisation, France, 23 décembre 2026, article 13.2, « pour certains produits »"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s97-0.1",
+   "debut": 0.3,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_vetement.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s97",
+     "text": "Un maillon en moins",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s98-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1650,
+   "hauteur": 660,
+   "dy": -65,
+   "entourer": "s99/w:garantie-0.2",
+   "src": "assets/w_cggar.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s99/w:quatorze-0.2",
+     "text": "Rétractation : 14 jours",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 70,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : temu.com, conditions d’utilisation, France, 23 décembre 2026, article 13.6"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s101-0.1",
+   "debut": 2,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_message.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s101/w:vendeur-0.3",
+     "text": "À réclamer au vendeur",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s103-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1400,
+   "hauteur": 760,
+   "dy": -50,
+   "src": "assets/w_ref_titre.png",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Commission européenne, réforme des douanes (traduit de l’anglais)"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s105-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1650,
+   "hauteur": 680,
+   "dy": -65,
+   "entourer": "s105/w:plus-0.3",
+   "src": "assets/w_ref.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s105/w:plus-0.2",
+     "text": "« Plus sur le consommateur »",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 78
+    },
+    {
+     "type": "source",
+     "text": "Source : Commission européenne, réforme des douanes (traduit de l’anglais)"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s106-0.1",
+   "debut": 7,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.15,
+   "src": "assets/v_mere.mp4",
+   "elements": []
+  },
+  {
+   "type": "video",
+   "start": "s108-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_calendrier.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s108",
+     "text": "Application par étapes, d’ici 2028",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 70,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "s110-0.3",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.05,
+   "impact": true,
+   "src": "assets/ph_fragile.jpg",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s110",
+     "kicker": "LE CALCUL",
+     "title": "Karim et Sophie"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s112-0.1",
+   "debut": 0.5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_carte_tel.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s112/w:vingt-0.2",
+     "text": "Deux paniers de 20 €",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 88,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s113-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s113-0.1",
+     "kicker": "DEUX PANIERS DE 20 €",
+     "title": "Les frais, par catégorie d’article",
+     "premiere": 0.34,
+     "hauteur": 112,
+     "y": 390,
+     "colonnes": [
+      "",
+      "Karim",
+      "Sophie"
+     ],
+     "lignes": [
+      {
+       "at": "s113",
+       "cells": [
+        "Panier",
+        "4 fois le même tee-shirt",
+        "4 articles différents"
+       ]
+      },
+      {
+       "at": "s114",
+       "cells": [
+        "Catégories",
+        "1",
+        "4"
+       ]
+      },
+      {
+       "at": "s115",
+       "cells": [
+        "Frais",
+        "1 × (3 € + 2 €)",
+        "4 × (3 € + 2 €)"
+       ]
+      },
+      {
+       "at": "s116",
+       "cells": [
+        "Total",
+        "5 €",
+        "20 €"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business ; paniers de moins de 150 € expédiés hors UE, frais supposés répercutés ; douane.gouv.fr"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s120-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1300,
+   "hauteur": 680,
+   "dy": -90,
+   "entourer": "s120+0.1",
+   "src": "assets/w_dou2.png",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s120/w:pour-0.2",
+     "text": "20 € de frais pour 20 € d’achats",
+     "pos": [
+      960,
+      910
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "ambre",
+     "son": "ching"
+    },
+    {
+     "type": "source",
+     "text": "Source : douane.gouv.fr"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s122-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_clic.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s122/w:ajouter-0.4",
+     "text": "Ajoutés à votre prix ?",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 80,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s123-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s123/w:chargeur-0.2",
+     "text": "Le chargeur à 3 €",
+     "pos": [
+      960,
+      390
+     ],
+     "size": 76,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s123/w:huit-0.3",
+     "text": "8 €",
+     "pos": [
+      960,
+      590
+     ],
+     "size": 270,
+     "weight": "black",
+     "color": "ambre",
+     "son": "ching"
+    },
+    {
+     "type": "source",
+     "text": "Calcul : L’Envers du Business ; paniers de moins de 150 € expédiés hors UE, frais supposés répercutés ; douane.gouv.fr"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s124-0.1",
+   "impact": true,
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s124",
+     "text": "3 réflexes",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 130,
+     "weight": "black",
+     "color": "blanc",
+     "son": "impact"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s125-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1700,
+   "hauteur": 700,
+   "dy": -70,
+   "src": "assets/q_charg_haut.png",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s125",
+     "kicker": "RÉFLEXE N° 1",
+     "title": "Évitez les chargeurs"
+    },
+    {
+     "type": "source",
+     "text": "Source : Que Choisir, 30 octobre 2025"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s126/w:bébé-0.4",
+   "debut": 5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_bebe.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s127",
+     "text": "Les pires tests",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s128-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_tel_table.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s128",
+     "kicker": "RÉFLEXE N° 2",
+     "title": "Cherchez le « CE »"
+    }
+   ]
+  },
+  {
+   "type": "doc",
+   "start": "s130-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1650,
+   "hauteur": 660,
+   "dy": -65,
+   "entourer": "s131/w:vingt-0.3",
+   "src": "assets/w_qc102_ce.png",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s131/w:vingt-0.2",
+     "text": "21 sur 54 : pas le bon marquage",
+     "pos": [
+      960,
+      915
+     ],
+     "size": 66,
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : Que Choisir, 30 octobre 2025, Temu et Shein"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s132-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_main_nuit.mp4",
+   "elements": []
+  },
+  {
+   "type": "doc",
+   "start": "s133-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "largeur": 1250,
+   "hauteur": 820,
+   "dy": -60,
+   "src": "assets/r_page.png",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s133",
+     "kicker": "RÉFLEXE N° 3",
+     "title": "Rappel Conso"
+    }
+   ]
+  },
+  {
+   "type": "fond",
+   "start": "s135-0.1",
+   "fond": "assets/ph_fond.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s135/w:trente-0.2",
+     "text": "39 rappels",
+     "pos": [
+      960,
+      480
+     ],
+     "size": 200,
+     "weight": "black",
+     "color": "ambre",
+     "son": "impact"
+    },
+    {
+     "type": "texte",
+     "at": "s135/w:citent-0.2",
+     "text": "citent Temu comme distributeur",
+     "pos": [
+      960,
+      670
+     ],
+     "size": 64,
+     "weight": "bold",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "source",
+     "text": "Source : données RappelConso, data.economie.gouv.fr, 26 décembre 2026"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s136-0.1",
+   "debut": 1,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_colis.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s136/w:remboursement-0.4",
+     "text": "Demandez le remboursement",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s137-0.1",
+   "debut": 6,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.1,
+   "src": "assets/v_achat_tel.mp4",
+   "elements": []
+  },
+  {
+   "type": "photo",
+   "start": "s138-0.1",
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "sat": 1,
+   "bri": 1,
+   "con": 1,
+   "assombrir": 0.25,
+   "src": "assets/ph_boite.jpg",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s138",
+     "text": "Client…",
+     "pos": [
+      350,
+      540
+     ],
+     "size": 110,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s139",
+     "text": "…ou",
+     "pos": [
+      1570,
+      480
+     ],
+     "size": 92,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    },
+    {
+     "type": "texte",
+     "at": "s139",
+     "text": "importateur ?",
+     "pos": [
+      1570,
+      600
+     ],
+     "size": 84,
+     "weight": "black",
+     "color": "ambre",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s140-0.1",
+   "debut": 5,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.2,
+   "src": "assets/v_reveil.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s140/w:pire-0.2",
+     "text": "Votre pire colis ?",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 88,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "start": "s142-0.3",
+   "debut": 9,
+   "sat": 0.95,
+   "bri": 0.95,
+   "assombrir": 0.25,
+   "src": "assets/v_atterrit.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s142",
+     "text": "Mardi : Ryanair, le billet à 15 €",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 76,
+     "weight": "black",
+     "color": "blanc",
+     "son": "aucun"
+    }
+   ]
+  }
+ ]
+}

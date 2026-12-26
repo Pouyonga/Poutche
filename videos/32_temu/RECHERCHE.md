@@ -1,0 +1,12 @@
+# V32 Temu : faits vérifiés (décembre 2026)
+- Commission, 28 mai 2026 (ip_26_1178) : amende de 200 M€ pour mauvaise évaluation des risques (DSA), pas directement pour les produits. Chargeurs : « un pourcentage très élevé » ; jouets : « une proportion élevée ». Temu conteste.
+- Commission, 17 novembre 2026 (ip_26_2463) : conclusions PRÉLIMINAIRES. **À revérifier quelques jours avant le 26 mars 2027** (décision finale, recours).
+- Que Choisir, 30 octobre 2025 : 27 chargeurs, 27 jouets, 27 colliers par plateforme. Chargeurs conformes : 1 sur 27 chez Temu, 1 sur 27 chez Shein. 102 °C : plateforme non précisée. Colliers Temu : 1 non conforme sur 27.
+- DGCCRF, 29 avril 2026 (ici.fr) : environ 650 produits, 7 plateformes non nommées, 75 % non conformes, 43 % (46 % selon La Clé Publique) dangereux ; échantillon ciblé.
+- RappelConso 16867 : escargot AIUAZA, 9 décembre 2024. 39 fiches citent Temu comme distributeur (relevé du 26 décembre 2026, certaines avec d'autres sites).
+- Conditions Temu France du 23 décembre 2026, article 13.2 : « vous pouvez agir en tant qu'importateur pour certains produits achetés » ; article 13.6 : garantie légale. **À relire avant publication.**
+- PDD Holdings, 20-F 2025 : 61 753 116 k$ de chiffre d'affaires, soit environ 169 M$ par jour ; « neither the seller nor the manufacturer ».
+- Douane : 82 articles par million contrôlés physiquement dans l'UE en 2024 ; opération française du 23 mars au 23 mai 2026, 26 637 colis, 69 % de non-conformité (La Clé Publique).
+- Frais par catégorie d'article : 3 € depuis le 1er juillet 2026 + 2 € depuis le 1er novembre 2026. **Montants à revérifier.**
+- Réforme des douanes adoptée en septembre 2026, application par étapes.
+- Photos jointes « images_NN » (chargeurs et prises brûlés, sacs) non utilisées : origine et droits inconnus. Boîte orange avec étoile : image générée par IA, écartée.

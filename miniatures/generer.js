@@ -31,7 +31,16 @@ const ENC=P('imprimantes_encre.jpg',1400,-60,-30,'saturate(1.3) contrast(1.05) b
 const TV=(w,x,y)=>`<div style="position:absolute;inset:0;background:radial-gradient(circle at 30% 30%,#7a0a12,#120204 70%)"></div>`+P('netflix_ecran.jpg',w,x,y,'saturate(1.25) contrast(1.15) brightness(.95)')+O('linear-gradient(90deg,transparent 53%,rgba(30,2,5,1) 59%)')+O('linear-gradient(0deg,#120204 40%,rgba(18,2,4,.9) 48%,transparent 57%)');
 const PERS=(f,w,x,y)=>`<img src="data:image/png;base64,${fs.readFileSync(path.join(D,'sources',f)).toString('base64')}" style="position:absolute;width:${w}px;left:${x}px;top:${y}px;filter:saturate(1.25) contrast(1.1) brightness(1.15) drop-shadow(0 0 22px rgba(255,40,50,.75))">`;
 const LUN=(f,x,y,w,h,r)=>`<div style="position:absolute;left:${x}px;top:${y}px;width:${w}px;height:${h}px;background:#fff;border-radius:12px;box-shadow:0 10px 26px #000a;transform:rotate(${r}deg);display:flex;align-items:center;justify-content:center"><img src="${b(f)}" style="width:86%;max-height:86%;object-fit:contain"></div>`;
+const PNG=(f,w,x,y,s='')=>`<img src="data:image/png;base64,${fs.readFileSync(path.join(D,'sources',f)).toString('base64')}" style="position:absolute;width:${w}px;left:${x}px;top:${y}px;${s}">`;
+const FLAM=(f,w,x,y,m)=>PNG(f,w,x,y,`mix-blend-mode:screen;filter:brightness(1.3) saturate(1.15);-webkit-mask-image:${m}`);
+const VB='linear-gradient(0deg,transparent 0,#000 22%,#000 100%)',VR='radial-gradient(ellipse 48% 52% at 50% 45%,#000 45%,transparent 100%)';
+// colis Temu à sa place sur la photo, bord roussi, flammes derrière puis devant
+const TEMUF=P('temu_fond.jpg',1882,0,-262,'brightness(.62) contrast(1.15) saturate(1.1)')+O('radial-gradient(circle at 870px 150px,rgba(255,130,20,.55) 0,rgba(255,90,0,.18) 34%,transparent 58%),linear-gradient(90deg,rgba(4,10,18,.7) 0,transparent 55%)')+FLAM('feu_b.png',900,430,-215,VR)+PNG('temu_brulee.png',431,659,75,'filter:brightness(1.12) saturate(1.1) contrast(1.05)')+FLAM('feu_a1.5.png',620,560,-85,VR);
 const M={
+ // V32 Temu : une scène, un seul texte. Vraie photo du colis (Pexels) et vraies flammes (Mixkit), montées ensemble
+ temu_A_feu:TEMUF+T(40,225,[['VOUS',215,'b'],['L’AVEZ ?',190,'b']]),
+ temu_B_27:TEMUF+T(40,205,[['1 BON',215,'b'],['SUR 27',205,'b']]),
+ temu_C_chezvous:TEMUF+T(40,225,[['CHEZ',215,'b'],['VOUS ?',200,'b']]),
  // V07 Costco et V09 Soldes (nouvelles versions) : portraits Burst sur leur fond de studio, marque montrée à part (panneau, étiquette)
  costco_D_stop:FOND('#04284a')+PORT('costco_homme.jpg',1500,165,-110,24)+O('linear-gradient(90deg,rgba(2,20,44,.75) 0,transparent 45%)')+PAN(-20,0,640,290,'costco_logo.jpg',1500,-480,-272)+T(38,318,[['PAYER POUR',122],['ENTRER ?!',122,'r']]),
  soldes_D_doute:FOND('#0c5470')+PORT('soldes_doute.jpg',1330,215,-40,22,'saturate(1.08) contrast(1.08) brightness(1.15)')+TAG('soldes_tag.jpg',75,-22,265,-8)+T(38,408,[['BONNE',138],['AFFAIRE ?',138]]),
