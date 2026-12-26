@@ -13,7 +13,8 @@ Mercredi et dimanche, 19 h. Test de six vidéos, bilan fin janvier 2027. Kit : h
 | V05 | mer. 13 janvier | Stromae chantait « Papaoutai ». Son père avait été tué au Rwanda |
 | V06 | dim. 17 janvier | Kanye West lui prend le micro. Elle a 19 ans, elle s'appelle Taylor Swift |
 
-Réserve : la fraude à la musique IA (18 mois de prison), Louane, Star Academy, Katy Perry aux NRJ Music Awards 2009, les musiciens inconnus des tubes, Zombie, Balavoine, Lambada, Milli Vanilli.
+Réserve : Louane, Star Academy, Katy Perry aux NRJ Music Awards 2009, les musiciens inconnus des tubes, Zombie, Balavoine, Lambada, Milli Vanilli.
+Écarté par le créateur le 26 décembre 2026 : la fraude à la musique IA (ne plus la proposer).
 Chaque sujet reste à vérifier en entier avant le script. Indila a sorti quelques titres depuis 2019 : le dire, ou adoucir « disparu ».
 
 ## Règles propres à SOLEYO
