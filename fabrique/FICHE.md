@@ -135,5 +135,6 @@ Le nom va dans le champ `playlist` et dans l'étape « Ajouter à la playlist »
 
 Les fichiers du Kit (`fichiers/…`) sont pleins : 256 Mio maximum par version. Mettre les nouvelles vidéos en « assets » (`upload_asset`, 5 morceaux de 12 000 000 octets par appel) et écrire `/_blob/<id>` comme `path` dans la fiche `videos/<nom>`. Exemple : la fiche `videos/vinted`.
 État au 24 décembre 2026 (après V20) : vidéos de V05 Lidl, V09 soldes et V10 Nike retirées avec l'accord du créateur. Il reste environ 7 Mo en assets et 12 Mo dans `fichiers/` : avant V21, lui demander quelle vidéo retirer (V11 banques, ou V06 Vinted une fois sortie). Si un envoi est refusé avec « markup body », les premiers octets du morceau ressemblent par hasard à du texte : avancer la coupe de 1 000 octets et renvoyer les deux morceaux voisins. Une même vidéo peut mélanger des morceaux des deux espaces (fiches `videos/roses` et `videos/parfums`).
+État au 26 décembre 2026 (après V32) : V21 à V27 retirées avec l'accord du créateur (programmées sur YouTube, vérifié sur ses captures). Assets : environ 400 Mo utilisés sur 1 074, soit environ 670 Mo libres.
 
 Fiche du Kit : remplir `kit.json` (modèle `videos/26_imprimantes/kit.json`), envoyer les morceaux, puis `python3 ../../fabrique/kit.py V26-imprimantes <plan jsonl> <blobs…>`.
