@@ -21,6 +21,7 @@ Chaque sujet reste à vérifier en entier avant le script. Indila : ne jamais di
 - Claude trouve les images, montre la miniature et quelques aperçus, et attend l'accord avant le rendu final.
 - Pas d'annonce de la vidéo suivante à la fin : question au spectateur, puis écran de fin YouTube.
 - Aucun extrait de la chanson ou d'une émission. Modèle de montage : `S01_always/`.
+- Miniatures : fond ambre sombre et tampon rouge (le violet et jaune ressemble à NostalgicKid). Un verdict plutôt qu'une question, un visage grave, et toujours comparer aux miniatures concurrentes sur le même sujet avant de livrer.
 - Kit : 256 Mo au total, soit une vidéo ou deux ; page produite par `kit/page_v01.py` (à adapter).
 
 ## Ce que montrent les « Vidéos hors normes » de YouTube Studio (captures du créateur, 26 décembre 2026)

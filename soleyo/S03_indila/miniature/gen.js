@@ -11,5 +11,10 @@ const L=`<div class=a style="left:640px;top:-60px;width:640px;height:860px;backg
 const Q=(t,l,y,s)=>`<div class=a style="left:${l}px;top:${y}px;font-size:${s}px;background:#ffd23c;color:#0d0616;padding:2px 22px 6px;line-height:1.12;white-space:nowrap">${t}</div>`;
 const Z=(l,t,w)=>I('micro.png',l,t,w,'filter:drop-shadow(0 0 16px #ffd23caa);');
 const R=`<div class=a style="left:640px;top:610px;width:660px;height:170px;border-radius:50%;background:radial-gradient(closest-side,#f6dcffcc,#d9a0ff00)"></div>`;
-const K={finale:V+L+R+Z(610,205,690)+I('face.png',-85,-40,760,N)+X('DISPARUE ?',640,18,146)};
+const W=(x,y,c1,c2)=>`<div class=a style="inset:0;background:radial-gradient(circle at ${x}% ${y}%,${c1} 0,${c2} 38%,#0b0705 78%)"></div>`;
+const LP=(l,t,s)=>`<div class=a style="left:${l}px;top:${t}px;width:${s}px;height:${s}px;border-radius:50%;background:radial-gradient(circle,#fff3cf 0,#ffc65a 30%,#ff9a2e88 52%,#ff9a2e00 72%)"></div>`;
+const TA=(t,l,y,s,r=-7)=>`<div class=a style="left:${l}px;top:${y}px;font-size:${s}px;line-height:1;color:#fff;background:#d6121f;border:7px solid #fff;padding:8px 26px 14px;transform:rotate(${r}deg);white-space:nowrap;box-shadow:0 12px 34px #000c">${t}</div>`;
+const P=(l,t,w)=>I('plainte.png',l,t,w,'filter:drop-shadow(0 0 2px #000) drop-shadow(0 0 40px #ffb347aa);');
+const PO=(l,t,s)=>`<div class=a style="left:${l}px;top:${t}px;width:${s}px;height:${s}px;transform:rotate(5deg)"><div class=a style="left:${s*.32}px;top:${s*.03}px;width:${s*.94}px;height:${s*.94}px;border-radius:50%;background:repeating-radial-gradient(circle,#1c1c1f 0 3px,#0a0a0c 3px 7px);box-shadow:0 10px 30px #000"></div><div class=a style="inset:0;background:linear-gradient(135deg,#fbf6ea,#d9cfb8);box-shadow:0 14px 40px #000d;text-align:center;font-size:${s*.2}px;color:#1a120a;line-height:1.05;padding-top:${s*.1}px">2<span style="font-size:.6em;vertical-align:super">e</span> ALBUM</div></div>`;
+const K={finale:W(70,42,'#ffa52e','#8a3a0a')+PO(765,48,410)+P(-195,-170,1165)+TA('JAMAIS SORTI',672,390,100,-5)};
 (async()=>{const b=await chromium.launch(),g=await b.newPage({viewport:{width:1280,height:720}});for(const k of (process.argv[3]||Object.keys(K).join()).split(',')){await g.setContent(`<style>${css}</style>${K[k]}`);await g.waitForTimeout(300);await g.screenshot({path:p.join(process.argv[2],`mini_${k}.png`)})}await b.close()})()

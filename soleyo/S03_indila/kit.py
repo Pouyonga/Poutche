@@ -28,7 +28,7 @@ Sortir à Paris, novembre 2025 (d'après Billboard France et Luminate)
 Le MAGue, août 2026 ; NRmagazine, 25 septembre 2026
 
 📷 Crédits photos
-Indila : Suzanne Schols (CC BY 2.0), Delsaut (CC BY-SA 4.0), Benoît Prieur (CC BY-SA 4.0, aussi sur la miniature), ActuaLitté (CC BY-SA 2.0)
+Indila : Suzanne Schols (CC BY 2.0, aussi sur la miniature), Delsaut (CC BY-SA 4.0), Benoît Prieur (CC BY-SA 4.0), ActuaLitté (CC BY-SA 2.0)
 Stromae : Georges Biard, Steffen Schmitz (CC BY-SA 3.0) ; Céline Dion : Georges Biard (CC BY-SA 3.0)
 Soprano : Thesupermat (CC BY-SA 4.0) ; Youssoupha : ByaduniaEspoir (CC BY-SA 4.0)
 Britney Spears : Glenn Francis (CC BY-SA 4.0)
@@ -43,7 +43,7 @@ Aucun extrait de chanson ou de clip n'est utilisé dans cette vidéo.
 #Indila #DernièreDanse #histoirevraie"""
 v=dict(id="V03",slug="SOLEYO-V03-indila",titre_page="Indila : 1 milliard de vues, et 12 ans sans album",date="Dimanche 3 janvier 2027",heure="19h00",playlist="L'histoire vraie de…",duree="6 min 05",miniA="V03_miniature.jpg",srt="V03_soustitres.txt",
  titres=["Indila : 1 milliard de vues, et 12 ans sans album"],
- note="9/10. Histoire 2/2 : un micro abandonné sous un projecteur. Émotion 1,5/2 : son regard attire, mais elle sourit alors que le sujet est son absence. Reconnaissance 1,5/2 : visage très grand, plus connu par la voix que par les traits. Lisibilité 2/2 : un seul mot. Curiosité 2/2 : la question appelle le titre.",
+ note="9/10. Histoire 2/2 : un deuxième album tamponné « jamais sorti ». Émotion 2/2 : visage suppliant, mains ouvertes. Reconnaissance 1,5/2 : plus connue par la voix que par les traits. Lisibilité 1,5/2 : « 2e album » devient petit sur un téléphone. Curiosité 2/2 : pourquoi n'est-il jamais sorti ?",
  description=D,tags="indila, dernière danse, indila dernière danse, indila mini world, tourner dans le vide, indila love story, indila sos, que devient indila, indila nouvel album, indila concert, skalpovich, chanson française, 1 milliard de vues, histoire vraie chanson, documentaire musique, soleyo",
  pin="Vous préférez une artiste qu'on voit partout, ou une artiste qu'on attend ? 🎤\n\nEt votre premier souvenir de « Dernière danse », c'est quoi ?")
 P=sorted(glob.glob('S03_indila/kit/SOLEYO-V03_*.mp4')); v['parts']=['p/'+os.path.basename(p) for p in P]; v['taille']=f"{round(sum(map(os.path.getsize,P))/1e6)} Mo" if P else ''
