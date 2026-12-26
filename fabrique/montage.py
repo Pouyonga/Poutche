@@ -64,13 +64,18 @@ def kb(img, t, a, b, z0, z1, c0, c1):
     return img.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + cw, y0 + ch))
 class Video:
     def __init__(s, src, off=0., g=None, w=0, h=0): s.w, s.h = w or W, h or H; s.src, s.off, s.g, s.p, s.i = P(src), off, g or {}, None, -1
+    ouverts = []   # les clips déjà passés sont refermés : sinon la mémoire se remplit sur les vidéos longues
     def _open(s):
-        if s.p: s.p.kill()
+        if s.p: s.p.kill(); s.p.wait()
+        if s in Video.ouverts: Video.ouverts.remove(s)
+        while len(Video.ouverts) >= 8: v = Video.ouverts.pop(0); v.p.kill(); v.p.wait(); v.p = None
+        Video.ouverts.append(s)
         s.p = subprocess.Popen(['ffmpeg', '-loglevel', 'error', '-ss', str(s.off), '-stream_loop', '-1', '-i', s.src, '-vf',
             f'scale={s.w}:{s.h}:force_original_aspect_ratio=increase,crop={s.w}:{s.h},fps={FPS}', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'],
             stdout=subprocess.PIPE, stderr=subprocess.DEVNULL); s.i = -1
     def frame(s, k):
         if s.p is None or k <= s.i: s._open()
+        elif Video.ouverts[-1] is not s: Video.ouverts.remove(s); Video.ouverts.append(s)
         while s.i < k:
             buf = s.p.stdout.read(s.w * s.h * 3); s.i += 1
             if len(buf) < s.w * s.h * 3: s._open(); continue

@@ -1,0 +1,823 @@
+1
+00:00:00,577 --> 00:00:02,577
+17 mars 2003.
+
+2
+00:00:02,577 --> 00:00:05,654
+Un avion de ligne vole au-dessus de l'océan Pacifique, entre la
+
+3
+00:00:05,654 --> 00:00:07,859
+Nouvelle-Zélande et Los Angeles.
+
+4
+00:00:07,859 --> 00:00:11,154
+Soudain, un de ses deux moteurs perd toute son huile…
+
+5
+00:00:11,154 --> 00:00:13,035
+et le commandant doit l'éteindre.
+
+6
+00:00:13,147 --> 00:00:14,143
+En dessous ?
+
+7
+00:00:14,147 --> 00:00:14,759
+De l'eau.
+
+8
+00:00:14,993 --> 00:00:15,836
+Devant ?
+
+9
+00:00:15,839 --> 00:00:16,374
+De l'eau.
+
+10
+00:00:16,762 --> 00:00:19,955
+L'aéroport le plus proche est à plus de trois heures de vol.
+
+11
+00:00:19,955 --> 00:00:21,297
+Trois heures…
+
+12
+00:00:21,301 --> 00:00:22,989
+avec un seul moteur !
+
+13
+00:00:23,249 --> 00:00:26,557
+Voilà pourquoi tout le monde te dira la même chose : les avions
+
+14
+00:00:26,557 --> 00:00:29,518
+évitent le Pacifique, parce que c'est trop dangereux.
+
+15
+00:00:29,518 --> 00:00:30,711
+Sauf que…
+
+16
+00:00:30,711 --> 00:00:32,784
+c'est presque entièrement faux !
+
+17
+00:00:33,001 --> 00:00:36,074
+Alors, pourquoi les avions ne survolent pas le Pacifique ?
+
+18
+00:00:36,386 --> 00:00:37,382
+Moi, c'est Lou.
+
+19
+00:00:37,616 --> 00:00:38,766
+Lui, c'est Globi.
+
+20
+00:00:38,924 --> 00:00:41,847
+Et le vrai coupable, tu le connais très, très bien.
+
+21
+00:00:41,847 --> 00:00:42,843
+Tu vas voir…
+
+22
+00:00:43,199 --> 00:00:47,349
+D'abord, il faut comprendre à quel point cet océan est immense.
+
+23
+00:00:47,480 --> 00:00:48,980
+Prends tous les continents.
+
+24
+00:00:48,980 --> 00:00:52,403
+L'Afrique, l'Asie, l'Europe, les Amériques…
+
+25
+00:00:52,403 --> 00:00:54,091
+Mets-les tous dans le Pacifique.
+
+26
+00:00:54,172 --> 00:00:55,660
+Eh bien, ça rentre !
+
+27
+00:00:55,660 --> 00:00:58,091
+Il couvre presque un tiers de la planète.
+
+28
+00:00:58,264 --> 00:01:02,034
+Et au milieu de tout ce bleu, il y a un endroit très spécial :
+
+29
+00:01:02,034 --> 00:01:03,107
+le point Nemo.
+
+30
+00:01:03,264 --> 00:01:04,773
+Comme le capitaine Nemo !
+
+31
+00:01:04,803 --> 00:01:07,803
+C'est l'endroit de l'océan le plus loin de toute terre.
+
+32
+00:01:07,803 --> 00:01:11,184
+La première île est à 2 688 kilomètres.
+
+33
+00:01:11,360 --> 00:01:14,087
+Imagine que tu es là, sur un petit bateau.
+
+34
+00:01:14,206 --> 00:01:16,206
+Tu sais qui sont tes voisins les plus proches ?
+
+35
+00:01:16,206 --> 00:01:17,587
+Les astronautes !
+
+36
+00:01:17,590 --> 00:01:20,244
+Quand la Station spatiale passe au-dessus de toi, elle n'est
+
+37
+00:01:20,244 --> 00:01:22,125
+qu'à 400 kilomètres.
+
+38
+00:01:22,343 --> 00:01:25,612
+C'est tellement désert que les agences spatiales s'en servent…
+
+39
+00:01:25,612 --> 00:01:26,570
+de cimetière.
+
+40
+00:01:26,882 --> 00:01:29,420
+Elles y font tomber leurs vieux vaisseaux, pour être sûres de
+
+41
+00:01:29,420 --> 00:01:30,801
+ne toucher personne !
+
+42
+00:01:31,235 --> 00:01:33,077
+Donc, aucun avion là-bas ?
+
+43
+00:01:33,158 --> 00:01:33,615
+Attends.
+
+44
+00:01:33,927 --> 00:01:35,769
+Regarde ce document officiel américain.
+
+45
+00:01:36,004 --> 00:01:39,846
+Il parle d'une immense zone du Pacifique, surveillée depuis la Californie.
+
+46
+00:01:40,158 --> 00:01:41,465
+Combien d'avions par jour ?
+
+47
+00:01:41,465 --> 00:01:45,119
+En 2007, déjà… 660.
+
+48
+00:01:45,119 --> 00:01:46,154
+Chaque jour !
+
+49
+00:01:46,362 --> 00:01:48,128
+Alors, qu'est-ce qui se passe ?
+
+50
+00:01:48,132 --> 00:01:50,324
+En fait, il y a deux Pacifiques.
+
+51
+00:01:50,324 --> 00:01:52,362
+Au nord, une vraie autoroute.
+
+52
+00:01:52,362 --> 00:01:54,670
+Au sud, un trou presque vide.
+
+53
+00:01:54,670 --> 00:01:59,093
+Et pour expliquer ça, on a trois suspects : la peur, la carte…
+
+54
+00:01:59,093 --> 00:02:01,282
+et un troisième, que je garde pour la fin.
+
+55
+00:02:01,635 --> 00:02:04,785
+Suspect numéro un : la peur de la panne.
+
+56
+00:02:04,911 --> 00:02:08,295
+Pour la comprendre, remonte en 1956.
+
+57
+00:02:08,295 --> 00:02:11,987
+Un avion de la Pan Am décolle d'Hawaï, en pleine nuit, avec 31
+
+58
+00:02:11,987 --> 00:02:13,291
+personnes à bord.
+
+59
+00:02:13,411 --> 00:02:15,061
+Direction : San Francisco.
+
+60
+00:02:15,270 --> 00:02:17,843
+Au milieu de l'océan, un moteur lâche.
+
+61
+00:02:17,886 --> 00:02:19,167
+Puis un deuxième !
+
+62
+00:02:19,167 --> 00:02:21,809
+Et le commandant fait ses calculs : il n'a plus assez de
+
+63
+00:02:21,809 --> 00:02:23,886
+carburant, ni pour continuer…
+
+64
+00:02:23,886 --> 00:02:25,266
+ni pour faire demi-tour.
+
+65
+00:02:25,523 --> 00:02:28,369
+Mais à cette époque, un navire des garde-côtes attendait en
+
+66
+00:02:28,369 --> 00:02:30,408
+permanence, au milieu du trajet.
+
+67
+00:02:30,408 --> 00:02:31,472
+Au cas où !
+
+68
+00:02:31,472 --> 00:02:33,369
+Alors le pilote le rejoint…
+
+69
+00:02:33,369 --> 00:02:34,596
+et il tourne autour.
+
+70
+00:02:34,677 --> 00:02:35,673
+Toute la nuit.
+
+71
+00:02:35,754 --> 00:02:38,519
+Il attend le lever du soleil, pour voir les vagues.
+
+72
+00:02:38,693 --> 00:02:41,270
+À six heures et quart, il se pose sur l'eau.
+
+73
+00:02:41,270 --> 00:02:42,655
+L'avion se casse.
+
+74
+00:02:42,655 --> 00:02:44,809
+20 minutes plus tard, il coule.
+
+75
+00:02:44,809 --> 00:02:45,843
+Et les passagers ?
+
+76
+00:02:45,924 --> 00:02:49,524
+Tu veux savoir combien ont survécu ? Les 31.
+
+77
+00:02:49,524 --> 00:02:50,315
+Tous !
+
+78
+00:02:50,657 --> 00:02:54,499
+À cause des pannes de ce genre, il existait déjà une règle très stricte.
+
+79
+00:02:54,734 --> 00:02:57,541
+Avec deux moteurs, tu dois toujours rester à moins de
+
+80
+00:02:57,541 --> 00:02:59,499
+60 minutes d'un aéroport.
+
+81
+00:02:59,610 --> 00:03:01,122
+60 minutes !
+
+82
+00:03:01,122 --> 00:03:05,456
+Fais le test sur une carte : dessine un cercle autour de chaque aéroport.
+
+83
+00:03:05,456 --> 00:03:08,837
+Au milieu du Pacifique, il reste un énorme trou.
+
+84
+00:03:08,879 --> 00:03:09,760
+Interdit !
+
+85
+00:03:09,893 --> 00:03:12,739
+Les pilotes ont même une blague pour cette règle, qui s'appelle
+
+86
+00:03:12,739 --> 00:03:14,889
+aujourd'hui ETOPS.
+
+87
+00:03:14,970 --> 00:03:19,009
+Ils disent que ça veut dire : « Engines Turn Or Passengers Swim ».
+
+88
+00:03:19,009 --> 00:03:21,393
+En français : soit les moteurs tournent…
+
+89
+00:03:21,393 --> 00:03:22,889
+soit les passagers nagent !
+
+90
+00:03:23,161 --> 00:03:25,314
+Mais les moteurs ont beaucoup progressé.
+
+91
+00:03:25,314 --> 00:03:27,272
+Alors, la limite a grandi.
+
+92
+00:03:27,391 --> 00:03:29,814
+Deux heures en 1985.
+
+93
+00:03:29,814 --> 00:03:31,199
+Puis trois heures.
+
+94
+00:03:31,199 --> 00:03:34,891
+Et aujourd'hui, un avion comme l'Airbus A350 peut être autorisé
+
+95
+00:03:34,891 --> 00:03:37,891
+à s'éloigner jusqu'à 370 minutes.
+
+96
+00:03:37,891 --> 00:03:40,618
+Plus de six heures, sur un seul moteur !
+
+97
+00:03:40,777 --> 00:03:42,751
+Et notre avion de 2003, alors ?
+
+98
+00:03:42,751 --> 00:03:46,850
+Il a volé 190 minutes sur un seul moteur, jusqu'à Hawaï.
+
+99
+00:03:47,085 --> 00:03:49,213
+À l'époque, c'était un record !
+
+100
+00:03:49,213 --> 00:03:50,546
+Et il s'est posé…
+
+101
+00:03:50,546 --> 00:03:51,235
+normalement.
+
+102
+00:03:51,469 --> 00:03:55,004
+La compagnie a même dit : un vol digne d'un manuel.
+
+103
+00:03:55,178 --> 00:03:58,486
+Donc aujourd'hui, la peur n'explique plus grand-chose.
+
+104
+00:03:58,486 --> 00:04:00,866
+Suspect numéro un : relâché !
+
+105
+00:04:01,232 --> 00:04:03,732
+Suspect numéro deux : la carte.
+
+106
+00:04:03,732 --> 00:04:05,997
+Oui, celle qui est accrochée dans ta classe !
+
+107
+00:04:06,115 --> 00:04:09,500
+Pour aller de Los Angeles à Tokyo, tu prendrais une règle, et
+
+108
+00:04:09,500 --> 00:04:12,842
+tu tracerais un trait, tout droit, au milieu du Pacifique.
+
+109
+00:04:12,962 --> 00:04:16,885
+Mais l'avion, lui, monte vers le nord et passe tout près de l'Alaska.
+
+110
+00:04:16,885 --> 00:04:18,650
+On dirait qu'il évite l'océan !
+
+111
+00:04:18,809 --> 00:04:22,270
+Sauf que la Terre est ronde, et que ta carte est plate.
+
+112
+00:04:22,270 --> 00:04:24,090
+Prends un globe et une ficelle.
+
+113
+00:04:24,090 --> 00:04:25,616
+Tends-la entre les deux villes.
+
+114
+00:04:25,616 --> 00:04:26,574
+Elle passe où ?
+
+115
+00:04:26,578 --> 00:04:28,497
+Tout en haut, près de l'Alaska !
+
+116
+00:04:28,663 --> 00:04:31,548
+Ce grand virage, c'est donc le chemin le plus court.
+
+117
+00:04:31,548 --> 00:04:34,587
+Il fait gagner environ 480 kilomètres.
+
+118
+00:04:34,587 --> 00:04:37,817
+L'avion n'évite rien du tout : il est au-dessus du Pacifique
+
+119
+00:04:37,817 --> 00:04:39,583
+presque tout le voyage !
+
+120
+00:04:39,825 --> 00:04:40,940
+Attends, attends…
+
+121
+00:04:40,940 --> 00:04:43,437
+Et dans l'autre sens, il prend la même route ?
+
+122
+00:04:43,554 --> 00:04:45,054
+Bien vu, Globi !
+
+123
+00:04:45,054 --> 00:04:45,396
+Non.
+
+124
+00:04:45,631 --> 00:04:49,015
+En altitude, il y a une sorte de rivière de vent, qui souffle
+
+125
+00:04:49,015 --> 00:04:50,935
+vers l'est : le jet-stream.
+
+126
+00:04:51,169 --> 00:04:53,708
+Dans un sens, l'avion surfe dessus.
+
+127
+00:04:53,708 --> 00:04:55,896
+Dans l'autre, il fait tout pour l'éviter.
+
+128
+00:04:55,938 --> 00:04:59,396
+Alors, chaque jour, on redessine les routes du Pacifique !
+
+129
+00:04:59,611 --> 00:05:01,299
+Donc la carte nous a menti.
+
+130
+00:05:01,611 --> 00:05:03,418
+Mais elle n'explique que le nord.
+
+131
+00:05:03,418 --> 00:05:05,530
+Le trou du sud, lui, est toujours là.
+
+132
+00:05:05,995 --> 00:05:08,572
+Suspect numéro deux : coupable…
+
+133
+00:05:08,572 --> 00:05:09,453
+à moitié.
+
+134
+00:05:09,809 --> 00:05:13,616
+Avant de démasquer le dernier suspect, une petite surprise.
+
+135
+00:05:13,616 --> 00:05:17,270
+Au milieu du Pacifique, il y a une ligne invisible, qui change
+
+136
+00:05:17,270 --> 00:05:18,189
+la date !
+
+137
+00:05:18,310 --> 00:05:21,579
+Tu décolles d'Asie le 1er janvier, juste après minuit.
+
+138
+00:05:21,579 --> 00:05:22,537
+Bonne année !
+
+139
+00:05:22,540 --> 00:05:24,117
+Tu traverses la ligne…
+
+140
+00:05:24,117 --> 00:05:27,002
+et tu atterris en Amérique, le 31 décembre.
+
+141
+00:05:27,002 --> 00:05:28,152
+De l'année d'avant !
+
+142
+00:05:28,267 --> 00:05:29,729
+Ce n'est pas une blague.
+
+143
+00:05:29,729 --> 00:05:34,152
+Le 1er janvier 2026, 14 vols ont fait ce voyage dans le temps.
+
+144
+00:05:34,152 --> 00:05:35,921
+Tu peux donc fêter le nouvel an…
+
+145
+00:05:35,921 --> 00:05:36,802
+deux fois.
+
+146
+00:05:37,235 --> 00:05:37,542
+Bon.
+
+147
+00:05:37,542 --> 00:05:39,538
+Reste notre dernier suspect.
+
+148
+00:05:39,850 --> 00:05:41,500
+Regarde bien cette carte.
+
+149
+00:05:41,619 --> 00:05:45,235
+En bas, à gauche : l'Australie et la Nouvelle-Zélande.
+
+150
+00:05:45,235 --> 00:05:48,504
+En bas, à droite : le Chili et l'Argentine.
+
+151
+00:05:48,504 --> 00:05:49,615
+Et entre les deux ?
+
+152
+00:05:49,825 --> 00:05:50,437
+Rien.
+
+153
+00:05:50,671 --> 00:05:53,052
+Des milliers de kilomètres de rien.
+
+154
+00:05:53,300 --> 00:05:54,873
+Maintenant, un chiffre.
+
+155
+00:05:54,915 --> 00:05:57,992
+Sur 100 habitants de la planète, combien vivent dans la moitié
+
+156
+00:05:57,992 --> 00:05:58,736
+nord ?
+
+157
+00:05:58,736 --> 00:05:59,966
+87 !
+
+158
+00:05:59,966 --> 00:06:02,604
+Et seulement treize dans tout l'hémisphère sud.
+
+159
+00:06:02,826 --> 00:06:04,390
+Tu commences à comprendre ?
+
+160
+00:06:04,390 --> 00:06:06,364
+Un avion ne va pas là où c'est joli.
+
+161
+00:06:06,364 --> 00:06:08,441
+Il va là où des gens veulent aller.
+
+162
+00:06:08,441 --> 00:06:10,672
+Et de l'autre côté du Pacifique Sud…
+
+163
+00:06:10,672 --> 00:06:12,591
+il y a très peu de voyageurs.
+
+164
+00:06:12,805 --> 00:06:14,647
+Le coupable, c'est donc…
+
+165
+00:06:14,959 --> 00:06:15,625
+nous !
+
+166
+00:06:15,625 --> 00:06:16,493
+Les passagers.
+
+167
+00:06:16,882 --> 00:06:19,728
+S'il y avait une ville géante au point Nemo, il y aurait des
+
+168
+00:06:19,728 --> 00:06:21,263
+avions toute la journée.
+
+169
+00:06:21,621 --> 00:06:22,595
+La preuve ?
+
+170
+00:06:22,595 --> 00:06:25,198
+Quand il y a des passagers, les avions y vont.
+
+171
+00:06:25,198 --> 00:06:28,813
+Entre Santiago du Chili et Sydney, il existe un vol direct.
+
+172
+00:06:28,813 --> 00:06:32,156
+11 000 kilomètres, presque uniquement au-dessus de l'eau !
+
+173
+00:06:32,283 --> 00:06:35,398
+Et un jour, pour éviter un vent trop fort, cet avion est
+
+174
+00:06:35,398 --> 00:06:37,167
+descendu tellement au sud…
+
+175
+00:06:37,167 --> 00:06:39,770
+qu'il a survolé la côte de l'Antarctique !
+
+176
+00:06:39,770 --> 00:06:43,740
+Un avion de ligne, avec ses plateaux-repas, au-dessus de la banquise.
+
+177
+00:06:43,873 --> 00:06:44,899
+Son permis ?
+
+178
+00:06:44,899 --> 00:06:46,215
+330 minutes.
+
+179
+00:06:46,258 --> 00:06:49,104
+Il peut voler cinq heures et demie sur un seul moteur avant de
+
+180
+00:06:49,104 --> 00:06:50,485
+trouver un aéroport.
+
+181
+00:06:50,712 --> 00:06:54,481
+Et dire qu'en 1928, pour la toute première traversée, quatre
+
+182
+00:06:54,481 --> 00:06:56,938
+hommes ont dû s'arrêter à Hawaï, puis aux Fidji.
+
+183
+00:06:57,250 --> 00:07:00,477
+Une seule de ces étapes a duré plus de 34 heures !
+
+184
+00:07:00,834 --> 00:07:03,526
+Mais alors, est-ce qu'il existe un endroit que les avions
+
+185
+00:07:03,526 --> 00:07:04,445
+évitent vraiment ?
+
+186
+00:07:04,680 --> 00:07:05,346
+Oui !
+
+187
+00:07:05,346 --> 00:07:07,372
+Et il n'y a pas une goutte d'océan.
+
+188
+00:07:07,372 --> 00:07:08,445
+C'est le Tibet.
+
+189
+00:07:08,556 --> 00:07:11,787
+Si la cabine perd son air, le pilote doit vite descendre vers
+
+190
+00:07:11,787 --> 00:07:14,222
+3 000 mètres, là où l'on peut respirer.
+
+191
+00:07:14,222 --> 00:07:19,056
+Sauf qu'au Tibet, le sol est déjà, en moyenne, à plus de 4 500 mètres.
+
+192
+00:07:19,056 --> 00:07:20,167
+Tu vois le problème ?
+
+193
+00:07:20,393 --> 00:07:24,586
+Eh oui : pour un avion, une montagne peut être bien plus gênante…
+
+194
+00:07:24,586 --> 00:07:26,620
+que le plus grand océan du monde.
+
+195
+00:07:26,974 --> 00:07:30,124
+Alors, pourquoi les avions ne survolent pas le Pacifique ?
+
+196
+00:07:30,205 --> 00:07:31,893
+En vrai, ils le survolent.
+
+197
+00:07:31,897 --> 00:07:34,124
+Tous les jours, et par centaines !
+
+198
+00:07:34,244 --> 00:07:36,860
+Au nord, c'est ta carte qui te joue un tour.
+
+199
+00:07:36,860 --> 00:07:39,821
+Au sud, il n'y a presque personne à transporter.
+
+200
+00:07:39,821 --> 00:07:42,933
+Et la peur, elle, appartient surtout au passé.
+
+201
+00:07:43,143 --> 00:07:46,297
+Et toi, tu monterais dans un avion qui vole six heures loin de
+
+202
+00:07:46,297 --> 00:07:48,182
+tout aéroport : oui…
+
+203
+00:07:48,182 --> 00:07:49,370
+ou jamais de la vie ?
+
+204
+00:07:49,605 --> 00:07:51,063
+Réponds-moi en commentaire !
+
+205
+00:07:51,239 --> 00:07:54,509
+Et samedi, on branche un sèche-cheveux au Japon : pourquoi les
+
+206
+00:07:54,509 --> 00:07:56,389
+prises ne sont-elles pas les mêmes partout ?
