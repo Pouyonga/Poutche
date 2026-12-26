@@ -132,11 +132,11 @@
   {
    "type": "video",
    "start": "s8-0.1",
-   "debut": 0.5,
+   "debut": 1,
    "sat": 0.95,
    "bri": 0.95,
    "assombrir": 0.2,
-   "src": "assets/v_tapis.mp4",
+   "src": "assets/v_blancs.mp4",
    "elements": [
     {
      "type": "texte",
@@ -872,7 +872,7 @@
    "sat": 0.95,
    "bri": 0.95,
    "assombrir": 0.2,
-   "src": "assets/v_tapis2.mp4",
+   "src": "assets/v_cartons.mp4",
    "elements": [
     {
      "type": "texte",
