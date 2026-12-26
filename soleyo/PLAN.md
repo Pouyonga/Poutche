@@ -8,7 +8,7 @@ Mercredi et dimanche, 19 h. Test de six vidéos, bilan fin janvier 2027. Kit : h
 |---|---|---|
 | V01 | sam. 26 décembre 2026 | « I Will Always Love You » n'a jamais été écrite pour un amoureux (programmée sur YouTube) |
 | V02 | mer. 30 décembre 2026 | Elle chantait « Là-bas » avec Goldman. À 25 ans, elle a été tuée (dans le Kit) |
-| V03 | dim. 3 janvier 2027 | Indila : 1 milliard de vues, et 12 ans sans album (montage prêt, en attente d'accord) |
+| V03 | dim. 3 janvier 2027 | Indila : 1 milliard de vues, et 12 ans sans album (dans le Kit) |
 | V04 | mer. 6 janvier | Susan Boyle : ils ont ri d'elle. Sept semaines plus tard, l'hôpital |
 | V05 | dim. 10 janvier | Stromae chantait « Papaoutai ». Son père avait été tué au Rwanda |
 | V06 | mer. 13 janvier | Kanye West lui prend le micro. Elle a 19 ans, elle s'appelle Taylor Swift |
