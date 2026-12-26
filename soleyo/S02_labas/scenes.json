@@ -1,0 +1,2556 @@
+{
+ "accent": [
+  255,
+  176,
+  92
+ ],
+ "musique": {
+  "serie": 2,
+  "plan": [
+   [
+    0,
+    "tension"
+   ],
+   [
+    "s19",
+    "enquete"
+   ],
+   [
+    "s89",
+    "tension"
+   ],
+   [
+    "s126",
+    "enquete"
+   ],
+   [
+    "s150",
+    "conclusion"
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "start": "s0",
+   "type": "photo",
+   "src": "assets/p_valmy.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s0+0.2",
+     "kicker": "Décembre 1989",
+     "title": "Paris, canal Saint-Martin"
+    }
+   ]
+  },
+  {
+   "start": "s1-0.4",
+   "type": "video",
+   "src": "assets/m3093.mp4",
+   "debut": 0,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s1/w:minuit",
+     "text": "Tous les soirs, vers minuit",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s2",
+   "type": "video",
+   "src": "assets/m3094.mp4",
+   "debut": 0,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s2",
+     "text": "Des cris.",
+     "pos": [
+      480,
+      380
+     ],
+     "size": 104,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s3",
+     "text": "Des coups.",
+     "pos": [
+      480,
+      540
+     ],
+     "size": 104,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s4",
+     "text": "Des pleurs.",
+     "pos": [
+      480,
+      700
+     ],
+     "size": 104,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s5-0.1",
+   "type": "doc",
+   "src": "assets/d_silence.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.22,
+   "entourer": "s5+0.2",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s5+0.2",
+     "text": "« Un féminicide passé sous silence »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Zadig Productions, « Elle s’appelait Sirima »"
+    }
+   ]
+  },
+  {
+   "start": "s7",
+   "type": "video",
+   "src": "assets/m4743.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s8-0.1",
+   "type": "photo",
+   "src": "assets/p_gold.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s8/w:Là-bas",
+     "text": "Là-bas",
+     "pos": [
+      480,
+      500
+     ],
+     "size": 150,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s8/w:Là-bas+0.2",
+     "text": "1987",
+     "pos": [
+      480,
+      640
+     ],
+     "size": 70,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s9",
+   "type": "video",
+   "src": "assets/m4632.mp4",
+   "debut": 0,
+   "assombrir": 0.35,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s9",
+     "text": "Sirima",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 190,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s10",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s10+0.1",
+     "text": "25 ans",
+     "pos": [
+      960,
+      300
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s10/w:garçon",
+     "text": "un petit garçon d’un an",
+     "pos": [
+      960,
+      500
+     ],
+     "size": 70,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s10/w:disque",
+     "text": "un premier disque, en magasin",
+     "pos": [
+      960,
+      650
+     ],
+     "size": 70,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s10/w:trois-0.3",
+     "text": "depuis moins de 3 semaines",
+     "pos": [
+      960,
+      750
+     ],
+     "size": 70,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s11",
+   "type": "photo",
+   "src": "assets/p_halles1.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s11/w:métro",
+     "text": "Du métro…",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s12",
+   "type": "photo",
+   "src": "assets/p_couloir.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s12/w:retournée",
+     "text": "… au métro ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s13",
+   "type": "video",
+   "src": "assets/m4227.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s14",
+   "type": "video",
+   "src": "assets/m2850.mp4",
+   "debut": 0,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s14/w:raconte",
+     "text": "Que raconte la chanson ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s15",
+   "type": "video",
+   "src": "assets/m1622.mp4",
+   "debut": 2,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s15",
+     "text": "Il veut partir.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s16",
+   "type": "video",
+   "src": "assets/m4511.mp4",
+   "debut": 0,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s16",
+     "text": "Elle le supplie de rester.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s17",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s17",
+     "text": "Dans la vraie vie…",
+     "pos": [
+      960,
+      440
+     ],
+     "size": 84,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s18",
+     "text": "ce sera l’inverse.",
+     "pos": [
+      960,
+      600
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s19",
+   "type": "photo",
+   "src": "assets/p_isle.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s19+0.2",
+     "kicker": "1964",
+     "title": "Sirima naît près de Londres"
+    }
+   ]
+  },
+  {
+   "start": "s20",
+   "type": "photo",
+   "src": "assets/p_isle2.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s20",
+     "text": "Un père sri-lankais",
+     "pos": [
+      960,
+      840
+     ],
+     "size": 62,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s20/w:française-0.5",
+     "text": "une mère française",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 62,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s21",
+   "type": "photo",
+   "src": "assets/p_sri.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s21/w:Sri",
+     "text": "Sri Lanka",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s21+2.7",
+   "type": "video",
+   "src": "assets/m4346.mp4",
+   "debut": 0,
+   "illustration": true,
+   "elements": []
+  },
+  {
+   "start": "s22",
+   "type": "video",
+   "src": "assets/m42845.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s23",
+   "type": "video",
+   "src": "assets/m44161.mp4",
+   "debut": 0,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s23/w:apprends",
+     "text": "« Apprends ces chansons »",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s23+3.2",
+   "type": "photo",
+   "src": "assets/p_sri2.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s23/w:monde-0.8",
+     "text": "« devant tout le monde »",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s24",
+   "type": "doc",
+   "src": "assets/d_pere.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.15,
+   "entourer": "s26",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s26",
+     "text": "« Il ne nous a jamais emmenées chanter »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "sirima.net, transcription : entretien du coffret promotionnel CBS, 1990"
+    }
+   ]
+  },
+  {
+   "start": "s27",
+   "type": "video",
+   "src": "assets/m3521.mp4",
+   "debut": 0,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s27",
+     "text": "8 ans : ses parents se séparent",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 72,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s28",
+   "type": "doc",
+   "src": "assets/d_partir.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.25,
+   "entourer": "s28/w:faut",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s28/w:faut",
+     "text": "« Il faut que je parte »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "sirima.net, transcription : entretien du coffret promotionnel CBS, 1990"
+    }
+   ]
+  },
+  {
+   "start": "s29-0.1",
+   "type": "video",
+   "src": "assets/m4354.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s30",
+   "type": "doc",
+   "src": "assets/d_baby.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.2,
+   "entourer": "s30",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s30",
+     "text": "« Je suis venue ici pour être baby-sitter »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "sirima.net, transcription : « Top 50 », avril 1988"
+    }
+   ]
+  },
+  {
+   "start": "s31+0.4",
+   "type": "video",
+   "src": "assets/m4333.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s32+0.2",
+   "type": "photo",
+   "src": "assets/p_halles5.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "elements": []
+  },
+  {
+   "start": "s33",
+   "type": "video",
+   "src": "assets/m51908.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s33+1.7",
+   "type": "doc",
+   "src": "assets/d_caddie_c.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.2,
+   "entourer": "s33/w:chariot",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s33/w:chariot",
+     "text": "Son ampli, dans un chariot de supermarché",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "sirima.net, transcription : « Secrets de chansons », 2000"
+    }
+   ]
+  },
+  {
+   "start": "s34",
+   "type": "video",
+   "src": "assets/m18263.mp4",
+   "debut": 0,
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s34/w:vingt",
+     "text": "20 centimes",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s35",
+   "type": "doc",
+   "src": "assets/d_compte.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.2,
+   "entourer": "s35+0.1",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s35+0.1",
+     "text": "« Je ne ramassais que des vingt centimes »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "sirima.net, transcription : entretien du coffret promotionnel CBS, 1990"
+    }
+   ]
+  },
+  {
+   "start": "s36",
+   "type": "photo",
+   "src": "assets/p_halles3.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "elements": []
+  },
+  {
+   "start": "s37",
+   "type": "video",
+   "src": "assets/m1627.mp4",
+   "debut": 0,
+   "assombrir": 0.4,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s38",
+     "text": "Elle ne les rappelle pas.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s39",
+   "type": "photo",
+   "src": "assets/p_escal.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "assombrir": 0.25,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s39/w:mille",
+     "text": "Fin 1986",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s40",
+   "type": "video",
+   "src": "assets/m40410.mp4",
+   "debut": 0,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s41",
+     "text": "Philippe Delettrez",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s42-0.1",
+   "type": "doc",
+   "src": "assets/d_flash.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.2,
+   "entourer": "s42/w:seul-0.5",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s42/w:seul-0.5",
+     "text": "« Le seul en qui j’ai eu confiance »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "sirima.net, transcription : entretien du coffret promotionnel CBS, 1990"
+    }
+   ]
+  },
+  {
+   "start": "s43",
+   "type": "photo",
+   "src": "assets/p_gold2.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s43+0.2",
+     "kicker": "Fin 1986",
+     "title": "Goldman cherche une voix"
+    }
+   ]
+  },
+  {
+   "start": "s44",
+   "type": "video",
+   "src": "assets/m41678.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s45",
+   "type": "video",
+   "src": "assets/m443.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s46",
+   "type": "video",
+   "src": "assets/m42837.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s47-0.1",
+   "type": "doc",
+   "src": "assets/d_centaines.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.15,
+   "entourer": "s47+0.1",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s47+0.1",
+     "text": "« Des centaines de disques, des centaines de cassettes »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "sirima.net, transcription : « Secrets de chansons », 2000"
+    }
+   ]
+  },
+  {
+   "start": "s49",
+   "type": "video",
+   "src": "assets/m3292.mp4",
+   "debut": 0,
+   "assombrir": 0.4,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s49",
+     "text": "Rien.",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 200,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s51-0.3",
+   "type": "photo",
+   "src": "assets/p_couloir2.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s51/w:métro-0.6",
+     "text": "« Une fille qui chante dans le métro »",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 66,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s52",
+   "type": "video",
+   "src": "assets/m43370.mp4",
+   "debut": 0,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s53/w:voix",
+     "text": "C’est elle.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s54",
+   "type": "video",
+   "src": "assets/m4350.mp4",
+   "debut": 0,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s54/w:bistrot",
+     "text": "Un bistrot, près du Châtelet",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 72,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s55",
+   "type": "doc",
+   "src": "assets/d_bistrot.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.1,
+   "entourer": "s55+0.2",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s55+0.2",
+     "text": "« Non seulement c’était la voix, mais aussi le personnage »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 42
+    },
+    {
+     "type": "source",
+     "text": "sirima.net, transcription : « Secrets de chansons », 2000"
+    }
+   ]
+  },
+  {
+   "start": "s56+1.4",
+   "type": "video",
+   "src": "assets/m4353.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s57",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s57",
+     "text": "Et vous ?",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 170,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s58",
+   "type": "doc",
+   "src": "assets/d_ecouter.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.2,
+   "entourer": "s59",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s59",
+     "text": "« Elle a réfléchi avant de donner son accord »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "sirima.net, transcription : « OK Magazine », novembre 1987"
+    }
+   ]
+  },
+  {
+   "start": "s60",
+   "type": "video",
+   "src": "assets/m4348.mp4",
+   "debut": 0,
+   "assombrir": 0.4,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s60/w:beaucoup-0.3",
+     "text": "« J’ai beaucoup aimé ça »",
+     "pos": [
+      960,
+      800
+     ],
+     "size": 76,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s61",
+     "text": "« quelqu’un d’entier »",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 76,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s62",
+   "type": "video",
+   "src": "assets/m4269.mp4",
+   "debut": 0,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s62/w:quatre-vingt-sept",
+     "text": "Fin 1987",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s63-0.3",
+   "type": "doc",
+   "src": "assets/d_n2.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.12,
+   "entourer": "s63",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s63",
+     "text": "Plus de 600 000 exemplaires vendus",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Charts in France (Pure Charts), 2022, d’après Gala"
+    }
+   ]
+  },
+  {
+   "start": "s65-0.1",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s65",
+     "kicker": "Top 50, début 1988",
+     "title": "Devant « Là-bas », deux tubes",
+     "colonnes": [
+      "Titre",
+      "Interprète",
+      "Meilleure place"
+     ],
+     "premiere": 0.34,
+     "lignes": [
+      {
+       "cells": [
+        "Étienne",
+        "Guesch Patti",
+        "n° 1"
+       ],
+       "at": "s65/w:Étienne-0.2"
+      },
+      {
+       "cells": [
+        "Boys",
+        "Sabrina",
+        "n° 1"
+       ],
+       "at": "s65/w:Boys-0.2"
+      },
+      {
+       "cells": [
+        "Là-bas",
+        "Goldman et Sirima",
+        "n° 2"
+       ],
+       "at": "s65/w:deuxième",
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia, « Là-bas (chanson) »"
+    }
+   ]
+  },
+  {
+   "start": "s66",
+   "type": "video",
+   "src": "assets/m43374.mp4",
+   "debut": 0,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s67",
+     "text": "Toute la France connaît sa voix.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 72,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s68",
+   "type": "video",
+   "src": "assets/m241.mp4",
+   "debut": 0,
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s68+0.1",
+     "kicker": "1988",
+     "title": "On lui propose tout. Elle dit non."
+    }
+   ]
+  },
+  {
+   "start": "s70",
+   "type": "photo",
+   "src": "assets/p_caddie.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "assombrir": 0.4,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s70+0.1",
+     "text": "Retour dans le métro.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s71+1.5",
+   "type": "video",
+   "src": "assets/m1623.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s73-0.6",
+   "type": "doc",
+   "src": "assets/d_anonymat.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.15,
+   "entourer": "s73/w:certain",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s73/w:certain",
+     "text": "« Pas certain qu’elle ait envie de sortir de l’anonymat »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 42
+    },
+    {
+     "type": "source",
+     "text": "sirima.net, transcription : « OK Magazine », novembre 1987"
+    }
+   ]
+  },
+  {
+   "start": "s74",
+   "type": "video",
+   "src": "assets/m50109.mp4",
+   "debut": 0,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s75",
+     "text": "Son disque à elle.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s77",
+   "type": "video",
+   "src": "assets/m50296.mp4",
+   "debut": 0,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s77/w:entièrement",
+     "text": "Entièrement libre.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s78",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s78",
+     "text": "Son album : « A Part of Me »",
+     "pos": [
+      130,
+      190
+     ],
+     "size": 64,
+     "color": "ambre",
+     "weight": "black",
+     "anchor": "lm"
+    },
+    {
+     "type": "etapes",
+     "at": "s78",
+     "y": 340,
+     "items": [
+      {
+       "text": "Elle écrit tous les textes",
+       "at": "s78",
+       "n": "1"
+      },
+      {
+       "text": "Elle imagine la pochette",
+       "at": "s79",
+       "n": "2"
+      },
+      {
+       "text": "Une chanson pour son fils : « Kym »",
+       "at": "s80",
+       "n": "3"
+      },
+      {
+       "text": "Goldman, dans les chœurs",
+       "at": "s82/w:chœurs-0.3",
+       "n": "4"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "sirima.net, transcription : « Paroles et Musique », janvier 1990"
+    }
+   ]
+  },
+  {
+   "start": "s83",
+   "type": "video",
+   "src": "assets/m4352.mp4",
+   "debut": 0,
+   "assombrir": 0.35,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s83",
+     "text": "Septembre 1989",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 96,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s84+0.5",
+   "type": "video",
+   "src": "assets/m4350.mp4",
+   "debut": 10,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s84/w:sourire-0.6",
+     "text": "« votre joli sourire sur la pochette »",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 66,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s85-0.2",
+   "type": "video",
+   "src": "assets/m3288.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s87",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s87",
+     "text": "17 novembre 1989",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s88-0.3",
+   "type": "doc",
+   "src": "assets/d_sourire.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.12,
+   "entourer": "s88+0.4",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s88+0.4",
+     "text": "« Mais sur la pochette, Sirima ne souriait pas »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "sirima.net, transcription : « Paroles et Musique », janvier 1990"
+    }
+   ]
+  },
+  {
+   "start": "s89",
+   "type": "video",
+   "src": "assets/m3093.mp4",
+   "debut": 6,
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s89+0.2",
+     "kicker": "Derrière la porte",
+     "title": "Un homme"
+    }
+   ]
+  },
+  {
+   "start": "s91-0.4",
+   "type": "video",
+   "src": "assets/m42843.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s92+0.4",
+   "type": "video",
+   "src": "assets/m3282.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s93+1.6",
+   "type": "video",
+   "src": "assets/m4512.mp4",
+   "debut": 0,
+   "illustration": true,
+   "elements": []
+  },
+  {
+   "start": "s94",
+   "type": "doc",
+   "src": "assets/d_havre_c.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "entourer": "s94/w:havre-0.4",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s94/w:havre-0.4",
+     "text": "« Un havre de paix et d’amour »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "sirima.net, transcription : « Ici Paris », décembre 1989"
+    }
+   ]
+  },
+  {
+   "start": "s95",
+   "type": "doc",
+   "src": "assets/d_conj_titre.png",
+   "largeur": 1560,
+   "hauteur": 860,
+   "dy": -50,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : film-documentaire.fr, « Elle s’appelait Sirima »"
+    }
+   ]
+  },
+  {
+   "start": "s96",
+   "type": "video",
+   "src": "assets/m3095.mp4",
+   "debut": 9,
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s96/w:troisième-0.2",
+     "text": "Un voisin, au troisième étage",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black",
+     "out": "s97-0.2"
+    },
+    {
+     "type": "texte",
+     "at": "s97",
+     "text": "Le bruit.",
+     "pos": [
+      560,
+      300
+     ],
+     "size": 92,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s98",
+     "text": "Les cris.",
+     "pos": [
+      560,
+      440
+     ],
+     "size": 92,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s99",
+     "text": "Les coups.",
+     "pos": [
+      560,
+      580
+     ],
+     "size": 92,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s100",
+     "text": "Les pleurs.",
+     "pos": [
+      560,
+      720
+     ],
+     "size": 92,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s101-0.2",
+   "type": "video",
+   "src": "assets/m3094.mp4",
+   "debut": 5,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s101",
+     "text": "Tous les soirs, vers minuit.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s102",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "citation",
+     "at": "s102+0.4",
+     "text": "Sirima était tellement souriante,\ntellement gentille, alors,\non n’en parlait pas.",
+     "author": "UN VOISIN, DES ANNÉES PLUS TARD"
+    },
+    {
+     "type": "source",
+     "text": "Source : Gala, 27 janvier 2022 ; documentaire « Elle s’appelait Sirima », France 3, 2021"
+    }
+   ]
+  },
+  {
+   "start": "s104",
+   "type": "video",
+   "src": "assets/m44049.mp4",
+   "debut": 0,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s104",
+     "text": "Pourtant, elle l’avait dit.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s106",
+   "type": "doc",
+   "src": "assets/d_conj.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.25,
+   "entourer": "s106/w:racontent-0.4",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s106/w:racontent-0.4",
+     "text": "Ses textes « racontent les violences conjugales »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : film-documentaire.fr, « Elle s’appelait Sirima »"
+    }
+   ]
+  },
+  {
+   "start": "s107",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s107/w:His",
+     "text": "« His Way of Loving Me »",
+     "pos": [
+      960,
+      460
+     ],
+     "size": 96,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s108",
+     "text": "Sa façon de m’aimer",
+     "pos": [
+      960,
+      610
+     ],
+     "size": 70,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s109",
+   "type": "video",
+   "src": "assets/m42830.mp4",
+   "debut": 0,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s110/w:anglais-0.5",
+     "text": "… en anglais.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s111",
+   "type": "video",
+   "src": "assets/m4632.mp4",
+   "debut": 5,
+   "elements": []
+  },
+  {
+   "start": "s112",
+   "type": "doc",
+   "src": "assets/d_quitter_c.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "entourer": "s113",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s113",
+     "text": "« Sirima décide de le quitter »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "sirima.net, transcription : « Paroles et Musique », janvier 1990"
+    }
+   ]
+  },
+  {
+   "start": "s114",
+   "type": "video",
+   "src": "assets/m3453.mp4",
+   "debut": 0,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s114+0.2",
+     "text": "Nuit du 6 au 7 décembre 1989",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 72,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s115",
+   "type": "photo",
+   "src": "assets/p_canal.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "elements": []
+  },
+  {
+   "start": "s116",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s116",
+     "text": "Kym, un an.",
+     "pos": [
+      960,
+      420
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s117/w:mère-0.2",
+     "text": "Sans mère.",
+     "pos": [
+      960,
+      580
+     ],
+     "size": 80,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s117/w:père-0.2",
+     "text": "Sans père.",
+     "pos": [
+      960,
+      690
+     ],
+     "size": 80,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s118",
+   "type": "video",
+   "src": "assets/m3284.mp4",
+   "debut": 0,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s118+0.1",
+     "kicker": "Décembre 1989",
+     "title": "Se taire, ou continuer ?"
+    }
+   ]
+  },
+  {
+   "start": "s120-0.8",
+   "type": "doc",
+   "src": "assets/d_cbs.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.15,
+   "entourer": "s120/w:droit-0.6",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s120/w:droit-0.6",
+     "text": "« Nous n’avons pas le droit de faire taire le talent »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 42
+    },
+    {
+     "type": "source",
+     "text": "sirima.net, transcription : « Secrets de chansons », 2000"
+    }
+   ]
+  },
+  {
+   "start": "s121",
+   "type": "doc",
+   "src": "assets/d_neuf_c.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "entourer": "s121/w:condamné",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s121/w:condamné",
+     "text": "1992 : neuf ans de prison",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Purepeople, 7 décembre 2026"
+    }
+   ]
+  },
+  {
+   "start": "s122",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "etapes",
+     "at": "s122",
+     "y": 380,
+     "items": [
+      {
+       "text": "17 novembre 1989 : son disque sort",
+       "at": "s122",
+       "n": "1"
+      },
+      {
+       "text": "7 décembre 1989 : il la tue",
+       "at": "s122+0.3",
+       "n": "2"
+      },
+      {
+       "text": "1992 : neuf ans de prison",
+       "at": "s122+0.6",
+       "n": "3"
+      },
+      {
+       "text": "1996 : expulsé de France",
+       "at": "s123/w:expulsé",
+       "n": "4"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Purepeople, 7 décembre 2026"
+    }
+   ]
+  },
+  {
+   "start": "s124",
+   "type": "video",
+   "src": "assets/m4353.mp4",
+   "debut": 6,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s124/w:jalousie-0.3",
+     "text": "« Jalousie »",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s125",
+   "type": "doc",
+   "src": "assets/d_silence.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.22,
+   "sujet": "silence2",
+   "entourer": "s125/w:féminicide-0.6",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s125/w:féminicide-0.6",
+     "text": "« Un féminicide passé sous silence »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Zadig Productions, « Elle s’appelait Sirima »"
+    }
+   ]
+  },
+  {
+   "start": "s126",
+   "type": "video",
+   "src": "assets/m4223.mp4",
+   "debut": 0,
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s126",
+     "kicker": "Le petit garçon",
+     "title": "Qu’est devenu Kym ?"
+    }
+   ]
+  },
+  {
+   "start": "s127+0.9",
+   "type": "photo",
+   "src": "assets/p_gold2.jpg",
+   "zoom": [
+    1.1,
+    1.2
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s127/w:adopté-0.5",
+     "text": "Adopté par Goldman ?",
+     "pos": [
+      1330,
+      900
+     ],
+     "size": 72,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s128",
+   "type": "doc",
+   "src": "assets/d_fausse.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.3,
+   "entourer": "s129",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s129",
+     "text": "« Elle est fausse »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Charts in France (Pure Charts), 2022, d’après Gala"
+    }
+   ]
+  },
+  {
+   "start": "s130",
+   "type": "video",
+   "src": "assets/m4263.mp4",
+   "debut": 0,
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s130/w:Angleterre-0.3",
+     "text": "Sa grand-mère, l’Angleterre",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s131",
+   "type": "doc",
+   "src": "assets/d_demenage.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.15,
+   "entourer": "s131/w:déménagé",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s131/w:déménagé",
+     "text": "« Afin que mon père ne nous localise pas »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Charts in France (Pure Charts), 2022, d’après Gala"
+    }
+   ]
+  },
+  {
+   "start": "s132",
+   "type": "video",
+   "src": "assets/m4511.mp4",
+   "debut": 2,
+   "elements": []
+  },
+  {
+   "start": "s133",
+   "type": "doc",
+   "src": "assets/d_fils.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.15,
+   "entourer": "s133/w:sentiment",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s133/w:sentiment",
+     "text": "« On m’avait arraché une part de moi »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Charts in France (Pure Charts), 2022, d’après Gala"
+    }
+   ]
+  },
+  {
+   "start": "s134",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s134",
+     "text": "« Une part de moi »",
+     "pos": [
+      960,
+      380
+     ],
+     "size": 84,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s135/w:part",
+     "text": "A Part of Me",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s136",
+     "text": "l’album de sa mère",
+     "pos": [
+      960,
+      690
+     ],
+     "size": 64,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s137",
+   "type": "video",
+   "src": "assets/m4911.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s139",
+   "type": "video",
+   "src": "assets/m1627.mp4",
+   "debut": 6,
+   "assombrir": 0.4,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s139+0.4",
+     "text": "Un message, perdu parmi les fans",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 66,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s140",
+   "type": "doc",
+   "src": "assets/d_peut.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.25,
+   "entourer": "s140/w:peut-être",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s140/w:peut-être",
+     "text": "« Peut-être qu’il nous lira »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Charts in France (Pure Charts), 2022, d’après Gala"
+    }
+   ]
+  },
+  {
+   "start": "s141",
+   "type": "photo",
+   "src": "assets/p_gold.jpg",
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s142",
+     "text": "Regardez ses concerts.",
+     "pos": [
+      480,
+      900
+     ],
+     "size": 56,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s143-0.2",
+   "type": "video",
+   "src": "assets/m4632.mp4",
+   "debut": 8,
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s144",
+     "text": "Il se tait.",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 170,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s145-0.3",
+   "type": "doc",
+   "src": "assets/d_public.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.12,
+   "entourer": "s145-0.1",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s145-0.1",
+     "text": "« C’est le public qui chante »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Planet.fr, 11 octobre 2021"
+    }
+   ]
+  },
+  {
+   "start": "s146+0.6",
+   "type": "photo",
+   "src": "assets/p_celine.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s146/w:Céline-0.3",
+     "text": "Céline Dion",
+     "pos": [
+      480,
+      480
+     ],
+     "size": 88,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s146/w:Enfoirés-0.3",
+     "text": "Les Enfoirés",
+     "pos": [
+      480,
+      590
+     ],
+     "size": 56,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia, « Là-bas (chanson) », d’après la biographie de Goldman"
+    }
+   ]
+  },
+  {
+   "start": "s147",
+   "type": "video",
+   "src": "assets/m4269.mp4",
+   "debut": 3,
+   "elements": []
+  },
+  {
+   "start": "s148",
+   "type": "doc",
+   "src": "assets/d_communion.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.12,
+   "entourer": "s149",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s149",
+     "text": "« La communion avec ses fans […] est incroyable »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 42
+    },
+    {
+     "type": "source",
+     "text": "Source : Charts in France (Pure Charts), 2022, d’après Gala"
+    }
+   ]
+  },
+  {
+   "start": "s150",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s150",
+     "kicker": "« Là-bas »",
+     "title": "La chanson et la vraie vie",
+     "colonnes": [
+      "",
+      "Qui veut partir ?",
+      "Qui retient l’autre ?"
+     ],
+     "premiere": 0.34,
+     "hauteur": 130,
+     "lignes": [
+      {
+       "cells": [
+        "Dans la chanson",
+        "Lui",
+        "Elle"
+       ],
+       "at": "s150/w:lui-0.2"
+      },
+      {
+       "cells": [
+        "Dans la vraie vie",
+        "Elle",
+        "Lui"
+       ],
+       "at": "s151+0.2",
+       "fort": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s152",
+   "type": "video",
+   "src": "assets/m3461.mp4",
+   "debut": 0,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s152+0.1",
+     "text": "On ne l’a pas laissée faire.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s153",
+   "type": "video",
+   "src": "assets/m478.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s154",
+   "type": "video",
+   "src": "assets/m3095.mp4",
+   "debut": 2,
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s154",
+     "text": "Au moins un voisin l’a entendue crier.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 64,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s155",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s155/w:numéro",
+     "text": "39 19",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 250,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s156",
+     "text": "gratuit et anonyme",
+     "pos": [
+      960,
+      640
+     ],
+     "size": 70,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s157",
+     "text": "En cas d’urgence : 17",
+     "pos": [
+      960,
+      770
+     ],
+     "size": 84,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Source : service-public.gouv.fr, violences conjugales"
+    }
+   ]
+  },
+  {
+   "start": "s158",
+   "type": "photo",
+   "src": "assets/p_canalnuit.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s158+0.2",
+     "text": "Saviez-vous qui chantait ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 72,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s160-0.4",
+   "type": "photo",
+   "src": "assets/p_valmy.jpg",
+   "zoom": [
+    1.15,
+    1.0
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s160",
+     "text": "Sirima",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 200,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  }
+ ]
+}
