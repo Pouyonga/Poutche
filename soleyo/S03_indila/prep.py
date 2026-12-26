@@ -21,3 +21,4 @@ for f,s,o,k in L:
     try: f(s,o,**k)
     except Exception as e: print('✗',s,str(e)[:80])
 Image.open('../S02_labas/assets/p_celine.jpg').save('assets/p_celine.jpg',quality=92)
+# p_aya : photo envoyée par le créateur (droits réservés, absente du dépôt) : cadre('aya.jpg','p_aya',x=.72,h=.84,crop=(.22,.13,.76,.71))

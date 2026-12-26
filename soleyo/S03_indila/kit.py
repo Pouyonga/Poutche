@@ -32,6 +32,7 @@ Indila : Suzanne Schols (CC BY 2.0, aussi sur la miniature), Delsaut (CC BY-SA 4
 Stromae : Georges Biard, Steffen Schmitz (CC BY-SA 3.0) ; Céline Dion : Georges Biard (CC BY-SA 3.0)
 Soprano : Thesupermat (CC BY-SA 4.0) ; Youssoupha : ByaduniaEspoir (CC BY-SA 4.0)
 Britney Spears : Glenn Francis (CC BY-SA 4.0)
+Aya Nakamura : droits réservés
 Sala Palatului : Britchi Mirela (CC BY-SA 4.0)
 Rungis : Myrabella (CC BY-SA 3.0), Syced (CC0)
 Bir-Hakeim : Pierre Blaché (CC0), Falcon Photography (CC BY-SA 2.0)

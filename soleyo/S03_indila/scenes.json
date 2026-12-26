@@ -134,20 +134,22 @@
   },
   {
    "start": "s4-0.05",
-   "type": "video",
-   "src": "assets/m478.mp4",
-   "debut": 0,
-   "illustration": true,
+   "type": "photo",
+   "src": "assets/p_aya.jpg",
+   "zoom": [
+    1.0,
+    1.05
+   ],
    "elements": [
     {
      "type": "texte",
      "at": "s4",
      "text": "Pas Aya Nakamura.",
      "pos": [
-      960,
-      900
+      470,
+      540
      ],
-     "size": 84,
+     "size": 72,
      "color": "blanc",
      "weight": "black"
     }

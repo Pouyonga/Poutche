@@ -6,3 +6,4 @@
 - Rungis : Myrabella (CC BY-SA 3.0), Syced (CC0)
 - Pont de Bir-Hakeim : Pierre Blaché (CC0), Falcon Photography (CC BY-SA 2.0)
 - Clips vidéo : Mixkit (Video Free License, voir mixkit.json). Aucun extrait de chanson, de clip ou d'émission.
+- Aya Nakamura : photo envoyée par le créateur, droits réservés (non libre, absente du dépôt)

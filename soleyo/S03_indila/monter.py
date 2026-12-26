@@ -28,7 +28,7 @@ Fd('s0',T('s0','1 000 000 000',(960,480),200,Y),T('s0/w:vues','de vues',(960,660
 D('s1','d_milliard','s1/w:aucune','« La première chanson en langue française à avoir franchi ce cap »',FI,zoom_hl=1.3,sfr=40)
 Ph('s2-0.1','p_celine',T('s2','Pas Céline Dion.',(480,540),76),zoom=[1.0,1.05])
 Ph('s3-0.05','p_strom',T('s3','Pas Stromae.',(520,540),84),zoom=[1.0,1.05])
-V('s4-0.05',478,B('s4','Pas Aya Nakamura.',960,900,84,'blanc'),debut=0,**ILL)
+Ph('s4-0.05','p_aya',T('s4','Pas Aya Nakamura.',(470,540),72),zoom=[1.0,1.05])
 Ph('s5','p_ebba',T('s5/w:Indila','Indila',(1420,540),170,Y),zoom=[1.0,1.06],**C1)
 V('s6',51134,debut=0)
 V('s7+0.2',42123,B('s7/w:dernière-0.6','La dernière fois ?'),debut=0)
