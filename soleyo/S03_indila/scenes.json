@@ -1,0 +1,2265 @@
+{
+ "accent": [
+  255,
+  176,
+  92
+ ],
+ "musique": {
+  "serie": 3,
+  "plan": [
+   [
+    0,
+    "tension"
+   ],
+   [
+    "s19",
+    "enquete"
+   ],
+   [
+    "s59",
+    "tension"
+   ],
+   [
+    "s94",
+    "enquete"
+   ],
+   [
+    "s108",
+    "conclusion"
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "start": "s0",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s0",
+     "text": "1 000 000 000",
+     "pos": [
+      960,
+      480
+     ],
+     "size": 200,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s0/w:vues",
+     "text": "de vues",
+     "pos": [
+      960,
+      660
+     ],
+     "size": 90,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s1",
+   "type": "doc",
+   "src": "assets/d_milliard.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.3,
+   "entourer": "s1/w:aucune",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s1/w:aucune",
+     "text": "« La première chanson en langue française à avoir franchi ce cap »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 40
+    },
+    {
+     "type": "source",
+     "text": "Source : France Inter, 22 mai 2023"
+    }
+   ]
+  },
+  {
+   "start": "s2-0.1",
+   "type": "photo",
+   "src": "assets/p_celine.jpg",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s2",
+     "text": "Pas Céline Dion.",
+     "pos": [
+      480,
+      540
+     ],
+     "size": 76,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s3-0.05",
+   "type": "photo",
+   "src": "assets/p_strom.jpg",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s3",
+     "text": "Pas Stromae.",
+     "pos": [
+      520,
+      540
+     ],
+     "size": 84,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s4-0.05",
+   "type": "video",
+   "src": "assets/m478.mp4",
+   "debut": 0,
+   "illustration": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s4",
+     "text": "Pas Aya Nakamura.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s5",
+   "type": "photo",
+   "src": "assets/p_ebba.jpg",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "credit": "Photo : Suzanne Schols, CC BY 2.0",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s5/w:Indila",
+     "text": "Indila",
+     "pos": [
+      1420,
+      540
+     ],
+     "size": 170,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s6",
+   "type": "video",
+   "src": "assets/m51134.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s7+0.2",
+   "type": "video",
+   "src": "assets/m42123.mp4",
+   "debut": 0,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s7/w:dernière-0.6",
+     "text": "La dernière fois ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s8",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s8",
+     "text": "Un seul album",
+     "pos": [
+      960,
+      400
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s9",
+     "text": "2014",
+     "pos": [
+      960,
+      580
+     ],
+     "size": 110,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s10",
+   "type": "video",
+   "src": "assets/m4574.mp4",
+   "debut": 0,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s11",
+     "text": "Toujours pas sorti.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s12",
+   "type": "video",
+   "src": "assets/m4632.mp4",
+   "debut": 6,
+   "assombrir": 0.35,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s12",
+     "text": "Craqué ?",
+     "pos": [
+      960,
+      420
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s13",
+     "text": "Plus rien à chanter ?",
+     "pos": [
+      960,
+      580
+     ],
+     "size": 90,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s14",
+   "type": "doc",
+   "src": "assets/d_jamais.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.12,
+   "entourer": "s14/w:jamais-0.3",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s14/w:jamais-0.3",
+     "text": "« Elle n’a jamais donné un seul concert »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Charts in France (Pure Charts), 2025"
+    }
+   ]
+  },
+  {
+   "start": "s15",
+   "type": "photo",
+   "src": "assets/p_brux.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "impact": true,
+   "credit": "Photo : Delsaut, CC BY-SA 4.0",
+   "elements": []
+  },
+  {
+   "start": "s16",
+   "type": "video",
+   "src": "assets/m4067.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s17+0.3",
+   "type": "video",
+   "src": "assets/m4808.mp4",
+   "debut": 0,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s17/w:taire",
+     "text": "Pourquoi se taire ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s18",
+   "type": "video",
+   "src": "assets/m4911.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s19-0.2",
+   "type": "video",
+   "src": "assets/m443.mp4",
+   "debut": 0,
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s19",
+     "kicker": "Janvier 2014",
+     "title": "La voix que personne ne connaît"
+    }
+   ]
+  },
+  {
+   "start": "s20+2",
+   "type": "video",
+   "src": "assets/m43370.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s21",
+   "type": "doc",
+   "src": "assets/d_partout.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.05,
+   "entourer": "s22",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s22",
+     "text": "Presque aucune information sur elle",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Le Parisien, 27 janvier 2014"
+    }
+   ]
+  },
+  {
+   "start": "s23",
+   "type": "doc",
+   "src": "assets/d_age.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.2,
+   "entourer": "s23/w:vingt-six-0.3",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s23/w:vingt-six-0.3",
+     "text": "« On lui donne de 26 à 33 ans »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Le Parisien, 27 janvier 2014"
+    }
+   ]
+  },
+  {
+   "start": "s24",
+   "type": "video",
+   "src": "assets/m10396.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s25",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "citation",
+     "at": "s25/w:l'âge-0.3",
+     "text": "J’ai l’âge de ma musique\net elle est intemporelle.",
+     "author": "INDILA, LE PARISIEN, 2014"
+    },
+    {
+     "type": "source",
+     "text": "Source : Le Parisien, 27 janvier 2014"
+    }
+   ]
+  },
+  {
+   "start": "s26",
+   "type": "video",
+   "src": "assets/m10452.mp4",
+   "debut": 0,
+   "illustration": true,
+   "elements": []
+  },
+  {
+   "start": "s28-0.2",
+   "type": "photo",
+   "src": "assets/p_rungis3.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "assombrir": 0.35,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s28/w:guide",
+     "text": "Guide touristique…",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s29-0.1",
+   "type": "photo",
+   "src": "assets/p_rungis1.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "assombrir": 0.35,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s29",
+     "text": "… au marché de Rungis",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s30",
+   "type": "video",
+   "src": "assets/m1796.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s30+2.4",
+   "type": "doc",
+   "src": "assets/d_nais.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.2,
+   "entourer": "s30/w:nais",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s30/w:nais",
+     "text": "« Avant je n’existais pas »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Le Parisien, 27 janvier 2014"
+    }
+   ]
+  },
+  {
+   "start": "s32",
+   "type": "doc",
+   "src": "assets/d_partout.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.3,
+   "sujet": "partout2",
+   "entourer": "s32/w:partout",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s32/w:partout",
+     "text": "« Elle est partout… et nulle part »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Le Parisien, 27 janvier 2014"
+    }
+   ]
+  },
+  {
+   "start": "s34",
+   "type": "video",
+   "src": "assets/m4353.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s35-0.2",
+   "type": "photo",
+   "src": "assets/p_sopr.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s35",
+     "kicker": "2010 – 2012",
+     "title": "La voix derrière les rappeurs"
+    }
+   ]
+  },
+  {
+   "start": "s36-0.1",
+   "type": "video",
+   "src": "assets/m50325.mp4",
+   "debut": 0,
+   "assombrir": 0.45,
+   "illustration": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s36",
+     "text": "Rohff",
+     "pos": [
+      960,
+      360
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s37",
+     "text": "Soprano",
+     "pos": [
+      960,
+      520
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s38",
+     "text": "Youssoupha",
+     "pos": [
+      960,
+      680
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s39",
+   "type": "photo",
+   "src": "assets/p_youss.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "elements": []
+  },
+  {
+   "start": "s40",
+   "type": "doc",
+   "src": "assets/d_ombre.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.15,
+   "entourer": "s40/w:complaisais-0.2",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s40/w:complaisais-0.2",
+     "text": "« Dans l’ombre des rappeurs […], cela me sécurisait »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 42
+    },
+    {
+     "type": "source",
+     "text": "Source : Le Parisien, 27 janvier 2014"
+    }
+   ]
+  },
+  {
+   "start": "s42",
+   "type": "video",
+   "src": "assets/m42837.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s42+2.8",
+   "type": "video",
+   "src": "assets/m42830.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s43",
+   "type": "doc",
+   "src": "assets/d_troisans.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.15,
+   "entourer": "s43/w:trois-0.2",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s43/w:trois-0.2",
+     "text": "« J’ai mis trois ans pour l’enregistrer »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Terrafemina, 2014, d’après Télé Star"
+    }
+   ]
+  },
+  {
+   "start": "s45",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s45",
+     "text": "3 ans",
+     "pos": [
+      960,
+      440
+     ],
+     "size": 170,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s46",
+     "text": "pour 10 chansons",
+     "pos": [
+      960,
+      640
+     ],
+     "size": 90,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s47",
+   "type": "photo",
+   "src": "assets/p_ebba2.jpg",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "credit": "Photo : Suzanne Schols, CC BY 2.0",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s47/w:Dernière",
+     "text": "« Dernière danse »",
+     "pos": [
+      540,
+      500
+     ],
+     "size": 92,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s47/w:Dernière+0.3",
+     "text": "fin 2013",
+     "pos": [
+      540,
+      620
+     ],
+     "size": 66,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s48",
+   "type": "photo",
+   "src": "assets/p_strom.jpg",
+   "zoom": [
+    1.12,
+    1.2
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s48/w:Racine-0.2",
+     "text": "« Racine carrée »",
+     "pos": [
+      520,
+      520
+     ],
+     "size": 92,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s49",
+   "type": "doc",
+   "src": "assets/d_racine.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.12,
+   "entourer": "s49",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s49",
+     "text": "« Premier album à détrôner Racine Carrée »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Booska-P"
+    }
+   ]
+  },
+  {
+   "start": "s50",
+   "type": "video",
+   "src": "assets/m43374.mp4",
+   "debut": 0,
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s50/w:cinq",
+     "text": "550 000 albums en France",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 88,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s51",
+   "type": "doc",
+   "src": "assets/d_pologne.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.12,
+   "entourer": "s51/w:meilleure-0.4",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s51/w:meilleure-0.4",
+     "text": "« La meilleure vente de l’année 2014 en Pologne »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 42
+    },
+    {
+     "type": "source",
+     "text": "Source : Charts in France (Pure Charts), janvier 2015"
+    }
+   ]
+  },
+  {
+   "start": "s52-0.2",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s52-0.2",
+     "kicker": "Pologne, ventes de l’année 2014",
+     "title": "Devant les plus grands",
+     "colonnes": [
+      "Rang",
+      "Artiste"
+     ],
+     "premiere": 0.3,
+     "hauteur": 118,
+     "lignes": [
+      {
+       "cells": [
+        "1",
+        "Indila, « Mini World »"
+       ],
+       "at": "s52-0.1",
+       "fort": true
+      },
+      {
+       "cells": [
+        "3",
+        "Pink Floyd"
+       ],
+       "at": "s52+0.2"
+      },
+      {
+       "cells": [
+        "10",
+        "Coldplay"
+       ],
+       "at": "s53"
+      },
+      {
+       "cells": [
+        "27",
+        "One Direction"
+       ],
+       "at": "s53+0.6"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Charts in France (Pure Charts), janvier 2015, d’après Gazeta Wyborcza"
+    }
+   ]
+  },
+  {
+   "start": "s55-0.1",
+   "type": "video",
+   "src": "assets/m4192.mp4",
+   "debut": 0,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s55/w:Victoires-0.3",
+     "text": "Victoires de la musique, 13 février 2015",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 62,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s56",
+   "type": "doc",
+   "src": "assets/d_victoire.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.1,
+   "entourer": "s56",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s56",
+     "text": "« Quel bonheur, j’ai le cœur qui bat, j’ai plus de souffle… »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 42
+    },
+    {
+     "type": "source",
+     "text": "Source : Purepeople, 13 février 2015"
+    }
+   ]
+  },
+  {
+   "start": "s57+0.2",
+   "type": "photo",
+   "src": "assets/p_ebba.jpg",
+   "zoom": [
+    1.1,
+    1.2
+   ],
+   "credit": "Photo : Suzanne Schols, CC BY 2.0",
+   "elements": []
+  },
+  {
+   "start": "s59",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s60",
+     "text": "Plus rien.",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 160,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s61-0.3",
+   "type": "video",
+   "src": "assets/m2850.mp4",
+   "debut": 0,
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s61",
+     "kicker": "Explication n° 1",
+     "title": "La scène"
+    }
+   ]
+  },
+  {
+   "start": "s62+0.4",
+   "type": "doc",
+   "src": "assets/d_jamais.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.12,
+   "sujet": "jamais2",
+   "entourer": "s63+0.2",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s63+0.2",
+     "text": "« Que ce soit dans l’Hexagone ou à l’étranger »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Charts in France (Pure Charts), 2025"
+    }
+   ]
+  },
+  {
+   "start": "s66-0.1",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s66/w:faux-0.2",
+     "text": "FAUX",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 300,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s67",
+   "type": "photo",
+   "src": "assets/p_brux2.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "credit": "Photo : Delsaut, CC BY-SA 4.0",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s67/w:vingt-six",
+     "text": "26 septembre 2014",
+     "pos": [
+      420,
+      840
+     ],
+     "size": 72,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s67/w:Grand-Place-0.4",
+     "text": "Grand-Place de Bruxelles",
+     "pos": [
+      420,
+      930
+     ],
+     "size": 52,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s68",
+   "type": "photo",
+   "src": "assets/p_sala1.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "assombrir": 0.35,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s68/w:Bucarest-0.2",
+     "text": "Bucarest, 7 décembre 2014",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s69",
+   "type": "doc",
+   "src": "assets/d_buc.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.12,
+   "entourer": "s70-0.6",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s70-0.6",
+     "text": "« Deux concerts, l’un à 16 h, l’autre à 19 h »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : 24life.ro, décembre 2014, traduit du roumain"
+    }
+   ]
+  },
+  {
+   "start": "s71-0.2",
+   "type": "video",
+   "src": "assets/m4632.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s72",
+   "type": "doc",
+   "src": "assets/d_buc2.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.05,
+   "entourer": "s72+0.3",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s72+0.3",
+     "text": "Le concert de Bucarest, dans la presse roumaine",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 42
+    },
+    {
+     "type": "source",
+     "text": "Source : adpm.ro, décembre 2014"
+    }
+   ]
+  },
+  {
+   "start": "s73",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "etapes",
+     "at": "s73",
+     "y": 300,
+     "items": [
+      {
+       "text": "Une scène « très vide »",
+       "at": "s73/w:scène",
+       "n": "1"
+      },
+      {
+       "text": "« L’artiste ne s’est pas sentie à l’aise »",
+       "at": "s74",
+       "n": "2"
+      },
+      {
+       "text": "Environ 50 minutes",
+       "at": "s75",
+       "n": "3"
+      },
+      {
+       "text": "Des applaudissements vite arrêtés",
+       "at": "s76",
+       "n": "4"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : InfoMusic.ro, décembre 2014, traduit du roumain"
+    }
+   ]
+  },
+  {
+   "start": "s77",
+   "type": "video",
+   "src": "assets/m44049.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s78",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "citation",
+     "at": "s78+0.2",
+     "text": "Dans une salle plus petite, plus intime,\nce concert serait un vrai plaisir.",
+     "author": "INFOMUSIC.RO, DÉCEMBRE 2014, RÉSUMÉ ET TRADUIT"
+    },
+    {
+     "type": "source",
+     "text": "Source : InfoMusic.ro, décembre 2014, traduit du roumain"
+    }
+   ]
+  },
+  {
+   "start": "s80-0.2",
+   "type": "video",
+   "src": "assets/m4269.mp4",
+   "debut": 0,
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s81",
+     "text": "La taille.",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 150,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s82-0.3",
+   "type": "video",
+   "src": "assets/m4331.mp4",
+   "debut": 0,
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s82",
+     "kicker": "Explication n° 2",
+     "title": "Elle a craqué ?"
+    }
+   ]
+  },
+  {
+   "start": "s83",
+   "type": "photo",
+   "src": "assets/p_roissy.jpg",
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "credit": "Photo : Benoît Prieur, CC BY-SA 4.0",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s83/w:deux",
+     "text": "2019",
+     "pos": [
+      470,
+      480
+     ],
+     "size": 150,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s83/w:chante-0.2",
+     "text": "« Parle à ta tête »",
+     "pos": [
+      470,
+      640
+     ],
+     "size": 70,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s84",
+   "type": "doc",
+   "src": "assets/d_burn.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.2,
+   "entourer": "s85/w:pas-0.4",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s85/w:pas-0.4",
+     "text": "« Je n’ai pas vécu de burn-out »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Charts in France (Pure Charts), décembre 2019"
+    }
+   ]
+  },
+  {
+   "start": "s86-0.2",
+   "type": "video",
+   "src": "assets/m41678.mp4",
+   "debut": 0,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s86",
+     "kicker": "Explication n° 3",
+     "title": "Plus d’idées ?"
+    }
+   ]
+  },
+  {
+   "start": "s88-0.6",
+   "type": "doc",
+   "src": "assets/d_avance.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.2,
+   "entourer": "s88/w:très-0.4",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s88/w:très-0.4",
+     "text": "Un deuxième album « très bien avancé »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Charts in France (Pure Charts), décembre 2019"
+    }
+   ]
+  },
+  {
+   "start": "s89",
+   "type": "doc",
+   "src": "assets/d_dizaines.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.15,
+   "entourer": "s89/w:énormément-0.3",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s89/w:énormément-0.3",
+     "text": "« Plusieurs dizaines ! »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Charts in France (Pure Charts), 2021, d’après Le Parisien"
+    }
+   ]
+  },
+  {
+   "start": "s91",
+   "type": "video",
+   "src": "assets/m42836.mp4",
+   "debut": 0,
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s91",
+     "text": "Et pourtant, rien.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 90,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s92+0.6",
+   "type": "doc",
+   "src": "assets/d_label.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.12,
+   "entourer": "s92/w:conditionnel",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s92/w:conditionnel",
+     "text": "« Des différends artistiques […] auraient éclaté »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 42
+    },
+    {
+     "type": "source",
+     "text": "Source : Charts in France (Pure Charts), 2025"
+    }
+   ]
+  },
+  {
+   "start": "s93",
+   "type": "video",
+   "src": "assets/m4353.mp4",
+   "debut": 6,
+   "elements": []
+  },
+  {
+   "start": "s94-0.2",
+   "type": "video",
+   "src": "assets/m2846.mp4",
+   "debut": 0,
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s94",
+     "kicker": "2020 – 2025",
+     "title": "Ses chansons vivent sans elle"
+    }
+   ]
+  },
+  {
+   "start": "s95",
+   "type": "video",
+   "src": "assets/m10455.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s95+3",
+   "type": "video",
+   "src": "assets/m39789.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s96",
+   "type": "video",
+   "src": "assets/m44079.mp4",
+   "debut": 0,
+   "assombrir": 0.4,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s96",
+     "text": "accélérée",
+     "pos": [
+      960,
+      400
+     ],
+     "size": 88,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s96/w:ralentit-0.2",
+     "text": "ralentie",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 88,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s96/w:remixe-0.2",
+     "text": "remixée",
+     "pos": [
+      960,
+      680
+     ],
+     "size": 88,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s97",
+   "type": "photo",
+   "src": "assets/p_brit.jpg",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "credit": "Photo : Glenn Francis, CC BY-SA 4.0",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s97",
+     "text": "Britney Spears",
+     "pos": [
+      480,
+      480
+     ],
+     "size": 88,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s97+2.6",
+   "type": "doc",
+   "src": "assets/d_britney.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.12,
+   "entourer": "s97+3",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s97+3",
+     "text": "« Britney Spears utilise souvent ses chansons »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 42
+    },
+    {
+     "type": "source",
+     "text": "Source : Charts in France (Pure Charts), mai 2023"
+    }
+   ]
+  },
+  {
+   "start": "s98",
+   "type": "video",
+   "src": "assets/m4600.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s99+0.6",
+   "type": "video",
+   "src": "assets/m4851.mp4",
+   "debut": 0,
+   "assombrir": 0.35,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s99/w:pleure-0.4",
+     "text": "Une chanson sur l’absence",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 76,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s100-0.2",
+   "type": "doc",
+   "src": "assets/d_hymne.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.12,
+   "entourer": "s100/w:l'hymne-0.4",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s100/w:l'hymne-0.4",
+     "text": "« Choisie comme hymne de l’influenceur Andrew Tate »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 42
+    },
+    {
+     "type": "source",
+     "text": "Source : France Inter, 22 mai 2023"
+    }
+   ]
+  },
+  {
+   "start": "s101",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "barres",
+     "at": "s101+0.2",
+     "kicker": "Vues sur YouTube, août 2026, en millions",
+     "title": "Les clips en français les plus vus",
+     "items": [
+      {
+       "at": "s101+0.4",
+       "value": 1450,
+       "decimals": 0,
+       "label": "Dernière danse",
+       "unit": ""
+      },
+      {
+       "at": "s101+0.9",
+       "value": 1250,
+       "decimals": 0,
+       "label": "Papaoutai",
+       "unit": ""
+      },
+      {
+       "at": "s101+1.4",
+       "value": 1210,
+       "decimals": 0,
+       "label": "Ego",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Le MAGue, août 2026"
+    }
+   ]
+  },
+  {
+   "start": "s103",
+   "type": "doc",
+   "src": "assets/d_reagi.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.15,
+   "entourer": "s103/w:pas-0.2",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s103/w:pas-0.2",
+     "text": "« Qui n’a pas encore réagi »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Charts in France (Pure Charts), mai 2023"
+    }
+   ]
+  },
+  {
+   "start": "s104",
+   "type": "video",
+   "src": "assets/m40689.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s105-0.8",
+   "type": "doc",
+   "src": "assets/d_usa2.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.05,
+   "entourer": "s105",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s105",
+     "text": "Les Françaises les plus écoutées aux États-Unis, 2025",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 42
+    },
+    {
+     "type": "source",
+     "text": "Source : Sortir à Paris, novembre 2025, d’après Billboard France et Luminate"
+    }
+   ]
+  },
+  {
+   "start": "s108-0.3",
+   "type": "photo",
+   "src": "assets/p_roissy.jpg",
+   "zoom": [
+    1.1,
+    1.18
+   ],
+   "impact": true,
+   "credit": "Photo : Benoît Prieur, CC BY-SA 4.0",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s108",
+     "kicker": "La réponse",
+     "title": "Elle l’a donnée elle-même"
+    }
+   ]
+  },
+  {
+   "start": "s110+0.2",
+   "type": "video",
+   "src": "assets/m51134.mp4",
+   "debut": 5,
+   "elements": []
+  },
+  {
+   "start": "s112",
+   "type": "doc",
+   "src": "assets/d_frein.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.15,
+   "entourer": "s112/w:décidé-0.2",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s112/w:décidé-0.2",
+     "text": "« J’ai décidé de mettre le frein »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Purebreak, 2015, d’après RTL"
+    }
+   ]
+  },
+  {
+   "start": "s113",
+   "type": "doc",
+   "src": "assets/d_donne.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.12,
+   "entourer": "s113/w:donné-0.2",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s113/w:donné-0.2",
+     "text": "« Donné l’essentiel de ce que j’avais à donner »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 42
+    },
+    {
+     "type": "source",
+     "text": "Source : Charts in France (Pure Charts), décembre 2019"
+    }
+   ]
+  },
+  {
+   "start": "s114",
+   "type": "doc",
+   "src": "assets/d_discret.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.12,
+   "entourer": "s114/w:grande-0.3",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s114/w:grande-0.3",
+     "text": "« C’est dans cet état-là que je me sens le mieux »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 42
+    },
+    {
+     "type": "source",
+     "text": "Source : Charts in France (Pure Charts), décembre 2019"
+    }
+   ]
+  },
+  {
+   "start": "s115+0.4",
+   "type": "doc",
+   "src": "assets/d_anonymat.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.12,
+   "entourer": "s115/w:essentiel-0.2",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s115/w:essentiel-0.2",
+     "text": "« Essentiel pour moi de vivre dans l’anonymat »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 42
+    },
+    {
+     "type": "source",
+     "text": "Source : Charts in France (Pure Charts), 2021, d’après Le Parisien"
+    }
+   ]
+  },
+  {
+   "start": "s117-0.2",
+   "type": "photo",
+   "src": "assets/p_foret.jpg",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "credit": "Photo : ActuaLitté, CC BY-SA 2.0",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s117",
+     "text": "Elle n’a pas",
+     "pos": [
+      390,
+      480
+     ],
+     "size": 76,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s117",
+     "text": "disparu.",
+     "pos": [
+      390,
+      590
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s118+1.4",
+   "type": "video",
+   "src": "assets/m4348.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s119",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s119/w:succès-0.2",
+     "text": "Le succès",
+     "pos": [
+      960,
+      450
+     ],
+     "size": 150,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s119/w:sans-0.1",
+     "text": "sans la célébrité",
+     "pos": [
+      960,
+      640
+     ],
+     "size": 100,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s120-0.2",
+   "type": "video",
+   "src": "assets/m992.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s121-0.1",
+   "type": "video",
+   "src": "assets/m1623.mp4",
+   "debut": 0,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s121/w:reconnaîtraient-0.2",
+     "text": "La reconnaîtriez-vous ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s122-0.2",
+   "type": "photo",
+   "src": "assets/p_bir1.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s122",
+     "kicker": "27 mars 2025",
+     "title": "Paris, pont de Bir-Hakeim"
+    }
+   ]
+  },
+  {
+   "start": "s123+2.4",
+   "type": "photo",
+   "src": "assets/p_bir2.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "elements": []
+  },
+  {
+   "start": "s124-0.2",
+   "type": "doc",
+   "src": "assets/d_pont.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.15,
+   "entourer": "s125-0.3",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s125-0.3",
+     "text": "« Un cheval au galop sur le pont Bir-Hakeim »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 42
+    },
+    {
+     "type": "source",
+     "text": "Source : Le Parisien, 7 mai 2025"
+    }
+   ]
+  },
+  {
+   "start": "s126",
+   "type": "doc",
+   "src": "assets/d_fini.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.12,
+   "entourer": "s126/w:terminé-0.3",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s126/w:terminé-0.3",
+     "text": "L’album : « fini depuis décembre » 2024",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 42
+    },
+    {
+     "type": "source",
+     "text": "Source : Charts in France (Pure Charts), mai 2025, d’après Le Parisien"
+    }
+   ]
+  },
+  {
+   "start": "s127",
+   "type": "doc",
+   "src": "assets/d_feu.png",
+   "largeur": 1560,
+   "hauteur": 780,
+   "dy": -50,
+   "zoom_hl": 1.12,
+   "entourer": "s127/w:jamais-0.2",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s127/w:jamais-0.2",
+     "text": "« L’on ne sait jamais quand ils donneront le feu vert »",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 42
+    },
+    {
+     "type": "source",
+     "text": "Source : Charts in France (Pure Charts), mai 2025, d’après Le Parisien"
+    }
+   ]
+  },
+  {
+   "start": "s128",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s128",
+     "kicker": "Le deuxième album",
+     "title": "Toujours promis, jamais sorti",
+     "colonnes": [
+      "On l’apprend en…",
+      "Il devait sortir"
+     ],
+     "premiere": 0.45,
+     "hauteur": 112,
+     "lignes": [
+      {
+       "cells": [
+        "2015",
+        "à l’automne 2016"
+       ],
+       "at": "s128+0.3"
+      },
+      {
+       "cells": [
+        "2019",
+        "début 2020"
+       ],
+       "at": "s128+0.8"
+      },
+      {
+       "cells": [
+        "2025",
+        "« fini », sans date"
+       ],
+       "at": "s128+1.3"
+      },
+      {
+       "cells": [
+        "Septembre 2026",
+        "aucune date"
+       ],
+       "at": "s129",
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Sources : Purebreak (RTL), Charts in France, Le Parisien, NRmagazine (25 septembre 2026)"
+    }
+   ]
+  },
+  {
+   "start": "s131-0.1",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "barres",
+     "at": "s131",
+     "kicker": "Le temps qu’elle prend, en années",
+     "title": "Premier album, deuxième album",
+     "items": [
+      {
+       "at": "s131+0.2",
+       "value": 3,
+       "decimals": 0,
+       "label": "Le premier",
+       "unit": " ans"
+      },
+      {
+       "at": "s132",
+       "value": 12,
+       "decimals": 0,
+       "label": "Le deuxième",
+       "unit": " ans"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s133",
+   "type": "photo",
+   "src": "assets/p_bir4.jpg",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "elements": []
+  },
+  {
+   "start": "s133+2.4",
+   "type": "video",
+   "src": "assets/m31413.mp4",
+   "debut": 0,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s133/w:lecture-0.4",
+     "text": "Lecture",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 96,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s134-0.2",
+   "type": "photo",
+   "src": "assets/p_brux2.jpg",
+   "zoom": [
+    1.1,
+    1.18
+   ],
+   "credit": "Photo : Delsaut, CC BY-SA 4.0",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s134/w:partout-0.3",
+     "text": "Partout ?",
+     "pos": [
+      330,
+      850
+     ],
+     "size": 96,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s134/w:attend-0.3",
+     "text": "Ou attendue ?",
+     "pos": [
+      390,
+      960
+     ],
+     "size": 80,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s135",
+   "type": "photo",
+   "src": "assets/p_ebba2.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "credit": "Photo : Suzanne Schols, CC BY 2.0",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s135+0.2",
+     "text": "Votre souvenir",
+     "pos": [
+      540,
+      480
+     ],
+     "size": 88,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s136/w:Dernière-0.2",
+     "text": "de « Dernière danse » ?",
+     "pos": [
+      540,
+      600
+     ],
+     "size": 68,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  }
+ ]
+}

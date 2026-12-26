@@ -7,15 +7,15 @@ Mercredi et dimanche, 19 h. Test de six vidéos, bilan fin janvier 2027. Kit : h
 | N° | Date | Titre |
 |---|---|---|
 | V01 | sam. 26 décembre 2026 | « I Will Always Love You » n'a jamais été écrite pour un amoureux (programmée sur YouTube) |
-| V02 | mer. 30 décembre 2026 | Elle chantait « Là-bas » avec Goldman. À 25 ans, elle a été tuée |
-| V03 | dim. 3 janvier 2027 | Indila : 1,5 milliard de vues, puis elle a disparu |
+| V02 | mer. 30 décembre 2026 | Elle chantait « Là-bas » avec Goldman. À 25 ans, elle a été tuée (dans le Kit) |
+| V03 | dim. 3 janvier 2027 | Indila : 1 milliard de vues, et 12 ans sans album (montage prêt, en attente d'accord) |
 | V04 | mer. 6 janvier | Susan Boyle : ils ont ri d'elle. Sept semaines plus tard, l'hôpital |
 | V05 | dim. 10 janvier | Stromae chantait « Papaoutai ». Son père avait été tué au Rwanda |
 | V06 | mer. 13 janvier | Kanye West lui prend le micro. Elle a 19 ans, elle s'appelle Taylor Swift |
 
 Réserve : Louane, Star Academy, Katy Perry aux NRJ Music Awards 2009, les musiciens inconnus des tubes, Zombie, Balavoine, Lambada, Milli Vanilli.
 Écarté par le créateur le 26 décembre 2026 : la fraude à la musique IA (ne plus la proposer).
-Chaque sujet reste à vérifier en entier avant le script. Indila a sorti quelques titres depuis 2019 : le dire, ou adoucir « disparu ».
+Chaque sujet reste à vérifier en entier avant le script. Indila : ne jamais dire « aucun concert ». La presse l'écrit, mais elle a chanté à Bruxelles (26 septembre 2014, photo libre) et à Bucarest (7 décembre 2014).
 
 ## Règles propres à SOLEYO
 - Claude trouve les images, montre la miniature et quelques aperçus, et attend l'accord avant le rendu final.

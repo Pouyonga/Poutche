@@ -1,0 +1,7 @@
+*.mp4
+*.wav
+apercus/
+cache_voix/
+# photos sous droits envoyées par le créateur : jamais dans ce dépôt public
+assets/p_sir*
+apercus_sirima.jpg
