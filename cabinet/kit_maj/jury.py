@@ -8,7 +8,7 @@ for l in open(sys.argv[1]):
 O=os.path.join(os.path.dirname(os.path.abspath(__file__)),'jury');os.makedirs(O,exist_ok=True)
 M={'parfums':('V19','8c6678426a0c0f5a0c58356d7d56b260','100 € / ≈ 1 € DE PARFUM','Choc de prix','8,5','24 experts sur 24'),
 'ikea':('V20','e47301cc7fcc3eab4176bb35678d843b','JUSTE UN TRUC ?','Humour','8,4','23 experts sur 24'),
-'ecoles':('V22','e73ba01a678166a417c6f14eadf9d8d6','ÉCOLE PRIVÉE, 10 000 €, POUR QUOI ?','Question','8,1','24 experts sur 24'),
+'ecoles':('V22','cba4e70672245c2927f7af1a3ac6b2aa','ÉCOLE POST-BAC, 10 000 €, POUR QUOI ?','Question','8,1','24 experts sur 24'),
 'tesla':('V24','df803bebe0138cae03339150a2713443','−8 500 € EN UNE NUIT','Perte','8,5','24 experts sur 24'),
 'ubereats':('V25','989220e3018f0e0a37787cd9012a655e','15 € COMPTOIR, 22 € LIVRÉ','Choc de prix','8,5','24 experts sur 24'),
 'assurance':('V28','2bb2d8bbedad154b2cca0d5a8a913a25','10 € PAYÉS, ≈ 2 € RENDUS','Perte','8,2','24 experts sur 24'),
