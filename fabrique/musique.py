@@ -51,7 +51,10 @@ niveau = 20 * np.log10(np.sqrt((v[np.repeat(actif, pas).nonzero()[0]] ** 2).mean
 parle = signal.sosfiltfilt(signal.butter(2, 1.2, 'low', fs=SR / pas, output='sos'), np.convolve(actif, np.ones(40), 'same') > 4)
 gain = np.interp(np.arange(N), np.arange(len(parle)) * pas, niveau - 13 - 7 * np.clip(parle, 0, 1)) + 20 + 20 * np.log10(CFG.get('volume', 1.0))
 mus *= (10 ** (gain / 20))[:, None]
+# facultatif : "baisse": [["s29:fin", "s31"]] coupe presque la musique sur un passage ; "sons_sup": "x.wav" ajoute une piste de sons faite pour la vidéo
+for a, b in SC.get('baisse', []): a, b = resolve(a, TIM), resolve(b, TIM); mus *= (1 - .97 * np.clip(np.minimum(np.arange(N) / SR - a, b - np.arange(N) / SR) / .4 + 1, 0, 1))[:, None]
 mix = mus + np.stack([v, v], 1) + sons.piste(SC, TIM, N, SR)
+if SC.get('sons_sup'): x, _ = sf.read(os.path.join(D, SC['sons_sup']), always_2d=True); n = min(N, len(x)); mix[:n] += x[:n]
 sf.write(os.path.join(D, 'mix_pre.wav'), mix.astype(np.float32), SR)
 subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', os.path.join(D, 'mix_pre.wav'), '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '48000', os.path.join(D, 'mix.wav')], check=True)
 if '--musique-seule' in sys.argv: sf.write(os.path.join(D, 'musique_seule.wav'), mus, SR)

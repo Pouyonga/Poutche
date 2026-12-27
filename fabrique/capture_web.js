@@ -23,7 +23,7 @@ const REFUS=process.env.COOKIES==='oui'?/^(j'accepte|tout accepter|accepter)\b/i
   // chargement des images différées, puis retour en haut
   for(let y=0;y<6000;y+=900){ await p.evaluate(y=>scrollTo(0,y),y); await p.waitForTimeout(120); }
   await p.evaluate(()=>scrollTo(0,0)); await p.waitForTimeout(500);
-  const r=await p.evaluate(ph=>{
+  const r=await p.evaluate(([ph,col])=>{
    const n=s=>s.replace(/[\s\u00a0\u202f]+/g,' ').replace(/[’‘]/g,"'").replace(/[“”]/g,'"');
    // fenêtres flottantes (cookies, abonnement, pub) : masquées ; un en-tête collant est remis à sa place
    for(const e of document.querySelectorAll('body *')){ const c=getComputedStyle(e);
@@ -42,13 +42,13 @@ const REFUS=process.env.COOKIES==='oui'?/^(j'accepte|tout accepter|accepter)\b/i
    if(!rg) return {err:'phrase introuvable (ou cachée) dans la page'};
    for(let e=bloc;e;e=e.parentElement){ const c=getComputedStyle(e); if(/blur/.test(c.filter)||+c.opacity<.3) return {err:'passage flouté : article payant'}; }
    while(bloc.parentElement&&getComputedStyle(bloc).display.startsWith('inline')) bloc=bloc.parentElement;
-   const st=document.createElement('style'); st.textContent='::highlight(preuve){background:#ffe95c;color:#111}'; document.head.append(st);
+   const st=document.createElement('style'); st.textContent='::highlight(preuve){background:'+col+';color:#111}'; document.head.append(st);
    CSS.highlights.set('preuve',new Highlight(rg));
    const B=b=>({x:b.left+scrollX,y:b.top+scrollY,w:b.width,h:b.height}), b=B(rg.getBoundingClientRect());
    const h1=[...document.querySelectorAll('h1')].filter(e=>e.getClientRects().length&&n(e.innerText).trim().length>8).sort((a,b)=>parseFloat(getComputedStyle(b).fontSize)-parseFloat(getComputedStyle(a).fontSize))[0];
    const ph1=[...document.querySelectorAll('img,video,picture,iframe,figure')].map(e=>B(e.getBoundingClientRect())).filter(i=>i.w>280&&i.h>140);
    return {b,col:B(bloc.getBoundingClientRect()),large:document.documentElement.clientWidth,t:h1&&{...B(h1.getBoundingClientRect()),txt:n(h1.innerText).trim()},im:ph1,haut:document.documentElement.scrollHeight};
-  },phrase);
+  },[phrase,process.env.SURLIGNE||'#ffe95c']);
   if(r.err) throw new Error(r.err);
   await p.waitForTimeout(400);
   const cadre=(bloc,av,ap)=>{   // agrandit autour du bloc sans prendre de grande photo

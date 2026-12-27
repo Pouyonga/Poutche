@@ -1,0 +1,2264 @@
+{
+ "accent": [
+  247,
+  201,
+  72
+ ],
+ "fond": [
+  58,
+  24,
+  52
+ ],
+ "fond_image": "assets/fond.png",
+ "volume_bruitages": 0.7,
+ "rendu": {
+  "sat": 1.02,
+  "con": 1.03,
+  "bri": 1.0
+ },
+ "vignette": 60,
+ "grain": 0.015,
+ "fondu": 0.2,
+ "sons_sup": "sons_sup.wav",
+ "baisse": [
+  [
+   "s29:fin-0.5",
+   "s31+0.2"
+  ],
+  [
+   "s41+0.3",
+   "s42"
+  ]
+ ],
+ "musique": {
+  "serie": 3,
+  "plan": [
+   [
+    0,
+    "enquete"
+   ],
+   [
+    "s34",
+    "tension"
+   ],
+   [
+    "s60",
+    "enquete"
+   ],
+   [
+    "s74",
+    "tension"
+   ],
+   [
+    "s90",
+    "enquete"
+   ],
+   [
+    "s123",
+    "tension"
+   ],
+   [
+    "s135",
+    "enquete"
+   ],
+   [
+    "s147",
+    "conclusion"
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "start": "s0",
+   "type": "photo",
+   "src": "assets/p_pont_traversee.jpg",
+   "zoom": [
+    1.0,
+    1.25
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.42
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Traversée du pont Fujikawa · Alpsdake, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s1-0.6",
+   "type": "video",
+   "src": "assets/a_pont.mp4",
+   "elements": []
+  },
+  {
+   "start": "s2",
+   "type": "photo",
+   "src": "assets/p_pont_fuji.jpg",
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.3
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s2/w:même",
+     "text": "UNE SEULE VILLE",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 130,
+     "r": -1.4
+    },
+    {
+     "type": "source",
+     "text": "Le pont Fujikawa et le mont Fuji · Alpsdake, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s3",
+   "type": "doc",
+   "src": "assets/d_sbs.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s3+0.35",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s3+0.35",
+     "text": "« Deux sortes d’électricité »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : SBS News, télévision de Shizuoka"
+    }
+   ]
+  },
+  {
+   "start": "s4",
+   "type": "photo",
+   "src": "assets/p_pont_large.jpg",
+   "zoom": [
+    1.25,
+    1.0
+   ],
+   "centre": [
+    [
+     0.6,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s4/w:deux",
+     "text": "DEUX ÉLECTRICITÉS ?",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 170,
+     "r": 1.4,
+     "bg": [
+      247,
+      201,
+      72
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Le pont Fujikawa vu de la berge · Alpsdake, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s5",
+   "type": "video",
+   "src": "assets/a_achats.mp4",
+   "elements": []
+  },
+  {
+   "start": "s6",
+   "type": "doc",
+   "src": "assets/d_taito.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s6+0.4",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s6+0.4",
+     "text": "Tokyo : « l’origine du 50 hertz »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : arrondissement de Taito, Tokyo"
+    }
+   ]
+  },
+  {
+   "start": "s8",
+   "type": "photo",
+   "src": "assets/p_poteau.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Poteau électrique au Japon · Bio06940, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s9",
+   "type": "video",
+   "src": "assets/a_ile.mp4",
+   "elements": []
+  },
+  {
+   "start": "s11",
+   "type": "photo",
+   "src": "assets/p_etiquette_nec.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s13",
+     "text": "CELUI-LÀ !",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 130,
+     "r": -1.4
+    },
+    {
+     "type": "source",
+     "text": "Étiquette d’un chargeur NEC · WizardTim, CC BY 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s15",
+   "type": "photo",
+   "src": "assets/p_etiquette_nec2.jpg",
+   "zoom": [
+    1.0,
+    2.1
+   ],
+   "centre": [
+    [
+     0.45,
+     0.5
+    ],
+    [
+     0.4,
+     0.24
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s15/w:H",
+     "text": "CHERCHE « Hz »",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 110,
+     "r": 1.4,
+     "out": "s17"
+    },
+    {
+     "type": "papier",
+     "at": "s17+0.05",
+     "text": "50/60 Hz",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 190,
+     "r": 0.7,
+     "bg": [
+      228,
+      87,
+      46
+     ],
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Étiquette d’un chargeur NEC · WizardTim, CC BY 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s18",
+   "type": "doc",
+   "src": "assets/d_apple.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s18/w:accepte",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s18/w:accepte",
+     "text": "« de 50 à 60 Hz »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Apple, assistance"
+    }
+   ]
+  },
+  {
+   "start": "s19",
+   "type": "photo",
+   "src": "assets/p_etiquette_hp.jpg",
+   "zoom": [
+    1.1,
+    2.2
+   ],
+   "centre": [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.465,
+     0.486
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s19/w:hertz",
+     "text": "« HERTZ »",
+     "pos": [
+      960,
+      130
+     ],
+     "size": 130,
+     "r": 1.4
+    },
+    {
+     "type": "source",
+     "text": "Étiquette d’un chargeur HP · Rjluna2, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s20",
+   "type": "video",
+   "src": "assets/a_hertz.mp4",
+   "elements": []
+  },
+  {
+   "start": "s27",
+   "type": "photo",
+   "src": "assets/p_transfo.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.55,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Transformateurs sur un poteau japonais · Bio06940, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s29",
+   "type": "video",
+   "src": "assets/a_transfo.mp4",
+   "debut": 1.0,
+   "elements": []
+  },
+  {
+   "start": "s31",
+   "type": "photo",
+   "src": "assets/p_prise_jp.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s31/w:pays",
+     "text": "CHANGER DE PAYS",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 120,
+     "r": -1.4
+    },
+    {
+     "type": "source",
+     "text": "Prise murale à deux fentes (National) · Honmingjun, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s32",
+   "type": "photo",
+   "src": "assets/p_pont_entree.jpg",
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.55,
+     0.45
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s32/w:trottoir",
+     "text": "DE TROTTOIR ?",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 130,
+     "r": 0.7,
+     "out": "s33"
+    },
+    {
+     "type": "papier",
+     "at": "s33+0.1",
+     "text": "DE RIVE !",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 170,
+     "r": 1.4,
+     "bg": [
+      247,
+      201,
+      72
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Entrée du pont Fujikawa · Alpsdake, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s34",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s34+0.05",
+     "pos": [
+      480,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s34+0.1",
+     "pos": [
+      1480,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "papier",
+     "at": "s34+0.15",
+     "text": "60 − 50 = 10",
+     "pos": [
+      960,
+      130
+     ],
+     "size": 160,
+     "r": -1
+    },
+    {
+     "type": "papier",
+     "at": "s34/w:vraiment-0.3",
+     "text": "ET ALORS ?",
+     "pos": [
+      960,
+      330
+     ],
+     "size": 120,
+     "r": -1.4,
+     "bg": [
+      228,
+      87,
+      46
+     ],
+     "color": [
+      255,
+      255,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s35",
+   "type": "photo",
+   "src": "assets/p_horloge_seiko.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s35/w:horloges",
+     "text": "UNE VIEILLE HORLOGE",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 120,
+     "r": 1.4
+    },
+    {
+     "type": "source",
+     "text": "Horloge à volets Seiko · MetaNest, CC BY-SA 3.0"
+    }
+   ]
+  },
+  {
+   "start": "s36",
+   "type": "video",
+   "src": "assets/a_compte.mp4",
+   "debut": 2.54,
+   "elements": []
+  },
+  {
+   "start": "s39",
+   "type": "video",
+   "src": "assets/a_horloges.mp4",
+   "elements": []
+  },
+  {
+   "start": "s49",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s49+0.05",
+     "kicker": "",
+     "title": "Si tu changes de rythme",
+     "hauteur": 175,
+     "y": 400,
+     "taille": 54,
+     "premiere": 0.44,
+     "colonnes": [
+      "",
+      "Ce que dit la compagnie"
+     ],
+     "lignes": [
+      {
+       "at": "s49+0.1",
+       "cells": [
+        "Télé, ordinateur",
+        "rien à faire"
+       ]
+      },
+      {
+       "at": "s49/w:prévient-0.4",
+       "cells": [
+        "Ventilateur, mixeur",
+        "ça marche autrement"
+       ]
+      },
+      {
+       "at": "s49/w:clients",
+       "cells": [
+        "Lave-linge, horloge",
+        "pas tel quel"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Chubu Electric Power (vérifier chaque appareil)"
+    }
+   ]
+  },
+  {
+   "start": "s50",
+   "type": "doc",
+   "src": "assets/d_chuden.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.15,
+   "entourer": "s50+0.3",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s50+0.3",
+     "text": "Lave-linge, minuteries, horloges, micro-ondes : pièce à changer",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 60,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Chubu Electric Power"
+    }
+   ]
+  },
+  {
+   "start": "s51",
+   "type": "doc",
+   "src": "assets/d_ascii_titre.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s51",
+     "text": "Un vieux réveil japonais",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : ASCII.jp, 2021"
+    }
+   ]
+  },
+  {
+   "start": "s52",
+   "type": "video",
+   "src": "assets/a_levier.mp4",
+   "debut": 3.0,
+   "elements": []
+  },
+  {
+   "start": "s54",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s54+0.05",
+     "pos": [
+      560,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s54+0.1",
+     "pos": [
+      1340,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "papier",
+     "at": "s54/w:arrivé",
+     "text": "ET CHEZ TOI ?",
+     "pos": [
+      960,
+      130
+     ],
+     "size": 130,
+     "r": 0.7
+    }
+   ]
+  },
+  {
+   "start": "s55",
+   "type": "doc",
+   "src": "assets/d_entsoe_titre.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s55",
+     "text": "6 mars 2018 : 25 pays",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : ENTSO-E, réseau électrique européen"
+    }
+   ]
+  },
+  {
+   "start": "s55/w:fours",
+   "type": "video",
+   "src": "assets/a_four.mp4",
+   "elements": []
+  },
+  {
+   "start": "s56",
+   "type": "doc",
+   "src": "assets/d_entsoe.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s56/w:courant",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s56/w:courant",
+     "text": "« près de six minutes »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : ENTSO-E, 6 mars 2018"
+    }
+   ]
+  },
+  {
+   "start": "s57",
+   "type": "video",
+   "src": "assets/a_four.mp4",
+   "debut": 7.27,
+   "elements": []
+  },
+  {
+   "start": "s58",
+   "type": "photo",
+   "src": "assets/p_horloge_copal.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s58/w:règle",
+     "text": "ÇA SE RÈGLE",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 130,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Réveil à volets Copal, années 1970 · Joost J. Bakker from IJmuiden, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s59",
+   "type": "photo",
+   "src": "assets/p_rue_poteaux.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s59/w:pays",
+     "text": "ET UN PAYS ?",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 150,
+     "r": -1
+    },
+    {
+     "type": "source",
+     "text": "Fils électriques dans une rue de Kyoto · Smiley.toerist, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s60",
+   "type": "video",
+   "src": "assets/a_desordre.mp4",
+   "elements": []
+  },
+  {
+   "start": "s61",
+   "type": "doc",
+   "src": "assets/r_osaka.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s61/w:cent",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s61/w:cent",
+     "text": "Osaka, 1889 : 125 hertz",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Institut des ingénieurs électriciens du Japon (IEEJ)"
+    }
+   ]
+  },
+  {
+   "start": "s62",
+   "type": "video",
+   "src": "assets/a_desordre.mp4",
+   "debut": 6.22,
+   "elements": []
+  },
+  {
+   "start": "s64",
+   "type": "video",
+   "src": "assets/a_reseaux.mp4",
+   "elements": []
+  },
+  {
+   "start": "s67",
+   "type": "doc",
+   "src": "assets/d_jt.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s67/w:imaginé",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s67/w:imaginé",
+     "text": "« Qui aurait pu l’imaginer ? »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : The Japan Times"
+    }
+   ]
+  },
+  {
+   "start": "s68",
+   "type": "video",
+   "src": "assets/a_zigzag.mp4",
+   "elements": []
+  },
+  {
+   "start": "s70",
+   "type": "doc",
+   "src": "assets/d_jtown.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s70/w:Sakae+0.2",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s70/w:Sakae+0.2",
+     "text": "« Chez moi 50, chez le voisin 60 ? »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : J-Town Net, 2022"
+    }
+   ]
+  },
+  {
+   "start": "s70/w:poteau",
+   "type": "video",
+   "src": "assets/a_poteaux.mp4",
+   "elements": []
+  },
+  {
+   "start": "s72",
+   "type": "photo",
+   "src": "assets/p_rue_poteaux.jpg",
+   "zoom": [
+    1.35,
+    1.2
+   ],
+   "centre": [
+    [
+     0.5,
+     0.7
+    ],
+    [
+     0.5,
+     0.6
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Fils électriques dans une rue de Kyoto · Smiley.toerist, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s73",
+   "type": "photo",
+   "src": "assets/p_tokyo.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s73/w:manque",
+     "text": "ET S’IL EN MANQUE ?",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 130,
+     "r": 1.4
+    },
+    {
+     "type": "source",
+     "text": "Tokyo · David Kernan, CC BY 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s74",
+   "type": "video",
+   "src": "assets/a_seisme.mp4",
+   "elements": []
+  },
+  {
+   "start": "s76",
+   "type": "doc",
+   "src": "assets/r_manque.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s76/w:comptes",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s76/w:comptes",
+     "text": "Il manque 10 millions de kW : 10 gigawatts",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 62,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : ministère japonais de l’Économie (METI), 2011"
+    }
+   ]
+  },
+  {
+   "start": "s77+0.6",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "barres",
+     "at": "s77+0.6",
+     "kicker": "",
+     "title": "Région de Tokyo, à l’heure de pointe",
+     "largeur": 1050,
+     "y": 430,
+     "items": [
+      {
+       "at": "s77+0.65",
+       "label": "Il en faudrait",
+       "value": 41,
+       "unit": " GW",
+       "color": [
+        247,
+        201,
+        72
+       ]
+      },
+      {
+       "at": "s77/w:manquer",
+       "label": "Il y en a",
+       "value": 31,
+       "unit": " GW",
+       "color": [
+        110,
+        193,
+        228
+       ]
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : ministère japonais de l’Économie (METI), 2011"
+    }
+   ]
+  },
+  {
+   "start": "s78",
+   "type": "doc",
+   "src": "assets/r_reacteur.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s78+0.3",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s78+0.3",
+     "text": "1 gigawatt : « un réacteur »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Institut de technologie de Muroran"
+    }
+   ]
+  },
+  {
+   "start": "s79",
+   "type": "video",
+   "src": "assets/a_converti.mp4",
+   "elements": []
+  },
+  {
+   "start": "s82",
+   "type": "video",
+   "src": "assets/a_verres.mp4",
+   "elements": []
+  },
+  {
+   "start": "s86",
+   "type": "video",
+   "src": "assets/a_quartiers.mp4",
+   "elements": []
+  },
+  {
+   "start": "s88",
+   "type": "doc",
+   "src": "assets/r_dix.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s88/w:Dix+0.2",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s88/w:Dix+0.2",
+     "text": "Dix jours en tout",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Agence japonaise des pompiers (FDMA)"
+    }
+   ]
+  },
+  {
+   "start": "s88/w:trois",
+   "type": "doc",
+   "src": "assets/r_trois.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s88/w:heures",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s88/w:heures",
+     "text": "Trois heures maximum",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : ministère japonais de l’Économie (METI), 2011"
+    }
+   ]
+  },
+  {
+   "start": "s89",
+   "type": "doc",
+   "src": "assets/r_tokyo.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s89/w:centre",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s89/w:centre",
+     "text": "Les 23 arrondissements de Tokyo, sauf exceptions",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 62,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : ministère japonais de l’Économie (METI), 2011"
+    }
+   ]
+  },
+  {
+   "start": "s90",
+   "type": "video",
+   "src": "assets/a_boutons.mp4",
+   "elements": []
+  },
+  {
+   "start": "s96",
+   "type": "video",
+   "src": "assets/a_rameurs.mp4",
+   "elements": []
+  },
+  {
+   "start": "s100",
+   "type": "doc",
+   "src": "assets/r_sakuma.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s100/w:mille",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s100/w:mille",
+     "text": "La première du genre au monde",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : J-POWER, station de Sakuma"
+    }
+   ]
+  },
+  {
+   "start": "s101",
+   "type": "photo",
+   "src": "assets/p_shinkansen2.jpg",
+   "zoom": [
+    1.6,
+    2.0
+   ],
+   "centre": [
+    [
+     0.4,
+     0.8
+    ],
+    [
+     0.6,
+     0.82
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s101/w:train",
+     "text": "MÊME LE TRAIN !",
+     "pos": [
+      960,
+      150
+     ],
+     "size": 130,
+     "r": -1.4
+    },
+    {
+     "type": "source",
+     "text": "Shinkansen N700 et mont Fuji · Alpsdake, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s102",
+   "type": "doc",
+   "src": "assets/r_jr.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s102/w:soixante",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s102/w:soixante",
+     "text": "60 hertz sur toute la ligne",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : JR Central, 28 mai 2021"
+    }
+   ]
+  },
+  {
+   "start": "s103",
+   "type": "video",
+   "src": "assets/a_train.mp4",
+   "debut": 7.08,
+   "elements": []
+  },
+  {
+   "start": "s105",
+   "type": "video",
+   "src": "assets/a_debit.mp4",
+   "elements": []
+  },
+  {
+   "start": "s108+0.7",
+   "type": "video",
+   "src": "assets/a_debit.mp4",
+   "debut": 5.62,
+   "elements": []
+  },
+  {
+   "start": "s110",
+   "type": "doc",
+   "src": "assets/r_2031.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s110/w:novembre",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s110/w:novembre",
+     "text": "Novembre 2031",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : OCCTO, septembre 2026"
+    }
+   ]
+  },
+  {
+   "start": "s111",
+   "type": "video",
+   "src": "assets/a_bouton3.mp4",
+   "elements": []
+  },
+  {
+   "start": "s114",
+   "type": "video",
+   "src": "assets/a_kyushu.mp4",
+   "elements": []
+  },
+  {
+   "start": "s116",
+   "type": "doc",
+   "src": "assets/r_kyushu.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s116/w:gouvernement",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s116/w:gouvernement",
+     "text": "13 décembre 1949 : « décision du gouvernement »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 62,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : A. Kajima, école d’ingénieurs de Kitakyushu, 2016"
+    }
+   ]
+  },
+  {
+   "start": "s117",
+   "type": "photo",
+   "src": "assets/p_kyushu.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Mine de Miike, puits Manda, Kyushu · そらみみ (Soramimi), CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s118",
+   "type": "video",
+   "src": "assets/a_payer.mp4",
+   "elements": []
+  },
+  {
+   "start": "s119",
+   "type": "doc",
+   "src": "assets/d_kyuden.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s119/w:juin",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s119/w:juin",
+     "text": "1960 : c’est terminé",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Kyushu Electric Power"
+    }
+   ]
+  },
+  {
+   "start": "s120",
+   "type": "video",
+   "src": "assets/a_kyushu.mp4",
+   "debut": 21.45,
+   "elements": []
+  },
+  {
+   "start": "s122",
+   "type": "video",
+   "src": "assets/a_ile.mp4",
+   "debut": 4.2,
+   "elements": []
+  },
+  {
+   "start": "s123",
+   "type": "doc",
+   "src": "assets/d_kaken_titre.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s124/w:plan",
+     "text": "UN PLAN !",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 200,
+     "r": 1.4,
+     "bg": [
+      228,
+      87,
+      46
+     ],
+     "color": [
+      255,
+      255,
+      255
+     ]
+    }
+   ],
+   "impact": true
+  },
+  {
+   "start": "s125",
+   "type": "video",
+   "src": "assets/a_plan46.mp4",
+   "elements": []
+  },
+  {
+   "start": "s126",
+   "type": "photo",
+   "src": "assets/p_ruines2.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Tokyo, mars 1945 · armée américaine, domaine public"
+    }
+   ]
+  },
+  {
+   "start": "s127",
+   "type": "video",
+   "src": "assets/a_plan46.mp4",
+   "debut": 7.69,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s127/w:même",
+     "text": "AUTANT TOUT REFAIRE !",
+     "pos": [
+      700,
+      930
+     ],
+     "size": 96,
+     "r": -0.7,
+     "bg": [
+      110,
+      193,
+      228
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s128",
+   "type": "video",
+   "src": "assets/a_plan46.mp4",
+   "debut": 10.69,
+   "elements": []
+  },
+  {
+   "start": "s130",
+   "type": "doc",
+   "src": "assets/d_kaken.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s130/w:explique",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s130/w:explique",
+     "text": "« L’argent, le matériel et les bras »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : KAKEN, base japonaise de la recherche"
+    }
+   ]
+  },
+  {
+   "start": "s132",
+   "type": "video",
+   "src": "assets/a_manque.mp4",
+   "debut": 2.19,
+   "elements": []
+  },
+  {
+   "start": "s133+0.4",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s133+0.45",
+     "kicker": "",
+     "title": "Le même bouton",
+     "hauteur": 190,
+     "y": 450,
+     "taille": 60,
+     "premiere": 0.36,
+     "colonnes": [
+      "",
+      "La décision",
+      "Le résultat"
+     ],
+     "lignes": [
+      {
+       "at": "s133+0.5",
+       "cells": [
+        "Une île, Kyushu",
+        "1949",
+        "fini en 1960"
+       ],
+       "fort": true
+      },
+      {
+       "at": "s134-0.3",
+       "cells": [
+        "Tout le pays",
+        "plan de 1946",
+        "jamais appliqué"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s134+0.9",
+   "type": "doc",
+   "src": "assets/d_kakenlast.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s134/w:dernier",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s134/w:dernier",
+     "text": "« Le dernier » plan pour tout le pays",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : KAKEN, base japonaise de la recherche"
+    }
+   ]
+  },
+  {
+   "start": "s135",
+   "type": "photo",
+   "src": "assets/p_ville_pont_aerien.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s135/w:riche",
+     "text": "LE JAPON S’ENRICHIT",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 120,
+     "r": 1.4
+    },
+    {
+     "type": "source",
+     "text": "La ville de Fuji et la rivière · Alpsdake, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s136",
+   "type": "video",
+   "src": "assets/a_usines.mp4",
+   "debut": 2.08,
+   "elements": []
+  },
+  {
+   "start": "s138",
+   "type": "doc",
+   "src": "assets/d_nikkei_titre.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s138",
+     "text": "Mars 2012",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Nikkei, 7 mars 2012"
+    }
+   ]
+  },
+  {
+   "start": "s139/w:lest",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s139/w:lest+0.05",
+     "pos": [
+      560,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s140+0.05",
+     "pos": [
+      1340,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "papier",
+     "at": "s140",
+     "text": "À TON AVIS ?",
+     "pos": [
+      960,
+      130
+     ],
+     "size": 150,
+     "r": -1
+    }
+   ]
+  },
+  {
+   "start": "s141",
+   "type": "doc",
+   "src": "assets/d_nikkei.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s141+0.2",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s141+0.2",
+     "text": "« Environ 10 000 milliards de yens »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Nikkei, 7 mars 2012"
+    }
+   ]
+  },
+  {
+   "start": "s142",
+   "type": "video",
+   "src": "assets/a_facture.mp4",
+   "debut": 2.08,
+   "elements": []
+  },
+  {
+   "start": "s143",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s143+0.05",
+     "kicker": "",
+     "title": "Et par habitant ?",
+     "hauteur": 175,
+     "y": 400,
+     "taille": 58,
+     "premiere": 0.42,
+     "colonnes": [
+      "",
+      ""
+     ],
+     "lignes": [
+      {
+       "at": "s143+0.05",
+       "cells": [
+        "La facture",
+        "58 milliards d’euros"
+       ]
+      },
+      {
+       "at": "s143+0.4",
+       "cells": [
+        "Les habitants",
+        "123 millions"
+       ]
+      },
+      {
+       "at": "s143/w:quatre",
+       "cells": [
+        "Chacun",
+        "plus de 450 euros"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Calcul CurioScope, cours du 24 décembre 2026"
+    }
+   ]
+  },
+  {
+   "start": "s144",
+   "type": "video",
+   "src": "assets/a_facture.mp4",
+   "debut": 7.62,
+   "elements": []
+  },
+  {
+   "start": "s146",
+   "type": "doc",
+   "src": "assets/d_sbs40.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s146+0.3",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s146+0.3",
+     "text": "« Plus de 40 ans »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : SBS News, télévision de Shizuoka"
+    }
+   ]
+  },
+  {
+   "start": "s146/w:quarante",
+   "type": "video",
+   "src": "assets/a_quarante.mp4",
+   "debut": 2.38,
+   "elements": []
+  },
+  {
+   "start": "s147",
+   "type": "photo",
+   "src": "assets/p_pont_entree.jpg",
+   "zoom": [
+    1.25,
+    1.1
+   ],
+   "centre": [
+    [
+     0.6,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s147/w:pourquoi",
+     "text": "ALORS, POURQUOI ?",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 130,
+     "r": -1,
+     "bg": [
+      247,
+      201,
+      72
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Entrée du pont Fujikawa · Alpsdake, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s148",
+   "type": "video",
+   "src": "assets/a_reponse.mp4",
+   "elements": []
+  },
+  {
+   "start": "s151",
+   "type": "photo",
+   "src": "assets/p_pont_large.jpg",
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.45
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s152",
+     "text": "400 MÈTRES",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 150,
+     "r": -1.4
+    },
+    {
+     "type": "source",
+     "text": "Le pont Fujikawa vu de la berge · Alpsdake, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s153/w:mairie",
+   "type": "video",
+   "src": "assets/a_retour.mp4",
+   "debut": 0.0,
+   "elements": []
+  },
+  {
+   "start": "s156",
+   "type": "photo",
+   "src": "assets/p_etiquette_hp.jpg",
+   "zoom": [
+    1.9,
+    2.3
+   ],
+   "centre": [
+    [
+     0.465,
+     0.47
+    ],
+    [
+     0.465,
+     0.486
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s156/w:chargeur",
+     "text": "ET LE TIEN ?",
+     "pos": [
+      960,
+      130
+     ],
+     "size": 130,
+     "r": -1
+    },
+    {
+     "type": "source",
+     "text": "Étiquette d’un chargeur HP · Rjluna2, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s157",
+   "type": "photo",
+   "src": "assets/p_pont_fuji.jpg",
+   "zoom": [
+    1.18,
+    1.0
+   ],
+   "centre": [
+    [
+     0.45,
+     0.3
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s157",
+     "text": "50",
+     "pos": [
+      560,
+      250
+     ],
+     "size": 220,
+     "r": -1,
+     "bg": [
+      110,
+      193,
+      228
+     ]
+    },
+    {
+     "type": "papier",
+     "at": "s157/w:soixante",
+     "text": "60",
+     "pos": [
+      960,
+      250
+     ],
+     "size": 220,
+     "r": -1,
+     "bg": [
+      247,
+      201,
+      72
+     ]
+    },
+    {
+     "type": "papier",
+     "at": "s157/w:deux",
+     "text": "LES DEUX ?",
+     "pos": [
+      1430,
+      250
+     ],
+     "size": 130,
+     "r": -1.4
+    },
+    {
+     "type": "papier",
+     "at": "s158/w:commentaire",
+     "text": "EN COMMENTAIRE",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 130,
+     "r": 1.4
+    },
+    {
+     "type": "source",
+     "text": "Le pont Fujikawa et le mont Fuji · Alpsdake, CC BY-SA 4.0"
+    }
+   ]
+  }
+ ]
+}

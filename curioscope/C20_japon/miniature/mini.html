@@ -1,0 +1,22 @@
+<!doctype html><meta charset=utf-8><style>@font-face{font-family:B;src:url(../../polices/Bricolage-800-etroit.ttf)}*{margin:0;box-sizing:border-box}body{width:1280px;height:720px;overflow:hidden;position:relative;font-family:B;background:#fbf3e2}
+.e{position:absolute;font-size:var(--s);line-height:1;padding:.08em .22em .16em;background:#F7C948;color:#1c1420;transform:rotate(var(--r));box-shadow:0 14px 24px #0007;white-space:nowrap}
+svg,img,.a{position:absolute}</style><body><script>
+const V=location.hash.slice(1),b=document.body,H=h=>b.insertAdjacentHTML('beforeend',h);
+let g=7;const rnd=()=>(g=(g*16807)%2147483647)/2147483647;
+const dech=(x0,x1,n=46,j=9)=>Array.from({length:n+1},(_,i)=>[x0+(x1-x0)*i/n+(rnd()-.5)*2*j,-20+760*i/n]);
+function FIL(){const d='M 1180 470 C 1190 600 1150 676 1080 668 C 1040 663 1020 644 975 638';
+ H(`<svg width=1280 height=720><defs><linearGradient id=F x1=0 y1=0 x2=0 y2=1><stop stop-color=#4b464f /><stop offset=.35 stop-color=#231f26 /><stop offset=1 stop-color=#0c0a0e /></linearGradient><linearGradient id=M x1=0 y1=0 x2=0 y2=1><stop stop-color=#fff6d2 /><stop offset=.45 stop-color=#d9b356 /><stop offset=1 stop-color=#7d5a1c /></linearGradient><filter id=q filterUnits=userSpaceOnUse x=-400 y=-400 width=1800 height=1400><feDropShadow dx=4 dy=16 stdDeviation=9 flood-opacity=.5 /></filter></defs>
+ <g filter=url(#q) fill=none stroke-linecap=round><path d="${d}" stroke=#141116 stroke-width=30 /><path d="${d}" stroke=#4a454e stroke-width=9 transform="translate(-3 -7)"/></g>
+ <g filter=url(#q) transform="translate(975 638) rotate(6) scale(.95)"><g stroke=#0a080b stroke-width=2><path d="M6 -16 L-24 -24 L-24 24 L6 16 Z" fill=url(#F) /><path d="M-22 -44 Q-28 -50 -40 -50 L-104 -58 Q-116 -58 -116 -46 L-116 46 Q-116 58 -104 58 L-40 50 Q-28 50 -22 44 Z" fill=url(#F) /></g><path d="M-44 -30 V30 M-60 -32 V32 M-76 -34 V34" stroke=#0a080b stroke-width=5 /><path d="M-41 -30 V30 M-57 -32 V32 M-73 -34 V34" stroke=#57515c stroke-width=2 />
+ <g stroke=#6b4d18 stroke-width=1.5><path d="M-116 -40 L-196 -40 L-204 -34 L-204 -22 L-196 -16 L-116 -16 Z" fill=url(#M) /><path d="M-116 16 L-196 16 L-204 22 L-204 34 L-196 40 L-116 40 Z" fill=url(#M) /></g><circle cx=-186 cy=-28 r=5 fill=#5b3f12 /><circle cx=-186 cy=28 r=5 fill=#5b3f12 /></g></svg>`)}
+if(V[0]=='A'&&V!='A4'){ // deux réveils identiques, une déchirure entre les deux
+ const L=dech(690,604),pt=L.map(p=>p.join()).join(' '),W=V=='A3'?985:1040,T=V=='A3'?-74:-98,f='filter:contrast(1.08) saturate(1.1) brightness(1.08) drop-shadow(0 26px 18px #0008)';
+ const pap='<filter id=p><feTurbulence baseFrequency=".8 .06" numOctaves=3 seed=4 /><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .16 0"/><feComposite in2=SourceGraphic operator=in /><feBlend in2=SourceGraphic mode=multiply /></filter>';
+ H(`<svg width=1280 height=720><defs>${pap}</defs><rect width=1280 height=720 fill=#F7C948 filter=url(#p) /></svg>`);
+ H(`<img src=h41.png style="width:${W}px;left:${V=='A3'?-64:-90}px;top:${T}px;transform:rotate(-12deg);${f}">`);
+ H(`<svg width=1280 height=720 style="filter:drop-shadow(-8px 0 10px #0009)"><polygon points="${L.map(p=>[p[0]-22+rnd()*8,p[1]].join()).join(' ')} 1300,740 1300,-20" fill=#fffaf0 /><polygon points="${pt} 1300,740 1300,-20" fill=#6EC1E4 filter=url(#p) /></svg>`);
+ if(V=='A2')FIL();
+ H(`<div class=a style="inset:0;clip-path:polygon(${L.map(p=>p[0]+'px '+p[1]+'px').join()},1300px 740px,1300px -20px)"><img src=h29.png style="width:${W}px;left:${V=='A3'?520:500}px;top:${T}px;transform:rotate(-12deg);${f}"></div>`);
+ const t={A1:['VOISINS !',160],A2:['QUI A RAISON ?',118],A3:['QUI A RAISON ?',118]}[V];
+ H(`<div class=e style="--s:${t[1]}px;--r:-3deg;left:${44}px;bottom:26px;background:#fbf3e2">${t[0]}</div>`)}
+</script>

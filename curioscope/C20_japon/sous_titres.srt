@@ -1,0 +1,683 @@
+1
+00:00:00,577 --> 00:00:03,077
+Au Japon, tu traverses ce pont…
+
+2
+00:00:03,077 --> 00:00:05,342
+et l'électricité n'est plus la même.
+
+3
+00:00:05,412 --> 00:00:08,947
+Pourtant, c'est la même ville : Fuji, comme le volcan.
+
+4
+00:00:09,028 --> 00:00:12,259
+Une télé locale en a fait son titre : une seule ville, « deux
+
+5
+00:00:12,259 --> 00:00:13,716
+sortes d'électricité ».
+
+6
+00:00:13,838 --> 00:00:16,450
+Pourquoi le Japon a deux électricités ?
+
+7
+00:00:16,830 --> 00:00:20,484
+La réponse habituelle tient en une phrase : Tokyo a acheté ses
+
+8
+00:00:20,484 --> 00:00:22,980
+machines en Allemagne, Osaka en Amérique.
+
+9
+00:00:23,291 --> 00:00:24,291
+C'est vrai.
+
+10
+00:00:24,291 --> 00:00:27,650
+Mais ça, c'est le début de l'histoire, il y a 130 ans !
+
+11
+00:00:27,650 --> 00:00:29,749
+Ça ne dit pas pourquoi ça dure encore.
+
+12
+00:00:29,925 --> 00:00:32,963
+Parce qu'entre-temps, sur une île entière, les Japonais ont
+
+13
+00:00:32,963 --> 00:00:34,156
+réglé le problème.
+
+14
+00:00:34,156 --> 00:00:36,460
+Alors, pourquoi pas sur le reste du pays ?
+
+15
+00:00:37,004 --> 00:00:38,615
+Regarde l'étiquette d'un chargeur.
+
+16
+00:00:38,773 --> 00:00:39,927
+Le tien est trop loin ?
+
+17
+00:00:39,927 --> 00:00:40,692
+Prends celui-là.
+
+18
+00:00:41,004 --> 00:00:42,231
+C'est écrit tout petit.
+
+19
+00:00:42,542 --> 00:00:45,154
+Cherche deux lettres, un H et un Z.
+
+20
+00:00:45,388 --> 00:00:47,385
+Et lis les chiffres juste devant.
+
+21
+00:00:49,486 --> 00:00:50,896
+50 et 60 ?
+
+22
+00:00:50,896 --> 00:00:52,943
+Alors ton chargeur accepte les deux Japon.
+
+23
+00:00:53,332 --> 00:00:56,174
+H, Z, ça se lit hertz.
+
+24
+00:00:56,255 --> 00:00:59,559
+C'est le nombre d'allers-retours que fait le courant en une seconde.
+
+25
+00:00:59,669 --> 00:01:03,554
+À Paris, à Dakar, à Abidjan, il en fait 50.
+
+26
+00:01:03,554 --> 00:01:04,627
+À Tokyo aussi.
+
+27
+00:01:04,669 --> 00:01:06,708
+Mais à Osaka, 60.
+
+28
+00:01:06,708 --> 00:01:08,182
+À Tahiti aussi, tiens.
+
+29
+00:01:08,182 --> 00:01:11,208
+Sauf qu'entre Paris et Tahiti, il y a deux océans.
+
+30
+00:01:11,208 --> 00:01:12,050
+Pas un pont.
+
+31
+00:01:12,212 --> 00:01:13,208
+Et ça s'entend.
+
+32
+00:01:13,365 --> 00:01:14,285
+Tends l'oreille.
+
+33
+00:01:14,365 --> 00:01:19,208
+Voici, reconstitué, le bruit d'un transformateur branché sur du 50.
+
+34
+00:01:20,917 --> 00:01:22,529
+Et sur du 60.
+
+35
+00:01:24,516 --> 00:01:27,589
+D'habitude, ces deux chiffres servent quand on change de pays.
+
+36
+00:01:27,824 --> 00:01:30,782
+Au Japon, ils peuvent servir en changeant de trottoir.
+
+37
+00:01:30,824 --> 00:01:32,359
+Enfin, de rive.
+
+38
+00:01:32,826 --> 00:01:35,437
+Dix de plus, est-ce que ça compte vraiment ?
+
+39
+00:01:35,595 --> 00:01:37,899
+Prends deux vieilles horloges, le même modèle.
+
+40
+00:01:38,134 --> 00:01:40,014
+Branchées au mur, pas à pile !
+
+41
+00:01:40,134 --> 00:01:42,787
+Celles-là avancent en comptant les allers-retours du courant,
+
+42
+00:01:42,787 --> 00:01:44,108
+comme on compte ses pas.
+
+43
+00:01:44,108 --> 00:01:45,976
+Toutes les deux sont faites pour 50.
+
+44
+00:01:46,147 --> 00:01:48,416
+Imagine : une sur chaque rive.
+
+45
+00:01:48,416 --> 00:01:49,339
+Il est midi.
+
+46
+00:01:49,339 --> 00:01:50,066
+Partez !
+
+47
+00:01:55,326 --> 00:01:58,749
+Une heure plus tard, à l'est du pont, il est 13 h.
+
+48
+00:01:58,749 --> 00:02:01,014
+À l'ouest… 13 h 12.
+
+49
+00:02:02,052 --> 00:02:04,471
+Douze minutes de trop, à chaque heure.
+
+50
+00:02:04,513 --> 00:02:07,629
+Au bout de cinq jours, elle a un jour entier d'avance.
+
+51
+00:02:07,629 --> 00:02:10,125
+Et ses aiguilles retombent pile sur la bonne heure !
+
+52
+00:02:10,396 --> 00:02:13,473
+Ça, c'est un calcul, pas une expérience filmée.
+
+53
+00:02:13,473 --> 00:02:16,396
+Mais une compagnie d'électricité japonaise prévient vraiment
+
+54
+00:02:16,396 --> 00:02:18,012
+ses clients qui déménagent.
+
+55
+00:02:18,012 --> 00:02:21,550
+Horloge électrique, machine à laver, micro-ondes : de l'autre
+
+56
+00:02:21,550 --> 00:02:23,896
+côté, il faut parfois changer une pièce.
+
+57
+00:02:23,896 --> 00:02:28,627
+D'où ce petit levier, sous un vieux réveil japonais. 60, 50.
+
+58
+00:02:28,627 --> 00:02:31,008
+Tu passes le pont, tu bascules le levier.
+
+59
+00:02:31,273 --> 00:02:33,038
+Ça t'est peut-être arrivé aussi.
+
+60
+00:02:33,119 --> 00:02:37,619
+En mars 2018, dans 25 pays d'Europe, dont la France, des fours
+
+61
+00:02:37,619 --> 00:02:40,991
+et des radios-réveils avaient presque six minutes de retard.
+
+62
+00:02:40,991 --> 00:02:44,658
+Pendant des semaines, le courant avait battu à peine trop lentement.
+
+63
+00:02:44,658 --> 00:02:45,962
+Et le four comptait.
+
+64
+00:02:46,415 --> 00:02:48,300
+Une horloge, ça se règle.
+
+65
+00:02:48,300 --> 00:02:50,236
+Mais toutes les machines d'un pays ?
+
+66
+00:02:50,236 --> 00:02:53,338
+Et au début, au Japon, il n'y avait pas deux rythmes, il y en
+
+67
+00:02:53,338 --> 00:02:54,492
+avait plus.
+
+68
+00:02:54,492 --> 00:02:56,454
+Osaka démarre à 125.
+
+69
+00:02:56,454 --> 00:02:59,377
+À Tokyo, on verra du 25, pour les tramways.
+
+70
+00:02:59,377 --> 00:03:01,488
+Chacun choisit son rythme dans son coin.
+
+71
+00:03:01,670 --> 00:03:04,939
+Puis les machines allemandes arrivent à Tokyo, les américaines
+
+72
+00:03:04,939 --> 00:03:05,743
+à Osaka.
+
+73
+00:03:06,055 --> 00:03:09,513
+Et chaque réseau s'étend autour de sa ville, avec son rythme.
+
+74
+00:03:09,692 --> 00:03:12,423
+Tokyo et Osaka sont à 500 kilomètres.
+
+75
+00:03:12,423 --> 00:03:15,077
+À l'époque, qui aurait imaginé que les deux réseaux se
+
+76
+00:03:15,077 --> 00:03:16,227
+toucheraient un jour ?
+
+77
+00:03:16,504 --> 00:03:17,423
+C'est arrivé.
+
+78
+00:03:17,658 --> 00:03:21,192
+Et ma carte est trop propre : la vraie limite zigzague.
+
+79
+00:03:21,350 --> 00:03:26,158
+À Sakae, un village de montagne, un poteau porte la marque 50 hertz.
+
+80
+00:03:26,158 --> 00:03:29,115
+Deux ou trois poteaux plus loin, c'est écrit 60.
+
+81
+00:03:29,372 --> 00:03:32,445
+Tant que chaque côté a assez de courant, on fait avec.
+
+82
+00:03:32,757 --> 00:03:34,907
+Jusqu'au jour où un côté en manque.
+
+83
+00:03:35,564 --> 00:03:39,907
+Le 11 mars 2011, un séisme, puis un tsunami.
+
+84
+00:03:40,026 --> 00:03:42,714
+Dans l'est du pays, des centrales s'arrêtent.
+
+85
+00:03:43,074 --> 00:03:45,916
+Pour la région de Tokyo, l'État fait ses comptes.
+
+86
+00:03:45,997 --> 00:03:49,147
+À l'heure où tout le monde allume, il va manquer dix gigawatts.
+
+87
+00:03:49,305 --> 00:03:51,378
+En gros, dix réacteurs nucléaires.
+
+88
+00:03:51,689 --> 00:03:53,993
+À l'ouest, il reste du courant à partager.
+
+89
+00:03:54,228 --> 00:03:55,882
+Mais il bat à 60.
+
+90
+00:03:55,882 --> 00:03:59,455
+Pour passer, il doit être converti, dans des stations spéciales.
+
+91
+00:03:59,636 --> 00:04:01,632
+Un verre, c'est un gigawatt.
+
+92
+00:04:01,789 --> 00:04:02,786
+Il en manque dix.
+
+93
+00:04:03,020 --> 00:04:06,093
+Et voilà ce que le passage entre les deux moitiés peut verser.
+
+94
+00:04:06,853 --> 00:04:08,080
+Un seul verre.
+
+95
+00:04:09,184 --> 00:04:12,949
+Alors, autour de Tokyo, on coupe le courant secteur par secteur.
+
+96
+00:04:13,184 --> 00:04:16,411
+À Dakar ou à Abidjan, ça s'appelle un délestage.
+
+97
+00:04:16,491 --> 00:04:19,030
+Dix jours en tout, sur deux semaines, et trois heures au
+
+98
+00:04:19,030 --> 00:04:20,607
+maximum à chaque fois.
+
+99
+00:04:20,607 --> 00:04:24,103
+Le centre de la capitale, lui, est presque entièrement épargné.
+
+100
+00:04:24,648 --> 00:04:26,337
+Comment faire pour que ça n'arrive plus ?
+
+101
+00:04:26,648 --> 00:04:27,952
+Il y a trois boutons.
+
+102
+00:04:28,033 --> 00:04:30,683
+Un : tu branches les deux moitiés ensemble.
+
+103
+00:04:30,802 --> 00:04:33,648
+Deux : tu convertis le courant au passage.
+
+104
+00:04:33,648 --> 00:04:36,187
+Trois : le même rythme pour tout le monde.
+
+105
+00:04:36,187 --> 00:04:37,490
+Tu appuies sur lequel ?
+
+106
+00:04:39,111 --> 00:04:40,414
+Le premier ?
+
+107
+00:04:40,418 --> 00:04:43,457
+Imagine deux rameurs dans la même barque, un à 50 coups,
+
+108
+00:04:43,457 --> 00:04:45,034
+l'autre à 60.
+
+109
+00:04:45,034 --> 00:04:48,111
+Chacun tire l'autre, et les sécurités coupent tout.
+
+110
+00:04:48,111 --> 00:04:49,184
+Mauvais bouton.
+
+111
+00:04:49,342 --> 00:04:54,415
+Le deuxième, le Japon s'en sert depuis 1965, dans la station de Sakuma.
+
+112
+00:04:54,727 --> 00:04:58,061
+Même le train rapide entre Tokyo et Osaka en a besoin.
+
+113
+00:04:58,061 --> 00:05:01,804
+Ses moteurs reçoivent du 60 hertz d'un bout à l'autre de la ligne.
+
+114
+00:05:01,804 --> 00:05:05,035
+Alors, à l'est, la compagnie de train convertit le courant
+
+115
+00:05:05,035 --> 00:05:06,338
+avant de s'en servir.
+
+116
+00:05:06,506 --> 00:05:07,387
+Ça marche.
+
+117
+00:05:07,429 --> 00:05:09,887
+Mais tu as vu le débit : un verre.
+
+118
+00:05:09,890 --> 00:05:11,233
+Aujourd'hui, deux.
+
+119
+00:05:11,275 --> 00:05:12,271
+Bientôt trois.
+
+120
+00:05:12,352 --> 00:05:13,656
+Enfin, bientôt…
+
+121
+00:05:13,967 --> 00:05:15,813
+C'était prévu pour 2028.
+
+122
+00:05:15,813 --> 00:05:18,887
+Aux dernières nouvelles, ce sera novembre 2031.
+
+123
+00:05:19,145 --> 00:05:20,680
+Reste le troisième bouton.
+
+124
+00:05:20,914 --> 00:05:22,641
+Tu te souviens de l'île du début ?
+
+125
+00:05:22,684 --> 00:05:24,295
+C'est celui-là qu'elle a choisi.
+
+126
+00:05:24,646 --> 00:05:26,873
+Kyushu, la grande île du sud.
+
+127
+00:05:27,185 --> 00:05:28,877
+Elle aussi avait deux rythmes.
+
+128
+00:05:28,877 --> 00:05:33,873
+En décembre 1949, le gouvernement décide : tout à 60.
+
+129
+00:05:34,001 --> 00:05:37,651
+Il faut passer partout, changer des machines, en régler d'autres.
+
+130
+00:05:37,693 --> 00:05:40,770
+La facture est partagée entre la compagnie d'électricité, les
+
+131
+00:05:40,770 --> 00:05:42,920
+usines, les mines et l'État.
+
+132
+00:05:43,054 --> 00:05:46,092
+Le chantier finit en juin 1960.
+
+133
+00:05:46,092 --> 00:05:48,400
+Plus de dix ans, pour une île.
+
+134
+00:05:48,400 --> 00:05:50,665
+Mais son réseau n'a plus qu'un seul rythme.
+
+135
+00:05:51,306 --> 00:05:53,409
+Alors, pourquoi pas le reste ?
+
+136
+00:05:53,409 --> 00:05:54,460
+En fait…
+
+137
+00:05:54,460 --> 00:05:55,687
+il y avait un plan.
+
+138
+00:05:56,149 --> 00:06:00,418
+On revient presque quatre ans plus tôt : mars 1946.
+
+139
+00:06:00,418 --> 00:06:03,761
+Le Japon sort de la guerre, ses villes sont à reconstruire.
+
+140
+00:06:03,841 --> 00:06:06,812
+Quitte à tout refaire, autant tout refaire au même rythme !
+
+141
+00:06:06,841 --> 00:06:10,453
+Une commission propose un seul rythme, pour le pays entier.
+
+142
+00:06:10,626 --> 00:06:12,391
+Il n'a jamais été appliqué.
+
+143
+00:06:12,472 --> 00:06:15,780
+Une recherche de l'université de Tokyo explique pourquoi.
+
+144
+00:06:15,780 --> 00:06:17,972
+Le pays réclame du courant tout de suite.
+
+145
+00:06:17,972 --> 00:06:22,164
+Et il manque trois choses : l'argent, le matériel et les bras.
+
+146
+00:06:22,164 --> 00:06:25,126
+Pour une île, on y arrivera, en plus de dix ans.
+
+147
+00:06:25,126 --> 00:06:27,776
+Pour tout le pays, ce plan restera le dernier.
+
+148
+00:06:28,133 --> 00:06:30,206
+Après, le Japon devient riche.
+
+149
+00:06:30,210 --> 00:06:32,590
+Il construit des usines, il s'équipe.
+
+150
+00:06:32,671 --> 00:06:35,437
+Et tout ce qu'il branche, il faudrait le changer un jour.
+
+151
+00:06:35,602 --> 00:06:40,483
+En 2012, un an après les coupures, le ministère ressort la calculatrice.
+
+152
+00:06:40,602 --> 00:06:42,499
+Combien pour mettre l'est à 60 ?
+
+153
+00:06:42,499 --> 00:06:43,444
+À ton avis ?
+
+154
+00:06:44,777 --> 00:06:46,619
+10 000 milliards de yens.
+
+155
+00:06:46,854 --> 00:06:49,008
+Près de 58 milliards d'euros.
+
+156
+00:06:49,008 --> 00:06:52,392
+Plus de 450 euros par habitant, bébés compris.
+
+157
+00:06:52,392 --> 00:06:55,777
+Et ça, c'est seulement le matériel des compagnies d'électricité.
+
+158
+00:06:55,777 --> 00:06:58,081
+Les usines et les maisons ne sont pas dans le prix.
+
+159
+00:06:58,249 --> 00:07:02,091
+Pour les centrales seules, on parle de plus de quarante ans de travaux.
+
+160
+00:07:02,637 --> 00:07:07,017
+Voilà, comme je le comprends, pourquoi le Japon a encore deux électricités.
+
+161
+00:07:07,098 --> 00:07:09,867
+Le bon moment, c'était juste après la guerre, quand il y avait
+
+162
+00:07:09,867 --> 00:07:11,290
+moins de choses à changer.
+
+163
+00:07:11,290 --> 00:07:13,252
+Sauf que le pays n'avait pas les moyens.
+
+164
+00:07:13,252 --> 00:07:16,094
+Et quand il les a eus, il avait déjà tout branché.
+
+165
+00:07:16,836 --> 00:07:19,182
+Reviens sur le pont. 400 mètres.
+
+166
+00:07:19,182 --> 00:07:22,836
+De chaque côté, c'est la même mairie, et la même prise dans le mur.
+
+167
+00:07:22,836 --> 00:07:24,336
+Ton téléphone ne verra rien.
+
+168
+00:07:24,336 --> 00:07:26,063
+La vieille horloge, si.
+
+169
+00:07:26,527 --> 00:07:28,373
+Et ton chargeur, il dit quoi ?
+
+170
+00:07:28,373 --> 00:07:30,784
+50, 60, ou les deux ?
+
+171
+00:07:30,784 --> 00:07:32,985
+Écris-le en commentaire, avec ton pays.
