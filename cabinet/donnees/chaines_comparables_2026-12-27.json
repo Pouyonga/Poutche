@@ -1,0 +1,393 @@
+{
+ "releve": "2026-12-27, pages publiques YouTube (page A propos et onglet Videos)",
+ "note": "vues arrondies par YouTube ; vues totales Shorts compris ; chaines trouvees par recherche, donc survivantes ; 1 abonne = chiffres peu parlants",
+ "chaines": {
+  "brandeofr": {
+   "abonnes": 3950,
+   "vues": 1838291,
+   "videos": "23 vidéos",
+   "debut": "Actif depuis le 18 sept. 2026",
+   "vues_par_abonne": 465
+  },
+  "CMercadal": {
+   "abonnes": 69100,
+   "vues": 11265200,
+   "videos": "47 vidéos",
+   "debut": "Actif depuis le 14 oct. 2024",
+   "vues_par_abonne": 163
+  },
+  "Thibaut-Dcode": {
+   "abonnes": 95700,
+   "vues": 16840746,
+   "videos": "88 vidéos",
+   "debut": "Actif depuis le 10 mars 2025",
+   "vues_par_abonne": 176
+  },
+  "Food_Story": {
+   "abonnes": 475000,
+   "vues": 220613091,
+   "videos": "2 506 vidéos",
+   "debut": "Actif depuis le 13 nov. 2015",
+   "vues_par_abonne": 464
+  },
+  "marque-documentaires": {
+   "abonnes": 95000,
+   "vues": 48118101,
+   "videos": "277 vidéos",
+   "debut": "Actif depuis le 28 nov. 2022",
+   "vues_par_abonne": 507
+  },
+  "veriteconsommation": {
+   "abonnes": 2800,
+   "vues": 1025906,
+   "videos": "215 vidéos",
+   "debut": "Actif depuis le 29 août 2026",
+   "vues_par_abonne": 366
+  },
+  "MondeCapital": {
+   "abonnes": 199,
+   "vues": 89774,
+   "videos": "17 vidéos",
+   "debut": "Actif depuis le 8 août 2021",
+   "vues_par_abonne": 451
+  },
+  "MarqueDéposée-x7g": {
+   "abonnes": 14,
+   "vues": 5881,
+   "videos": "10 vidéos",
+   "debut": "Actif depuis le 10 nov. 2026",
+   "vues_par_abonne": 420
+  },
+  "LaVéritédesMarques": {
+   "abonnes": 2250,
+   "vues": 403103,
+   "videos": "25 vidéos",
+   "debut": "Actif depuis le 13 nov. 2026",
+   "vues_par_abonne": 179
+  },
+  "MarquesPerdues": {
+   "abonnes": 1,
+   "vues": 326,
+   "videos": "2 vidéos",
+   "debut": "Actif depuis le 16 déc. 2026",
+   "vues_par_abonne": 326
+  },
+  "DossierEmpireFR": {
+   "abonnes": 1,
+   "vues": 93,
+   "videos": "5 vidéos",
+   "debut": "Actif depuis le 22 oct. 2024",
+   "vues_par_abonne": 93
+  },
+  "CapitaleLucide": {
+   "abonnes": 40,
+   "vues": 4040,
+   "videos": "23 vidéos",
+   "debut": "Actif depuis le 17 janv. 2026",
+   "vues_par_abonne": 101
+  },
+  "CapitalSecretV": {
+   "abonnes": 12,
+   "vues": 597,
+   "videos": "4 vidéos",
+   "debut": "Actif depuis le 15 déc. 2026",
+   "vues_par_abonne": 50
+  },
+  "LaCourbeHistoires": {
+   "abonnes": 7,
+   "vues": 5403,
+   "videos": "18 vidéos",
+   "debut": "Actif depuis le 14 déc. 2026",
+   "vues_par_abonne": 772
+  },
+  "MarquesEnChute": {
+   "abonnes": 2,
+   "vues": 526,
+   "videos": "9 vidéos",
+   "debut": "Actif depuis le 25 nov. 2026",
+   "vues_par_abonne": 263
+  },
+  "LaChute0": {
+   "abonnes": 66,
+   "vues": 17524,
+   "videos": "9 vidéos",
+   "debut": "Actif depuis le 25 nov. 2026",
+   "vues_par_abonne": 266
+  },
+  "BilansEtChutes": {
+   "abonnes": 1,
+   "vues": 10,
+   "videos": "2 vidéos",
+   "debut": "Actif depuis le 20 déc. 2026",
+   "vues_par_abonne": 10
+  },
+  "LeBilanConso": {
+   "abonnes": 1300,
+   "vues": 112970,
+   "videos": "56 vidéos",
+   "debut": "Actif depuis le 4 févr. 2026",
+   "vues_par_abonne": 87
+  },
+  "Margenette-g2k": {
+   "abonnes": 7,
+   "vues": 157,
+   "videos": "3 vidéos",
+   "debut": "Actif depuis le 14 févr. 2025",
+   "vues_par_abonne": 22
+  },
+  "dsteel3493": {
+   "abonnes": 2,
+   "vues": 1114,
+   "videos": "5 vidéos",
+   "debut": "Actif depuis le 16 juin 2018",
+   "vues_par_abonne": 557
+  },
+  "lenversdelempireofficiel": {
+   "abonnes": 10,
+   "vues": 2258,
+   "videos": "6 vidéos",
+   "debut": "Actif depuis le 9 nov. 2023",
+   "vues_par_abonne": 226
+  },
+  "TensionUtile": {
+   "abonnes": 20,
+   "vues": 4881,
+   "videos": "21 vidéos",
+   "debut": "Actif depuis le 29 nov. 2026",
+   "vues_par_abonne": 244
+  },
+  "fluxtendu": {
+   "abonnes": 39,
+   "vues": 5186,
+   "videos": "13 vidéos",
+   "debut": "Actif depuis le 26 mai 2018",
+   "vues_par_abonne": 133
+  },
+  "francejadis": {
+   "abonnes": 1090,
+   "vues": 694654,
+   "videos": "28 vidéos",
+   "debut": "Actif depuis le 31 janv. 2019",
+   "vues_par_abonne": 637
+  },
+  "A-DECOUVERT": {
+   "abonnes": 60500,
+   "vues": 26348158,
+   "videos": "477 vidéos",
+   "debut": "Actif depuis le 1 juin 2023",
+   "vues_par_abonne": 436
+  },
+  "defilenquestion": {
+   "abonnes": 234,
+   "vues": 10333,
+   "videos": "12 vidéos",
+   "debut": "Actif depuis le 3 sept. 2026",
+   "vues_par_abonne": 44
+  },
+  "LeFinancierSardonique": {
+   "abonnes": 384,
+   "vues": 414254,
+   "videos": "726 vidéos",
+   "debut": "Actif depuis le 6 févr. 2026",
+   "vues_par_abonne": 1079
+  },
+  "Yohansenmele": {
+   "abonnes": 263,
+   "vues": 136744,
+   "videos": "13 vidéos",
+   "debut": "Actif depuis le 28 oct. 2026",
+   "vues_par_abonne": 520
+  },
+  "l_emancipatrice": {
+   "abonnes": 19100,
+   "vues": 3174326,
+   "videos": "182 vidéos",
+   "debut": "Actif depuis le 18 avr. 2025",
+   "vues_par_abonne": 166
+  },
+  "EnversDuBusinessFR": {
+   "abonnes": 6,
+   "vues": 1415,
+   "videos": "10 vidéos",
+   "debut": "Actif depuis le 12 oct. 2025",
+   "vues_par_abonne": 236
+  }
+ },
+ "cohorte": {
+  "BilansEtChutes": [
+   1,
+   9
+  ],
+  "CapitalSecretV": [
+   3,
+   7,
+   110
+  ],
+  "CapitaleLucide": [
+   2,
+   162,
+   21,
+   179,
+   42,
+   42,
+   52,
+   288,
+   814,
+   182,
+   52,
+   178,
+   1400,
+   131,
+   43,
+   11,
+   9,
+   11,
+   250,
+   20,
+   57,
+   13,
+   63
+  ],
+  "DossierEmpireFR": [
+   13,
+   26,
+   16,
+   12,
+   26
+  ],
+  "LaChute0": [
+   382,
+   923,
+   3400,
+   3100,
+   1400,
+   221,
+   6500,
+   623,
+   919
+  ],
+  "LaCourbeHistoires": [
+   5,
+   410,
+   17,
+   140
+  ],
+  "Margenette-g2k": [
+   35,
+   5,
+   117
+  ],
+  "MarqueDéposée-x7g": [
+   78,
+   23,
+   104,
+   276,
+   2800,
+   136,
+   225,
+   1800,
+   179,
+   322
+  ],
+  "MarquesEnChute": [
+   41,
+   206,
+   59,
+   29,
+   19,
+   44,
+   41,
+   54
+  ],
+  "MarquesPerdues": [
+   134,
+   195
+  ],
+  "MondeCapital": [
+   409,
+   58000,
+   1300,
+   58,
+   170,
+   706,
+   2400,
+   498,
+   343,
+   322,
+   33000,
+   1900,
+   455,
+   249,
+   87,
+   426,
+   572
+  ],
+  "TensionUtile": [
+   13,
+   294,
+   97,
+   43,
+   62,
+   23,
+   3,
+   37
+  ],
+  "Brandeo": [
+   2500,
+   1900,
+   3900,
+   1100,
+   31000,
+   88000,
+   17000,
+   164000,
+   65000,
+   11000,
+   2100,
+   156000,
+   8500,
+   80000,
+   10000,
+   151000,
+   57000,
+   10000,
+   38000,
+   94000,
+   813000,
+   13000,
+   13000
+  ],
+  "defilenquestion": [
+   3800,
+   87,
+   104
+  ],
+  "dsteel3493": [
+   39,
+   41,
+   8,
+   137,
+   891
+  ],
+  "fluxtendu": [
+   41,
+   113,
+   89,
+   1400,
+   393,
+   291,
+   618,
+   117,
+   250,
+   527
+  ],
+  "lenversdelempireofficiel": [
+   257,
+   424,
+   136,
+   227,
+   789,
+   480
+  ]
+ }
+}
