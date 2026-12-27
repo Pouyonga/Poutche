@@ -1,0 +1,15 @@
+# Faits de la vidéo 18 et preuves (relevés le 27 décembre 2026)
+- 138 noms, 106 pays de l'ONU présents, 87 absents, Afrique 13 sur 54 : `sources/listes.py` (à relancer la veille), https://support.google.com/youtube/answer/7101720
+- 109 marchés publicitaires ; 191 pays de l'ONU sur 193 ont la même réponse dans les deux listes (exceptions : Biélorussie, Papouasie-Nouvelle-Guinée) : https://support.google.com/youtube/answer/1342206
+- 28 territoires présents seulement dans la 1re liste : 9 français, 10 britanniques, 4 américains, 2 danois, Aruba, Norfolk, Svalbard ; tous rattachés à un pays présent dans les deux. Le 29e nom est le Sahara occidental (statut disputé, écrit à l'écran seulement). Porto Rico, Hong Kong et Taïwan sont dans les deux.
+- « YouTube n'a pas souhaité faire de commentaire » : RTBF, 17 juin 2026.
+- 8 000 heures à partir du 1er février 2027 (4 000 avant) : https://support.google.com/youtube/answer/12843009
+- Paiements : https://support.google.com/adsense/answer/1714397?hl=en (Monaco, colonnes YouTube : Check Yes, EFT Yes, Wire No : dire « transfert électronique », jamais « virement »)
+- Diego Garcia, environ 2 000 personnes : https://www.biot.gov.io/about/ . Norfolk 2 188 (recensement 2021). Éthiopie 135,5 millions (Banque mondiale 2025).
+- Himra : BeNews 16/09/2026, Pulse 17/09/2026. Créatrice rwandaise : allafrica.com, janvier 2026. Coup du marteau : SenePlus 6/10/2026 d'après Le Monde du 5/10. Jersey : Bailiwick Express, 12 mars 2026.
+- 2013 : africa.googleblog.com ; 2015 : blog.google (Tanzanie, Zimbabwe). Ministre : Sika Finance, 11/12/2026.
+- Monaco, PIB par habitant 312 317 $ en 2025, première valeur publiée : Banque mondiale, NY.GDP.PCAP.CD
+- Sénégal, Nigeria, Afrique du Sud : revenus par mille vues très différents, SenePlus 6/10/2026 (même article).
+- Chine : https://freedomhouse.org/country/china/freedom-net/2025 ; Iran : https://filter.watch/english/2025/02/12/youtube-irans-digital-battleground-for-free-expression/ (à revérifier la veille)
+- Diego Garcia : souveraineté revendiquée par Maurice, traité signé en mai 2025 (l'écrire à l'écran). Taïwan : dans les deux listes, hors compte ONU.
+- À revérifier la veille : les deux listes, l'Iran, la ministre Françoise Remarck en poste, le seuil de 8 000 heures.

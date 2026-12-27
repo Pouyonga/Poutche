@@ -1,0 +1,16 @@
+# Relevé et recompte des deux listes officielles de YouTube. Usage : python3 listes.py   (à relancer la veille de la sortie)
+# Écrit listes.json ; s'arrête avec une alerte si un chiffre dit dans la vidéo a changé.
+import re,html,json,urllib.request
+A="Afghanistan|Albania|Andorra|Angola|Antigua and Barbuda|Bahamas|Barbados|Belize|Benin|Bhutan|Belarus|Botswana|Brunei|Burkina Faso|Burundi|Cameroon|Cape Verde|Central African Republic|China|Comoros|Congo|DR Congo|North Korea|Ivory Coast|Cuba|Djibouti|Dominica|Eritrea|Eswatini|Ethiopia|Fiji|Gabon|Gambia|Grenada|Guinea|Guinea-Bissau|Equatorial Guinea|Guyana|Haiti|Iran|Kyrgyzstan|Kiribati|Lesotho|Liberia|Madagascar|Malawi|Maldives|Mali|Marshall Islands|Mauritius|Mauritania|Micronesia|Monaco|Mongolia|Mozambique|Myanmar|Namibia|Nauru|Niger|Uzbekistan|Palau|Russia|Rwanda|Saint Kitts and Nevis|Saint Lucia|San Marino|Saint Vincent and the Grenadines|Solomon Islands|Samoa|Sao Tome and Principe|Seychelles|Sierra Leone|Somalia|Sudan|South Sudan|Suriname|Syria|Tajikistan|Chad|East Timor|Togo|Tonga|Trinidad and Tobago|Turkmenistan|Tuvalu|Vanuatu|Zambia".split('|')
+P="Algeria|Argentina|Armenia|Australia|Austria|Azerbaijan|Bahrain|Bangladesh|Belgium|Bolivia|Bosnia and Herzegovina|Brazil|Bulgaria|Cambodia|Canada|Chile|Colombia|Costa Rica|Croatia|Cyprus|Czech Republic|Denmark|Dominican Republic|Ecuador|Egypt|El Salvador|Estonia|Finland|France|Georgia|Germany|Ghana|Greece|Guatemala|Honduras|Hungary|Iceland|India|Indonesia|Iraq|Ireland|Israel|Italy|Jamaica|Japan|Jordan|Kazakhstan|Kenya|Kuwait|Laos|Latvia|Lebanon|Libya|Liechtenstein|Lithuania|Luxembourg|Macedonia|Malaysia|Malta|Mexico|Moldova|Montenegro|Morocco|Nepal|Netherlands|New Zealand|Nicaragua|Nigeria|Norway|Oman|Pakistan|Panama|Papua New Guinea|Paraguay|Peru|Philippines|Poland|Portugal|Qatar|Romania|Saudi Arabia|Senegal|Serbia|Singapore|Slovakia|Slovenia|South Africa|South Korea|Spain|Sri Lanka|Sweden|Switzerland|Tanzania|Thailand|Tunisia|Turkey|Uganda|Ukraine|United Arab Emirates|United Kingdom|United States|Uruguay|Venezuela|Vietnam|Yemen|Zimbabwe".split('|')
+ONU=set(A)|set(P);assert len(ONU)==193,len(ONU)
+def page(n):
+    t=urllib.request.urlopen(urllib.request.Request(f'https://support.google.com/youtube/answer/{n}?hl=en',headers={'User-Agent':'Mozilla/5.0'})).read().decode()
+    t=re.search(r'<article.*?</article>',t,re.S).group();return [x for x in (re.sub(r'\s+',' ',html.unescape(re.sub('<[^>]+>','',l))).strip().rstrip('*').strip() for l in re.findall(r'<li[^>]*>(.*?)</li>',t,re.S)) if x]
+N={'Republic of Ireland':'Ireland','United States of America':'United States'}
+Y=[N.get(x,x) for x in page(7101720)];M=[N.get(x,x) for x in page(1342206)]
+y,m=set(Y)&ONU,set(M)&ONU
+r=dict(inscription=len(Y),marches=len(M),onu_presents=len(y),onu_absents=193-len(y),memes_reponses=193-len(y^m),differences=sorted(y^m),hors_onu=sorted(set(Y)-ONU),hors_onu_marches=sorted(set(M)-ONU))
+print(json.dumps(r,ensure_ascii=False,indent=1));json.dump(dict(**r,absents=sorted(ONU-y),presents=sorted(y),liste=Y,marches_liste=M),open('listes.json','w'),ensure_ascii=False,indent=0)
+ok=(r['inscription'],r['onu_absents'],r['memes_reponses'])==(138,87,191) and 'Greenland' in Y and 'Monaco' not in Y
+print('OK : les chiffres de la vidéo tiennent.' if ok else '*** ALERTE : la liste a changé, corriger la vidéo ou la description avant la sortie. ***')

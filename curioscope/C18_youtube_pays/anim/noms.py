@@ -1,0 +1,7 @@
+# listes officielles -> noms de l'atlas : anim/donnees.js
+import json
+R={'Antigua and Barbuda':'Antigua and Barb.','Cape Verde':'Cabo Verde','Central African Republic':'Central African Rep.','DR Congo':'Dem. Rep. Congo','East Timor':'Timor-Leste','Equatorial Guinea':'Eq. Guinea','Eswatini':'eSwatini','Ivory Coast':"Côte d'Ivoire",'Marshall Islands':'Marshall Is.','Saint Kitts and Nevis':'St. Kitts and Nevis','Saint Vincent and the Grenadines':'St. Vin. and Gren.','Sao Tome and Principe':'São Tomé and Principe','Solomon Islands':'Solomon Is.','South Sudan':'S. Sudan','Bosnia and Herzegovina':'Bosnia and Herz.','Czech Republic':'Czechia','Dominican Republic':'Dominican Rep.','United States':'United States of America','British Indian Ocean Territory':'Br. Indian Ocean Ter.','British Virgin Islands':'British Virgin Is.','Cayman Islands':'Cayman Is.','Falkland Islands (Malvinas)':'Falkland Is.','Faroe Islands':'Faeroe Is.','French Polynesia':'Fr. Polynesia','Northern Mariana Islands':'N. Mariana Is.','Saint Pierre and Miquelon':'St. Pierre and Miquelon','Turks and Caicos Islands':'Turks and Caicos Is.','U.S. Virgin Islands':'U.S. Virgin Is.','Wallis and Futuna':'Wallis and Futuna Is.','Western Sahara':'W. Sahara'}
+L=json.load(open('sources/listes.json'));f=lambda k:[R.get(x,x) for x in L[k]]
+D=dict(NON=f('absents'),OUI=f('presents'),HORS=f('hors_onu'),MAR=f('marches_liste'))
+open('anim/donnees.js','w').write(''.join(f'const {k}={json.dumps(v,ensure_ascii=False)};\n' for k,v in D.items()))
+print({k:len(v) for k,v in D.items()})

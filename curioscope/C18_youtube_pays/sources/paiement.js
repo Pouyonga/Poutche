@@ -1,0 +1,8 @@
+// Capture du vrai tableau des moyens de paiement (Google AdSense), lignes Monaco et Côte d'Ivoire : node sources/paiement.js
+const {execSync}=require('child_process');const {chromium}=require(execSync('npm root -g').toString().trim()+'/playwright');const fs=require('fs');
+(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:900,height:1000},deviceScaleFactor:2,locale:'en-US'});
+await p.goto('https://support.google.com/adsense/answer/1714397?hl=en',{waitUntil:'networkidle',timeout:45000}).catch(()=>{});await p.waitForTimeout(1500);
+const z=await p.evaluate(()=>[...document.querySelectorAll('a.zippy,.zippy,[aria-expanded=false]')].filter(e=>e.closest('article')).map(e=>{const t=e.innerText.trim();if(/region/i.test(t)){e.click();return t}}));console.log(z);await p.waitForTimeout(800);
+for(const n of ['Monaco','Ivory Coast','Cote d','Cameroon','Togo','Benin','Haiti','Madagascar']){const r=await p.evaluate(n=>{const tr=[...document.querySelectorAll('article tr')].find(r=>r.innerText.trim().startsWith(n)||r.cells[0]?.innerText.trim().startsWith(n));if(!tr)return null;const t=tr.closest('table'),h=t.rows[0].getBoundingClientRect(),q=tr.getBoundingClientRect();return{txt:tr.innerText.replace(/\s+/g,' '),html:tr.innerHTML.slice(0,300),ht:[h.top+scrollY,h.height],heads:t.rows[0].innerText+'/'+t.rows[1].innerText,y:q.top+scrollY,h:q.height,x:q.left,w:q.width}},n);console.log(n,JSON.stringify(r));
+ if(r&&n==='Monaco'){await p.screenshot({path:'assets/pay_haut.png',clip:{x:r.x-10,y:r.ht[0]-140,width:r.w+20,height:260},fullPage:true});await p.screenshot({path:'assets/pay_monaco.png',clip:{x:r.x-10,y:r.y-150,width:r.w+20,height:330},fullPage:true})}}
+await b.close()})();

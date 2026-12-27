@@ -1,0 +1,2670 @@
+{
+ "accent": [
+  255,
+  201,
+  79
+ ],
+ "fond": [
+  58,
+  28,
+  62
+ ],
+ "fond_image": "assets/fond.png",
+ "volume_bruitages": 0.7,
+ "rendu": {
+  "sat": 1.0,
+  "con": 1.02,
+  "bri": 1.0
+ },
+ "vignette": 40,
+ "grain": 0.012,
+ "fondu": 0.18,
+ "musique": {
+  "serie": 3,
+  "plan": [
+   [
+    0,
+    "enquete"
+   ],
+   [
+    "s16",
+    "tension"
+   ],
+   [
+    "s39",
+    "enquete"
+   ],
+   [
+    "s63",
+    "conclusion"
+   ],
+   [
+    "s71",
+    "tension"
+   ],
+   [
+    "s89",
+    "conclusion"
+   ],
+   [
+    "s103",
+    "enquete"
+   ],
+   [
+    "s116",
+    "tension"
+   ],
+   [
+    "s128",
+    "enquete"
+   ],
+   [
+    "s143",
+    "conclusion"
+   ],
+   [
+    "s149",
+    "tension"
+   ],
+   [
+    "s155",
+    "conclusion"
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "start": "s0",
+   "type": "video",
+   "src": "assets/a_ouv.mp4",
+   "elements": []
+  },
+  {
+   "start": "s6",
+   "type": "video",
+   "src": "assets/a_allume.mp4",
+   "elements": []
+  },
+  {
+   "start": "s7",
+   "type": "photo",
+   "src": "assets/ph_monaco.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s7/w:riches",
+     "text": "LES PAYS RICHES ?",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 140,
+     "r": -1,
+     "bg": [
+      255,
+      201,
+      79
+     ],
+     "color": [
+      43,
+      20,
+      48
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Monaco · Richard Whitaker, Flickr, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s8",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "barres",
+     "at": "s8+0.1",
+     "kicker": "Richesse par habitant, 2025",
+     "title": "Monaco, tout en haut",
+     "items": [
+      {
+       "at": "s8+0.3",
+       "value": 312317,
+       "label": "Monaco",
+       "unit": " $",
+       "decimals": 0,
+       "color": [
+        255,
+        201,
+        79
+       ]
+      },
+      {
+       "at": "s8+0.9",
+       "value": 147360,
+       "label": "Luxembourg",
+       "unit": " $",
+       "decimals": 0
+      },
+      {
+       "at": "s8+1.5",
+       "value": 114829,
+       "label": "Suisse",
+       "unit": " $",
+       "decimals": 0
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Banque mondiale, PIB par habitant"
+    }
+   ]
+  },
+  {
+   "start": "s9",
+   "type": "doc",
+   "src": "assets/l_zimbabwe.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s9/w:Zimbabwe",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Aide YouTube, liste des pays du Programme Partenaire"
+    },
+    {
+     "type": "papier",
+     "at": "s9/w:dans",
+     "text": "ZIMBABWE : OUI",
+     "pos": [
+      1400,
+      520
+     ],
+     "size": 110,
+     "r": 1.4,
+     "bg": [
+      168,
+      220,
+      192
+     ],
+     "color": [
+      23,
+      61,
+      43
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s10",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s10+0.05",
+     "pos": [
+      520,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "papier",
+     "at": "s10/w:nexplique",
+     "text": "AUCUNE RAISON OFFICIELLE",
+     "pos": [
+      1230,
+      420
+     ],
+     "size": 92,
+     "r": 1.4,
+     "bg": [
+      255,
+      201,
+      79
+     ],
+     "color": [
+      43,
+      20,
+      48
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s11",
+   "type": "doc",
+   "src": "assets/p_rtbf.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s12/w:pas",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s12/w:pas",
+     "text": "« pas souhaité faire de commentaire »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : RTBF, 17 juin 2026"
+    }
+   ]
+  },
+  {
+   "start": "s13",
+   "type": "video",
+   "src": "assets/a_motif.mp4",
+   "elements": []
+  },
+  {
+   "start": "s16",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s16+0.05",
+     "pos": [
+      420,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s16+0.1",
+     "pos": [
+      1500,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "papier",
+     "at": "s16/w:jeu",
+     "text": "UN JEU",
+     "pos": [
+      960,
+      300
+     ],
+     "size": 190,
+     "r": -0.7,
+     "bg": [
+      255,
+      201,
+      79
+     ],
+     "color": [
+      43,
+      20,
+      48
+     ]
+    },
+    {
+     "type": "papier",
+     "at": "s18",
+     "text": "POINTE DU DOIGT",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 100,
+     "r": -1.4,
+     "bg": [
+      251,
+      241,
+      220
+     ],
+     "color": [
+      43,
+      20,
+      48
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s19",
+   "type": "video",
+   "src": "assets/a_jeu1.mp4",
+   "elements": []
+  },
+  {
+   "start": "s21",
+   "type": "photo",
+   "src": "assets/ph_accra.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s21/w:Accra",
+     "text": "ACCRA : OUI",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 150,
+     "r": -0.7,
+     "bg": [
+      168,
+      220,
+      192
+     ],
+     "color": [
+      23,
+      61,
+      43
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Accra · Benjamin Welle, Flickr, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s22",
+   "type": "photo",
+   "src": "assets/ph_abidjan.jpg",
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s22/w:non-0.1",
+     "text": "ABIDJAN : NON",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 150,
+     "r": 0.7,
+     "bg": [
+      232,
+      96,
+      76
+     ],
+     "color": [
+      255,
+      243,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Abidjan, le Plateau · abdallahh, Flickr, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s23",
+   "type": "video",
+   "src": "assets/a_jeu2.mp4",
+   "elements": []
+  },
+  {
+   "start": "s26",
+   "type": "video",
+   "src": "assets/a_jeu3.mp4",
+   "elements": []
+  },
+  {
+   "start": "s29",
+   "type": "photo",
+   "src": "assets/ph_vaduz.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.6,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s29/w:hasard",
+     "text": "TU SAVAIS ?",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 150,
+     "r": -0.7,
+     "bg": [
+      255,
+      201,
+      79
+     ],
+     "color": [
+      43,
+      20,
+      48
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Château de Vaduz, Liechtenstein · vauvau, Flickr, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s30",
+   "type": "photo",
+   "src": "assets/ph_diego.jpg",
+   "zoom": [
+    1.0,
+    1.3
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.6,
+     0.6
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s31/w:Diego",
+     "text": "DIEGO GARCIA",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 150,
+     "r": -1,
+     "bg": [
+      251,
+      241,
+      220
+     ],
+     "color": [
+      43,
+      20,
+      48
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Diego Garcia, vue d’avion · Serendigity, Flickr, domaine public"
+    }
+   ]
+  },
+  {
+   "start": "s32",
+   "type": "doc",
+   "src": "assets/d_biot.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s33+0.2",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s33+0.2",
+     "text": "2 000 personnes, une base militaire",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : biot.gov.io (site du Territoire britannique)"
+    },
+    {
+     "type": "papier",
+     "at": "s33+2.0",
+     "text": "Souveraineté revendiquée par Maurice",
+     "pos": [
+      960,
+      800
+     ],
+     "size": 54,
+     "r": -0.7,
+     "bg": [
+      251,
+      241,
+      220
+     ],
+     "color": [
+      43,
+      20,
+      48
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s34",
+   "type": "video",
+   "src": "assets/a_diego.mp4",
+   "elements": []
+  },
+  {
+   "start": "s37",
+   "type": "photo",
+   "src": "assets/ph_diego.jpg",
+   "zoom": [
+    1.6,
+    1.9
+   ],
+   "centre": [
+    [
+     0.6,
+     0.7
+    ],
+    [
+     0.62,
+     0.65
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s37/w:cuisine",
+     "text": "CUISINE DE BASE",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 150,
+     "r": -1.4,
+     "bg": [
+      255,
+      201,
+      79
+     ],
+     "color": [
+      43,
+      20,
+      48
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Diego Garcia, vue d’avion · Serendigity, Flickr, domaine public"
+    }
+   ]
+  },
+  {
+   "start": "s38",
+   "type": "photo",
+   "src": "assets/ph_monaco2.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s38/w:non-0.1",
+     "text": "MONACO : NON",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 160,
+     "r": -1,
+     "bg": [
+      232,
+      96,
+      76
+     ],
+     "color": [
+      255,
+      243,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Port de Fontvieille, Monaco · Kurayba, Flickr, CC BY-SA 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s39",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s39+0.1",
+     "pos": [
+      1590,
+      1010
+     ],
+     "hauteur": 400,
+     "phase": 1.3
+    },
+    {
+     "type": "etapes",
+     "at": "s39",
+     "y": 400,
+     "items": [
+      {
+       "text": "Le Programme Partenaire : une part de la pub",
+       "at": "s39/w:Programme",
+       "n": "1"
+      },
+      {
+       "text": "Des abonnés et du temps de visionnage",
+       "at": "s40/w:abonnés",
+       "n": "2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s41",
+   "type": "doc",
+   "src": "assets/d_seuil.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s41/w:huit",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s41/w:huit",
+     "text": "8 000 heures au lieu de 4 000",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Aide YouTube, seuils du Programme Partenaire"
+    }
+   ]
+  },
+  {
+   "start": "s42",
+   "type": "photo",
+   "src": "assets/ph_kigali.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s42/w:travail",
+     "text": "À FORCE DE TRAVAIL",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 120,
+     "r": 0.7,
+     "bg": [
+      168,
+      220,
+      192
+     ],
+     "color": [
+      23,
+      61,
+      43
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Kigali · lorihowesm, Flickr, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s43",
+   "type": "doc",
+   "src": "assets/d_resid.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s43/w:habiter",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s43/w:habiter",
+     "text": "Il faut résider dans un pays de la liste",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Aide YouTube, conditions d’inscription"
+    }
+   ]
+  },
+  {
+   "start": "s44",
+   "type": "photo",
+   "src": "assets/ph_monaco3.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s44/w:jour",
+     "text": "JOUR ET NUIT ?",
+     "pos": [
+      960,
+      300
+     ],
+     "size": 130,
+     "r": 1.4,
+     "bg": [
+      255,
+      201,
+      79
+     ],
+     "color": [
+      43,
+      20,
+      48
+     ]
+    },
+    {
+     "type": "papier",
+     "at": "s44/w:rien-0.3",
+     "text": "ÇA NE CHANGE RIEN",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 130,
+     "r": -1,
+     "bg": [
+      232,
+      96,
+      76
+     ],
+     "color": [
+      255,
+      243,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Monaco · Tiomax80, Flickr, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s45",
+   "type": "video",
+   "src": "assets/a_ext1.mp4",
+   "elements": []
+  },
+  {
+   "start": "s52",
+   "type": "video",
+   "src": "assets/a_ext2.mp4",
+   "elements": []
+  },
+  {
+   "start": "s60",
+   "type": "video",
+   "src": "assets/a_ext3.mp4",
+   "impact": false,
+   "elements": []
+  },
+  {
+   "start": "s66",
+   "type": "doc",
+   "src": "assets/d_russie.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s67/w:suspendues",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s67/w:suspendues",
+     "text": "Russie : suspendu depuis mars 2022",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Aide YouTube, liste des pays du Programme Partenaire"
+    }
+   ]
+  },
+  {
+   "start": "s69",
+   "type": "video",
+   "src": "assets/a_cote.mp4",
+   "elements": []
+  },
+  {
+   "start": "s71",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s71+0.05",
+     "pos": [
+      420,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s71+0.1",
+     "pos": [
+      1500,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "papier",
+     "at": "s71/w:décide",
+     "text": "QUI DÉCIDE ?",
+     "pos": [
+      960,
+      330
+     ],
+     "size": 150,
+     "r": -1,
+     "bg": [
+      255,
+      201,
+      79
+     ],
+     "color": [
+      43,
+      20,
+      48
+     ]
+    },
+    {
+     "type": "papier",
+     "at": "s72/w:richesse",
+     "text": "LA RICHESSE",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 110,
+     "r": -0.7,
+     "bg": [
+      251,
+      241,
+      220
+     ],
+     "color": [
+      43,
+      20,
+      48
+     ]
+    },
+    {
+     "type": "papier",
+     "at": "s72/w:tomber",
+     "text": "NON",
+     "pos": [
+      960,
+      760
+     ],
+     "size": 150,
+     "r": 0.7,
+     "bg": [
+      232,
+      96,
+      76
+     ],
+     "color": [
+      255,
+      243,
+      228
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s73",
+   "type": "video",
+   "src": "assets/a_taille.mp4",
+   "elements": []
+  },
+  {
+   "start": "s78",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s78+0.05",
+     "pos": [
+      1450,
+      1000
+     ],
+     "hauteur": 560,
+     "phase": 1.3
+    },
+    {
+     "type": "papier",
+     "at": "s78/w:banque",
+     "text": "LA BANQUE ?",
+     "pos": [
+      700,
+      480
+     ],
+     "size": 170,
+     "r": -0.7,
+     "bg": [
+      255,
+      201,
+      79
+     ],
+     "color": [
+      43,
+      20,
+      48
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s80",
+   "type": "doc",
+   "src": "assets/pay_haut.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Google AdSense, moyens de paiement par pays"
+    },
+    {
+     "type": "papier",
+     "at": "s80/w:pays",
+     "text": "PAYS PAR PAYS",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 90,
+     "r": 0.7,
+     "bg": [
+      255,
+      201,
+      79
+     ],
+     "color": [
+      43,
+      20,
+      48
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s81",
+   "type": "doc",
+   "src": "assets/pay_ligne.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.06,
+   "entourer": "s82+0.1",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s82+0.1",
+     "text": "Monaco a sa ligne",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Google AdSense, moyens de paiement par pays"
+    }
+   ]
+  },
+  {
+   "start": "s83",
+   "type": "doc",
+   "src": "assets/pay_yt.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s83/w:chèque",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s83/w:chèque",
+     "text": "YouTube : chèque oui, transfert électronique oui",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Google AdSense, moyens de paiement par pays"
+    }
+   ]
+  },
+  {
+   "start": "s85",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s85+0.05",
+     "kicker": "Absents de la liste, et pourtant…",
+     "title": "Un moyen de paiement YouTube est prévu",
+     "hauteur": 125,
+     "y": 400,
+     "taille": 52,
+     "premiere": 0.4,
+     "colonnes": [
+      "",
+      "Dans la liste ?",
+      "Paiement prévu ?"
+     ],
+     "lignes": [
+      {
+       "at": "s85/w:Côte",
+       "cells": [
+        "Côte d’Ivoire",
+        "non",
+        "oui"
+       ]
+      },
+      {
+       "at": "s85/w:Cameroun",
+       "cells": [
+        "Cameroun",
+        "non",
+        "oui"
+       ]
+      },
+      {
+       "at": "s85/w:Togo",
+       "cells": [
+        "Togo",
+        "non",
+        "oui"
+       ]
+      },
+      {
+       "at": "s85/w:Bénin",
+       "cells": [
+        "Bénin",
+        "non",
+        "oui"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Google AdSense, moyens de paiement par pays"
+    }
+   ]
+  },
+  {
+   "start": "s88",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s88+0.05",
+     "pos": [
+      1440,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "papier",
+     "at": "s88/w:seule",
+     "text": "LA BANQUE N’EXPLIQUE PAS TOUT",
+     "pos": [
+      660,
+      430
+     ],
+     "size": 80,
+     "r": 1.4,
+     "bg": [
+      232,
+      96,
+      76
+     ],
+     "color": [
+      255,
+      243,
+      228
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s89",
+   "type": "photo",
+   "src": "assets/ph_abidjan2.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s89/w:filme",
+     "text": "ON FILME QUAND MÊME",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 120,
+     "r": 1.4,
+     "bg": [
+      255,
+      201,
+      79
+     ],
+     "color": [
+      43,
+      20,
+      48
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Abidjan, le Plateau · abdallahh, Flickr, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s90",
+   "type": "doc",
+   "src": "assets/p_himra.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s90/w:deux",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s90/w:deux",
+     "text": "Himra, rappeur ivoirien",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : BeNews, 16 septembre 2026"
+    }
+   ]
+  },
+  {
+   "start": "s91",
+   "type": "doc",
+   "src": "assets/p_pulse.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s91/w:djai",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s91/w:djai",
+     "text": "16 septembre 2026",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Pulse Côte d’Ivoire, 17 septembre 2026"
+    }
+   ]
+  },
+  {
+   "start": "s92",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s92+0.05",
+     "pos": [
+      1450,
+      1000
+     ],
+     "hauteur": 560,
+     "phase": 1.3
+    },
+    {
+     "type": "papier",
+     "at": "s92/w:djai",
+     "text": "DJAI = ARGENT",
+     "pos": [
+      700,
+      480
+     ],
+     "size": 150,
+     "r": 0.7,
+     "bg": [
+      255,
+      201,
+      79
+     ],
+     "color": [
+      43,
+      20,
+      48
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s93",
+   "type": "photo",
+   "src": "assets/ph_kigali.jpg",
+   "zoom": [
+    1.25,
+    1.1
+   ],
+   "centre": [
+    [
+     0.6,
+     0.4
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s93/w:Solange",
+     "text": "SOLANGE NISHIMWE, CRÉATRICE",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 92,
+     "r": -1,
+     "bg": [
+      255,
+      201,
+      79
+     ],
+     "color": [
+      43,
+      20,
+      48
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Kigali · lorihowesm, Flickr, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s94",
+   "type": "doc",
+   "src": "assets/p_rwanda.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s94/w:longtemps",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s94/w:longtemps",
+     "text": "Janvier 2026, au Rwanda",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : allAfrica, 15 janvier 2026"
+    }
+   ]
+  },
+  {
+   "start": "s95",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s95+0.05",
+     "pos": [
+      1440,
+      1090
+     ],
+     "hauteur": 930,
+     "parle": true
+    },
+    {
+     "type": "papier",
+     "at": "s95/w:zéro-0.1",
+     "text": "PAS DANS LA LISTE",
+     "pos": [
+      640,
+      330
+     ],
+     "size": 105,
+     "r": -1,
+     "bg": [
+      251,
+      241,
+      220
+     ],
+     "color": [
+      43,
+      20,
+      48
+     ]
+    },
+    {
+     "type": "papier",
+     "at": "s95/w:zéro+0.4",
+     "text": "MAIS PAS ZÉRO CENTIME",
+     "pos": [
+      640,
+      540
+     ],
+     "size": 105,
+     "r": -0.7,
+     "bg": [
+      255,
+      201,
+      79
+     ],
+     "color": [
+      43,
+      20,
+      48
+     ]
+    },
+    {
+     "type": "papier",
+     "at": "s96/w:label-0.2",
+     "text": "CERTAINS PASSENT PAR UN LABEL",
+     "pos": [
+      640,
+      780
+     ],
+     "size": 70,
+     "r": 1.4,
+     "bg": [
+      251,
+      241,
+      220
+     ],
+     "color": [
+      43,
+      20,
+      48
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s97",
+   "type": "doc",
+   "src": "assets/p_marteau.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s97/w:Coup",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s97/w:Coup",
+     "text": "Coup du marteau, décembre 2023",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : SenePlus, 6 octobre 2026, d’après Le Monde"
+    }
+   ]
+  },
+  {
+   "start": "s97/w:cent-0.15",
+   "type": "video",
+   "src": "assets/a_trous.mp4",
+   "debut": 2.49,
+   "elements": []
+  },
+  {
+   "start": "s99",
+   "type": "doc",
+   "src": "assets/p_mille.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s99/w:rapporté",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s99/w:rapporté",
+     "text": "Moins de 1 000 euros pour ces vues-là",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : SenePlus, 6 octobre 2026, d’après Le Monde"
+    }
+   ]
+  },
+  {
+   "start": "s100",
+   "type": "photo",
+   "src": "assets/ph_abidjan2.jpg",
+   "zoom": [
+    1.3,
+    1.15
+   ],
+   "centre": [
+    [
+     0.4,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s100/w:vaut",
+     "text": "CE N’EST PAS LE PUBLIC",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 120,
+     "r": -1,
+     "bg": [
+      232,
+      96,
+      76
+     ],
+     "color": [
+      255,
+      243,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Abidjan, le Plateau · abdallahh, Flickr, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s101",
+   "type": "doc",
+   "src": "assets/p_ecoutes.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s101/w:pub",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s101/w:pub",
+     "text": "L’argent est venu d’ailleurs",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : SenePlus, 6 octobre 2026, d’après Le Monde"
+    }
+   ]
+  },
+  {
+   "start": "s102",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s102+0.05",
+     "pos": [
+      420,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s102+0.1",
+     "pos": [
+      1500,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "papier",
+     "at": "s102/w:regarde",
+     "text": "OÙ ON TE REGARDE",
+     "pos": [
+      960,
+      330
+     ],
+     "size": 105,
+     "r": -0.7,
+     "bg": [
+      255,
+      201,
+      79
+     ],
+     "color": [
+      43,
+      20,
+      48
+     ]
+    },
+    {
+     "type": "papier",
+     "at": "s102/w:filmes-0.3",
+     "text": "OÙ TU FILMES",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 105,
+     "r": -1,
+     "bg": [
+      251,
+      241,
+      220
+     ],
+     "color": [
+      43,
+      20,
+      48
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s103",
+   "type": "video",
+   "src": "assets/a_rallume.mp4",
+   "elements": []
+  },
+  {
+   "start": "s105",
+   "type": "doc",
+   "src": "assets/d_afrique.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s105/w:programme",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s105/w:programme",
+     "text": "Août 2013",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Google Africa Blog, août 2013"
+    }
+   ]
+  },
+  {
+   "start": "s105/w:Ghana-0.25",
+   "type": "video",
+   "src": "assets/a_rallume.mp4",
+   "debut": 5.52,
+   "elements": []
+  },
+  {
+   "start": "s106",
+   "type": "doc",
+   "src": "assets/d_domaines.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s106/w:lancé",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s106/w:lancé",
+     "text": "D’abord un site local, puis la monétisation",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Google Africa Blog, août 2013"
+    }
+   ]
+  },
+  {
+   "start": "s107",
+   "type": "video",
+   "src": "assets/a_rallume2.mp4",
+   "elements": []
+  },
+  {
+   "start": "s107/w:même",
+   "type": "doc",
+   "src": "assets/d_tanz.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s107/w:annonce",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s107/w:annonce",
+     "text": "Le site et la monétisation, ensemble",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Google, 2015 (blog.google)"
+    }
+   ]
+  },
+  {
+   "start": "s108",
+   "type": "photo",
+   "src": "assets/ph_abidjan.jpg",
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.55,
+     0.3
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s108/w:Côte",
+     "text": "LA PROCHAINE ?",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 140,
+     "r": 1.4,
+     "bg": [
+      255,
+      201,
+      79
+     ],
+     "color": [
+      43,
+      20,
+      48
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Abidjan, le Plateau · abdallahh, Flickr, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s109",
+   "type": "doc",
+   "src": "assets/p_sika.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s109/w:monétisation",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s109/w:monétisation",
+     "text": "La ministre ivoirienne de la Culture",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Sika Finance, 11 décembre 2026"
+    }
+   ]
+  },
+  {
+   "start": "s110",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s110+0.05",
+     "pos": [
+      480,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "papier",
+     "at": "s110/w:éteint-0.2",
+     "text": "ENCORE ÉTEINT",
+     "pos": [
+      1230,
+      400
+     ],
+     "size": 120,
+     "r": 0.7,
+     "bg": [
+      232,
+      96,
+      76
+     ],
+     "color": [
+      255,
+      243,
+      228
+     ]
+    },
+    {
+     "type": "papier",
+     "at": "s110/w:éteint+0.2",
+     "text": "27 décembre 2026",
+     "pos": [
+      1230,
+      560
+     ],
+     "size": 70,
+     "r": -0.7,
+     "bg": [
+      251,
+      241,
+      220
+     ],
+     "color": [
+      43,
+      20,
+      48
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s111",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s111+0.1",
+     "pos": [
+      1500,
+      1010
+     ],
+     "hauteur": 520,
+     "phase": 1.3
+    },
+    {
+     "type": "papier",
+     "at": "s111/w:site-0.1",
+     "text": "UN SITE YOUTUBE LOCAL",
+     "pos": [
+      720,
+      330
+     ],
+     "size": 100,
+     "r": -0.7,
+     "bg": [
+      251,
+      241,
+      220
+     ],
+     "color": [
+      43,
+      20,
+      48
+     ]
+    },
+    {
+     "type": "papier",
+     "at": "s111/w:monétisation-0.1",
+     "text": "+ LA MONÉTISATION",
+     "pos": [
+      720,
+      560
+     ],
+     "size": 120,
+     "r": -1,
+     "bg": [
+      255,
+      201,
+      79
+     ],
+     "color": [
+      43,
+      20,
+      48
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s112",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s112+0.05",
+     "pos": [
+      1450,
+      1000
+     ],
+     "hauteur": 560,
+     "phase": 1.3
+    },
+    {
+     "type": "papier",
+     "at": "s112/w:liste",
+     "text": "QUI D’AUTRE A UNE LISTE ?",
+     "pos": [
+      720,
+      330
+     ],
+     "size": 92,
+     "r": -1.4,
+     "bg": [
+      251,
+      241,
+      220
+     ],
+     "color": [
+      43,
+      20,
+      48
+     ]
+    },
+    {
+     "type": "papier",
+     "at": "s113/w:deuxième",
+     "text": "UNE DEUXIÈME LISTE !",
+     "pos": [
+      720,
+      560
+     ],
+     "size": 110,
+     "r": -1.4,
+     "bg": [
+      255,
+      201,
+      79
+     ],
+     "color": [
+      43,
+      20,
+      48
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s114",
+   "type": "doc",
+   "src": "assets/d_marches_titre.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Aide YouTube, liste des annonceurs"
+    }
+   ]
+  },
+  {
+   "start": "s115",
+   "type": "doc",
+   "src": "assets/d_marches.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s115/w:pays",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s115/w:pays",
+     "text": "Pour ceux qui achètent de la pub",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Aide YouTube, liste des annonceurs"
+    }
+   ]
+  },
+  {
+   "start": "s116",
+   "type": "video",
+   "src": "assets/a_sup.mp4",
+   "elements": []
+  },
+  {
+   "start": "s123",
+   "type": "doc",
+   "src": "assets/d_marches.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s123/w:lancé",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s123/w:lancé",
+     "text": "« un site monétisé »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Aide YouTube, liste des annonceurs"
+    }
+   ]
+  },
+  {
+   "start": "s124",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s124+0.05",
+     "kicker": "Ce qui colle, ce qui ne colle pas",
+     "title": "Qui est dans la liste ?",
+     "hauteur": 185,
+     "y": 450,
+     "taille": 56,
+     "premiere": 0.4,
+     "colonnes": [
+      "Piste",
+      "Ce que dit la carte"
+     ],
+     "lignes": [
+      {
+       "at": "s125/w:richesse-0.4",
+       "cells": [
+        "La richesse",
+        "Monaco : non"
+       ]
+      },
+      {
+       "at": "s125/w:taille-0.2",
+       "cells": [
+        "La taille",
+        "Norfolk : oui, Éthiopie : non"
+       ]
+      },
+      {
+       "at": "s124+0.4",
+       "cells": [
+        "Un pays proposé aux annonceurs",
+        "191 sur 193"
+       ],
+       "fort": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s126",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s126+0.05",
+     "pos": [
+      480,
+      1090
+     ],
+     "hauteur": 1120,
+     "parle": true
+    },
+    {
+     "type": "papier",
+     "at": "s126/w:prouver",
+     "text": "PAS UNE PREUVE",
+     "pos": [
+      1230,
+      380
+     ],
+     "size": 120,
+     "r": 1.4,
+     "bg": [
+      232,
+      96,
+      76
+     ],
+     "color": [
+      255,
+      243,
+      228
+     ]
+    },
+    {
+     "type": "papier",
+     "at": "s127/w:soupçonneux",
+     "text": "MAIS LOUCHE",
+     "pos": [
+      1230,
+      600
+     ],
+     "size": 130,
+     "r": -0.7,
+     "bg": [
+      255,
+      201,
+      79
+     ],
+     "color": [
+      43,
+      20,
+      48
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s128",
+   "type": "photo",
+   "src": "assets/ph_nuuk.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s128/w:Groenland",
+     "text": "ET LE GROENLAND ?",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 140,
+     "r": -1,
+     "bg": [
+      255,
+      201,
+      79
+     ],
+     "color": [
+      43,
+      20,
+      48
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Nuuk, Groenland · amanderson2, Flickr, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s129",
+   "type": "video",
+   "src": "assets/a_cherche.mp4",
+   "elements": []
+  },
+  {
+   "start": "s133",
+   "type": "video",
+   "src": "assets/a_vingt.mp4",
+   "elements": []
+  },
+  {
+   "start": "s139",
+   "type": "video",
+   "src": "assets/a_fils.mp4",
+   "elements": []
+  },
+  {
+   "start": "s143",
+   "type": "video",
+   "src": "assets/a_fete.mp4",
+   "elements": []
+  },
+  {
+   "start": "s147",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s147+0.05",
+     "pos": [
+      1440,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "papier",
+     "at": "s147/w:lecture",
+     "text": "MA LECTURE",
+     "pos": [
+      640,
+      380
+     ],
+     "size": 140,
+     "r": -1.4,
+     "bg": [
+      255,
+      201,
+      79
+     ],
+     "color": [
+      43,
+      20,
+      48
+     ]
+    },
+    {
+     "type": "papier",
+     "at": "s148/w:règle",
+     "text": "PAS UNE RÈGLE DE YOUTUBE",
+     "pos": [
+      640,
+      600
+     ],
+     "size": 82,
+     "r": 1.4,
+     "bg": [
+      232,
+      96,
+      76
+     ],
+     "color": [
+      255,
+      243,
+      228
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s149",
+   "type": "video",
+   "src": "assets/a_jersey.mp4",
+   "elements": []
+  },
+  {
+   "start": "s153",
+   "type": "photo",
+   "src": "assets/ph_jersey.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s153/w:journal",
+     "text": "UN CRÉATEUR DE JERSEY",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 110,
+     "r": -0.7,
+     "bg": [
+      255,
+      201,
+      79
+     ],
+     "color": [
+      43,
+      20,
+      48
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Mont Orgueil, Jersey · Bob Linsdell, Flickr, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s153/w:YouTube-0.2",
+   "type": "doc",
+   "src": "assets/p_jersey.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s153/w:veut",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s153/w:veut",
+     "text": "Selon lui, YouTube ne veut pas les payer",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 60,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Bailiwick Express (Jersey), 12 mars 2026"
+    }
+   ]
+  },
+  {
+   "start": "s154",
+   "type": "doc",
+   "src": "assets/p_jersey2.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s154/w:passent",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s154/w:passent",
+     "text": "Les pubs passent quand même",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Bailiwick Express (Jersey), 12 mars 2026"
+    }
+   ]
+  },
+  {
+   "start": "s155",
+   "type": "video",
+   "src": "assets/a_synth.mp4",
+   "elements": []
+  },
+  {
+   "start": "s159",
+   "type": "photo",
+   "src": "assets/ph_nuuk2.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s159/w:dire-0.3",
+     "text": "PAS DE COMMENTAIRE",
+     "pos": [
+      960,
+      300
+     ],
+     "size": 130,
+     "r": 0.7,
+     "bg": [
+      232,
+      96,
+      76
+     ],
+     "color": [
+      255,
+      243,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Nuuk, Groenland · amanderson2, Flickr, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s160",
+   "type": "video",
+   "src": "assets/a_fin.mp4",
+   "elements": []
+  },
+  {
+   "start": "s163",
+   "type": "video",
+   "src": "assets/a_voisin.mp4",
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s163/w:ton",
+     "text": "ET TON PAYS ?",
+     "pos": [
+      330,
+      900
+     ],
+     "size": 92,
+     "r": 0.7,
+     "bg": [
+      255,
+      201,
+      79
+     ],
+     "color": [
+      43,
+      20,
+      48
+     ]
+    }
+   ]
+  }
+ ]
+}
