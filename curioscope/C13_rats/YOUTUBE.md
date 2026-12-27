@@ -37,7 +37,7 @@ Le rat noir de la Chevrolet (CBC News, 17 mars 2022, anglais)
 
 À savoir : la comparaison porte sur la France métropolitaine (environ 544 000 km²). « Sans rats » veut dire sans population installée : 44 rats ont été confirmés en 2025. Les 15 000 descendants par an sont une estimation officielle, dans des conditions idéales. La liste officielle des huit raisons n'est pas classée : le tri de la fin est notre avis. La date de 1963 pour la Saskatchewan est celle donnée par l'Alberta ; un guide de la Saskatchewan donne 1972. Il s'agit du rat brun : un petit rongeur sauvage, le néotoma, vit naturellement dans la région. Dans le jeu, la grange est en Californie et le rat, une vraie photo, a été ajouté. Les scènes en papier découpé sont des dessins simplifiés.
 
-Photos : Gabriele Vaudano, Priya Sandhu, Pam Hardy, Jenny Schuur, Derek Spencer, « lucky », tobijw et Leon Haag-Fank (iNaturalist, CC BY 4.0), Maurice Raymond, Robert McLeod et Ben King (iNaturalist) ; granges : Bibliothèque du Congrès (domaine public) ; photos d'illustration : StockSnap (CC0). Certaines sont détourées ou recadrées. Cartes simplifiées : contours Natural Earth. Miniature : vrai rat brun photographié par Leon Haag-Fank (iNaturalist, CC BY 4.0), détouré, couleurs renforcées.
+Photos : Gabriele Vaudano, Priya Sandhu, Pam Hardy, Jenny Schuur, Derek Spencer, « lucky », tobijw et Leon Haag-Fank (iNaturalist, CC BY 4.0), Maurice Raymond, Robert McLeod et Ben King (iNaturalist) ; granges : Bibliothèque du Congrès (domaine public) ; photos d'illustration : StockSnap (CC0). Certaines sont détourées ou recadrées. Cartes simplifiées : contours Natural Earth. Miniature : vrai rat brun photographié par Leon Haag-Fank (iNaturalist, CC BY 4.0), détouré et retouché (queue effacée, couleurs renforcées) ; le mur de police est une mise en scène.
 
 Une nouvelle question chaque mercredi et chaque samedi à 17 h.
 
@@ -51,6 +51,7 @@ Une nouvelle question chaque mercredi et chaque samedi à 17 h.
 
 **Écran de fin** : choisir une vidéo déjà en ligne et le bouton d'abonnement.
 
-**Miniature** : miniature/C13_rats.jpg (vraie photo, miniature/photo.py), 9,2/10.
+**Miniature** : miniature/C13_rats.jpg (vraie photo ; `python3 miniature/photo.py L miniature/C13_rats.jpg <Bricolage.ttf>`, demande opencv). Note : 8,7/10, la meilleure de 12 essais.
+Lisible en petit 9,5 ; émotion 8 (rat de profil) ; étonnement 8,5 ; vérité 9 ; propreté 8,5 ; ne fait pas IA 8,5. La meilleure concurrente relevée est à 7,8. Pour dépasser 9 : une photo nette et libre d'un rat brun qui regarde l'objectif, pattes en avant.
 
 **Voix** : voix.mp3 est la sauvegarde de voice.wav ; si le conteneur est neuf : `ffmpeg -i voix.mp3 -ar 44100 -ac 1 voice.wav`, puis anim/anims.py, anim/tout.sh, monter.py, musique.py, montage.py.

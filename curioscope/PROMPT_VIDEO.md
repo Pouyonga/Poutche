@@ -60,6 +60,7 @@ Dans le chat et dans le Kit CurioScope : vidéo MP4, miniature avec sa note, un 
 ## Leçons de la vidéo 13
 - Animaux : iNaturalist (photos CC BY et CC0, créditées) donne de vrais animaux, souvent pris sur place, bien plus vivants qu'une banque d'images.
 - Miniature : le sujet qui touche le panneau (la patte posée dessus) relie l'image et le mot. Regarder le détourage agrandi, et vérifier en petit qu'aucun morceau ne ressemble à une lettre ou à un autre objet.
+- Miniature : une mise en scène comprise d'un coup d'œil (le rat pris en photo par la police) vaut mieux qu'un bel animal sur fond uni. La faire noter par un œil neuf, à côté des vraies concurrentes, à chaque version.
 - Preuve : ne pas afficher la page avant que la voix donne la surprise. Surligner toute la phrase traduite, pas deux mots.
 - Vieux documents : recadrer les passages voisins au vocabulaire blessant.
 - Lou et Globi : sur un décor de la vidéo, jamais sur un fond uni vide.
