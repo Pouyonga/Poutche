@@ -23,3 +23,13 @@ Vinted : 75 vues, 4 j'aime, 1 commentaire (liste des vidéos). Shein : +1 abonn�
 - Vidéos qui suggèrent les nôtres. McDonald's : cinq vidéos de restauration rapide (McDonald's, Burger King deux fois, Flunch, kebab), donc un bon voisinage. Black Friday : cashback, taxer les riches, immigration au Canada, gestion commerciale, PC gamer. Shein : Vinted (la nôtre), bourses d'études, vieillissement, business IA, développement personnel. Voisinage sans rapport.
 - Recherche Lidl : « lidl » 66,7 %. Test A/B de GTA 6 encore en cours.
 - Pas reçu : courbe de Vinted, audience, revenus.
+
+## Vinted, captures Studio du 27/12/2026 à 9 h 52 (39 heures après publication)
+- 731 affichages, 1,6 % de clics, 75 vues, 26 vues engagées, 15 spectateurs uniques, 1,6 h, 3:19 en moyenne (47,3 % de 7:02), +1 abonné.
+- Provenance : navigation 84,0 %, suggestions 8,0, externe 4,0, directe 2,7, autre 1,3.
+- Appareils (en temps regardé) : mobile 65,1 %, TV 18,3, ordinateur 9,0, tablette 7,6.
+- Courbe lue à l'œil : environ 88 % à 0:10, 69 % à 0:21, 63 % à 0:35, 56 % à 0:45, 44 % à 1:04, puis plate jusqu'à la fin.
+- Affichages : poussée d'environ 60 à 600 vers la 8e-10e heure, plafond vers la 25e heure. Aucune nouvelle vue depuis environ la 27e heure.
+- La miniature a changé vers H+11 (relevé du Kit : 603 affichages à ce moment). La nouvelle n'a donc reçu qu'environ 128 affichages : impossible de la juger.
+- Suggérée à côté de : construction d'une villa, assembler des vidéos, enfants de John Lennon, tombes de présentateurs, méthode ABC (stocks). Une vue chacune, sans rapport.
+- Âge, « regardent aussi » : données insuffisantes. Pas reçu : revenus. Ne rien redemander.
