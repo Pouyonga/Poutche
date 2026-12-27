@@ -1,0 +1,755 @@
+1
+00:00:00,577 --> 00:00:01,573
+Lis cette ligne.
+
+2
+00:00:01,885 --> 00:00:05,269
+Une commission officielle demande la circulation à gauche, pour
+
+3
+00:00:05,269 --> 00:00:06,112
+tout un pays.
+
+4
+00:00:06,423 --> 00:00:07,500
+L'Angleterre ?
+
+5
+00:00:07,500 --> 00:00:07,958
+Non.
+
+6
+00:00:08,192 --> 00:00:10,496
+La France, en 1912 !
+
+7
+00:00:10,610 --> 00:00:13,221
+Pourquoi vouloir faire rouler la France à gauche ?
+
+8
+00:00:13,478 --> 00:00:14,863
+Pour copier les Anglais ?
+
+9
+00:00:14,863 --> 00:00:16,128
+On pourrait le croire.
+
+10
+00:00:16,247 --> 00:00:19,363
+Un ministre rêvait même de voir, sur les routes de France,
+
+11
+00:00:19,363 --> 00:00:21,166
+leurs panneaux « Keep to the left ».
+
+12
+00:00:21,401 --> 00:00:22,628
+Gardez la gauche.
+
+13
+00:00:22,806 --> 00:00:26,344
+Sauf qu'à l'époque, en Allemagne, en Belgique, en Espagne et en
+
+14
+00:00:26,344 --> 00:00:28,690
+Suisse, on roule surtout à droite.
+
+15
+00:00:28,690 --> 00:00:30,725
+À la frontière, bon courage !
+
+16
+00:00:30,950 --> 00:00:32,369
+La raison est ailleurs.
+
+17
+00:00:32,412 --> 00:00:34,912
+Un journal l'avait imprimée deux ans plus tôt.
+
+18
+00:00:34,912 --> 00:00:36,792
+Cette page, on va la retrouver.
+
+19
+00:00:37,251 --> 00:00:38,632
+Mais d'abord, monte.
+
+20
+00:00:38,712 --> 00:00:39,905
+C'est toi qui conduis.
+
+21
+00:00:39,905 --> 00:00:43,559
+On est en 1912, et ton volant est à droite, comme dans presque
+
+22
+00:00:43,559 --> 00:00:45,093
+toutes les voitures françaises.
+
+23
+00:00:45,272 --> 00:00:47,541
+Devant toi, une charrette de foin.
+
+24
+00:00:47,541 --> 00:00:48,730
+Elle avance au pas.
+
+25
+00:00:48,811 --> 00:00:51,153
+Pour la doubler, il faut passer par la gauche.
+
+26
+00:00:51,195 --> 00:00:53,730
+Quand la voie est libre, dis « maintenant ».
+
+27
+00:00:56,781 --> 00:00:58,546
+Alors, qu'est-ce que tu as vu ?
+
+28
+00:00:58,627 --> 00:00:59,623
+Du foin.
+
+29
+00:01:00,072 --> 00:01:03,841
+Pour apercevoir la route, tu dois sortir presque toute ta voiture.
+
+30
+00:01:03,841 --> 00:01:05,764
+Et si quelqu'un arrive en face…
+
+31
+00:01:05,764 --> 00:01:07,761
+il est un peu tard pour réfléchir.
+
+32
+00:01:08,307 --> 00:01:10,264
+Maintenant, assieds-toi à gauche.
+
+33
+00:01:10,307 --> 00:01:12,303
+Même voiture, même charrette.
+
+34
+00:01:12,307 --> 00:01:13,995
+Et là, tu vois la route !
+
+35
+00:01:14,360 --> 00:01:19,010
+En 1904, un lecteur de Roanne s'en plaint déjà à un journal automobile.
+
+36
+00:01:19,129 --> 00:01:22,398
+Coincé derrière une voiture, assis à droite, il ne peut pas
+
+37
+00:01:22,398 --> 00:01:23,740
+voir si le chemin est libre.
+
+38
+00:01:23,975 --> 00:01:26,590
+Il demande donc une chose toute simple : installer le
+
+39
+00:01:26,590 --> 00:01:27,894
+conducteur à gauche.
+
+40
+00:01:28,206 --> 00:01:31,587
+Comme aujourd'hui, à Lille, à Dakar ou à Abidjan.
+
+41
+00:01:31,798 --> 00:01:33,102
+Le journal lui répond.
+
+42
+00:01:33,337 --> 00:01:35,375
+Sa réponse tient en un mot.
+
+43
+00:01:35,375 --> 00:01:37,025
+Je te la garde pour plus tard.
+
+44
+00:01:37,304 --> 00:01:40,227
+Parce que huit ans après, la commission propose tout autre
+
+45
+00:01:40,227 --> 00:01:43,535
+chose : faire passer à gauche les voitures, les charrettes et
+
+46
+00:01:43,535 --> 00:01:45,338
+les chevaux du pays entier.
+
+47
+00:01:45,458 --> 00:01:47,146
+Quel rapport avec ce siège ?
+
+48
+00:01:47,694 --> 00:01:48,767
+Commençons par lui.
+
+49
+00:01:49,002 --> 00:01:50,460
+Qu'est-ce qu'il fait à droite ?
+
+50
+00:01:50,540 --> 00:01:53,117
+Regarde plus haut, là où s'assoit le cocher.
+
+51
+00:01:53,117 --> 00:01:56,271
+Son fouet, il le tient le plus souvent dans la main droite.
+
+52
+00:01:56,271 --> 00:01:59,156
+Assis à droite, il l'agite au-dessus du vide, pas sur le
+
+53
+00:01:59,156 --> 00:02:00,306
+chapeau de son voisin.
+
+54
+00:02:00,612 --> 00:02:03,958
+Dans l'automobile, il n'y a plus de cheval, plus de fouet.
+
+55
+00:02:03,958 --> 00:02:05,727
+Mais on garde le siège à droite.
+
+56
+00:02:05,727 --> 00:02:07,223
+Surtout par habitude.
+
+57
+00:02:07,594 --> 00:02:09,821
+Et sur la route, c'était quoi, la règle ?
+
+58
+00:02:10,210 --> 00:02:14,671
+Depuis 1851, sur les grandes routes, on se croise à droite.
+
+59
+00:02:14,671 --> 00:02:15,975
+Ça, c'est la loi.
+
+60
+00:02:16,143 --> 00:02:17,963
+Mais qui roule, au juste ?
+
+61
+00:02:17,963 --> 00:02:24,066
+À l'époque, sur 100 kilomètres parcourus, 65 le sont avec des chevaux. 27 à vélo.
+
+62
+00:02:24,066 --> 00:02:26,216
+Et seulement huit avec un moteur !
+
+63
+00:02:26,471 --> 00:02:28,740
+Alors, dans la vraie vie…
+
+64
+00:02:28,740 --> 00:02:31,933
+Près de la frontière belge, on se croise « indifféremment à
+
+65
+00:02:31,933 --> 00:02:33,237
+droite ou à gauche ».
+
+66
+00:02:33,240 --> 00:02:35,006
+Imagine ça sur ton trajet de ce matin.
+
+67
+00:02:35,394 --> 00:02:38,625
+Un mot circule à l'époque : la « gabegie de la route ».
+
+68
+00:02:38,625 --> 00:02:40,467
+En clair, le bazar.
+
+69
+00:02:40,742 --> 00:02:43,665
+On raconte aussi que tout viendrait des chevaliers et de leur
+
+70
+00:02:43,665 --> 00:02:45,354
+épée, ou de Napoléon.
+
+71
+00:02:45,665 --> 00:02:46,431
+J'ai cherché.
+
+72
+00:02:46,588 --> 00:02:49,392
+Je n'ai trouvé aucun document d'époque qui le prouve.
+
+73
+00:02:49,435 --> 00:02:51,431
+Alors je te montre ceux que j'ai.
+
+74
+00:02:51,698 --> 00:02:55,813
+Dans une thèse de 1912, il y a une petite note, tout en bas.
+
+75
+00:02:55,813 --> 00:02:59,002
+Elle rappelle que les trains français, eux, roulent à gauche.
+
+76
+00:02:59,083 --> 00:03:00,518
+« Chacun le sait » !
+
+77
+00:03:00,518 --> 00:03:04,737
+C'est encore vrai presque partout, sauf surtout en Alsace et en Moselle.
+
+78
+00:03:04,737 --> 00:03:07,540
+La prochaine fois que tu attends sur un quai, regarde.
+
+79
+00:03:07,900 --> 00:03:10,592
+Mais la place du volant, est-ce que ça change vraiment quelque
+
+80
+00:03:10,592 --> 00:03:11,409
+chose ?
+
+81
+00:03:11,438 --> 00:03:15,708
+À Paris, des taxis roulent avec le volant à gauche, d'autres à droite.
+
+82
+00:03:15,708 --> 00:03:19,054
+En 1910, un rapport compare leurs taux d'accidents.
+
+83
+00:03:19,054 --> 00:03:21,515
+Volant à gauche : 1,5 %.
+
+84
+00:03:21,515 --> 00:03:24,435
+Volant à droite : 6 à 7 % !
+
+85
+00:03:24,660 --> 00:03:25,810
+Attention quand même.
+
+86
+00:03:26,044 --> 00:03:28,771
+L'auteur du rapport se bat pour le volant à gauche.
+
+87
+00:03:28,813 --> 00:03:30,425
+Ses chiffres l'arrangent bien.
+
+88
+00:03:30,644 --> 00:03:34,952
+En avril, un constructeur qui pense comme lui organise une démonstration.
+
+89
+00:03:34,952 --> 00:03:36,029
+Trois voitures.
+
+90
+00:03:36,029 --> 00:03:38,798
+Deux ont le volant à gauche, une à droite.
+
+91
+00:03:38,798 --> 00:03:40,490
+Les deux premières se faufilent.
+
+92
+00:03:40,490 --> 00:03:41,640
+La troisième…
+
+93
+00:03:42,575 --> 00:03:45,844
+La troisième, dit le rapport, « est restée en route ».
+
+94
+00:03:45,844 --> 00:03:47,293
+Elle n'est pas en panne !
+
+95
+00:03:47,293 --> 00:03:50,652
+Son conducteur, assis à droite, doit sans arrêt déporter sa
+
+96
+00:03:50,652 --> 00:03:54,263
+voiture, un coup à gauche, un coup à droite, pour voir devant.
+
+97
+00:03:54,728 --> 00:03:57,215
+Tout semble dire : bougez ce volant !
+
+98
+00:03:57,215 --> 00:03:59,609
+La commission, elle, vote sur la route.
+
+99
+00:03:59,651 --> 00:04:01,112
+Et c'est la gauche qui gagne.
+
+100
+00:04:01,112 --> 00:04:03,339
+Avec combien de voix d'avance, d'après toi ?
+
+101
+00:04:04,561 --> 00:04:05,634
+Une seule.
+
+102
+00:04:06,453 --> 00:04:09,376
+Et dans cette commission, il y a un cas curieux : un
+
+103
+00:04:09,376 --> 00:04:11,761
+journaliste, Baudry de Saunier.
+
+104
+00:04:11,761 --> 00:04:15,030
+Depuis longtemps, il fait campagne pour mettre le volant à gauche.
+
+105
+00:04:15,030 --> 00:04:18,427
+Pourtant, le voilà qui défend la circulation à gauche !
+
+106
+00:04:18,427 --> 00:04:20,372
+Qu'est-ce qui a pu le faire changer d'avis ?
+
+107
+00:04:20,840 --> 00:04:22,990
+Est-ce qu'un pays peut seulement changer de côté ?
+
+108
+00:04:23,302 --> 00:04:23,875
+Oui.
+
+109
+00:04:23,917 --> 00:04:24,760
+Viens au Ghana.
+
+110
+00:04:24,994 --> 00:04:28,606
+En 1974, on y roule encore à gauche, comme les Anglais.
+
+111
+00:04:28,917 --> 00:04:32,148
+Chez ses voisins, en Côte d'Ivoire, au Togo et dans le futur
+
+112
+00:04:32,148 --> 00:04:34,529
+Burkina Faso, on roule à droite.
+
+113
+00:04:34,689 --> 00:04:38,343
+À la frontière d'Aflao, tu quittes le Togo en roulant à droite…
+
+114
+00:04:38,343 --> 00:04:41,224
+et quelques mètres plus loin, il faut passer à gauche.
+
+115
+00:04:41,453 --> 00:04:44,449
+Alors, le 4 août, tout le pays change de côté.
+
+116
+00:04:44,607 --> 00:04:48,103
+Pendant des mois, on a prévenu tout le monde, même les écoliers.
+
+117
+00:04:48,145 --> 00:04:49,141
+Il y avait un slogan.
+
+118
+00:04:49,376 --> 00:04:51,988
+Je préfère te l'écrire que mal le prononcer !
+
+119
+00:04:52,355 --> 00:04:55,274
+Et devine ce qui inquiétait les conducteurs, ce matin-là ?
+
+120
+00:04:55,586 --> 00:04:57,966
+La plupart avaient encore le volant à droite.
+
+121
+00:04:58,201 --> 00:05:01,120
+Pour doubler, les voilà comme toi, derrière ton foin !
+
+122
+00:05:01,376 --> 00:05:05,145
+Mais le Ghana accepte de changer, pour rouler comme ses voisins.
+
+123
+00:05:05,145 --> 00:05:09,222
+En France, la commission de 1912 propose l'inverse : tourner le
+
+124
+00:05:09,222 --> 00:05:11,064
+dos à presque tous les siens.
+
+125
+00:05:11,615 --> 00:05:13,381
+Il est temps d'ouvrir la page.
+
+126
+00:05:13,462 --> 00:05:16,077
+La Vie automobile, 1910.
+
+127
+00:05:16,077 --> 00:05:18,808
+Le journal vient d'expliquer que le volant à droite, ce n'est
+
+128
+00:05:18,808 --> 00:05:19,808
+pas logique.
+
+129
+00:05:19,808 --> 00:05:21,381
+Puis il ajoute ceci.
+
+130
+00:05:21,642 --> 00:05:24,758
+« Il n'y a qu'une autre solution pour résoudre la difficulté en
+
+131
+00:05:24,758 --> 00:05:27,796
+conservant le conducteur à droite : il faut changer le sens de
+
+132
+00:05:27,796 --> 00:05:29,177
+la circulation générale.
+
+133
+00:05:29,973 --> 00:05:31,892
+En conservant le conducteur à droite.
+
+134
+00:05:32,127 --> 00:05:34,354
+Vas-y, essaie de le pousser, ce volant.
+
+135
+00:05:36,259 --> 00:05:39,874
+Il ne bouge pas : la majorité des constructeurs refuse.
+
+136
+00:05:39,874 --> 00:05:41,912
+Alors on laisse la voiture où elle est…
+
+137
+00:05:41,912 --> 00:05:43,178
+et on pousse la route.
+
+138
+00:05:46,428 --> 00:05:47,655
+Reprends ta charrette.
+
+139
+00:05:47,812 --> 00:05:50,347
+Si on roule à gauche, tu doubles par la droite.
+
+140
+00:05:50,351 --> 00:05:52,197
+Et ton siège est déjà à droite.
+
+141
+00:05:52,197 --> 00:05:53,655
+Tu vois derrière le foin !
+
+142
+00:05:54,206 --> 00:05:58,125
+Et ces constructeurs ont quelqu'un dans la salle : le comte de Dion.
+
+143
+00:05:58,206 --> 00:06:02,013
+Il fabrique des voitures, et c'est lui qui défend le plus cette idée.
+
+144
+00:06:02,013 --> 00:06:04,783
+Le journal écrit qu'il « ne recule jamais devant les
+
+145
+00:06:04,783 --> 00:06:05,898
+difficultés ».
+
+146
+00:06:05,898 --> 00:06:07,740
+Déplacer un pays, par exemple.
+
+147
+00:06:08,096 --> 00:06:09,708
+Baudry n'avait pas changé d'avis.
+
+148
+00:06:09,942 --> 00:06:11,477
+Il n'y croyait plus, c'est tout.
+
+149
+00:06:11,865 --> 00:06:14,862
+Puisque le volant ne bougerait pas, il restait la route.
+
+150
+00:06:15,326 --> 00:06:17,912
+Mais pourquoi s'accrocher autant à ce siège ?
+
+151
+00:06:17,941 --> 00:06:21,249
+La réponse du journal au lecteur de Roanne, la voici : « La
+
+152
+00:06:21,249 --> 00:06:23,938
+mode a prévalu, la mode tyrannique.
+
+153
+00:06:24,326 --> 00:06:27,634
+» À droite, c'était la place du cocher, la place noble.
+
+154
+00:06:27,634 --> 00:06:29,018
+Des clients y tenaient.
+
+155
+00:06:29,018 --> 00:06:31,245
+Un volant à gauche, ça ne faisait pas chic.
+
+156
+00:06:31,603 --> 00:06:35,103
+La commission disait aussi que les charretiers seraient mieux protégés.
+
+157
+00:06:35,103 --> 00:06:37,791
+Les défenseurs du cheval répondaient le contraire.
+
+158
+00:06:37,834 --> 00:06:40,218
+Et l'historien qui a étudié l'affaire pense que des
+
+159
+00:06:40,218 --> 00:06:43,218
+fonctionnaires ont accepté en se disant que ça avait peu de
+
+160
+00:06:43,218 --> 00:06:44,214
+chances de passer.
+
+161
+00:06:44,664 --> 00:06:48,126
+En août 1912, on demande leur avis aux communes.
+
+162
+00:06:48,126 --> 00:06:50,664
+Dans le Loiret, 307 votent.
+
+163
+00:06:50,664 --> 00:06:52,507
+Une case, une commune.
+
+164
+00:06:52,782 --> 00:06:55,086
+287 disent non.
+
+165
+00:06:56,310 --> 00:06:59,229
+À Paris, la préfecture de police non plus n'en veut pas.
+
+166
+00:06:59,463 --> 00:07:02,848
+On ne change pas, dit-elle, « les habitudes séculaires des
+
+167
+00:07:02,848 --> 00:07:04,463
+hommes et des animaux ».
+
+168
+00:07:04,463 --> 00:07:07,690
+Va expliquer à un cheval que, maintenant, c'est l'autre côté !
+
+169
+00:07:08,140 --> 00:07:10,983
+Puis la guerre arrive, et le projet s'endort.
+
+170
+00:07:11,294 --> 00:07:15,102
+Le Code de la route sort enfin le 27 mai 1921.
+
+171
+00:07:15,102 --> 00:07:15,906
+À droite.
+
+172
+00:07:15,910 --> 00:07:18,444
+Et le président de la République, ce jour-là, s'appelle
+
+173
+00:07:18,525 --> 00:07:19,794
+Alexandre Millerand.
+
+174
+00:07:19,794 --> 00:07:22,179
+Tu te souviens du ministre qui rêvait des panneaux « Keep to
+
+175
+00:07:22,179 --> 00:07:22,987
+the left » ?
+
+176
+00:07:22,987 --> 00:07:23,752
+C'est lui !
+
+177
+00:07:24,212 --> 00:07:25,262
+Et le volant ?
+
+178
+00:07:25,262 --> 00:07:27,669
+Il a fini par bouger, mais sans se presser.
+
+179
+00:07:28,058 --> 00:07:32,365
+En 1930 encore, une thèse de droit note que, sur les véhicules,
+
+180
+00:07:32,365 --> 00:07:35,212
+le siège est « habituellement à droite ».
+
+181
+00:07:35,212 --> 00:07:38,442
+Mais elle ajoute que, dans les automobiles, le siège à gauche
+
+182
+00:07:38,442 --> 00:07:39,592
+gagne du terrain.
+
+183
+00:07:39,961 --> 00:07:42,803
+Relis la toute première ligne, celle de la commission.
+
+184
+00:07:42,884 --> 00:07:45,880
+Tu sais maintenant ce qu'il y a derrière : un siège.
+
+185
+00:07:46,337 --> 00:07:49,413
+Et ce lecteur de Roanne, dont je ne connais même pas le nom,
+
+186
+00:07:49,413 --> 00:07:51,063
+avait raison depuis le départ.
+
+187
+00:07:51,106 --> 00:07:54,487
+Il lui a juste fallu 25 ans de patience, au bas mot.
+
+188
+00:07:55,044 --> 00:07:57,963
+Et toi, tu as déjà roulé de l'autre côté de la route ?
+
+189
+00:07:57,967 --> 00:08:00,040
+Dis-moi dans quel pays, en commentaire !

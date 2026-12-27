@@ -1,0 +1,2756 @@
+{
+ "accent": [
+  240,
+  170,
+  70
+ ],
+ "fond": [
+  62,
+  36,
+  28
+ ],
+ "fond_image": "assets/fond.png",
+ "volume_bruitages": 0.75,
+ "rendu": {
+  "sat": 1.02,
+  "con": 1.03,
+  "bri": 1.0
+ },
+ "vignette": 60,
+ "grain": 0.015,
+ "fondu": 0.2,
+ "musique": {
+  "serie": 1,
+  "plan": [
+   [
+    0,
+    "tension"
+   ],
+   [
+    "s15",
+    "enquete"
+   ],
+   [
+    "s37",
+    "tension"
+   ],
+   [
+    "s47",
+    "enquete"
+   ],
+   [
+    "s84",
+    "tension"
+   ],
+   [
+    "s95",
+    "enquete"
+   ],
+   [
+    "s109",
+    "tension"
+   ],
+   [
+    "s119",
+    "enquete"
+   ],
+   [
+    "s138",
+    "tension"
+   ],
+   [
+    "s151",
+    "conclusion"
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "start": "s0",
+   "type": "doc",
+   "src": "assets/m_une.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s0+0.35",
+   "fixe_x": true,
+   "elements": []
+  },
+  {
+   "start": "s1+0.1",
+   "type": "doc",
+   "src": "assets/m_comm.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s1/w:commission",
+   "fixe_x": true,
+   "elements": []
+  },
+  {
+   "start": "s1/w:demande",
+   "type": "doc",
+   "src": "assets/m_une.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s1/w:gauche",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s1/w:gauche",
+     "text": "QUEL PAYS ?",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 100,
+     "r": -0.7
+    }
+   ]
+  },
+  {
+   "start": "s2",
+   "type": "video",
+   "src": "assets/a_ouverture.mp4",
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s4/w:mille",
+     "text": "UN PROJET OFFICIEL",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "r": 0.7,
+     "bg": [
+      227,
+      163,
+      59
+     ],
+     "out": "s5"
+    },
+    {
+     "type": "source",
+     "at": "s4",
+     "text": "Première page montrée : G. Mareschal, thèse sur la circulation, 1912"
+    }
+   ]
+  },
+  {
+   "start": "s6",
+   "type": "photo",
+   "src": "assets/p_keep2.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s6/w:copier",
+     "text": "COPIER LES ANGLAIS ?",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 130,
+     "r": -1.4,
+     "bg": [
+      227,
+      163,
+      59
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Panneau anglais d’aujourd’hui · satguru, Flickr, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s8",
+   "type": "doc",
+   "src": "assets/m_keep.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s8/w:Keep",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s8/w:Keep",
+     "text": "Millerand, ministre des Travaux publics",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : G. Mareschal, thèse sur la circulation, 1912"
+    }
+   ]
+  },
+  {
+   "start": "s9",
+   "type": "photo",
+   "src": "assets/p_keep.jpg",
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s9",
+     "text": "GARDEZ LA GAUCHE",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 130,
+     "r": -0.7,
+     "bg": [
+      227,
+      163,
+      59
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Panneau anglais d’aujourd’hui · satguru, Flickr, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s10",
+   "type": "video",
+   "src": "assets/a_voisins.mp4",
+   "elements": []
+  },
+  {
+   "start": "s12",
+   "type": "photo",
+   "src": "assets/p_vendome.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.35,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s12/w:ailleurs",
+     "text": "AILLEURS…",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 200,
+     "r": 1.4,
+     "bg": [
+      227,
+      163,
+      59
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Place Vendôme, Paris, carte ancienne · pellethepoet, Flickr, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s13",
+   "type": "doc",
+   "src": "assets/v_titre.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s13/w:journal",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s13/w:journal",
+     "text": "La Vie automobile, 1910",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : La Vie automobile, 16 avril 1910 (Cnum)"
+    }
+   ]
+  },
+  {
+   "start": "s14",
+   "type": "doc",
+   "src": "assets/v_cache.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : La Vie automobile, 16 avril 1910, p. 250 (Cnum)"
+    },
+    {
+     "type": "papier",
+     "at": "s14/w:retrouver",
+     "text": "ON Y REVIENDRA",
+     "pos": [
+      960,
+      475
+     ],
+     "size": 120,
+     "r": 1.4
+    }
+   ]
+  },
+  {
+   "start": "s15",
+   "type": "photo",
+   "src": "assets/p_renault.jpg",
+   "zoom": [
+    1.0,
+    1.16
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.4
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s15/w:monte",
+     "text": "MONTE !",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 190,
+     "r": -1,
+     "bg": [
+      227,
+      163,
+      59
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Renault 20 HP, 1912 · Txemai Argazki, Flickr, CC0"
+    }
+   ]
+  },
+  {
+   "start": "s17/w:volant",
+   "type": "photo",
+   "src": "assets/p_zedel.jpg",
+   "zoom": [
+    1.25,
+    1.9
+   ],
+   "centre": [
+    [
+     0.45,
+     0.4
+    ],
+    [
+     0.36,
+     0.2
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s17/w:droite",
+     "text": "VOLANT À DROITE",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 130,
+     "r": -1.4,
+     "bg": [
+      227,
+      163,
+      59
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Zedel, 1912, marque française · Matthew Paul Argall, archive.org, CC BY 4.0, détourée"
+    }
+   ]
+  },
+  {
+   "start": "s18",
+   "type": "video",
+   "src": "assets/a_jeu.mp4",
+   "elements": []
+  },
+  {
+   "start": "s30",
+   "type": "doc",
+   "src": "assets/v_lecteur.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s30/w:Roanne",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s30/w:Roanne",
+     "text": "8 octobre 1904",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : La Vie automobile, 8 octobre 1904, p. 645 (Cnum)"
+    }
+   ]
+  },
+  {
+   "start": "s31",
+   "type": "doc",
+   "src": "assets/v_roanne.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s31/w:peut",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s31/w:peut",
+     "text": "« à droite, il ne le peut »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : La Vie automobile, 8 octobre 1904, p. 645 (Cnum)"
+    }
+   ]
+  },
+  {
+   "start": "s32",
+   "type": "doc",
+   "src": "assets/v_adopt.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s32/w:installer",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s32/w:installer",
+     "text": "« adopter la place à gauche »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : La Vie automobile, 8 octobre 1904, p. 645 (Cnum)"
+    }
+   ]
+  },
+  {
+   "start": "s33",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s33+0.05",
+     "pos": [
+      420,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s33+0.1",
+     "pos": [
+      1500,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "papier",
+     "at": "s33/w:Lille",
+     "text": "LILLE",
+     "pos": [
+      960,
+      300
+     ],
+     "size": 150,
+     "r": -1.4,
+     "bg": [
+      227,
+      163,
+      59
+     ]
+    },
+    {
+     "type": "papier",
+     "at": "s33/w:Dakar",
+     "text": "DAKAR",
+     "pos": [
+      960,
+      500
+     ],
+     "size": 150,
+     "r": -1.4
+    },
+    {
+     "type": "papier",
+     "at": "s33/w:Abidjan",
+     "text": "ABIDJAN",
+     "pos": [
+      960,
+      700
+     ],
+     "size": 150,
+     "r": -1,
+     "bg": [
+      227,
+      163,
+      59
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s34",
+   "type": "doc",
+   "src": "assets/v_cache2.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : La Vie automobile, 8 octobre 1904, p. 645 (Cnum)"
+    },
+    {
+     "type": "papier",
+     "at": "s35/w:mot",
+     "text": "UN MOT",
+     "pos": [
+      960,
+      475
+     ],
+     "size": 130,
+     "r": -0.7
+    }
+   ]
+  },
+  {
+   "start": "s37",
+   "type": "doc",
+   "src": "assets/o_art.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s37/w:commission",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s37/w:commission",
+     "text": "Article 15 du projet : tout le monde à gauche",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : projet de 1912, cité par J. Orselli, 2009"
+    }
+   ]
+  },
+  {
+   "start": "s37/w:faire",
+   "type": "video",
+   "src": "assets/a_bascule.mp4",
+   "debut": 0.0,
+   "elements": []
+  },
+  {
+   "start": "s39",
+   "type": "photo",
+   "src": "assets/p_dedion13.jpg",
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s40",
+     "text": "POURQUOI À DROITE ?",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 130,
+     "r": 1.4,
+     "bg": [
+      227,
+      163,
+      59
+     ]
+    },
+    {
+     "type": "source",
+     "text": "De Dion-Bouton, 1913 · loudumo, Flickr, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s41",
+   "type": "video",
+   "src": "assets/a_cocher.mp4",
+   "elements": []
+  },
+  {
+   "start": "s42",
+   "type": "doc",
+   "src": "assets/o_fouet.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s42/w:main",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s42/w:main",
+     "text": "La main droite, « pour manier le fouet »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Jean Orselli, « Pour mémoire » n° 6, 2009"
+    }
+   ]
+  },
+  {
+   "start": "s43",
+   "type": "video",
+   "src": "assets/a_cocher.mp4",
+   "debut": 5.73,
+   "elements": []
+  },
+  {
+   "start": "s44",
+   "type": "photo",
+   "src": "assets/p_bois.jpg",
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.2,
+     0.7
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s44/w:plus",
+     "text": "PLUS DE CHEVAL",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 140,
+     "r": 1.4,
+     "bg": [
+      227,
+      163,
+      59
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Avenue du Bois, Paris, carte postale · roger4336, Flickr, CC BY-SA 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s45",
+   "type": "doc",
+   "src": "assets/v_dorigine.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s46/w:habitude",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s46/w:habitude",
+     "text": "« dès l’origine l’habitude »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : La Vie automobile, 16 avril 1910, p. 250 (Cnum)"
+    }
+   ]
+  },
+  {
+   "start": "s47",
+   "type": "photo",
+   "src": "assets/p_galien.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.4,
+     0.65
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s47/w:règle",
+     "text": "ET LA RÈGLE ?",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 150,
+     "r": 0.7,
+     "bg": [
+      227,
+      163,
+      59
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Eugène Galien-Laloue, Paris l’hiver, vers 1900-1910 · domaine public"
+    }
+   ]
+  },
+  {
+   "start": "s48",
+   "type": "doc",
+   "src": "assets/v_loi.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s48/w:cinquante",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s48/w:cinquante",
+     "text": "Une loi de 1851 : à droite",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : La Vie automobile, 16 avril 1910, p. 250 (Cnum)"
+    }
+   ]
+  },
+  {
+   "start": "s50",
+   "type": "video",
+   "src": "assets/a_trafic.mp4",
+   "elements": []
+  },
+  {
+   "start": "s54",
+   "type": "photo",
+   "src": "assets/p_foin.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s54",
+     "text": "DANS LA VRAIE VIE…",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 120,
+     "r": 0.7,
+     "bg": [
+      227,
+      163,
+      59
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Charrette de foin, Roumanie · Adam Jones, Flickr, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s55",
+   "type": "doc",
+   "src": "assets/v_indif.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s55/w:indifféremment",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s55/w:indifféremment",
+     "text": "Dans le Nord, près de la Belgique",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : La Vie automobile, 16 avril 1910, p. 250 (Cnum)"
+    }
+   ]
+  },
+  {
+   "start": "s56",
+   "type": "video",
+   "src": "assets/a_bazar.mp4",
+   "elements": []
+  },
+  {
+   "start": "s57",
+   "type": "doc",
+   "src": "assets/v_gabegie.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s57/w:gabegie",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s57/w:gabegie",
+     "text": "La « gabegie » : le désordre",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : La Vie automobile, 16 avril 1910, p. 250 (Cnum)"
+    }
+   ]
+  },
+  {
+   "start": "s58",
+   "type": "video",
+   "src": "assets/a_bazar.mp4",
+   "debut": 5.38,
+   "elements": []
+  },
+  {
+   "start": "s59",
+   "type": "video",
+   "src": "assets/a_legendes.mp4",
+   "elements": []
+  },
+  {
+   "start": "s60",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s60+0.05",
+     "kicker": "J’ai cherché",
+     "title": "Ce que montrent les documents",
+     "hauteur": 190,
+     "y": 450,
+     "taille": 58,
+     "premiere": 0.42,
+     "colonnes": [
+      "L’explication",
+      "Un document d’époque ?"
+     ],
+     "lignes": [
+      {
+       "at": "s61",
+       "cells": [
+        "L’épée des chevaliers",
+        "aucun trouvé"
+       ]
+      },
+      {
+       "at": "s61/w:document",
+       "cells": [
+        "Napoléon",
+        "aucun trouvé"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s62",
+   "type": "doc",
+   "src": "assets/m_droite.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s62/w:ceux",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s62/w:ceux",
+     "text": "1912 : à Paris et en France, à droite",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : G. Mareschal, thèse sur la circulation, 1912"
+    }
+   ]
+  },
+  {
+   "start": "s63",
+   "type": "doc",
+   "src": "assets/m_train.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s63/w:note",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s63/w:note",
+     "text": "La petite note du bas",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : G. Mareschal, thèse sur la circulation, 1912"
+    }
+   ]
+  },
+  {
+   "start": "s64",
+   "type": "video",
+   "src": "assets/a_train.mp4",
+   "elements": []
+  },
+  {
+   "start": "s65",
+   "type": "doc",
+   "src": "assets/m_train.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s65",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s65",
+     "text": "« où, chacun le sait… »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : G. Mareschal, thèse sur la circulation, 1912"
+    }
+   ]
+  },
+  {
+   "start": "s66",
+   "type": "video",
+   "src": "assets/a_train.mp4",
+   "debut": 4.71,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s66/w:Alsace",
+     "text": "sauf Alsace-Moselle, entre autres",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 84,
+     "r": 0.7
+    },
+    {
+     "type": "papier",
+     "at": "s67/w:quai",
+     "text": "REGARDE !",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 190,
+     "r": 1.4,
+     "bg": [
+      227,
+      163,
+      59
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s68",
+   "type": "video",
+   "src": "assets/a_place.mp4",
+   "elements": []
+  },
+  {
+   "start": "s69",
+   "type": "photo",
+   "src": "assets/p_trou.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s69/w:taxis",
+     "text": "LES TAXIS DE PARIS",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 120,
+     "r": 0.7,
+     "bg": [
+      227,
+      163,
+      59
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Un taxi sorti d’un trou, Paris · Library of Congress (coll. Bain), sans restriction connue"
+    }
+   ]
+  },
+  {
+   "start": "s70",
+   "type": "doc",
+   "src": "assets/o_taxis.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s70/w:taux",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s70/w:taux",
+     "text": "Un rapport de 1910",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : rapport Massard, 1910, cité par J. Orselli, 2009"
+    }
+   ]
+  },
+  {
+   "start": "s71",
+   "type": "video",
+   "src": "assets/a_taxis.mp4",
+   "elements": []
+  },
+  {
+   "start": "s76",
+   "type": "photo",
+   "src": "assets/p_bois.jpg",
+   "zoom": [
+    1.35,
+    1.1
+   ],
+   "centre": [
+    [
+     0.3,
+     0.6
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s76/w:avril",
+     "text": "AVRIL 1910",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 150,
+     "r": -1.4,
+     "bg": [
+      227,
+      163,
+      59
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Avenue du Bois, Paris, carte postale · roger4336, Flickr, CC BY-SA 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s77",
+   "type": "video",
+   "src": "assets/a_demo.mp4",
+   "elements": []
+  },
+  {
+   "start": "s81",
+   "type": "doc",
+   "src": "assets/o_route.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s81/w:restée",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : rapport Massard, 1910, cité par J. Orselli, 2009"
+    }
+   ]
+  },
+  {
+   "start": "s82",
+   "type": "video",
+   "src": "assets/a_demo.mp4",
+   "debut": 10.89,
+   "elements": []
+  },
+  {
+   "start": "s84",
+   "type": "photo",
+   "src": "assets/p_renault.jpg",
+   "zoom": [
+    1.35,
+    1.1
+   ],
+   "centre": [
+    [
+     0.6,
+     0.3
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s84/w:bougez",
+     "text": "BOUGEZ CE VOLANT !",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 130,
+     "r": 0.7,
+     "bg": [
+      227,
+      163,
+      59
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Renault 20 HP, 1912 · Txemai Argazki, Flickr, CC0"
+    }
+   ]
+  },
+  {
+   "start": "s85",
+   "type": "video",
+   "src": "assets/a_vote.mp4",
+   "impact": false,
+   "elements": []
+  },
+  {
+   "start": "s89",
+   "type": "doc",
+   "src": "assets/o_voix.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s89+0.3",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s89+0.3",
+     "text": "« la majorité d’une voix »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Jean Orselli, « Pour mémoire » n° 6, 2009"
+    }
+   ]
+  },
+  {
+   "start": "s89/w:cas",
+   "type": "video",
+   "src": "assets/a_baudry.mp4",
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s89/w:Baudry",
+     "text": "BAUDRY DE SAUNIER",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 100,
+     "r": -1,
+     "bg": [
+      227,
+      163,
+      59
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s90",
+   "type": "doc",
+   "src": "assets/o_baudry2.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s90/w:campagne",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Jean Orselli, « Pour mémoire » n° 6, 2009"
+    }
+   ]
+  },
+  {
+   "start": "s91",
+   "type": "video",
+   "src": "assets/a_baudry.mp4",
+   "debut": 6.77,
+   "elements": []
+  },
+  {
+   "start": "s93",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s93+0.05",
+     "pos": [
+      560,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s93+0.1",
+     "pos": [
+      1340,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "papier",
+     "at": "s93/w:changer",
+     "text": "CHANGER DE CÔTÉ ?",
+     "pos": [
+      960,
+      130
+     ],
+     "size": 120,
+     "r": -1,
+     "bg": [
+      227,
+      163,
+      59
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s95",
+   "type": "video",
+   "src": "assets/a_ghana.mp4",
+   "elements": []
+  },
+  {
+   "start": "s98",
+   "type": "photo",
+   "src": "assets/p_aflao.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s98/w:daflao",
+     "text": "AFLAO, AUJOURD’HUI",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 110,
+     "r": 0.7,
+     "bg": [
+      227,
+      163,
+      59
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Frontière d’Aflao, 2016 · Enock4seth, Wikimedia Commons, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s98/w:roulant",
+   "type": "video",
+   "src": "assets/a_aflao.mp4",
+   "debut": 2.38,
+   "elements": []
+  },
+  {
+   "start": "s101",
+   "type": "doc",
+   "src": "assets/w_ecole.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s101/w:écoliers",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s101/w:écoliers",
+     "text": "Même les écoliers sont prévenus",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Graphic Online (Ghana), graphic.com.gh"
+    }
+   ]
+  },
+  {
+   "start": "s102",
+   "type": "doc",
+   "src": "assets/w_slogan.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s102/w:slogan",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Graphic Online (Ghana), graphic.com.gh"
+    }
+   ]
+  },
+  {
+   "start": "s103",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s103+0.05",
+     "text": "« Nifa, nifa, enoaa ne no.",
+     "pos": [
+      960,
+      360
+     ],
+     "size": 110,
+     "r": -0.7,
+     "bg": [
+      227,
+      163,
+      59
+     ]
+    },
+    {
+     "type": "papier",
+     "at": "s103+0.5",
+     "text": "Benkum, benkum, yaagyae. »",
+     "pos": [
+      960,
+      500
+     ],
+     "size": 110,
+     "r": -0.7,
+     "bg": [
+      227,
+      163,
+      59
+     ]
+    },
+    {
+     "type": "papier",
+     "at": "s103/w:mal-0.3",
+     "text": "La droite, c’est la bonne. La gauche, on arrête.",
+     "pos": [
+      960,
+      700
+     ],
+     "size": 62,
+     "r": 0.7
+    },
+    {
+     "type": "source",
+     "text": "Slogan cité par Graphic Online (Ghana), graphic.com.gh ; traduction résumée"
+    }
+   ]
+  },
+  {
+   "start": "s104",
+   "type": "photo",
+   "src": "assets/p_accra.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.55
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s104/w:inquiétait",
+     "text": "LE SOUCI ?",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 150,
+     "r": -1.4,
+     "bg": [
+      227,
+      163,
+      59
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Accra, 2009 · Francisco Anzola, Flickr, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s105",
+   "type": "doc",
+   "src": "assets/w_volant.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s105/w:volant",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s105/w:volant",
+     "text": "La plupart des volants étaient à droite",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Graphic Online (Ghana), graphic.com.gh"
+    }
+   ]
+  },
+  {
+   "start": "s106",
+   "type": "photo",
+   "src": "assets/p_foin.jpg",
+   "zoom": [
+    1.35,
+    1.15
+   ],
+   "centre": [
+    [
+     0.25,
+     0.45
+    ],
+    [
+     0.4,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s106/w:toi",
+     "text": "COMME TOI !",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 160,
+     "r": -0.7,
+     "bg": [
+      227,
+      163,
+      59
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Charrette de foin, Roumanie · Adam Jones, Flickr, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s107",
+   "type": "doc",
+   "src": "assets/w_voisins.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s107/w:voisins",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s107/w:voisins",
+     "text": "Les voisins roulent à droite",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Graphic Online (Ghana), graphic.com.gh"
+    }
+   ]
+  },
+  {
+   "start": "s108",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s108+0.05",
+     "kicker": "Deux pays, deux paris",
+     "title": "Changer de côté",
+     "hauteur": 210,
+     "y": 450,
+     "taille": 58,
+     "premiere": 0.27,
+     "colonnes": [
+      "",
+      "De… à…",
+      "Ses voisins"
+     ],
+     "lignes": [
+      {
+       "at": "s108+0.2",
+       "cells": [
+        "Ghana, 1974",
+        "gauche → droite",
+        "il fait comme eux"
+       ]
+      },
+      {
+       "at": "s108/w:linverse",
+       "cells": [
+        "France, 1912",
+        "droite → gauche",
+        "elle fait l’inverse"
+       ],
+       "fort": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s109",
+   "type": "doc",
+   "src": "assets/v_cache.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : La Vie automobile, 16 avril 1910, p. 250 (Cnum)"
+    },
+    {
+     "type": "papier",
+     "at": "s109/w:douvrir",
+     "text": "ON OUVRE ?",
+     "pos": [
+      960,
+      475
+     ],
+     "size": 130,
+     "r": -1.4
+    }
+   ]
+  },
+  {
+   "start": "s110",
+   "type": "doc",
+   "src": "assets/v_titre.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s110/w:mille",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s110/w:mille",
+     "text": "16 avril 1910",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : La Vie automobile, 16 avril 1910 (Cnum)"
+    }
+   ]
+  },
+  {
+   "start": "s111",
+   "type": "doc",
+   "src": "assets/v_illog.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s111/w:logique",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s111/w:logique",
+     "text": "« l’illogisme de cette manière de faire »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : La Vie automobile, 16 avril 1910, p. 250 (Cnum)"
+    }
+   ]
+  },
+  {
+   "start": "s112",
+   "type": "doc",
+   "src": "assets/v_solution.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "impact": true,
+   "entourer": "s113/w:Il",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : La Vie automobile, 16 avril 1910, p. 250 (Cnum)"
+    }
+   ]
+  },
+  {
+   "start": "s114",
+   "type": "doc",
+   "src": "assets/v_conserv.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s114/w:conservant",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s114/w:conservant",
+     "text": "« en conservant le conducteur à droite »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : La Vie automobile, 16 avril 1910, p. 250 (Cnum)"
+    }
+   ]
+  },
+  {
+   "start": "s115-0.7",
+   "type": "video",
+   "src": "assets/a_pousse.mp4",
+   "debut": 1.45,
+   "elements": []
+  },
+  {
+   "start": "s119",
+   "type": "video",
+   "src": "assets/a_reprends.mp4",
+   "elements": []
+  },
+  {
+   "start": "s123",
+   "type": "photo",
+   "src": "assets/p_dion.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.6,
+     0.45
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s123/w:comte",
+     "text": "UNE VOITURE DE DION",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 130,
+     "r": 1.4,
+     "bg": [
+      227,
+      163,
+      59
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Une De Dion au départ de New York-Paris, 1908 · Library of Congress (coll. Bain), sans restriction connue"
+    }
+   ]
+  },
+  {
+   "start": "s125",
+   "type": "doc",
+   "src": "assets/v_dion.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s125/w:recule",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s125/w:recule",
+     "text": "« ne recule jamais devant les difficultés »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : La Vie automobile, 16 avril 1910, p. 250 (Cnum)"
+    }
+   ]
+  },
+  {
+   "start": "s126",
+   "type": "video",
+   "src": "assets/a_deplace.mp4",
+   "elements": []
+  },
+  {
+   "start": "s127",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "etapes",
+     "at": "s127",
+     "y": 400,
+     "items": [
+      {
+       "text": "Baudry veut toujours le volant à gauche",
+       "at": "s127+0.05",
+       "n": "1"
+      },
+      {
+       "text": "Mais il n’y croit plus",
+       "at": "s128",
+       "n": "2"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "D’après J. Orselli, 2009"
+    }
+   ]
+  },
+  {
+   "start": "s129",
+   "type": "doc",
+   "src": "assets/o_desesp.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s129/w:restait",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Jean Orselli, « Pour mémoire » n° 6, 2009"
+    }
+   ]
+  },
+  {
+   "start": "s130",
+   "type": "photo",
+   "src": "assets/p_zedel.jpg",
+   "zoom": [
+    1.0,
+    1.5
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.36,
+     0.2
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s130/w:siège",
+     "text": "CE SIÈGE…",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 150,
+     "r": 1.4,
+     "bg": [
+      227,
+      163,
+      59
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Zedel, 1912, marque française · Matthew Paul Argall, archive.org, CC BY 4.0, détourée"
+    }
+   ]
+  },
+  {
+   "start": "s131",
+   "type": "doc",
+   "src": "assets/v_mode.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "impact": true,
+   "entourer": "s131/w:mode",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s131/w:mode",
+     "text": "La réponse de 1904",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : La Vie automobile, 8 octobre 1904, p. 645 (Cnum)"
+    }
+   ]
+  },
+  {
+   "start": "s132",
+   "type": "doc",
+   "src": "assets/o_noble.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s132/w:noble",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s132/w:noble",
+     "text": "« côté le plus noble »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Jean Orselli, « Pour mémoire » n° 6, 2009"
+    }
+   ]
+  },
+  {
+   "start": "s133",
+   "type": "doc",
+   "src": "assets/o_dignite.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s133/w:clients",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Jean Orselli, « Pour mémoire » n° 6, 2009"
+    }
+   ]
+  },
+  {
+   "start": "s135",
+   "type": "doc",
+   "src": "assets/m_protege.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s135/w:mieux",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s135/w:mieux",
+     "text": "L’argument de la commission",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : G. Mareschal, thèse sur la circulation, 1912"
+    }
+   ]
+  },
+  {
+   "start": "s136",
+   "type": "photo",
+   "src": "assets/p_galien.jpg",
+   "zoom": [
+    1.35,
+    1.15
+   ],
+   "centre": [
+    [
+     0.3,
+     0.6
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s136/w:contraire",
+     "text": "LE CONTRAIRE !",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 150,
+     "r": 1.4,
+     "bg": [
+      227,
+      163,
+      59
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Eugène Galien-Laloue, Paris l’hiver, vers 1900-1910 · domaine public"
+    }
+   ]
+  },
+  {
+   "start": "s137",
+   "type": "doc",
+   "src": "assets/o_peu.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s137/w:peu",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Jean Orselli, « Pour mémoire » n° 6, 2009"
+    }
+   ]
+  },
+  {
+   "start": "s138",
+   "type": "video",
+   "src": "assets/a_cases.mp4",
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s138+0.6",
+     "text": "AOÛT 1912",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 170,
+     "r": 1.4,
+     "bg": [
+      227,
+      163,
+      59
+     ],
+     "out": "s139"
+    }
+   ]
+  },
+  {
+   "start": "s142",
+   "type": "doc",
+   "src": "assets/m_habit.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s143/w:habitudes",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s143/w:habitudes",
+     "text": "La préfecture de police de Paris",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : G. Mareschal, thèse sur la circulation, 1912"
+    }
+   ]
+  },
+  {
+   "start": "s144",
+   "type": "video",
+   "src": "assets/a_cheval.mp4",
+   "elements": []
+  },
+  {
+   "start": "s145",
+   "type": "photo",
+   "src": "assets/p_requis.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.15,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s145/w:guerre",
+     "text": "LA GUERRE",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 160,
+     "r": 1.4,
+     "bg": [
+      227,
+      163,
+      59
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Autos réquisitionnées, Paris · Library of Congress (coll. Bain), sans restriction connue"
+    }
+   ]
+  },
+  {
+   "start": "s146",
+   "type": "doc",
+   "src": "assets/g_signature.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s146/w:vingtsept",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s146/w:vingtsept",
+     "text": "27 mai 1921 : le Code de la route",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : G. Margueron, thèse de droit, Paris, 1930"
+    }
+   ]
+  },
+  {
+   "start": "s148",
+   "type": "photo",
+   "src": "assets/p_mill.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s148/w:Alexandre",
+     "text": "ALEXANDRE MILLERAND",
+     "pos": [
+      1380,
+      930
+     ],
+     "size": 100,
+     "r": 1.4,
+     "bg": [
+      227,
+      163,
+      59
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Alexandre Millerand · Library of Congress (coll. Bain), sans restriction connue"
+    }
+   ]
+  },
+  {
+   "start": "s149",
+   "type": "doc",
+   "src": "assets/m_keep.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s149/w:Keep",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s149/w:Keep",
+     "text": "Le ministre des panneaux…",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : G. Mareschal, thèse sur la circulation, 1912"
+    }
+   ]
+  },
+  {
+   "start": "s150",
+   "type": "photo",
+   "src": "assets/p_mill.jpg",
+   "zoom": [
+    1.35,
+    1.45
+   ],
+   "centre": [
+    [
+     0.5,
+     0.3
+    ],
+    [
+     0.5,
+     0.3
+    ]
+   ],
+   "impact": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s150",
+     "text": "C’EST LUI !",
+     "pos": [
+      1500,
+      300
+     ],
+     "size": 200,
+     "r": -0.7,
+     "bg": [
+      227,
+      163,
+      59
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Alexandre Millerand · Library of Congress (coll. Bain), sans restriction connue"
+    }
+   ]
+  },
+  {
+   "start": "s151",
+   "type": "video",
+   "src": "assets/a_enfin.mp4",
+   "elements": []
+  },
+  {
+   "start": "s153",
+   "type": "doc",
+   "src": "assets/g_siege.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s153/w:siège",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s153/w:siège",
+     "text": "1930 : « habituellement à droite »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : G. Margueron, thèse de droit, Paris, 1930"
+    }
+   ]
+  },
+  {
+   "start": "s154",
+   "type": "doc",
+   "src": "assets/g_tend.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s154/w:gauche",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s154/w:gauche",
+     "text": "Mais le siège à gauche « tend à se généraliser »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 62,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : G. Margueron, thèse de droit, Paris, 1930"
+    }
+   ]
+  },
+  {
+   "start": "s155",
+   "type": "doc",
+   "src": "assets/m_une.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s155/w:relis",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : G. Mareschal, thèse sur la circulation, 1912"
+    }
+   ]
+  },
+  {
+   "start": "s156",
+   "type": "video",
+   "src": "assets/a_siege.mp4",
+   "elements": []
+  },
+  {
+   "start": "s157",
+   "type": "doc",
+   "src": "assets/v_lecteur.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s157/w:Roanne",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s157/w:Roanne",
+     "text": "« Un de vos lecteurs roannais »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : La Vie automobile, 8 octobre 1904, p. 645 (Cnum)"
+    }
+   ]
+  },
+  {
+   "start": "s158",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "etapes",
+     "at": "s158",
+     "y": 330,
+     "items": [
+      {
+       "text": "1904 : le lecteur demande le siège à gauche",
+       "at": "s158+0.05",
+       "n": "1"
+      },
+      {
+       "text": "1912 : on propose de déplacer la route",
+       "at": "s158/w:vingtcinq-0.4",
+       "n": "2"
+      },
+      {
+       "text": "1930 : le siège à gauche gagne du terrain",
+       "at": "s158/w:patience",
+       "n": "3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s159",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s159+0.02",
+     "pos": [
+      560,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s159+0.1",
+     "pos": [
+      1340,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "papier",
+     "at": "s159/w:côté",
+     "text": "ET TOI ?",
+     "pos": [
+      960,
+      130
+     ],
+     "size": 130,
+     "r": 0.7,
+     "bg": [
+      227,
+      163,
+      59
+     ]
+    },
+    {
+     "type": "papier",
+     "at": "s160",
+     "text": "Dis-moi dans quel pays !",
+     "pos": [
+      1290,
+      930
+     ],
+     "size": 76,
+     "r": 1.4
+    }
+   ]
+  }
+ ]
+}

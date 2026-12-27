@@ -1,0 +1,62 @@
+{
+ "p_requis": {
+  "titre": "Autos réquisitionnées, Paris",
+  "musee": "Library of Congress (coll. Bain), sans restriction connue"
+ },
+ "p_trou": {
+  "titre": "Un taxi sorti d’un trou, Paris",
+  "musee": "Library of Congress (coll. Bain), sans restriction connue"
+ },
+ "p_dion": {
+  "titre": "Une De Dion au départ de New York-Paris, 1908",
+  "musee": "Library of Congress (coll. Bain), sans restriction connue"
+ },
+ "p_mill": {
+  "titre": "Alexandre Millerand",
+  "musee": "Library of Congress (coll. Bain), sans restriction connue"
+ },
+ "p_bois": {
+  "titre": "Avenue du Bois, Paris, carte postale",
+  "musee": "roger4336, Flickr, CC BY-SA 2.0"
+ },
+ "p_vendome": {
+  "titre": "Place Vendôme, Paris, carte ancienne",
+  "musee": "pellethepoet, Flickr, CC BY 2.0"
+ },
+ "p_galien": {
+  "titre": "Eugène Galien-Laloue, Paris l’hiver, vers 1900-1910",
+  "musee": "domaine public"
+ },
+ "p_renault": {
+  "titre": "Renault 20 HP, 1912",
+  "musee": "Txemai Argazki, Flickr, CC0"
+ },
+ "p_dedion13": {
+  "titre": "De Dion-Bouton, 1913",
+  "musee": "loudumo, Flickr, CC BY 2.0"
+ },
+ "p_keep": {
+  "titre": "Panneau anglais d’aujourd’hui",
+  "musee": "satguru, Flickr, CC BY 2.0"
+ },
+ "p_keep2": {
+  "titre": "Panneau anglais d’aujourd’hui",
+  "musee": "satguru, Flickr, CC BY 2.0"
+ },
+ "p_accra": {
+  "titre": "Accra, 2009",
+  "musee": "Francisco Anzola, Flickr, CC BY 2.0"
+ },
+ "p_aflao": {
+  "titre": "Frontière d’Aflao, 2016",
+  "musee": "Enock4seth, Wikimedia Commons, CC BY-SA 4.0"
+ },
+ "p_foin": {
+  "titre": "Charrette de foin, Roumanie",
+  "musee": "Adam Jones, Flickr, CC BY 2.0"
+ },
+ "p_zedel": {
+  "titre": "Zedel, 1912, marque française",
+  "musee": "Matthew Paul Argall, archive.org, CC BY 4.0, détourée"
+ }
+}
