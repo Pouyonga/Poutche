@@ -1,0 +1,120 @@
+{
+ "kitFiles": {
+  "srt": {
+   "name": "V32-temu.fr.txt",
+   "path": "/_blob/a09a53edd204f517ffac5a8ca2a9331b",
+   "rename": "V32-temu.fr.srt"
+  },
+  "thumbs": [
+   {
+    "letter": "A",
+    "lever": "Preuve",
+    "name": "V32-miniature.jpg",
+    "path": "/_blob/d3a623761ed6171355f32d2df462bb31",
+    "preview": "/_blob/d3a623761ed6171355f32d2df462bb31",
+    "text": "26 SUR 27 CHARGEURS RECALÉS"
+   }
+  ],
+  "video": {
+   "name": "V32-temu.mp4",
+   "parts": [
+    {
+     "path": "/_blob/28b5e728a1612dfc5de29c2ac049dd9d",
+     "size": 12000000
+    },
+    {
+     "path": "/_blob/b939de100bc7f978a927fe8a67841685",
+     "size": 12000000
+    },
+    {
+     "path": "/_blob/c740437a7d10193068147d8428b67fe9",
+     "size": 12000000
+    },
+    {
+     "path": "/_blob/a978a88ced3017cde9f7f1918973edb7",
+     "size": 12000000
+    },
+    {
+     "path": "/_blob/f1c37aae78f9ea20b8ed3e8889a337ef",
+     "size": 12000000
+    },
+    {
+     "path": "/_blob/f1b4a73655268590fc3e630be971c86b",
+     "size": 12000000
+    },
+    {
+     "path": "/_blob/23995567e6726ed9918323ea2e217b9f",
+     "size": 12000000
+    },
+    {
+     "path": "/_blob/72ecf43a3fcf6a51d2a03e55a7b9037c",
+     "size": 12000000
+    },
+    {
+     "path": "/_blob/bba01feb1e8650c2e86cc495d15d4a3e",
+     "size": 12000000
+    },
+    {
+     "path": "/_blob/a5967773d5b6d3c4c3fd65dd4ab5109a",
+     "size": 12000000
+    },
+    {
+     "path": "/_blob/637509371e0aae3f0c6c31e7a360e952",
+     "size": 12000000
+    },
+    {
+     "path": "/_blob/43a04d16ccbf37205b20c3499522ad82",
+     "size": 1081439
+    }
+   ],
+   "size": 133081439
+  }
+ },
+ "checklist": [
+  {
+   "done": false,
+   "label": "NOUVEAU : coller le nouveau titre"
+  },
+  {
+   "done": false,
+   "label": "NOUVEAU : si la vidéo est déjà programmée, remplacer la miniature dans YouTube Studio par « 26 SUR 27 CHARGEURS RECALÉS » (version du cabinet)"
+  },
+  {
+   "done": false,
+   "label": "Vers le 22 mars : demander à Claude de revérifier la décision finale de la Commission sur Temu, les frais de douane et la phrase « importateur » des conditions de Temu"
+  },
+  {
+   "done": false,
+   "label": "Téléverser la vidéo et la miniature"
+  },
+  {
+   "done": false,
+   "label": "Coller le titre, la description et les tags"
+  },
+  {
+   "done": false,
+   "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+  },
+  {
+   "done": false,
+   "label": "Importer les sous-titres (.srt)"
+  },
+  {
+   "done": false,
+   "label": "Ajouter à la playlist « Ce que vous payez vraiment »"
+  },
+  {
+   "done": false,
+   "label": "Écran de fin à partir de 06:01 : « Meilleure pour le spectateur » + S'abonner"
+  },
+  {
+   "done": false,
+   "label": "Programmer : vendredi 26 mars 2027, 18 h"
+  },
+  {
+   "done": false,
+   "label": "Épingler le commentaire"
+  }
+ ],
+ "thumbTestHow": "Une seule miniature par vidéo, sans « Tester et comparer ». Note du cabinet : 8,6/10 en moyenne sur 24 avis, préférée à une ancienne version par 24 experts sur 24 (experts simulés par IA : un avis, pas une mesure)."
+}

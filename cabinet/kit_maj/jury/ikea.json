@@ -1,0 +1,58 @@
+{
+ "kitFiles": {
+  "srt": {
+   "name": "V20-ikea.fr.txt",
+   "path": "/_blob/74ebb7428f84e3738839a5dbd6d0cff4",
+   "rename": "V20-ikea.fr.srt"
+  },
+  "thumbs": [
+   {
+    "letter": "A",
+    "lever": "Humour",
+    "name": "V20-miniature.jpg",
+    "path": "/_blob/e47301cc7fcc3eab4176bb35678d843b",
+    "preview": "/_blob/e47301cc7fcc3eab4176bb35678d843b",
+    "text": "JUSTE UN TRUC ?"
+   }
+  ]
+ },
+ "checklist": [
+  {
+   "done": false,
+   "label": "NOUVEAU : si la vidéo est déjà programmée, remplacer la miniature dans YouTube Studio par « JUSTE UN TRUC ? » (version du cabinet)"
+  },
+  {
+   "done": false,
+   "label": "Téléverser la vidéo et la miniature"
+  },
+  {
+   "done": false,
+   "label": "Coller le titre, la description et les tags"
+  },
+  {
+   "done": false,
+   "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+  },
+  {
+   "done": false,
+   "label": "Importer les sous-titres (.srt)"
+  },
+  {
+   "done": false,
+   "label": "Ajouter à la playlist « Ce que vous payez vraiment »"
+  },
+  {
+   "done": false,
+   "label": "Écran de fin à partir de 08:06 : « Meilleure pour le spectateur » + S'abonner"
+  },
+  {
+   "done": false,
+   "label": "Programmer : vendredi 12 février 2027, 18 h"
+  },
+  {
+   "done": false,
+   "label": "Épingler le commentaire"
+  }
+ ],
+ "thumbTestHow": "Une seule miniature par vidéo, sans « Tester et comparer ». Note du cabinet : 8,4/10 en moyenne sur 24 avis, préférée à une ancienne version par 23 experts sur 24 (experts simulés par IA : un avis, pas une mesure)."
+}

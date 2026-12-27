@@ -17,7 +17,7 @@
 | V21 | 2027-02-16 | iPhone : tout ce que vous payez après l'achat |  | Programmée |
 | V35 | 2027-02-19 | Au supermarché, le rayon du steak perd de l'argent |  | À faire |
 | V23 | 2027-02-23 | Coca-Cola : pourquoi vous payez presque le double |  | Programmée |
-| V24 | 2027-02-26 | Tesla : le neuf baisse de 8 500 €, et le vôtre ? |  | Programmée |
+| V24 | 2027-02-26 | Tesla baisse ses prix : ce que perd la vôtre |  | Programmée |
 | V25 | 2027-03-02 | Uber Eats : pourquoi votre burger coûte plus cher qu'au comptoir |  | Programmée |
 | V26 | 2027-03-05 | Imprimante : pourquoi l'encre coûte plus cher que la machine |  | Programmée |
 | V27 | 2027-03-09 | Decathlon : 13 € en magasin, 6,41 € à la sortie de l'usine |  | Programmée |

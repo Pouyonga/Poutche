@@ -1,0 +1,62 @@
+{
+ "kitFiles": {
+  "srt": {
+   "name": "V25-ubereats.fr.txt",
+   "path": "/_blob/4410d3b7fc1d95cdee7b3ed309991ecc",
+   "rename": "V25-ubereats.fr.srt"
+  },
+  "thumbs": [
+   {
+    "letter": "A",
+    "lever": "Choc de prix",
+    "name": "V25-miniature.jpg",
+    "path": "/_blob/989220e3018f0e0a37787cd9012a655e",
+    "preview": "/_blob/989220e3018f0e0a37787cd9012a655e",
+    "text": "15 € COMPTOIR, 22 € LIVRÉ"
+   }
+  ]
+ },
+ "checklist": [
+  {
+   "done": false,
+   "label": "NOUVEAU : si la vidéo est déjà programmée, remplacer la miniature dans YouTube Studio par « 15 € COMPTOIR, 22 € LIVRÉ » (version du cabinet)"
+  },
+  {
+   "done": false,
+   "label": "La veille : vérifier que la page tarifs d’Uber Eats affiche toujours 30 %, 33 % et 15 %"
+  },
+  {
+   "done": false,
+   "label": "Téléverser la vidéo et la miniature"
+  },
+  {
+   "done": false,
+   "label": "Coller le titre, la description et les tags"
+  },
+  {
+   "done": false,
+   "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+  },
+  {
+   "done": false,
+   "label": "Importer les sous-titres (.srt)"
+  },
+  {
+   "done": false,
+   "label": "Ajouter à la playlist « Ce que vous payez vraiment »"
+  },
+  {
+   "done": false,
+   "label": "Écran de fin à partir de 05:15 : « Meilleure pour le spectateur » + S'abonner"
+  },
+  {
+   "done": false,
+   "label": "Programmer : mardi 2 mars 2027, 18 h"
+  },
+  {
+   "done": false,
+   "label": "Épingler le commentaire"
+  }
+ ],
+ "thumbTestHow": "Une seule miniature par vidéo, sans « Tester et comparer ». Note du cabinet : 8,5/10 en moyenne sur 24 avis, préférée à une ancienne version par 24 experts sur 24 (experts simulés par IA : un avis, pas une mesure)."
+}
