@@ -10,7 +10,7 @@ Calculs : `cabinet/outils/scenarios.py` (à relancer quand un chiffre change). D
 3. **Le stock seul ne passe aucun seuil** sans une vidéo à six chiffres.
 4. **Ma chance d'atteindre les annonces avant fin 2027 : environ 2 %.** Palier bas : environ 4 %. Une vidéo au-dessus de 5 000 vues : environ 20 %.
 5. **Le bon objectif jusqu'au 28 février : trouver un sujet qui dépasse 5 000 vues.** Pas « être monétisé ».
-6. **Un seul client à 350 € par mois rapporte autant que 167 000 vues payées.** L'argent rapide n'est pas ici.
+6. **Vendre des vidéos rapporte plus vite que la publicité.** Par exemple, 300 € valent environ 143 000 vues payées à 2,10 €.
 
 ## 2. Les seuils officiels
 
@@ -172,9 +172,9 @@ Ce qui me rend prudent : les 6 premières vidéos sont sous 100 vues et le clic 
 | Affiliation | dès 10 000 vues par mois | environ 5 € pour 10 000 vues (PARI : 1 % de clics, 5 % d'achats, panier 20 €, 5 % de commission) | **fort** si le produit vient d'un secteur critiqué |
 | Parrainage | vers 10 000 vues régulières par vidéo | 224 à 350 $ pour 10 000 vues selon un [calculateur](https://stream-rise.com/fr/sponsorship-rate/10000), non vérifié | **très fort** |
 | Produit : « lire un rapport annuel » en 10 pages | dès 2 000 abonnés | 10 ventes à 9 € = 90 € (PARI) | nul s'il est utile |
-| Vente de vidéos | **maintenant** | grille déjà prévue par le créateur : 60 €, 200 €, 350 € par mois | nul si les clients restent hors des sujets |
+| Vente de vidéos | **maintenant** | tarif à fixer par le créateur | nul si les clients restent hors des sujets |
 
-La grille de la dernière ligne vient des notes du projet « vidéos pour restaurants ». Un client à 350 € équivaut à 167 000 vues à 2,10 €. **PARI fort : c'est la seule source crédible avant l'été.** Une vidéo de la chaîne peut servir d'exemple de travail.
+**PARI fort : c'est la seule source crédible avant l'été.** Une vidéo de la chaîne peut servir d'exemple de travail.
 
 ### Ce qui abîmerait la chaîne
 À refuser, même bien payé :

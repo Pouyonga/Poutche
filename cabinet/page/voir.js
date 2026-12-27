@@ -1,0 +1,6 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();for(const [w,h,sch] of [[390,844,'light'],[1200,800,'dark']]){const p=await b.newPage({viewport:{width:w,height:h},colorScheme:sch});await p.goto('file://'+__dirname+'/sortie/index.html');await p.waitForTimeout(1500);
+console.log(w,await p.evaluate(()=>[document.documentElement.scrollWidth,document.body.innerText.match(/undefined|None|\*\*|\]\(/g)]));
+await p.screenshot({path:process.argv[2]+`/v${w}_0.png`});
+for(const s of ['verdict','bulletin','sujets','premiere','style','calendrier','decisions']){await p.evaluate(s=>document.getElementById(s).scrollIntoView(),s);await p.waitForTimeout(150);await p.screenshot({path:process.argv[2]+`/v${w}_${s}.png`})}
+await p.evaluate(()=>{const d=document.getElementById('s-renault');document.querySelectorAll('details').forEach(x=>x.open=true);d.scrollIntoView()});await p.waitForTimeout(300);console.log('ouvert',await p.evaluate(()=>[document.documentElement.scrollWidth,(document.body.innerText.match(/undefined|\*\*|\]\(|\/home|None/g)||[]).length]));await p.screenshot({path:process.argv[2]+`/v${w}_det.png`});await p.mouse.wheel(0,1500);await p.waitForTimeout(200);await p.screenshot({path:process.argv[2]+`/v${w}_det2.png`})}
+await b.close()})()
