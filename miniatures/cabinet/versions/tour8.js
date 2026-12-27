@@ -25,5 +25,5 @@ lunettes:I('vinted_barbu.jpg',960,520,-6,'filter:contrast(1.06) saturate(1.1) br
 +IM('lunettes_rayban.jpg',290,205,20,20,284)+T('+',318,34,150,'#ffd400')+IM('lunettes_prada.jpg',290,205,412,20,282)
 +T('MÊME',24,292,215)+B('FABRICANT',28,526,140,'#ffd400','#111',-2),
 temu:O('radial-gradient(circle at 25% 50%,#ffa52e,#c93c00 70%,#7a2200)')+`<div style="position:absolute;left:150px;top:638px;width:400px;height:40px;border-radius:50%;background:#4a1500dd;filter:blur(10px)"></div>`+I('chargeur.png',900,-255,75,'filter:contrast(1.15) brightness(1.02) drop-shadow(0 12px 14px #0006)')
-+TAMP('RECALÉS',60,255,150,-12)+T('26',655,14,240)+T('SUR',892,128,84)+T('27',1038,14,240)+MOT('CHARGEURS',590,134,660,262,120,'#0b0b0b','#fff',2)+TEMU(270,690,420,-4)
++TAMP('RECALÉS',60,255,150,-12)+T('26',636,14,240)+T('SUR',870,138,76)+T('27',1000,14,240)+MOT('CHARGEURS',590,134,660,262,120,'#0b0b0b','#fff',2)+TEMU(270,690,420,-4)
 })};
