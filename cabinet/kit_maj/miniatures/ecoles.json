@@ -1,0 +1,66 @@
+{
+ "kitFiles": {
+  "srt": {
+   "name": "V22-ecoles.fr.txt",
+   "path": "/_blob/794ed0576c7d5447999071420f64ef7e",
+   "rename": "V22-ecoles.fr.srt"
+  },
+  "thumbs": [
+   {
+    "letter": "A",
+    "lever": "Chiffre",
+    "name": "V22-miniature.jpg",
+    "path": "/_blob/d94e7a1ebd6f8a15d9ec856a4a7998d5",
+    "preview": "/_blob/d94e7a1ebd6f8a15d9ec856a4a7998d5",
+    "text": "25 % POUR LES SALAIRES"
+   }
+  ]
+ },
+ "checklist": [
+  {
+   "done": false,
+   "label": "NOUVEAU : Dans Studio, changer la date de publication : mardi 20 avril 2027, 18 h"
+  },
+  {
+   "done": false,
+   "label": "NOUVEAU : Dans l'Éditeur de Studio, couper de 6:14 jusqu'à la fin (la vidéo annoncée ne suit plus), puis vérifier l'écran de fin"
+  },
+  {
+   "done": false,
+   "label": "NOUVEAU : coller le nouveau titre"
+  },
+  {
+   "done": false,
+   "label": "NOUVEAU : si la vidéo est déjà programmée, remplacer la miniature dans YouTube Studio par « 25 % POUR LES SALAIRES »"
+  },
+  {
+   "done": true,
+   "label": "Téléverser la vidéo et la miniature"
+  },
+  {
+   "done": false,
+   "label": "Coller le titre, la description et les tags"
+  },
+  {
+   "done": false,
+   "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+  },
+  {
+   "done": false,
+   "label": "Importer les sous-titres (.srt)"
+  },
+  {
+   "done": false,
+   "label": "Ajouter à la playlist « Ce que vous payez vraiment »"
+  },
+  {
+   "done": false,
+   "label": "Écran de fin à partir de 05:59 : « Meilleure pour le spectateur » + S'abonner"
+  },
+  {
+   "done": false,
+   "label": "Épingler le commentaire"
+  }
+ ],
+ "thumbTestHow": "Une seule miniature par vidéo, sans « Tester et comparer ». Note de Claude : 7,5/10. Le sujet « école » se lit bien, le chiffre demande une seconde de réflexion (un avis, pas une mesure)."
+}

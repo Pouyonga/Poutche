@@ -1,0 +1,84 @@
+{
+ "kitFiles": {
+  "srt": {
+   "name": "V31-lunettes.fr.txt",
+   "path": "/_blob/a8ce5bc559df207cbd5b7c582e9fc14f",
+   "rename": "V31-lunettes.fr.srt"
+  },
+  "thumbs": [
+   {
+    "letter": "A",
+    "lever": "Étonnement",
+    "name": "V31-miniature.jpg",
+    "path": "/_blob/405b1d8298b661c2ccbcb164f30451ec",
+    "preview": "/_blob/405b1d8298b661c2ccbcb164f30451ec",
+    "text": "340 € EN MOYENNE"
+   }
+  ],
+  "video": {
+   "name": "V31-lunettes.mp4",
+   "parts": [
+    {
+     "path": "/_blob/000304d016c0235c06ce02c3b70547e8",
+     "size": 12000000
+    },
+    {
+     "path": "/_blob/128ddf64c6e3304a7beb987c17592634",
+     "size": 12000000
+    },
+    {
+     "path": "/_blob/ce7a23b2404775817deccf24a01a2579",
+     "size": 12000000
+    },
+    {
+     "path": "/_blob/82bf7acd730459ef5ecc7a3a51a00b77",
+     "size": 5462576
+    }
+   ],
+   "size": 41462576
+  }
+ },
+ "checklist": [
+  {
+   "done": false,
+   "label": "NOUVEAU : si la vidéo est déjà programmée, remplacer la miniature dans YouTube Studio par « 340 € EN MOYENNE »"
+  },
+  {
+   "done": false,
+   "label": "Vers le 18 mars : demander à Claude de revérifier si la Cour de cassation s'est prononcée sur les amendes de Luxottica et d'Essilor"
+  },
+  {
+   "done": false,
+   "label": "Téléverser la vidéo et la miniature"
+  },
+  {
+   "done": false,
+   "label": "Coller le titre, la description et les tags"
+  },
+  {
+   "done": false,
+   "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+  },
+  {
+   "done": false,
+   "label": "Importer les sous-titres (.srt)"
+  },
+  {
+   "done": false,
+   "label": "Ajouter à la playlist « Ce que vous payez vraiment »"
+  },
+  {
+   "done": false,
+   "label": "Écran de fin à partir de 05:54 : « Meilleure pour le spectateur » + S'abonner"
+  },
+  {
+   "done": false,
+   "label": "Programmer : mardi 23 mars 2027, 18 h"
+  },
+  {
+   "done": false,
+   "label": "Épingler le commentaire"
+  }
+ ],
+ "thumbTestHow": "Une seule miniature par vidéo, sans « Tester et comparer ». Note de Claude : 9/10 (un avis, pas une mesure)."
+}

@@ -1,0 +1,62 @@
+{
+ "kitFiles": {
+  "srt": {
+   "name": "V19-parfums.fr.txt",
+   "path": "/_blob/95c57f53dd7166327c36e5d46c7b7be5",
+   "rename": "V19-parfums.fr.srt"
+  },
+  "thumbs": [
+   {
+    "letter": "A",
+    "lever": "Question",
+    "name": "V19-miniature.jpg",
+    "path": "/_blob/e6b68cb735cd5dca3579e9e7c3cd48ea",
+    "preview": "/_blob/e6b68cb735cd5dca3579e9e7c3cd48ea",
+    "text": "FAIT PAR QUI ?"
+   }
+  ]
+ },
+ "checklist": [
+  {
+   "done": false,
+   "label": "NOUVEAU : coller le nouveau titre"
+  },
+  {
+   "done": false,
+   "label": "NOUVEAU : si la vidéo est déjà programmée, remplacer la miniature dans YouTube Studio par « FAIT PAR QUI ? »"
+  },
+  {
+   "done": false,
+   "label": "Téléverser la vidéo et la miniature"
+  },
+  {
+   "done": false,
+   "label": "Coller le titre, la description et les tags"
+  },
+  {
+   "done": false,
+   "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+  },
+  {
+   "done": false,
+   "label": "Importer les sous-titres (.srt)"
+  },
+  {
+   "done": false,
+   "label": "Ajouter à la playlist « Qui fabrique vraiment vos produits ? »"
+  },
+  {
+   "done": false,
+   "label": "Écran de fin à partir de 09:03 : « Meilleure pour le spectateur » + S'abonner"
+  },
+  {
+   "done": false,
+   "label": "Programmer : mardi 9 février 2027, 18 h"
+  },
+  {
+   "done": false,
+   "label": "Épingler le commentaire"
+  }
+ ],
+ "thumbTestHow": "Une seule miniature par vidéo, sans « Tester et comparer ». Note de Claude : 7/10. Il manque une photo de vrai flacon Lacoste ou Montblanc (un avis, pas une mesure)."
+}

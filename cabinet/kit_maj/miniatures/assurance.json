@@ -1,0 +1,112 @@
+{
+ "kitFiles": {
+  "srt": {
+   "name": "V28-assurance.fr.txt",
+   "path": "/_blob/cfb84f6130c4e9680862e708fc5c059e",
+   "rename": "V28-assurance.fr.srt"
+  },
+  "thumbs": [
+   {
+    "letter": "A",
+    "lever": "Perte",
+    "name": "V28-miniature.jpg",
+    "path": "/_blob/de720bcbcbb33ea53f9856af036322fd",
+    "preview": "/_blob/de720bcbcbb33ea53f9856af036322fd",
+    "text": "2 € SUR 10 REVIENNENT AUX CLIENTS"
+   }
+  ],
+  "video": {
+   "name": "V28-assurance.mp4",
+   "parts": [
+    {
+     "path": "/_blob/4b82dfb8fc78f12d359de95ad79e718e",
+     "size": 12000000
+    },
+    {
+     "path": "/_blob/db43f588171a06cfecccae8fd46df96e",
+     "size": 12000000
+    },
+    {
+     "path": "/_blob/53a541e56c78b3b4019f929deb09a74c",
+     "size": 12000000
+    },
+    {
+     "path": "/_blob/2a48207cee461a7b0ce78e9b1e46a5f3",
+     "size": 12000000
+    },
+    {
+     "path": "/_blob/f96235d592a187f0aa1f009adc903762",
+     "size": 12000000
+    },
+    {
+     "path": "/_blob/84da576b2729e0d6e405409fb650e66f",
+     "size": 12000000
+    },
+    {
+     "path": "/_blob/3cf756127b8d10c70d6c4fff5d013316",
+     "size": 12000000
+    },
+    {
+     "path": "/_blob/7d3c4d8ead201aba3d0f5739a7812842",
+     "size": 12000000
+    },
+    {
+     "path": "/_blob/f355f53a7f63293046193f993da55842",
+     "size": 1092953
+    }
+   ],
+   "size": 97092953
+  }
+ },
+ "checklist": [
+  {
+   "done": false,
+   "label": "NOUVEAU : recoller la description corrigée"
+  },
+  {
+   "done": false,
+   "label": "NOUVEAU : si la vidéo est déjà programmée, remplacer la miniature dans YouTube Studio par « 2 € SUR 10 REVIENNENT AUX CLIENTS »"
+  },
+  {
+   "done": false,
+   "label": "NOUVEAU : Dans l'Éditeur de Studio, couper « un courtier voyou ? » (0:22 à 0:23) et « le courtier voyou » (2:21 à 2:22)"
+  },
+  {
+   "done": false,
+   "label": "Vers le 8 mars : demander à Claude de revérifier le tarif SFR (14,99 €), le prix de l'écran chez Apple (405 €) et l'appel du dirigeant de la Sfam"
+  },
+  {
+   "done": false,
+   "label": "Téléverser la vidéo et la miniature"
+  },
+  {
+   "done": false,
+   "label": "Coller le titre, la description et les tags"
+  },
+  {
+   "done": false,
+   "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+  },
+  {
+   "done": false,
+   "label": "Importer les sous-titres (.srt)"
+  },
+  {
+   "done": false,
+   "label": "Ajouter à la playlist « Ce que vous payez vraiment »"
+  },
+  {
+   "done": false,
+   "label": "Écran de fin à partir de 05:02 : « Meilleure pour le spectateur » + S'abonner"
+  },
+  {
+   "done": false,
+   "label": "Programmer : vendredi 12 mars 2027, 18 h"
+  },
+  {
+   "done": false,
+   "label": "Épingler le commentaire"
+  }
+ ],
+ "thumbTestHow": "Une seule miniature par vidéo, sans « Tester et comparer ». Note de Claude : 9/10 (un avis, pas une mesure)."
+}
