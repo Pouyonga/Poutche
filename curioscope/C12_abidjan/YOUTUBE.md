@@ -55,6 +55,6 @@ Une nouvelle question chaque mercredi et chaque samedi à 17 h.
 
 **Écran de fin** : choisir une vidéo déjà en ligne (« Pourquoi l'anglais est rempli de mots français ? ») et le bouton d'abonnement.
 
-**Miniature** : miniature/C12_miniature.jpg (miniature/miniature.py, vraie page de titre de 1909), 9/10.
+**Miniature** : miniature/C12_miniature.jpg (miniature/miniature_papier.py : papiers déchirés sur la vraie page de titre de 1909). Ancienne version : C12_miniature_pinceau.jpg.
 
 **Voix** : le message vocal de l'Ivoirien et voice.wav ne sont pas dans le dépôt (il est public). Si le conteneur est neuf : redemander le vocal, puis voix_ivoirien/decoupe.py, voix12.py, anim/anims.py, anim/tout.sh, monter.py, musique.py, montage.py.
