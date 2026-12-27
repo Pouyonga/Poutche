@@ -7,7 +7,7 @@ def pose(t,x,v=1,pan=0):
 def ronfle(f,d):   # le noyau vibre deux fois par aller-retour : 100 Hz pour du 50, 120 Hz pour du 60 ; harmoniques audibles sur un téléphone
     t=np.arange(int(d*SR))/SR;x=sum(a*np.sin(2*np.pi*f*k*t+p) for k,a,p in((1,1,0),(2,.8,1.1),(3,.55,.4),(4,.42,2),(5,.22,.7),(6,.16,1.9)))
     x*=1+.05*np.sin(2*np.pi*1.3*t);e=np.clip(np.minimum(t,d-t)/.12,0,1);return x/np.abs(x).max()*e
-pose(R('s29:fin')+.05,ronfle(100,R('s30')-R('s29:fin')-.15),.30);pose(R('s30:fin')+.05,ronfle(120,R('s31')-R('s30:fin')-.15),.30)
+pose(R('s29:fin')+.05,ronfle(100,R('s30')-R('s29:fin')-.15),.18);pose(R('s30:fin')+.05,ronfle(120,R('s31')-R('s30:fin')-.15),.18)
 def tic(f):
     t=np.arange(int(.05*SR))/SR;return (np.sin(2*np.pi*f*t)+.5*g.normal(0,1,len(t)))*np.exp(-t*130)
 a,b=R('s41')+.5+.2,R('s42')-.35
