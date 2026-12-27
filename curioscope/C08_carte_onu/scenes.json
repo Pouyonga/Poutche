@@ -1,0 +1,2467 @@
+{
+ "accent": [
+  255,
+  210,
+  63
+ ],
+ "fond": [
+  12,
+  80,
+  100
+ ],
+ "rendu": {
+  "sat": 1.05,
+  "con": 1.03,
+  "bri": 1.0
+ },
+ "vignette": 60,
+ "grain": 0.015,
+ "fondu": 0.2,
+ "musique": {
+  "serie": 2,
+  "plan": [
+   [
+    0,
+    "tension"
+   ],
+   [
+    "s11",
+    "enquete"
+   ],
+   [
+    "s34",
+    "tension"
+   ],
+   [
+    "s69",
+    "enquete"
+   ],
+   [
+    "s93",
+    "enquete"
+   ],
+   [
+    "s107",
+    "tension"
+   ],
+   [
+    "s117",
+    "enquete"
+   ],
+   [
+    "s145",
+    "tension"
+   ],
+   [
+    "s162",
+    "enquete"
+   ],
+   [
+    "s179",
+    "conclusion"
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "start": "s0",
+   "type": "video",
+   "src": "assets/a_trou.mp4",
+   "elements": []
+  },
+  {
+   "start": "s1",
+   "type": "doc",
+   "src": "assets/d_quatorze.png",
+   "largeur": 1560,
+   "hauteur": 850,
+   "dy": 0,
+   "dy_hl": 0,
+   "zoom_hl": 1.45,
+   "entourer": "s1+0.35",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : ONU Info, 4 septembre 2026"
+    }
+   ]
+  },
+  {
+   "start": "s1/w:environ",
+   "type": "video",
+   "src": "assets/a_quatorze.mp4",
+   "elements": []
+  },
+  {
+   "start": "s2",
+   "type": "video",
+   "src": "assets/a_algerie.mp4",
+   "elements": []
+  },
+  {
+   "start": "s3",
+   "type": "video",
+   "src": "assets/m21618.mp4",
+   "assombrir": 0.45,
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s3/w:pourquoi",
+     "text": "Pourquoi l’ONU veut changer",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 100,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s3/w:carte",
+     "text": "la carte de ton école ?",
+     "pos": [
+      960,
+      580
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s4",
+   "type": "doc",
+   "src": "assets/tweet.png",
+   "largeur": 1560,
+   "hauteur": 980,
+   "dy": 0,
+   "dy_hl": -85,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : ONU Info, sur X, 4 septembre 2026"
+    }
+   ]
+  },
+  {
+   "start": "s4/w:votent",
+   "type": "photo",
+   "src": "assets/board.png",
+   "zoom": [
+    2.0,
+    2.12
+   ],
+   "centre": [
+    [
+     0.2,
+     0.93
+    ],
+    [
+     0.2,
+     0.93
+    ]
+   ],
+   "assombrir": 0.62,
+   "sujet": "compteurs du vote",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s4/w:corriger",
+     "text": "164 OUI",
+     "pos": [
+      960,
+      300
+     ],
+     "size": 190,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Tableau du vote, 4 septembre 2026. Source : ONU Info"
+    }
+   ]
+  },
+  {
+   "start": "s5",
+   "type": "photo",
+   "src": "assets/board.png",
+   "zoom": [
+    2.4,
+    2.544
+   ],
+   "centre": [
+    [
+     0.55,
+     0.93
+    ],
+    [
+     0.55,
+     0.93
+    ]
+   ],
+   "sujet": "compteurs du vote",
+   "assombrir": 0.62,
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s5",
+     "text": "1 NON",
+     "pos": [
+      960,
+      300
+     ],
+     "size": 190,
+     "color": "rouge",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Tableau du vote, 4 septembre 2026. Source : ONU Info"
+    }
+   ]
+  },
+  {
+   "start": "s6",
+   "type": "photo",
+   "src": "assets/h_merc1569.png",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.45,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s6/w:menti",
+     "text": "Elle a menti ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Mercator, 1569 (Wikimedia Commons, domaine public)"
+    }
+   ]
+  },
+  {
+   "start": "s7",
+   "type": "photo",
+   "src": "assets/h_merc1569.png",
+   "zoom": [
+    2.0,
+    2.7
+   ],
+   "centre": [
+    [
+     0.5,
+     0.12
+    ],
+    [
+     0.62,
+     0.06
+    ]
+   ],
+   "assombrir": 0.5,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s7/w:écrit",
+     "text": "un message en latin…",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Mercator, 1569 (Wikimedia Commons, domaine public)"
+    }
+   ]
+  },
+  {
+   "start": "s8",
+   "type": "video",
+   "src": "assets/a_morph.mp4",
+   "elements": []
+  },
+  {
+   "start": "s11",
+   "type": "video",
+   "src": "assets/m21626.mp4",
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s11+0.1",
+     "kicker": "Le procès",
+     "title": "Faites entrer l’accusée !"
+    },
+    {
+     "type": "source",
+     "text": "Images d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s13",
+   "type": "video",
+   "src": "assets/m21612.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s13/w:quatre",
+     "text": "plus de 450 ans",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s14",
+   "type": "video",
+   "src": "assets/m4510.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s14/w:livres",
+     "text": "écoles, livres…",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s15",
+   "type": "video",
+   "src": "assets/m39793.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s15/w:téléphone",
+     "text": "et ton téléphone !",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s16",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s16+0.05",
+     "pos": [
+      560,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s17",
+     "pos": [
+      1340,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "texte",
+     "at": "s16+0.1",
+     "text": "Lou",
+     "pos": [
+      560,
+      150
+     ],
+     "size": 70,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s17",
+     "text": "Globi",
+     "pos": [
+      1340,
+      300
+     ],
+     "size": 70,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s18/w:juge",
+     "text": "Le juge, c’est TOI",
+     "pos": [
+      1300,
+      980
+     ],
+     "size": 92,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s19",
+   "type": "doc",
+   "src": "assets/d_titre.png",
+   "largeur": 1560,
+   "hauteur": 730,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s20",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s20",
+     "text": "« Corriger la carte »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : ONU, texte A/80/L.104"
+    }
+   ]
+  },
+  {
+   "start": "s21",
+   "type": "doc",
+   "src": "assets/d_bannit.png",
+   "largeur": 1560,
+   "hauteur": 730,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s21+0.8",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s21+0.8",
+     "text": "Mercator n’est pas interdite",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : ONU Info, 4 septembre 2026"
+    }
+   ]
+  },
+  {
+   "start": "s22",
+   "type": "video",
+   "src": "assets/m4601.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s22/w:droit",
+     "text": "Elle a le droit !",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s23",
+   "type": "doc",
+   "src": "assets/d_contrai.png",
+   "largeur": 1560,
+   "hauteur": 730,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s23+0.1",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s23+0.1",
+     "text": "Ce n’est pas une obligation",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : ONU Info, 4 septembre 2026"
+    }
+   ]
+  },
+  {
+   "start": "s25",
+   "type": "video",
+   "src": "assets/m21623.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s26",
+     "text": "Pièce à conviction n° 1",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Images d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s27",
+   "type": "video",
+   "src": "assets/a_voyage.mp4",
+   "elements": []
+  },
+  {
+   "start": "s33",
+   "type": "video",
+   "src": "assets/a_algerie2.mp4",
+   "elements": []
+  },
+  {
+   "start": "s34",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s34+0.05",
+     "pos": [
+      960,
+      1040
+     ],
+     "hauteur": 620,
+     "phase": 1.3
+    },
+    {
+     "type": "texte",
+     "at": "s35",
+     "text": "3 DUELS",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 170,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s36/w:trois",
+     "text": "3 secondes",
+     "pos": [
+      400,
+      560
+     ],
+     "size": 100,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s36/w:secondes",
+     "text": "chacun !",
+     "pos": [
+      1520,
+      560
+     ],
+     "size": 100,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s37",
+   "type": "video",
+   "src": "assets/a_duel1.mp4",
+   "elements": []
+  },
+  {
+   "start": "s42",
+   "type": "video",
+   "src": "assets/a_duel2.mp4",
+   "elements": []
+  },
+  {
+   "start": "s46",
+   "type": "video",
+   "src": "assets/a_duel3.mp4",
+   "elements": []
+  },
+  {
+   "start": "s50",
+   "type": "video",
+   "src": "assets/a_remplit.mp4",
+   "elements": []
+  },
+  {
+   "start": "s57",
+   "type": "video",
+   "src": "assets/a_paires.mp4",
+   "elements": []
+  },
+  {
+   "start": "s63",
+   "type": "video",
+   "src": "assets/m21617.mp4",
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s63+0.05",
+     "pos": [
+      960,
+      1060
+     ],
+     "hauteur": 640,
+     "phase": 1.3
+    },
+    {
+     "type": "texte",
+     "at": "s63/w:triche",
+     "text": "Tricheuse ?",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s66",
+   "type": "video",
+   "src": "assets/a_ballons.mp4",
+   "elements": []
+  },
+  {
+   "start": "s69",
+   "type": "photo",
+   "src": "assets/h_merc1569.png",
+   "zoom": [
+    1.35,
+    1.6
+   ],
+   "centre": [
+    [
+     0.55,
+     0.35
+    ],
+    [
+     0.5,
+     0.4
+    ]
+   ],
+   "sujet": "carte 1569",
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s69+0.1",
+     "kicker": "La défense",
+     "title": "Gérard Mercator"
+    },
+    {
+     "type": "source",
+     "text": "Mercator, 1569 (Wikimedia Commons, domaine public)"
+    }
+   ]
+  },
+  {
+   "start": "s71",
+   "type": "video",
+   "src": "assets/m21612.mp4",
+   "assombrir": 0.3,
+   "debut": 5,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s71/w:mille",
+     "text": "1569",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 260,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s72",
+   "type": "video",
+   "src": "assets/m4477.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s73/w:panneau",
+     "text": "Pas de panneau…",
+     "pos": [
+      960,
+      250
+     ],
+     "size": 100,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s74/w:téléphone",
+     "text": "pas de téléphone…",
+     "pos": [
+      960,
+      400
+     ],
+     "size": 100,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Images d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s75",
+   "type": "video",
+   "src": "assets/m50177.mp4",
+   "assombrir": 0.15,
+   "debut": 9,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s75/w:boussole",
+     "text": "Juste une boussole",
+     "pos": [
+      960,
+      250
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s76/w:où",
+     "text": "Par où ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 130,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Images d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s77",
+   "type": "video",
+   "src": "assets/m21621.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s77/w:idée",
+     "text": "L’idée brillante",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Images d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s78",
+   "type": "video",
+   "src": "assets/a_cap.mp4",
+   "elements": []
+  },
+  {
+   "start": "s82",
+   "type": "video",
+   "src": "assets/a_courbe.mp4",
+   "elements": []
+  },
+  {
+   "start": "s84",
+   "type": "video",
+   "src": "assets/a_etire.mp4",
+   "elements": []
+  },
+  {
+   "start": "s86",
+   "type": "photo",
+   "src": "assets/h_merc1569.png",
+   "zoom": [
+    1.0,
+    2.2
+   ],
+   "centre": [
+    [
+     0.5,
+     0.3
+    ],
+    [
+     0.55,
+     0.06
+    ]
+   ],
+   "sujet": "carte 1569",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Mercator, 1569 (Wikimedia Commons, domaine public)"
+    }
+   ]
+  },
+  {
+   "start": "s86/w:latin",
+   "type": "doc",
+   "src": "assets/d_1569.png",
+   "largeur": 1700,
+   "hauteur": 730,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.45,
+   "entourer": "s86/w:ad",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s86/w:ad",
+     "text": "« ad usum navigantium »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Mercator, 1569 (Wikimedia Commons, domaine public)"
+    }
+   ]
+  },
+  {
+   "start": "s87+0.1",
+   "type": "video",
+   "src": "assets/m4477.mp4",
+   "assombrir": 0.3,
+   "debut": 6,
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s87+0.1",
+     "text": "Pour l’usage…",
+     "pos": [
+      960,
+      330
+     ],
+     "size": 110,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s88",
+     "text": "DES NAVIGATEURS !",
+     "pos": [
+      960,
+      520
+     ],
+     "size": 150,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s90",
+   "type": "video",
+   "src": "assets/m21589.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s90/w:écoliers",
+     "text": "pas des écoliers !",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Images d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s91",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "etapes",
+     "at": "s91",
+     "y": 360,
+     "items": [
+      {
+       "text": "Mercator : non coupable",
+       "at": "s91",
+       "n": "✓"
+      },
+      {
+       "text": "Nous : mauvaise utilisation !",
+       "at": "s92",
+       "n": "✗"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s93",
+   "type": "video",
+   "src": "assets/m4613.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s94/w:parfaite",
+     "text": "Une carte parfaite ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Images d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s95",
+   "type": "video",
+   "src": "assets/m3697.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s96/w:orange",
+     "text": "Prends une orange",
+     "pos": [
+      960,
+      250
+     ],
+     "size": 130,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Images d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s98",
+   "type": "video",
+   "src": "assets/a_peau.mp4",
+   "elements": []
+  },
+  {
+   "start": "s102",
+   "type": "doc",
+   "src": "assets/d_aucune.png",
+   "largeur": 1560,
+   "hauteur": 730,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s102/w:aucune",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s102/w:aucune",
+     "text": "« aucune des projections ne peut représenter parfaitement »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 42
+    },
+    {
+     "type": "source",
+     "text": "Source : ONU, texte A/80/L.104"
+    }
+   ]
+  },
+  {
+   "start": "s103",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s103+0.1",
+     "kicker": "Il faut choisir",
+     "title": "Chaque carte sacrifie quelque chose",
+     "hauteur": 124,
+     "y": 420,
+     "premiere": 0.34,
+     "colonnes": [
+      "La carte",
+      "Tailles",
+      "Cap du marin"
+     ],
+     "lignes": [
+      {
+       "at": "s104",
+       "cells": [
+        "Mercator, 1569",
+        "fausses",
+        "facile"
+       ]
+      },
+      {
+       "at": "s104+1.2",
+       "cells": [
+        "Peters",
+        "justes",
+        "difficile"
+       ]
+      },
+      {
+       "at": "s104+2.2",
+       "cells": [
+        "Equal Earth, 2018",
+        "justes",
+        "difficile"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s107",
+   "type": "video",
+   "src": "assets/a_pole.mp4",
+   "elements": []
+  },
+  {
+   "start": "s111",
+   "type": "photo",
+   "src": "assets/h_merc1569.png",
+   "zoom": [
+    1.0,
+    3.6
+   ],
+   "centre": [
+    [
+     0.4,
+     0.6
+    ],
+    [
+     0.105,
+     0.855
+    ]
+   ],
+   "assombrir": 0.3,
+   "sujet": "pole 1569",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s112/w:rond",
+     "text": "un petit rond, en bas à gauche",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Mercator, 1569 (Wikimedia Commons, domaine public)"
+    }
+   ]
+  },
+  {
+   "start": "s113",
+   "type": "photo",
+   "src": "assets/h_merc1569.png",
+   "zoom": [
+    4.2,
+    5.2
+   ],
+   "centre": [
+    [
+     0.1,
+     0.855
+    ],
+    [
+     0.093,
+     0.855
+    ]
+   ],
+   "assombrir": 0.35,
+   "sujet": "pole 1569",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s114/w:vieux",
+     "text": "un vieux récit de voyage…",
+     "pos": [
+      960,
+      160
+     ],
+     "size": 88,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Mercator, 1569 (Wikimedia Commons, domaine public)"
+    }
+   ]
+  },
+  {
+   "start": "s115",
+   "type": "video",
+   "src": "assets/m50177.mp4",
+   "assombrir": 0.4,
+   "debut": 12,
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s115/w:gouffre",
+     "text": "UN GOUFFRE !",
+     "pos": [
+      960,
+      330
+     ],
+     "size": 170,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s116/w:revient",
+     "text": "aucun bateau n’en revient",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 96,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "D’après la légende n° 6 de la carte de 1569. Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s117",
+   "type": "video",
+   "src": "assets/m42117.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s117+0.2",
+     "kicker": "2017",
+     "title": "Boston, États-Unis"
+    },
+    {
+     "type": "source",
+     "text": "Images d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s117/w:écoles",
+   "type": "doc",
+   "src": "assets/d_boston.png",
+   "largeur": 1560,
+   "hauteur": 730,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s117/w:écoles+0.5",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s117/w:écoles+0.5",
+     "text": "« de nouvelles cartes du monde » dans des classes",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 42
+    },
+    {
+     "type": "source",
+     "text": "Source : WGBH (radio publique de Boston), 21 mars 2017"
+    }
+   ]
+  },
+  {
+   "start": "s118",
+   "type": "video",
+   "src": "assets/a_peters.mp4",
+   "elements": []
+  },
+  {
+   "start": "s120",
+   "type": "video",
+   "src": "assets/m10435.mp4",
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s120",
+     "text": "Sauf que…",
+     "pos": [
+      960,
+      200
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Images d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s121",
+   "type": "video",
+   "src": "assets/a_peters2.mp4",
+   "elements": []
+  },
+  {
+   "start": "s124",
+   "type": "doc",
+   "src": "assets/d_createurs.png",
+   "largeur": 1560,
+   "hauteur": 730,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s124+0.7",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s124+0.7",
+     "text": "Patterson, Jenny et Šavrič",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : NPR, 4 septembre 2026"
+    }
+   ]
+  },
+  {
+   "start": "s125",
+   "type": "video",
+   "src": "assets/m2681.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s125/w:juste",
+     "text": "juste…",
+     "pos": [
+      700,
+      900
+     ],
+     "size": 120,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s126/w:belle",
+     "text": "et belle",
+     "pos": [
+      1200,
+      900
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s127",
+   "type": "video",
+   "src": "assets/a_equal.mp4",
+   "elements": []
+  },
+  {
+   "start": "s129",
+   "type": "doc",
+   "src": "assets/d_vote.png",
+   "largeur": 1560,
+   "hauteur": 730,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s129+0.8",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s129+0.8",
+     "text": "8 ans plus tard : l’ONU",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : ONU Info, 4 septembre 2026"
+    }
+   ]
+  },
+  {
+   "start": "s130",
+   "type": "doc",
+   "src": "assets/d_npr.png",
+   "largeur": 1560,
+   "hauteur": 730,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s131",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s131",
+     "text": "« On n’avait jamais imaginé ça. »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : NPR, 4 septembre 2026 (traduit de l’anglais)"
+    }
+   ]
+  },
+  {
+   "start": "s132",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s132+0.05",
+     "pos": [
+      960,
+      1060
+     ],
+     "hauteur": 600,
+     "phase": 1.3
+    },
+    {
+     "type": "texte",
+     "at": "s132/w:qui",
+     "text": "Qui a fait ça ?",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s133",
+     "text": "pas un géant…",
+     "pos": [
+      1500,
+      560
+     ],
+     "size": 90,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s134",
+   "type": "video",
+   "src": "assets/a_togo.mp4",
+   "elements": []
+  },
+  {
+   "start": "s136",
+   "type": "video",
+   "src": "assets/m4027.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s136/w:dAfrique",
+     "text": "au nom de l’Afrique",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Images d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s137",
+   "type": "doc",
+   "src": "assets/d_auteurs.png",
+   "largeur": 1560,
+   "hauteur": 730,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s137+0.5",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s137+0.5",
+     "text": "Guinée, Sénégal, Côte d’Ivoire, Togo…",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : ONU, texte A/80/L.104"
+    }
+   ]
+  },
+  {
+   "start": "s139",
+   "type": "video",
+   "src": "assets/a_route.mp4",
+   "elements": []
+  },
+  {
+   "start": "s142",
+   "type": "video",
+   "src": "assets/m4112.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s142/w:détail",
+     "text": "Un détail ? Non.",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Images d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s143",
+   "type": "video",
+   "src": "assets/m4510.mp4",
+   "debut": 8,
+   "assombrir": 0.15,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s143/w:rapetissé",
+     "text": "rapetissé tous les jours",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 96,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Images d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s144",
+   "type": "doc",
+   "src": "assets/d_mini.png",
+   "largeur": 1560,
+   "hauteur": 730,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s144/w:minimisation",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s144/w:minimisation",
+     "text": "« minimisation symbolique de l’Afrique »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : ONU, texte A/80/L.104"
+    }
+   ]
+  },
+  {
+   "start": "s145",
+   "type": "doc",
+   "src": "assets/tweet.png",
+   "largeur": 1560,
+   "hauteur": 980,
+   "dy": 0,
+   "dy_hl": -85,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : ONU Info, sur X, 4 septembre 2026"
+    }
+   ]
+  },
+  {
+   "start": "s146",
+   "type": "photo",
+   "src": "assets/board.png",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s147",
+     "text": "Cherche ton pays !",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 100
+    },
+    {
+     "type": "source",
+     "text": "Tableau du vote, 4 septembre 2026. Source : ONU Info"
+    }
+   ]
+  },
+  {
+   "start": "s148",
+   "type": "photo",
+   "src": "assets/board.png",
+   "zoom": [
+    4.2,
+    4.452000000000001
+   ],
+   "centre": [
+    [
+     0.37,
+     0.149
+    ],
+    [
+     0.37,
+     0.149
+    ]
+   ],
+   "sujet": "vote zoom",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s149",
+     "text": "FRANCE : OUI",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 100
+    },
+    {
+     "type": "source",
+     "text": "Tableau du vote, 4 septembre 2026. Source : ONU Info"
+    }
+   ]
+  },
+  {
+   "start": "s150",
+   "type": "photo",
+   "src": "assets/board.png",
+   "zoom": [
+    4.2,
+    4.452000000000001
+   ],
+   "centre": [
+    [
+     0.759,
+     0.149
+    ],
+    [
+     0.759,
+     0.149
+    ]
+   ],
+   "sujet": "vote zoom",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s151",
+     "text": "SÉNÉGAL : OUI",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 100
+    },
+    {
+     "type": "source",
+     "text": "Tableau du vote, 4 septembre 2026. Source : ONU Info"
+    }
+   ]
+  },
+  {
+   "start": "s152",
+   "type": "photo",
+   "src": "assets/board.png",
+   "zoom": [
+    4.2,
+    4.452000000000001
+   ],
+   "centre": [
+    [
+     0.227,
+     0.389
+    ],
+    [
+     0.227,
+     0.389
+    ]
+   ],
+   "sujet": "vote zoom 2",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s153",
+     "text": "CÔTE D’IVOIRE : OUI",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 100
+    },
+    {
+     "type": "source",
+     "text": "Tableau du vote, 4 septembre 2026. Source : ONU Info"
+    }
+   ]
+  },
+  {
+   "start": "s154",
+   "type": "photo",
+   "src": "assets/board.png",
+   "zoom": [
+    1.05,
+    1.1130000000000002
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "sujet": "vote zoom 2",
+   "assombrir": 0.6,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s154/w:oui",
+     "text": "164 OUI",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 200,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Tableau du vote, 4 septembre 2026. Source : ONU Info"
+    }
+   ]
+  },
+  {
+   "start": "s155",
+   "type": "photo",
+   "src": "assets/board.png",
+   "zoom": [
+    1.6,
+    4.4
+   ],
+   "centre": [
+    [
+     0.86,
+     0.2
+    ],
+    [
+     0.914,
+     0.229
+    ]
+   ],
+   "sujet": "vote zoom 3",
+   "impact": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s155/w:rouge",
+     "text": "1 signe rouge",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 100
+    },
+    {
+     "type": "source",
+     "text": "Tableau du vote, 4 septembre 2026. Source : ONU Info"
+    }
+   ]
+  },
+  {
+   "start": "s156",
+   "type": "video",
+   "src": "assets/m40711.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s156",
+     "text": "LES ÉTATS-UNIS",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s157",
+   "type": "doc",
+   "src": "assets/d_seuls.png",
+   "largeur": 1560,
+   "hauteur": 730,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s157/w:projet",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s157/w:projet",
+     "text": "« projet idéologique radical »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : ONU Info, 4 septembre 2026"
+    }
+   ]
+  },
+  {
+   "start": "s158",
+   "type": "doc",
+   "src": "assets/d_justice.png",
+   "largeur": 1560,
+   "hauteur": 730,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s158/w:mots",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s158/w:mots",
+     "text": "« justice cognitive » et « réparation mémorielle »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 42
+    },
+    {
+     "type": "source",
+     "text": "Source : ONU, texte A/80/L.104"
+    }
+   ]
+  },
+  {
+   "start": "s159",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "barres",
+     "at": "s159",
+     "kicker": "Le vote du 4 septembre 2026",
+     "title": "Six pays ne choisissent pas",
+     "items": [
+      {
+       "at": "s159+0.2",
+       "label": "Pour",
+       "decimals": 0,
+       "value": 164
+      },
+      {
+       "at": "s159+0.4",
+       "label": "Abstentions",
+       "decimals": 0,
+       "value": 6
+      },
+      {
+       "at": "s159+0.6",
+       "label": "Contre",
+       "decimals": 0,
+       "value": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s160",
+   "type": "doc",
+   "src": "assets/d_ukraine.png",
+   "largeur": 1560,
+   "hauteur": 730,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s160/w:certaines",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s160/w:certaines",
+     "text": "La raison de l’Ukraine",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : ONU Info, 4 septembre 2026"
+    }
+   ]
+  },
+  {
+   "start": "s161",
+   "type": "video",
+   "src": "assets/m21607.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s161/w:dessin",
+     "text": "jamais juste un dessin",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Images d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s162",
+   "type": "video",
+   "src": "assets/m4601.mp4",
+   "debut": 4,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s162+0.1",
+     "kicker": "Et chez toi ?",
+     "title": "Ton école"
+    },
+    {
+     "type": "source",
+     "text": "Images d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s163",
+   "type": "doc",
+   "src": "assets/d_euro.png",
+   "largeur": 1560,
+   "hauteur": 730,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s163/w:plupart",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s163/w:plupart",
+     "text": "« la plupart des planisphères sont encore en Mercator »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 40
+    },
+    {
+     "type": "source",
+     "text": "Source : Euronews, 5 septembre 2026"
+    }
+   ]
+  },
+  {
+   "start": "s164",
+   "type": "doc",
+   "src": "assets/d_cp.png",
+   "largeur": 1560,
+   "hauteur": 960,
+   "dy": 0,
+   "dy_hl": -85,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : ministère de l’Éducation nationale, planisphère pour le CP"
+    }
+   ]
+  },
+  {
+   "start": "s167",
+   "type": "doc",
+   "src": "assets/d_cp2.png",
+   "largeur": 1560,
+   "hauteur": 850,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.4,
+   "entourer": "s168",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s168",
+     "text": "« Projection Equal Earth »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : ministère de l’Éducation nationale, planisphère pour le CP"
+    }
+   ]
+  },
+  {
+   "start": "s170",
+   "type": "video",
+   "src": "assets/m3826.mp4",
+   "assombrir": 0.4,
+   "debut": 9,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s170/w:juin",
+     "text": "fichier créé le 29 juin 2026",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 100,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s171/w:avant",
+     "text": "2 mois avant le vote !",
+     "pos": [
+      960,
+      590
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Date inscrite dans le fichier du ministère"
+    }
+   ]
+  },
+  {
+   "start": "s172",
+   "type": "doc",
+   "src": "assets/d_sixieme.png",
+   "largeur": 1560,
+   "hauteur": 730,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s173",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s173",
+     "text": "En sixième : 3 cartes à comparer",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : ministère de l’Éducation nationale, fiche des repères de géographie"
+    }
+   ]
+  },
+  {
+   "start": "s174",
+   "type": "video",
+   "src": "assets/m21623.mp4",
+   "debut": 3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s174",
+     "text": "À toi de comparer !",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Images d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s175",
+   "type": "doc",
+   "src": "assets/d_dipl.png",
+   "largeur": 1560,
+   "hauteur": 730,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s176/w:abandonnent",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s176/w:abandonnent",
+     "text": "Le ministère abandonne Mercator",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : diplomatie.gouv.fr, 4 septembre 2026"
+    }
+   ]
+  },
+  {
+   "start": "s177",
+   "type": "video",
+   "src": "assets/a_eckert.mp4",
+   "elements": []
+  },
+  {
+   "start": "s179",
+   "type": "video",
+   "src": "assets/m21626.mp4",
+   "debut": 8,
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s179+0.1",
+     "kicker": "Le verdict",
+     "title": "Pourquoi changer la carte ?"
+    },
+    {
+     "type": "source",
+     "text": "Images d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s180",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "etapes",
+     "at": "s180",
+     "y": 380,
+     "items": [
+      {
+       "text": "Elle n’est pas nulle",
+       "at": "s180",
+       "n": "1"
+      },
+      {
+       "text": "Elle n’est pas à sa place",
+       "at": "s181",
+       "n": "2"
+      }
+     ]
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s180+0.1",
+     "pos": [
+      1640,
+      1010
+     ],
+     "hauteur": 360,
+     "phase": 1.3
+    }
+   ]
+  },
+  {
+   "start": "s182",
+   "type": "video",
+   "src": "assets/m4477.mp4",
+   "debut": 11,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s182/w:géniale",
+     "text": "Ici : géniale",
+     "pos": [
+      960,
+      250
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Images d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s183",
+   "type": "video",
+   "src": "assets/a_classe.mp4",
+   "elements": []
+  },
+  {
+   "start": "s184",
+   "type": "doc",
+   "src": "assets/d_ecole11.png",
+   "largeur": 1560,
+   "hauteur": 730,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s184/w:tapprendre",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s184/w:tapprendre",
+     "text": "« l’enseignement critique de la cartographie »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 44
+    },
+    {
+     "type": "source",
+     "text": "Source : ONU, texte A/80/L.104"
+    }
+   ]
+  },
+  {
+   "start": "s185",
+   "type": "video",
+   "src": "assets/m2681.mp4",
+   "assombrir": 0.35,
+   "debut": 4,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s185/w:toutes",
+     "text": "TOUTES les cartes",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 120,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s186/w:nouvelle",
+     "text": "même la nouvelle !",
+     "pos": [
+      960,
+      580
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s187",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s187+0.05",
+     "pos": [
+      420,
+      1090
+     ],
+     "hauteur": 860,
+     "parle": true
+    },
+    {
+     "type": "texte",
+     "at": "s187/w:toi",
+     "text": "« Qu’est-ce que tu abîmes",
+     "pos": [
+      1220,
+      430
+     ],
+     "size": 84,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s187/w:montrer",
+     "text": "pour me montrer le monde ? »",
+     "pos": [
+      1220,
+      560
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s188",
+   "type": "video",
+   "src": "assets/a_declic.mp4",
+   "elements": []
+  },
+  {
+   "start": "s192",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s192+0.02",
+     "pos": [
+      560,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s192+0.1",
+     "pos": [
+      1340,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "texte",
+     "at": "s192/w:géant",
+     "text": "Un Groenland géant au mur ?",
+     "pos": [
+      960,
+      130
+     ],
+     "size": 90,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s193/w:pays",
+     "text": "+ ton pays !",
+     "pos": [
+      960,
+      960
+     ],
+     "size": 90,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  }
+ ]
+}

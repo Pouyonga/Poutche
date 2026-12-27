@@ -37,3 +37,5 @@ Une nouvelle question chaque mercredi et chaque samedi à 17 h.
 **Tags** : chine, fuseau horaire, fuseaux horaires, heure de pékin, pourquoi la chine, xinjiang, kachgar, heure en france, décalage horaire, géographie, culture générale, curioscope
 
 **Commentaire épinglé** : Tu préfères quoi : te lever avec le soleil, ou avoir la même heure que tout le monde ?
+
+**Miniature** : miniature/miniature_v2.jpg (27 décembre 2026, sans visage, style « La pièce manquante »). L'ancienne reste dans miniature/miniature.jpg.

@@ -48,3 +48,5 @@ Une nouvelle question chaque mercredi et chaque samedi à 17 h.
 **Tags** : pourquoi les avions ne survolent pas le pacifique, avion pacifique, océan pacifique, point nemo, etops, avion un seul moteur, pourquoi les avions évitent le tibet, ligne de changement de date, grand cercle, aviation, géographie, culture générale, curioscope
 
 **Commentaire épinglé** : Tu monterais dans un avion qui vole six heures loin de tout aéroport : oui… ou jamais de la vie ?
+
+**À couper avant le 13 janvier** (accord du 27 décembre 2026) : la dernière phrase, de 7:51 à la fin, qui annonce la vidéo sur les prises. YouTube Studio > Éditeur > Découper. Les sous-titres du dossier s'arrêtent déjà avant.
