@@ -23,13 +23,16 @@ o=Image.new('RGB',(W,H),(214,30,22))
 for g,a in((1,cl),(0,so)):
     s=cote(g,-22 if g else 22);om=Image.new('L',(W,H),0);om.paste(s.filter(ImageFilter.GaussianBlur(16)));o=Image.composite(Image.new('RGB',(W,H),(60,5,5)),o,om.point(lambda v:int(v*.8)))
     o.paste(Image.new('RGB',(W,H),(250,248,242)),(0,0),s);o.paste(P(a),(0,0),cote(g,-36 if g else 36))
-def et(t,X,Y,S,r,bg,c,px=.16,py=.10):
+def et(t,X,Y,S,r,bg,c,px=.16,py=.10,plaque=False):
     global o
     f=ImageFont.truetype(FONT,S)
     try:f.set_variation_by_axes([800])
     except Exception:pass
-    b=f.getbbox(t);w,h=b[2]-b[0],b[3]-b[1];A,B=int(w+2*px*S),int(h+2*(py+.05)*S);k=Image.new('RGBA',(A+80,B+80),(0,0,0,0));d=ImageDraw.Draw(k);d.rectangle([40,40,40+A,40+B],fill=bg);d.text((40+px*S-b[0],40+(B-h)/2-b[1]),t,font=f,fill=c)
+    b=f.getbbox(t);w,h=b[2]-b[0],b[3]-b[1];A,B=int(w+2*px*S),int(h+2*(py+.05)*S);k=Image.new('RGBA',(A+80,B+80),(0,0,0,0));d=ImageDraw.Draw(k);d.rectangle([40,40,40+A,40+B],fill=bg)
+    if plaque:d.rectangle([40,40,40+A,40+B],fill=(22,92,62));d.rectangle([51,51,29+A,29+B],fill=(255,255,255));d.rectangle([56,56,24+A,24+B],fill=bg)   # plaque de rue émaillée
+    d.text((40+px*S-b[0],40+(B-h)/2-b[1]),t,font=f,fill=c)
     gr=rng.normal(0,5,(B+80,A+80,1));z=np.array(k).astype(float);z[...,:3]=np.clip(z[...,:3]+gr,0,255);k=Image.fromarray(z.astype(np.uint8)).rotate(r,expand=True,resample=Image.BICUBIC)
     x0,y0=int(X-k.width/2),int(Y-k.height/2);sh=Image.new('L',(W,H),0);sh.paste(k.split()[3],(x0+10,y0+20));sh=sh.filter(ImageFilter.GaussianBlur(18)).point(lambda v:int(v*.65));o=Image.composite(Image.new('RGB',(W,H),(0,0,0)),o,sh);o.paste(k,(x0,y0),k)
-et('€€€',445,215,310,4,(255,250,232),(13,27,61));et('€',1480,215,320,-4,(255,250,232),(13,27,61));et('MÊME VILLE',860,945,195,2,(214,30,22),(255,255,255))
+BL=(18,58,140);et('OUEST',430,488,140,-2,BL,(255,255,255),.28,.15,True);et('EST',1480,498,140,2,BL,(255,255,255),.32,.15,True)
+et('€€€',445,195,290,4,(255,250,232),(13,27,61));et('€',1480,195,300,-4,(255,250,232),(13,27,61));et('MÊME VILLE',860,945,195,2,(214,30,22),(255,255,255))
 o.resize((1280,720),Image.LANCZOS).save(OUT,quality=94)

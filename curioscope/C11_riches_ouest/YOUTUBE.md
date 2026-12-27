@@ -48,6 +48,6 @@ Une nouvelle question chaque mercredi et chaque samedi à 17 h.
 
 **Écran de fin** : choisir une vidéo déjà en ligne (la carte de l'ONU) et le bouton d'abonnement.
 
-**Miniature** : miniature/C11_riches_ouest.jpg (vraie photo, miniature/photo.py), 9/10.
+**Miniature** : miniature/C11_riches_ouest.jpg (vraie photo, miniature/photo.py), 9,5/10.
 
 **Voix** : voix.mp3 est la sauvegarde de voice.wav ; si le conteneur est neuf : `ffmpeg -i voix.mp3 -ar 44100 -ac 1 voice.wav`, puis anim/anims.py, anim/tout.sh, monter.py, musique.py, montage.py.
