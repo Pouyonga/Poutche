@@ -51,6 +51,6 @@ Une nouvelle question chaque mercredi et chaque samedi à 17 h.
 
 **Écran de fin** : choisir une vidéo déjà en ligne et le bouton d'abonnement.
 
-**Miniature** : miniature/C10_ponts_euros.jpg (en place). Revue par le cabinet le 27 décembre 2026 : 7,5/10, le 9/10 était trop généreux. Essai conseillé : miniature/C10_essai_billet.jpg, 8,25/10, en attente du choix du créateur.
+**Miniature** : miniature/C10_ponts_euros.jpg, refaite le 27 décembre 2026 avec le vrai billet de 50 € actuel (`python3 billet.py sortie.jpg`). Cabinet : 8,25/10 avant le dernier renfort du pont ; l'ancienne avait 7,5. Règle BCE/2013/10 : « specimen » reste en travers, entier, au moins 75 % de la longueur.
 
 **Voix** : voix.mp3 est la sauvegarde de voice.wav ; si le conteneur est neuf : `ffmpeg -i voix.mp3 -ar 44100 -ac 1 voice.wav`, puis oeuvres.py, calques.py, anim/anims.py, anim/rendu.js, monter.py, musique.py, montage.py.

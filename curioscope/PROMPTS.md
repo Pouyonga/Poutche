@@ -1,6 +1,6 @@
 # Un prompt ciblé par vidéo (fabriqué par prompts.py)
 
-## 13 · Sam 30 janvier · Plus grand que la France et sans rats : pourquoi ? (prête)
+## 13 · Sam 30 janvier · Plus grand que la France et sans rats : pourquoi ? (programmée : ne pas relancer)
 
 ```
 Fais la vidéo CurioScope numéro 13 : « Plus grand que la France et sans rats : pourquoi ? », pour le Sam 30 janvier 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
@@ -25,7 +25,7 @@ J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. U
 À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour et sauvegarde (commit et push).
 ```
 
-## 14 · Mer 3 février · Ndiaye, Diarra, Traoré : pourquoi ces noms sont partout ? (prête, à programmer : ne pas relancer)
+## 14 · Mer 3 février · Ndiaye, Diarra, Traoré : pourquoi ces noms sont partout ? (programmée : ne pas relancer)
 
 ```
 Fais la vidéo CurioScope numéro 14 : « Ndiaye, Diarra, Traoré : pourquoi ces noms sont partout ? », pour le Mer 3 février 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.

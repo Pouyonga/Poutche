@@ -127,7 +127,7 @@ Vérifie que l'ouverture, le jeu et les couleurs sont différents des deux vidé
 J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. Un seul titre. Ne me pose une question que si tu es bloqué.
 À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour et sauvegarde (commit et push)."""
 # déjà faites par d'autres sessions (relevé du Kit, 27 décembre 2026)
-FAIT={13:'prête',14:'prête, à programmer : ne pas relancer',15:'prête'}
+FAIT={13:'programmée : ne pas relancer',14:'programmée : ne pas relancer',15:'prête'}
 out=[]
 for n,d,cle,t,note,*r in V:
     p=f"Fais la vidéo CurioScope numéro {n} : « {t} », pour le {d} 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.\n"+(note+"\n" if note else "")+"\n"
