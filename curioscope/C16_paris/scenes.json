@@ -1,0 +1,1523 @@
+{
+ "accent": [
+  255,
+  224,
+  74
+ ],
+ "fond": [
+  58,
+  29,
+  63
+ ],
+ "fond_image": "assets/fond.png",
+ "volume_bruitages": 0.75,
+ "rendu": {
+  "sat": 1.02,
+  "con": 1.03,
+  "bri": 1.0
+ },
+ "vignette": 40,
+ "grain": 0.012,
+ "fondu": 0.2,
+ "musique": {
+  "serie": 2,
+  "plan": [
+   [
+    0,
+    "tension"
+   ],
+   [
+    "s13",
+    "enquete"
+   ],
+   [
+    "s39",
+    "tension"
+   ],
+   [
+    "s54",
+    "enquete"
+   ],
+   [
+    "s72",
+    "tension"
+   ],
+   [
+    "s86",
+    "enquete"
+   ],
+   [
+    "s104",
+    "tension"
+   ],
+   [
+    "s118",
+    "enquete"
+   ],
+   [
+    "s130",
+    "conclusion"
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "start": "s0",
+   "type": "photo",
+   "src": "assets/p_oisans.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Saint-Christophe-en-Oisans · Laurent Espitallier, Flickr, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s0/w:quatrevingt",
+   "type": "doc",
+   "src": "assets/w_insee.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s0/w:quatrevingt+0.35",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Insee, 17 décembre 2026"
+    }
+   ]
+  },
+  {
+   "start": "s1",
+   "type": "video",
+   "src": "assets/a_ouverture.mp4",
+   "debut": 3.42,
+   "impact": true,
+   "elements": []
+  },
+  {
+   "start": "s5",
+   "type": "photo",
+   "src": "assets/p_eiffel.jpg",
+   "zoom": [
+    1.25,
+    1.0
+   ],
+   "centre": [
+    [
+     0.5,
+     0.35
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s5/w:petite",
+     "text": "SI PETITE ?",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 170,
+     "r": -0.7,
+     "bg": [
+      255,
+      224,
+      74
+     ],
+     "color": [
+      58,
+      29,
+      63
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Paris · couscouschocolat, Flickr, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s6",
+   "type": "video",
+   "src": "assets/a_periph.mp4",
+   "elements": []
+  },
+  {
+   "start": "s7",
+   "type": "doc",
+   "src": "assets/s_periph.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s7/w:mille",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s7/w:mille",
+     "text": "Périphérique : fini en 1973",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : rapport du Sénat n° 262, 2008"
+    }
+   ]
+  },
+  {
+   "start": "s8+0.4",
+   "type": "video",
+   "src": "assets/a_periph.mp4",
+   "debut": 6.52,
+   "elements": []
+  },
+  {
+   "start": "s9",
+   "type": "video",
+   "src": "assets/a_paquet.mp4",
+   "elements": []
+  },
+  {
+   "start": "s13",
+   "type": "video",
+   "src": "assets/a_pari.mp4",
+   "elements": []
+  },
+  {
+   "start": "s17",
+   "type": "video",
+   "src": "assets/a_carres.mp4",
+   "impact": true,
+   "analyse": true,
+   "elements": []
+  },
+  {
+   "start": "s21",
+   "type": "photo",
+   "src": "assets/p_toulouse.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s21/w:denvoyer",
+     "text": "À ENVOYER À UN PARISIEN",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 110,
+     "r": 0.7,
+     "bg": [
+      255,
+      224,
+      74
+     ],
+     "color": [
+      58,
+      29,
+      63
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Toulouse, le Capitole · j_bg, Flickr, CC BY-SA 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s22",
+   "type": "video",
+   "src": "assets/a_palmares.mp4",
+   "analyse": true,
+   "elements": []
+  },
+  {
+   "start": "s23-0.4",
+   "type": "doc",
+   "src": "assets/w_geo.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.05,
+   "entourer": "s23/w:compté+0.3",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s23/w:compté+0.3",
+     "text": "Le fichier officiel des communes",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : geo.api.gouv.fr, décembre 2026"
+    }
+   ]
+  },
+  {
+   "start": "s23/w:quatrevingts-0.1",
+   "type": "video",
+   "src": "assets/a_palmares.mp4",
+   "debut": 4.75,
+   "elements": []
+  },
+  {
+   "start": "s26",
+   "type": "video",
+   "src": "assets/a_lyon.mp4",
+   "analyse": true,
+   "elements": []
+  },
+  {
+   "start": "s30",
+   "type": "video",
+   "src": "assets/a_terrain.mp4",
+   "analyse": true,
+   "elements": []
+  },
+  {
+   "start": "s35",
+   "type": "video",
+   "src": "assets/a_deborde.mp4",
+   "analyse": true,
+   "elements": []
+  },
+  {
+   "start": "s39",
+   "type": "video",
+   "src": "assets/a_rue.mp4",
+   "elements": []
+  },
+  {
+   "start": "s46",
+   "type": "doc",
+   "src": "assets/w_lc2.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s46/w:ladresse",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s46/w:ladresse",
+     "text": "24, rue Nungesser-et-Coli, 75016 Paris",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : fondationlecorbusier.fr"
+    }
+   ]
+  },
+  {
+   "start": "s47",
+   "type": "doc",
+   "src": "assets/w_palissy.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s47/w:Boulogne",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s47/w:Boulogne",
+     "text": "Ministère de la Culture : à Boulogne",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : base Palissy, pop.culture.gouv.fr"
+    }
+   ]
+  },
+  {
+   "start": "s48+0.45",
+   "type": "video",
+   "src": "assets/a_porte.mp4",
+   "debut": 0.45,
+   "elements": []
+  },
+  {
+   "start": "s51",
+   "type": "video",
+   "src": "assets/a_plan.mp4",
+   "impact": true,
+   "elements": []
+  },
+  {
+   "start": "s57",
+   "type": "doc",
+   "src": "assets/plan1845.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : plan Andriveau-Goujon, 1845 (BnF)"
+    },
+    {
+     "type": "papier",
+     "at": "s57/w:mille",
+     "text": "ANNÉES 1840",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 110,
+     "r": -0.7,
+     "bg": [
+      255,
+      224,
+      74
+     ],
+     "color": [
+      58,
+      29,
+      63
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s57/w:capitale-0.1",
+   "type": "photo",
+   "src": "assets/p_mur.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.42,
+     0.45
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Enfants sur les fortifications de Paris · agence Rol, BnF, domaine public"
+    }
+   ]
+  },
+  {
+   "start": "s58",
+   "type": "video",
+   "src": "assets/a_octroi.mp4",
+   "elements": []
+  },
+  {
+   "start": "s62",
+   "type": "video",
+   "src": "assets/a_entre.mp4",
+   "elements": []
+  },
+  {
+   "start": "s63",
+   "type": "photo",
+   "src": "assets/p_montmartre.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.55,
+     0.45
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s63/w:Montmartre",
+     "text": "MONTMARTRE",
+     "pos": [
+      480,
+      180
+     ],
+     "size": 110,
+     "r": -1.4,
+     "bg": [
+      255,
+      224,
+      74
+     ],
+     "color": [
+      58,
+      29,
+      63
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Hippolyte Bayard, moulins de Montmartre, années 1840 · Art Institute of Chicago, CC0"
+    }
+   ]
+  },
+  {
+   "start": "s63/w:Passy+0.5",
+   "type": "video",
+   "src": "assets/a_entre.mp4",
+   "debut": 6.96,
+   "elements": []
+  },
+  {
+   "start": "s67",
+   "type": "photo",
+   "src": "assets/p_haus.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.45
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s67/w:avaler",
+     "text": "ON AVALE TOUT !",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 130,
+     "r": -1.4,
+     "bg": [
+      255,
+      224,
+      74
+     ],
+     "color": [
+      58,
+      29,
+      63
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Adolphe Yvon, Haussmann reçoit le décret d’annexion, 1865 · musée Carnavalet, Paris Musées, CC0"
+    }
+   ]
+  },
+  {
+   "start": "s68",
+   "type": "doc",
+   "src": "assets/l_loi.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "impact": true,
+   "entourer": "s69+0.2",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s69+0.2",
+     "text": "Loi du 16 juin 1859",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : L. Lambeau, « Bercy », 1910 (archive.org)"
+    }
+   ]
+  },
+  {
+   "start": "s70/w:pente-0.5",
+   "type": "video",
+   "src": "assets/a_glacis.mp4",
+   "debut": 0.65,
+   "elements": []
+  },
+  {
+   "start": "s72",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s72+0.02",
+     "pos": [
+      520,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s72+0.1",
+     "pos": [
+      1420,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "papier",
+     "at": "s72/w:avis",
+     "text": "VOTRE AVIS ?",
+     "pos": [
+      960,
+      180
+     ],
+     "size": 150,
+     "r": -1,
+     "bg": [
+      255,
+      224,
+      74
+     ],
+     "color": [
+      58,
+      29,
+      63
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s73",
+   "type": "doc",
+   "src": "assets/l_radi.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s73/w:François",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : L. Lambeau, « Vaugirard », 1912 (archive.org)"
+    }
+   ]
+  },
+  {
+   "start": "s74+0.1",
+   "type": "doc",
+   "src": "assets/bal.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Paul Gavarni, « Le bal masqué », 1834, Art Institute of Chicago (CC0)"
+    }
+   ]
+  },
+  {
+   "start": "s75",
+   "type": "video",
+   "src": "assets/a_vote.mp4",
+   "elements": []
+  },
+  {
+   "start": "s75/w:vingtsept-0.2",
+   "type": "doc",
+   "src": "assets/l_vote.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s75/w:vingtsept",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : L. Lambeau, « Vaugirard », 1912 (archive.org)"
+    }
+   ]
+  },
+  {
+   "start": "s76",
+   "type": "video",
+   "src": "assets/a_vote.mp4",
+   "debut": 4.0,
+   "elements": []
+  },
+  {
+   "start": "s77",
+   "type": "doc",
+   "src": "assets/l_supp.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s77/w:disparaissent",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : L. Lambeau, « Bercy », 1910 (archive.org)"
+    }
+   ]
+  },
+  {
+   "start": "s78",
+   "type": "doc",
+   "src": "assets/l_treize.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s78/w:autres",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s78/w:autres",
+     "text": "13 autres : coupées en deux",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : L. Lambeau, « Bercy », 1910 (archive.org)"
+    }
+   ]
+  },
+  {
+   "start": "s79",
+   "type": "video",
+   "src": "assets/a_annexion.mp4",
+   "debut": 5.85,
+   "elements": []
+  },
+  {
+   "start": "s80",
+   "type": "doc",
+   "src": "assets/plan1860.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : plan Andriveau-Goujon, 1860"
+    },
+    {
+     "type": "papier",
+     "at": "s80/w:numéros",
+     "text": "20 ARRONDISSEMENTS",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 110,
+     "r": 0.7,
+     "bg": [
+      255,
+      224,
+      74
+     ],
+     "color": [
+      58,
+      29,
+      63
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s81",
+   "type": "video",
+   "src": "assets/a_numeros.mp4",
+   "debut": 2.12,
+   "elements": []
+  },
+  {
+   "start": "s82",
+   "type": "doc",
+   "src": "assets/l_bouissin.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s82/w:écrit",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s82/w:écrit",
+     "text": "« et le XIIIe serait le XVIe »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : L. Lambeau, « Bercy », 1910 (archive.org)"
+    }
+   ]
+  },
+  {
+   "start": "s83/w:seizième",
+   "type": "video",
+   "src": "assets/a_numeros.mp4",
+   "debut": 10.0,
+   "elements": []
+  },
+  {
+   "start": "s84",
+   "type": "doc",
+   "src": "assets/w_fourcaut.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s85",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s85",
+     "text": "« pourquoi on s’est arrêté là »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 62,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Annie Fourcaut, France Culture (transcription P. Mansat)"
+    }
+   ]
+  },
+  {
+   "start": "s86",
+   "type": "photo",
+   "src": "assets/p_mur.jpg",
+   "zoom": [
+    1.5,
+    1.3
+   ],
+   "centre": [
+    [
+     0.42,
+     0.4
+    ],
+    [
+     0.42,
+     0.42
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s86/w:mur",
+     "text": "LE MUR ?",
+     "pos": [
+      1330,
+      190
+     ],
+     "size": 150,
+     "r": 0.7,
+     "bg": [
+      228,
+      61,
+      34
+     ],
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Enfants sur les fortifications de Paris · agence Rol, BnF, domaine public"
+    }
+   ]
+  },
+  {
+   "start": "s87",
+   "type": "doc",
+   "src": "assets/s_mur.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s87/w:deux",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : rapport du Sénat n° 262, 2008"
+    }
+   ]
+  },
+  {
+   "start": "s88",
+   "type": "photo",
+   "src": "assets/p_zonier.jpg",
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.55,
+     0.55
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s88/w:Zone",
+     "text": "LA ZONE",
+     "pos": [
+      430,
+      190
+     ],
+     "size": 160,
+     "r": -1,
+     "bg": [
+      255,
+      224,
+      74
+     ],
+     "color": [
+      58,
+      29,
+      63
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Eugène Atget, porte d’Ivry, vers 1910 · musée Carnavalet, Paris Musées, CC0"
+    }
+   ]
+  },
+  {
+   "start": "s90",
+   "type": "photo",
+   "src": "assets/p_goyon.jpg",
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.42,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s90/w:raser",
+     "text": "PREMIER COUP DE PIOCHE",
+     "pos": [
+      1430,
+      930
+     ],
+     "size": 84,
+     "r": -1,
+     "bg": [
+      255,
+      224,
+      74
+     ],
+     "color": [
+      58,
+      29,
+      63
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Début des démolitions, porte de Clignancourt, 1919 · agence Rol, BnF, domaine public"
+    }
+   ]
+  },
+  {
+   "start": "s91",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s91+0.02",
+     "pos": [
+      960,
+      900
+     ],
+     "hauteur": 520,
+     "phase": 1.3
+    },
+    {
+     "type": "papier",
+     "at": "s91/w:rien",
+     "text": "PLUS DE MUR !",
+     "pos": [
+      960,
+      190
+     ],
+     "size": 150,
+     "r": 0.7,
+     "bg": [
+      255,
+      224,
+      74
+     ],
+     "color": [
+      58,
+      29,
+      63
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s92",
+   "type": "video",
+   "src": "assets/a_avance.mp4",
+   "elements": []
+  },
+  {
+   "start": "s98",
+   "type": "photo",
+   "src": "assets/p_periph.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Le périphérique, porte de Saint-Cloud · IK's World Trip, Flickr, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s98/w:grande",
+   "type": "video",
+   "src": "assets/a_assis.mp4",
+   "debut": 2.61,
+   "elements": []
+  },
+  {
+   "start": "s101",
+   "type": "video",
+   "src": "assets/a_berlin.mp4",
+   "analyse": true,
+   "elements": []
+  },
+  {
+   "start": "s104",
+   "type": "video",
+   "src": "assets/a_choix.mp4",
+   "elements": []
+  },
+  {
+   "start": "s107",
+   "type": "video",
+   "src": "assets/a_deux.mp4",
+   "elements": []
+  },
+  {
+   "start": "s110",
+   "type": "doc",
+   "src": "assets/w_const.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s111/w:nomme",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s111/w:nomme",
+     "text": "Constitution de 1852, article 57",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : conseil-constitutionnel.fr"
+    }
+   ]
+  },
+  {
+   "start": "s113",
+   "type": "video",
+   "src": "assets/a_elus.mp4",
+   "elements": []
+  },
+  {
+   "start": "s115",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s115+0.05",
+     "pos": [
+      330,
+      1090
+     ],
+     "hauteur": 700,
+     "parle": true
+    },
+    {
+     "type": "papier",
+     "at": "s115+0.3",
+     "text": "Henri Sellier, maire de Suresnes :",
+     "pos": [
+      1130,
+      200
+     ],
+     "size": 70,
+     "r": 1.4,
+     "bg": [
+      255,
+      245,
+      234
+     ],
+     "color": [
+      58,
+      29,
+      63
+     ]
+    },
+    {
+     "type": "papier",
+     "at": "s115/w:organiser-0.6",
+     "text": "« Départementalisation ne saurait vouloir dire,",
+     "pos": [
+      1130,
+      390
+     ],
+     "size": 66,
+     "r": -1,
+     "bg": [
+      255,
+      245,
+      234
+     ],
+     "color": [
+      58,
+      29,
+      63
+     ]
+    },
+    {
+     "type": "papier",
+     "at": "s115/w:organiser-0.3",
+     "text": "pour la banlieue, annexion",
+     "pos": [
+      1130,
+      510
+     ],
+     "size": 96,
+     "r": -0.7,
+     "bg": [
+      255,
+      224,
+      74
+     ],
+     "color": [
+      58,
+      29,
+      63
+     ]
+    },
+    {
+     "type": "papier",
+     "at": "s115/w:organiser",
+     "text": "ou absorption par Paris. »",
+     "pos": [
+      1130,
+      640
+     ],
+     "size": 96,
+     "r": -0.7,
+     "bg": [
+      255,
+      224,
+      74
+     ],
+     "color": [
+      58,
+      29,
+      63
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Cité par E. Bellanger, books.openedition.org/psorbonne/2418"
+    }
+   ]
+  },
+  {
+   "start": "s116",
+   "type": "video",
+   "src": "assets/a_tuyaux.mp4",
+   "elements": []
+  },
+  {
+   "start": "s116/w:gaz-0.2",
+   "type": "doc",
+   "src": "assets/s_gaz.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s116/w:pompes+0.2",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : rapport du Sénat n° 262, 2008"
+    }
+   ]
+  },
+  {
+   "start": "s117+0.5",
+   "type": "video",
+   "src": "assets/a_tuyaux.mp4",
+   "debut": 6.65,
+   "elements": []
+  },
+  {
+   "start": "s118",
+   "type": "doc",
+   "src": "assets/s_volonte.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "impact": true,
+   "entourer": "s119/w:volonté",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s119/w:volonté",
+     "text": "L’État se méfie",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : rapport du Sénat n° 262, 2008"
+    }
+   ]
+  },
+  {
+   "start": "s120",
+   "type": "photo",
+   "src": "assets/p_r1848.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.4,
+     0.6
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s120/w:révoltée",
+     "text": "1830, 1848, 1871…",
+     "pos": [
+      960,
+      130
+     ],
+     "size": 110,
+     "r": -1,
+     "bg": [
+      255,
+      224,
+      74
+     ],
+     "color": [
+      58,
+      29,
+      63
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Hippolyte Bayard, restes des barricades de 1848 · Art Institute of Chicago, CC0"
+    }
+   ]
+  },
+  {
+   "start": "s121",
+   "type": "video",
+   "src": "assets/a_maires.mp4",
+   "elements": []
+  },
+  {
+   "start": "s123",
+   "type": "doc",
+   "src": "assets/s_1964.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s123/w:contraire",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : texte adopté par le Sénat, 1964 (senat.fr)"
+    }
+   ]
+  },
+  {
+   "start": "s124+0.5",
+   "type": "video",
+   "src": "assets/a_decoupe.mp4",
+   "debut": 5.0,
+   "elements": []
+  },
+  {
+   "start": "s128",
+   "type": "video",
+   "src": "assets/a_metropole.mp4",
+   "elements": []
+  },
+  {
+   "start": "s130",
+   "type": "video",
+   "src": "assets/a_bilan.mp4",
+   "impact": true,
+   "elements": []
+  },
+  {
+   "start": "s132",
+   "type": "video",
+   "src": "assets/a_freins.mp4",
+   "elements": []
+  },
+  {
+   "start": "s133",
+   "type": "video",
+   "src": "assets/a_retour.mp4",
+   "elements": []
+  },
+  {
+   "start": "s136",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s136+0.02",
+     "pos": [
+      560,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s136+0.1",
+     "pos": [
+      1340,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "papier",
+     "at": "s136/w:plus",
+     "text": "PLUS GRANDE QUE PARIS ?",
+     "pos": [
+      960,
+      140
+     ],
+     "size": 120,
+     "r": 0.7,
+     "bg": [
+      255,
+      224,
+      74
+     ],
+     "color": [
+      58,
+      29,
+      63
+     ]
+    },
+    {
+     "type": "papier",
+     "at": "s137/w:écrismoi",
+     "text": "Écris le nom de ta ville !",
+     "pos": [
+      1290,
+      930
+     ],
+     "size": 76,
+     "r": -0.7,
+     "bg": [
+      255,
+      245,
+      234
+     ],
+     "color": [
+      58,
+      29,
+      63
+     ]
+    }
+   ]
+  }
+ ]
+}

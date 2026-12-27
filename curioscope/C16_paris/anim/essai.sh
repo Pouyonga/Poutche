@@ -1,5 +1,5 @@
 # planche d'images des animations : bash anim/essai.sh "noms" t1 t2 …
-export MODS=${MODS:-/tmp/claude-0/s/396065859513/scratchpad/nm/node_modules} SORTIE=${SORTIE:-/tmp/claude-0/s/396065859513/scratchpad/an}
+export MODS=${MODS:-/tmp/claude-0/s/597180169193/scratchpad/nm/node_modules} SORTIE=${SORTIE:-/tmp/claude-0/s/597180169193/scratchpad/an}
 cat anim/base.js anim/scenes.js > anim/page.js
 N="$1"; shift; export TT="$*"; echo $N | tr ' ' '\n' | xargs -P4 -n4 sh -c 'node anim/rendu.js "$@" --image $TT' _
-L=$(for n in $N; do for t in $TT; do echo "$SORTIE/${n}_$t.jpg"; done; done); montage -label '%t' $L -tile 6x -geometry 480x270+3+3 -quality 85 2>/dev/null $SORTIE/../an${V:-}.jpg
+L=$(for n in $N; do for t in $TT; do echo "$SORTIE/${n}_$t.jpg"; done; done); montage -label '%t' $L -tile 6x -geometry 480x270+3+3 -quality 85 $SORTIE/../an${V:-}.jpg

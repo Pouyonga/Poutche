@@ -1,0 +1,38 @@
+{
+ "vil1": {
+  "page": "https://www.flickr.com/photos/frenchhope/293255122/",
+  "titre": "Saint Christophe en Oisans",
+  "auteur": "Laurent Espitallier",
+  "licence": "CC BY 2.0"
+ },
+ "eiffel": {
+  "page": "https://www.flickr.com/photos/couscouschocolat/6889064384/",
+  "titre": "DSCN3036",
+  "auteur": "couscouschocolat",
+  "licence": "CC BY 2.0"
+ },
+ "toulouse": {
+  "page": "https://www.flickr.com/photos/jeromebg/18855015685/",
+  "titre": "Capitole Toulouse",
+  "auteur": "j_bg",
+  "licence": "CC BY-SA 2.0"
+ },
+ "periph": {
+  "page": "https://www.flickr.com/photos/ikkoskinen/5194500066/",
+  "titre": "201120103794",
+  "auteur": "IK's World Trip",
+  "licence": "CC BY 2.0"
+ },
+ "main": {
+  "page": "https://www.flickr.com/photos/armydre2008/5734854387/",
+  "titre": "the shrinking dollar",
+  "auteur": "frankieleon",
+  "licence": "CC BY 2.0"
+ },
+ "tour": {
+  "page": "https://www.flickr.com/photos/27718315@N02/23147820279/",
+  "titre": "Eiffel Tower from Champ de Mars, Paris, November 2015",
+  "auteur": "alljengi",
+  "licence": "CC BY-SA 2.0"
+ }
+}

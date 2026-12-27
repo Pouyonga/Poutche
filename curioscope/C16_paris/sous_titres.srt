@@ -1,0 +1,647 @@
+1
+00:00:00,577 --> 00:00:03,423
+Ce village des Alpes a 91 habitants.
+
+2
+00:00:03,423 --> 00:00:04,731
+Voici sa commune.
+
+3
+00:00:04,731 --> 00:00:07,035
+Et maintenant, je pose Paris dessus.
+
+4
+00:00:07,265 --> 00:00:08,608
+Elle rentre en entier.
+
+5
+00:00:08,650 --> 00:00:11,185
+Et il reste la surface d'un deuxième Paris !
+
+6
+00:00:11,247 --> 00:00:13,936
+Alors, pourquoi Paris est si petite ?
+
+7
+00:00:14,190 --> 00:00:17,703
+On accuse souvent le périphérique, qui l'empêcherait de déborder.
+
+8
+00:00:17,703 --> 00:00:20,306
+Sauf qu'il est terminé en 1973.
+
+9
+00:00:20,306 --> 00:00:23,648
+Et la limite de Paris, elle, l'attendait depuis longtemps.
+
+10
+00:00:23,867 --> 00:00:25,017
+Quelqu'un l'a dessinée.
+
+11
+00:00:25,252 --> 00:00:25,991
+Qui ?
+
+12
+00:00:26,021 --> 00:00:27,290
+C'est sur ce vieux plan.
+
+13
+00:00:27,290 --> 00:00:28,940
+Je te le déplie dans un instant.
+
+14
+00:00:29,341 --> 00:00:30,722
+D'abord, un pari.
+
+15
+00:00:31,034 --> 00:00:33,829
+Paris ou Toulouse : laquelle est la plus grande ?
+
+16
+00:00:33,829 --> 00:00:36,803
+Je parle de la surface, sans la banlieue, ni pour l'une, ni
+
+17
+00:00:36,803 --> 00:00:37,649
+pour l'autre.
+
+18
+00:00:37,649 --> 00:00:38,414
+Choisis.
+
+19
+00:00:41,286 --> 00:00:43,897
+Je découpe les deux villes en carrés d'un kilomètre.
+
+20
+00:00:44,132 --> 00:00:45,939
+Paris : 105.
+
+21
+00:00:45,939 --> 00:00:47,055
+Toulouse…
+
+22
+00:00:47,055 --> 00:00:48,205
+118 !
+
+23
+00:00:48,666 --> 00:00:52,355
+Si tu es de Toulouse, tu as le droit d'envoyer ça à un Parisien.
+
+24
+00:00:52,614 --> 00:00:54,072
+Et Toulouse a de la compagnie.
+
+25
+00:00:54,307 --> 00:00:57,307
+J'ai compté dans le fichier officiel : en métropole, plus de
+
+26
+00:00:57,307 --> 00:00:59,999
+180 communes sont plus étendues que Paris.
+
+27
+00:00:59,999 --> 00:01:03,499
+La championne, c'est Arles, avec un grand morceau de Camargue.
+
+28
+00:01:03,499 --> 00:01:05,380
+Sept fois la surface de Paris !
+
+29
+00:01:05,703 --> 00:01:07,318
+Je vois venir les Lyonnais.
+
+30
+00:01:07,318 --> 00:01:09,314
+Oui, Lyon est encore plus petite.
+
+31
+00:01:09,549 --> 00:01:10,622
+Lille et Bordeaux aussi.
+
+32
+00:01:10,857 --> 00:01:12,049
+Mais compte les gens.
+
+33
+00:01:12,049 --> 00:01:13,776
+Allez, on partage le terrain.
+
+34
+00:01:14,046 --> 00:01:16,738
+Dans notre village, chaque habitant aurait plus de deux
+
+35
+00:01:16,738 --> 00:01:18,315
+kilomètres carrés pour lui.
+
+36
+00:01:18,315 --> 00:01:19,123
+À Paris ?
+
+37
+00:01:19,123 --> 00:01:20,469
+50 mètres carrés.
+
+38
+00:01:20,469 --> 00:01:23,738
+Et là-dedans, il faut compter ta rue, ton école, un bout de
+
+39
+00:01:23,738 --> 00:01:26,273
+Seine et un petit morceau de tour Eiffel.
+
+40
+00:01:26,823 --> 00:01:28,435
+Du coup, ça déborde.
+
+41
+00:01:28,669 --> 00:01:31,862
+Dans l'agglomération, huit habitants sur dix vivent de l'autre
+
+42
+00:01:31,862 --> 00:01:32,896
+côté de la limite.
+
+43
+00:01:33,208 --> 00:01:34,396
+La ville a grandi.
+
+44
+00:01:34,438 --> 00:01:36,204
+La ligne, presque pas.
+
+45
+00:01:36,425 --> 00:01:39,883
+Et sur place, cette ligne, bon courage pour la voir.
+
+46
+00:01:40,040 --> 00:01:41,652
+Viens rue Nungesser-et-Coli.
+
+47
+00:01:41,887 --> 00:01:43,463
+D'un côté, Paris.
+
+48
+00:01:43,463 --> 00:01:44,998
+De l'autre, Boulogne.
+
+49
+00:01:45,040 --> 00:01:48,143
+Au numéro 24, il y a un immeuble tout en verre.
+
+50
+00:01:48,143 --> 00:01:51,233
+L'architecte s'était gardé les deux derniers étages : c'était
+
+51
+00:01:51,233 --> 00:01:52,267
+Le Corbusier.
+
+52
+00:01:52,482 --> 00:01:55,905
+Pour le construire, il a fallu un permis de Paris, et un permis
+
+53
+00:01:55,905 --> 00:01:56,824
+de Boulogne.
+
+54
+00:01:56,943 --> 00:02:00,674
+Aujourd'hui, si tu veux visiter l'appartement, l'adresse est à Paris.
+
+55
+00:02:00,674 --> 00:02:03,828
+Mais pour le ministère de la Culture, il est à Boulogne.
+
+56
+00:02:03,828 --> 00:02:05,093
+Le même appartement !
+
+57
+00:02:05,543 --> 00:02:08,236
+Une frontière devant une porte d'entrée…
+
+58
+00:02:08,236 --> 00:02:10,616
+Moi, je veux savoir qui a tracé ça.
+
+59
+00:02:11,237 --> 00:02:12,852
+Voici donc ce vieux plan.
+
+60
+00:02:12,852 --> 00:02:15,967
+Je prends la limite de ta carte, celle d'aujourd'hui, et je la
+
+61
+00:02:15,967 --> 00:02:16,929
+pose dessus.
+
+62
+00:02:16,929 --> 00:02:18,310
+Regarde bien les bords.
+
+63
+00:02:21,940 --> 00:02:24,013
+Tu vois ces dents de scie, juste à côté ?
+
+64
+00:02:24,094 --> 00:02:27,133
+C'est un mur, long de plus de 30 kilomètres.
+
+65
+00:02:27,133 --> 00:02:29,363
+On l'appelle l'enceinte de Thiers.
+
+66
+00:02:29,363 --> 00:02:32,248
+Elle est construite dans les années 1840, pour protéger la
+
+67
+00:02:32,248 --> 00:02:34,167
+capitale d'une armée étrangère.
+
+68
+00:02:34,381 --> 00:02:37,919
+Mais à l'époque, Paris s'arrête bien avant, à un autre mur,
+
+69
+00:02:37,919 --> 00:02:38,915
+plus près du centre.
+
+70
+00:02:39,227 --> 00:02:42,146
+Celui-là n'arrête pas les armées : il fait payer.
+
+71
+00:02:42,458 --> 00:02:43,765
+Tu entres avec du vin ?
+
+72
+00:02:43,765 --> 00:02:44,992
+Tu paies une taxe.
+
+73
+00:02:45,213 --> 00:02:47,906
+Un mur pour l'argent, un mur pour la guerre.
+
+74
+00:02:47,906 --> 00:02:50,983
+Entre les deux, il y a des communes à part : Montmartre,
+
+75
+00:02:50,983 --> 00:02:53,329
+Belleville, Passy, Vaugirard.
+
+76
+00:02:53,329 --> 00:02:55,752
+Le loyer y est plus bas, les taxes aussi.
+
+77
+00:02:55,752 --> 00:02:57,444
+Forcément, ça se remplit.
+
+78
+00:02:57,444 --> 00:03:01,440
+En cinquante ans, on passe de 13 000 habitants à 350 000.
+
+79
+00:03:01,695 --> 00:03:05,811
+En 1859, Napoléon III décide de tout avaler.
+
+80
+00:03:05,811 --> 00:03:08,567
+L'essentiel de la loi tient en une ligne.
+
+81
+00:03:08,567 --> 00:03:11,503
+« Les limites de Paris sont portées jusqu'au pied du glacis de
+
+82
+00:03:11,503 --> 00:03:12,691
+l'enceinte fortifiée.
+
+83
+00:03:13,254 --> 00:03:16,558
+Le glacis, c'est la pente, juste devant le mur.
+
+84
+00:03:16,562 --> 00:03:19,792
+Personne n'a eu besoin de sortir une règle : l'armée avait déjà
+
+85
+00:03:19,792 --> 00:03:20,942
+tracé la ligne.
+
+86
+00:03:21,509 --> 00:03:23,855
+On demande quand même leur avis aux communes.
+
+87
+00:03:23,855 --> 00:03:27,812
+À Vaugirard, un certain François Radi vit des bals qu'il organise.
+
+88
+00:03:27,893 --> 00:03:30,586
+Il prie le gouvernement d'attendre : on va supprimer les
+
+89
+00:03:30,586 --> 00:03:32,043
+communes où il fait danser.
+
+90
+00:03:32,201 --> 00:03:36,201
+Le conseil de Vaugirard vote non, 27 voix contre 9.
+
+91
+00:03:36,201 --> 00:03:38,582
+Mais la plupart des autres communes disent oui.
+
+92
+00:03:38,941 --> 00:03:42,941
+Le 1er janvier 1860, onze communes disparaissent.
+
+93
+00:03:42,941 --> 00:03:44,787
+Treize autres perdent un morceau.
+
+94
+00:03:44,787 --> 00:03:47,553
+Et Paris double de surface, d'un seul coup.
+
+95
+00:03:47,812 --> 00:03:49,928
+Il faut même refaire les numéros.
+
+96
+00:03:49,928 --> 00:03:52,505
+Dans le premier projet, les beaux quartiers d'Auteuil et de
+
+97
+00:03:52,505 --> 00:03:54,620
+Passy tombent dans le 13e.
+
+98
+00:03:54,620 --> 00:03:57,620
+Un monsieur s'en étonne par écrit, et l'ordre change.
+
+99
+00:03:57,620 --> 00:04:00,270
+Le 16e a failli être le 13e !
+
+100
+00:04:00,622 --> 00:04:03,276
+Donc, agrandir Paris, on savait.
+
+101
+00:04:03,276 --> 00:04:04,772
+Pourquoi ne pas recommencer ?
+
+102
+00:04:05,508 --> 00:04:06,841
+À cause du mur ?
+
+103
+00:04:06,841 --> 00:04:10,965
+Devant lui, sur environ 250 mètres, c'est interdit de construire.
+
+104
+00:04:10,969 --> 00:04:12,773
+On appelle ça la Zone.
+
+105
+00:04:12,892 --> 00:04:15,427
+Des gens s'y installent quand même, dans des baraques.
+
+106
+00:04:15,637 --> 00:04:19,137
+Mais après la Première Guerre mondiale, on décide de raser le mur.
+
+107
+00:04:19,137 --> 00:04:21,325
+Il n'y a plus rien pour arrêter Paris !
+
+108
+00:04:21,594 --> 00:04:23,133
+Et Paris avance…
+
+109
+00:04:23,133 --> 00:04:23,667
+un peu.
+
+110
+00:04:23,979 --> 00:04:27,325
+Elle prend la Zone, le bois de Boulogne et le bois de Vincennes.
+
+111
+00:04:27,325 --> 00:04:29,479
+Ça fait un quart du Paris d'aujourd'hui.
+
+112
+00:04:29,479 --> 00:04:31,210
+Mais surtout des arbres.
+
+113
+00:04:31,210 --> 00:04:33,821
+Et pas une seule ville voisine tout entière.
+
+114
+00:04:34,083 --> 00:04:37,506
+Le périphérique, lui, arrive après, en grande partie sur
+
+115
+00:04:37,506 --> 00:04:38,660
+l'ancienne Zone.
+
+116
+00:04:38,660 --> 00:04:40,429
+Il n'a pas fabriqué la limite.
+
+117
+00:04:40,429 --> 00:04:41,925
+Il s'est assis dessus.
+
+118
+00:04:42,296 --> 00:04:44,292
+Et pendant ce temps, à Berlin ?
+
+119
+00:04:44,296 --> 00:04:47,296
+Une loi, et la ville devient treize fois plus grande.
+
+120
+00:04:47,296 --> 00:04:48,446
+D'un jour à l'autre.
+
+121
+00:04:48,527 --> 00:04:50,296
+Alors, qui retient Paris ?
+
+122
+00:04:50,296 --> 00:04:51,938
+Ses voisins, ou l'État ?
+
+123
+00:04:51,938 --> 00:04:52,677
+Choisis.
+
+124
+00:04:54,586 --> 00:04:56,043
+À mon avis, les deux.
+
+125
+00:04:56,278 --> 00:04:59,547
+Je n'ai trouvé aucun document qui prouve une cause unique.
+
+126
+00:04:59,547 --> 00:05:01,889
+Mais ces deux freins-là, on les voit bien.
+
+127
+00:05:02,150 --> 00:05:03,454
+Les voisins, d'abord.
+
+128
+00:05:03,842 --> 00:05:07,112
+En 1860, c'est le pouvoir qui nomme les maires.
+
+129
+00:05:07,112 --> 00:05:09,637
+Pratique, quand on veut supprimer leur commune !
+
+130
+00:05:09,637 --> 00:05:12,919
+Soixante ans plus tard, ils sont élus, et autour de Paris, il y
+
+131
+00:05:12,919 --> 00:05:15,223
+a de vraies villes, avec leurs usines.
+
+132
+00:05:15,396 --> 00:05:18,935
+Va demander à un maire élu de rayer sa ville de la carte…
+
+133
+00:05:18,935 --> 00:05:21,704
+Même Henri Sellier, le maire de Suresnes, qui veut tout
+
+134
+00:05:21,704 --> 00:05:25,238
+organiser avec Paris, prévient : pas question d'annexion.
+
+135
+00:05:25,498 --> 00:05:28,909
+Pourtant, entre elles, ces communes partagent déjà beaucoup :
+
+136
+00:05:28,909 --> 00:05:31,652
+le gaz, et même les pompes funèbres !
+
+137
+00:05:31,652 --> 00:05:33,494
+Mais chacune garde sa mairie.
+
+138
+00:05:33,862 --> 00:05:35,397
+Et puis il y a l'État.
+
+139
+00:05:35,709 --> 00:05:39,093
+Lis cette ligne, dans un rapport du Sénat : « la volonté du
+
+140
+00:05:39,093 --> 00:05:42,593
+pouvoir central de limiter l'autonomie de la capitale ».
+
+141
+00:05:42,593 --> 00:05:46,782
+En clair, Paris s'est trop souvent révoltée, alors on la surveille.
+
+142
+00:05:46,939 --> 00:05:48,786
+Ses voisines élisent leur maire.
+
+143
+00:05:48,786 --> 00:05:52,166
+Elle, non, jusqu'en 1977 !
+
+144
+00:05:52,525 --> 00:05:57,025
+En 1964, l'État décide même le contraire d'un agrandissement.
+
+145
+00:05:57,025 --> 00:06:00,829
+Il découpe la région, et laisse Paris toute seule dans son département.
+
+146
+00:06:01,095 --> 00:06:02,749
+Ça se voit encore dans les numéros.
+
+147
+00:06:02,749 --> 00:06:04,634
+75, c'est Paris.
+
+148
+00:06:04,634 --> 00:06:09,014
+Et tout autour : 92, 93, 94.
+
+149
+00:06:09,239 --> 00:06:13,312
+Depuis 2016, Paris et ses voisines forment bien une métropole.
+
+150
+00:06:13,393 --> 00:06:16,159
+Mais sur ta carte, la ligne n'a pas bougé.
+
+151
+00:06:16,716 --> 00:06:19,789
+Voilà, je crois, pourquoi Paris est si petite.
+
+152
+00:06:20,024 --> 00:06:22,486
+Un mur de guerre a dessiné sa limite.
+
+153
+00:06:22,486 --> 00:06:25,281
+Et quand le mur est tombé, il y avait en face des villes qui ne
+
+154
+00:06:25,281 --> 00:06:28,216
+voulaient pas disparaître, et un État qui n'avait pas envie
+
+155
+00:06:28,216 --> 00:06:29,789
+d'une capitale plus forte.
+
+156
+00:06:30,251 --> 00:06:31,982
+Revenons dans notre village.
+
+157
+00:06:31,982 --> 00:06:33,597
+91 habitants.
+
+158
+00:06:33,597 --> 00:06:37,709
+À Paris, plus de deux millions, sur moins de la moitié du terrain.
+
+159
+00:06:38,159 --> 00:06:41,120
+Et ta ville à toi, en France ou ailleurs, elle est plus grande
+
+160
+00:06:41,120 --> 00:06:41,975
+que Paris ?
+
+161
+00:06:42,005 --> 00:06:43,732
+Cherche, et écris-moi son nom.
+
+162
+00:06:43,774 --> 00:06:45,232
+Toulouse, on sait !

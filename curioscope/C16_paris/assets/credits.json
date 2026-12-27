@@ -1,0 +1,42 @@
+{
+ "p_haus": {
+  "titre": "Adolphe Yvon, Haussmann reçoit le décret d’annexion, 1865",
+  "musee": "musée Carnavalet, Paris Musées, CC0"
+ },
+ "p_goyon": {
+  "titre": "Début des démolitions, porte de Clignancourt, 1919",
+  "musee": "agence Rol, BnF, domaine public"
+ },
+ "p_mur": {
+  "titre": "Enfants sur les fortifications de Paris",
+  "musee": "agence Rol, BnF, domaine public"
+ },
+ "p_montmartre": {
+  "titre": "Hippolyte Bayard, moulins de Montmartre, années 1840",
+  "musee": "Art Institute of Chicago, CC0"
+ },
+ "p_r1848": {
+  "titre": "Hippolyte Bayard, restes des barricades de 1848",
+  "musee": "Art Institute of Chicago, CC0"
+ },
+ "p_zonier": {
+  "titre": "Eugène Atget, porte d’Ivry, vers 1910",
+  "musee": "musée Carnavalet, Paris Musées, CC0"
+ },
+ "p_oisans": {
+  "titre": "Saint-Christophe-en-Oisans",
+  "musee": "Laurent Espitallier, Flickr, CC BY 2.0"
+ },
+ "p_eiffel": {
+  "titre": "Paris",
+  "musee": "couscouschocolat, Flickr, CC BY 2.0"
+ },
+ "p_toulouse": {
+  "titre": "Toulouse, le Capitole",
+  "musee": "j_bg, Flickr, CC BY-SA 2.0"
+ },
+ "p_periph": {
+  "titre": "Le périphérique, porte de Saint-Cloud",
+  "musee": "IK's World Trip, Flickr, CC BY 2.0"
+ }
+}

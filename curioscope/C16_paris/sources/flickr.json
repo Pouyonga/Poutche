@@ -1,0 +1,50 @@
+[
+ [
+  "oisans",
+  "fl_vil1.jpg",
+  [
+   0,
+   0.05,
+   1,
+   0.95
+  ],
+  "Saint-Christophe-en-Oisans",
+  "Laurent Espitallier, Flickr, CC BY 2.0"
+ ],
+ [
+  "eiffel",
+  "fl_eiffel.jpg",
+  [
+   0,
+   0.05,
+   1,
+   0.6125
+  ],
+  "Paris",
+  "couscouschocolat, Flickr, CC BY 2.0"
+ ],
+ [
+  "toulouse",
+  "fl_toulouse.jpg",
+  [
+   0,
+   0.1,
+   1,
+   0.95
+  ],
+  "Toulouse, le Capitole",
+  "j_bg, Flickr, CC BY-SA 2.0"
+ ],
+ [
+  "periph",
+  "fl_periph.jpg",
+  [
+   0,
+   0.2,
+   1,
+   0.95
+  ],
+  "Le périphérique, porte de Saint-Cloud",
+  "IK's World Trip, Flickr, CC BY 2.0"
+ ]
+]

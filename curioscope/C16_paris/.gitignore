@@ -12,3 +12,7 @@ troncon_*.mp4
 kit/
 V15*.mp4
 C15*.mp4
+v[0-9]*.jpg
+ct*.jpg
+rendu.log
+C16*.mp4
