@@ -1,8 +1,8 @@
 {
  "cle": "septante",
- "certitude": "dossier de départ du cabinet, 27 décembre 2026 ; notes = jugement ; à approfondir à l'étape 1",
- "titre": "Tu dis soixante-dix. Pourquoi les Belges disent septante ?",
- "date": "mer. 17 mars",
+ "certitude": "vidéo fabriquée le 27 décembre 2026 (C19_septante) ; faits vérifiés sur les documents d'origine ; notes = jugement d'avant fabrication",
+ "titre": "Pourquoi tu dis soixante-dix, et pas septante ?",
+ "date": "sam. 20 février 2027",
  "total": 77,
  "notes": {
   "clic": 22,
@@ -12,7 +12,7 @@
   "vie": 10,
   "faisabilite": 9
  },
- "reponse": "Deux façons de compter, par dix ou par vingt, ont vécu ensemble. Le français standard a choisi « soixante-dix » en France ; en Belgique et en Suisse, des écoles à part ont gardé « septante ».",
+ "reponse": "Deux façons de compter, par dix et par vingt, ont vécu ensemble en France, dans les livres et dans les villages. Vers 1900, « septante » est encore courant dans les parlers de l'est et du sud-est. En France, l'école et le français standard ont répandu « soixante-dix » ; en Belgique et en Suisse, des écoles à part ont gardé « septante » (Avanzi et Thibault, 2019).",
  "sources": [
   {
    "nom": "Mathieu Avanzi, 2024",
@@ -25,6 +25,22 @@
   {
    "nom": "CNRTL, septante",
    "url": "https://www.cnrtl.fr/etymologie/septante"
+  },
+  {
+   "nom": "Avanzi et Thibault, revue Langages, 2019",
+   "url": "https://hal.science/hal-02531919"
+  },
+  {
+   "nom": "Instructions officielles du 7 décembre 1945, brochure Vuibert, p. 45",
+   "url": "https://edumedia-depot.gei.de/bitstream/handle/11163/5212/1665942592.pdf"
+  },
+  {
+   "nom": "Atlas linguistique de la France, carte 1240",
+   "url": "http://cartodialect.imag.fr/cartoDialect/"
+  },
+  {
+   "nom": "TLFi, octante (La Croix, 17-18 novembre 1979)",
+   "url": "https://www.cnrtl.fr/definition/octante/adjectif"
   }
  ],
  "concurrence": [
@@ -32,7 +48,14 @@
   "échecs : 44 vues https://youtu.be/PLptjOfzvNs, 14 vues https://youtu.be/NRZv6s4OpF4"
  ],
  "a_verifier": [
-  "Retrouver les Instructions officielles de 1945 (citées par Avanzi, texte d'origine non lu).",
-  "La Carte des Mots a presque le même titre : le différencier avant de publier."
+  "Fait : Instructions de 1945 lues dans le texte d'origine ; c'est un conseil pour débuter, pas une loi.",
+  "Fait : titre différent de celui de La Carte des Mots.",
+  "Reste inconnu : combien de maîtres ont suivi le conseil de 1945 ; Rwanda : une seule source (BDLP)."
+ ],
+ "a_ne_pas_dire": [
+  "« ça vient des Gaulois » (non prouvé)",
+  "« les Français ont changé »",
+  "« Vaugelas a interdit septante »",
+  "« toute la Suisse dit huitante »"
  ]
 }

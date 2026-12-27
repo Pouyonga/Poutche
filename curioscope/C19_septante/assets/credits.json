@@ -1,0 +1,46 @@
+{
+ "p_classe": {
+  "titre": "Une classe à Épinay, carte ancienne",
+  "musee": "domaine public"
+ },
+ "p_pupitres": {
+  "titre": "Ancienne classe, Cardaillac (Lot)",
+  "musee": "Unuaiga, Wikimedia Commons, CC BY-SA 4.0"
+ },
+ "p_porche": {
+  "titre": "Hôpital des Quinze-Vingts, Paris",
+  "musee": "Mbzt, Wikimedia Commons, CC BY-SA 3.0"
+ },
+ "p_q1567": {
+  "titre": "Les Quinze-Vingts en 1567, carte ancienne",
+  "musee": "domaine public"
+ },
+ "p_salon": {
+  "titre": "François Debon, L’hôtel de Rambouillet",
+  "musee": "Wikimedia Commons, CC0"
+ },
+ "p_vaugelas": {
+  "titre": "Rue Vaugelas, Paris",
+  "musee": "Chabe01, Wikimedia Commons, CC BY-SA 4.0"
+ },
+ "p_condorcet": {
+  "titre": "Statue de Condorcet, Louvre",
+  "musee": "Jastrow, Wikimedia Commons, CC BY 3.0"
+ },
+ "p_garlaban": {
+  "titre": "Le Garlaban, en Provence",
+  "musee": "Clementp.fr, Wikimedia Commons, CC BY-SA 4.0"
+ },
+ "p_kigali": {
+  "titre": "Marché de Kigali, Rwanda",
+  "musee": "Katie Taylor, Flickr, CC BY 2.0"
+ },
+ "p_dakar": {
+  "titre": "Place de l’Indépendance, Dakar",
+  "musee": "mostroneddo, Flickr, CC BY 2.0"
+ },
+ "p_sons": {
+  "titre": "Atlas linguistique de la France, carte 1240",
+  "musee": "cartodialect"
+ }
+}

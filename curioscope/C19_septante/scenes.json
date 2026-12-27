@@ -1,0 +1,1371 @@
+{
+ "accent": [
+  255,
+  213,
+  74
+ ],
+ "fond": [
+  34,
+  38,
+  44
+ ],
+ "fond_image": "assets/fond.png",
+ "volume_bruitages": 0.75,
+ "rendu": {
+  "sat": 1.02,
+  "con": 1.03,
+  "bri": 1.0
+ },
+ "vignette": 50,
+ "grain": 0.012,
+ "fondu": 0.2,
+ "musique": {
+  "serie": 2,
+  "plan": [
+   [
+    0,
+    "enquete"
+   ],
+   [
+    "s12",
+    "tension"
+   ],
+   [
+    "s28",
+    "enquete"
+   ],
+   [
+    "s41",
+    "tension"
+   ],
+   [
+    "s54",
+    "enquete"
+   ],
+   [
+    "s77",
+    "tension"
+   ],
+   [
+    "s88",
+    "enquete"
+   ],
+   [
+    "s97",
+    "tension"
+   ],
+   [
+    "s113",
+    "enquete"
+   ],
+   [
+    "s135",
+    "conclusion"
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "start": "s0",
+   "type": "video",
+   "src": "assets/a_ouv.mp4",
+   "elements": []
+  },
+  {
+   "start": "s4",
+   "type": "doc",
+   "src": "assets/i_sept.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s4/w:septante",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Instructions officielles, décembre 1945, brochure Vuibert, p. 45"
+    }
+   ]
+  },
+  {
+   "start": "s5",
+   "type": "video",
+   "src": "assets/a_question.mp4",
+   "elements": []
+  },
+  {
+   "start": "s6",
+   "type": "video",
+   "src": "assets/a_croyance.mp4",
+   "elements": []
+  },
+  {
+   "start": "s8",
+   "type": "doc",
+   "src": "assets/g_never.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.05,
+   "entourer": "s8/w:linverse",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s8/w:linverse",
+     "text": "Un Anglais, en 1530",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : J. Palsgrave, 1530, réimpression de 1852, p. 368"
+    }
+   ]
+  },
+  {
+   "start": "s9",
+   "type": "doc",
+   "src": "assets/g_never.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s9+0.1",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s9+0.1",
+     "text": "« le peuple n’emploie jamais septante »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : J. Palsgrave, 1530, réimpression de 1852, p. 368"
+    }
+   ]
+  },
+  {
+   "start": "s10",
+   "type": "video",
+   "src": "assets/a_pliee.mp4",
+   "elements": []
+  },
+  {
+   "start": "s12",
+   "type": "video",
+   "src": "assets/a_dictee.mp4",
+   "elements": []
+  },
+  {
+   "start": "s22",
+   "type": "doc",
+   "src": "assets/e_6018.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s22/w:écrire",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s22/w:écrire",
+     "text": "« 6018 »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 110,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : P. Barrouillet et al., 2004"
+    }
+   ]
+  },
+  {
+   "start": "s23",
+   "type": "video",
+   "src": "assets/a_faute.mp4",
+   "elements": []
+  },
+  {
+   "start": "s27",
+   "type": "doc",
+   "src": "assets/e_6018.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s27/w:petits",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s27/w:petits",
+     "text": "Moins d’erreurs chez les petits Belges",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : P. Barrouillet et al., 2004"
+    }
+   ]
+  },
+  {
+   "start": "s28",
+   "type": "doc",
+   "src": "assets/i_sept.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Instructions officielles, décembre 1945, brochure Vuibert, p. 45"
+    }
+   ]
+  },
+  {
+   "start": "s30",
+   "type": "doc",
+   "src": "assets/i_dixun.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s31/w:Dixun",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s31/w:Dixun",
+     "text": "« dix-un, au lieu de onze »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Instructions officielles, décembre 1945, brochure Vuibert, p. 45"
+    }
+   ]
+  },
+  {
+   "start": "s33",
+   "type": "video",
+   "src": "assets/a_robot.mp4",
+   "elements": []
+  },
+  {
+   "start": "s35",
+   "type": "doc",
+   "src": "assets/i_theo.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s36/w:noms",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s36/w:noms",
+     "text": "Juste après, dans la même page",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Instructions officielles, décembre 1945, brochure Vuibert, p. 45"
+    }
+   ]
+  },
+  {
+   "start": "s37",
+   "type": "doc",
+   "src": "assets/i_courant.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s37/w:notre",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s37/w:notre",
+     "text": "« notre français courant »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Instructions officielles, décembre 1945, brochure Vuibert, p. 45"
+    }
+   ]
+  },
+  {
+   "start": "s38",
+   "type": "video",
+   "src": "assets/a_velo.mp4",
+   "elements": []
+  },
+  {
+   "start": "s39",
+   "type": "photo",
+   "src": "assets/p_classe.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.38,
+     0.4
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s39/w:maîtres",
+     "text": "COMBIEN DE MAÎTRES ?",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 120,
+     "r": -1.4,
+     "bg": [
+      255,
+      213,
+      74
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Une classe à Épinay, carte ancienne · domaine public"
+    }
+   ]
+  },
+  {
+   "start": "s40",
+   "type": "video",
+   "src": "assets/a_velo.mp4",
+   "debut": 5.46,
+   "elements": []
+  },
+  {
+   "start": "s41",
+   "type": "video",
+   "src": "assets/a_pari.mp4",
+   "elements": []
+  },
+  {
+   "start": "s49",
+   "type": "doc",
+   "src": "assets/a_165.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s49/w:cent",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s49/w:cent",
+     "text": "Octante : aucun de ces 165 Belges",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : M. Avanzi et A. Thibault, revue Langages, 2019"
+    }
+   ]
+  },
+  {
+   "start": "s50",
+   "type": "video",
+   "src": "assets/a_carte80.mp4",
+   "elements": []
+  },
+  {
+   "start": "s52",
+   "type": "video",
+   "src": "assets/a_dizaines.mp4",
+   "analyse": true,
+   "elements": []
+  },
+  {
+   "start": "s54",
+   "type": "video",
+   "src": "assets/a_batons.mp4",
+   "elements": []
+  },
+  {
+   "start": "s56",
+   "type": "video",
+   "src": "assets/a_liste.mp4",
+   "analyse": true,
+   "elements": []
+  },
+  {
+   "start": "s60",
+   "type": "photo",
+   "src": "assets/p_porche.jpg",
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.2
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s60/w:QuinzeVingts",
+     "text": "LES QUINZE-VINGTS",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 120,
+     "r": -1,
+     "bg": [
+      255,
+      213,
+      74
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Hôpital des Quinze-Vingts, Paris · Mbzt, Wikimedia Commons, CC BY-SA 3.0"
+    }
+   ]
+  },
+  {
+   "start": "s61",
+   "type": "photo",
+   "src": "assets/p_q1567.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Les Quinze-Vingts en 1567, carte ancienne · domaine public"
+    }
+   ]
+  },
+  {
+   "start": "s61/w:quinze-0.9",
+   "type": "video",
+   "src": "assets/a_points.mp4",
+   "elements": []
+  },
+  {
+   "start": "s64",
+   "type": "video",
+   "src": "assets/a_gaulois.mp4",
+   "elements": []
+  },
+  {
+   "start": "s65",
+   "type": "doc",
+   "src": "assets/a_tort.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s65/w:tort",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s65/w:tort",
+     "text": "« souvent attribué, à tort »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : M. Avanzi et A. Thibault, revue Langages, 2019"
+    }
+   ]
+  },
+  {
+   "start": "s66",
+   "type": "video",
+   "src": "assets/a_gaulois.mp4",
+   "debut": 4.16,
+   "elements": []
+  },
+  {
+   "start": "s67",
+   "type": "video",
+   "src": "assets/a_pliee.mp4",
+   "debut": 8.3,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s67/w:retournons",
+     "text": "PAS ENCORE !",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 130,
+     "r": -1,
+     "bg": [
+      255,
+      213,
+      74
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s68",
+   "type": "doc",
+   "src": "assets/g_never.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s70",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s70",
+     "text": "1. Le peuple ne dit jamais septante",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : J. Palsgrave, 1530, réimpression de 1852, p. 368"
+    }
+   ]
+  },
+  {
+   "start": "s71",
+   "type": "doc",
+   "src": "assets/g_lerned.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s71/w:savants",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s71/w:savants",
+     "text": "2. Les savants s’en servent",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : J. Palsgrave, 1530, réimpression de 1852, p. 368"
+    }
+   ]
+  },
+  {
+   "start": "s72",
+   "type": "video",
+   "src": "assets/a_latin.mp4",
+   "elements": []
+  },
+  {
+   "start": "s73",
+   "type": "video",
+   "src": "assets/a_livres.mp4",
+   "analyse": true,
+   "elements": []
+  },
+  {
+   "start": "s77",
+   "type": "photo",
+   "src": "assets/p_vaugelas.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s77/w:Vaugelas",
+     "text": "1647",
+     "pos": [
+      330,
+      260
+     ],
+     "size": 170,
+     "r": 1.4,
+     "bg": [
+      255,
+      213,
+      74
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Rue Vaugelas, Paris · Chabe01, Wikimedia Commons, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s77/w:appuie",
+   "type": "doc",
+   "src": "assets/v_dire.png",
+   "largeur": 1500,
+   "hauteur": 760,
+   "dy": -20,
+   "dy_hl": 20,
+   "zoom_hl": 1.08,
+   "entourer": "s77/w:faut",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s77/w:faut",
+     "text": "« Hors de là, il faut toujours dire soixante-dix »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 62,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Vaugelas, Remarques sur la langue françoise, 1647, p. 420"
+    }
+   ]
+  },
+  {
+   "start": "s78",
+   "type": "photo",
+   "src": "assets/p_condorcet.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.3
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s79/w:Condorcet-0.3",
+     "text": "CONDORCET",
+     "pos": [
+      1480,
+      860
+     ],
+     "size": 120,
+     "r": 1.4,
+     "bg": [
+      255,
+      213,
+      74
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Statue de Condorcet, Louvre · Jastrow, Wikimedia Commons, CC BY 3.0"
+    }
+   ]
+  },
+  {
+   "start": "s79/w:invente",
+   "type": "video",
+   "src": "assets/a_duante.mp4",
+   "elements": []
+  },
+  {
+   "start": "s85",
+   "type": "video",
+   "src": "assets/a_ticket.mp4",
+   "elements": []
+  },
+  {
+   "start": "s87",
+   "type": "photo",
+   "src": "assets/p_salon.jpg",
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.35
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s87/w:savants",
+     "text": "UN MOT DE SAVANTS ?",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 120,
+     "r": 1.4,
+     "bg": [
+      255,
+      213,
+      74
+     ]
+    },
+    {
+     "type": "source",
+     "text": "François Debon, L’hôtel de Rambouillet · Wikimedia Commons, CC0"
+    }
+   ]
+  },
+  {
+   "start": "s88",
+   "type": "photo",
+   "src": "assets/p_garlaban.jpg",
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.3
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s88/w:Marcel",
+     "text": "CHEZ MARCEL PAGNOL",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 120,
+     "r": 0.7,
+     "bg": [
+      255,
+      213,
+      74
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Le Garlaban, en Provence · Clementp.fr, Wikimedia Commons, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s89",
+   "type": "doc",
+   "src": "assets/w_pagnol.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s89/w:plus",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s89/w:plus",
+     "text": "Pagnol, Le Château de ma mère",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Wiktionnaire, « septante »"
+    }
+   ]
+  },
+  {
+   "start": "s91",
+   "type": "video",
+   "src": "assets/a_depliee.mp4",
+   "elements": []
+  },
+  {
+   "start": "s95",
+   "type": "photo",
+   "src": "assets/p_sons.jpg",
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.3
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s96",
+     "text": "ILLISIBLE ? ON L’ALLUME",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 110,
+     "r": 0.7,
+     "bg": [
+      255,
+      213,
+      74
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Atlas linguistique de la France, carte 1240 · cartodialect"
+    }
+   ]
+  },
+  {
+   "start": "s96+1.6",
+   "type": "video",
+   "src": "assets/a_carte.mp4",
+   "analyse": true,
+   "debut": 1.6,
+   "elements": []
+  },
+  {
+   "start": "s105",
+   "type": "video",
+   "src": "assets/a_deux.mp4",
+   "elements": []
+  },
+  {
+   "start": "s109",
+   "type": "doc",
+   "src": "assets/a_heredi.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s109/w:hérité",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s109/w:hérité",
+     "text": "En Provence, un mot « héréditaire »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : M. Avanzi et A. Thibault, revue Langages, 2019"
+    }
+   ]
+  },
+  {
+   "start": "s110",
+   "type": "video",
+   "src": "assets/a_frontiere.mp4",
+   "elements": []
+  },
+  {
+   "start": "s113",
+   "type": "video",
+   "src": "assets/a_recul.mp4",
+   "elements": []
+  },
+  {
+   "start": "s114",
+   "type": "video",
+   "src": "assets/a_enfants.mp4",
+   "elements": []
+  },
+  {
+   "start": "s122",
+   "type": "doc",
+   "src": "assets/a_educ.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s122/w:systèmes",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s122/w:systèmes",
+     "text": "La réponse de Mathieu Avanzi",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : M. Avanzi et A. Thibault, revue Langages, 2019"
+    }
+   ]
+  },
+  {
+   "start": "s123",
+   "type": "video",
+   "src": "assets/a_clotures.mp4",
+   "elements": []
+  },
+  {
+   "start": "s124",
+   "type": "doc",
+   "src": "assets/w_tlfi.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Trésor de la langue française (cnrtl.fr), « octante »"
+    }
+   ]
+  },
+  {
+   "start": "s125",
+   "type": "video",
+   "src": "assets/a_annee.mp4",
+   "elements": []
+  },
+  {
+   "start": "s127",
+   "type": "doc",
+   "src": "assets/w_tlfi.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s127/w:instantanément",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s127/w:instantanément",
+     "text": "« on savait instantanément »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Trésor de la langue française (cnrtl.fr), « octante »"
+    }
+   ]
+  },
+  {
+   "start": "s128",
+   "type": "video",
+   "src": "assets/a_colonnes.mp4",
+   "elements": []
+  },
+  {
+   "start": "s131",
+   "type": "doc",
+   "src": "assets/w_tlfi2.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s131+0.2",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s131+0.2",
+     "text": "La Croix, 17-18 novembre 1979",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Trésor de la langue française (cnrtl.fr), « octante »"
+    }
+   ]
+  },
+  {
+   "start": "s132",
+   "type": "video",
+   "src": "assets/a_afrique.mp4",
+   "elements": []
+  },
+  {
+   "start": "s133/w:Constitution",
+   "type": "doc",
+   "src": "assets/s_75.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s133/w:soixantequinze",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s133/w:soixantequinze",
+     "text": "Constitution du Sénégal, article 28",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : version de 2018 (OMS)"
+    }
+   ]
+  },
+  {
+   "start": "s134",
+   "type": "photo",
+   "src": "assets/p_kigali.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s134/w:Rwanda",
+     "text": "AU RWANDA",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 130,
+     "r": 1.4,
+     "bg": [
+      255,
+      213,
+      74
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Marché de Kigali, Rwanda · Katie Taylor, Flickr, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s134/w:Belgique",
+   "type": "doc",
+   "src": "assets/w_rwanda.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.05,
+   "entourer": "s134/w:septante",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Base de données lexicographiques panfrancophone (bdlp.org)"
+    }
+   ]
+  },
+  {
+   "start": "s135",
+   "type": "video",
+   "src": "assets/a_conclusion.mp4",
+   "impact": true,
+   "elements": []
+  },
+  {
+   "start": "s137",
+   "type": "doc",
+   "src": "assets/i_sept.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s138",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s138",
+     "text": "La page du début",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Instructions officielles, décembre 1945, brochure Vuibert, p. 45"
+    }
+   ]
+  },
+  {
+   "start": "s139",
+   "type": "video",
+   "src": "assets/a_rentree.mp4",
+   "elements": []
+  },
+  {
+   "start": "s140",
+   "type": "doc",
+   "src": "assets/w_julien.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s141/w:SaintJulien",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s141/w:SaintJulien",
+     "text": "56 % à Saint-Julien",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : M. Avanzi, francaisdenosregions.com, 2024 (enquête Internet)"
+    }
+   ]
+  },
+  {
+   "start": "s142",
+   "type": "doc",
+   "src": "assets/w_age.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s142/w:âgé",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : M. Avanzi, francaisdenosregions.com, 2024 (enquête Internet)"
+    }
+   ]
+  },
+  {
+   "start": "s143",
+   "type": "video",
+   "src": "assets/a_nombre.mp4",
+   "elements": []
+  },
+  {
+   "start": "s146",
+   "type": "photo",
+   "src": "assets/p_pupitres.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.3,
+     0.6
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s146/w:maître",
+     "text": "TON PREMIER MAÎTRE…",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 110,
+     "r": 1.4,
+     "bg": [
+      255,
+      213,
+      74
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Ancienne classe, Cardaillac (Lot) · Unuaiga, Wikimedia Commons, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s147",
+   "type": "video",
+   "src": "assets/a_fin.mp4",
+   "elements": []
+  }
+ ]
+}

@@ -14,7 +14,7 @@ Notes : contrôle des faits / envie de cliquer, sur 100. Ce sont des avis de rel
 | 16 | Mer 10 février | Tu crois Paris immense ? Pourquoi Toulouse est plus grande | paris | 72 / 72 | à faire |
 | 17 | Sam 13 février | Bretagne, Grande-Bretagne : laquelle a donné son nom à l'autre ? | bretagne | 77 / 65 | à faire |
 | 18 | Mer 17 février | Groenland oui, Monaco non : où peut-on monétiser sa chaîne YouTube ? | youtube_pays | 73 au premier contrôle | à faire ; liste à recompter la veille |
-| 19 | Sam 20 février | Pourquoi tu dis soixante-dix, et pas septante ? | septante | 80 / 70 | à faire |
+| 19 | Sam 20 février | Pourquoi tu dis soixante-dix, et pas septante ? | septante | 80 / 70 | **prête** (27 décembre) : `C19_septante/`, miniature 8,7, à programmer |
 | 20 | Mer 24 février | Pourquoi le Japon a deux électricités ? | japon | contrôlé au 1er cabinet / 72 | à faire |
 | 21 | Sam 27 février | Madagascar est en Afrique. Sa langue, d'Asie. Pourquoi ? | madagascar | 71 / 71 | à faire |
 | 22 | Mer 3 mars | **LIBRE** : suite de la vidéo qui marche le mieux (secours : La France a un jumeau à l'autre bout du monde) | jumeau | secours : 66 | à choisir vers le 20 février avec les chiffres de Studio (accord du créateur, 27 décembre) |

@@ -1,0 +1,14 @@
+assets/m*.mp4
+assets/a_*.mp4
+cache_voix/
+voice.wav
+mix*.wav
+video.mp4
+apercus/
+troncon_*
+kit/
+C19*.mp4
+anim/ardoise.png
+anim/cahier.png
+anim/papier.png
+*.pyc
