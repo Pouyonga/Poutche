@@ -1,0 +1,3500 @@
+{
+ "accent": [
+  255,
+  210,
+  63
+ ],
+ "fond": [
+  12,
+  80,
+  100
+ ],
+ "rendu": {
+  "sat": 1.05,
+  "con": 1.03,
+  "bri": 1.0
+ },
+ "vignette": 60,
+ "grain": 0.015,
+ "fondu": 0.2,
+ "musique": {
+  "serie": 3,
+  "plan": [
+   [
+    0,
+    "tension"
+   ],
+   [
+    "s17",
+    "enquete"
+   ],
+   [
+    "s53",
+    "tension"
+   ],
+   [
+    "s67",
+    "enquete"
+   ],
+   [
+    "s78",
+    "tension"
+   ],
+   [
+    "s99",
+    "enquete"
+   ],
+   [
+    "s134",
+    "tension"
+   ],
+   [
+    "s149",
+    "enquete"
+   ],
+   [
+    "s176",
+    "enquete"
+   ],
+   [
+    "s199",
+    "conclusion"
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "start": "s0",
+   "type": "video",
+   "src": "assets/a_ouverture.mp4",
+   "elements": []
+  },
+  {
+   "start": "s4",
+   "type": "doc",
+   "src": "assets/d_budget.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.3,
+   "entourer": "s5+0.3",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s5+0.3",
+     "text": "« bougette : petit sac de cuir »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : CNRTL (CNRS), Trésor de la langue française"
+    }
+   ]
+  },
+  {
+   "start": "s5/w:petit-0.1",
+   "type": "photo",
+   "src": "assets/p_bourse.jpg",
+   "zoom": [
+    1.25,
+    1.4
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s5/w:petit",
+     "text": "BOUGETTE",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Bourse, XVIIe siècle · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s6",
+   "type": "photo",
+   "src": "assets/p_tennis.jpg",
+   "zoom": [
+    1.5,
+    2.0
+   ],
+   "centre": [
+    [
+     0.5,
+     0.35
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Une joueuse de tennis, 1891 · Otto H. Bacher · Cleveland Museum of Art"
+    }
+   ]
+  },
+  {
+   "start": "s7",
+   "type": "doc",
+   "src": "assets/d_tennis.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.3,
+   "entourer": "s7+0.5",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : CNRTL (CNRS), Trésor de la langue française"
+    }
+   ]
+  },
+  {
+   "start": "s8",
+   "type": "photo",
+   "src": "assets/p_serment.jpg",
+   "zoom": [
+    1.2,
+    1.35
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s8",
+     "text": "« TENEZ ! »",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 190,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Étude pour le Serment du Jeu de paume · Jean-Pierre Norblin de la Gourdaine · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s10",
+   "type": "video",
+   "src": "assets/a_question.mp4",
+   "elements": []
+  },
+  {
+   "start": "s11",
+   "type": "doc",
+   "src": "assets/d_quart.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.15,
+   "entourer": "s11/w:plus",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s11/w:plus",
+     "text": "28 % des mots : plus d’un sur quatre",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (en anglais), étude de Finkenstaedt et Wolff, 1973"
+    }
+   ]
+  },
+  {
+   "start": "s12",
+   "type": "photo",
+   "src": "assets/p_bataille.jpg",
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s12/w:Guillaume",
+     "text": "GUILLAUME, 1066",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 140,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Bataille d’Héraclius, vers 1470 · Netherlandish · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s13",
+   "type": "video",
+   "src": "assets/m21612.mp4",
+   "assombrir": 0.4,
+   "debut": 1,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s13",
+     "text": "Sauf que…",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 150,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s14",
+   "type": "photo",
+   "src": "assets/p_manuscrit.jpg",
+   "zoom": [
+    2.0,
+    2.4
+   ],
+   "centre": [
+    [
+     0.5,
+     0.3
+    ],
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "assombrir": 0.35,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s14/w:dates",
+     "text": "les dates ne collent pas",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Livre d’heures, vers 1430 · Master of Guillebert de Mets · Cleveland Museum of Art"
+    }
+   ]
+  },
+  {
+   "start": "s15",
+   "type": "video",
+   "src": "assets/m3826.mp4",
+   "assombrir": 0.25,
+   "debut": 3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s15/w:trois",
+     "text": "300 ans",
+     "pos": [
+      960,
+      480
+     ],
+     "size": 230,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s15/w:après",
+     "text": "après lui !",
+     "pos": [
+      960,
+      680
+     ],
+     "size": 130,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s16",
+   "type": "photo",
+   "src": "assets/p_fou.jpg",
+   "zoom": [
+    1.1,
+    1.35
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.7,
+     0.4
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s16/w:bizarre",
+     "text": "une raison… bizarre",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Le Fou et la Folle · Hans Sebald Beham · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s17",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s17+0.05",
+     "pos": [
+      560,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s19",
+     "pos": [
+      1340,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "texte",
+     "at": "s18",
+     "text": "Lou",
+     "pos": [
+      560,
+      150
+     ],
+     "size": 70,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s19",
+     "text": "Globi",
+     "pos": [
+      1340,
+      300
+     ],
+     "size": 70,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s20",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "etapes",
+     "at": "s20",
+     "y": 330,
+     "items": [
+      {
+       "text": "3 mots anglais",
+       "at": "s20+0.2",
+       "n": "1"
+      },
+      {
+       "text": "2 viennent du français",
+       "at": "s21",
+       "n": "2"
+      },
+      {
+       "text": "1 intrus à trouver",
+       "at": "s22",
+       "n": "3"
+      },
+      {
+       "text": "3 secondes !",
+       "at": "s23",
+       "n": "4"
+      }
+     ]
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s20+0.1",
+     "pos": [
+      1600,
+      980
+     ],
+     "hauteur": 420,
+     "phase": 1.3
+    }
+   ]
+  },
+  {
+   "start": "s24",
+   "type": "video",
+   "src": "assets/a_jeu1.mp4",
+   "elements": []
+  },
+  {
+   "start": "s30",
+   "type": "photo",
+   "src": "assets/p_viking.jpg",
+   "zoom": [
+    1.4,
+    1.75
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.4
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s30/w:Vikings",
+     "text": "les VIKINGS",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Tête de dragon, XIIe siècle · Cleveland Museum of Art"
+    }
+   ]
+  },
+  {
+   "start": "s31",
+   "type": "photo",
+   "src": "assets/p_noble.jpg",
+   "zoom": [
+    1.0,
+    1.25
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.3,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s31/w:moneie",
+     "text": "moneie → money",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Noble d’or de Richard II, XIVe siècle · Cleveland Museum of Art"
+    }
+   ]
+  },
+  {
+   "start": "s32",
+   "type": "photo",
+   "src": "assets/p_champi.jpg",
+   "zoom": [
+    1.5,
+    1.8
+   ],
+   "centre": [
+    [
+     0.35,
+     0.7
+    ],
+    [
+     0.25,
+     0.8
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s33/w:mousseron",
+     "text": "MOUSSERON",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 140,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Nature morte de cuisine · Paolo Antonio Barbieri · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s34",
+   "type": "doc",
+   "src": "assets/d_mushroom.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.3,
+   "entourer": "s34+0.5",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s34+0.5",
+     "text": "« musheron, musseron »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Merriam-Webster (dictionnaire américain)"
+    }
+   ]
+  },
+  {
+   "start": "s35",
+   "type": "video",
+   "src": "assets/a_mousseron.mp4",
+   "elements": []
+  },
+  {
+   "start": "s38",
+   "type": "video",
+   "src": "assets/a_jeu2.mp4",
+   "elements": []
+  },
+  {
+   "start": "s43",
+   "type": "doc",
+   "src": "assets/d_house.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.3,
+   "entourer": "s43+0.4",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s43+0.4",
+     "text": "vieil anglais « hūs »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Merriam-Webster (dictionnaire américain)"
+    }
+   ]
+  },
+  {
+   "start": "s44",
+   "type": "photo",
+   "src": "assets/p_ecureuil.jpg",
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.25,
+     0.45
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s44/w:escurel",
+     "text": "ESCUREL",
+     "pos": [
+      1250,
+      865
+     ],
+     "size": 150,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Psautier, vers 1524 · Cleveland Museum of Art"
+    }
+   ]
+  },
+  {
+   "start": "s44/w:lécureuil",
+   "type": "doc",
+   "src": "assets/d_squirrel.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.3,
+   "entourer": "s44/w:lécureuil+0.3",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s44/w:lécureuil+0.3",
+     "text": "« escurel, esquirel »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Merriam-Webster (dictionnaire américain)"
+    }
+   ]
+  },
+  {
+   "start": "s45",
+   "type": "doc",
+   "src": "assets/d_curfew.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.05,
+   "entourer": "s45+0.6",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Merriam-Webster (dictionnaire américain)"
+    }
+   ]
+  },
+  {
+   "start": "s47-0.4",
+   "type": "video",
+   "src": "assets/a_couvrefeu.mp4",
+   "elements": []
+  },
+  {
+   "start": "s49",
+   "type": "photo",
+   "src": "assets/p_page.jpg",
+   "zoom": [
+    1.6,
+    2.1
+   ],
+   "centre": [
+    [
+     0.5,
+     0.3
+    ],
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "assombrir": 0.35,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s49/w:signal",
+     "text": "un signal, le soir",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Page de manuscrit, vers 1450 · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s50",
+   "type": "photo",
+   "src": "assets/p_foyer.jpg",
+   "zoom": [
+    1.1,
+    1.5
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.58,
+     0.62
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s50/w:couvrir",
+     "text": "couvrir le feu",
+     "pos": [
+      960,
+      150
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "L’Aube et le Couchant · Henry Peach Robinson · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s51",
+   "type": "photo",
+   "src": "assets/p_chateau.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.4,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s51/w:feu",
+     "text": "le feu a disparu",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 110,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s52",
+     "text": "le mot est resté",
+     "pos": [
+      960,
+      590
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Château de Kenilworth · Adolphe Braun · Cleveland Museum of Art"
+    }
+   ]
+  },
+  {
+   "start": "s53",
+   "type": "video",
+   "src": "assets/a_jeu3.mp4",
+   "elements": []
+  },
+  {
+   "start": "s59",
+   "type": "video",
+   "src": "assets/a_mortgage.mp4",
+   "elements": []
+  },
+  {
+   "start": "s61",
+   "type": "doc",
+   "src": "assets/d_mortgage.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.3,
+   "entourer": "s61+0.3",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s61+0.3",
+     "text": "« mort » + « gage »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Merriam-Webster (dictionnaire américain)"
+    }
+   ]
+  },
+  {
+   "start": "s62",
+   "type": "photo",
+   "src": "assets/p_secours.jpg",
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.42,
+     0.55
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s63/w:Rien",
+     "text": "le mois de mai ? Non.",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 110,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Photo : NASA. Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s64",
+   "type": "video",
+   "src": "assets/a_mayday.mp4",
+   "elements": []
+  },
+  {
+   "start": "s65",
+   "type": "photo",
+   "src": "assets/p_pilote.jpg",
+   "zoom": [
+    1.0,
+    1.25
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.55,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Photo : NASA. Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s65/w:danger",
+   "type": "doc",
+   "src": "assets/d_mayday.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.15,
+   "entourer": "s65/w:appelle",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s65/w:appelle",
+     "text": "« venez m’aider »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Merriam-Webster (dictionnaire américain)"
+    }
+   ]
+  },
+  {
+   "start": "s67",
+   "type": "video",
+   "src": "assets/m4601.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s67",
+     "text": "3 sur 3 ?",
+     "pos": [
+      960,
+      880
+     ],
+     "size": 150,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s69",
+   "type": "video",
+   "src": "assets/m50177.mp4",
+   "assombrir": 0.3,
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s69/w:laller-retour",
+     "text": "L’ALLER-RETOUR",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 170,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s70",
+   "type": "photo",
+   "src": "assets/p_manche.jpg",
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "centre": [
+    [
+     0.4,
+     0.6
+    ],
+    [
+     0.55,
+     0.65
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s70/w:partent",
+     "text": "ils partent…",
+     "pos": [
+      700,
+      250
+     ],
+     "size": 100,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s70/w:reviennent",
+     "text": "et reviennent déguisés !",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Barques fuyant devant l’orage · Jules Dupré · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s71",
+   "type": "video",
+   "src": "assets/a_retour.mp4",
+   "elements": []
+  },
+  {
+   "start": "s74",
+   "type": "photo",
+   "src": "assets/p_journal.jpg",
+   "zoom": [
+    1.6,
+    2.0
+   ],
+   "centre": [
+    [
+     0.5,
+     0.4
+    ],
+    [
+     0.47,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s74/w:journal",
+     "text": "Paris, 1798",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 120,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "La Lecture · Édouard Manet · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s75",
+   "type": "photo",
+   "src": "assets/p_proces2.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.6,
+     0.45
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s75/w:budget",
+     "text": "« budget »",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 130,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Le Procès de Pierrot · Jehan Georges Vibert · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s76",
+   "type": "doc",
+   "src": "assets/d_barbarie.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.35,
+   "entourer": "s76/w:Quelle",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s76/w:Quelle",
+     "text": "« Quelle barbarie ! »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 60
+    },
+    {
+     "type": "source",
+     "text": "Source : CNRTL (CNRS), Trésor de la langue française, journal « Clef du Cabinet », 1798"
+    }
+   ]
+  },
+  {
+   "start": "s78",
+   "type": "video",
+   "src": "assets/m21621.mp4",
+   "assombrir": 0.4,
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s79/w:coupable",
+     "text": "Qui est le coupable ?",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 140,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s81",
+   "type": "photo",
+   "src": "assets/p_chevalier.jpg",
+   "zoom": [
+    1.7,
+    2.1
+   ],
+   "centre": [
+    [
+     0.5,
+     0.35
+    ],
+    [
+     0.5,
+     0.4
+    ]
+   ],
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s81+0.1",
+     "kicker": "Suspect n° 1",
+     "title": "Guillaume de Normandie"
+    },
+    {
+     "type": "source",
+     "text": "Armure d’homme et de cheval, vers 1575 · Cleveland Museum of Art"
+    }
+   ]
+  },
+  {
+   "start": "s82",
+   "type": "video",
+   "src": "assets/a_invasion.mp4",
+   "elements": []
+  },
+  {
+   "start": "s84",
+   "type": "photo",
+   "src": "assets/p_leopard.jpg",
+   "zoom": [
+    1.3,
+    1.55
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s84/w:roi",
+     "text": "ROI D’ANGLETERRE",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Léopard d’or d’Édouard III, XIVe siècle · Cleveland Museum of Art"
+    }
+   ]
+  },
+  {
+   "start": "s85",
+   "type": "doc",
+   "src": "assets/d_normands.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s85/w:Normands",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s85/w:Normands",
+     "text": "« presque tous les postes de pouvoir »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Merriam-Webster (dictionnaire américain), « How English Got Frenchified »"
+    }
+   ]
+  },
+  {
+   "start": "s86",
+   "type": "photo",
+   "src": "assets/p_juges.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.2,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s86/w:là-haut",
+     "text": "EN HAUT : FRANÇAIS",
+     "pos": [
+      960,
+      150
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Les Trois Juges · Honoré-Victorin Daumier · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s87",
+   "type": "photo",
+   "src": "assets/p_paysans.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s87",
+     "text": "EN BAS : ANGLAIS",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Paysans allant travailler · Jean François Millet · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s88",
+   "type": "photo",
+   "src": "assets/p_festin2.jpg",
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s88/w:accent",
+     "text": "leur accent !",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Le Repas chez Simon · El Greco · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s89",
+   "type": "video",
+   "src": "assets/a_gw.mp4",
+   "elements": []
+  },
+  {
+   "start": "s99",
+   "type": "video",
+   "src": "assets/m21626.mp4",
+   "assombrir": 0.4,
+   "debut": 2,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s99/w:Affaire",
+     "text": "Affaire classée ?",
+     "pos": [
+      960,
+      470
+     ],
+     "size": 130,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s100",
+     "text": "PAS SI VITE !",
+     "pos": [
+      960,
+      640
+     ],
+     "size": 150,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s102",
+   "type": "video",
+   "src": "assets/a_cent.mp4",
+   "elements": []
+  },
+  {
+   "start": "s106",
+   "type": "doc",
+   "src": "assets/d_cent.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s106+0.4",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s106+0.4",
+     "text": "tous, sauf 4 : just, people, use, because",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (en anglais), d’après Robert McCrum"
+    }
+   ]
+  },
+  {
+   "start": "s107",
+   "type": "video",
+   "src": "assets/a_cent2.mp4",
+   "elements": []
+  },
+  {
+   "start": "s108",
+   "type": "photo",
+   "src": "assets/p_village.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s108/w:tous",
+     "text": "les mots de tous les jours",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 100,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Fête de village · David Teniers · Cleveland Museum of Art"
+    }
+   ]
+  },
+  {
+   "start": "s109",
+   "type": "doc",
+   "src": "assets/d_moitie.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s109/w:cent",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s109/w:cent",
+     "text": "100 mots = environ la moitié de l’anglais écrit",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (en anglais), « The Reading Teacher’s Book of Lists »"
+    }
+   ]
+  },
+  {
+   "start": "s110",
+   "type": "photo",
+   "src": "assets/p_maisons.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.35,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s110/w:murs",
+     "text": "Les murs : anglais",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 130,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Maisons de Nouvelle-Angleterre · Childe Hassam · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s111",
+   "type": "photo",
+   "src": "assets/p_salon.jpg",
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.25,
+     0.65
+    ]
+   ],
+   "assombrir": 0.2,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s111/w:placards",
+     "text": "Les placards : français !",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Salle à manger anglaise (maquette) · Narcissa Thorne · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s112",
+   "type": "photo",
+   "src": "assets/p_moisson.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s112+0.1",
+     "kicker": "Indice n° 1",
+     "title": "Le peuple parle toujours anglais"
+    },
+    {
+     "type": "source",
+     "text": "Les Moissonneurs · Léon Augustin Lhermitte · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s113",
+   "type": "video",
+   "src": "assets/m3826.mp4",
+   "assombrir": 0.45,
+   "debut": 11,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s114/w:comment",
+     "text": "Comment sont-ils entrés ?",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s115",
+   "type": "video",
+   "src": "assets/m4613.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s115/w:tout",
+     "text": "la réponse que tout le monde raconte",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 84,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s116",
+   "type": "photo",
+   "src": "assets/p_cochons.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.5
+    ]
+   ],
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s116/w:suspect",
+     "kicker": "Suspect n° 2",
+     "title": "Le cochon"
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s116+0.3",
+     "pos": [
+      1600,
+      780
+     ],
+     "hauteur": 420,
+     "phase": 1.3
+    },
+    {
+     "type": "source",
+     "text": "Étude de cochons · Alexandre Gabriel Decamps · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s117",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s117+0.1",
+     "kicker": "Ce que tout le monde raconte",
+     "title": "Chacun son mot",
+     "hauteur": 210,
+     "y": 460,
+     "taille": 84,
+     "premiere": 0.36,
+     "colonnes": [
+      "",
+      "Vivant",
+      "Dans l’assiette"
+     ],
+     "lignes": [
+      {
+       "at": "s117+0.4",
+       "cells": [
+        "Le cochon",
+        "pig",
+        "pork"
+       ]
+      },
+      {
+       "at": "s119",
+       "cells": [
+        "La vache",
+        "cow",
+        "beef"
+       ],
+       "fort": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s121",
+   "type": "photo",
+   "src": "assets/p_roastbeef.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s121/w:parfaite",
+     "text": "Parfait, non ?",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 110,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Le Rosbif de la vieille Angleterre, 1748 · William Hogarth · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s122",
+   "type": "photo",
+   "src": "assets/p_mouton.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s122/w:gardent",
+     "text": "eux gardent…",
+     "pos": [
+      960,
+      150
+     ],
+     "size": 120,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "La Route du marché · Constant Troyon · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s123",
+   "type": "photo",
+   "src": "assets/p_festin.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s123/w:mangent",
+     "text": "eux mangent !",
+     "pos": [
+      960,
+      150
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Nature morte · Pieter Claesz · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s125",
+   "type": "photo",
+   "src": "assets/p_fou.jpg",
+   "zoom": [
+    1.2,
+    1.5
+   ],
+   "centre": [
+    [
+     0.65,
+     0.4
+    ],
+    [
+     0.72,
+     0.35
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s126",
+     "text": "UN BOUFFON",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 170,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Le Fou et la Folle · Hans Sebald Beham · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s127",
+   "type": "doc",
+   "src": "assets/d_ivanhoe.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.15,
+   "entourer": "s128",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s128",
+     "text": "Ivanhoé, 1819, chapitre 1",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Projet Gutenberg, « Ivanhoe » de Walter Scott"
+    }
+   ]
+  },
+  {
+   "start": "s130",
+   "type": "photo",
+   "src": "assets/p_vache.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.4,
+     0.45
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s130/w:vrai",
+     "text": "origine française : vrai",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 110,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Étude de vache · Emile van Marcke de Lummen · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s131",
+   "type": "doc",
+   "src": "assets/d_beef.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.15,
+   "entourer": "s131/w:lanimal",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s131/w:lanimal",
+     "text": "« un bœuf, une vache ou un taureau adulte »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Merriam-Webster (dictionnaire américain)"
+    }
+   ]
+  },
+  {
+   "start": "s132",
+   "type": "doc",
+   "src": "assets/d_mutton.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.3,
+   "entourer": "s132+0.3",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s132+0.3",
+     "text": "« ram, sheep » : l’animal aussi",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Merriam-Webster (dictionnaire américain)"
+    }
+   ]
+  },
+  {
+   "start": "s133",
+   "type": "photo",
+   "src": "assets/p_fete.jpg",
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.35,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s133/w:bien",
+     "text": "venue bien plus tard",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Étal de marché · Frans Snyders · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s134",
+   "type": "video",
+   "src": "assets/m21589.mp4",
+   "assombrir": 0.4,
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s134/w:étrange",
+     "text": "LE PLUS ÉTRANGE",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 160,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s135",
+   "type": "doc",
+   "src": "assets/d_poignee.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s135/w:textes",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s135/w:textes",
+     "text": "« à peine une poignée »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Oxford English Dictionary (oed.com)"
+    }
+   ]
+  },
+  {
+   "start": "s136",
+   "type": "video",
+   "src": "assets/a_avant.mp4",
+   "elements": []
+  },
+  {
+   "start": "s139",
+   "type": "doc",
+   "src": "assets/d_elite.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s139+0.8",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s139+0.8",
+     "text": "L’élite parle français",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Oxford English Dictionary (oed.com)"
+    }
+   ]
+  },
+  {
+   "start": "s140",
+   "type": "photo",
+   "src": "assets/p_ciel.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.25,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s140/w:côté",
+     "text": "à côté…",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 130,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s141",
+     "text": "pas dedans !",
+     "pos": [
+      960,
+      610
+     ],
+     "size": 150,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Hampstead · John Constable · Cleveland Museum of Art"
+    }
+   ]
+  },
+  {
+   "start": "s142",
+   "type": "video",
+   "src": "assets/a_deluge.mp4",
+   "elements": []
+  },
+  {
+   "start": "s144",
+   "type": "doc",
+   "src": "assets/d_pic.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s144+0.5",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s144+0.5",
+     "text": "Le plus grand pic : vers 1400",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Oxford English Dictionary (oed.com)"
+    }
+   ]
+  },
+  {
+   "start": "s145",
+   "type": "photo",
+   "src": "assets/p_bataille.jpg",
+   "zoom": [
+    1.5,
+    1.2
+   ],
+   "centre": [
+    [
+     0.4,
+     0.4
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.35,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s145",
+     "text": "Une invasion ?",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 130,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s146",
+     "text": "Un roi français ?",
+     "pos": [
+      960,
+      610
+     ],
+     "size": 130,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Bataille d’Héraclius, vers 1470 · Netherlandish · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s147",
+   "type": "video",
+   "src": "assets/m21617.mp4",
+   "assombrir": 0.4,
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s147",
+     "text": "NON.",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 220,
+     "color": "rouge",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s148",
+     "text": "Exactement le contraire",
+     "pos": [
+      960,
+      680
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s149",
+   "type": "photo",
+   "src": "assets/p_proces.jpg",
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s149+0.1",
+     "kicker": "1362",
+     "title": "Une loi au Parlement anglais"
+    },
+    {
+     "type": "source",
+     "text": "Pierrot au tribunal · Thomas Couture · Cleveland Museum of Art"
+    }
+   ]
+  },
+  {
+   "start": "s150/w:tribunaux",
+   "type": "doc",
+   "src": "assets/d_loi.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s151-0.6",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s151-0.6",
+     "text": "« largement inconnu du peuple »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (en anglais), « Pleading in English Act 1362 »"
+    }
+   ]
+  },
+  {
+   "start": "s152",
+   "type": "photo",
+   "src": "assets/p_proces2.jpg",
+   "zoom": [
+    1.35,
+    1.1
+   ],
+   "centre": [
+    [
+     0.7,
+     0.4
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s152/w:taccuse",
+     "text": "On t’accuse… de quoi ?",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Le Procès de Pierrot · Jehan Georges Vibert · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s153",
+   "type": "photo",
+   "src": "assets/p_page.jpg",
+   "zoom": [
+    1.9,
+    1.5
+   ],
+   "centre": [
+    [
+     0.5,
+     0.35
+    ],
+    [
+     0.5,
+     0.4
+    ]
+   ],
+   "assombrir": 0.35,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s153/w:anglais",
+     "text": "Au tribunal : en anglais",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Page de manuscrit, vers 1450 · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s154",
+   "type": "doc",
+   "src": "assets/d_loifr.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.3,
+   "entourer": "s155",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s155",
+     "text": "« Et pourtant, elle le dit en français »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Ursula Schaefer, 2017, citée par le blog de l’université Keio"
+    }
+   ]
+  },
+  {
+   "start": "s156",
+   "type": "photo",
+   "src": "assets/p_noble.jpg",
+   "zoom": [
+    1.5,
+    1.7
+   ],
+   "centre": [
+    [
+     0.28,
+     0.5
+    ],
+    [
+     0.25,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s156+0.1",
+     "kicker": "1399",
+     "title": "Henri IV, roi d’Angleterre"
+    },
+    {
+     "type": "source",
+     "text": "Noble d’or de Richard II, XIVe siècle · Cleveland Museum of Art"
+    }
+   ]
+  },
+  {
+   "start": "s158",
+   "type": "doc",
+   "src": "assets/d_henri.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.15,
+   "entourer": "s158+0.5",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s158+0.5",
+     "text": "Sa langue maternelle : l’anglais",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (en anglais), « Henry IV of England »"
+    }
+   ]
+  },
+  {
+   "start": "s159",
+   "type": "photo",
+   "src": "assets/p_leopard.jpg",
+   "zoom": [
+    1.8,
+    1.4
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s159/w:trois",
+     "text": "plus de 300 ans !",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 140,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Léopard d’or d’Édouard III, XIVe siècle · Cleveland Museum of Art"
+    }
+   ]
+  },
+  {
+   "start": "s160",
+   "type": "fond",
+   "impact": true,
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s160+0.05",
+     "pos": [
+      1560,
+      1090
+     ],
+     "hauteur": 860,
+     "parle": true
+    },
+    {
+     "type": "etapes",
+     "at": "s161",
+     "y": 400,
+     "items": [
+      {
+       "text": "Les puissants arrêtent le français…",
+       "at": "s161+0.1",
+       "n": "→"
+      },
+      {
+       "text": "… et l’anglais se remplit de français !",
+       "at": "s162/w:arrêté",
+       "n": "!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s163",
+   "type": "photo",
+   "src": "assets/p_demenage.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s163/w:déménagement",
+     "text": "UN DÉMÉNAGEMENT",
+     "pos": [
+      960,
+      150
+     ],
+     "size": 140,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Les Déménagements, 1822 · Louis-Léopold Boilly · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s165",
+   "type": "photo",
+   "src": "assets/p_demenage.jpg",
+   "zoom": [
+    1.5,
+    2.0
+   ],
+   "centre": [
+    [
+     0.4,
+     0.6
+    ],
+    [
+     0.5,
+     0.65
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s166/w:meubles",
+     "text": "ils emportent leurs meubles",
+     "pos": [
+      960,
+      150
+     ],
+     "size": 100,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Les Déménagements, 1822 · Louis-Léopold Boilly · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s167",
+   "type": "doc",
+   "src": "assets/d_domaines.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.15,
+   "entourer": "s167/w:justice",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s167/w:justice",
+     "text": "droit, gouvernement, affaires, religion",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Oxford English Dictionary (oed.com)"
+    }
+   ]
+  },
+  {
+   "start": "s168",
+   "type": "video",
+   "src": "assets/a_cartons.mp4",
+   "elements": []
+  },
+  {
+   "start": "s173",
+   "type": "video",
+   "src": "assets/m4027.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s174/w:Dakar",
+     "text": "Dakar · Abidjan · Paris",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s174/w:commences",
+   "type": "photo",
+   "src": "assets/p_fete.jpg",
+   "zoom": [
+    1.3,
+    1.1
+   ],
+   "centre": [
+    [
+     0.6,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s175/w:prends",
+     "text": "un mot dans l’autre !",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Étal de marché · Frans Snyders · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s176",
+   "type": "video",
+   "src": "assets/m4510.mp4",
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s176/w:astuce",
+     "kicker": "L’astuce",
+     "title": "Pour tes cours d’anglais"
+    },
+    {
+     "type": "source",
+     "text": "Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s177",
+   "type": "doc",
+   "src": "assets/d_chic.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s177/w:deux",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s177/w:deux",
+     "text": "« souvent, les mots les plus chics »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Merriam-Webster (dictionnaire américain), « How English Got Frenchified »"
+    }
+   ]
+  },
+  {
+   "start": "s180",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s180+0.1",
+     "kicker": "Deux mots pour la même chose",
+     "title": "Le simple et le chic",
+     "hauteur": 210,
+     "y": 460,
+     "taille": 84,
+     "premiere": 0.36,
+     "colonnes": [
+      "",
+      "Simple",
+      "Chic"
+     ],
+     "lignes": [
+      {
+       "at": "s181",
+       "cells": [
+        "Commencer",
+        "begin",
+        "commence"
+       ]
+      },
+      {
+       "at": "s184",
+       "cells": [
+        "La maison",
+        "house",
+        "mansion"
+       ],
+       "fort": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s185",
+   "type": "photo",
+   "src": "assets/p_manoir.jpg",
+   "zoom": [
+    1.35,
+    1.0
+   ],
+   "centre": [
+    [
+     0.4,
+     0.4
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s186",
+     "text": "MANSION",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 190,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Une famille à Gisburne Park · Arthur Devis · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s188",
+   "type": "video",
+   "src": "assets/m21618.mp4",
+   "assombrir": 0.35,
+   "debut": 2,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s188/w:traduire",
+     "text": "rien à traduire !",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 140,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s189",
+   "type": "photo",
+   "src": "assets/p_festin.jpg",
+   "zoom": [
+    1.5,
+    1.6
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.25,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s189",
+     "text": "TABLE",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 260,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Nature morte · Pieter Claesz · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s190",
+   "type": "video",
+   "src": "assets/m10435.mp4",
+   "assombrir": 0.25,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s190",
+     "text": "ORANGE",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 260,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s191",
+   "type": "photo",
+   "src": "assets/p_village.jpg",
+   "zoom": [
+    1.5,
+    1.6
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.25,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s191",
+     "text": "VILLAGE",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 260,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Fête de village · David Teniers · Cleveland Museum of Art"
+    }
+   ]
+  },
+  {
+   "start": "s192",
+   "type": "photo",
+   "src": "assets/p_foret.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.25,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s192",
+     "text": "FOREST",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 260,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Paysage à Chailly · Frédéric Bazille · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s193",
+   "type": "photo",
+   "src": "assets/p_fruit.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s193",
+     "text": "FRUIT",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 200,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Fraises, noix et fruits, 1822 · Raphaelle Peale · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s195",
+   "type": "video",
+   "src": "assets/m4601.mp4",
+   "debut": 4,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s195/w:laccent",
+     "text": "mot français + accent anglais",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 96,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s196",
+   "type": "video",
+   "src": "assets/m21589.mp4",
+   "assombrir": 0.4,
+   "debut": 6,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s197/w:library",
+     "text": "LIBRARY",
+     "pos": [
+      960,
+      400
+     ],
+     "size": 170,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s197/w:librairie",
+     "text": "librairie : non !",
+     "pos": [
+      960,
+      580
+     ],
+     "size": 110,
+     "color": "rouge",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s198",
+     "text": "bibliothèque !",
+     "pos": [
+      960,
+      730
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s199",
+   "type": "photo",
+   "src": "assets/p_londres.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s199/w:jamais",
+     "text": "le français n’est jamais parti",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Waterloo Bridge · Claude Monet · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s200",
+   "type": "photo",
+   "src": "assets/p_parlement.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.45
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s200/w:Parlement",
+     "text": "Le Parlement de Londres",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 110,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Le Parlement de Londres · Claude Monet · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s201",
+   "type": "doc",
+   "src": "assets/d_leroy.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s201/w:approuve",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s201/w:approuve",
+     "text": "« une phrase en français normand »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (en anglais), « Le Roy le veult »"
+    }
+   ]
+  },
+  {
+   "start": "s201/w:Roy-0.6",
+   "type": "photo",
+   "src": "assets/p_parlement.jpg",
+   "zoom": [
+    1.3,
+    1.45
+   ],
+   "centre": [
+    [
+     0.45,
+     0.45
+    ],
+    [
+     0.45,
+     0.4
+    ]
+   ],
+   "assombrir": 0.35,
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s201/w:Roy-0.1",
+     "text": "« Le Roy le veult »",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 170,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Le Parlement de Londres · Claude Monet · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s203",
+   "type": "doc",
+   "src": "assets/d_devise.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.5,
+   "entourer": "s204",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s204",
+     "text": "« Dieu et mon droit »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 64
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (en anglais), armoiries royales"
+    }
+   ]
+  },
+  {
+   "start": "s206",
+   "type": "video",
+   "src": "assets/a_conclusion.mp4",
+   "elements": []
+  },
+  {
+   "start": "s209",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s209+0.02",
+     "pos": [
+      560,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s209+0.1",
+     "pos": [
+      1340,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "texte",
+     "at": "s209/w:surpris",
+     "text": "Quel mot t’a surpris ?",
+     "pos": [
+      960,
+      130
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s210/w:mot",
+     "text": "+ un mot de ta langue !",
+     "pos": [
+      1290,
+      985
+     ],
+     "size": 84,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  }
+ ]
+}

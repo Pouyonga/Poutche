@@ -213,12 +213,12 @@ def el_soustitres(lay, e, t):
         return
 def el_tableau(lay, e, t):
     """tableau comparatif : les lignes arrivent une à une, "fort": true met la ligne en ambre"""
-    d = ImageDraw.Draw(lay); a0 = R(e['at']); x0, x1 = e.get('x', [160, W - 160]); y = e.get('y', 400); hl = e.get('hauteur', 104)
+    d = ImageDraw.Draw(lay); a0 = R(e['at']); x0, x1 = e.get('x', [160, W - 160]); y = e.get('y', 400); hl = e.get('hauteur', 104); tc = e.get('taille', 42)   # taille : corps des cellules
     put(lay, e.get('kicker', ''), (x0, 190), 'kicker', 32, 'ambre', 'lm', ap(t, a0), 6)
     put(lay, e.get('title', ''), (x0, 252), 'bold', 54, 'blanc', 'lm', ap(t, a0 + .15))
     n = len(e['colonnes']); w0 = e.get('premiere', .4) * (x1 - x0)
     def bord(j): return x0 + 24 if j == 0 else x0 + w0 + (x1 - x0 - w0) * j / (n - 1) - 24   # 1re colonne à gauche, chiffres alignés à droite
-    for j, c in enumerate(e['colonnes']): put(lay, c, (bord(j), y - 34), 'kicker', 30, 'gris', 'lm' if j == 0 else 'rm', ap(t, a0 + .3), 2)
+    for j, c in enumerate(e['colonnes']): put(lay, c, (bord(j), y - 34), 'kicker', round(30 * tc / 42), 'gris', 'lm' if j == 0 else 'rm', ap(t, a0 + .3), 2)
     for i, l in enumerate(e['lignes']):
         a = R(l['at']); p = ap(t, a); yy0 = y + i * hl
         if p <= 0: continue
@@ -226,7 +226,7 @@ def el_tableau(lay, e, t):
         lay.paste(Image.new('RGBA', (int(x1 - x0), hl - 8), fond), (int(x0), int(yy0)))
         if l.get('fort'): d.rectangle((x0, yy0, x0 + 6, yy0 + hl - 9), fill=COL['ambre'] + (int(255 * p),))
         for j, c in enumerate(l['cells']):
-            put(lay, str(c), (bord(j), yy0 + hl / 2 - 2), 'semibold' if j == 0 else 'black', 42, 'ambre' if l.get('fort') and j else 'blanc', 'lm' if j == 0 else 'rm', p, dy=(1 - p) * 14)
+            put(lay, str(c), (bord(j), yy0 + hl / 2 - 2), 'semibold' if j == 0 else 'black', tc, 'ambre' if l.get('fort') and j else 'blanc', 'lm' if j == 0 else 'rm', p, dy=(1 - p) * 14)
 def el_courbe(lay, e, t):
     """courbe qui se trace dans le temps ; points : [{"label": "2021", "value": 245}, ...], l'axe part de zéro"""
     a = R(e['at']); p = eio(prog(t, a + .4, a + .4 + e.get('duree', 3.0))); al = ap(t, a)

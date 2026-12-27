@@ -1,0 +1,303 @@
+{
+ "p_cochons": {
+  "titre": "Study of Pigs",
+  "date": "c. 1855",
+  "artiste": "Alexandre Gabriel Decamps",
+  "musee": "Art Institute of Chicago",
+  "licence": "CC0 / domaine public"
+ },
+ "p_vache": {
+  "titre": "Study of a Cow",
+  "date": "c. 1875–90",
+  "artiste": "Emile van Marcke de Lummen",
+  "musee": "Art Institute of Chicago",
+  "licence": "CC0 / domaine public"
+ },
+ "p_champi": {
+  "titre": "Kitchen Still Life",
+  "date": "c. 1640",
+  "artiste": "Paolo Antonio Barbieri",
+  "musee": "Art Institute of Chicago",
+  "licence": "CC0 / domaine public"
+ },
+ "p_ecureuil": {
+  "titre": "Psautier, bordure à l'écureuil (détail)",
+  "date": "vers 1524",
+  "artiste": "",
+  "musee": "Cleveland Museum of Art",
+  "licence": "CC0 / domaine public"
+ },
+ "p_foyer": {
+  "titre": "Dawn and Sunset",
+  "date": "1885, printed January 1890",
+  "artiste": "Henry Peach Robinson",
+  "musee": "Art Institute of Chicago",
+  "licence": "CC0 / domaine public"
+ },
+ "p_serment": {
+  "titre": "Studies after the Oath of the Tennis Court (recto); Studies after the Oath of the Tennis Court: Group with Maupetit de la Mayenne Carried by His Two Sons (verso)",
+  "date": "c. 1804",
+  "artiste": "Jean-Pierre Norblin de la Gourdaine",
+  "musee": "Art Institute of Chicago",
+  "licence": "CC0 / domaine public"
+ },
+ "p_roastbeef": {
+  "titre": "The Roast Beef of Old England",
+  "date": "1748/49",
+  "artiste": "William Hogarth",
+  "musee": "Art Institute of Chicago",
+  "licence": "CC0 / domaine public"
+ },
+ "p_tennis": {
+  "titre": "Mary Holland Bacher",
+  "date": "1891",
+  "artiste": "Otto H. Bacher (American, 1856–1909)",
+  "musee": "Cleveland Museum of Art",
+  "licence": "CC0 / domaine public"
+ },
+ "p_juges": {
+  "titre": "The Three Judges",
+  "date": "1858/60",
+  "artiste": "Honoré-Victorin Daumier",
+  "musee": "Art Institute of Chicago",
+  "licence": "CC0 / domaine public"
+ },
+ "p_proces": {
+  "titre": "Pierrot in Criminal Court",
+  "date": "c. 1864–70",
+  "artiste": "Thomas Couture (French, 1815–1879)",
+  "musee": "Cleveland Museum of Art",
+  "licence": "CC0 / domaine public"
+ },
+ "p_proces2": {
+  "titre": "Trial of Pierrot",
+  "date": "n.d.",
+  "artiste": "Jehan Georges Vibert",
+  "musee": "Art Institute of Chicago",
+  "licence": "CC0 / domaine public"
+ },
+ "p_parlement": {
+  "titre": "Houses of Parliament, London",
+  "date": "1900–1",
+  "artiste": "Claude Monet",
+  "musee": "Art Institute of Chicago",
+  "licence": "CC0 / domaine public"
+ },
+ "p_leopard": {
+  "titre": "Leopard d'Or of Edward III of England (obverse)",
+  "date": "1327–1377",
+  "artiste": "",
+  "musee": "Cleveland Museum of Art",
+  "licence": "CC0 / domaine public"
+ },
+ "p_noble": {
+  "titre": "Noble: Richard II Standing on Ship with Shield of Arms (obverse); Ornamental Cross with Lis Terminals (reverse)",
+  "date": "1377–1399",
+  "artiste": "",
+  "musee": "Cleveland Museum of Art",
+  "licence": "CC0 / domaine public"
+ },
+ "p_bourse": {
+  "titre": "Gaming Bag",
+  "date": "1675/1700",
+  "artiste": null,
+  "musee": "Art Institute of Chicago",
+  "licence": "CC0 / domaine public"
+ },
+ "p_manche": {
+  "titre": "Barks Fleeing Before the Storm",
+  "date": "1870–75",
+  "artiste": "Jules Dupré",
+  "musee": "Art Institute of Chicago",
+  "licence": "CC0 / domaine public"
+ },
+ "p_ciel": {
+  "titre": "Branch Hill Pond, Hampstead",
+  "date": "1828",
+  "artiste": "John Constable (British, 1776–1837)",
+  "musee": "Cleveland Museum of Art",
+  "licence": "CC0 / domaine public"
+ },
+ "p_chateau": {
+  "titre": "Kenilworth Castle, Warwickshire, England",
+  "date": "c. 1870s",
+  "artiste": "Adolphe Braun (French, 1812–1877)",
+  "musee": "Cleveland Museum of Art",
+  "licence": "CC0 / domaine public"
+ },
+ "p_viking": {
+  "titre": "Dragon's Head",
+  "date": "1100–1150",
+  "artiste": "",
+  "musee": "Cleveland Museum of Art",
+  "licence": "CC0 / domaine public"
+ },
+ "p_moisson": {
+  "titre": "The Harvesters",
+  "date": "1888–89",
+  "artiste": "Léon Augustin Lhermitte",
+  "musee": "Art Institute of Chicago",
+  "licence": "CC0 / domaine public"
+ },
+ "p_fou": {
+  "titre": "The Fool and the Foolish Woman",
+  "date": "n.d.",
+  "artiste": "Hans Sebald Beham",
+  "musee": "Art Institute of Chicago",
+  "licence": "CC0 / domaine public"
+ },
+ "p_chevalier": {
+  "titre": "Armor for Man and Horse with Völs-Colonna Arms",
+  "date": "c. 1575",
+  "artiste": "",
+  "musee": "Cleveland Museum of Art",
+  "licence": "CC0 / domaine public"
+ },
+ "p_bataille": {
+  "titre": "Emperor Heraclius Slays the King of Persia",
+  "date": "c. 1470",
+  "artiste": "Netherlandish",
+  "musee": "Art Institute of Chicago",
+  "licence": "CC0 / domaine public"
+ },
+ "p_manuscrit": {
+  "titre": "Leaf from a Book of Hours: Decorated Initial D[eus] with Foliated Border (Opening of Terce: Hours of the Holy Spirit)",
+  "date": "1430s",
+  "artiste": "Master of Guillebert de Mets (Flemish)",
+  "musee": "Cleveland Museum of Art",
+  "licence": "CC0 / domaine public"
+ },
+ "p_journal": {
+  "titre": "Woman Reading",
+  "date": "1880–82",
+  "artiste": "Édouard Manet",
+  "musee": "Art Institute of Chicago",
+  "licence": "CC0 / domaine public"
+ },
+ "p_manoir": {
+  "titre": "Thomas Lister and Family at Gisburne Park",
+  "date": "1740–41",
+  "artiste": "Arthur Devis",
+  "musee": "Art Institute of Chicago",
+  "licence": "CC0 / domaine public"
+ },
+ "p_maisons": {
+  "titre": "New England Headlands",
+  "date": "1899",
+  "artiste": "Childe Hassam",
+  "musee": "Art Institute of Chicago",
+  "licence": "CC0 / domaine public"
+ },
+ "p_mouton": {
+  "titre": "The Road to Market",
+  "date": "1858–59",
+  "artiste": "Constant Troyon",
+  "musee": "Art Institute of Chicago",
+  "licence": "CC0 / domaine public"
+ },
+ "p_festin": {
+  "titre": "Still Life",
+  "date": "c. 1625",
+  "artiste": "Pieter Claesz",
+  "musee": "Art Institute of Chicago",
+  "licence": "CC0 / domaine public"
+ },
+ "p_cascade": {
+  "titre": "Waterfall",
+  "date": "1788",
+  "artiste": "Louis Gabriel Moreau",
+  "musee": "Art Institute of Chicago",
+  "licence": "CC0 / domaine public"
+ },
+ "p_demenage": {
+  "titre": "The Movings",
+  "date": "1822",
+  "artiste": "Louis-Léopold Boilly",
+  "musee": "Art Institute of Chicago",
+  "licence": "CC0 / domaine public"
+ },
+ "p_normandie": {
+  "titre": "Pasture in Normandy",
+  "date": "1852",
+  "artiste": "Constant Troyon",
+  "musee": "Art Institute of Chicago",
+  "licence": "CC0 / domaine public"
+ },
+ "p_festin2": {
+  "titre": "The Feast in the House of Simon",
+  "date": "c. 1608–14",
+  "artiste": "El Greco (Doménikos Theotokópoulos) and workshop",
+  "musee": "Art Institute of Chicago",
+  "licence": "CC0 / domaine public"
+ },
+ "p_page": {
+  "titre": "Illuminated Manuscript Leaf",
+  "date": "c. 1450",
+  "artiste": null,
+  "musee": "Art Institute of Chicago",
+  "licence": "CC0 / domaine public"
+ },
+ "p_village": {
+  "titre": "Village Festival",
+  "date": "c. 1646–50",
+  "artiste": "David Teniers (Flemish, 1610–1690)",
+  "musee": "Cleveland Museum of Art",
+  "licence": "CC0 / domaine public"
+ },
+ "p_fete": {
+  "titre": "Still Life with Dead Game, Fruits, and Vegetables in a Market",
+  "date": "1614",
+  "artiste": "Frans Snyders",
+  "musee": "Art Institute of Chicago",
+  "licence": "CC0 / domaine public"
+ },
+ "p_pilote": {
+  "titre": "NASA Test Pilot Opens X-59 Cockpit After Historic First Flight",
+  "date": "2025",
+  "artiste": "NASA",
+  "musee": "NASA",
+  "licence": "domaine public"
+ },
+ "p_secours": {
+  "titre": "NASA Test Pilot Opens X-59 Cockpit After Historic First Flight",
+  "date": "2025",
+  "artiste": "NASA",
+  "musee": "NASA",
+  "licence": "domaine public"
+ },
+ "p_fruit": {
+  "titre": "Still Life—Strawberries, Nuts, &c.",
+  "date": "1822",
+  "artiste": "Raphaelle Peale",
+  "musee": "Art Institute of Chicago",
+  "licence": "CC0 / domaine public"
+ },
+ "p_foret": {
+  "titre": "Landscape at Chailly",
+  "date": "1865",
+  "artiste": "Frédéric Bazille",
+  "musee": "Art Institute of Chicago",
+  "licence": "CC0 / domaine public"
+ },
+ "p_salon": {
+  "titre": "E10: English Dining Room of the Georgian Period, 1770–90",
+  "date": "c. 1937",
+  "artiste": "Narcissa Thorne",
+  "musee": "Art Institute of Chicago",
+  "licence": "CC0 / domaine public"
+ },
+ "p_londres": {
+  "titre": "Waterloo Bridge, Gray Weather",
+  "date": "1900",
+  "artiste": "Claude Monet",
+  "musee": "Art Institute of Chicago",
+  "licence": "CC0 / domaine public"
+ },
+ "p_paysans": {
+  "titre": "Peasants Going to Work",
+  "date": "1863",
+  "artiste": "Jean François Millet",
+  "musee": "Art Institute of Chicago",
+  "licence": "CC0 / domaine public"
+ }
+}
