@@ -1,81 +1,5 @@
 # Un prompt ciblé par vidéo (fabriqué par prompts.py)
 
-## 13 · Sam 30 janvier · Plus grand que la France et sans rats : pourquoi ? (programmée : ne pas relancer)
-
-```
-Fais la vidéo CurioScope numéro 13 : « Plus grand que la France et sans rats : pourquoi ? », pour le Sam 30 janvier 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
-
-Commence par récupérer le travail déjà fait :
-git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD
-git fetch origin claude/sharp-pascal-m6r348 && git merge --no-edit FETCH_HEAD
-
-Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/rats.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
-
-CE QUI EST PROPRE À CETTE VIDÉO (des pistes à améliorer, pas des ordres, sauf les pièges)
-- Ouverture : Dès la première image, un vrai rat, énorme, traité comme un hors-la-loi : ici, en avoir un chez soi est interdit.
-- Jeu : Un jeu de surveillance : le spectateur doit repérer le rat dans une vraie photo de ferme ou de grange avant la fin du compte à rebours.
-- Moment fort : La grange qui se remplit de rats en papier, puis la même animation avec les vrais chiffres officiels le long de la frontière.
-- Miniature : Un vrai rat brun photographié et détouré, sur fond uni, avec une étiquette. Piste : ILLÉGAL ICI. Pas de rat mort, pas de poison. Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
-- Pièges à corriger avant la voix : La cause est à réécrire : les raisons officielles sont plusieurs, ne pas en garder une seule. L'Alberta agit dès 1950, la Saskatchewan seulement en 1963. Trouver les surfaces officielles avant de garder « plus grand que la France ». La photo de rat du dossier vient de Bogotá : le dire ou la remplacer.
-- Touche humaine : Rien à demander, sauf si une photo de grange ou de rat manque.
-
-Vérifie que l'ouverture, le jeu et les couleurs sont différents des deux vidéos précédentes.
-
-J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. Un seul titre. Ne me pose une question que si tu es bloqué.
-À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour et sauvegarde (commit et push).
-```
-
-## 14 · Mer 3 février · Ndiaye, Diarra, Traoré : pourquoi ces noms sont partout ? (programmée : ne pas relancer)
-
-```
-Fais la vidéo CurioScope numéro 14 : « Ndiaye, Diarra, Traoré : pourquoi ces noms sont partout ? », pour le Mer 3 février 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
-Elle doit sortir avant le Ramadan (vers le 8 février).
-
-Commence par récupérer le travail déjà fait :
-git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD
-git fetch origin claude/sharp-pascal-m6r348 && git merge --no-edit FETCH_HEAD
-
-Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/noms.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
-
-CE QUI EST PROPRE À CETTE VIDÉO (des pistes à améliorer, pas des ordres, sauf les pièges)
-- Ouverture : Une vraie liste officielle de députés du Sénégal, le même nom de famille surligné encore et encore, avec un compteur.
-- Jeu : Le spectateur cherche son propre nom, ou celui d'un ami, dans un tableau de correspondances entre deux pays.
-- Moment fort : Deux vraies listes, Dakar et Bamako : les étiquettes se détachent, se retournent et montrent le nom équivalent de l'autre côté.
-- Miniature : De vraies étiquettes de nom photographiées, toutes identiques (NDIAYE, NDIAYE, NDIAYE). Pas de carte découpée si la photo suffit. Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
-- Pièges à corriger avant la voix : La cause du grand nombre de Ndiaye n'est pas prouvée : le dire à l'écran. Ne jamais dire qu'une frontière change un nom. Noms de famille seuls, jamais de personne privée. Ton de respect : ce sont des familles vivantes.
-- Touche humaine : La vraie voix d'une personne sénégalaise ou malienne qui dit son nom et le salut lié à son nom. Prépare-moi un message WhatsApp court, avec demande d'accord, AVANT la voix.
-
-Vérifie que l'ouverture, le jeu et les couleurs sont différents des deux vidéos précédentes.
-
-J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. Un seul titre. Ne me pose une question que si tu es bloqué.
-À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour et sauvegarde (commit et push).
-```
-
-## 15 · Sam 6 février · En 1912, on a voulu faire rouler la France à gauche : pourquoi ? (prête)
-
-```
-Fais la vidéo CurioScope numéro 15 : « En 1912, on a voulu faire rouler la France à gauche : pourquoi ? », pour le Sam 6 février 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
-
-Commence par récupérer le travail déjà fait :
-git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD
-git fetch origin claude/sharp-pascal-m6r348 && git merge --no-edit FETCH_HEAD
-
-Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/gauche.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
-
-CE QUI EST PROPRE À CETTE VIDÉO (des pistes à améliorer, pas des ordres, sauf les pièges)
-- Ouverture : La vraie page de 1912 qui dit de prendre à gauche, surlignée : on croit lire une loi anglaise, elle est française.
-- Jeu : Le spectateur prend le volant : assis à droite, derrière une charrette, il doit dire quand il peut doubler.
-- Moment fort : On ne déplace pas le volant, on déplace la route entière sous la voiture.
-- Miniature : Un vrai volant ou une vraie voiture de 1912, photo libre d'un musée ou d'une archive, avec 1 à 3 mots. Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
-- Pièges à corriger avant la voix : « A failli » exagère : projet adopté à une voix en commission, refusé en masse par les communes. Dire « la majorité des constructeurs ». Retrouver la page de La Vie automobile de 1910 (p. 250-251) et une deuxième source sur la place du volant. Sans elle, propose-moi le sujet suivant.
-- Touche humaine : Rien à demander.
-
-Vérifie que l'ouverture, le jeu et les couleurs sont différents des deux vidéos précédentes.
-
-J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. Un seul titre. Ne me pose une question que si tu es bloqué.
-À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour et sauvegarde (commit et push).
-```
-
 ## 16 · Mer 10 février · Pourquoi le Japon a deux électricités ? (à lancer)
 
 ```
@@ -94,6 +18,8 @@ CE QUI EST PROPRE À CETTE VIDÉO (des pistes à améliorer, pas des ordres, sau
 - Miniature : Une vraie prise, une vraie étiquette de chargeur ou une vraie horloge, photographiée de près, coupée en deux. Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
 - Pièges à corriger avant la voix : Couper la phrase de fin qui annonce une autre vidéo. L'expérience des horloges dépend du type d'horloge : le dire. Vérifier chaque chiffre sur les coupures de 2011.
 - Touche humaine : Demande-moi une photo nette de l'étiquette d'un chargeur, prise avec mon téléphone (numéro de série caché).
+
+MINIATURE, règles de la chaîne : police curioscope/polices/Bricolage-800-etroit.ttf (jamais Anton), étiquette jaune ou crème penchée, 0 à 3 mots, 3 éléments au plus, coin bas droit libre pour la durée. Montre la vraie chose dont parle le titre, reconnaissable en une seconde. Avant de me la donner, fais-la juger par l'expert miniatures du cabinet (un agent qui ne l'a pas fabriquée), en tout petit, à côté des trois dernières : donne-moi SA note, pas la tienne.
 
 Vérifie que l'ouverture, le jeu et les couleurs sont différents des deux vidéos précédentes.
 
@@ -119,6 +45,8 @@ CE QUI EST PROPRE À CETTE VIDÉO (des pistes à améliorer, pas des ordres, sau
 - Miniature : Une vraie photo qui étonne (pirogue à balancier, rizière de Madagascar que l'on croit en Asie), avec 1 à 3 mots. Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
 - Pièges à corriger avant la voix : « 30 femmes » est le milieu d'une fourchette de 3 à 746 : montrer la fourchette. Donner les deux avis sur l'arrivée. Recouper les nombres en maanyan de l'ouverture. Ne jamais dire que les Malgaches « ne sont pas africains ».
 - Touche humaine : Une vraie voix malgache qui compte jusqu'à cinq et dit 6 mots. Prépare-moi un message court, avec demande d'accord, AVANT la voix. Si je ne trouve personne, cherche un enregistrement libre.
+
+MINIATURE, règles de la chaîne : police curioscope/polices/Bricolage-800-etroit.ttf (jamais Anton), étiquette jaune ou crème penchée, 0 à 3 mots, 3 éléments au plus, coin bas droit libre pour la durée. Montre la vraie chose dont parle le titre, reconnaissable en une seconde. Avant de me la donner, fais-la juger par l'expert miniatures du cabinet (un agent qui ne l'a pas fabriquée), en tout petit, à côté des trois dernières : donne-moi SA note, pas la tienne.
 
 Vérifie que l'ouverture, le jeu et les couleurs sont différents des deux vidéos précédentes.
 
@@ -146,6 +74,8 @@ CE QUI EST PROPRE À CETTE VIDÉO (des pistes à améliorer, pas des ordres, sau
 - Pièges à corriger avant la voix : Aucune raison officielle : le dire tôt, séparer faits et hypothèses. Dire « pas dans la liste », jamais « personne n'est payé » : Google affiche des moyens de paiement YouTube pour des pays absents. Recompter la liste la veille. Revérifier le seuil de 8 000 heures du 1er février. Russie, Chine et Iran : autres histoires. Ne pas expliquer comment tricher sur son pays.
 - Touche humaine : La vraie voix d'une personne qui crée des vidéos à Abidjan, Douala, Cotonou, Lomé ou Port-au-Prince. Prépare-moi un message court, avec demande d'accord, AVANT la voix.
 
+MINIATURE, règles de la chaîne : police curioscope/polices/Bricolage-800-etroit.ttf (jamais Anton), étiquette jaune ou crème penchée, 0 à 3 mots, 3 éléments au plus, coin bas droit libre pour la durée. Montre la vraie chose dont parle le titre, reconnaissable en une seconde. Avant de me la donner, fais-la juger par l'expert miniatures du cabinet (un agent qui ne l'a pas fabriquée), en tout petit, à côté des trois dernières : donne-moi SA note, pas la tienne.
+
 Vérifie que l'ouverture, le jeu et les couleurs sont différents des deux vidéos précédentes.
 
 J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. Un seul titre. Ne me pose une question que si tu es bloqué.
@@ -171,6 +101,8 @@ CE QUI EST PROPRE À CETTE VIDÉO (des pistes à améliorer, pas des ordres, sau
 - Miniature : Une vraie plaque de rue de Nice en deux langues, ou une vraie photo de Nice avec l'étiquette ITALIE ? en papier. Une seule idée, 0 à 3 mots. Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
 - Pièges à corriger avant la voix : Dire « royaume de Piémont-Sardaigne » : l'Italie n'existe pas encore en mars 1860. Traité signé avant le vote : le montrer. 99 % des votants, mais environ 84 % des inscrits. La fraude est une accusation : donner les deux avis. Relire les chiffres chez un historien. 1860 revient dans la vidéo de Paris la semaine suivante : ne pas refaire la même ouverture.
 - Touche humaine : Une personne de Nice qui lit une plaque de rue en niçois. Prépare-moi un message court, avec demande d'accord, AVANT la voix.
+
+MINIATURE, règles de la chaîne : police curioscope/polices/Bricolage-800-etroit.ttf (jamais Anton), étiquette jaune ou crème penchée, 0 à 3 mots, 3 éléments au plus, coin bas droit libre pour la durée. Montre la vraie chose dont parle le titre, reconnaissable en une seconde. Avant de me la donner, fais-la juger par l'expert miniatures du cabinet (un agent qui ne l'a pas fabriquée), en tout petit, à côté des trois dernières : donne-moi SA note, pas la tienne.
 
 Vérifie que l'ouverture, le jeu et les couleurs sont différents des deux vidéos précédentes.
 
@@ -198,6 +130,8 @@ CE QUI EST PROPRE À CETTE VIDÉO (des pistes à améliorer, pas des ordres, sau
 - Pièges à corriger avant la voix : Le mot est attesté en 1929, la chasse aux mots commence en 1932 : ne pas dire qu'il a « survécu ». « Kuaför nommait autre chose que berber » est contredit par le dictionnaire officiel.
 - Touche humaine : Une vraie voix turque pour cinq mots. Prépare-moi un message court, avec demande d'accord, AVANT la voix.
 
+MINIATURE, règles de la chaîne : police curioscope/polices/Bricolage-800-etroit.ttf (jamais Anton), étiquette jaune ou crème penchée, 0 à 3 mots, 3 éléments au plus, coin bas droit libre pour la durée. Montre la vraie chose dont parle le titre, reconnaissable en une seconde. Avant de me la donner, fais-la juger par l'expert miniatures du cabinet (un agent qui ne l'a pas fabriquée), en tout petit, à côté des trois dernières : donne-moi SA note, pas la tienne.
+
 Vérifie que l'ouverture, le jeu et les couleurs sont différents des deux vidéos précédentes.
 
 J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. Un seul titre. Ne me pose une question que si tu es bloqué.
@@ -223,36 +157,32 @@ CE QUI EST PROPRE À CETTE VIDÉO (des pistes à améliorer, pas des ordres, sau
 - Pièges à corriger avant la voix : Dire « presque plus bougé », jamais « jamais ». Le périphérique n'est pas la cause : le mur vient avant. Trouver une source ouverte sur « pourquoi plus depuis ». 185 communes de métropole plus grandes que Paris : c'est notre compte, à refaire.
 - Touche humaine : Un habitant dont la rue sépare Paris de la banlieue : une photo ou sa voix, avec son accord.
 
+MINIATURE, règles de la chaîne : police curioscope/polices/Bricolage-800-etroit.ttf (jamais Anton), étiquette jaune ou crème penchée, 0 à 3 mots, 3 éléments au plus, coin bas droit libre pour la durée. Montre la vraie chose dont parle le titre, reconnaissable en une seconde. Avant de me la donner, fais-la juger par l'expert miniatures du cabinet (un agent qui ne l'a pas fabriquée), en tout petit, à côté des trois dernières : donne-moi SA note, pas la tienne.
+
 Vérifie que l'ouverture, le jeu et les couleurs sont différents des deux vidéos précédentes.
 
 J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. Un seul titre. Ne me pose une question que si tu es bloqué.
 À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour et sauvegarde (commit et push).
 ```
 
-## 22 · Mer 3 mars · La France a un jumeau à l'autre bout du monde (date libre : jumeau en secours)
+## 22 · Mer 3 mars · Date libre : la suite de ta meilleure vidéo (à lancer vers le 20 février)
 
 ```
-Fais la vidéo CurioScope numéro 22 : « La France a un jumeau à l'autre bout du monde », pour le Mer 3 mars 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
-ATTENTION, le 3 mars est une date LIBRE et ce sujet n'est que le secours. Avant de fabriquer, demande-moi les captures de YouTube Studio et propose-moi la suite de la vidéo qui a le mieux marché. Fais le jumeau seulement si je le choisis et si une vraie photo convient pour la miniature.
+Choisis puis fais la vidéo CurioScope numéro 22, pour le mercredi 3 mars 2027 à 17 h. Je te joins les captures ou les fichiers de YouTube Studio.
 
-Commence par récupérer le travail déjà fait :
+D'abord, sans rien fabriquer : regarde ce qui a marché (vues engagées, durée regardée, clics), cherche ce que les gens tapent et ce qui réussit sur de petites chaînes, puis donne-moi 3 sujets notés sur 100, dont une suite de notre meilleure vidéo. Sous 65, on ne fait pas. Règle de dosage : sur 8 vidéos, au moins 3 proches des Français, 2 au plus qui parlent d'abord à un autre public, jamais deux de suite. Sujet de secours, déjà préparé : « La France a un jumeau à l'autre bout du monde » (66/100, dossier curioscope/cabinet/sujets/jumeau.json), seulement si une vraie photo convient pour la miniature. Son gagnant change selon les seuils choisis : refaire les calculs et le dire. Attends mon choix.
+
+Ensuite :
 git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD
 git fetch origin claude/sharp-pascal-m6r348 && git merge --no-edit FETCH_HEAD
+Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une. Avant d'écrire, ajoute au dossier : une ouverture, un jeu, un moment fort, une idée de miniature et une touche humaine propres à ce sujet, différents des deux vidéos précédentes, et la liste des pièges.
 
-Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/jumeau.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
+La miniature ne doit pas faire IA : vraie photo de préférence, dessin permis s'il donne envie de cliquer, jamais d'image générée. Une seule, notée sans la gonfler : sous 9/10, recommence.
 
-CE QUI EST PROPRE À CETTE VIDÉO (des pistes à améliorer, pas des ordres, sauf les pièges)
-- Ouverture : Une côte que l'on croit bretonne, puis le nom du vrai pays.
-- Jeu : Trois paires de photos : France, ou l'autre bout du monde ?
-- Moment fort : Deux cartes de France avec le même calcul, à trente ans d'écart : le jumeau a bougé.
-- Miniature : Une vraie photo d'un paysage que tout le monde prendrait pour la France. Piste : PAS EN FRANCE. Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
-- Pièges à corriger avant la voix : Le gagnant change selon les seuils choisis : le dire clairement, ou changer la question du titre. Refaire tourner les calculs du dossier avant d'écrire.
-- Touche humaine : Rien à demander, sauf une photo de côte française si elle manque pour le jeu.
+MINIATURE, règles de la chaîne : police curioscope/polices/Bricolage-800-etroit.ttf (jamais Anton), étiquette jaune ou crème penchée, 0 à 3 mots, 3 éléments au plus, coin bas droit libre pour la durée. Montre la vraie chose dont parle le titre, reconnaissable en une seconde. Avant de me la donner, fais-la juger par l'expert miniatures du cabinet (un agent qui ne l'a pas fabriquée), en tout petit, à côté des trois dernières : donne-moi SA note, pas la tienne.
 
-Vérifie que l'ouverture, le jeu et les couleurs sont différents des deux vidéos précédentes.
-
-J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. Un seul titre. Ne me pose une question que si tu es bloqué.
-À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour et sauvegarde (commit et push).
+J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. Un seul titre.
+À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour, ajoute le prompt ciblé de cette vidéo dans curioscope/prompts.py et sauvegarde (commit et push).
 ```
 
 ## 23 · Sam 6 mars · Pourquoi le Ghana et le Bénin portent le nom d'un royaume étranger ? (à lancer)
@@ -274,6 +204,8 @@ CE QUI EST PROPRE À CETTE VIDÉO (des pistes à améliorer, pas des ordres, sau
 - Miniature : Une vraie photo (timbre, pièce ou affiche de l'indépendance) avec une étiquette qui n'est pas à sa place. Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
 - Pièges à corriger avant la voix : Couper la phrase de fin qui annonce une autre vidéo. Ton de respect pour une fête nationale. Dire ce qui est choix politique et ce qui est légende.
 - Touche humaine : Une vraie voix ghanéenne ou béninoise qui dit le nom de son pays et ce qu'il représente. Prépare-moi un message court, avec demande d'accord, AVANT la voix.
+
+MINIATURE, règles de la chaîne : police curioscope/polices/Bricolage-800-etroit.ttf (jamais Anton), étiquette jaune ou crème penchée, 0 à 3 mots, 3 éléments au plus, coin bas droit libre pour la durée. Montre la vraie chose dont parle le titre, reconnaissable en une seconde. Avant de me la donner, fais-la juger par l'expert miniatures du cabinet (un agent qui ne l'a pas fabriquée), en tout petit, à côté des trois dernières : donne-moi SA note, pas la tienne.
 
 Vérifie que l'ouverture, le jeu et les couleurs sont différents des deux vidéos précédentes.
 
@@ -301,6 +233,8 @@ CE QUI EST PROPRE À CETTE VIDÉO (des pistes à améliorer, pas des ordres, sau
 - Pièges à corriger avant la voix : Vérifier dans les textes officiels les minutes exactes de chaque heure avant l'animation. Aucune horloge à l'écran ne doit contredire la voix.
 - Touche humaine : Demande-moi une photo d'une horloge de gare près de chez moi, sans visage.
 
+MINIATURE, règles de la chaîne : police curioscope/polices/Bricolage-800-etroit.ttf (jamais Anton), étiquette jaune ou crème penchée, 0 à 3 mots, 3 éléments au plus, coin bas droit libre pour la durée. Montre la vraie chose dont parle le titre, reconnaissable en une seconde. Avant de me la donner, fais-la juger par l'expert miniatures du cabinet (un agent qui ne l'a pas fabriquée), en tout petit, à côté des trois dernières : donne-moi SA note, pas la tienne.
+
 Vérifie que l'ouverture, le jeu et les couleurs sont différents des deux vidéos précédentes.
 
 J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. Un seul titre. Ne me pose une question que si tu es bloqué.
@@ -326,6 +260,8 @@ CE QUI EST PROPRE À CETTE VIDÉO (des pistes à améliorer, pas des ordres, sau
 - Pièges à corriger avant la voix : La fuite devant les Saxons est l'explication classique, mais une étude la conteste : donner les deux avis. « Grande » ne veut pas dire « glorieuse ». Éviter l'ADN et la Loire-Atlantique. Sept jours après Ghana et Bénin : ne pas refaire la même construction.
 - Touche humaine : Un Breton qui lit un nom de lieu. Prépare-moi un message court, avec demande d'accord, AVANT la voix.
 
+MINIATURE, règles de la chaîne : police curioscope/polices/Bricolage-800-etroit.ttf (jamais Anton), étiquette jaune ou crème penchée, 0 à 3 mots, 3 éléments au plus, coin bas droit libre pour la durée. Montre la vraie chose dont parle le titre, reconnaissable en une seconde. Avant de me la donner, fais-la juger par l'expert miniatures du cabinet (un agent qui ne l'a pas fabriquée), en tout petit, à côté des trois dernières : donne-moi SA note, pas la tienne.
+
 Vérifie que l'ouverture, le jeu et les couleurs sont différents des deux vidéos précédentes.
 
 J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. Un seul titre. Ne me pose une question que si tu es bloqué.
@@ -350,6 +286,8 @@ CE QUI EST PROPRE À CETTE VIDÉO (des pistes à améliorer, pas des ordres, sau
 - Miniature : Une vraie ardoise d'écolier avec 70 = ? Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
 - Pièges à corriger avant la voix : Retrouver le texte de 1945 (cité par le linguiste Mathieu Avanzi). Ne pas dire « les Français ont changé » ni « ça vient des Gaulois ». Ouvrir par la France, pas par la Belgique : une autre chaîne a presque le même titre.
 - Touche humaine : Un Belge, un Suisse et un Français lisent le nombre 97. Prépare-moi un message court, avec demande d'accord, AVANT la voix.
+
+MINIATURE, règles de la chaîne : police curioscope/polices/Bricolage-800-etroit.ttf (jamais Anton), étiquette jaune ou crème penchée, 0 à 3 mots, 3 éléments au plus, coin bas droit libre pour la durée. Montre la vraie chose dont parle le titre, reconnaissable en une seconde. Avant de me la donner, fais-la juger par l'expert miniatures du cabinet (un agent qui ne l'a pas fabriquée), en tout petit, à côté des trois dernières : donne-moi SA note, pas la tienne.
 
 Vérifie que l'ouverture, le jeu et les couleurs sont différents des deux vidéos précédentes.
 
@@ -377,16 +315,18 @@ CE QUI EST PROPRE À CETTE VIDÉO (des pistes à améliorer, pas des ordres, sau
 - Pièges à corriger avant la voix : L'origine de « Guinée » est discutée (mot berbère ou ville de Djenné) : la garder pour la fin et montrer les deux pistes. Ne jamais dire « les marins ont inventé tous ces noms ». Trouver une source d'historien pour chaque nom. Ne raconter ni le Ghana ni le Bénin.
 - Touche humaine : La vraie voix d'une personne du Cameroun, du Gabon ou de Guinée qui dit le nom de son pays. Prépare-moi un message court, avec demande d'accord, AVANT la voix.
 
+MINIATURE, règles de la chaîne : police curioscope/polices/Bricolage-800-etroit.ttf (jamais Anton), étiquette jaune ou crème penchée, 0 à 3 mots, 3 éléments au plus, coin bas droit libre pour la durée. Montre la vraie chose dont parle le titre, reconnaissable en une seconde. Avant de me la donner, fais-la juger par l'expert miniatures du cabinet (un agent qui ne l'a pas fabriquée), en tout petit, à côté des trois dernières : donne-moi SA note, pas la tienne.
+
 Vérifie que l'ouverture, le jeu et les couleurs sont différents des deux vidéos précédentes.
 
 J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. Un seul titre. Ne me pose une question que si tu es bloqué.
 À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour et sauvegarde (commit et push).
 ```
 
-## 28 à 30 · 24 au 31 mars · Vidéo libre, choisie avec tes résultats (à partir du 17 janvier)
+## 28 à 30 · 24, 27 et 31 mars · Vidéo libre, choisie avec tes résultats (à lancer vers le 10 mars)
 
 ```
-Choisis puis fais la prochaine vidéo CurioScope libre (le numéro 22, le 3 mars 2027, ou les numéros 28 à 30, du 24 au 31 mars, 17 h). Je te joins les captures ou les fichiers de YouTube Studio.
+Choisis puis fais la prochaine vidéo CurioScope libre (numéros 28 à 30, les 24, 27 et 31 mars 2027, à 17 h). Je te joins les captures ou les fichiers de YouTube Studio.
 
 D'abord, sans rien fabriquer : regarde ce qui a marché (vues engagées, durée regardée, clics), cherche ce que les gens tapent et ce qui réussit sur de petites chaînes, puis donne-moi 3 sujets notés sur 100, dont une suite de notre meilleure vidéo. Sous 65, on ne fait pas. Règle de dosage : sur 8 vidéos, au moins 3 proches des Français, 2 au plus qui parlent d'abord à un autre public, jamais deux de suite. Attends mon choix.
 
@@ -396,6 +336,8 @@ git fetch origin claude/sharp-pascal-m6r348 && git merge --no-edit FETCH_HEAD
 Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une. Avant d'écrire, ajoute au dossier : une ouverture, un jeu, un moment fort, une idée de miniature et une touche humaine propres à ce sujet, différents des deux vidéos précédentes, et la liste des pièges.
 
 La miniature ne doit pas faire IA : vraie photo de préférence, dessin permis s'il donne envie de cliquer, jamais d'image générée. Une seule, notée sans la gonfler : sous 9/10, recommence.
+
+MINIATURE, règles de la chaîne : police curioscope/polices/Bricolage-800-etroit.ttf (jamais Anton), étiquette jaune ou crème penchée, 0 à 3 mots, 3 éléments au plus, coin bas droit libre pour la durée. Montre la vraie chose dont parle le titre, reconnaissable en une seconde. Avant de me la donner, fais-la juger par l'expert miniatures du cabinet (un agent qui ne l'a pas fabriquée), en tout petit, à côté des trois dernières : donne-moi SA note, pas la tienne.
 
 J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. Un seul titre.
 À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour, ajoute le prompt ciblé de cette vidéo dans curioscope/prompts.py et sauvegarde (commit et push).

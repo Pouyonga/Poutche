@@ -108,6 +108,7 @@ V=[
 "La vraie voix d'une personne du Cameroun, du Gabon ou de Guinée qui dit le nom de son pays. Prépare-moi un message court, avec demande d'accord, AVANT la voix."),
 ]
 DEB="git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD\ngit fetch origin claude/sharp-pascal-m6r348 && git merge --no-edit FETCH_HEAD"
+REG="""MINIATURE, règles de la chaîne : police curioscope/polices/Bricolage-800-etroit.ttf (jamais Anton), étiquette jaune ou crème penchée, 0 à 3 mots, 3 éléments au plus, coin bas droit libre pour la durée. Montre la vraie chose dont parle le titre, reconnaissable en une seconde. Avant de me la donner, fais-la juger par l'expert miniatures du cabinet (un agent qui ne l'a pas fabriquée), en tout petit, à côté des trois dernières : donne-moi SA note, pas la tienne."""
 def corps(n,avant,ouv,jeu,fort,mini,pieges,hum):
     return f"""Commence par récupérer le travail déjà fait :
 {DEB}
@@ -122,20 +123,24 @@ CE QUI EST PROPRE À CETTE VIDÉO (des pistes à améliorer, pas des ordres, sau
 - Pièges à corriger avant la voix : {pieges}
 - Touche humaine : {hum}
 
+{REG}
+
 Vérifie que l'ouverture, le jeu et les couleurs sont différents des deux vidéos précédentes.
 
 J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. Un seul titre. Ne me pose une question que si tu es bloqué.
 À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour et sauvegarde (commit et push)."""
-# déjà faites par d'autres sessions (relevé du Kit, 27 décembre 2026)
-FAIT={22:'date libre : jumeau en secours',13:'programmée : ne pas relancer',14:'programmée : ne pas relancer',15:'prête'}
+# programmées dans YouTube : leur prompt n'est plus montré (relevé du créateur, 27 décembre 2026)
+FAIT={13,14,15}
 out=[]
 for n,d,cle,t,note,*r in V:
+    if n in FAIT: continue
+    if n==22: out.append(None); continue   # date libre, prompt plus bas
     p=f"Fais la vidéo CurioScope numéro {n} : « {t} », pour le {d} 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.\n"+(note+"\n" if note else "")+"\n"
     p+=corps(n,f"Le dossier du sujet est curioscope/cabinet/sujets/{cle}.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier.",*r)
-    out.append(dict(n=n,date=d,titre=t,etat=FAIT[n] if n in FAIT else "provisoire" if "rovisoire" in note else "à lancer",prompt=p))
-p=f"""Choisis puis fais la prochaine vidéo CurioScope libre (le numéro 22, le 3 mars 2027, ou les numéros 28 à 30, du 24 au 31 mars, 17 h). Je te joins les captures ou les fichiers de YouTube Studio.
+    out.append(dict(n=n,date=d,titre=t,etat="provisoire" if "rovisoire" in note else "à lancer",prompt=p))
+def libre(quoi,secours=""): return f"""Choisis puis fais {quoi}. Je te joins les captures ou les fichiers de YouTube Studio.
 
-D'abord, sans rien fabriquer : regarde ce qui a marché (vues engagées, durée regardée, clics), cherche ce que les gens tapent et ce qui réussit sur de petites chaînes, puis donne-moi 3 sujets notés sur 100, dont une suite de notre meilleure vidéo. Sous 65, on ne fait pas. Règle de dosage : sur 8 vidéos, au moins 3 proches des Français, 2 au plus qui parlent d'abord à un autre public, jamais deux de suite. Attends mon choix.
+D'abord, sans rien fabriquer : regarde ce qui a marché (vues engagées, durée regardée, clics), cherche ce que les gens tapent et ce qui réussit sur de petites chaînes, puis donne-moi 3 sujets notés sur 100, dont une suite de notre meilleure vidéo. Sous 65, on ne fait pas. Règle de dosage : sur 8 vidéos, au moins 3 proches des Français, 2 au plus qui parlent d'abord à un autre public, jamais deux de suite. {secours}Attends mon choix.
 
 Ensuite :
 {DEB}
@@ -143,9 +148,13 @@ Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter un
 
 La miniature ne doit pas faire IA : vraie photo de préférence, dessin permis s'il donne envie de cliquer, jamais d'image générée. Une seule, notée sans la gonfler : sous 9/10, recommence.
 
+{REG}
+
 J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. Un seul titre.
 À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour, ajoute le prompt ciblé de cette vidéo dans curioscope/prompts.py et sauvegarde (commit et push)."""
-out.append(dict(n="28 à 30",date="24 au 31 mars",titre="Vidéo libre, choisie avec tes résultats",etat="à partir du 17 janvier",prompt=p))
+sec="Sujet de secours, déjà préparé : « La France a un jumeau à l'autre bout du monde » (66/100, dossier curioscope/cabinet/sujets/jumeau.json), seulement si une vraie photo convient pour la miniature. Son gagnant change selon les seuils choisis : refaire les calculs et le dire. "
+out[out.index(None)]=dict(n=22,date="Mer 3 mars",titre="Date libre : la suite de ta meilleure vidéo",etat="à lancer vers le 20 février",prompt=libre("la vidéo CurioScope numéro 22, pour le mercredi 3 mars 2027 à 17 h",sec))
+out.append(dict(n="28 à 30",date="24, 27 et 31 mars",titre="Vidéo libre, choisie avec tes résultats",etat="à lancer vers le 10 mars",prompt=libre("la prochaine vidéo CurioScope libre (numéros 28 à 30, les 24, 27 et 31 mars 2027, à 17 h)")))
 json.dump(out,open('prompts.json','w'),ensure_ascii=False,indent=1)
 open('PROMPTS.md','w').write("# Un prompt ciblé par vidéo (fabriqué par prompts.py)\n\n"+"\n\n".join(f"## {o['n']} · {o['date']} · {o['titre']} ({o['etat']})\n\n```\n{o['prompt']}\n```" for o in out)+"\n")
 print(len(out),[len(o['prompt']) for o in out])
