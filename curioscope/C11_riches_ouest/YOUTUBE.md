@@ -36,7 +36,7 @@ La phalène du bouleau (Butterfly Conservation, anglais) : https://butterfly-con
 
 À savoir : l'étude porte sur 70 villes d'Angleterre. L'ancienne fumée y explique au maximum 20 % de la séparation des quartiers en 2011 ; elle ne dit rien de Paris, d'Abidjan ou de Lyon. Les chercheurs n'ont pas les salaires du XIXe siècle : ils comptent les métiers peu qualifiés. L'écart de prix d'environ 40 % est un calcul de l'étude, et une partie vient du fait que les logements y sont plus petits. La ville vue du ciel, les deux maisons et la rue sont des dessins simplifiés ; le jeu du papillon est un montage.
 
-Images : phalènes du bouleau, kike Vergara et Jeff Clark (iNaturalist, CC BY 4.0, détourées) et photos CC0 d'iNaturalist ; la forme sombre a été complétée par symétrie. Gravures et tableaux anciens : Wellcome Collection, Art Institute of Chicago et Bibliothèque du Congrès (domaine public, CC0). Carte de Paris : opendata.paris.fr (Ville de Paris, ODbL). Autres cartes simplifiées : contours Natural Earth. Autres images d'illustration : Mixkit.
+Images : phalènes du bouleau, kike Vergara et Jeff Clark (iNaturalist, CC BY 4.0, détourées) et photos CC0 d'iNaturalist ; la forme sombre a été complétée par symétrie. Gravures et tableaux anciens : Wellcome Collection, Art Institute of Chicago et Bibliothèque du Congrès (domaine public, CC0). Carte de Paris : opendata.paris.fr (Ville de Paris, ODbL). Autres cartes simplifiées : contours Natural Earth. Autres images d'illustration : Mixkit. Miniature : maison double de Bedford, photo No Swan So Fine, Wikimedia Commons, CC BY 4.0, retouchée ; les prix sont une mise en scène.
 
 Une nouvelle question chaque mercredi et chaque samedi à 17 h.
 
@@ -48,6 +48,6 @@ Une nouvelle question chaque mercredi et chaque samedi à 17 h.
 
 **Écran de fin** : choisir une vidéo déjà en ligne (la carte de l'ONU) et le bouton d'abonnement.
 
-**Miniature** : miniature/C11_riches_ouest.jpg, 8,5/10.
+**Miniature** : miniature/C11_riches_ouest.jpg (vraie photo, miniature/photo.py), 9/10.
 
 **Voix** : voix.mp3 est la sauvegarde de voice.wav ; si le conteneur est neuf : `ffmpeg -i voix.mp3 -ar 44100 -ac 1 voice.wav`, puis anim/anims.py, anim/tout.sh, monter.py, musique.py, montage.py.
