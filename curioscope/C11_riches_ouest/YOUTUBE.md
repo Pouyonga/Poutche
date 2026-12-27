@@ -14,7 +14,7 @@ Chapitres
 1:42 5 000 cheminées
 2:03 Le papillon témoin
 3:05 Quelle maison choisis-tu ?
-3:34 Le coupable
+3:25 Le coupable
 4:14 Et si c'était l'inverse ?
 4:39 La fumée disparaît
 5:29 La vraie énigme
@@ -24,10 +24,12 @@ Chapitres
 7:37 Et chez toi ?
 
 Sources
-L'étude : Stephan Heblich, Alex Trew et Yanos Zylberberg, « East-Side Story: Historical Pollution and Persistent Neighborhood Sorting », Journal of Political Economy, 2021 (anglais) : https://doi.org/10.1086/713101
+L'étude, version en libre accès (université de Glasgow, anglais) : https://eprints.gla.ac.uk/223823/1/223823.pdf
+L'étude publiée : Stephan Heblich, Alex Trew et Yanos Zylberberg, « East-Side Story: Historical Pollution and Persistent Neighborhood Sorting », Journal of Political Economy, 2021 (anglais) : https://doi.org/10.1086/713101
 Pauvreté à Paris, chiffres 2021 (Insee) : https://www.insee.fr/fr/statistiques/8257369
 Marseille, nord et sud, données 2012 (Insee) : https://www.insee.fr/fr/statistiques/1285915
 Les vents à Paris (Ville de Paris) : https://www.paris.fr/pages/etat-des-lieux-de-la-qualite-de-l-air-a-paris-7101
+Les beaux quartiers de Paris vers 1720 (rapport de la Ville de Paris, PDF) : https://cdn.paris.fr/paris/2020/02/26/20d4f119799192595bf5dc36af1825a6.pdf
 Le livre de William Petty, 1662 (Project Gutenberg, anglais) : https://www.gutenberg.org/ebooks/61588
 Le grand brouillard de 1952 (Met Office, anglais) : https://weather.metoffice.gov.uk/learn-about/weather/case-studies/great-smog
 La phalène du bouleau (Butterfly Conservation, anglais) : https://butterfly-conservation.org/moths/peppered-moth
@@ -46,6 +48,6 @@ Une nouvelle question chaque mercredi et chaque samedi à 17 h.
 
 **Écran de fin** : choisir une vidéo déjà en ligne (la carte de l'ONU) et le bouton d'abonnement.
 
-**Miniature** : miniature/C11_riches_ouest.jpg.
+**Miniature** : miniature/C11_riches_ouest.jpg, 8,5/10.
 
 **Voix** : voix.mp3 est la sauvegarde de voice.wav ; si le conteneur est neuf : `ffmpeg -i voix.mp3 -ar 44100 -ac 1 voice.wav`, puis anim/anims.py, anim/tout.sh, monter.py, musique.py, montage.py.

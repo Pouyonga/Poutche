@@ -6,7 +6,7 @@ Notes : contrôle des faits / envie de cliquer, sur 100. Ce sont des avis de rel
 
 | N° | Date 2027 | Titre de travail | Dossier | Faits / clic | État |
 |---|---|---|---|---|---|
-| 11 | Mer 20 janvier | Riches à l'ouest, pauvres à l'est : pourquoi si souvent ? | est | contrôlé au 1er cabinet / 75 | en fabrication |
+| 11 | Mer 20 janvier | Riches à l'ouest, pauvres à l'est : pourquoi si souvent ? | est | contrôlé au 1er cabinet / 75 | prête, à programmer |
 | 12 | Mer 27 janvier | Pourquoi Paris pique des mots à Abidjan ? (s'enjailler) | abidjan | contrôlé au 1er cabinet / 65 | à faire ; un Ivoirien doit écouter les mots |
 | 13 | Sam 30 janvier | Plus grand que la France et sans rats : pourquoi ? | rats | 74 / 72 | à faire |
 | 14 | Mer 3 février | Ndiaye, Diarra, Traoré : pourquoi ces noms sont partout ? | noms | contrôlé au 1er cabinet / 73 | à faire |

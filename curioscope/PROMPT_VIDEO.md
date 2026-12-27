@@ -50,3 +50,9 @@ Quatre relecteurs séparés : faits, rétention, trois spectateurs différents, 
 Dans le chat et dans le Kit CurioScope : vidéo MP4, miniature avec sa note, un seul titre, description avec chapitres et sources, tags, sous-titres, commentaire à épingler, date et heure. Dire les points faibles honnêtement. Mettre à jour `LISTE_VIDEOS.md`, puis commit et push.
 
 **Une promesse à ne jamais faire :** personne ne peut garantir qu'une vidéo sera virale. Le but est d'enlever toutes les raisons de ne pas cliquer et de partir.
+
+## Leçons de la vidéo 11
+- Miniature : une ville vue du ciel devient une texture illisible en petit. Deux gros objets identiques, deux étiquettes, un mot : c'est plus clair.
+- Crédit photo : toujours en texte clair sur bandeau sombre.
+- Captures : vérifier que la phrase entourée n'est pas coupée à droite et que la bande jaune ne mange pas les lignes voisines.
+- Chapitres : prendre le moment où la voix le dit, pas le début du paragraphe suivant.
