@@ -64,7 +64,7 @@ V=[
 "Paris découpée en papier, posée dans la forme d'Arles. Piste : SI PETITE ?",
 "Dire « presque plus bougé », jamais « jamais ». Le périphérique n'est pas la cause : le mur vient avant. Trouver une source ouverte sur « pourquoi plus depuis ». 185 communes de métropole plus grandes que Paris : c'est notre compte, à refaire.",
 "Un habitant dont la rue sépare Paris de la banlieue : une photo ou sa voix, avec son accord."),
-(22,"Mer 3 mars","jumeau","La France a un jumeau à l'autre bout du monde","Si aucune vraie photo ne convient pour la miniature le 20 février, propose-moi un autre sujet français.",
+(22,"Mer 3 mars","jumeau","La France a un jumeau à l'autre bout du monde","ATTENTION, le 3 mars est une date LIBRE et ce sujet n'est que le secours. Avant de fabriquer, demande-moi les captures de YouTube Studio et propose-moi la suite de la vidéo qui a le mieux marché. Fais le jumeau seulement si je le choisis et si une vraie photo convient pour la miniature.",
 "Une côte que l'on croit bretonne, puis le nom du vrai pays.",
 "Trois paires de photos : France, ou l'autre bout du monde ?",
 "Deux cartes de France avec le même calcul, à trente ans d'écart : le jumeau a bougé.",
@@ -127,13 +127,13 @@ Vérifie que l'ouverture, le jeu et les couleurs sont différents des deux vidé
 J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. Un seul titre. Ne me pose une question que si tu es bloqué.
 À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour et sauvegarde (commit et push)."""
 # déjà faites par d'autres sessions (relevé du Kit, 27 décembre 2026)
-FAIT={13:'programmée : ne pas relancer',14:'programmée : ne pas relancer',15:'prête'}
+FAIT={22:'date libre : jumeau en secours',13:'programmée : ne pas relancer',14:'programmée : ne pas relancer',15:'prête'}
 out=[]
 for n,d,cle,t,note,*r in V:
     p=f"Fais la vidéo CurioScope numéro {n} : « {t} », pour le {d} 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.\n"+(note+"\n" if note else "")+"\n"
     p+=corps(n,f"Le dossier du sujet est curioscope/cabinet/sujets/{cle}.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier.",*r)
     out.append(dict(n=n,date=d,titre=t,etat=FAIT[n] if n in FAIT else "provisoire" if "rovisoire" in note else "à lancer",prompt=p))
-p=f"""Choisis puis fais la prochaine vidéo CurioScope libre (numéros 28 à 30, du 24 au 31 mars 2027, 17 h). Je te joins les captures ou les fichiers de YouTube Studio.
+p=f"""Choisis puis fais la prochaine vidéo CurioScope libre (le numéro 22, le 3 mars 2027, ou les numéros 28 à 30, du 24 au 31 mars, 17 h). Je te joins les captures ou les fichiers de YouTube Studio.
 
 D'abord, sans rien fabriquer : regarde ce qui a marché (vues engagées, durée regardée, clics), cherche ce que les gens tapent et ce qui réussit sur de petites chaînes, puis donne-moi 3 sujets notés sur 100, dont une suite de notre meilleure vidéo. Sous 65, on ne fait pas. Règle de dosage : sur 8 vidéos, au moins 3 proches des Français, 2 au plus qui parlent d'abord à un autre public, jamais deux de suite. Attends mon choix.
 

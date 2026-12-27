@@ -229,11 +229,11 @@ J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. U
 À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour et sauvegarde (commit et push).
 ```
 
-## 22 · Mer 3 mars · La France a un jumeau à l'autre bout du monde (à lancer)
+## 22 · Mer 3 mars · La France a un jumeau à l'autre bout du monde (date libre : jumeau en secours)
 
 ```
 Fais la vidéo CurioScope numéro 22 : « La France a un jumeau à l'autre bout du monde », pour le Mer 3 mars 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
-Si aucune vraie photo ne convient pour la miniature le 20 février, propose-moi un autre sujet français.
+ATTENTION, le 3 mars est une date LIBRE et ce sujet n'est que le secours. Avant de fabriquer, demande-moi les captures de YouTube Studio et propose-moi la suite de la vidéo qui a le mieux marché. Fais le jumeau seulement si je le choisis et si une vraie photo convient pour la miniature.
 
 Commence par récupérer le travail déjà fait :
 git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD
@@ -386,7 +386,7 @@ J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. U
 ## 28 à 30 · 24 au 31 mars · Vidéo libre, choisie avec tes résultats (à partir du 17 janvier)
 
 ```
-Choisis puis fais la prochaine vidéo CurioScope libre (numéros 28 à 30, du 24 au 31 mars 2027, 17 h). Je te joins les captures ou les fichiers de YouTube Studio.
+Choisis puis fais la prochaine vidéo CurioScope libre (le numéro 22, le 3 mars 2027, ou les numéros 28 à 30, du 24 au 31 mars, 17 h). Je te joins les captures ou les fichiers de YouTube Studio.
 
 D'abord, sans rien fabriquer : regarde ce qui a marché (vues engagées, durée regardée, clics), cherche ce que les gens tapent et ce qui réussit sur de petites chaînes, puis donne-moi 3 sujets notés sur 100, dont une suite de notre meilleure vidéo. Sous 65, on ne fait pas. Règle de dosage : sur 8 vidéos, au moins 3 proches des Français, 2 au plus qui parlent d'abord à un autre public, jamais deux de suite. Attends mon choix.
 

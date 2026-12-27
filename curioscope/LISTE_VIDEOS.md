@@ -17,7 +17,7 @@ Notes : contrôle des faits / envie de cliquer, sur 100. Ce sont des avis de rel
 | 19 | Sam 20 février | Pourquoi Nice est devenue française ? | nice | 68 après contrôle | à faire ; remplace les phares (accord du créateur, 27 décembre) |
 | 20 | Mer 24 février | Kuaför : pourquoi la Turquie a gardé ce mot français ? | turc | 61 / 67 | provisoire |
 | 21 | Sam 27 février | Pourquoi Paris est si petite ? Regarde ta carte | paris | 82 au premier contrôle | à faire ; remplace Midway |
-| 22 | Mer 3 mars | La France a un jumeau à l'autre bout du monde | jumeau | contrôlé au 1er cabinet / 66 | à faire ; photo à trouver avant le 20 février, sinon un autre sujet français |
+| 22 | Mer 3 mars | **LIBRE** : suite de la vidéo qui marche le mieux (secours : La France a un jumeau à l'autre bout du monde) | jumeau | secours : 66 | à choisir vers le 20 février avec les chiffres de Studio (accord du créateur, 27 décembre) |
 | 23 | Sam 6 mars | Pourquoi le Ghana et le Bénin portent le nom d'un royaume étranger ? | ghana | contrôlé au 1er cabinet / 68 | à faire ; 70 ans de l'indépendance du Ghana ce jour-là |
 | 24 | Mer 10 mars | Pourquoi les gares françaises mentaient sur l'heure ? | gares | contrôlé au 1er cabinet / 65 | à faire ; anniversaire de la nuit du 10 au 11 mars 1911 |
 | 25 | Sam 13 mars | Bretagne, Grande-Bretagne : laquelle a donné son nom à l'autre ? | bretagne | 78 au premier contrôle | à faire ; remplace Nguyen |
