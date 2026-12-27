@@ -1,0 +1,50 @@
+{
+ "publishAt": "2027-01-29T18:00:00+01:00",
+ "publishWhy": "Vendredi 29 janvier à 18 h : décalée de trois jours pour laisser le 26 janvier à Takata.",
+ "title": "Brandt, Thomson, Camaïeu : qui se cache vraiment derrière ?",
+ "titles": [
+  "Brandt, Thomson, Camaïeu : qui se cache vraiment derrière ?"
+ ],
+ "checklist": [
+  {
+   "done": false,
+   "label": "NOUVEAU : Dans Studio, changer la date de publication : vendredi 29 janvier 2027, 18 h"
+  },
+  {
+   "done": false,
+   "label": "NOUVEAU : Dans l'Éditeur de Studio, couper de 7:34 jusqu'à la fin (la vidéo annoncée ne suit plus), puis vérifier l'écran de fin"
+  },
+  {
+   "done": false,
+   "label": "NOUVEAU : coller le nouveau titre"
+  },
+  {
+   "done": false,
+   "label": "Téléverser la vidéo et la miniature"
+  },
+  {
+   "done": false,
+   "label": "Coller le titre, la description et les tags"
+  },
+  {
+   "done": false,
+   "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+  },
+  {
+   "done": false,
+   "label": "Importer les sous-titres (.srt)"
+  },
+  {
+   "done": false,
+   "label": "Ajouter à la playlist « Qui fabrique vraiment vos produits ? »"
+  },
+  {
+   "done": false,
+   "label": "Écran de fin à partir de 07:20 : « Meilleure pour le spectateur » + S'abonner"
+  },
+  {
+   "done": false,
+   "label": "Épingler le commentaire"
+  }
+ ]
+}

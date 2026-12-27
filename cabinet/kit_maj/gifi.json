@@ -1,0 +1,35 @@
+{
+ "title": "GiFi : pourquoi ses fans sont partis",
+ "titles": [
+  "GiFi : pourquoi ses fans sont partis"
+ ],
+ "publishAt": {
+  "__delete__": true
+ },
+ "season": {
+  "__delete__": true
+ },
+ "publishWhy": "En réserve. Sa place du 15 janvier va à Renault. À reprendre quand le repreneur sera connu.",
+ "checklist": [
+  {
+   "done": true,
+   "label": "Script, montage, textes et miniature"
+  },
+  {
+   "done": false,
+   "label": "Après le 8 janvier : ajuster la fin selon la décision du tribunal (Claude)"
+  },
+  {
+   "done": false,
+   "label": "Remplacer l'ancienne photo d'Action dans la vidéo (Claude)"
+  },
+  {
+   "done": false,
+   "label": "Fabriquer la vidéo et la mettre ici (Claude)"
+  },
+  {
+   "done": false,
+   "label": "Ajouter à la playlist « Le vrai business des grandes marques »"
+  }
+ ]
+}

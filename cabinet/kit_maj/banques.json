@@ -1,0 +1,44 @@
+{
+ "checklist": [
+  {
+   "done": false,
+   "label": "NOUVEAU : Dans l'Éditeur de Studio, couper de 7:15 jusqu'à la fin (la vidéo annoncée ne suit plus), puis vérifier l'écran de fin"
+  },
+  {
+   "done": true,
+   "label": "Remplacer la miniature dans YouTube Studio par « L'appât ? »"
+  },
+  {
+   "done": true,
+   "label": "Téléverser la vidéo et la miniature"
+  },
+  {
+   "done": false,
+   "label": "Coller le titre, la description et les tags"
+  },
+  {
+   "done": false,
+   "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+  },
+  {
+   "done": false,
+   "label": "Importer les sous-titres (.srt)"
+  },
+  {
+   "done": true,
+   "label": "Ajouter à la playlist « Le vrai business des grandes marques »"
+  },
+  {
+   "done": false,
+   "label": "Écran de fin à partir de 07:00 : vidéo Nike + S'abonner"
+  },
+  {
+   "done": true,
+   "label": "Programmer : mardi 12 janvier 2027, 18 h"
+  },
+  {
+   "done": false,
+   "label": "Épingler le commentaire"
+  }
+ ]
+}

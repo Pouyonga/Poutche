@@ -1,0 +1,48 @@
+{
+ "title": "Soldes : qui gagne encore de l'argent à −50 % ?",
+ "titles": [
+  "Soldes : qui gagne encore de l'argent à −50 % ?"
+ ],
+ "checklist": [
+  {
+   "done": false,
+   "label": "NOUVEAU : coller le nouveau titre"
+  },
+  {
+   "done": true,
+   "label": "Miniature remplacée par la nouvelle"
+  },
+  {
+   "done": true,
+   "label": "Téléverser la vidéo et la miniature"
+  },
+  {
+   "done": false,
+   "label": "Coller le titre, la description et les tags"
+  },
+  {
+   "done": false,
+   "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+  },
+  {
+   "done": false,
+   "label": "Importer les sous-titres (.srt)"
+  },
+  {
+   "done": true,
+   "label": "Ajouter à la playlist « Ce que vous payez vraiment »"
+  },
+  {
+   "done": false,
+   "label": "Écran de fin à partir de 07:44 : vidéo Vinted + S'abonner"
+  },
+  {
+   "done": true,
+   "label": "Programmer : mardi 5 janvier 2027, 18 h"
+  },
+  {
+   "done": false,
+   "label": "Épingler le commentaire"
+  }
+ ]
+}

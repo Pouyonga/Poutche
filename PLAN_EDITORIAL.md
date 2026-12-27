@@ -55,57 +55,58 @@ Conclusion : l'algorithme ne regarde pas ta taille. Il regarde le sujet et la mi
 2. **1:00 à 3:00, le contexte** : ce que la marque représente pour les Français.
 3. **3:00 à 10:00, l'enquête** : 2 ou 3 explications évidentes, examinées puis écartées ou jugées insuffisantes, un document montré pour chacune.
 4. **Dernier quart, la réponse** : le mécanisme caché, avec le moment « La preuve ».
-5. **Dernière minute, la chute** : ce que ça change pour votre portefeuille, une phrase qui reste, puis l'annonce de la vidéo suivante.
+5. **Dernière minute, la chute** : ce que ça change pour votre portefeuille, une phrase d'avis qui reste, puis la question aux spectateurs. Pas d'annonce de la vidéo suivante (décidé le 27 décembre 2026).
 
 ## 3. Calendrier : mardi et vendredi à 18 h
 
-Validé par le créateur le 21 décembre 2026. La version de référence est dans l'artefact « Kit L'Envers du Business » (document `channel/plan` de sa base) : c'est la seule page à tenir à jour, l'ancien catalogue n'est plus utilisé. V01 à V05 (Black Friday, GTA 6, McDonald's, Shein, Lidl) ont déjà leur fiche.
+Validé par le créateur le 21 décembre 2026, revu et accepté le 27 décembre 2026. La version de référence est dans l'artefact « Kit L'Envers du Business » (document `channel/plan` de sa base) : c'est la seule page à tenir à jour, l'ancien catalogue n'est plus utilisé. V01 à V05 (Black Friday, GTA 6, McDonald's, Shein, Lidl) ont déjà leur fiche.
 
 Un sujet de saison sort quelques jours avant sa date, avec un titre qui reste valable toute l'année.
 
 | N° | Date | Titre proposé | Saison | État |
 |---|---|---|---|---|
-| V06 | 2026-12-25 | Vinted est gratuit… alors qui paie ? | Noël | Prête |
+| V12 |  | GiFi : pourquoi ses fans sont partis |  | En réserve |
+| V06 | 2026-12-25 | Vinted est gratuit… alors qui paie ? | Noël | Publiée |
 | V07 | 2026-12-29 | Costco gagne presque rien sur ce que vous achetez |  | Programmée |
-| V08 | 2027-01-01 | Basic-Fit : le business des abonnés qui ne viennent pas | Bonnes résolutions | Prête |
-| V09 | 2027-01-05 | Soldes : qui gagne VRAIMENT de l'argent ? | Soldes d'hiver, le 6 janvier | Prête |
-| V10 | 2027-01-08 | Pourquoi Nike s'effondre |  | Prête |
-| V11 | 2027-01-12 | Ce que votre banque gagne avec votre compte gratuit |  | Prête |
-| V12 | 2027-01-15 | GiFi : pourquoi les clients sont partis | Actualité : audience GiFi le 8 janvier | En cours : rendu après l’audience du 8 janvier |
-| V13 | 2027-01-19 | Netflix : pourquoi vous payez toujours plus |  | À faire |
-| V14 | 2027-01-22 | Médicaments : 517 millions d'euros remboursés pour rien |  | Prête |
-| V15 | 2027-01-26 | Que deviennent les marques qui étaient PARTOUT ? |  | À faire |
-| V16 | 2027-01-29 | Marques distributeurs : qui fabrique vraiment ce que vous achetez ? |  | À faire |
-| V17 | 2027-02-02 | Stations de ski : où part votre forfait ? | Vacances d'hiver, dès le 6 février | À faire |
-| V18 | 2027-02-05 | Le business caché des roses | Saint-Valentin | À faire |
-| V19 | 2027-02-09 | Parfums : ce que vous payez vraiment | Saint-Valentin | À faire |
-| V20 | 2027-02-12 | IKEA : le parcours qui vous fait dépenser 2 fois plus |  | À faire |
-| V21 | 2027-02-16 | iPhone : tout ce que vous payez après l'achat |  | À faire |
-| V22 | 2027-02-19 | Écoles de commerce : où va votre argent ? | Choix Parcoursup | À faire |
-| V23 | 2027-02-23 | Coca-Cola : ce que vous payez vraiment dans une bouteille |  | À faire |
-| V24 | 2027-02-26 | Tesla : la fin de la folie ? |  | À faire |
-| V25 | 2027-03-02 | Comment Uber Eats et Deliveroo prennent 30 % de votre burger |  | À faire |
-| V26 | 2027-03-05 | Pourquoi les imprimantes sont moins chères que leur encre |  | À faire |
-| V27 | 2027-03-09 | Le vrai business de Decathlon |  | À faire |
-| V28 | 2027-03-12 | Assurance téléphone : sur 10 €, 2 € servent à vous rembourser |  | À faire |
-| V29 | 2027-03-16 | Le cacao a chuté. Pourquoi vos œufs de Pâques restent chers ? | Pâques, le 28 mars | À faire |
-| V30 | 2027-03-19 | Lidl, version documentaire (nouveau titre à mettre) |  | Programmée |
-| V31 | 2027-03-23 | Lunettes : pourquoi si cher ? |  | À faire |
-| V32 | 2027-03-26 | Pourquoi Temu perd de l'argent sur chaque colis |  | À faire |
-| V33 | 2027-03-30 | Ryanair : comment un billet à 15 € peut être rentable | Vacances de printemps, dès le 3 avril | À faire |
-| V34 | 2027-04-02 | Carte bancaire : ce que Visa gagne sur vos achats |  | À faire |
-| V35 | 2027-04-06 | Pourquoi Amazon perd de l'argent sur Prime |  | À faire |
-|  | 2027-04-09 | Pourquoi Starbucks est en réalité une banque |  | À faire |
-|  | 2027-04-13 | Payer en 4 fois « sans frais » : qui paie ? |  | À faire |
-|  | 2027-04-16 | Spotify a mis 18 ans à gagner de l'argent |  | À faire |
-|  | 2027-04-20 | Crédit immobilier : ce que gagne la banque |  | À faire |
-|  | 2027-04-23 | Noz : le magasin qui vit des invendus des autres |  | À faire |
-|  | 2027-04-27 | Le business du permis de conduire |  | À faire |
-|  | 2027-04-30 | Pourquoi les Chinois quittent les châteaux bordelais |  | À faire |
+| V08 | 2027-01-01 | Basic-Fit : le business des abonnés qui ne viennent pas | Bonnes résolutions | Programmée |
+| V09 | 2027-01-05 | Soldes : qui gagne encore de l'argent à −50 % ? | Soldes d'hiver, le 6 janvier | Programmée |
+| V10 | 2027-01-08 | Nike : l'erreur qui lui a coûté cher |  | Programmée |
+| V11 | 2027-01-12 | Ce que votre banque gagne avec votre compte gratuit |  | Programmée |
+| V33 | 2027-01-15 | Clio à 200 € par mois : à qui appartient la voiture ? |  | À faire |
+| V13 | 2027-01-19 | Netflix : pourquoi vous payez toujours plus |  | Programmée |
+| V14 | 2027-01-22 | Médicaments : environ 517 millions d'euros remboursés pour rien |  | Programmée |
+| V34 | 2027-01-26 | Airbag Takata : l'argent ne viendra pas tout seul | Ouverture des demandes le 27 janvier | À faire |
+| V15 | 2027-01-29 | Brandt, Thomson, Camaïeu : qui se cache vraiment derrière ? |  | Programmée |
+| V17 | 2027-02-02 | Forfait de ski : pourquoi vous payez si cher | Vacances d'hiver, dès le 6 février | Programmée |
+| V18 | 2027-02-05 | Saint-Valentin : ce qu'on ne vous dit pas sur vos roses | Saint-Valentin | Programmée |
+| V19 | 2027-02-09 | Montblanc, Lacoste, Jimmy Choo : ils ne fabriquent pas leur parfum | Saint-Valentin | Programmée |
+| V20 | 2027-02-12 | IKEA : pourquoi vous repartez avec plus que prévu |  | Programmée |
+| V21 | 2027-02-16 | iPhone : tout ce que vous payez après l'achat |  | Programmée |
+| V35 | 2027-02-19 | Au supermarché, le rayon du steak perd de l'argent |  | À faire |
+| V23 | 2027-02-23 | Coca-Cola : pourquoi vous payez presque le double |  | Programmée |
+| V24 | 2027-02-26 | Tesla : le neuf baisse de 8 500 €, et le vôtre ? |  | Programmée |
+| V25 | 2027-03-02 | Uber Eats : pourquoi votre burger coûte plus cher qu'au comptoir |  | Programmée |
+| V26 | 2027-03-05 | Imprimante : pourquoi l'encre coûte plus cher que la machine |  | Programmée |
+| V27 | 2027-03-09 | Decathlon : 13 € en magasin, 6,41 € à la sortie de l'usine |  | Programmée |
+| V28 | 2027-03-12 | Assurance téléphone : ce que le vendeur ne vous dit pas |  | programmée |
+| V29 | 2027-03-16 | Le cacao a chuté. Pourquoi vos œufs de Pâques restent chers ? | Pâques, le 28 mars | Programmée |
+| V36 | 2027-03-19 | Chez le véto, certains prix se décident sans lui |  | À faire |
+| V31 | 2027-03-23 | Ray-Ban, Prada, Oakley : à qui achetez-vous vraiment vos lunettes ? |  | programmée |
+| V32 | 2027-03-26 | Temu : ce que l'Europe a trouvé dans les colis |  | programmée |
+| V37 | 2027-03-30 | Ryanair : 26 € de carburant pour un billet à 16 € | Vacances de printemps, dès le 3 avril | À faire |
+| V38 | 2027-04-02 | Ouigo : le train pas cher a pris 30 % depuis 2019 | Vacances de printemps, dès le 3 avril | À faire |
+| V39 | 2027-04-06 | Spasfon et règles douloureuses : ce qui manque au dossier |  | À faire |
+| V16 | 2027-04-13 | Deux marques, un prix différent, la même usine |  | Programmée |
+| V22 | 2027-04-20 | Écoles privées à but lucratif : où part vraiment votre argent ? |  | Programmée |
+| V40 | 2027-04-27 | Permis : le forfait dit 20 heures, la moyenne dit 34 |  | À faire |
 |  | 2027-05-04 | Airbnb : qui gagne vraiment ? |  | À faire |
+|  | 2027-05-07 | Pourquoi Amazon perd de l'argent sur Prime |  | À faire |
+|  | 2027-05-11 | Envoyer de l'argent au pays : qui se sert au passage ? | Tabaski, vers le 16 mai | À faire |
 |  | 2027-05-18 | Roland-Garros : la machine à cash | Roland-Garros | À faire |
 |  | 2027-05-21 | Interflora : à qui profite votre bouquet ? | Fête des mères, le 30 mai | À faire |
+|  | 2027-06-01 | Perrier : ce que les agents ont vu dans les armoires |  | À faire |
 |  | 2027-06-04 | Prêt étudiant : le client que les banques s'arrachent | Résultats Parcoursup | À faire |
+|  | 2027-06-11 | Vols vers l'Afrique : pourquoi c'est si cher ? | Départs d'été et CAN, dès le 19 juin | À faire |
 |  | 2027-06-15 | Campings : pourquoi c'est devenu si cher | Été | À faire |
 |  | 2027-06-18 | Disney et Parc Astérix : le vrai business des parcs | Été | À faire |
 |  | 2027-06-29 | Tour de France : gratuit pour vous, qui paie ? | Tour de France | À faire |

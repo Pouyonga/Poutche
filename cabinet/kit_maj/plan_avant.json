@@ -1,0 +1,386 @@
+{
+ "items": [
+  {
+   "code": "V06",
+   "date": "2026-12-25",
+   "season": "Noël",
+   "status": "Programmée",
+   "title": "Vinted est gratuit… alors qui paie ?"
+  },
+  {
+   "code": "V07",
+   "date": "2026-12-29",
+   "status": "Programmée",
+   "title": "Costco gagne presque rien sur ce que vous achetez"
+  },
+  {
+   "code": "V08",
+   "date": "2027-01-01",
+   "season": "Bonnes résolutions",
+   "status": "Programmée",
+   "title": "Basic-Fit : le business des abonnés qui ne viennent pas"
+  },
+  {
+   "code": "V09",
+   "date": "2027-01-05",
+   "season": "Soldes d'hiver, le 6 janvier",
+   "status": "Programmée",
+   "title": "Soldes : qui gagne VRAIMENT de l'argent ?"
+  },
+  {
+   "code": "V10",
+   "date": "2027-01-08",
+   "status": "Programmée",
+   "title": "Pourquoi Nike s'effondre"
+  },
+  {
+   "code": "V11",
+   "date": "2027-01-12",
+   "status": "Programmée",
+   "title": "Ce que votre banque gagne avec votre compte gratuit"
+  },
+  {
+   "code": "V12",
+   "date": "2027-01-15",
+   "season": "Actualité : audience GiFi le 8 janvier",
+   "status": "À faire",
+   "title": "GiFi : pourquoi les clients sont partis"
+  },
+  {
+   "code": "V13",
+   "date": "2027-01-19",
+   "status": "Programmée",
+   "title": "Netflix : pourquoi vous payez toujours plus"
+  },
+  {
+   "code": "V14",
+   "date": "2027-01-22",
+   "status": "Programmée",
+   "title": "Médicaments : 517 millions d'euros remboursés pour rien"
+  },
+  {
+   "code": "V15",
+   "date": "2027-01-26",
+   "status": "Programmée",
+   "title": "Thomson, Brandt, Camaïeu : qui se cache vraiment derrière ?"
+  },
+  {
+   "code": "V16",
+   "date": "2027-01-29",
+   "status": "Programmée",
+   "title": "Marques distributeurs : qui fabrique vraiment ce que vous achetez ?"
+  },
+  {
+   "code": "V17",
+   "date": "2027-02-02",
+   "season": "Vacances d'hiver, dès le 6 février",
+   "status": "Programmée",
+   "title": "Forfait de ski : pourquoi vous payez si cher"
+  },
+  {
+   "code": "V18",
+   "date": "2027-02-05",
+   "season": "Saint-Valentin",
+   "status": "Programmée",
+   "title": "Saint-Valentin : ce qu'on ne vous dit pas sur vos roses"
+  },
+  {
+   "code": "V19",
+   "date": "2027-02-09",
+   "season": "Saint-Valentin",
+   "status": "Programmée",
+   "title": "Votre parfum de marque n'est pas fait par la marque"
+  },
+  {
+   "code": "V20",
+   "date": "2027-02-12",
+   "status": "Programmée",
+   "title": "IKEA : pourquoi vous repartez avec plus que prévu"
+  },
+  {
+   "code": "V21",
+   "date": "2027-02-16",
+   "status": "Programmée",
+   "title": "iPhone : tout ce que vous payez après l'achat"
+  },
+  {
+   "code": "V22",
+   "date": "2027-02-19",
+   "season": "Choix Parcoursup",
+   "status": "Programmée",
+   "title": "Écoles de commerce privées : où part vraiment votre argent ?"
+  },
+  {
+   "code": "V23",
+   "date": "2027-02-23",
+   "status": "Programmée",
+   "title": "Qui fabrique vraiment votre Coca-Cola ?"
+  },
+  {
+   "code": "V24",
+   "date": "2027-02-26",
+   "status": "Programmée",
+   "title": "Tesla : ce que les propriétaires n'ont pas vu venir"
+  },
+  {
+   "code": "V25",
+   "date": "2027-03-02",
+   "status": "Programmée",
+   "title": "Uber Eats : pourquoi votre burger coûte plus cher qu'au comptoir"
+  },
+  {
+   "code": "V26",
+   "date": "2027-03-05",
+   "status": "Programmée",
+   "title": "Imprimante : pourquoi l'encre coûte plus cher que la machine"
+  },
+  {
+   "code": "V27",
+   "date": "2027-03-09",
+   "status": "Programmée",
+   "title": "Qui fabrique vraiment vos affaires Decathlon ?"
+  },
+  {
+   "code": "V28",
+   "date": "2027-03-12",
+   "status": "programmée",
+   "title": "Assurance téléphone : ce que le vendeur ne vous dit pas"
+  },
+  {
+   "code": "V29",
+   "date": "2027-03-16",
+   "season": "Pâques, le 28 mars",
+   "status": "Programmée",
+   "title": "Le cacao a chuté. Pourquoi vos œufs de Pâques restent chers ?"
+  },
+  {
+   "code": "V30",
+   "date": "2027-03-19",
+   "status": "Programmée",
+   "title": "Lidl ne publie pas son bénéfice… mais ses chiffres officiels disent tout"
+  },
+  {
+   "code": "V31",
+   "date": "2027-03-23",
+   "status": "programmée",
+   "title": "Ray-Ban, Prada, Oakley : à qui achetez-vous vraiment vos lunettes ?"
+  },
+  {
+   "code": "V32",
+   "date": "2027-03-26",
+   "status": "programmée",
+   "title": "Temu : ce que l'Europe a trouvé dans vos colis"
+  },
+  {
+   "code": "V33",
+   "date": "2027-03-30",
+   "season": "Vacances de printemps, dès le 3 avril",
+   "status": "À faire",
+   "title": "Ryanair : comment un billet à 15 € peut être rentable"
+  },
+  {
+   "code": "V34",
+   "date": "2027-04-02",
+   "status": "À faire",
+   "title": "Carte bancaire : ce que Visa gagne sur vos achats"
+  },
+  {
+   "code": "V35",
+   "date": "2027-04-06",
+   "season": "Présidentielle, les 11 et 25 avril",
+   "status": "À faire",
+   "title": "Présidentielle : qui paie vraiment la campagne ?"
+  },
+  {
+   "date": "2027-04-09",
+   "status": "À faire",
+   "title": "Pourquoi Starbucks est en réalité une banque"
+  },
+  {
+   "date": "2027-04-13",
+   "status": "À faire",
+   "title": "Payer en 4 fois « sans frais » : qui paie ?"
+  },
+  {
+   "date": "2027-04-16",
+   "status": "À faire",
+   "title": "Spotify a mis 18 ans à gagner de l'argent"
+  },
+  {
+   "date": "2027-04-20",
+   "status": "À faire",
+   "title": "Crédit immobilier : ce que gagne la banque"
+  },
+  {
+   "date": "2027-04-23",
+   "status": "À faire",
+   "title": "Noz : le magasin qui vit des invendus des autres"
+  },
+  {
+   "date": "2027-04-27",
+   "status": "À faire",
+   "title": "Le business du permis de conduire"
+  },
+  {
+   "date": "2027-04-30",
+   "status": "À faire",
+   "title": "Pourquoi les Chinois quittent les châteaux bordelais"
+  },
+  {
+   "date": "2027-05-04",
+   "status": "À faire",
+   "title": "Airbnb : qui gagne vraiment ?"
+  },
+  {
+   "date": "2027-05-07",
+   "status": "À faire",
+   "title": "Pourquoi Amazon perd de l'argent sur Prime"
+  },
+  {
+   "date": "2027-05-11",
+   "season": "Tabaski, vers le 16 mai",
+   "status": "À faire",
+   "title": "Envoyer de l'argent au pays : qui se sert au passage ?"
+  },
+  {
+   "date": "2027-05-18",
+   "season": "Roland-Garros",
+   "status": "À faire",
+   "title": "Roland-Garros : la machine à cash"
+  },
+  {
+   "date": "2027-05-21",
+   "season": "Fête des mères, le 30 mai",
+   "status": "À faire",
+   "title": "Interflora : à qui profite votre bouquet ?"
+  },
+  {
+   "date": "2027-06-04",
+   "season": "Résultats Parcoursup",
+   "status": "À faire",
+   "title": "Prêt étudiant : le client que les banques s'arrachent"
+  },
+  {
+   "date": "2027-06-11",
+   "season": "Départs d'été et CAN, dès le 19 juin",
+   "status": "À faire",
+   "title": "Vols vers l'Afrique : pourquoi c'est si cher ?"
+  },
+  {
+   "date": "2027-06-15",
+   "season": "Été",
+   "status": "À faire",
+   "title": "Campings : pourquoi c'est devenu si cher"
+  },
+  {
+   "date": "2027-06-18",
+   "season": "Été",
+   "status": "À faire",
+   "title": "Disney et Parc Astérix : le vrai business des parcs"
+  },
+  {
+   "date": "2027-06-29",
+   "season": "Tour de France",
+   "status": "À faire",
+   "title": "Tour de France : gratuit pour vous, qui paie ?"
+  },
+  {
+   "date": "2027-07-06",
+   "season": "Départs en vacances",
+   "status": "À faire",
+   "title": "Péages : pourquoi vous payez toujours plus ?"
+  },
+  {
+   "date": "2027-07-13",
+   "season": "Été",
+   "status": "À faire",
+   "title": "Booking : la commission invisible"
+  },
+  {
+   "date": "2027-07-27",
+   "season": "Été",
+   "status": "À faire",
+   "title": "Casinos : pourquoi la maison gagne toujours"
+  },
+  {
+   "date": "2027-08-10",
+   "season": "Été",
+   "status": "À faire",
+   "title": "Festivals : pourquoi les places sont si chères"
+  },
+  {
+   "date": "2027-08-24",
+   "season": "Rentrée",
+   "status": "À faire",
+   "title": "Fournitures scolaires : qui s'enrichit à la rentrée ?"
+  },
+  {
+   "date": "2027-09-07",
+   "status": "À faire",
+   "title": "Ferrari gagne plus en limitant ses ventes"
+  },
+  {
+   "date": "2027-09-21",
+   "status": "À faire",
+   "title": "Mutuelles : où vont vos cotisations ?"
+  },
+  {
+   "date": "2027-10-05",
+   "status": "À faire",
+   "title": "Red Bull ne fabrique pas ses canettes ?"
+  },
+  {
+   "date": "2027-10-26",
+   "season": "Toussaint, le 1er novembre",
+   "status": "À faire",
+   "title": "Pompes funèbres : le business dont personne ne parle"
+  },
+  {
+   "date": "2027-11-09",
+   "status": "À faire",
+   "title": "Hermès : pourquoi on vous refuse un sac"
+  },
+  {
+   "date": "2027-11-16",
+   "season": "Black Friday, le 26 novembre",
+   "status": "À faire",
+   "title": "Black Friday 2027"
+  },
+  {
+   "date": "2027-11-30",
+   "season": "Journée contre le sida, le 1er décembre",
+   "status": "À faire",
+   "title": "Préservatifs : qui les fabrique vraiment ?"
+  },
+  {
+   "date": "2027-12-03",
+   "season": "Dons de fin d'année",
+   "status": "À faire",
+   "title": "Associations : où va votre don ?"
+  },
+  {
+   "date": "2027-12-07",
+   "season": "Noël",
+   "status": "À faire",
+   "title": "Le business caché des jouets"
+  },
+  {
+   "date": "2027-12-14",
+   "season": "Fêtes de fin d'année",
+   "status": "À faire",
+   "title": "Champagne : qui gagne sur votre bouteille ?"
+  },
+  {
+   "date": "2027-12-21",
+   "season": "Noël",
+   "status": "À faire",
+   "title": "FDJ : le vrai gagnant du Loto"
+  },
+  {
+   "date": "2027-12-28",
+   "season": "Après Noël",
+   "status": "À faire",
+   "title": "Cartes cadeaux : à qui profite l'argent oublié ?"
+  }
+ ]
+}

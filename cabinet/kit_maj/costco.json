@@ -1,0 +1,20 @@
+{
+ "checklist": [
+  {
+   "done": false,
+   "label": "NOUVEAU : Dans l'Éditeur de Studio, couper de 5:19 jusqu'à la fin (la vidéo annoncée ne suit plus), puis vérifier l'écran de fin"
+  },
+  {
+   "done": true,
+   "label": "Miniature remplacée par la nouvelle"
+  },
+  {
+   "done": true,
+   "label": "Programmer : mardi 29 décembre 2026, 18 h"
+  },
+  {
+   "done": false,
+   "label": "Vérifier la playlist « Le vrai business des grandes marques »"
+  }
+ ]
+}
