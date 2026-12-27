@@ -1,4 +1,5 @@
 # Contrôle du montage AVANT le rendu : répétitions, preuves à l'écran, bruitages.
+# Un graphique dessiné dans une animation (clip a_*.mp4) n'est pas visible d'ici : le plan le déclare avec "analyse": true.
 # usage : python3 controle.py <dossier_video>    (code de sortie 1 si une règle n'est pas respectée)
 # Pour suivre un même sujet filmé sous plusieurs angles (façade, logo…), mettre "sujet": "siege" sur les scènes.
 import sys, os, json, collections
@@ -12,7 +13,7 @@ for s, a, b in zip(S, st, st[1:]):
     if typ == 'doc': preuves += b - a
     if typ in ('photo', 'video'):   # les fonds floutés derrière un document ou un graphique ne comptent pas : on ne les reconnaît pas
         k = s.get('sujet') or s['src']; duree[k] += b - a; passages[k] += 1; limite[k] = 3 if typ == 'video' else 2   # une vidéo peut revenir une fois de plus, à un autre moment du clip
-    analyses += any(e['type'] in ('tableau', 'courbe', 'repartition', 'barres', 'stats', 'etapes') for e in s.get('elements', []))
+    analyses += bool(s.get('analyse')) or any(e['type'] in ('tableau', 'courbe', 'repartition', 'barres', 'stats', 'etapes') for e in s.get('elements', []))
 ko = []
 # repères de temps : chaque élément doit tomber dans son plan, et « sN/w:mot » dans la phrase N
 def refs(o):

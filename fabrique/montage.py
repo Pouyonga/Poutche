@@ -1,3 +1,4 @@
+import math
 # Moteur de montage « documentaire » : 1920x1080, 30 i/s, piloté par <dossier>/scenes.json.
 # usage : python3 montage.py <dossier_video> [--apercu 4.9 12 30]   (aperçus PNG dans <dossier>/apercus/)
 #         python3 montage.py <dossier_video>                         (vidéo finale <dossier>/video.mp4)
@@ -53,6 +54,7 @@ def photo(src, **g):
 _blur = {}
 def blurbg(src=None):
     if src not in _blur:
+        if not src and SPEC.get('fond_image'): _blur[src] = Image.open(os.path.join(D, SPEC['fond_image'])).convert('RGB').resize((W, H)); return _blur[src]   # fond en matière (papier)
         if not src and SPEC.get('fond'): _blur[src] = Image.new('RGB', (W, H), tuple(SPEC['fond'])); return _blur[src]
         im = Image.open(P(src)) if src else Image.new('RGB', (W, H), (20, 20, 24))
         _blur[src] = cover(grade(im, sat=.3, bri=.35), W, H).filter(ImageFilter.GaussianBlur(28))
@@ -301,9 +303,31 @@ def el_telephones(lay, e, t):
         if q > 0 and it.get('heure'): put(lay, it['heure'], (it['x'], y + h / 2), 'black', 84, 'blanc', 'mm', q)
         if it.get('barre'): bq = ap(t, R(it['barre'])); L = w * .42 * bq; cy = y + h / 2; [d.line((it['x'] - s_ * L, cy - L, it['x'] + s_ * L, cy + L), fill=(235, 60, 50, int(255 * bq)), width=26) for s_ in (1, -1)] if bq > 0 else None
         put(lay, it.get('label', ''), (it['x'], y0 - 62), 'black', 58, it.get('couleur', 'ambre'), 'mm', p)
+_pap = {}
+def el_papier(lay, e, t):
+    """étiquette en papier déchiré (police Bricolage) : at, text, pos, size, color = encre, bg = papier, r = angle ; animée à 12 images par seconde"""
+    a = R(e['at']); o = R(e['out']) if 'out' in e else 1e9
+    if t < a or t >= o: return
+    k = (e['text'], e.get('size', 110), str(e.get('bg')), str(e.get('color')), e.get('r', -1.5))
+    if k not in _pap:
+        import random
+        f = ImageFont.truetype(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'polices', 'Bricolage-Condense.ttf'), k[1]); g = random.Random(len(k[0]) * 7 + k[1])
+        w = f.getlength(k[0]) + k[1] * .5; h = k[1] * 1.2; m = 40; im = Image.new('RGBA', (int(w) + 2 * m, int(h) + 2 * m), (0, 0, 0, 0))
+        def bord(j, d):
+            P = []
+            for (x0, y0), (x1, y1) in (((0, 0), (w, 0)), ((w, 0), (w, h)), ((w, h), (0, h)), ((0, h), (0, 0))):
+                n = max(2, int(math.hypot(x1 - x0, y1 - y0) / 20)); P += [(m + x0 + (x1 - x0) * i / n + g.uniform(-j, j) + (d if x0 + x1 > w else -d) * (y0 != y1), m + y0 + (y1 - y0) * i / n + g.uniform(-j, j) + (d if y0 + y1 > h else -d) * (x0 != x1)) for i in range(n)]
+            return P
+        s_ = Image.new('RGBA', im.size, (0, 0, 0, 0)); B = bord(3.5, 3); ImageDraw.Draw(s_).polygon([(x + 5, y + 8) for x, y in B], fill=(30, 18, 8, 150)); im.alpha_composite(s_.filter(ImageFilter.GaussianBlur(6)))
+        d = ImageDraw.Draw(im); d.polygon(B, fill=(255, 250, 238, 255)); d.polygon(bord(3, -1), fill=C(e.get('bg', [251, 243, 226])) + (255,))
+        d.text((m + w / 2, m + h * .5), k[0], font=f, fill=C(e.get('color', [42, 37, 35])) + (255,), anchor='mm'); _pap[k] = im.rotate(-k[4], resample=Image.BICUBIC, expand=True)
+    im = _pap[k]; q = int((t - a) * 12); z = (1.22, 1.08, .97)[q] if q < 3 else 1
+    if z != 1: im = im.resize((int(im.width * z), int(im.height * z)), Image.BICUBIC)
+    x, y = e.get('pos', [960, 540]); X, Y = int(x - im.width / 2), int(y - im.height / 2); cx, cy = max(0, -X), max(0, -Y)
+    lay.alpha_composite(im, (max(0, X), max(0, Y)), (cx, cy, min(im.width, cx + W - max(0, X)), min(im.height, cy + H - max(0, Y))))
 GRAD = Image.fromarray(np.tile((np.clip(1.25 - np.linspace(0, 1, W) * 1.7, 0, 1) * 235).astype(np.uint8), (H, 1)), 'L')
 OMBRE = Image.fromarray(np.tile((np.clip((np.arange(H) - (H - 420)) / 260, 0, 1)[:, None] * 205).astype(np.uint8), (1, W)), 'L')
-EL = dict(texte=el_texte, compteur=el_compteur, bandeau=el_bandeau, etapes=el_etapes, stats=el_stats, barres=el_barres,
+EL = dict(texte=el_texte, papier=el_papier, compteur=el_compteur, bandeau=el_bandeau, etapes=el_etapes, stats=el_stats, barres=el_barres,
           citation=el_citation, source=el_source, tag=el_tag, final=el_final, soustitres=el_soustitres, cartouche=el_cartouche,
           tableau=el_tableau, courbe=el_courbe, repartition=el_repartition, perso=el_perso, telephones=el_telephones)
 
