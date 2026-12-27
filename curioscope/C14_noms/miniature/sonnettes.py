@@ -35,6 +35,7 @@ def rend(cx,cy,w,noms,W=1920,H=1080,nuit=.0,lum=1.0,teint=None):
     return np.clip(res+g*.012,0,1)
 TE=(1.75,.86,.55)
 N='NDIAYE';A=[dict(t=N,f='oswald',h=.72),dict(t=N,f='marker',h=.80,r=1.2,c=(18,38,140),l=.9),dict(t=N,f='elite',h=.70,l=.9),dict(t=N,f='brico',h=.7)]
+TROIS=[dict(A[0]),dict(A[1],t='DIARRA'),dict(A[2],t='TRAORÉ',h=.80),dict(A[3],t='')]
 def txt(a,lignes,W=1920,H=1080):
     p=Image.fromarray((a[...,::-1]*255).astype(np.uint8))
     for t,x,y,S,c,r in lignes:
@@ -55,7 +56,7 @@ def papier(p,lignes,x,y,r,S,W=1920,H=1080):
     return p
 if __name__=='__main__':
     if VAR=='dupont':a=rend(378,366,560,[dict(t='',f='elite'),dict(t='DUPONT',f='elite',h=.62),dict(t='',f='elite'),dict(t='',f='elite')]);p=txt(a,[])
-    if VAR=='A':a=rend(309,341,458,A,nuit=.42,lum=1.1);p=papier(txt(a,[]),[('TOUS',285),('COUSINS ?',164)],352,535,4,0)
+    if VAR=='A':a=rend(309,341,458,TROIS,nuit=.42,lum=1.1);p=papier(txt(a,[]),[('TOUS',285),('COUSINS ?',164)],352,535,4,0)
     if VAR=='E':TE=(.45,.62,1.75);a=rend(309,341,458,A,nuit=.42,lum=1.1);p=papier(txt(a,[]),[('TOUS',285),('COUSINS ?',164)],352,535,4,0)
     if VAR=='B':a=rend(378,344,392,A,nuit=.5,lum=1.05);p=txt(a,[])
     if VAR=='C':a=rend(322,342,470,A,nuit=.5,lum=1.05);p=papier(txt(a,[]),[('LE MÊME',150),('NOM ?!',190)],370,520,4,0)
