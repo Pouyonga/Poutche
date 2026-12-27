@@ -39,7 +39,7 @@ Le billet de 10 000 francs CFA (BCEAO) : https://www.bceao.int/fr/content/billet
 
 À savoir : les cinq ponts reconnus étaient sur les projets de 1996, jamais sur les billets mis en circulation. Cette histoire est racontée par Russ Swan lui-même ; l'effeuillage du Rialto est une reconstitution d'après son récit, et les ponts en papier sont des dessins simplifiés. Le billet de 500 euros n'est plus émis depuis 2019, mais il garde sa valeur. La carte des quinze pays montre l'Union européenne de 1996.
 
-Images : billets SPECIMEN © Banque centrale européenne. Photos des sept ponts : ScWikiSc, Wikimedia Commons, CC BY-SA 4.0 (recadrées). Photos, gravures et tableaux anciens : Rijksmuseum, The Met et Cleveland Museum of Art (domaine public, CC0). Cartes simplifiées : contours Natural Earth. Autres images d'illustration : Mixkit.
+Images : billets SPECIMEN © Banque centrale européenne. Photos des sept ponts : ScWikiSc, Wikimedia Commons, CC BY-SA 4.0 (recadrées). Photos, gravures et tableaux anciens : Rijksmuseum, The Met et Cleveland Museum of Art (domaine public, CC0). Ancien pont de Neuilly : gravure ancienne (domaine public). Cartes simplifiées : contours Natural Earth. Autres images d'illustration : Mixkit.
 
 Une nouvelle question chaque mercredi et chaque samedi à 17 h.
 

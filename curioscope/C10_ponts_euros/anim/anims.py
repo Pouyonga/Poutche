@@ -10,7 +10,7 @@ A=dict(
  billet=('s12','s17',dict(p='s13/w:porte',d='s14/w:pont',n='s15/w:nom',r='s16')),
  jeu=('s46','s54',dict(g='s47',d='s48',m='s49/w:manque',c='s51',r='s52')),
  rialto=('s65','s71',dict(t='s66/w:toit-0.2',b='s67/w:boutiques-0.3',c='s68/w:rambarde-0.3',a='s69/w:arche',p='s70/w:exactement-0.3')),
- tombent=('s71','s73',dict(n='s72/w:pont')),
+ tombent=('s71','s73',dict(n='s72/w:pont',g='s72/w:Neuilly+0.15')),
  inde=('s80','s83',dict(v='s80+0.6',i='s81',h='s82')),
  mystere=('s83','s89',dict(b='s84',s='s86',m='s88')),
  repare=('s104','s107',dict(p='s104/w:pilier',c='s105',a='s106/w:aqueduc')),
