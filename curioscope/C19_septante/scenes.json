@@ -407,7 +407,7 @@
   {
    "start": "s49",
    "type": "doc",
-   "src": "assets/a_165.png",
+   "src": "assets/a_zero.png",
    "largeur": 1640,
    "hauteur": 760,
    "dy": -85,
@@ -674,7 +674,7 @@
    "src": "assets/p_vaugelas.jpg",
    "zoom": [
     1.0,
-    1.14
+    1.03
    ],
    "centre": [
     [
@@ -1299,7 +1299,7 @@
   {
    "start": "s142",
    "type": "doc",
-   "src": "assets/w_age.png",
+   "src": "assets/a_age.png",
    "largeur": 1640,
    "hauteur": 760,
    "dy": -85,
@@ -1309,8 +1309,19 @@
    "fixe_x": true,
    "elements": [
     {
+     "type": "papier",
+     "at": "s142/w:âgé",
+     "text": "« plus le participant est âgé… »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
      "type": "source",
-     "text": "Source : M. Avanzi, francaisdenosregions.com, 2024 (enquête Internet)"
+     "text": "Source : M. Avanzi et A. Thibault, revue Langages, 2019 (enquête en France)"
     }
    ]
   },

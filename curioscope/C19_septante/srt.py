@@ -19,6 +19,9 @@ for s in json.load(open('timings.json')):
 L=[]
 for i,c in enumerate(o):
     t=' '.join(x[2] for x in c)
+    if t.endswith(' «'):t=t[:-2]
+    if t.count('»')>t.count('«'):t='« '+t if i and o[i-1][-1][2]=='«' else t
     e=c[-1][1]+.15; e=min(e,o[i+1][0][0]) if i+1<len(o) else e
+    if t=='Dix-deux, au lieu de douze.':t+=' »'
     L.append(f'{i+1}\n{f(c[0][0])} --> {f(e)}\n{t}\n')
 open('sous_titres.srt','w').write('\n'.join(L));print(len(L))

@@ -136,7 +136,7 @@ Lis juste au-dessus.
 
 35
 00:01:29,792 --> 00:01:31,628
-Dix-deux, au lieu de douze.
+Dix-deux, au lieu de douze. »
 
 36
 00:01:32,045 --> 00:01:36,509
@@ -608,11 +608,11 @@ Mais deux indices, plus au sud, vont dans le même sens.
 
 153
 00:06:54,974 --> 00:06:58,974
-Au Sénégal, ancienne colonie française, la Constitution écrit «
+Au Sénégal, ancienne colonie française, la Constitution écrit
 
 154
 00:06:58,974 --> 00:07:00,346
-soixante-quinze ans ».
+« soixante-quinze ans ».
 
 155
 00:07:00,346 --> 00:07:04,927

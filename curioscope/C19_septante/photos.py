@@ -12,7 +12,7 @@ cr('pupitres','pupitres_ardoises_1.jpg',(0,.05,1,.95),'Ancienne classe, Cardaill
 cr('porche','quinzevingts_porche.jpg',(0,.2,1,.8),'Hôpital des Quinze-Vingts, Paris','Mbzt, Wikimedia Commons, CC BY-SA 3.0')
 cr('q1567','quinzevingts_1567.jpg',(.01,.02,.99,.9),'Les Quinze-Vingts en 1567, carte ancienne','domaine public')
 cr('salon','rambouillet_salon.jpg',(0,.05,1,.95),'François Debon, L’hôtel de Rambouillet','Wikimedia Commons, CC0')
-cr('vaugelas','rue_vaugelas.jpg',(.02,.28,.98,.82),'Rue Vaugelas, Paris','Chabe01, Wikimedia Commons, CC BY-SA 4.0')
+cr('vaugelas','rue_vaugelas.jpg',(.02,.23,.98,.727),'Rue Vaugelas, Paris','Chabe01, Wikimedia Commons, CC BY-SA 4.0')
 cr('condorcet','condorcet_statue.jpg',(0,.0,1,.42),'Statue de Condorcet, Louvre','Jastrow, Wikimedia Commons, CC BY 3.0')
 cr('garlaban','garlaban_hd.jpg',(0,0,1,1),'Le Garlaban, en Provence','Clementp.fr, Wikimedia Commons, CC BY-SA 4.0')
 cr('kigali','kigali_marche.jpg',(0,.05,1,.95),'Marché de Kigali, Rwanda','Katie Taylor, Flickr, CC BY 2.0')

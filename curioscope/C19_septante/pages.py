@@ -16,6 +16,8 @@ Q=dict(
  g_lerned=(PA,468,"lerned men use them",0,None),
  a_educ=(AT,None,"systèmes d'éducation autonomes",0,None),
  a_165=(AT,None,"en Belgique (N=165)",0,None),
+ a_zero=(AT,None,"en Belgique (0 répondant)",0,None),
+ a_age=(AT,None,"plus le participant est âgé, plus il aura tendance à employer septante",0,None),
  a_heredi=(AT,None,"héréditaire",0,None),
  e_6018=(AD,None,"6018",0,None),
  s_75=(SN,None,"soixante quinze (75) ans au plus",0,None),

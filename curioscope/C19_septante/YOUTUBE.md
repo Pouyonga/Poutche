@@ -5,7 +5,7 @@
 **Description**
 Septante, c'est belge ? En décembre 1945, c'est l'école française qui conseille de l'utiliser. Alors pourquoi tu dis soixante-dix ? Prends un stylo : on commence par une petite dictée, et on finit par allumer une carte, village par village.
 
-En chemin, on croise un Anglais de 1530, un hôpital de 300 aveugles, un mot que personne n'a jamais dit (duante) et un village où la frontière n'arrêtait pas les mots.
+En chemin, on croise un Anglais de 1530, un hôpital né pour 300 personnes, un mot qui n'a jamais pris (duante) et une frontière qui n'arrêtait pas les mots.
 
 Chapitres
 0:00 Cette page n'est pas belge
@@ -33,10 +33,13 @@ Vaugelas, Remarques sur la langue françoise, 1647, p. 420
 Barrouillet, Camos, Perruchet et Seron, 2004 (l'erreur « 6018 »)
 La Croix, 17-18 novembre 1979, citée par le Trésor de la langue française : https://www.cnrtl.fr/definition/octante/adjectif
 Marcel Pagnol, Le Château de ma mère, cité par le Wiktionnaire : https://fr.wiktionary.org/wiki/septante
+Mathieu Avanzi, « Dis voir », huitante, octante ou quatre-vingts : https://dis-voir.ch/2024/11/16/huitante-octante-ou-quatre-vingts/
+Hôpital national des Quinze-Vingts, livret d'histoire (PDF)
+Constitution du Sénégal, article 28, version de 2018 (OMS) : https://extranet.who.int/cpcd/sites/default/files/public_file_repository/SEN_Senegal_Constitution_2001asof2018.pdf
 Rwanda : base de données lexicographiques panfrancophone, https://www.bdlp.org
 Condorcet, Moyens d'apprendre à compter sûrement et avec facilité
 
-À savoir : en 1945, c'était un conseil pour débuter, et je n'ai pas trouvé combien de maîtres l'ont suivi. La carte montre les parlers locaux de 1897 à 1901, pas le français de tout le monde. Les deux enfants sont inventés ; ce que chacun apprenait à l'école est une déduction. Les piles de livres donnent des ordres de grandeur. L'enquête sur Internet compte des volontaires, dont 165 Belges seulement. La phrase de La Croix est un témoignage, pas une étude. Pour le Rwanda, je n'ai qu'une seule source. Les dessins à la craie sont simplifiés. La voix est une voix de synthèse.
+À savoir : en 1945, c'était un conseil pour débuter, et je n'ai pas trouvé combien de maîtres l'ont suivi. La carte montre les parlers locaux de 1897 à 1901, pas le français de tout le monde. Les deux enfants sont inventés ; ce que chacun apprenait à l'école est une déduction. Les piles de livres donnent des ordres de grandeur. L'enquête sur Internet compte des volontaires, dont 165 Belges seulement. La phrase de La Croix est un témoignage, pas une étude. Les Quinze-Vingts accueillaient trois cents personnes : surtout des aveugles, et des voyants pour les aider. En 1530, notre Anglais parle du français, pas des parlers de village. Pour le Rwanda, je n'ai qu'une seule source. Les dessins à la craie sont simplifiés. La voix est une voix de synthèse.
 
 Images : classe d'Épinay, Quinze-Vingts en 1567 (domaine public). Wikimedia Commons : Unuaiga, Chabe01 et Clementp.fr (CC BY-SA 4.0), Mbzt (CC BY-SA 3.0), Jastrow (CC BY 3.0), tableau de François Debon (CC0). Marché de Kigali : Katie Taylor, Flickr (CC BY 2.0). Contours : Natural Earth et swisstopo. Miniature : photo d'ardoise de Petr Adam Dohnálek, Wikimedia Commons (CC BY-SA 3.0 cz), retouchée ; cette miniature est partagée sous la même licence.
 
