@@ -31,7 +31,7 @@ Le 4 août 1974 au Ghana (Graphic Online, anglais) : https://www.graphic.com.gh/
 
 À savoir : c'était un projet, jamais appliqué. La commission l'a adopté à une voix d'avance ; les communes consultées l'ont largement refusé, et le Loiret (287 non sur 307) n'est qu'un exemple. Les chiffres des taxis viennent d'un partisan du volant à gauche. Pour l'épée des chevaliers et Napoléon, je n'ai trouvé aucun document d'époque : cela ne prouve pas qu'il n'en existe pas. Les schémas et les cartes en papier sont simplifiés, et la silhouette de Baudry de Saunier est inventée. Les panneaux « Keep left » et les photos du Ghana sont récents ; des visages y sont floutés. La voix est une voix de synthèse.
 
-Images : Bibliothèque du Congrès, collection Bain (sans restriction connue). Flickr : roger4336 (CC BY-SA 2.0) ; pellethepoet, loudumo, satguru, Francisco Anzola et Adam Jones (CC BY 2.0) ; Txemai Argazki (CC0). Frontière d'Aflao : Enock4seth, Wikimedia Commons, CC BY-SA 4.0. Zedel de 1912 (vidéo et miniature) : Matthew Paul Argall, archive.org, CC BY 4.0, détourée et retouchée. Tableau : Eugène Galien-Laloue (domaine public). Cartes : contours Natural Earth.
+Images : Bibliothèque du Congrès, collection Bain (sans restriction connue). Flickr : roger4336 (CC BY-SA 2.0) ; pellethepoet, loudumo, satguru, Francisco Anzola et Adam Jones (CC BY 2.0) ; Txemai Argazki (CC0). Frontière d'Aflao : Enock4seth, Wikimedia Commons, CC BY-SA 4.0. Zedel de 1912 : Matthew Paul Argall, archive.org, CC BY 4.0, détourée et retouchée. Miniature (montage) : Bugatti de 1925 par seat850 et Champs-Élysées par miketnorton, Flickr, CC BY 2.0, retouchées. Tableau : Eugène Galien-Laloue (domaine public). Cartes : contours Natural Earth.
 
 Une nouvelle question chaque mercredi et chaque samedi à 17 h.
 
@@ -43,6 +43,6 @@ Une nouvelle question chaque mercredi et chaque samedi à 17 h.
 
 **Écran de fin** : choisir une vidéo déjà en ligne (la carte de l'ONU) et le bouton d'abonnement.
 
-**Miniature** : miniature/C15_gauche.jpg (vraie photo d'une Zedel de 1912, collage : miniature/maquettes.py), 8/10.
+**Miniature** : miniature/C15_gauche.jpg (vraie Bugatti de 1925 en miroir devant la vraie photo de l'Arc de Triomphe : miniature/cabine.py), 8/10.
 
 **Voix** : voix.mp3 est la sauvegarde de voice.wav ; si le conteneur est neuf : `ffmpeg -i voix.mp3 -ar 44100 -ac 1 voice.wav`, puis anim/anims.py, anim/tout.sh, monter.py, musique.py, montage.py.
