@@ -1,0 +1,3385 @@
+{
+ "assurance": {
+  "category": "Éducation",
+  "checklist": [
+   {
+    "done": false,
+    "label": "Vers le 8 mars : demander à Claude de revérifier le tarif SFR (14,99 €), le prix de l'écran chez Apple (405 €) et l'appel du dirigeant de la Sfam"
+   },
+   {
+    "done": false,
+    "label": "Téléverser la vidéo et la miniature"
+   },
+   {
+    "done": false,
+    "label": "Coller le titre, la description et les tags"
+   },
+   {
+    "done": false,
+    "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+   },
+   {
+    "done": false,
+    "label": "Importer les sous-titres (.srt)"
+   },
+   {
+    "done": false,
+    "label": "Ajouter à la playlist « Ce que vous payez vraiment »"
+   },
+   {
+    "done": false,
+    "label": "Écran de fin à partir de 05:02 : « Meilleure pour le spectateur » + S'abonner"
+   },
+   {
+    "done": false,
+    "label": "Programmer : vendredi 12 mars 2027, 18 h"
+   },
+   {
+    "done": false,
+    "label": "Épingler le commentaire"
+   }
+  ],
+  "code": "V28",
+  "description": "Sur 10 € de cotisations, 2 € seulement servent à couvrir les sinistres des clients, « voire moins ». C'est le gendarme des assurances qui le dit, à propos des contrats vendus avec un téléphone ou un voyage. Alors, où passent les 8 autres euros ?\nLes écrans cassés, les petites lignes, un courtier voyou ? On a trois suspects, et une phrase dans un rapport officiel qui donne la réponse.\n\n00:00 « Totalement anormal »\n00:28 15 € par mois, 360 € en deux ans\n01:06 Suspect n°1 : les écrans cassés\n01:29 Suspect n°2 : les petites lignes\n01:52 Le téléphone du métro et le colis vide\n02:19 Suspect n°3 : le courtier voyou\n02:53 La preuve\n03:38 Pourquoi on insiste autant\n04:03 Julie et Karim : le calcul\n04:37 Trois réflexes\n\n📚 Sources principales\n• ACPR, conférence du 6 mars 2024, citée par MoneyVox et l'AFP : https://www.moneyvox.fr/assurance/actualites/96771/assurances-voyage-et-telephonie-on-ne-voit-pas-du-tout-interet-du-client\n• Médiation de l'assurance, rapport 2024, pages 15, 16 et 98 : https://www.mediation-assurance.org/wp-content/uploads/2025/08/Rapport_annuel_2024_LMA_page-simple.pdf\n• SFR et Chubb, assurance mobile, tarifs et notice d'octobre 2025 : https://www.sfr.fr/offre-mobile/assurance-mobile\n• EIOPA, rapport de 2015 sur l'assurance mobile, citée par Actuarial Post\n• Boursorama avec l'AFP, 7 mars 2024\n• Que Choisir, 21 septembre 2017, et enquête sur la Sfam\n• KultureGeek, 14 juin 2019 ; France 3 Auvergne-Rhône-Alpes (appel d'Indexia)\n• Apple, prix de réparation d'un écran d'iPhone 17\n• Crédit Agricole, notice Visa Premier 2027, page 29\n\nÀ savoir : les « 2 € sur 10 » concernent l'ensemble des assurances vendues avec un produit (téléphone, voyage), pas un opérateur en particulier. Les 40 % de commission sont une moyenne européenne de 2015 ; le seuil de 75 % vise les pires contrats. La répartition 4 € / 2 € / 4 € est donc un ordre de grandeur, calculé par nous. Les conditions de résiliation montrées sont celles du contrat SFR : relisez toujours le vôtre. Le dirigeant de la Sfam a fait appel de sa condamnation et reste présumé innocent. Vidéo préparée le 25 décembre 2026.\n\nImages : Pexels, Mixkit et photos libres. Voix et musique générées avec ElevenLabs. Cette vidéo n'est ni sponsorisée ni validée par les marques citées.\n\n#Assurance #Téléphone #PouvoirDachat",
+  "durationSec": 322,
+  "kitFiles": {
+   "srt": {
+    "name": "V28-assurance.fr.txt",
+    "path": "/_blob/cfb84f6130c4e9680862e708fc5c059e",
+    "rename": "V28-assurance.fr.srt"
+   },
+   "thumbs": [
+    {
+     "letter": "A",
+     "lever": "Émotion",
+     "name": "V28-miniature.jpg",
+     "path": "/_blob/3bbc55bd0d1a3a1de358f1c0e4b0a2dc",
+     "preview": "/_blob/3bbc55bd0d1a3a1de358f1c0e4b0a2dc",
+     "text": "INUTILE ?"
+    }
+   ],
+   "video": {
+    "name": "V28-assurance.mp4",
+    "parts": [
+     {
+      "path": "/_blob/4b82dfb8fc78f12d359de95ad79e718e",
+      "size": 12000000
+     },
+     {
+      "path": "/_blob/db43f588171a06cfecccae8fd46df96e",
+      "size": 12000000
+     },
+     {
+      "path": "/_blob/53a541e56c78b3b4019f929deb09a74c",
+      "size": 12000000
+     },
+     {
+      "path": "/_blob/2a48207cee461a7b0ce78e9b1e46a5f3",
+      "size": 12000000
+     },
+     {
+      "path": "/_blob/f96235d592a187f0aa1f009adc903762",
+      "size": 12000000
+     },
+     {
+      "path": "/_blob/84da576b2729e0d6e405409fb650e66f",
+      "size": 12000000
+     },
+     {
+      "path": "/_blob/3cf756127b8d10c70d6c4fff5d013316",
+      "size": 12000000
+     },
+     {
+      "path": "/_blob/7d3c4d8ead201aba3d0f5739a7812842",
+      "size": 12000000
+     },
+     {
+      "path": "/_blob/f355f53a7f63293046193f993da55842",
+      "size": 1092953
+     }
+    ],
+    "size": 97092953
+   }
+  },
+  "order": 28,
+  "pinnedComment": "Votre téléphone est-il assuré ? Combien payez-vous par mois ? 👇\n\nNotre calcul, sur deux ans :\n• Julie, assurée à 14,99 € par mois : 360 €\n• Karim, sans assurance : 0 € s'il ne casse rien, 405 € s'il casse son écran une fois\nHypothèses : formule SFR à 14,99 €, écran d'iPhone 17 réparé chez Apple.",
+  "playlist": "Ce que vous payez vraiment",
+  "publishAt": "2027-03-12T18:00:00+01:00",
+  "publishWhy": "Vendredi 12 mars à 18 h. À revérifier quelques jours avant : tarif SFR, prix de l'écran chez Apple et procès en appel de la Sfam.",
+  "status": "programmée",
+  "tags": [
+   "assurance téléphone",
+   "assurance mobile",
+   "assurance smartphone",
+   "écran cassé",
+   "sfam",
+   "indexia",
+   "sfr",
+   "iphone",
+   "résilier assurance",
+   "assurance affinitaire",
+   "acpr",
+   "que choisir",
+   "arnaque assurance",
+   "pouvoir d'achat"
+  ],
+  "thumbTestHow": "Une seule miniature par vidéo, sans « Tester et comparer ». Note de Claude : 9/10 (un avis, pas une mesure).",
+  "title": "Assurance téléphone : ce que le vendeur ne vous dit pas",
+  "titles": [
+   "Assurance téléphone : ce que le vendeur ne vous dit pas"
+  ]
+ },
+ "banques": {
+  "category": "Éducation",
+  "checklist": [
+   {
+    "done": true,
+    "label": "Remplacer la miniature dans YouTube Studio par « L'appât ? »"
+   },
+   {
+    "done": true,
+    "label": "Téléverser la vidéo et la miniature"
+   },
+   {
+    "done": false,
+    "label": "Coller le titre, la description et les tags"
+   },
+   {
+    "done": false,
+    "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+   },
+   {
+    "done": false,
+    "label": "Importer les sous-titres (.srt)"
+   },
+   {
+    "done": true,
+    "label": "Ajouter à la playlist « Le vrai business des grandes marques »"
+   },
+   {
+    "done": false,
+    "label": "Écran de fin à partir de 07:11 : vidéo Nike + S'abonner"
+   },
+   {
+    "done": true,
+    "label": "Programmer : mardi 12 janvier 2027, 18 h"
+   },
+   {
+    "done": false,
+    "label": "Épingler le commentaire"
+   }
+  ],
+  "code": "V11",
+  "description": "Les Français laissent 553 milliards d'euros sur leurs comptes courants. Ils rapportent en moyenne 0,05 % par an à leurs propriétaires. Et à la banque ?\nNous avons ouvert les documents officiels de BNP Paribas, Société Générale et BoursoBank : trois machines à argent, et trois réflexes pour payer moins.\n\n00:00 La phrase écrite par BNP Paribas\n00:30 Alors, qui paie ?\n00:42 Machine n°1 : l’argent qui attend\n01:21 Le calcul sur 1 500 €\n02:04 La preuve\n02:33 Machine n°2 : le crédit\n03:18 Machine n°3 : les frais\n04:27 Les frais que vous ne voyez jamais\n04:49 BoursoBank : gratuite et rentable\n05:45 Où partent 100 € de revenus\n06:20 Trois réflexes\n06:56 Ce que vous payez vraiment\n\n📚 Sources principales\n• BNP Paribas, résultats du 4e trimestre 2025 (5 février 2026) : https://invest.bnpparibas/document/4t25-cp\n• BNP Paribas, résultats du 3e trimestre 2026 (28 octobre 2026) : https://invest.bnpparibas/document/3t26-cp\n• Société Générale, résultats 2025 (6 février 2026) : https://www.francetransactions.com/IMG/pdf/t4-2025-communique-presse-fr.pdf\n• Observatoire des tarifs bancaires, rapport 2026 : https://www.vie-publique.fr/files/rapport/pdf/303892.pdf\n• Banque centrale européenne, 17 décembre 2026 : https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.fr.html\nLes autres sources et nos calculs sont dans le commentaire épinglé.\n\nChiffres relevés en décembre 2026. Cette vidéo n'est pas un conseil financier.\nVidéo indépendante, sans lien avec les banques citées. Photos : Banque centrale européenne. Vidéos d'illustration : Mixkit. Voix et musique générées avec ElevenLabs.\n\n#Banque #Argent #Business",
+  "durationSec": 441,
+  "kitFiles": {
+   "srt": {
+    "name": "V11-banques.fr.txt",
+    "path": "/_blob/c9eb9692677cfda04e580d8a0d415674",
+    "rename": "V11-banques.fr.srt"
+   },
+   "thumbs": [
+    {
+     "letter": "A",
+     "lever": "Piège",
+     "name": "V11-miniature.jpg",
+     "path": "/_blob/c59f7bd347b98f945bfdd65133ebcff7",
+     "preview": "/_blob/c59f7bd347b98f945bfdd65133ebcff7",
+     "text": "L'APPÂT ?"
+    }
+   ]
+  },
+  "order": 11,
+  "pinnedComment": "Combien votre banque vous a-t-elle prélevé l'an dernier ? 👇 (c'est écrit sur le relevé annuel de frais, envoyé en janvier)\n\nAutres sources :\n• 553 milliards d'euros à 0,05 % (Banque de France, octobre 2026) : https://www.francetransactions.com/idees-recues/milliards-euros-dormants-compte-courant.html\n• Taux immobilier à 3,66 % : https://www.mysweetimmo.com/2026/12/05/taux-de-credit-immobilier-le-taux-moyen-grimpe-a-366-en-novembre-selon-credit-logement/\n• Frais d'incidents, UFC-Que Choisir (2018) : https://www.quechoisir.org/action-ufc-que-choisir-plafonnement-des-frais-d-incidents-bancaires-l-arbre-qui-cache-la-foret-n58313/\n• Clients fragiles (Observatoire de l'inclusion bancaire) : https://www.lafinancepourtous.com/2026/07/06/inclusion-bancaire-48-millions-de-personnes-identifiees-en-situation-de-fragilite-financiere-fin-2025/\n• Commission sur les paiements par carte : https://eur-lex.europa.eu/FR/legal-content/summary/fees-for-card-based-payments.html\n• BoursoBank, 3e trimestre 2026 : https://www.boursobank-group.com/fr/espace-presse/communiques-de-presse/forte-croissance-et-rentabilite-record-pour-boursobank-au-troisieme-trimestre-2026\n• Livret A : https://cercledelepargne.com/taux-de-remuneration-des-depots-bancaires\n\nNos calculs :\n• 1 500 € × 0,05 % = 0,75 € ; 1 500 € × 2,75 % = 41,25 € (si tout était placé à la BCE)\n• 553 Md€ × (2,75 % − 0,05 %) = 14,9 Md€ : un ordre de grandeur, avant tous les coûts, pas un bénéfice\n• Société Générale en France, 2025 : 4 319 M€ d'intérêts et 4 077 M€ de commissions sur 9 227 M€ de revenus ; bénéfice 1 815 M€\n• BoursoBank : 277 M€ ÷ 9,4 millions de clients ≈ 29 €",
+  "playlist": "Le vrai business des grandes marques",
+  "publishAt": "2027-01-12T18:00:00+01:00",
+  "publishWhy": "Mardi 12 janvier à 18 h : en janvier, les banques envoient le relevé annuel de frais. C’est le moment où les Français regardent ce que leur banque leur prend.",
+  "status": "Programmée",
+  "tags": [
+   "banque",
+   "compte courant",
+   "compte gratuit",
+   "frais bancaires",
+   "boursobank",
+   "bnp paribas",
+   "société générale",
+   "banque en ligne",
+   "dépôts à vue",
+   "livret a",
+   "taux bce",
+   "crédit immobilier",
+   "commission d'intervention",
+   "relevé annuel de frais",
+   "comment les banques gagnent de l'argent",
+   "économie expliquée"
+  ],
+  "thumbTestHow": "Une seule miniature par vidéo, sans « Tester et comparer ». Note de Claude : 9/10 (un avis, pas une mesure).",
+  "title": "Ce que votre banque gagne avec votre compte gratuit",
+  "titles": [
+   "Ce que votre banque gagne avec votre compte gratuit"
+  ],
+  "videoNote": "La vidéo est déjà programmée sur YouTube. Son fichier a été retiré du Kit pour faire de la place."
+ },
+ "basicfit": {
+  "category": "Éducation",
+  "checklist": [
+   {
+    "done": true,
+    "label": "Téléverser la vidéo et la miniature"
+   },
+   {
+    "done": false,
+    "label": "Coller le titre, la description et les tags"
+   },
+   {
+    "done": false,
+    "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+   },
+   {
+    "done": false,
+    "label": "Importer les sous-titres (.srt)"
+   },
+   {
+    "done": true,
+    "label": "Ajouter à la playlist « Le vrai business des grandes marques »"
+   },
+   {
+    "done": false,
+    "label": "Écran de fin à partir de 08:56 : vidéo Costco + « Meilleure pour le spectateur » + S'abonner"
+   },
+   {
+    "done": true,
+    "label": "Programmer : vendredi 1er janvier 2027, 18 h"
+   },
+   {
+    "done": false,
+    "label": "Épingler le commentaire"
+   }
+  ],
+  "code": "V08",
+  "description": "Chez Basic-Fit, un abonné sur neuf n'a pas mis un pied dans une salle depuis plus de 6 mois. Et il paie toujours. Ce chiffre n'est pas une rumeur : il est dans un document officiel de l'entreprise.\nOn a ouvert les comptes de Basic-Fit : la salle qui ne doit jamais être pleine, l'abonné qui ne coûte rien, le 13e paiement… et pourquoi l'entreprise veut quand même réveiller ses dormants.\n\n00:00 La résolution que presque tout le monde lâche\n00:40 Un tennisman et 28 clubs\n01:17 Secret n°1 : la salle qui ne se remplit jamais\n02:18 Secret n°2 : l’abonné qui ne coûte rien\n03:21 Secret n°3 : les dormants\n04:33 Pourquoi on paie quand même\n05:22 Là où ça se complique\n06:26 Résilier, et le 13e paiement\n07:38 Basic-Fit se gave ?\n08:16 Avant de signer : 3 choses à savoir\n08:48 Ce que Basic-Fit vend vraiment\n\n📚 Sources\n• Basic-Fit, présentation aux investisseurs, octobre 2026 (dormants p. 8, « zero incremental cost » p. 31) : https://corporate.basic-fit.com/docs/Basic-Fit%20Investor%20Presentation%20BFIT%20October%202026.pdf?a=696LP6FeBvsgFlbfQGSlfe\n• Basic-Fit, rapport annuel 2025 : https://corporate.basic-fit.com/docs/Annual%20Report%202025%20Basic-Fit%20N.V..pdf?a=6s8OLgbFvb17FZcYXu2K4c\n• DellaVigna et Malmendier, « Paying Not to Go to the Gym » (American Economic Review, 2006) : https://eml.berkeley.edu/%7Eulrike/Papers/gym.pdf\nLes autres sources et les calculs sont dans le commentaire épinglé.\n\nLes montants « dormants » sont une estimation de la chaîne, pas un chiffre publié par Basic-Fit. Tarifs relevés le 21 décembre 2026 sur basic-fit.com, hors promotion.\nVidéo indépendante, sans lien avec Basic-Fit. Photos des clubs : Basic-Fit. Voix et musique générées avec ElevenLabs.\n\n#BasicFit #Musculation #Business",
+  "durationSec": 556,
+  "kitFiles": {
+   "srt": {
+    "name": "V08-basicfit.fr.txt",
+    "path": "/_blob/88659a129b507f284ed18f29f19d7718",
+    "rename": "V08-basicfit.fr.srt"
+   },
+   "thumbs": [
+    {
+     "letter": "A",
+     "lever": "Humour",
+     "name": "V08-miniature-A.jpg",
+     "path": "/_blob/9fd1b74f06d74573adb94668d8d24be8",
+     "preview": "/_blob/9fd1b74f06d74573adb94668d8d24be8",
+     "text": "EN PLEINE SÉANCE"
+    }
+   ]
+  },
+  "order": 8,
+  "pinnedComment": "Soyez honnête : votre dernière séance, elle remonte à quand ? 😅 👇\n\nAutres sources :\n• René Moos sur la résiliation, conférence du 21 octobre 2026 : https://stockanalysis.com/quote/ams/BFIT/transcripts/654782-q3-2026-tu/\n• Résiliation en ligne obligatoire (Institut national de la consommation) : https://www.inc-conso.fr/content/vous-pouvez-resilier-votre-contrat-dabonnement-en-quelques-clics\n• Amende de 68 500 €, Nord, juillet 2023 : https://www.economiematin.fr/basic-fit-dgccrf-sanction-manquements-droits-consommateurs-contrats · https://www.gouache.fr/ressources/articles-avocats-les-pratiques-commerciales-de-basic-fit-epinglees-par-la-dgccrf/\n• Tarifs et conditions : https://www.basic-fit.com/fr-fr/home\n\nNos calculs :\n• Dormants : 11,1 % × 5,19 M d'abonnés ≈ 575 000 ; × 300 € par an ≈ 170 M€\n• Passages : 3 035 × 1,2 ÷ 7 ≈ 520 par jour\n• Première année Comfort : 13 × 24,99 € + 19,99 € = 344,86 €\n• Flex : 34,98 € toutes les 4 semaines, moins cher que l'annuel jusqu'à 9 paiements (≈ 8 mois)",
+  "playlist": "Le vrai business des grandes marques",
+  "publishAt": "2027-01-01T18:00:00+01:00",
+  "publishWhy": "Vendredi 1er janvier à 18 h : le jour des bonnes résolutions, au moment où beaucoup de gens s'inscrivent à la salle.",
+  "season": "Bonnes résolutions",
+  "status": "Programmée",
+  "tags": [
+   "basic fit",
+   "basic-fit",
+   "abonnement basic fit",
+   "résilier basic fit",
+   "basic fit prix",
+   "basic fit avis",
+   "salle de sport",
+   "bonnes résolutions",
+   "bonnes résolutions 2027",
+   "comment basic fit gagne de l'argent",
+   "business model",
+   "modèle économique",
+   "économie expliquée"
+  ],
+  "thumbTestHow": "Variante du 25 décembre 2026, facultative : le texte reste lisible même dans les petites listes. La miniature déjà en place sur YouTube convient aussi. Une seule miniature, sans « Tester et comparer ».",
+  "title": "Basic-Fit : le business des abonnés qui ne viennent pas",
+  "titles": [
+   "Basic-Fit : le business des abonnés qui ne viennent pas"
+  ],
+  "videoNote": "La vidéo est déjà programmée sur YouTube. Son fichier a été retiré du Kit pour faire de la place."
+ },
+ "black-friday": {
+  "altTitle": "Black Friday : les 3 pièges que les magasins ne veulent pas que tu voies",
+  "category": "Éducation",
+  "checklist": [
+   {
+    "done": false,
+    "label": "Créer la chaîne : nom, identifiant, photo de profil, bannière, description"
+   },
+   {
+    "done": true,
+    "label": "Téléverser la vidéo finale (1080p) et la miniature A"
+   },
+   {
+    "done": false,
+    "label": "Lancer « Test et comparaison » avec les miniatures A, B et C"
+   },
+   {
+    "done": false,
+    "label": "Coller le titre, la description et les tags"
+   },
+   {
+    "done": false,
+    "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+   },
+   {
+    "done": false,
+    "label": "Ajouter les sous-titres (fichier .srt)"
+   },
+   {
+    "done": false,
+    "label": "Écran de fin à partir de 06:33 : 2 vidéos + bouton S'abonner"
+   },
+   {
+    "done": true,
+    "label": "Programmer : mardi 17 novembre 2026, 18 h"
+   },
+   {
+    "done": false,
+    "label": "Après publication : épingler le commentaire"
+   },
+   {
+    "done": true,
+    "label": "Ajouter à la playlist « Ce que vous payez vraiment »"
+   }
+  ],
+  "code": "V01",
+  "description": "Chaque année, le Black Friday promet des réductions énormes. Mais derrière les étiquettes « -35 % », qui gagne vraiment de l'argent ? Le magasin, le crédit, les plateformes… et toi ? On décortique la mécanique, chiffres et études à l'appui.\n\n00:00 Une vraie promo ?\n00:27 D'où vient le Black Friday\n01:23 Une machine à milliards\n02:20 Gagnant n°1 : le magasin\n03:54 Gagnant n°2 : le paiement en plusieurs fois\n04:29 Gagnant n°3 : les plateformes\n05:02 Et toi, comment gagner ?\n05:56 Conclusion\n\n📚 Sources principales\n• Adobe Analytics, Black Friday et Cyber Week 2025 : https://www.bnnbloomberg.ca/business/2025/12/02/us-online-sales-surge-to-442-billion-during-five-day-holiday-shopping-adobe-analytics-says/\n• UFC-Que Choisir, prix douteux (2025) : https://www.quechoisir.org/actualite-black-friday-2025-encore-des-prix-douteux-n172836/\n• Commission européenne, une promo sur trois (via UFC-Que Choisir) : https://www.quechoisir.org/actualite-black-friday-une-promotion-sur-trois-est-fausse-n175366/\nLes autres sources (Fevad, Criteo, Joko, DGCCRF) sont dans le commentaire épinglé.\n\nVoix off et musique générées avec ElevenLabs. Animations originales.\n\n#BlackFriday #Économie #Business",
+  "durationSec": 404,
+  "files": [
+   {
+    "label": "Vidéo",
+    "path": "black_friday/black_friday_video_finale.mp4"
+   },
+   {
+    "label": "Miniature A",
+    "path": "black_friday/miniature.png"
+   },
+   {
+    "label": "Miniature B",
+    "path": "black_friday/miniature_b_qui_encaisse.png"
+   },
+   {
+    "label": "Miniature C",
+    "path": "black_friday/miniature_c_le_piege.png"
+   },
+   {
+    "label": "Sous-titres",
+    "path": "black_friday/sous_titres.srt"
+   },
+   {
+    "label": "Photo de profil",
+    "path": "marque/photo_profil.png"
+   },
+   {
+    "label": "Bannière",
+    "path": "marque/banniere.png"
+   }
+  ],
+  "kitFiles": {
+   "srt": {
+    "name": "V01-black-friday.fr.txt",
+    "path": "fichiers/bf_sous_titres.txt",
+    "rename": "V01-black-friday.fr.srt"
+   },
+   "thumbs": [
+    {
+     "letter": "A",
+     "name": "V01-miniature-A.png",
+     "path": "fichiers/bf_miniature_A.png",
+     "preview": "fichiers/bf_apercu_A.jpg"
+    },
+    {
+     "letter": "B",
+     "name": "V01-miniature-B.png",
+     "path": "fichiers/bf_miniature_B.png",
+     "preview": "fichiers/bf_apercu_B.jpg"
+    },
+    {
+     "letter": "C",
+     "name": "V01-miniature-C.png",
+     "path": "fichiers/bf_miniature_C.png",
+     "preview": "fichiers/bf_apercu_C.jpg"
+    }
+   ]
+  },
+  "order": 1,
+  "pinnedComment": "Tu as déjà acheté une promo qui n'en était pas une ? Raconte en commentaire 👇\n\nAutres sources :\n• Fevad, e-commerce en France 2025 : https://www.cbnews.fr/cb/commerce-ligne-frole-les-200-milliards-euros-2025-record\n• Criteo via l'AFP : https://fashionunited.fr/actualite/retail/faible-croissance-du-black-friday-en-france-en-2025-tiree-par-les-ventes-en-ligne/2025121040192\n• Étude Joko : https://www.ecommerce-nation.fr/black-friday-2025-en-france-etude-joko/\n• Adobe, Cyber Monday 2025 : https://news.adobe.com/news/2025/12/adobe-cyber-monday-hits-record\n• DGCCRF : https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/les-enquetes-et-les-controles/black-friday-gare-aux-fausses-promesses\n• Origine du nom : https://www.history.com/articles/black-friday-thanksgiving-origins-history",
+  "playlist": "Ce que vous payez vraiment",
+  "publishAt": "2026-11-17T18:00:00+01:00",
+  "publishWhy": "Mardi 17 novembre à 18 h : 10 jours avant le Black Friday (27 novembre), le temps que YouTube fasse découvrir la vidéo pendant que les recherches « Black Friday » montent. 18 h, c'est le moment où ton public rentre du travail ou de cours.",
+  "status": "publiée",
+  "tags": [
+   "black friday",
+   "black friday 2026",
+   "fausses promotions",
+   "black friday arnaque",
+   "économie expliquée",
+   "business expliqué",
+   "comment les magasins gagnent de l'argent",
+   "prix barrés",
+   "paiement en 4 fois",
+   "psychologie du consommateur"
+  ],
+  "thumbTest": [
+   {
+    "key": "black-friday",
+    "letter": "A",
+    "lever": "Doute",
+    "text": "C'EST FAUX ?",
+    "why": "Pique la méfiance : « ma promo est-elle fausse ? ». Touche directement le spectateur qui achète pendant le Black Friday."
+   },
+   {
+    "key": "black-friday-b",
+    "letter": "B",
+    "lever": "Argent",
+    "text": "QUI ENCAISSE ?",
+    "why": "Fond jaune qui tranche dans le fil, billets qui s'envolent du sac : on suit l'argent. Colle au titre et à la promesse de la chaîne."
+   },
+   {
+    "key": "black-friday-c",
+    "letter": "C",
+    "lever": "Preuve",
+    "text": "LE PIÈGE",
+    "why": "Montre la preuve en chiffres (259 € puis 400 € puis « promo »). Le spectateur comprend le piège avant même de cliquer."
+   }
+  ],
+  "thumbTestHow": "A en ligne du 17 nov. 18 h au 18 nov. 13 h : CTR 1,1 % (367 impressions, 17 vues au moment du changement). C en ligne depuis le 18 nov. 13 h 08. Verdict au relevé de J+5 : CTR au-dessus de 2 % → on garde C ; autour de 1 % → le problème vient du titre ou du ciblage ; en dessous de 1 % → retour à A. Titre inchangé pendant la comparaison.",
+  "thumbTestStatus": "Miniature C en ligne depuis le 18 novembre, 13 h 08",
+  "title": "Black Friday : qui gagne VRAIMENT de l'argent ?",
+  "titles": [
+   "Black Friday : qui gagne VRAIMENT de l'argent ?"
+  ],
+  "videoNote": "Vidéo déjà publiée sur YouTube. Le fichier a été retiré du Kit pour faire de la place."
+ },
+ "coca": {
+  "category": "Éducation",
+  "checklist": [
+   {
+    "done": false,
+    "label": "La veille : vérifier que le barème 2027 de la taxe sur les sodas ne change pas les chiffres (la vidéo dit « en 2026 »)"
+   },
+   {
+    "done": false,
+    "label": "Vérifier que la vidéo du vendredi 26 est bien Tesla (annoncée à la fin)"
+   },
+   {
+    "done": false,
+    "label": "Téléverser la vidéo et la miniature"
+   },
+   {
+    "done": false,
+    "label": "Coller le titre, la description et les tags"
+   },
+   {
+    "done": false,
+    "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+   },
+   {
+    "done": false,
+    "label": "Importer les sous-titres (.srt)"
+   },
+   {
+    "done": false,
+    "label": "Ajouter à la playlist « Qui fabrique vraiment vos produits ? »"
+   },
+   {
+    "done": false,
+    "label": "Écran de fin à partir de 06:07 : « Meilleure pour le spectateur » + S'abonner"
+   },
+   {
+    "done": false,
+    "label": "Programmer : mardi 23 février 2027, 18 h"
+   },
+   {
+    "done": false,
+    "label": "Épingler le commentaire"
+   }
+  ],
+  "code": "V23",
+  "description": "Même magasin, même jour : le Coca-Cola à 1,54 € le litre, le cola du magasin à 0,79 €. Et ce n'est sans doute pas Coca-Cola qui a rempli votre bouteille.\nLa taxe sur le sucre ? La recette ? L'usine ? On a ouvert les comptes de deux entreprises pour savoir qui gagne vraiment sur votre soda.\n\n00:00 1,54 € contre 0,79 € le litre\n00:41 Deux étiquettes, même jour\n01:10 Suspect n°1 : la taxe sur le sucre\n01:58 Suspect n°2 : la recette\n02:45 Suspect n°3 : l'usine\n03:24 Qui est le grand gagnant ?\n04:14 La preuve\n05:15 Deux familles, 97 € d’écart\n05:47 Trois gestes au rayon\n\n📚 Sources principales\n• The Coca-Cola Company, rapport annuel 2025 (10-K), sec.gov\n• Coca-Cola Europacific Partners, rapport annuel 2025 (20-F), sec.gov\n• Barème officiel des boissons sucrées 2026 : https://bofip.impots.gouv.fr/bofip/11575-PGP.html/identifiant=BOI-BAREME-000038-20251224\n• Que Choisir, 2025 (taxe et mini-canettes) : https://www.quechoisir.org/actualite-inflation-alimentaire-coup-de-chaud-au-rayon-des-boissons-rafraichissantes-n167680/\n• Consumer NZ, 16 janvier 2024 (dégustation à l'aveugle, 11 personnes) : https://www.consumer.org.nz/about-us/media-releases/pepsi-beats-coke-in-consumer-nz-s-blind-taste-test\n• Coca-Cola, « Produit en France » : https://www.coca-cola.com/fr/fr/social/produit-en-france\n• Prix, étiquettes et photos des produits : Open Food Facts et Open Prices, Carrefour, 29 mars 2026 (licence CC BY-SA)\n\nCalculs de la chaîne : la part de la taxe (barème 2026), et les 20 centimes par litre (achats nets de l'embouteilleur, 4 543 M€, divisés par ses volumes, toutes boissons). Vidéo préparée le 24 décembre 2026 : les prix et le barème ont pu évoluer depuis.\n\nImages d'illustration : Pexels, Mixkit et photos libres. Voix et musique générées avec ElevenLabs. Cette vidéo n'est ni sponsorisée ni validée par les marques citées.\n\n#CocaCola #Courses #Budget",
+  "durationSec": 387,
+  "kitFiles": {
+   "srt": {
+    "name": "V23-coca.fr.txt",
+    "path": "/_blob/98cd625158aaf760cf5c91d71c517f09",
+    "rename": "V23-coca.fr.srt"
+   },
+   "thumbs": [
+    {
+     "letter": "A",
+     "lever": "Émotion",
+     "name": "V23-miniature.jpg",
+     "path": "/_blob/1200e2bdcd52f64730858d70d9bccf4c",
+     "preview": "/_blob/1200e2bdcd52f64730858d70d9bccf4c",
+     "text": "+95 % POUR QUOI ?"
+    }
+   ]
+  },
+  "order": 23,
+  "pinnedComment": "Coca-Cola ou le cola du magasin ? 👇\n\nNos calculs (2,5 litres par semaine, soit 130 litres par an ; prix relevés dans un Carrefour le 29 mars 2026) :\n• Les Martin, Coca-Cola à 1,54 € le litre : 200 €\n• Les Bernard, cola du magasin à 0,79 € le litre : 103 €\n• Différence : 97 €\nSur les 75 centimes d'écart par litre, la taxe sur le sucre en explique environ 15.",
+  "playlist": "Qui fabrique vraiment vos produits ?",
+  "publishAt": "2027-02-23T18:00:00+01:00",
+  "publishWhy": "Mardi 23 février à 18 h. À vérifier avant : barème 2027 de la taxe sur les sodas, et la vidéo Tesla du vendredi suivant, annoncée à la fin.",
+  "status": "programmée",
+  "tags": [
+   "coca-cola",
+   "coca cola",
+   "cola",
+   "marque distributeur",
+   "carrefour",
+   "prix coca",
+   "taxe soda",
+   "taxe sucre",
+   "recette coca",
+   "pepsi",
+   "courses",
+   "pouvoir d'achat",
+   "embouteilleur"
+  ],
+  "thumbTestHow": "Une seule miniature par vidéo, sans « Tester et comparer ». Note de Claude : 9/10 (un avis, pas une mesure).",
+  "title": "Qui fabrique vraiment votre Coca-Cola ?",
+  "titles": [
+   "Qui fabrique vraiment votre Coca-Cola ?"
+  ],
+  "videoNote": "La vidéo est déjà programmée sur YouTube. Son fichier a été retiré du Kit pour faire de la place."
+ },
+ "costco": {
+  "category": "Éducation",
+  "checklist": [
+   {
+    "done": true,
+    "label": "Miniature remplacée par la nouvelle"
+   },
+   {
+    "done": true,
+    "label": "Programmer : mardi 29 décembre 2026, 18 h"
+   },
+   {
+    "done": false,
+    "label": "Vérifier la playlist « Le vrai business des grandes marques »"
+   }
+  ],
+  "code": "V07",
+  "description": "Costco vend pour près de 300 milliards de dollars de marchandises par an… et garde moins de 2 centimes par dollar. Pourtant, son bénéfice dépasse 9 milliards.\nLe secret tient dans une petite carte en plastique. Preuves à l'appui, tirées du rapport annuel officiel de Costco.\n\n00:00 Moins de 2 centimes par dollar\n00:29 Ce que tout le monde croit : la marge\n01:20 La carte de membre : 5,9 milliards de dollars\n02:26 Pourquoi les gens paient (et reviennent)\n03:23 Les deux autres secrets\n04:18 Les limites du modèle\n05:01 Ce que Costco vend vraiment\n\nSources :\nCostco Wholesale Corporation, rapport annuel 2026 (formulaire 10-K, exercice clos le 30 août 2026), déposé auprès de la SEC le 7 octobre 2026 : https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000909832&type=10-K\nLes calculs (1,9 % des ventes, 5,8 milliards de dollars) sont faits à partir des lignes Net sales, Merchandise costs et Selling, general and administrative du compte de résultat.\nVidéos : Pexels.\n\n#Costco #business #économie",
+  "kitFiles": {
+   "thumbs": [
+    {
+     "letter": "A",
+     "lever": "Surprise",
+     "name": "V07-nouvelle-miniature.jpg",
+     "path": "/_blob/7b22e9f24bace98d8b6a0d07ede8c942",
+     "preview": "/_blob/7b22e9f24bace98d8b6a0d07ede8c942",
+     "text": "PAYER POUR ENTRER ?!"
+    }
+   ]
+  },
+  "order": 7,
+  "playlist": "Le vrai business des grandes marques",
+  "publishAt": "2026-12-29T18:00:00+01:00",
+  "status": "Programmée",
+  "tags": [],
+  "thumbTestHow": "Nouvelle miniature du 22 décembre 2026. Note de Claude : 9/10 (un avis, pas une mesure).",
+  "title": "Costco gagne presque rien sur ce que vous achetez",
+  "titles": [
+   "Costco gagne presque rien sur ce que vous achetez"
+  ],
+  "videoNote": "La vidéo est déjà programmée sur YouTube. Seule la miniature est à remplacer."
+ },
+ "decathlon": {
+  "category": "Éducation",
+  "checklist": [
+   {
+    "done": false,
+    "label": "Téléverser la vidéo et la miniature"
+   },
+   {
+    "done": false,
+    "label": "Coller le titre, la description et les tags"
+   },
+   {
+    "done": false,
+    "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+   },
+   {
+    "done": false,
+    "label": "Importer les sous-titres (.srt)"
+   },
+   {
+    "done": false,
+    "label": "Ajouter à la playlist « Qui fabrique vraiment vos produits ? »"
+   },
+   {
+    "done": false,
+    "label": "Écran de fin à partir de 06:14 : « Meilleure pour le spectateur » + S'abonner"
+   },
+   {
+    "done": false,
+    "label": "Programmer : mardi 9 mars 2027, 18 h"
+   },
+   {
+    "done": false,
+    "label": "Épingler le commentaire"
+   }
+  ],
+  "code": "V27",
+  "description": "Une chaussure Decathlon à 13 € en magasin. À la sortie de l'usine, elle a été payée 6,41 €. Alors, qui l'a fabriquée ?\nLes usines de Decathlon ? Des ateliers en France ? La Chine ? On a ouvert les rapports officiels de l'entreprise. La réponse tient dans un seul tableau, page 35, et l'étiquette n'est pas obligée de vous la donner.\n\n00:00 13 € en magasin, 6,41 € à l’usine\n00:47 Le géant du sport\n01:10 Suspect n°1 : ses propres usines\n01:39 Suspect n°2 : la France\n02:17 Suspect n°3 : la Chine\n02:53 La preuve\n03:35 Ce que l’étiquette peut taire\n04:01 Où vont vos 13 €\n05:04 Julie et Karim, deux tickets\n05:44 Trois gestes utiles\n\n📚 Sources principales\n• Decathlon, rapport ESG 2025, pages 27, 34, 35 et 135 : https://contents.mediadecathlon.com/s1519963/k$df96d3e8172937a91e3aed7ed6e35d64/defaut.pdf\n• Decathlon, plan de vigilance 2025, page 24 : https://contents.mediadecathlon.com/s1519949/k$628aa397837ffced8dbe01c4ec1195f1/defaut.pdf\n• Decathlon, résultats annuels 2025, communiqué du 2 avril 2026\n• Disclose, 4 février 2025, avec les réponses de Decathlon : https://disclose.ngo/fr/article/decathlon-la-fabrique-des-forcats-du-textile-au-bangladesh\n• Douane française, le marquage de l'origine : https://www.douane.gouv.fr/fiche/le-marquage-de-lorigine-france\n\nÀ savoir : le prix d'achat de la chaussure (6,41 €, modèle homme, 2021) et le salaire moyen (87 € par mois, 2020) viennent de documents internes obtenus par Disclose. Decathlon reconnaît des écarts avec ses règles chez ce fournisseur et dit qu'ils ont été corrigés. Le bénéfice par ticket est notre calcul : bénéfice moyen mondial de 2025 (910 M€ pour 16 869 M€ de ventes hors taxes) appliqué à un ticket français. Vidéo préparée le 25 décembre 2026.\n\nLes usines filmées sont des images d'illustration : ce ne sont pas des usines identifiées de Decathlon. Images : Pexels, Mixkit et photos libres. Voix et musique générées avec ElevenLabs. Cette vidéo n'est ni sponsorisée ni validée par les marques citées.\n\n#Decathlon #MadeIn #Consommation",
+  "durationSec": 395,
+  "kitFiles": {
+   "srt": {
+    "name": "V27-decathlon.fr.txt",
+    "path": "/_blob/a736a7bfccb16ccc8770366fa79537f3",
+    "rename": "V27-decathlon.fr.srt"
+   },
+   "thumbs": [
+    {
+     "letter": "A",
+     "lever": "Émotion",
+     "name": "V27-miniature.jpg",
+     "path": "/_blob/965b39421baee4fad45461a5509edc1e",
+     "preview": "/_blob/965b39421baee4fad45461a5509edc1e",
+     "text": "Fait où ?"
+    }
+   ]
+  },
+  "order": 27,
+  "pinnedComment": "Quel pays est écrit sur l'étiquette de votre dernier achat Decathlon ? 👇\n\nNos calculs :\n• Une paire à 13 € : 2,17 € de TVA, 6,41 € pour l'usine, 4,42 € pour tout le reste\n• Un ticket de 240 € : 40 € de TVA, environ 10,80 € de bénéfice pour Decathlon\nHypothèses : bénéfice moyen mondial de 2025, TVA à 20 %, prix d'usine de 2021 (Disclose).",
+  "playlist": "Qui fabrique vraiment vos produits ?",
+  "publishAt": "2027-03-09T18:00:00+01:00",
+  "publishWhy": "Mardi 9 mars à 18 h. Rien à vérifier avant : les chiffres cités sont datés dans la vidéo.",
+  "status": "programmée",
+  "tags": [
+   "decathlon",
+   "quechua",
+   "kalenji",
+   "made in france",
+   "made in china",
+   "qui fabrique",
+   "usine decathlon",
+   "bangladesh",
+   "étiquette vêtement",
+   "origine des produits",
+   "sport pas cher",
+   "pouvoir d'achat",
+   "mulliez"
+  ],
+  "thumbTestHow": "Une seule miniature par vidéo, sans « Tester et comparer ». Note de Claude : 9/10 (un avis, pas une mesure).",
+  "title": "Qui fabrique vraiment vos affaires Decathlon ?",
+  "titles": [
+   "Qui fabrique vraiment vos affaires Decathlon ?"
+  ],
+  "videoNote": "La vidéo est déjà programmée sur YouTube. Son fichier a été retiré du Kit pour faire de la place."
+ },
+ "ecoles": {
+  "category": "Éducation",
+  "checklist": [
+   {
+    "done": false,
+    "label": "NOUVEAU : remplacer la miniature dans YouTube Studio par « Qui se sert ? »"
+   },
+   {
+    "done": true,
+    "label": "Téléverser la vidéo et la miniature"
+   },
+   {
+    "done": false,
+    "label": "Coller le titre, la description et les tags"
+   },
+   {
+    "done": false,
+    "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+   },
+   {
+    "done": false,
+    "label": "Importer les sous-titres (.srt)"
+   },
+   {
+    "done": false,
+    "label": "Ajouter à la playlist « Ce que vous payez vraiment »"
+   },
+   {
+    "done": false,
+    "label": "Écran de fin à partir de 05:59 : « Meilleure pour le spectateur » + S'abonner"
+   },
+   {
+    "done": true,
+    "label": "Programmer : vendredi 19 février 2027, 18 h"
+   },
+   {
+    "done": false,
+    "label": "Épingler le commentaire"
+   }
+  ],
+  "code": "V22",
+  "description": "Jusqu'à 10 000 € par an. Et pourtant, dans les groupes privés contrôlés par l'État, les salaires ne pèsent qu'environ 25 % des dépenses, contre 80 % à l'université.\nLes professeurs ? Les bâtiments ? La publicité ? On a lu le rapport des inspecteurs, et la réponse y est écrite.\n\n00:00 25 % contre 80 %\n00:35 De quelles écoles parle-t-on ?\n01:17 Suspect n°1 : les professeurs\n01:56 Suspect n°2 : les murs\n02:17 Suspect n°3 : la publicité\n02:54 Il manque près de 20 %\n03:18 Vous payez aussi\n03:53 La preuve\n05:00 Lina et Hugo, bac + 3\n05:38 Trois questions avant de signer\n\n📚 Sources principales\n• Rapport IGAS-IGÉSR n° 2025-044R7, « Enseignement supérieur privé lucratif : 32 propositions pour réguler le secteur », juin 2026 : https://www.igas.gouv.fr/sites/igas/files/2026-06/Rapport%20IGAS-IGESR_Contr%C3%B4le%20ES%20priv%C3%A9s%20lucratifs%20%282026%29.pdf\n• Sénat, rapport n° 350 (contrôles de la DGCCRF 2020-2022) : https://www.senat.fr/rap/l25-350/l25-3501.pdf\n• L'Essentiel de l'Éco, 15 juillet 2026 (réponse de Galileo) : https://lessentieldeleco.fr/7829-enseignement-prive-lucratif-la-rentabilite-passe-avant-les-cours/\n• 75 secondes, 14 juillet 2026 (Digital College) : https://www.75secondes.fr/etudes/galileo-40-du-chiffre-daffaires-depend-du-public-un-rapport-pointe-des-risques-structurels\n• Droits d'inscription 2026-2027 : https://www.service-public.gouv.fr/particuliers/actualites/A18927\n\nÀ savoir : le contrôle porte sur deux groupes privés à but lucratif (Galileo et Collège de Paris), pas sur toutes les écoles de commerce. Les 25 % ne comptent pas les intervenants payés à la facture. La marge de 21 % est celle d'un des groupes, avant investissements, impôts et dette. Vidéo préparée le 24 décembre 2026.\n\nImages d'illustration : Pexels, Mixkit et photos libres. Voix et musique générées avec ElevenLabs. Cette vidéo n'est ni sponsorisée ni validée par les marques citées.\n\n#ÉcoleDeCommerce #Études #Budget",
+  "durationSec": 380,
+  "kitFiles": {
+   "srt": {
+    "name": "V22-ecoles.fr.txt",
+    "path": "/_blob/794ed0576c7d5447999071420f64ef7e",
+    "rename": "V22-ecoles.fr.srt"
+   },
+   "thumbs": [
+    {
+     "letter": "A",
+     "lever": "Conflit",
+     "name": "V22-miniature.jpg",
+     "path": "/_blob/b233832f34ed2e4249a40b523b131f00",
+     "preview": "/_blob/b233832f34ed2e4249a40b523b131f00",
+     "text": "QUI SE SERT ?"
+    }
+   ]
+  },
+  "order": 22,
+  "pinnedComment": "Combien ont coûté vos études ? 👇\n\nNos calculs, pour trois ans après le bac :\n• Lina, université : 3 × (178 € d'inscription + 105 € de CVEC) = 849 €\n• Hugo, école privée à 10 000 € par an (le maximum relevé par les inspecteurs) : 30 000 €\n• Sur ces 30 000 €, environ 7 500 € de salaires, hors intervenants payés à la facture\nEn apprentissage, Hugo ne paierait rien : c'est le contrat qui finance l'école.",
+  "playlist": "Ce que vous payez vraiment",
+  "publishAt": "2027-02-19T18:00:00+01:00",
+  "publishWhy": "Vendredi 19 février à 18 h : en pleine période des vœux Parcoursup. Aucun chiffre à revérifier.",
+  "status": "programmée",
+  "tags": [
+   "école de commerce",
+   "école privée",
+   "études supérieures",
+   "parcoursup",
+   "frais de scolarité",
+   "galileo",
+   "collège de paris",
+   "alternance",
+   "apprentissage",
+   "mastère ou master",
+   "étudiant",
+   "prix école de commerce",
+   "argent"
+  ],
+  "thumbTestHow": "Une seule miniature par vidéo, sans « Tester et comparer ». Note de Claude : 9/10 (un avis, pas une mesure).",
+  "title": "Écoles de commerce privées : où part vraiment votre argent ?",
+  "titles": [
+   "Écoles de commerce privées : où part vraiment votre argent ?"
+  ],
+  "videoNote": "La vidéo est déjà programmée sur YouTube. Son fichier a été retiré du Kit pour faire de la place."
+ },
+ "gifi": {
+  "category": "Éducation",
+  "checklist": [
+   {
+    "done": true,
+    "label": "Script, montage, textes et miniature"
+   },
+   {
+    "done": false,
+    "label": "Après le 8 janvier : ajuster la fin selon la décision du tribunal (Claude)"
+   },
+   {
+    "done": false,
+    "label": "Remplacer l'ancienne photo d'Action dans la vidéo (Claude)"
+   },
+   {
+    "done": false,
+    "label": "Fabriquer la vidéo et la mettre ici (Claude)"
+   },
+   {
+    "done": false,
+    "label": "Ajouter à la playlist « Le vrai business des grandes marques »"
+   },
+   {
+    "done": false,
+    "label": "Programmer : vendredi 15 janvier 2027, 18 h"
+   }
+  ],
+  "code": "V12",
+  "description": "En 2022, GiFi gagnait encore de l'argent. En octobre 2026, l'enseigne ne pouvait plus payer ses dettes. On accuse souvent un logiciel. Mais une étude officielle montre que ses clients les plus fidèles partaient déjà avant la panne.\nNous avons vérifié trois suspects, documents à l'appui : le logiciel, Temu et les prix. Et nous avons comparé deux paniers chez GiFi et chez Action.\n\n00:00 90 millions à payer, 4 en caisse\n00:37 Trois suspects\n00:48 Quand GiFi était devant Action\n01:22 Suspect n°1 : le logiciel\n02:34 Ce que disent 12 000 Français\n03:11 Suspect n°2 : Temu\n04:00 Suspect n°3 : les prix\n04:22 Deux paniers, deux résultats\n05:35 La preuve\n06:11 Ce qu’Action a compris\n07:13 Le cercle\n07:57 Et maintenant ?\n08:20 Carte cadeau, avoir : que faire\n08:51 La vraie raison\n\n📚 Sources principales\n• BODACC, annonce n° 1429 du 19 novembre 2026 : https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602221429\n• EY-Parthenon, enseignes préférées des Français 2026 : https://www.ey.com/fr_fr/insights/strategy/classement-des-enseignes-preferees-des-francais\n• Action, communiqué du 29 janvier 2026 : https://company.action.com/pressreleases/la-croissance-du-nombre-de-clients-porte-les-ventes-nettes-daction-a-16-milliards-deuros-en-2025-161/\n• Comptes de GIFI MAG : https://www.societe.com/societe/gifi-mag-478725625.html\nLes autres sources et nos calculs sont dans le commentaire épinglé.\n\nInformations arrêtées en décembre 2026 ; la procédure est en cours. Vidéo indépendante, sans lien avec les enseignes citées. Photo de la cliente d'Action (miniature) : Action, communiqué des résultats semestriels 2026. Photos de GiFi Coignières : Wikimedia Commons ; sur la miniature, effet de nuit ajouté par nos soins (ce magasin n'est pas présenté comme fermé). Vidéos d'illustration : Pexels. Voix et musique générées avec ElevenLabs.\n\n#GiFi #Action #Business",
+  "kitFiles": {
+   "thumbs": [
+    {
+     "letter": "A",
+     "lever": "Émotion",
+     "name": "V12-miniature.jpg",
+     "path": "/_blob/08c5a2286ddf0aa27411676f0a9cc32a",
+     "preview": "/_blob/08c5a2286ddf0aa27411676f0a9cc32a",
+     "text": "TOUS PARTIS ?"
+    }
+   ]
+  },
+  "order": 12,
+  "pinnedComment": "Votre dernier achat chez GiFi, c'était quoi ? 👇\n\nAvoir refusé ou commande jamais livrée (payée avant le 3 novembre 2026) : la déclaration au mandataire judiciaire se fait en principe jusqu'au 19 janvier 2027.\n\nAutres sources :\n• GIFI MAG, 90,8 M€ à payer et 3,7 M€ disponibles (France 3) : https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/gifi-en-redressement-judiciaire-67-magasin-fermes-90-millions-d-euros-de-passif-et-pres-de-2-000-emplois-menaces-3444141.html\n• Le changement de logiciel (Le Monde Informatique, 13 mars 2024)\n• Magasins et dettes effacées (Yahoo Actualités, 4 février 2025)\n• Arrivée de Temu : https://siecledigital.fr/2023/04/25/temu-lancement-france/\n• Offres de reprise : https://lexpress-franchise.com/actualites/gifi-fondateur-ginestet-rachat-magasins/\n\nNos calculs (prix en ligne du 22 décembre 2026, modèles proches mais pas identiques) :\n• Julie : 2 boîtes de 80 L + 2 bacs de 20 L environ. GiFi 2 × 9,95 + 2 × 3,99 = 27,88 € ; Action 2 × 9,98 + 2 × 3,99 = 27,94 €\n• Karim : 4 boîtes de 13 L environ + 4 boîtes d'1 L. GiFi 4 × 7,99 + 4 × 1,99 = 39,92 € ; Action 4 × 3,62 + 4 × 0,79 = 17,64 €\n• Fans de GiFi en 2020 : 7,2 % + 10,3 points = 17,5 %, soit −59 % en six ans",
+  "playlist": "Le vrai business des grandes marques",
+  "publishAt": "2027-01-15T18:00:00+01:00",
+  "publishWhy": "Vendredi 15 janvier à 18 h : une semaine après l'audience du 8 janvier, dont le résultat sera dans la vidéo.",
+  "season": "Actualité : audience GiFi le 8 janvier",
+  "status": "En cours",
+  "tags": [
+   "gifi",
+   "action",
+   "gifi redressement judiciaire",
+   "gifi fermeture",
+   "gifi magasin",
+   "philippe ginestet",
+   "temu",
+   "discount",
+   "magasin pas cher",
+   "action magasin",
+   "centrakor",
+   "carte cadeau gifi",
+   "pourquoi gifi",
+   "économie expliquée",
+   "business"
+  ],
+  "thumbTestHow": "Miniature validée le 22 décembre 2026. Note de Claude : 8/10 (un avis, pas une mesure).",
+  "title": "GiFi : pourquoi les clients sont partis",
+  "titles": [
+   "GiFi : pourquoi les clients sont partis"
+  ],
+  "videoNote": "La vidéo sera fabriquée après l'audience du 8 janvier. Les textes ci-dessous peuvent encore changer."
+ },
+ "gta6": {
+  "category": "Éducation",
+  "checklist": [
+   {
+    "done": true,
+    "label": "Téléverser la vidéo et la miniature"
+   },
+   {
+    "done": false,
+    "label": "Coller le titre, la description et les tags"
+   },
+   {
+    "done": false,
+    "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+   },
+   {
+    "done": false,
+    "label": "Importer les sous-titres (.srt)"
+   },
+   {
+    "done": true,
+    "label": "Ajouter à la playlist « Le vrai business des grandes marques »"
+   },
+   {
+    "done": false,
+    "label": "Écran de fin à partir de 04:53 : vidéo Black Friday + « Meilleure pour le spectateur » + S'abonner"
+   },
+   {
+    "done": true,
+    "label": "Programmer : vendredi 20 novembre 2026, 18 h"
+   },
+   {
+    "done": false,
+    "label": "Partager sur ton ancienne chaîne et tes réseaux dès la mise en ligne"
+   },
+   {
+    "done": false,
+    "label": "Épingler le commentaire"
+   }
+  ],
+  "code": "V02",
+  "description": "GTA 6 a coûté plus d'un milliard de dollars… et l'avait déjà remboursé en précommandes avant sa sortie. Budget record, prix à 80 €, GTA Online : on décortique comment un jeu vidéo rapporte des milliards.\n\n00:00 Un milliard avant même la sortie\n00:26 Le pari à un milliard\n01:30 Le précédent : GTA 5\n02:12 Rentable avant le premier jour\n02:52 Le vrai jackpot : après l'achat\n03:55 Les risques du pari\n04:19 Ce qu'il faut retenir\n\n📚 Sources principales\n• Record de GTA 5 (Guinness World Records) : https://guinnessworldrecords.com/world-records/105330-fastest-entertainment-property-to-gross-1-billion\n• Précommandes GTA 6 (estimations) : https://www.forbes.com/sites/antoniopequenoiv/2026/11/11/grand-theft-auto-vi-reaches-1-billion-in-sales-ahead-of-release-report-says/\n• Prévisions de Take-Two : https://shattered.io/gta-6-launch-week-3-to-5-billion-claim-vs-3-5-billion-forecast/\nLes autres sources sont dans le commentaire épinglé.\n\nLes chiffres de vente de GTA 6 cités sont des estimations : Take-Two n'avait pas publié de chiffres officiels au moment de la réalisation. Vidéo indépendante, sans lien avec Rockstar Games ni Take-Two. Voix off et musique générées avec ElevenLabs.\n\n#GTA6 #Business #JeuVidéo",
+  "durationSec": 305,
+  "kitFiles": {
+   "srt": {
+    "name": "V02-gta6.fr.txt",
+    "path": "fichiers/gta_sous_titres.txt",
+    "rename": "V02-gta6.fr.srt"
+   },
+   "thumbs": [
+    {
+     "letter": "A",
+     "lever": "Preuve en chiffres",
+     "name": "V02-miniature.png",
+     "path": "fichiers/gta_miniature.png",
+     "preview": "fichiers/gta_apercu.jpg",
+     "text": "GTA 6 · +1 MILLIARD $"
+    }
+   ]
+  },
+  "order": 2,
+  "pinnedComment": "Tu as craqué pour GTA 6 à 80 € ou tu attends une promo ? 🎮 Dis-moi en commentaire 👇\n\nAutres sources :\n• Coût estimé (analystes) : https://www.nme.com/news/gaming-news/grand-theft-auto-6-cost-development-billion-rockstar-3937967\n• Effectifs Rockstar (Bloomberg) : https://everythingedinburgh.com/games/news/rockstar-gta-6-doubled-workforce/\n• GTA 5, 230 millions d'exemplaires : https://www.tweaktown.com/news/108744/gta-5-has-sold-more-copies-than-the-7th-most-populated-country-in-the-world/index.html\n• Prix France : https://www.dexerto.fr/gta/gta-6-prix-1611445/\n• Dépenses récurrentes de Take-Two : https://www.itiger.com/news/1198148050\n• Shark Cards (fuites) : https://respawnfirst.com/someone-in-gta-5-spent-1m-on-shark-cards-in-one-purchase/\n• Lancement et action Take-Two (Forbes) : https://www.forbes.com/sites/siladityaray/2026/11/18/grand-theft-auto-6-launches-to-rave-reviews-over-15-billion-in-estimated-pre-sales/",
+  "playlist": "Le vrai business des grandes marques",
+  "publishAt": "2026-11-20T18:00:00+01:00",
+  "publishWhy": "Vendredi 20 novembre à 18 h : le lendemain de la sortie de GTA 6, au moment où l'intérêt est au plus haut. Une tendance dure quelques jours : c'est la vidéo à ne pas rater.",
+  "status": "publiée",
+  "tags": [
+   "gta 6",
+   "gta 6 milliards",
+   "gta 6 budget",
+   "gta 6 prix",
+   "gta 6 ventes",
+   "rockstar games",
+   "take-two",
+   "gta online",
+   "business jeu vidéo",
+   "économie expliquée"
+  ],
+  "title": "GTA 6 : comment un jeu vidéo rapporte des MILLIARDS en quelques jours",
+  "titles": [
+   "GTA 6 : comment un jeu vidéo rapporte des MILLIARDS en quelques jours"
+  ],
+  "videoNote": "Vidéo déjà publiée sur YouTube. Le fichier a été retiré du Kit pour faire de la place."
+ },
+ "ikea": {
+  "category": "Éducation",
+  "checklist": [
+   {
+    "done": false,
+    "label": "Téléverser la vidéo et la miniature"
+   },
+   {
+    "done": false,
+    "label": "Coller le titre, la description et les tags"
+   },
+   {
+    "done": false,
+    "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+   },
+   {
+    "done": false,
+    "label": "Importer les sous-titres (.srt)"
+   },
+   {
+    "done": false,
+    "label": "Ajouter à la playlist « Ce que vous payez vraiment »"
+   },
+   {
+    "done": false,
+    "label": "Écran de fin à partir de 08:06 : « Meilleure pour le spectateur » + S'abonner"
+   },
+   {
+    "done": false,
+    "label": "Programmer : vendredi 12 février 2027, 18 h"
+   },
+   {
+    "done": false,
+    "label": "Épingler le commentaire"
+   }
+  ],
+  "code": "V20",
+  "description": "Chez Ikea, un rayon porte un surnom : « Ouvrez le portefeuille ». C'est un directeur de magasin Ikea qui le dit.\nVous veniez pour une bibliothèque, vous repartez avec des bougies et une plante en plastique. À cause des petits prix ? Du restaurant ? De votre manque de volonté ? Trois suspects, une réponse écrite par Ikea, et une solution imprimée sur le plan du magasin.\n\n00:00 Le rayon « Ouvrez le portefeuille »\n00:38 56 millions de visites\n01:07 Suspect n°1 : les petits prix\n02:02 Suspect n°2 : le restaurant\n02:38 Suspect n°3 : vous\n03:26 La preuve\n03:56 Le chemin, réglé dans les détails\n04:51 Et en France ? Le plan de Caen\n05:39 Ce que répond Ikea\n06:17 Marc et Nadia, même bibliothèque\n07:02 Trois réflexes\n\n📚 Sources principales\n• The New Yorker, « House Perfect », 3 octobre 2011 : https://www.newyorker.com/magazine/2011/10/03/house-perfect\n• Ikea Australie, « What is the layout of an IKEA store? » : https://www.ikea.com/au/en/customer-service/knowledge/articles/873gg66g-gcec-4bc0-b07c-6e34d29d6111.html\n• Musée Ikea, l'histoire du hot-dog : https://ikeamuseum.com/en/explore/the-story-of-ikea/do-you-speak-hot-dog/\n• NYU Stern, étude sur les achats non prévus (supermarché américain) : https://www.stern.nyu.edu/experience-stern/faculty-research/hui-mobilead-increase-spending\n• Points de Vente, 24 novembre 2026 : chiffres d'Ikea France\n• Republik Retail / Joko, panier et fréquence d'achat 2024 : https://www.republik-retail.fr/strategie-retail/enseignes/ameublement-dans-un-marche-sous-tension-quels-acteurs-tirent-vraiment-leur-epingle-du-jeu.html\n• Plans des magasins de Caen, Vitrolles, Toulon, Clermont-Ferrand et Paris Nord : ikea.com/fr\n• The Local, réponse d'Ikea, 23 janvier 2011 : https://www.thelocal.se/20110123/31590\n• Ingka, poisson d'avril, 1er avril 2025 : https://www.ingka.com/newsroom/ikea-to-build-two-kilometre-long-store-that-is-impossible-to-get-lost-in/\n• Conditions de retour (365 jours) : https://www.ikea.com/fr/fr/customer-service/returns-claims/return-policy/\nLa visite du magasin de Malmö date de 2011 ; les plans des magasins français sont ceux en ligne en décembre 2026. Prix relevés sur ikea.com/fr le 23 décembre 2026.\n\nPhoto de la miniature et photos des produits : ikea.com. Vidéos d'illustration : Pexels, Mixkit. Voix et musique générées avec ElevenLabs. Cette vidéo n'est ni sponsorisée ni validée par Ikea.\n\n#Ikea #Consommation #Budget",
+  "durationSec": 506,
+  "kitFiles": {
+   "srt": {
+    "name": "V20-ikea.fr.txt",
+    "path": "/_blob/74ebb7428f84e3738839a5dbd6d0cff4",
+    "rename": "V20-ikea.fr.srt"
+   },
+   "thumbs": [
+    {
+     "letter": "A",
+     "lever": "Curiosité",
+     "name": "V20-miniature.jpg",
+     "path": "/_blob/170623d051dd05822c80ebd9d5037661",
+     "preview": "/_blob/170623d051dd05822c80ebd9d5037661",
+     "text": "JUSTE UN TRUC ?!"
+    }
+   ]
+  },
+  "order": 20,
+  "pinnedComment": "Quel est l'objet le plus inutile que vous ayez rapporté de chez Ikea ? 👇\n\nNos calculs (prix ikea.com/fr, 23 décembre 2026) :\n• Les deux : bibliothèque Billy blanche, 59,99 €\n• Marc ajoute : sac 1 € + bougies 3,99 € + serviettes, housse de coussin, boîte et plante à 2,99 € chacune = 16,95 €\n• 16,95 € × 3,5 = 59,33 € par an\nHypothèse : Marc craque de la même façon à chaque visite. 3,5 est le nombre moyen d'achats par client Ikea en 2024 (Joko, transactions bancaires).\n\nLe raccourci : cherchez les pointillés « Passage court » sur le plan de votre magasin, sur ikea.com/fr.",
+  "playlist": "Ce que vous payez vraiment",
+  "publishAt": "2027-02-12T18:00:00+01:00",
+  "publishWhy": "Vendredi 12 février à 18 h : juste avant le week-end, quand on va chez Ikea.",
+  "status": "Programmée",
+  "tags": [
+   "ikea",
+   "ikea france",
+   "magasin ikea",
+   "plan ikea",
+   "raccourci ikea",
+   "ikea billy",
+   "achat impulsif",
+   "courses ikea",
+   "astuces ikea",
+   "ikea restaurant",
+   "marketing magasin",
+   "économiser",
+   "business ikea",
+   "économie expliquée"
+  ],
+  "thumbTestHow": "Une seule miniature par vidéo, sans « Tester et comparer ». Note de Claude : 9/10 (un avis, pas une mesure).",
+  "title": "IKEA : pourquoi vous repartez avec plus que prévu",
+  "titles": [
+   "IKEA : pourquoi vous repartez avec plus que prévu"
+  ],
+  "videoNote": "La vidéo est déjà programmée sur YouTube. Son fichier a été retiré du Kit pour faire de la place."
+ },
+ "imprimantes": {
+  "category": "Éducation",
+  "checklist": [
+   {
+    "done": true,
+    "label": "Remplacer la miniature dans YouTube Studio par « À prix d'or ? »"
+   },
+   {
+    "done": false,
+    "label": "La veille : vérifier les prix sur epson.fr et l'audience du procès Epson du 25 février 2027"
+   },
+   {
+    "done": true,
+    "label": "Téléverser la vidéo et la miniature"
+   },
+   {
+    "done": false,
+    "label": "Coller le titre, la description et les tags"
+   },
+   {
+    "done": false,
+    "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+   },
+   {
+    "done": false,
+    "label": "Importer les sous-titres (.srt)"
+   },
+   {
+    "done": false,
+    "label": "Ajouter à la playlist « Ce que vous payez vraiment »"
+   },
+   {
+    "done": false,
+    "label": "Écran de fin à partir de 06:20 : « Meilleure pour le spectateur » + S'abonner"
+   },
+   {
+    "done": true,
+    "label": "Programmer : vendredi 5 mars 2027, 18 h"
+   },
+   {
+    "done": false,
+    "label": "Épingler le commentaire"
+   }
+  ],
+  "code": "V26",
+  "description": "Une imprimante Epson à 69,99 €. Son jeu de cartouches grand format : 101,99 €. Et la même marque vend de l'encre en bouteille, à moins d'un centime la page.\nLa fabrication ? La recherche ? Le magasin ? Trois suspects, et une réponse donnée par l'ancien patron de HP lui-même.\n\n00:00 L’encre plus chère que la machine\n00:43 Votre ticket : 29 centimes la page\n01:28 Suspect n°1 : la fabrication\n02:12 Suspect n°2 : la recherche\n02:41 Suspect n°3 : le magasin\n03:10 L’imprimante qui surveille\n03:58 L’abonnement et le procès Epson\n04:29 La preuve\n05:19 Inès et Marc, même usage\n05:59 Trois gestes avant d’acheter\n\n📚 Sources principales\n• HP Inc., rapport annuel 2026 (10-K) : https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm\n• Prix relevés le 24 décembre 2026 : epson.fr (XP-2200, cartouches 604XL, bouteilles 104, EcoTank ET-2910) et ldlc.com (Canon)\n• The Register, 19 mars 2025 (« We lose money on the hardware, we make money on the supplies ») : https://www.theregister.com/2025/03/19/hp_printer_lawsuit_settled/\n• The Register, 19 janvier 2024 (« bad investment ») : https://www.theregister.com/2024/01/19/hps_ceo_spells_it_out/\n• Que Choisir, 25 octobre 2021 (encre et parfum, étude Which?) : https://www.quechoisir.org/actualite-encre-d-imprimante-un-produit-de-luxe-n95760/\n• Que Choisir, guide des cartouches : https://www.quechoisir.org/guide-d-achat-cartouches-d-encre-n4015/\n• Autorité italienne de la concurrence, décembre 2020 (10 millions d'euros) : https://en.agcm.it/en/media/press-releases/2020/12/PS11144\n• Conditions HP Instant Ink : https://instantink.hpconnected.com/fr/fr/terms\n• Association HOP, procès contre Epson : https://www.halteobsolescence.org/suite-proces-epson-imprimante/\n\nCoût par page : calcul avec les rendements maximaux annoncés par Epson (350 pages couleur par jeu 604XL, 7 500 par jeu de bouteilles 104). En usage réel, on imprime souvent moins. Vidéo préparée le 24 décembre 2026 : les prix et la procédure contre Epson, présumé innocent, ont pu évoluer depuis.\n\nImages d'illustration : Pexels, Mixkit. Voix et musique générées avec ElevenLabs. Cette vidéo n'est ni sponsorisée ni validée par les marques citées.\n\n#Imprimante #Encre #Budget",
+  "durationSec": 401,
+  "kitFiles": {
+   "srt": {
+    "name": "V26-imprimantes.fr.txt",
+    "path": "/_blob/8c51545da16510ca655a8b1dcef6993c",
+    "rename": "V26-imprimantes.fr.srt"
+   },
+   "thumbs": [
+    {
+     "letter": "A",
+     "lever": "Prix",
+     "name": "V26-miniature.jpg",
+     "path": "/_blob/d58d267d2506d9e53d41057e83cd88f9",
+     "preview": "/_blob/d58d267d2506d9e53d41057e83cd88f9",
+     "text": "À PRIX D'OR ?"
+    }
+   ]
+  },
+  "order": 26,
+  "pinnedComment": "Combien avez-vous payé votre dernière cartouche ? 👇\n\nNos calculs (une page couleur par jour pendant 4 ans, soit 1 460 pages ; prix epson.fr hors promotion, 24 décembre 2026) :\n• Inès, Epson XP-2200 : 69,99 € + 4 jeux 604XL à 101,99 € = 477,95 €\n• Marc, EcoTank ET-2910, encre comprise : 259,99 €\n• Différence : 217,96 €\nHypothèse : 350 pages par jeu, plus les cartouches de départ de l'imprimante. Si vous imprimez trois pages par mois, la petite imprimante reste moins chère.",
+  "playlist": "Ce que vous payez vraiment",
+  "publishAt": "2027-03-05T18:00:00+01:00",
+  "publishWhy": "Vendredi 5 mars à 18 h. À vérifier avant : prix sur epson.fr et suite de l'audience Epson du 25 février.",
+  "status": "programmée",
+  "tags": [
+   "imprimante",
+   "cartouche d'encre",
+   "encre imprimante",
+   "prix cartouche encre",
+   "imprimante pas chère",
+   "epson",
+   "hp",
+   "canon",
+   "ecotank",
+   "instant ink",
+   "cartouche compatible",
+   "économiser",
+   "pouvoir d'achat"
+  ],
+  "thumbTestHow": "Une seule miniature par vidéo, sans « Tester et comparer ». Note de Claude : 9/10 (un avis, pas une mesure).",
+  "title": "Imprimante : pourquoi l'encre coûte plus cher que la machine",
+  "titles": [
+   "Imprimante : pourquoi l'encre coûte plus cher que la machine"
+  ],
+  "videoNote": "La vidéo est déjà programmée sur YouTube. Son fichier a été retiré du Kit pour faire de la place."
+ },
+ "iphone": {
+  "category": "Éducation",
+  "checklist": [
+   {
+    "done": true,
+    "label": "Remplacer la miniature dans YouTube Studio par « Encore ? »"
+   },
+   {
+    "done": false,
+    "label": "La veille : vérifier les prix iPhone, iCloud et AppleCare, et la décision de la Cour suprême (Apple contre Epic, audience du 11 janvier)"
+   },
+   {
+    "done": true,
+    "label": "Téléverser la vidéo et la miniature"
+   },
+   {
+    "done": false,
+    "label": "Coller le titre, la description et les tags"
+   },
+   {
+    "done": false,
+    "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+   },
+   {
+    "done": false,
+    "label": "Importer les sous-titres (.srt)"
+   },
+   {
+    "done": false,
+    "label": "Ajouter à la playlist « Ce que vous payez vraiment »"
+   },
+   {
+    "done": false,
+    "label": "Écran de fin à partir de 06:33 : « Meilleure pour le spectateur » + S'abonner"
+   },
+   {
+    "done": true,
+    "label": "Programmer : mardi 16 février 2027, 18 h"
+   },
+   {
+    "done": false,
+    "label": "Épingler le commentaire"
+   }
+  ],
+  "code": "V21",
+  "description": "Un iPhone 17 coûte 1 119 €. En quatre ans, trois options d'Apple peuvent vous coûter 1 239 € de plus.\nLe chargeur ? L'écran cassé ? La batterie ralentie ? Trois suspects, et une réponse écrite dans le rapport annuel d'Apple : deux pourcentages, 39 % et 76 %.\n\n00:00 « Rendre les gens accros »\n00:39 Suspect n°1 : les accessoires\n01:13 Suspect n°2 : la casse\n01:53 Suspect n°3 : la batterie ralentie\n02:29 iCloud : 5 Go, comme en 2011\n03:11 Les abonnements dans les applications\n03:53 Google paie pour vous\n04:13 La preuve\n04:54 Pourquoi on reste\n05:21 Léa et Hugo, même iPhone\n06:08 Trois gestes\n\n📚 Sources principales\n• Apple, rapport annuel 2026 (formulaire 10-K), sec.gov : marge brute des appareils 39,3 %, des services 76,2 %\n• Epic Games c. Apple, jugement du 10 septembre 2021 (courriel de 2013, page 47 ; enfermement non retenu, page 51)\n• États-Unis c. Google, jugement du 5 août 2024, paragraphe 299 (environ 20 milliards de dollars versés à Apple en 2022, monde entier)\n• Commission européenne, 23 avril 2025 (500 millions d'euros) : https://ec.europa.eu/commission/presscorner/detail/fr/ip_25_1085\n• Apple, commissions dans l'Union européenne, août 2026 : https://www.apple.com/uk/newsroom/2026/08/apple-announces-changes-for-apps-in-the-european-union/\n• Que Choisir, 8 février 2020 (25 millions d'euros) : https://www.quechoisir.org/actualite-iphone-ralentis-25-millions-d-euros-d-amende-pour-apple-n75643/\n• iCloud, 6 juin 2011 : https://www.apple.com/newsroom/2011/06/06Apple-Introduces-iCloud/\n• Prix, relevés le 24 décembre 2026 : apple.com/fr, support.apple.com/fr-fr/iphone/repair, apps.apple.com/fr, certideal.com\n• YouTube Premium sur le site : https://iphonesoft.fr/2025/07/17/youtube-premium-lite-7-99euro-alternative-moins-chere-france\n• Pièces inconnues : https://support.apple.com/fr-fr/102658\n• Sauvegarder sur un ordinateur : https://support.apple.com/fr-fr/108771\n\nLa marge brute se calcule avant les salaires, la recherche et les impôts. Vidéo préparée le 24 décembre 2026 : les prix ont pu changer depuis.\n\nImages d'illustration : Pexels, Mixkit. Voix et musique générées avec ElevenLabs. Cette vidéo n'est ni sponsorisée ni validée par Apple.\n\n#iPhone #Apple #Budget",
+  "durationSec": 413,
+  "kitFiles": {
+   "srt": {
+    "name": "V21-iphone.fr.txt",
+    "path": "/_blob/f5f51fba6efcbb70dc0e909b97f08fd6",
+    "rename": "V21-iphone.fr.srt"
+   },
+   "thumbs": [
+    {
+     "letter": "A",
+     "lever": "Piège",
+     "name": "V21-miniature.jpg",
+     "path": "/_blob/efdaa0254d5a5347f5a91edb33cd5124",
+     "preview": "/_blob/efdaa0254d5a5347f5a91edb33cd5124",
+     "text": "ENCORE ?"
+    }
+   ]
+  },
+  "order": 21,
+  "pinnedComment": "Et vous, combien payez-vous à Apple chaque mois ? (Réglages > votre nom > Abonnements) 👇\n\nNos calculs sur quatre ans (prix apple.com/fr, 24 décembre 2026) :\n• Léa : iCloud+ 200 Go 143,52 € + Apple Music 575,52 € + AppleCare+ 519,96 € = 1 239 €, puis 29 € pour un écran cassé = 1 268 €\n• Hugo : aucune option, un écran cassé = 405 €\n• Différence : 863 €\nHypothèse : prix constants pendant quatre ans, hors accessoires et batterie.",
+  "playlist": "Ce que vous payez vraiment",
+  "publishAt": "2027-02-16T18:00:00+01:00",
+  "publishWhy": "Mardi 16 février à 18 h. À vérifier la veille : prix sur apple.com/fr et affaire Apple contre Epic.",
+  "status": "programmée",
+  "tags": [
+   "iphone",
+   "iphone 17",
+   "prix iphone",
+   "apple",
+   "icloud",
+   "stockage icloud saturé",
+   "applecare",
+   "apple music",
+   "réparation iphone",
+   "batterie iphone",
+   "abonnement iphone",
+   "business apple",
+   "économiser",
+   "pouvoir d'achat"
+  ],
+  "thumbTestHow": "Une seule miniature par vidéo, sans « Tester et comparer ». Note de Claude : 9/10 (un avis, pas une mesure).",
+  "title": "iPhone : tout ce que vous payez après l'achat",
+  "titles": [
+   "iPhone : tout ce que vous payez après l'achat"
+  ],
+  "videoNote": "La vidéo est déjà programmée sur YouTube. Son fichier a été retiré du Kit pour faire de la place."
+ },
+ "lidl": {
+  "category": "Éducation",
+  "checklist": [
+   {
+    "done": true,
+    "label": "Téléverser la vidéo et la miniature"
+   },
+   {
+    "done": false,
+    "label": "Coller le titre, la description et les tags"
+   },
+   {
+    "done": false,
+    "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+   },
+   {
+    "done": false,
+    "label": "Importer les sous-titres (.srt)"
+   },
+   {
+    "done": true,
+    "label": "Ajouter à la playlist « Le vrai business des grandes marques »"
+   },
+   {
+    "done": false,
+    "label": "Écran de fin à partir de 05:22 : vidéo Shein + « Meilleure pour le spectateur » + S'abonner"
+   },
+   {
+    "done": true,
+    "label": "Programmer : mardi 22 décembre 2026, 18 h"
+   },
+   {
+    "done": false,
+    "label": "Épingler le commentaire"
+   }
+  ],
+  "code": "V05",
+  "description": "Lidl a encaissé 140 milliards d'euros l'an dernier… en vendant moins cher que presque tout le monde. Ce n'est ni une question de qualité, ni (seulement) de fournisseurs écrasés : le vrai secret, c'est tout ce qui n'est PAS dans le rayon. Les 5 secrets du modèle Lidl, et pourquoi personne n'arrive à le copier.\n\n00:00 140 milliards et des prix plus bas\n00:32 Secret n°1 : moins de choix\n01:15 Secret n°2 : ses propres marques\n01:53 Secret n°3 : il fabrique lui-même\n02:29 Secret n°4 : un magasin-machine\n03:01 Secret n°5 : la ruée des arrivages\n03:31 Le chiffre qui dit tout\n04:10 Et en France ?\n04:41 La vraie leçon\n\n📚 Sources principales\n• Chiffres du groupe Schwarz, exercice 2025 : https://gruppe.schwarz/en/press/archive/2026/companies-of-schwarz-group-generate-185.6-billion-euros-in-revenue-and-drive-growth-with-investments-in-excess-of-10-billion-euros\n• Lidl France (magasins, références, marques propres) : https://corporate.lidl.fr/pdf/show/131169\n• Schwarz Produktion (usines du groupe) : https://schwarz-produktion.com/en/about-us/history\nLes autres sources sont dans le commentaire épinglé.\n\nVidéo indépendante, sans lien avec Lidl. Voix off et musique générées avec ElevenLabs. Animations originales.\n\n#Lidl #Supermarché #Business",
+  "durationSec": 332,
+  "kitFiles": {
+   "srt": {
+    "name": "V05-lidl.fr.txt",
+    "path": "fichiers/li_sous_titres.txt",
+    "rename": "V05-lidl.fr.srt"
+   },
+   "thumbs": [
+    {
+     "letter": "A",
+     "lever": "Curiosité",
+     "name": "V05-miniature-A.jpg",
+     "path": "fichiers/li_miniature_A.jpg",
+     "preview": "fichiers/li_miniature_A.jpg",
+     "text": "ZÉRO CHOIX ?"
+    },
+    {
+     "letter": "B",
+     "lever": "Doute",
+     "name": "V05-miniature-B.jpg",
+     "path": "fichiers/li_miniature_B.jpg",
+     "preview": "fichiers/li_miniature_B.jpg",
+     "text": "TOUT EST À EUX ?"
+    }
+   ]
+  },
+  "order": 5,
+  "pinnedComment": "Tu fais tes courses chez Lidl, ou tu préfères avoir plus de choix ? 🛒 Et quelle enseigne je décortique ensuite ? 👇\n\nAutres sources :\n• Résultats Lidl et Kaufland (IGD) : https://www.igd.com/articles/lidl-and-kaufland-release-full-year-2025-results/73557\n• Lidl dans le monde (12 000+ magasins, 31 pays) : https://corporate.lidl.co.uk/media-centre/pressreleases/2025/lidl-financial-results-2025\n• Modèle du hard discount (IESE) : https://www.iese.edu/insight/articles/hard-discount-retailers-secrets-success/\n• Assortiment court et marques propres (Modern Retail) : https://www.modernretail.co/operations/how-lidl-positions-itself-against-walmart-aldi-trader-joes-as-it-grows-in-us/\n• Produits fabriqués par le groupe (Lebensmittel Zeitung) : https://www.lebensmittelzeitung.net/galerien/Diese-Lebensmittel-produziert-die-Schwarz-Gruppe-selbst--2502\n• Parts de marché France : https://www.lsa-conso.fr/grande-distribution-e-leclerc-gagne-des-parts-de-marche-auchan-recule-nielseniq,464781 · https://www.cbnews.fr/node/103243\n• Fondations et Dieter Schwarz : https://en.wikipedia.org/wiki/Dieter_Schwarz\n• Monsieur Cuisine (La Réclame) : https://lareclame.fr/lidl-michel-biero-ecommerce-282327",
+  "playlist": "Le vrai business des grandes marques",
+  "publishAt": "2026-12-22T18:00:00+01:00",
+  "publishWhy": "Mardi 22 décembre à 18 h : le créneau minimum non négociable de la semaine, 4 jours après Shein (vendredi 18).",
+  "status": "publiée",
+  "tags": [
+   "lidl",
+   "pourquoi lidl est moins cher",
+   "lidl moins cher",
+   "lidl marques propres",
+   "hard discount",
+   "comment lidl gagne de l'argent",
+   "schwarz",
+   "supermarché",
+   "prix courses",
+   "économie expliquée"
+  ],
+  "thumbTestHow": "Mets la A en miniature, puis lance « Tester et comparer » avec la A et la B. Photo : Lidl France, rapport de développement durable 2025, retouchée en ambiance de nuit.",
+  "title": "Lidl : pourquoi c'est VRAIMENT moins cher (ce n'est pas ce que tu crois)",
+  "titles": [
+   "Lidl : pourquoi c'est VRAIMENT moins cher (ce n'est pas ce que tu crois)"
+  ]
+ },
+ "lunettes": {
+  "category": "Éducation",
+  "checklist": [
+   {
+    "done": false,
+    "label": "Vers le 18 mars : demander à Claude de revérifier si la Cour de cassation s'est prononcée sur les amendes de Luxottica et d'Essilor"
+   },
+   {
+    "done": false,
+    "label": "Téléverser la vidéo et la miniature"
+   },
+   {
+    "done": false,
+    "label": "Coller le titre, la description et les tags"
+   },
+   {
+    "done": false,
+    "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+   },
+   {
+    "done": false,
+    "label": "Importer les sous-titres (.srt)"
+   },
+   {
+    "done": false,
+    "label": "Ajouter à la playlist « Ce que vous payez vraiment »"
+   },
+   {
+    "done": false,
+    "label": "Écran de fin à partir de 05:54 : « Meilleure pour le spectateur » + S'abonner"
+   },
+   {
+    "done": false,
+    "label": "Programmer : mardi 23 mars 2027, 18 h"
+   },
+   {
+    "done": false,
+    "label": "Épingler le commentaire"
+   }
+  ],
+  "code": "V31",
+  "description": "« J'aimerais pratiquer les prix Internet, mais tous les fabricants m'en empêchent. » Cette phrase est celle d'un responsable des achats chez des opticiens, dans une décision officielle de 305 pages.\nUne paire de lunettes simple coûte en moyenne 340 € en France. L'opticien, la marque de luxe, la fabrication : qui décide vraiment du prix ? On a ouvert la décision et les comptes du groupe qui fabrique Ray-Ban, Prada et Oakley.\n\n00:00 « Tous les fabricants m’en empêchent »\n00:35 340 € la paire, ou zéro\n01:03 Suspect n°1 : l’opticien\n01:36 Suspect n°2 : la marque de luxe\n02:15 Suspect n°3 : la fabrication\n02:44 La preuve : un seul groupe\n03:13 L’amende de 125 millions\n04:29 Pourquoi personne ne se fâche\n04:47 Marc et Nadia : le calcul\n05:22 Trois réflexes\n\n📚 Sources principales\n• Autorité de la concurrence, décision 21-D-20 du 22 juillet 2021 (pages 74, 109, 115, 134 et 138) et son communiqué : https://www.autoritedelaconcurrence.fr\n• Autorité de la concurrence, décision 22-D-16 (Essilor), communiqué du 8 novembre 2022\n• EssilorLuxottica, document d'enregistrement universel 2025 (pages 10, 12, 14, 56, 102 et 133)\n• Drees, Les dépenses de santé en 2025, édition 2026 (pages 151 à 153)\n• Drees, prix moyens et prix limites de l'optique, cités par Je-Simule : https://www.je-simule.fr/guides/verres-progressifs-senior-2026-classe-a-reste-a-charge\n• SignalConso et DGCCRF, 21 avril 2025\n• Service-Public, Lunettes et lentilles : https://www.service-public.gouv.fr/particuliers/vosdroits/F33950\n• France Assos Santé, fiche C.2.3 ; Acuité ; FashionNetwork avec l'AFP\n\nÀ savoir : les pratiques reprochées à Luxottica vont de 2005 à 2014, et celles reprochées à Essilor de 2009 à 2020. La cour d'appel a confirmé les deux amendes le 12 décembre 2024 ; le groupe s'est pourvu en cassation. Une vingtaine de distributeurs ont dit n'avoir reçu aucune remarque sur leurs prix. Les prix de 340 € et 609 € sont des moyennes de 2021, hors 100 % santé. EssilorLuxottica possède Ray-Ban et Oakley, et fabrique les lunettes Prada sous licence.\n\nImages : Pexels et Mixkit, images d'illustration. Voix et musique générées avec ElevenLabs. Cette vidéo n'est ni sponsorisée ni validée par les marques citées.\n\n#Lunettes #RayBan #PouvoirDachat",
+  "durationSec": 368,
+  "kitFiles": {
+   "srt": {
+    "name": "V31-lunettes.fr.txt",
+    "path": "/_blob/a8ce5bc559df207cbd5b7c582e9fc14f",
+    "rename": "V31-lunettes.fr.srt"
+   },
+   "thumbs": [
+    {
+     "letter": "A",
+     "lever": "Émotion",
+     "name": "V31-miniature.jpg",
+     "path": "/_blob/1917074278424a8b2334c4c2b583d0d0",
+     "preview": "/_blob/1917074278424a8b2334c4c2b583d0d0",
+     "text": "340 € EN MOYENNE ?!"
+    }
+   ],
+   "video": {
+    "name": "V31-lunettes.mp4",
+    "parts": [
+     {
+      "path": "/_blob/000304d016c0235c06ce02c3b70547e8",
+      "size": 12000000
+     },
+     {
+      "path": "/_blob/128ddf64c6e3304a7beb987c17592634",
+      "size": 12000000
+     },
+     {
+      "path": "/_blob/ce7a23b2404775817deccf24a01a2579",
+      "size": 12000000
+     },
+     {
+      "path": "/_blob/82bf7acd730459ef5ecc7a3a51a00b77",
+      "size": 5462576
+     }
+    ],
+    "size": 41462576
+   }
+  },
+  "order": 31,
+  "pinnedComment": "Combien avez-vous payé votre dernière paire de lunettes ? 👇\n\nNotre calcul, pour une correction simple et une bonne mutuelle :\n• Marc, prix libre : 340 €, dont environ 95 € de sa poche\n• Nadia, 100 % santé : 95 € au maximum, dont 0 € de sa poche\nHypothèses : prix moyens et part moyenne des ménages (28 %) selon la Drees.",
+  "playlist": "Ce que vous payez vraiment",
+  "publishAt": "2027-03-23T18:00:00+01:00",
+  "publishWhy": "Mardi 23 mars à 18 h. À revérifier quelques jours avant : la décision de la Cour de cassation.",
+  "status": "programmée",
+  "tags": [
+   "lunettes",
+   "ray-ban",
+   "prada",
+   "oakley",
+   "essilorluxottica",
+   "luxottica",
+   "essilor",
+   "opticien",
+   "prix des lunettes",
+   "100 % santé",
+   "mutuelle",
+   "lunettes pas cher",
+   "générale d’optique",
+   "verres progressifs",
+   "pouvoir d'achat"
+  ],
+  "thumbTestHow": "Une seule miniature par vidéo, sans « Tester et comparer ». Note de Claude : 9/10 (un avis, pas une mesure).",
+  "title": "Ray-Ban, Prada, Oakley : à qui achetez-vous vraiment vos lunettes ?",
+  "titles": [
+   "Ray-Ban, Prada, Oakley : à qui achetez-vous vraiment vos lunettes ?"
+  ]
+ },
+ "marques": {
+  "category": "Éducation",
+  "checklist": [
+   {
+    "done": false,
+    "label": "Téléverser la vidéo et la miniature"
+   },
+   {
+    "done": false,
+    "label": "Coller le titre, la description et les tags"
+   },
+   {
+    "done": false,
+    "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+   },
+   {
+    "done": false,
+    "label": "Importer les sous-titres (.srt)"
+   },
+   {
+    "done": false,
+    "label": "Ajouter à la playlist « Qui fabrique vraiment vos produits ? »"
+   },
+   {
+    "done": false,
+    "label": "Écran de fin à partir de 07:20 : vidéo GiFi + S'abonner"
+   },
+   {
+    "done": false,
+    "label": "Programmer : mardi 26 janvier 2027, 18 h"
+   },
+   {
+    "done": false,
+    "label": "Épingler le commentaire"
+   }
+  ],
+  "code": "V15",
+  "description": "Brandt, Vedette, Sauter et De Dietrich ont été repris pour 18,6 millions d'euros. Dans le lot : aucune usine et aucun salarié. Camaïeu ? « On n'a racheté que le nom. » Et Thomson est une marque qu'on loue.\nPourquoi payer des millions pour le nom d'une entreprise qui a coulé ? Trois suspects, une réponse, et ce que ça change pour votre garantie.\n\n00:00 18,6 millions pour un nom\n00:28 Qui se cache derrière ?\n00:48 Les marques de vos parents\n01:36 Suspect n°1 : les usines\n02:17 Suspect n°2 : les stocks\n02:51 Suspect n°3 : les magasins\n03:23 Ce qu’on achète vraiment\n04:17 Sauter : une marque à louer\n04:45 La preuve : Thomson\n05:46 Est-ce de moins bonne qualité ?\n06:01 Julie et Marc : qui paie la panne ?\n06:41 Trois réflexes avant d’acheter\n\n📚 Sources principales\n• Cafom, reprise de Brandt (16 mars 2026) : https://cafom.com/ashymuzu/2026/03/CP_CAFOM_Brandt_vDEF.pdf\n• Cafom, résultats semestriels (30 juin 2026) : https://cafom.com/ashymuzu/2026/07/Communique-de-Presse-Resultats-semestriels-CAFOM-2025-2026.pdf\n• Amica, rapport n° 12/2026 sur la marque Sauter (29 juin 2026, en polonais) : https://biznes.pap.pl/download/attachment/54550130/DOC.20260629.54550130.zal01_Raport_biezacy_12-2026.pdf\n• Thomson, information sur la licence : https://www.mythomson.com/fr/information-sur-la-licence\n• Que Choisir, les conséquences pour les clients de Brandt (16 décembre 2025) : https://www.quechoisir.org/actualite-liquidation-judiciaire-de-brandt-les-consequences-pour-les-clients-n173290/\nLes autres sources et notre calcul sont dans le commentaire épinglé.\n\nVendre un produit sous licence est légal et courant : cela ne dit rien de sa qualité. Informations relevées en décembre 2026. Les marques et logos cités appartiennent à leurs propriétaires ; cette vidéo n'est liée à aucun d'eux. Les usines, magasins et appareils abîmés montrés sont des images d'illustration, sans lien avec ces marques.\n\nVidéos d'illustration : Mixkit et banques d'images libres. Voix et musique générées avec ElevenLabs.\n\n#Brandt #Thomson #Camaïeu",
+  "durationSec": 461,
+  "kitFiles": {
+   "srt": {
+    "name": "V15-marques.fr.txt",
+    "path": "/_blob/f8f4ad2260bc82709eed6e323c70b112",
+    "rename": "V15-marques.fr.srt"
+   },
+   "thumbs": [
+    {
+     "letter": "A",
+     "lever": "Choc",
+     "name": "V15-miniature.jpg",
+     "path": "/_blob/a7d6de9854d7f6a282011b073df0defa",
+     "preview": "/_blob/a7d6de9854d7f6a282011b073df0defa",
+     "text": "0 USINE, VENDU 18,6 M€"
+    }
+   ]
+  },
+  "order": 15,
+  "pinnedComment": "Quelle marque de vos parents avez-vous encore chez vous ? 👇 (allez voir l'étiquette : qui la fabrique aujourd'hui ?)\n\nAutres sources :\n• Ce que Cafom a racheté, et pas racheté : https://www.appareils-menagers.net/brandt-ce-que-cafom-a-rachete-pour-186-millions-deuros-et-ce-quil-na-pas-rachete\n• Liquidation de Brandt : https://www.publicsenat.fr/actualites/economie/liquidation-de-brandt-un-gachis-insupportable-selon-le-senateur-du-loiret-christophe-chaillou\n• Camaïeu, « on n'a racheté que le nom » : https://www.letemps.ch/economie/la-marque-camaieu-symbole-du-declin-du-pret-a-porter-renait-de-ses-cendres\n• Camaïeu aux enchères : https://www.lejournaldesentreprises.com/breve/la-marque-camaieu-remportee-aux-encheres-par-celio-2050778\n• San Marina : https://www.lejournaldesentreprises.com/breve/le-lorrain-chaussea-rachete-la-marque-san-marina-2061274\n• Naf Naf : https://www.lejournaldesentreprises.com/article/le-groupe-beaumanoir-relance-naf-naf-dans-les-magasins-la-halle-2144946\n• Télés Thomson : https://www.clubic.com/actualite-623296-faillite-de-streamview-thomson-repart-avec-le-meme-capitaine-sous-un-nouveau-pavillon.html\n• Coordonnées sur les produits : règlement (UE) 2023/988, articles 9 et 11\n\nNotre calcul (hypothèses) : un lave-linge à 500 €. Julie : panne à 14 mois, couverte par la garantie légale de 2 ans due par le vendeur, donc 0 €. Marc : panne à 3 ans, garantie du fabricant perdue avec la faillite, il rachète un appareil, donc 500 € (une réparation peut coûter moins cher).",
+  "playlist": "Qui fabrique vraiment vos produits ?",
+  "publishAt": "2027-01-26T18:00:00+01:00",
+  "publishWhy": "Mardi 26 janvier à 18 h : le rythme habituel de la chaîne, trois jours avant la vidéo sur les marques distributeurs, qui prolonge le même sujet.",
+  "status": "Programmée",
+  "tags": [
+   "brandt",
+   "thomson",
+   "camaieu",
+   "vedette",
+   "sauter",
+   "de dietrich",
+   "marques disparues",
+   "cafom",
+   "habitat",
+   "naf naf",
+   "san marina",
+   "électroménager",
+   "licence de marque",
+   "faillite",
+   "garantie légale",
+   "économie expliquée"
+  ],
+  "thumbTestHow": "Une seule miniature par vidéo, sans « Tester et comparer ». Note de Claude : 9/10 (un avis, pas une mesure).",
+  "title": "Thomson, Brandt, Camaïeu : qui se cache vraiment derrière ?",
+  "titles": [
+   "Thomson, Brandt, Camaïeu : qui se cache vraiment derrière ?"
+  ],
+  "videoNote": "La vidéo est déjà programmée sur YouTube. Son fichier a été retiré du Kit pour faire de la place."
+ },
+ "mcdonalds": {
+  "category": "Éducation",
+  "checklist": [
+   {
+    "done": true,
+    "label": "Dans YouTube Studio : changer la date de programmation au mardi 24 novembre 2026, 18 h"
+   },
+   {
+    "done": false,
+    "label": "Coller le titre, la description et les tags"
+   },
+   {
+    "done": false,
+    "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+   },
+   {
+    "done": false,
+    "label": "Importer les sous-titres (.srt)"
+   },
+   {
+    "done": true,
+    "label": "Ajouter à la playlist « Le vrai business des grandes marques »"
+   },
+   {
+    "done": false,
+    "label": "Écran de fin à partir de 07:13 : vidéo Black Friday + « Meilleure pour le spectateur » + S'abonner"
+   },
+   {
+    "done": false,
+    "label": "Dans la description, coller le lien de la vidéo Black Friday"
+   },
+   {
+    "done": false,
+    "label": "Une fois en ligne : la mettre dans l'écran de fin de la vidéo Black Friday"
+   },
+   {
+    "done": false,
+    "label": "Partager sur ton ancienne chaîne et tes réseaux"
+   },
+   {
+    "done": false,
+    "label": "Épingler le commentaire"
+   }
+  ],
+  "code": "V03",
+  "description": "McDonald's vend des burgers… mais ce n'est pas comme ça qu'il gagne l'essentiel de son argent. Loyers, redevances, terrains : on décortique, chiffres officiels à l'appui, le vrai business model de McDonald's.\n\n00:00 139 milliards… et pourtant\n00:29 Le paradoxe des franchisés\n01:15 Ray Kroc et le banquier\n02:40 Loyers et redevances : comment ça marche\n03:35 Le chiffre qui dit tout\n04:16 Pourquoi c'est un modèle génial\n05:15 Les burgers comptent quand même\n05:47 Et en France ?\n06:20 La leçon business\n\n📚 Sources principales\n• McDonald's, rapport annuel 2025 (10-K) : https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/mcd-20251231.htm\n• Répartition loyers / redevances, d'après le 10-K : https://fourweekmba.com/mcdonalds-revenue/\n• Franchise McDonald's en France : https://www.toute-la-franchise.com/article-ouvrir-mcdonald-franchise-prix\nLes autres sources sont dans le commentaire épinglé.\n\n▶ La vidéo sur le Black Friday : (colle ici le lien de ta vidéo Black Friday)\n\nVoix off et musique générées avec ElevenLabs. Animations originales. Vidéo indépendante, sans lien avec McDonald's.\n\n#McDonalds #Business #Économie",
+  "durationSec": 445,
+  "kitFiles": {
+   "srt": {
+    "name": "V03-mcdonalds.fr.txt",
+    "path": "fichiers/mc_sous_titres.txt",
+    "rename": "V03-mcdonalds.fr.srt"
+   },
+   "thumbs": [
+    {
+     "letter": "A",
+     "lever": "Curiosité",
+     "name": "V03-miniature.png",
+     "path": "fichiers/mc_miniature.png",
+     "preview": "fichiers/mc_apercu.jpg",
+     "text": "PAS ÇA → ÇA !"
+    }
+   ]
+  },
+  "order": 3,
+  "pinnedComment": "Tu savais que McDonald's gagnait surtout de l'argent avec l'immobilier ? 🍔🏢 Dis-moi en commentaire quelle entreprise je décortique ensuite 👇\n\nAutres sources :\n• Stratégie immobilière et Harry Sonneborn : https://www.foxbusiness.com/markets/mcdonalds-corporation-a-real-estate-empire-financed-by-french-fries\n• McDonald's France, 1 629 restaurants : https://lexpress-franchise.com/actualites/top-200-restauration-rapide-classement/",
+  "playlist": "Le vrai business des grandes marques",
+  "publishAt": "2026-11-24T18:00:00+01:00",
+  "publishWhy": "Mardi 24 novembre à 18 h. Première vidéo dans le nouveau style (couleurs, mascotte Sou, caméra vivante). Si tu l'avais déjà téléversée dans l'ancien style, remplace-la par cette version avant la publication. Juste après la mise en ligne, partage-la sur ton ancienne chaîne et tes réseaux.",
+  "status": "publiée",
+  "tags": [
+   "mcdonald's",
+   "comment mcdonald's gagne de l'argent",
+   "business model mcdonald's",
+   "mcdonald's immobilier",
+   "franchise mcdonald's",
+   "ray kroc",
+   "économie expliquée",
+   "business expliqué",
+   "franchise",
+   "immobilier"
+  ],
+  "title": "Comment McDonald's gagne VRAIMENT son argent (pas avec les burgers)",
+  "titles": [
+   "Comment McDonald's gagne VRAIMENT son argent (pas avec les burgers)"
+  ],
+  "videoNote": "Vidéo déjà publiée sur YouTube. Le fichier a été retiré du Kit pour faire de la place."
+ },
+ "mdd": {
+  "category": "Éducation",
+  "checklist": [
+   {
+    "done": false,
+    "label": "Téléverser la vidéo et la miniature"
+   },
+   {
+    "done": false,
+    "label": "Coller le titre, la description et les tags"
+   },
+   {
+    "done": false,
+    "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+   },
+   {
+    "done": false,
+    "label": "Importer les sous-titres (.srt)"
+   },
+   {
+    "done": false,
+    "label": "Ajouter à la playlist « Qui fabrique vraiment vos produits ? »"
+   },
+   {
+    "done": false,
+    "label": "Écran de fin à partir de 08:28 : vidéo Soldes + S'abonner"
+   },
+   {
+    "done": false,
+    "label": "Programmer : vendredi 29 janvier 2027, 18 h"
+   },
+   {
+    "done": false,
+    "label": "Épingler le commentaire"
+   }
+  ],
+  "code": "V16",
+  "description": "Le 23 février 2023, Auchan, Casino, Super U, Intermarché et Monoprix rappellent leurs yaourts en pot de verre. Le même jour, La Laitière aussi. Sur les six fiches officielles, le même numéro d'usine.\nAlors pourquoi la grande marque coûte-t-elle en moyenne plus cher ? Trois suspects, un rapport du Sénat, et trois réflexes pour votre prochain passage en rayon.\n\n00:00 Six marques, un seul numéro d’usine\n00:46 Lire le petit ovale\n01:18 Yoplait, Entremont, Président : même histoire\n02:05 Ce que ça change en caisse\n02:50 Suspect n°1 : la recette\n03:50 Suspect n°2 : la petite usine inconnue\n05:03 Suspect n°3 : le magasin généreux\n06:10 Où part la différence\n06:51 La preuve\n07:46 Trois réflexes en rayon\n\n📚 Sources principales\n• Rappel Conso, fiches officielles : https://rappel.conso.gouv.fr/fiche-rappel/9457/interne (La Laitière) et https://rappel.conso.gouv.fr/fiche-rappel/9439/interne (Auchan)\n• Sénat, commission d'enquête sur les marges, rapport n° 632, tome I (19 mai 2026) : https://www.senat.fr/rap/r25-632-1/r25-632-11.pdf\n• Sénat, tome II, auditions (La preuve : page 642) : https://www.senat.fr/rap/r25-632-2/r25-632-21.pdf\nLes autres sources et nos calculs sont dans le commentaire épinglé.\n\nÀ savoir : ces rappels sont terminés ou datés, et un magasin peut changer de fabricant. Même usine ne veut pas dire même recette. Informations relevées en décembre 2026.\n\nPhotos de produits : fiches Rappel Conso. Vidéos d'illustration : Pexels, Mixkit. Voix et musique générées avec ElevenLabs.\n\n#MarqueDistributeur #Supermarché #PouvoirDachat",
+  "durationSec": 528,
+  "kitFiles": {
+   "srt": {
+    "name": "V16-mdd.fr.txt",
+    "path": "/_blob/0eb92d9ed27714dbf8f5cc72cf494b6b",
+    "rename": "V16-mdd.fr.srt"
+   },
+   "thumbs": [
+    {
+     "letter": "A",
+     "lever": "Choc",
+     "name": "V16-miniature.jpg",
+     "path": "/_blob/96fd1b466c31b1ce5525762c49543b72",
+     "preview": "/_blob/96fd1b466c31b1ce5525762c49543b72",
+     "text": "MÊME USINE"
+    }
+   ]
+  },
+  "order": 16,
+  "pinnedComment": "Ouvrez votre frigo et cherchez le petit ovale : quel numéro trouvez-vous ? 👇\n\nLes autres fiches (https://rappel.conso.gouv.fr/fiche-rappel/NUMÉRO/interne) :\n• Yaourts en verre, 23 février 2023 : Casino 9423, U 9434, Pâturages 9432, Monoprix 9463\n• Yaourts aux fruits, novembre 2026 : Yoplait 24071, Auchan 24083, Milsani (Aldi) 24078\n• Comté râpé : Entremont 14391, Carrefour 14395\n• Crème fleurette : Yoplait 3727, Pâturages 12025\n• Bûche de chèvre : Président 8105, Carrefour 8111, U 8094\n\nAutres sources :\n• Ingrédients relevés sur auchan.fr le 22 décembre 2026\n• Panier à 10,29 € contre 7,09 € : https://mcetv.ouest-france.fr/2026/marques-de-distributeur-votre-panier-coute-30-moins-cher-quavec-les-grandes-marques/\n\nNotre calcul :\n• Sonia et Marc : 60 € de produits emballés par semaine, écart de 25 à 35 % (rapport du Sénat, p. 209) = 15 à 21 € par semaine, soit 780 à 1 092 € par an",
+  "playlist": "Qui fabrique vraiment vos produits ?",
+  "publishAt": "2027-01-29T18:00:00+01:00",
+  "publishWhy": "Vendredi 29 janvier à 18 h : juste avant les courses du week-end, au moment où beaucoup de Français remplissent leur caddie.",
+  "status": "Programmée",
+  "tags": [
+   "marque distributeur",
+   "marques distributeurs",
+   "mdd",
+   "qui fabrique",
+   "supermarché",
+   "la laitière",
+   "yoplait",
+   "auchan",
+   "carrefour",
+   "leclerc",
+   "intermarché",
+   "estampille sanitaire",
+   "rappel conso",
+   "pouvoir d'achat",
+   "économie expliquée"
+  ],
+  "thumbTestHow": "Une seule miniature par vidéo, sans « Tester et comparer ». Note de Claude : 9/10 (un avis, pas une mesure).",
+  "title": "Marques distributeurs : qui fabrique vraiment ce que vous achetez ?",
+  "titles": [
+   "Marques distributeurs : qui fabrique vraiment ce que vous achetez ?"
+  ],
+  "videoNote": "La vidéo est déjà programmée sur YouTube. Son fichier a été retiré du Kit pour faire de la place."
+ },
+ "medicaments": {
+  "category": "Éducation",
+  "checklist": [
+   {
+    "done": false,
+    "label": "Avant de programmer : vérifier si la liste des antibiotiques à l'unité est parue (moment 07:37)"
+   },
+   {
+    "done": true,
+    "label": "Téléverser la vidéo et la miniature"
+   },
+   {
+    "done": false,
+    "label": "Coller le titre, la description et les tags"
+   },
+   {
+    "done": false,
+    "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+   },
+   {
+    "done": false,
+    "label": "Importer les sous-titres (.srt)"
+   },
+   {
+    "done": false,
+    "label": "Déplacer vers la playlist « Ce que vous payez vraiment »"
+   },
+   {
+    "done": false,
+    "label": "Écran de fin à partir de 08:40 : vidéo Banques + S'abonner"
+   },
+   {
+    "done": true,
+    "label": "Programmer : vendredi 22 janvier 2027, 18 h"
+   },
+   {
+    "done": false,
+    "label": "Épingler le commentaire"
+   }
+  ],
+  "code": "V14",
+  "description": "Chaque année, l'Assurance maladie rembourse environ 517 millions d'euros de médicaments que personne ne prend. Plus de la moitié de cette somme concerne des médicaments encore dans les dates.\nNous avons ouvert l'étude de l'Agence du médicament et le rapport de la Cour des comptes : trois suspects, un vrai responsable, et trois réflexes pour moins gâcher.\n\n00:00 Quatre boîtes sur dix\n00:29 Pourquoi paie-t-on ?\n00:46 Où finissent vos médicaments\n01:54 Ce que ça vous coûte\n02:10 Suspect n°1 : vous\n03:20 Suspect n°2 : les traitements hors de prix\n03:51 Suspect n°3 : l’automédication\n04:23 Et la vente à l’unité ?\n05:15 Le vrai responsable\n06:01 La preuve\n06:54 Hugo et Monique : ce qu’ils paient\n07:22 Ce qui peut changer\n07:42 Trois réflexes\n\n📚 Sources principales\n• ANSM, Assurance maladie, Cyclamed, étude PERIMED (24 juin 2026) : https://ansm.sante.fr/uploads/2026/06/24/20260624-perimed-etude-2025.pdf\n• Cour des comptes, La délivrance à l'unité des médicaments (novembre 2025) : https://www.vie-publique.fr/files/rapport/pdf/300841.pdf\n• Service-Public, franchises médicales (16 septembre 2026) : https://www.service-public.gouv.fr/particuliers/actualites/A17166\n• Assemblée nationale, adoption du budget de la Sécu 2027 (18 décembre 2026) : https://www.assemblee-nationale.fr/\nLes autres sources et nos calculs sont dans le commentaire épinglé.\n\nLes 517 millions sont une estimation officielle, calculée à partir de 85 kg de médicaments triés en 2025. Chiffres relevés en décembre 2026.\nCette vidéo n'est pas un avis médical : n'arrêtez aucun traitement et ne prenez aucun médicament périmé sans demander à votre médecin ou à votre pharmacien.\n\nPhotos : étude PERIMED ; Wikimedia Commons : flightlog, besopha, Jack Lawrence, NIAID, The Drug Users Bible (CC BY 2.0, https://creativecommons.org/licenses/by/2.0/, recadrées et retouchées), Tangopaso, Syd Storm, Retired electrician, U.S. Air Force (domaine public). Vidéos d'illustration : Mixkit. Voix et musique générées avec ElevenLabs.\n\n#Médicaments #Pharmacie #Argent",
+  "durationSec": 531,
+  "kitFiles": {
+   "srt": {
+    "name": "V14-medicaments.fr.txt",
+    "path": "/_blob/21bb7f7e1e649a44dad0fcd3eba008ce",
+    "rename": "V14-medicaments.fr.srt"
+   },
+   "thumbs": [
+    {
+     "letter": "A",
+     "lever": "Choc",
+     "name": "V14-miniature-A.jpg",
+     "path": "/_blob/019882cdfb628c2b280c14a920955760",
+     "preview": "/_blob/019882cdfb628c2b280c14a920955760",
+     "text": "PAS PÉRIMÉS, ET POURTANT BRÛLÉS"
+    }
+   ]
+  },
+  "order": 14,
+  "pinnedComment": "Combien de boîtes entamées dans votre armoire à pharmacie ? 👇 (comptez, c'est souvent une surprise)\n\nAutres sources :\n• 42 boîtes vendues par habitant, 2 rapportées (Cyclamed, 26 juin 2026) : https://www.linfodurable.fr/medicaments-non-utilises-un-francais-sur-dix-les-jette-encore-la-poubelle-57554\n• De 561 millions à 1,735 milliard d'euros (Cour des comptes, « Le bon usage des produits de santé », septembre 2025, p. 53)\n• Des dates de péremption plus longues : https://www.vidal.fr/actualites/38368-medicaments-vers-des-dates-de-peremption-plus-longues.html\n• La vente à l'unité aujourd'hui : https://www.vie-publique.fr/en-bref/300864-medicaments-lunite-une-pratique-developper\n• Antibiotiques à l'unité dans le budget 2027 : https://pharmactu.fr/articles/plfss-2027-antibiotiques-delivrance-unite-statut-juridique\n\nNos calculs :\n• 517 millions € ÷ 69 millions d'habitants ≈ 7,50 € ; × 4 = 30 €\n• Prednisolone : boîte de 20, moins 8, 11 ou 13 comprimés prescrits en moyenne = 12, 9 ou 7 en trop\n• Hugo : 2 ordonnances × 3 boîtes = 6 €. Monique : 5 boîtes × 12 mois = 60 € (franchise de 1 € par boîte, plafond de 70 € par an depuis le 1er octobre 2026 ; certaines personnes en sont exonérées)",
+  "playlist": "Ce que vous payez vraiment",
+  "publishAt": "2027-01-22T18:00:00+01:00",
+  "publishWhy": "Vendredi 22 janvier à 18 h : en plein hiver, les armoires à pharmacie se remplissent, et le budget 2027 de la Sécu vient d'ouvrir la voie à la vente à l'unité.",
+  "status": "Programmée",
+  "tags": [
+   "médicaments",
+   "pharmacie",
+   "gaspillage médicaments",
+   "médicaments périmés",
+   "médicaments à l'unité",
+   "sécurité sociale",
+   "assurance maladie",
+   "franchise médicale",
+   "cour des comptes",
+   "cyclamed",
+   "ansm",
+   "antibiotiques",
+   "remboursement médicaments",
+   "armoire à pharmacie",
+   "économie expliquée"
+  ],
+  "thumbTestHow": "Une seule miniature par vidéo, sans « Tester et comparer ». Note de Claude : 7/10 (un avis, pas une mesure).",
+  "title": "Médicaments : 517 millions d'euros remboursés pour rien",
+  "titles": [
+   "Médicaments : 517 millions d'euros remboursés pour rien"
+  ],
+  "videoNote": "La vidéo est déjà programmée sur YouTube. Son fichier a été retiré du Kit pour faire de la place."
+ },
+ "netflix": {
+  "category": "Éducation",
+  "checklist": [
+   {
+    "done": false,
+    "label": "La veille : vérifier que le Standard est toujours à 14,99 €"
+   },
+   {
+    "done": false,
+    "label": "Téléverser la vidéo et la miniature"
+   },
+   {
+    "done": false,
+    "label": "Coller le titre, la description et les tags"
+   },
+   {
+    "done": false,
+    "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+   },
+   {
+    "done": false,
+    "label": "Importer les sous-titres (.srt)"
+   },
+   {
+    "done": false,
+    "label": "Ajouter à la playlist « Ce que vous payez vraiment »"
+   },
+   {
+    "done": false,
+    "label": "Écran de fin à partir de 08:03 : « Meilleure pour le spectateur » + S'abonner"
+   },
+   {
+    "done": false,
+    "label": "Programmer : mardi 19 janvier 2027, 18 h"
+   },
+   {
+    "done": false,
+    "label": "Épingler le commentaire"
+   }
+  ],
+  "code": "V13",
+  "description": "En 2014, l'offre Standard de Netflix coûtait 8,99 € par mois. Aujourd'hui : 14,99 €, après cinq hausses.\nÀ cause des films, qui coûtent plus cher ? De l'inflation et de l'État ? De ceux qui partageaient leur mot de passe ? Trois suspects, et une réponse écrite noir sur blanc par Netflix, dans une lettre à ses actionnaires.\n\n00:00 « De temps en temps »\n00:37 La facture depuis 2014\n01:19 Suspect n°1 : les films\n02:33 Suspect n°2 : l’inflation et l’État\n03:26 Suspect n°3 : les tricheurs\n04:20 Ce que Netflix a observé\n05:29 La preuve\n06:10 Est-ce légal ?\n06:58 Sarah et Karim, même abonnement\n07:40 Trois gestes\n\n📚 Sources principales\n• Netflix, lettre aux actionnaires du 20 octobre 2026 : https://www.sec.gov/Archives/edgar/data/0001065280/000106528026000290/ex991_q326.htm\n• Netflix, lettre du 23 janvier 2024 (« occasionally ask our members to pay a little extra ») : https://www.sec.gov/Archives/edgar/data/1065280/000106528024000029/ex991_q423.htm\n• Netflix, lettre du 18 octobre 2023 (hausse en France) : https://www.sec.gov/Archives/edgar/data/1065280/000106528023000272/ex991_q323.htm\n• Netflix, rapport annuel 2025 (10-K), sec.gov\n• Prix et conditions en France, relevés le 24 décembre 2026 : https://help.netflix.com/fr/node/24926/fr\n• Insee, indice des prix à la consommation, série 011814630 : https://www.insee.fr/fr/statistiques/serie/011814630\n• Que Choisir, 23 avril 2025 : https://www.quechoisir.org/actualite-tarifs-de-netflix-et-ca-continue-encore-et-encore-n166124/\n• Hausses de 2014 à 2025 : Lyon Capitale, Puremédias, Que Choisir, Clubic\n• CB News, 20 septembre 2026 (308 millions d'euros investis en France) : https://www.cbnews.fr/node/103229\n• Ariase, 27 août 2026 (résiliations, estimation Spliiit) : https://www.ariase.com/streaming/actualite/netflix-est-devenu-tres-cher-pourtant-ses-abonnes-sont-ceux-qui-resilient-le-moins\n• Italie : Movimento Consumatori, 3 avril 2026, et Il Sole 24 Ore, 8 octobre 2026\n• Allemagne : verbraucherzentrale.de, 5 juin 2025\n\n« Où vont vos 14,99 € » est une estimation : TVA à 20 %, puis moyennes mondiales du rapport annuel de Netflix appliquées à un prix français. Netflix ne publie pas ce détail pour la France. Vidéo préparée le 24 décembre 2026 : les prix et la procédure italienne ont pu évoluer depuis.\n\nImages d'illustration : Pexels, Mixkit. Voix et musique générées avec ElevenLabs. Cette vidéo n'est ni sponsorisée ni validée par Netflix.\n\n#Netflix #Abonnement #Budget",
+  "durationSec": 503,
+  "kitFiles": {
+   "srt": {
+    "name": "V13-netflix.fr.txt",
+    "path": "/_blob/c59841e92911d2779c38263533fcc4d8",
+    "rename": "V13-netflix.fr.srt"
+   },
+   "thumbs": [
+    {
+     "letter": "A",
+     "lever": "Émotion",
+     "name": "V13-miniature.jpg",
+     "path": "/_blob/a2ba731c7ea03c332f34876511dad8cb",
+     "preview": "/_blob/a2ba731c7ea03c332f34876511dad8cb",
+     "text": "8,99 € → 14,99 €"
+    }
+   ]
+  },
+  "order": 13,
+  "pinnedComment": "La dernière fois que vous avez résilié une plateforme, c'était laquelle ? 👇\n\nNos calculs (prix help.netflix.com, 24 décembre 2026) :\n• Sarah, Standard toute l'année : 14,99 € × 12 = 179,88 €\n• Karim, Standard 4 mois sur 12 : 14,99 € × 4 = 59,96 €\n• Différence : 119,92 € par an\nHypothèse : quatre mois suffisent à Karim pour voir ses séries.\n\nSi le Standard avait suivi l'inflation depuis 2014 : 11,18 € au lieu de 14,99 € (Insee, septembre 2014 à novembre 2026).",
+  "playlist": "Ce que vous payez vraiment",
+  "publishAt": "2027-01-19T18:00:00+01:00",
+  "publishWhy": "Mardi 19 janvier à 18 h. À vérifier la veille : le Standard est toujours à 14,99 € sur netflix.com/fr.",
+  "status": "Programmée",
+  "tags": [
+   "netflix",
+   "prix netflix",
+   "netflix augmentation",
+   "abonnement netflix",
+   "netflix france",
+   "netflix avec pub",
+   "résilier netflix",
+   "netflix essentiel",
+   "partage de compte netflix",
+   "streaming",
+   "économiser",
+   "business netflix",
+   "pouvoir d'achat"
+  ],
+  "thumbTestHow": "Une seule miniature par vidéo, sans « Tester et comparer ». Note de Claude : 9/10 (un avis, pas une mesure).",
+  "title": "Netflix : pourquoi vous payez toujours plus",
+  "titles": [
+   "Netflix : pourquoi vous payez toujours plus"
+  ],
+  "videoNote": "La vidéo est déjà programmée sur YouTube. Son fichier a été retiré du Kit pour faire de la place."
+ },
+ "nike": {
+  "category": "Éducation",
+  "checklist": [
+   {
+    "done": true,
+    "label": "Téléverser la vidéo et la miniature"
+   },
+   {
+    "done": false,
+    "label": "Coller le titre, la description et les tags"
+   },
+   {
+    "done": false,
+    "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+   },
+   {
+    "done": false,
+    "label": "Importer les sous-titres (.srt)"
+   },
+   {
+    "done": true,
+    "label": "Ajouter à la playlist « Le vrai business des grandes marques »"
+   },
+   {
+    "done": false,
+    "label": "Écran de fin à partir de 07:47 : vidéo Costco + S'abonner"
+   },
+   {
+    "done": true,
+    "label": "Programmer : vendredi 8 janvier 2027, 18 h"
+   },
+   {
+    "done": false,
+    "label": "Épingler le commentaire"
+   }
+  ],
+  "code": "V10",
+  "description": "Le 17 décembre 2026, Nike annonce des ventes en baisse de 11 %, et de 29 % en Chine. En deux ans, son bénéfice annuel a fondu de 45 %. En Bourse, l'action a perdu plus de 80 % depuis son sommet de 2021.\nOn accuse Hoka, On ou la mode. Nous avons relu six ans de documents officiels : le coup le plus dur, c'est Nike qui se l'est donné.\n\n00:00 Nike s’effondre : les chiffres\n00:33 2021 : Nike est au sommet\n01:08 Erreur n°1 : quitter les magasins\n01:58 Hoka et On prennent la place\n02:41 Erreur n°2 : toujours les mêmes chaussures\n03:38 Erreur n°3 : les promotions\n04:34 « Nous avons perdu notre obsession du sport »\n05:07 La preuve : la Chine et Converse\n06:03 Le nouveau patron a-t-il échoué ?\n07:05 Nike va-t-il disparaître ?\n07:31 Notre lecture\n\n📚 Sources principales\n• Nike, résultats du 2e trimestre 2027 (17 décembre 2026) : https://about.nike.com/en/newsroom/releases/nike-inc-reports-fiscal-2027-second-quarter-results\n• Nike, rapports annuels 2021 à 2026 (10-K) : https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320187&type=10-K\n• Reuters via Boursorama, 18 décembre 2026 : https://www.boursorama.com/bourse/actualites/nike-manque-les-estimations-de-chiffre-d-affaires-le-recul-record-en-chine-assombrissant-le-redressement-de-hill-764ae72f9a422574932c46e0fd3bf593\nLes autres sources et nos calculs sont dans le commentaire épinglé.\n\nL'exercice de Nike se termine fin mai : « 2026 » va de juin 2025 à mai 2026. Cours de l'action relevé le 21 décembre 2026. Cette vidéo n'est pas un conseil en investissement.\nVidéo indépendante, sans lien avec Nike. Photos et vidéos d'illustration. Voix et musique générées avec ElevenLabs.\n\n#Nike #Sneakers #Business",
+  "durationSec": 486,
+  "kitFiles": {
+   "srt": {
+    "name": "V10-nike.fr.txt",
+    "path": "/_blob/ed2e23c1f602994189fa1dc4b64f01c4",
+    "rename": "V10-nike.fr.srt"
+   },
+   "thumbs": [
+    {
+     "letter": "A",
+     "lever": "Chiffre choc",
+     "name": "V10-miniature-A.jpg",
+     "path": "/_blob/8666f09196d0b85ac5350baf53c76a7a",
+     "preview": "/_blob/8666f09196d0b85ac5350baf53c76a7a",
+     "text": "−80 % EN BOURSE"
+    }
+   ]
+  },
+  "order": 10,
+  "pinnedComment": "Votre dernière paire de baskets, c'était quelle marque ? 👟 👇\n\nAutres sources :\n• Nike lâche des enseignes (26 mars 2021) : https://www.retaildive.com/news/report-nike-drops-dsw-urban-outfitters-macys-in-quest-for-more-dtc-sale/597415\n• « Une erreur », et l'aveu de John Donahoe (22 mars 2024) : https://www.retaildive.com/news/nike-pivots-dtc-wholesale-strategy-flat-sales-earnings/711102/\n• Innover sur Zoom (12 avril 2024) : https://www.nbcnewyork.com/news/business/money-report/nike-ceo-blames-remote-work-for-innovation-slowdown-saying-its-hard-to-build-disruptive-products-on-zoom/5314938/\n• La pire séance en Bourse (28 juin 2024) : https://www.aljazeera.com/economy/2024/6/28/nike-stock-plunges-on-surprise-forecast-of-drop-in-sales\n• Les conférences d'Elliott Hill (transcriptions officielles) : https://investors.nike.com\n• Le retour sur Amazon (22 mai 2025) : https://www.boursorama.com/bourse/actualites-amp/nike-s-apprete-a-augmenter-ses-prix-la-semaine-prochaine-et-envisage-de-vendre-a-nouveau-sur-amazon-32367984d0d09639059be111b42a6db3\n• Hoka (Deckers) : https://ir.deckers.com/news-events/press-releases/detail/656/deckers-brands-reports-fourth-quarter-and-full-fiscal-year-2026-financial-results\n• On : https://press.on-running.com/on-announces-fourth-quarter-and-full-year-results-and-the-filing-of-its-annual-report-on-form-20-f-for-2025\n\nNos calculs :\n• Bénéfice : 5,70 → 3,11 Md$ entre les exercices 2024 et 2026 = −45 %\n• Action : 177,51 $ (5 novembre 2021) → 32,39 $ (21 décembre 2026) = −82 %\n• Chine, bénéfice d'exploitation : 3 243 → 1 278 M$ = −61 %\n• Hoka + On ≈ 2,6 + 3,6 Md$ (3 014 M CHF à environ 1,2 $), contre 46,4 Md$ pour Nike",
+  "playlist": "Le vrai business des grandes marques",
+  "publishAt": "2027-01-08T18:00:00+01:00",
+  "publishWhy": "Vendredi 8 janvier à 18 h : trois semaines après les résultats de Nike du 17 décembre, le sujet est encore chaud.",
+  "status": "Programmée",
+  "tags": [
+   "nike",
+   "nike s'effondre",
+   "nike crise",
+   "nike 2026",
+   "nike bourse",
+   "action nike",
+   "nike chine",
+   "hoka",
+   "on running",
+   "air force 1",
+   "jordan",
+   "dunk",
+   "converse",
+   "elliott hill",
+   "sneakers",
+   "business model",
+   "modèle économique",
+   "économie expliquée"
+  ],
+  "thumbTestHow": "Une seule miniature par vidéo, sans « Tester et comparer ». Note de Claude : 8/10 (un avis, pas une mesure).",
+  "title": "Pourquoi Nike s'effondre",
+  "titles": [
+   "Pourquoi Nike s'effondre"
+  ]
+ },
+ "paques": {
+  "category": "Éducation",
+  "checklist": [
+   {
+    "done": false,
+    "label": "Vers le 10 mars : demander à Claude de revérifier le cours du cacao et les prix Lindt en France (Lindt a annoncé des baisses à partir de janvier 2027)"
+   },
+   {
+    "done": false,
+    "label": "Téléverser la vidéo et la miniature"
+   },
+   {
+    "done": false,
+    "label": "Coller le titre, la description et les tags"
+   },
+   {
+    "done": false,
+    "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+   },
+   {
+    "done": false,
+    "label": "Importer les sous-titres (.srt)"
+   },
+   {
+    "done": false,
+    "label": "Ajouter à la playlist « Ce que vous payez vraiment »"
+   },
+   {
+    "done": false,
+    "label": "Écran de fin à partir de 05:52 : « Meilleure pour le spectateur » + S'abonner"
+   },
+   {
+    "done": false,
+    "label": "Programmer : mardi 16 mars 2027, 18 h"
+   },
+   {
+    "done": false,
+    "label": "Épingler le commentaire"
+   }
+  ],
+  "code": "V29",
+  "description": "Le cacao a perdu la moitié de sa valeur depuis janvier 2025. Le chocolat, lui, a augmenté de 16 % en France. Alors, qui garde la différence ?\nLe prix du cacao, les taxes, votre supermarché ? On a suivi l'argent, documents à l'appui. La réponse tient dans une phrase, prononcée par Lindt devant ses investisseurs.\n\n00:00 Cacao −50 %, chocolat +16 %\n00:38 L’addition de Pâques\n01:09 Suspect n°1 : le cacao\n01:43 Ce que valent les fèves d’un lapin\n02:19 Suspect n°2 : les taxes\n02:46 Suspect n°3 : votre supermarché\n03:26 La preuve\n04:10 Le lapin reposé en rayon\n04:53 Sophie et Marc : 24 € de chocolat\n05:27 Trois gestes avant la chasse\n\n📚 Sources principales\n• Banque mondiale, prix des matières premières, 2 décembre 2026 : https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf\n• Insee, indice des prix du chocolat : https://www.insee.fr/fr/statistiques/serie/011815140\n• Lindt & Sprüngli, présentation du 21 juillet 2026, partie 17 : https://www.lindt-spruengli.com/media/1qzbfo1p/half-year-results-2026-transcript.pdf\n• Lindt & Sprüngli, communiqué du 21 juillet 2026 : https://www.lindt-spruengli.com/media/l5nhjcnj/media-release-half-year-results-2026.pdf\n• Que Choisir, relevés de prix du 1er avril 2026 et du 31 mars 2025\n• Public Sénat, 17 février 2026, auditions de Carrefour et d'Aura Retail\n• impots.gouv.fr, TVA sur le chocolat, BOI-TVA-LIQ-30-10-10\n• 24 heures, Blick, Just Food et Le Tribunal du Net, 2026\n\nÀ savoir : le coût des fèves (environ 20 centimes) est notre calcul, pour un lapin au lait de 100 g à 30 % de cacao, au cours de novembre 2026 (5,34 $ le kilo), sans la transformation. Le prix de 4,38 € est un relevé moyen de Que Choisir de mars 2025. Lindt explique avoir payé son cacao plus cher et attend l'effet de la baisse en 2027. Vidéo préparée le 25 décembre 2026.\n\nImages : Pexels, Mixkit et photos libres. Voix et musique générées avec ElevenLabs. Cette vidéo n'est ni sponsorisée ni validée par les marques citées.\n\n#Pâques #Chocolat #PouvoirDachat",
+  "durationSec": 372,
+  "kitFiles": {
+   "srt": {
+    "name": "V29-paques.fr.txt",
+    "path": "/_blob/04c59d455022ec8da7ec9f3df7625293",
+    "rename": "V29-paques.fr.srt"
+   },
+   "thumbs": [
+    {
+     "letter": "A",
+     "lever": "Émotion",
+     "name": "V29-miniature.jpg",
+     "path": "/_blob/d2865e94e2821d28bbd847fb01b154d7",
+     "preview": "/_blob/d2865e94e2821d28bbd847fb01b154d7",
+     "text": "4,38 € / 0,20 € de cacao"
+    }
+   ],
+   "video": {
+    "name": "V29-paques.mp4",
+    "parts": [
+     {
+      "path": "/_blob/b1a6a6edf37c18194b97797dcdc7aa7b",
+      "size": 12000000
+     },
+     {
+      "path": "/_blob/f0819470c4a3415eac822111e4e2be52",
+      "size": 12000000
+     },
+     {
+      "path": "/_blob/4c4edcd597dcf79f4f373420d9d58cc9",
+      "size": 12000000
+     },
+     {
+      "path": "/_blob/481488eef5a525a70b5878f1de9e09ba",
+      "size": 12000000
+     },
+     {
+      "path": "/_blob/a70bf34358356d51f87aa3eedc8cc0bd",
+      "size": 12000000
+     },
+     {
+      "path": "/_blob/187ab66dbde2352bd6927af18d075871",
+      "size": 12000000
+     },
+     {
+      "path": "/_blob/23daae15a8afbbaa4bf7e2d80779ecb1",
+      "size": 12000000
+     },
+     {
+      "path": "/_blob/3ecb3adb524be4a3666991979e556b5f",
+      "size": 12000000
+     },
+     {
+      "path": "/_blob/98b984ac2c1c04d338fcd5419db90fca",
+      "size": 12000000
+     },
+     {
+      "path": "/_blob/e3f9b39f8135b36a68a0591b9202f677",
+      "size": 6312749
+     }
+    ],
+    "size": 114312749
+   }
+  },
+  "order": 29,
+  "pinnedComment": "Pour vos œufs de Pâques : grande marque, ou marque du supermarché ? 👇\n\nNos calculs :\n• Un lapin au lait de 100 g : environ 20 centimes de fèves de cacao, 73 centimes de TVA\n• Avec 24 € : 400 g de Kinder Surprise à 60 € le kilo, ou 1,2 kg de canard Lidl à 19,90 € le kilo\nHypothèses : 30 % de cacao, cours de novembre 2026, prix relevés par Que Choisir.",
+  "playlist": "Ce que vous payez vraiment",
+  "publishAt": "2027-03-16T18:00:00+01:00",
+  "publishWhy": "Mardi 16 mars à 18 h, douze jours avant Pâques (28 mars). À revérifier quelques jours avant : cours du cacao et prix Lindt en France.",
+  "status": "programmée",
+  "tags": [
+   "chocolat de pâques",
+   "oeufs de pâques",
+   "prix du chocolat",
+   "cacao",
+   "prix du cacao",
+   "lindt",
+   "kinder",
+   "ferrero",
+   "milka",
+   "lapin en chocolat",
+   "inflation",
+   "supermarché",
+   "pouvoir d'achat",
+   "que choisir"
+  ],
+  "thumbTestHow": "Une seule miniature par vidéo, sans « Tester et comparer ». Note de Claude : 9/10 (un avis, pas une mesure).",
+  "title": "Le cacao a chuté. Pourquoi vos œufs de Pâques restent chers ?",
+  "titles": [
+   "Le cacao a chuté. Pourquoi vos œufs de Pâques restent chers ?"
+  ]
+ },
+ "parfums": {
+  "category": "Éducation",
+  "checklist": [
+   {
+    "done": false,
+    "label": "Téléverser la vidéo et la miniature"
+   },
+   {
+    "done": false,
+    "label": "Coller le titre, la description et les tags"
+   },
+   {
+    "done": false,
+    "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+   },
+   {
+    "done": false,
+    "label": "Importer les sous-titres (.srt)"
+   },
+   {
+    "done": false,
+    "label": "Ajouter à la playlist « Qui fabrique vraiment vos produits ? »"
+   },
+   {
+    "done": false,
+    "label": "Écran de fin à partir de 09:03 : « Meilleure pour le spectateur » + S'abonner"
+   },
+   {
+    "done": false,
+    "label": "Programmer : mardi 9 février 2027, 18 h"
+   },
+   {
+    "done": false,
+    "label": "Épingler le commentaire"
+   }
+  ],
+  "code": "V19",
+  "description": "Sur un flacon à 100 €, il y a environ 1 € de parfum. Et les parfums Montblanc, Lacoste, Coach ou Jimmy Choo ne sont pas fabriqués par ces marques : une même entreprise s'en charge, et elle ne possède pas d'usine.\nOù passent les 99 autres euros ? La marque ? Ceux qui composent le parfum ? La publicité ? Nous avons ouvert un rapport annuel, une présentation aux investisseurs et une décision de 133 pages : trois suspects, une réponse, et trois réflexes avant votre prochain flacon.\n\n00:00 100 € le flacon, environ 1 € de parfum\n00:51 Qui fabrique votre parfum\n02:20 Suspect n°1 : la marque\n02:55 Suspect n°2 : ceux qui font le parfum\n04:24 Suspect n°3 : la publicité\n05:08 La preuve\n06:05 Le plus gros morceau\n06:48 Où vont vos 100 €\n07:20 Marc et Nadia, même parfum\n08:01 Trois réflexes\n\n📚 Sources principales\n• Interparfums, rapport annuel 2025 (p. 11, 44, 64, 69, 97, 104 et 168) : https://media.interparfums-finance.fr/pdf/rapports-annuels/Interparfums-RA2025.pdf\n• Givaudan, présentation aux investisseurs, juillet-octobre 2018 (p. 3) : https://www.givaudan.com/files/giv-2018-investor-presentation-jul-oct.pdf\n• Conseil de la concurrence, décision n° 06-D-04 du 13 mars 2006 : https://www.autoritedelaconcurrence.fr/sites/default/files/commitments//06d04.pdf\n• Commission européenne, communiqué IP/26/2574, 25 novembre 2026\n• L'Oréal, communiqué du 7 juillet 2026 (licence Gucci)\n• LVMH, document d'enregistrement universel 2023 (p. 25)\n• Que Choisir, « Parfums, les prix s'envolent », 14 mai 2025, et article du 31 janvier 2012\n• Règlement (CE) n° 1223/2009, article 19\nLe détail des calculs est dans le commentaire épinglé.\n\nLa répartition des 100 € est un ordre de grandeur, calculé à partir de documents de 2006, 2018 et 2025. Prix Montblanc relevés le 23 décembre 2026.\n\nVisuels des marques : rapport annuel Interparfums 2025. Vidéos d'illustration : Pexels, Mixkit. Voix et musique générées avec ElevenLabs.\n\n#Parfum #Interparfums #Consommation",
+  "durationSec": 563,
+  "kitFiles": {
+   "srt": {
+    "name": "V19-parfums.fr.txt",
+    "path": "/_blob/95c57f53dd7166327c36e5d46c7b7be5",
+    "rename": "V19-parfums.fr.srt"
+   },
+   "thumbs": [
+    {
+     "letter": "A",
+     "lever": "Curiosité",
+     "name": "V19-miniature.jpg",
+     "path": "/_blob/62247efca47b4f489ee1932f8240197d",
+     "preview": "/_blob/62247efca47b4f489ee1932f8240197d",
+     "text": "100 € / 1 € DE PARFUM"
+    }
+   ]
+  },
+  "order": 19,
+  "pinnedComment": "Quel parfum portez-vous, et quel nom est écrit derrière la boîte ? 👇\n\nNos calculs, pour un flacon à 100 € en magasin :\n• TVA 20 % : 100 € ÷ 1,20 = 83,30 € hors taxe, soit 16,70 € de taxe\n• Prix de gros × 2 = prix en magasin (décision de 2006) : 50 € pour l'entreprise, 33,30 € pour le magasin\n• Ces 50 €, partagés comme les comptes 2025 d'Interparfums : fabrication 35,3 % = 17,60 € ; publicité 21,3 % = 10,70 € ; redevance à la marque 8,4 % = 4,20 € ; autres frais et bénéfice = 17,50 €\n• Le parfum : 4 à 6 % du coût de fabrication (Givaudan, 2018) = 0,70 à 1,06 €\nHypothèses : moyenne de toutes les marques d'Interparfums dans le monde, multiplicateur de 2006. Chaque flacon a ses propres chiffres.\n\n• Marc : 3 × 66 € = 198 € pour 90 ml, soit 220 € les 100 ml\n• Nadia : 115 € les 100 ml (Montblanc Legend Elixir, montblanc.com, 23 décembre 2026)",
+  "playlist": "Qui fabrique vraiment vos produits ?",
+  "publishAt": "2027-02-09T18:00:00+01:00",
+  "publishWhy": "Mardi 9 février à 18 h : cinq jours avant la Saint-Valentin, quand on achète un parfum à offrir.",
+  "season": "Saint-Valentin",
+  "status": "Programmée",
+  "tags": [
+   "parfum",
+   "prix du parfum",
+   "parfum de marque",
+   "interparfums",
+   "montblanc parfum",
+   "lacoste parfum",
+   "jimmy choo parfum",
+   "coach parfum",
+   "givaudan",
+   "sephora",
+   "nocibé",
+   "marionnaud",
+   "que choisir",
+   "licence parfum",
+   "économie expliquée"
+  ],
+  "thumbTestHow": "Une seule miniature par vidéo, sans « Tester et comparer ». Note de Claude : 9/10 (un avis, pas une mesure).",
+  "title": "Votre parfum de marque n'est pas fait par la marque",
+  "titles": [
+   "Votre parfum de marque n'est pas fait par la marque"
+  ],
+  "videoNote": "La vidéo est déjà programmée sur YouTube. Son fichier a été retiré du Kit pour faire de la place."
+ },
+ "roses": {
+  "category": "Éducation",
+  "checklist": [
+   {
+    "done": false,
+    "label": "Téléverser la vidéo et la miniature"
+   },
+   {
+    "done": false,
+    "label": "Coller le titre, la description et les tags"
+   },
+   {
+    "done": false,
+    "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+   },
+   {
+    "done": false,
+    "label": "Importer les sous-titres (.srt)"
+   },
+   {
+    "done": false,
+    "label": "Ajouter à la playlist « Ce que vous payez vraiment »"
+   },
+   {
+    "done": false,
+    "label": "Écran de fin à partir de 08:59 : « Meilleure pour le spectateur » + S'abonner"
+   },
+   {
+    "done": false,
+    "label": "Programmer : vendredi 5 février 2027, 18 h"
+   },
+   {
+    "done": false,
+    "label": "Épingler le commentaire"
+   }
+  ],
+  "code": "V18",
+  "description": "Sur un bouquet à 73,80 €, il y a 14,80 € de fleurs. C'est Interflora qui l'écrit, dans un guide destiné à ses fleuristes. Et chaque année, avant la Saint-Valentin, la rose rouge double au marché de gros.\nLe fleuriste ? L'avion ? L'hiver ? Nous avons ouvert la cote de Rungis, le guide d'Interflora et une réponse officielle du gouvernement : trois suspects, une réponse, et trois réflexes avant le 14 février.\n\n00:00 73,80 € le bouquet, 14,80 € de fleurs\n00:51 Le vrai prix d’une rose\n01:57 Suspect n°1 : le fleuriste\n02:37 Suspect n°2 : l’avion\n03:31 Suspect n°3 : l’hiver\n04:01 Le grand flou\n04:48 La preuve\n05:41 Le vrai responsable\n06:36 L’autre moitié de l’addition\n07:32 Thomas et Julie, même budget\n08:24 Trois réflexes\n\n📚 Sources principales\n• Interflora, Guide pratique du fleuriste, 30 mai 2024 (p. 34 à 36) : https://lemessager.interflora.fr/wp-content/uploads/2024/06/Guide-pratique-du-fleuriste-Interflora-30052024_BD.pdf\n• FranceAgriMer, cotations de la rose à Rungis : https://rnm.franceagrimer.fr/prix?ROSE\n• Assemblée nationale, question écrite n° 15693, réponse du 8 septembre 2026\n• Assemblée nationale, rapport n° 3209, 30 septembre 2026\n• Que Choisir : « Saint-Valentin empoisonnée » (14 février 2025) et « Origine des fleurs, le grand flou » (20 mars 2025)\n• RIVM (Pays-Bas), rapport 2025-0045, janvier 2026\n• Étude Kantar pour FranceAgriMer et VALHOR, Saint-Valentin 2025\nLe détail des calculs est dans le commentaire épinglé.\n\nLes montants d'Interflora datent de 2024. Prix de Rungis : prix moyens hors taxes pour 10 tiges.\n\nVidéos d'illustration : Pexels, Mixkit. Voix et musique générées avec ElevenLabs.\n\n#SaintValentin #Roses #Fleurs",
+  "durationSec": 559,
+  "kitFiles": {
+   "srt": {
+    "name": "V18-roses.fr.txt",
+    "path": "/_blob/afe3edd1809f928b1e1fa96629136ded",
+    "rename": "V18-roses.fr.srt"
+   },
+   "thumbs": [
+    {
+     "letter": "A",
+     "lever": "Curiosité",
+     "name": "V18-miniature.jpg",
+     "path": "/_blob/045a190c98765436372bef674264bc65",
+     "preview": "/_blob/045a190c98765436372bef674264bc65",
+     "text": "74 € DONT 15 € DE FLEURS ?!"
+    }
+   ]
+  },
+  "order": 18,
+  "pinnedComment": "Combien avez-vous mis dans votre dernier bouquet, et combien de jours a-t-il tenu ? 👇\n\nNos calculs :\n• Le bouquet (guide Interflora 2024, commande en ligne) : 14,80 € de fleurs et accessoires + 22,10 € de marge du fleuriste + 13,90 € de marketing + 11,30 € de marge d'Interflora + 11,70 € de livraison = 73,80 €\n• Rose rouge Red Naomi, 70 cm, Rungis 2026, les 10 : 13 € (20 janvier), 28 € (12 février), 14 € (24 février)\n• Thomas : 14,80 € ÷ 3,08 € la rose (2,80 € + TVA 10 %) = 4,8 roses\n• Julie : 73,80 € × 40 % = 29,60 € ÷ 1,54 € la rose = 19 roses\nHypothèses : tout le budget fleurs passe en roses, et le fleuriste de quartier garde le même partage que dans le guide. C'est un ordre de grandeur, chaque fleuriste a ses tarifs.\n\nAutres sources :\n• La rose, 57 % des dépenses à la Saint-Valentin : étude Kantar pour FranceAgriMer et VALHOR, 2025\n• « Les prix s'envolent » : FranceAgriMer / DRAAF PACA, note technique n° 10, mars 2016\n• Les 101 roses à 79,95 € : interflora.fr, relevé le 23 décembre 2026",
+  "playlist": "Ce que vous payez vraiment",
+  "publishAt": "2027-02-05T18:00:00+01:00",
+  "publishWhy": "Vendredi 5 février à 18 h : neuf jours avant la Saint-Valentin, quand on commence à chercher un bouquet.",
+  "season": "Saint-Valentin",
+  "status": "Programmée",
+  "tags": [
+   "saint valentin",
+   "roses",
+   "prix des roses",
+   "bouquet de roses",
+   "interflora",
+   "fleuriste",
+   "rungis",
+   "fleurs",
+   "pesticides fleurs",
+   "que choisir",
+   "rose rouge",
+   "14 février",
+   "livraison de fleurs",
+   "cadeau saint valentin",
+   "économie expliquée"
+  ],
+  "thumbTestHow": "Une seule miniature par vidéo, sans « Tester et comparer ». Note de Claude : 9/10 (un avis, pas une mesure).",
+  "title": "Saint-Valentin : ce qu'on ne vous dit pas sur vos roses",
+  "titles": [
+   "Saint-Valentin : ce qu'on ne vous dit pas sur vos roses"
+  ],
+  "videoNote": "La vidéo est déjà programmée sur YouTube. Son fichier a été retiré du Kit pour faire de la place."
+ },
+ "shein": {
+  "category": "Éducation",
+  "checklist": [
+   {
+    "done": true,
+    "label": "Téléverser la vidéo et la miniature"
+   },
+   {
+    "done": false,
+    "label": "Coller le titre, la description et les tags"
+   },
+   {
+    "done": false,
+    "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+   },
+   {
+    "done": false,
+    "label": "Importer les sous-titres (.srt)"
+   },
+   {
+    "done": true,
+    "label": "Ajouter à la playlist « Le vrai business des grandes marques »"
+   },
+   {
+    "done": false,
+    "label": "Écran de fin à partir de 05:02 : vidéo McDonald's + « Meilleure pour le spectateur » + S'abonner"
+   },
+   {
+    "done": true,
+    "label": "Programmer : vendredi 18 décembre 2026, 18 h"
+   },
+   {
+    "done": false,
+    "label": "Programmer le Short 1 (samedi 19 déc., 12 h) et le Short 2 (lundi 21 déc., 12 h), vidéo associée = V04"
+   },
+   {
+    "done": false,
+    "label": "Partager sur ton ancienne chaîne et tes réseaux"
+   },
+   {
+    "done": false,
+    "label": "Épingler le commentaire"
+   }
+  ],
+  "code": "V04",
+  "description": "Shein a encaissé 41,8 milliards de dollars en 2025… avec des vêtements à quelques euros. Le secret ? Un modèle qui teste chaque vêtement à 100 exemplaires avant de le produire en masse. On décortique la machine Shein, sa valeur qui s'effondre en Bourse, et la riposte de la France.\n\n00:00 41,8 milliards et une France en colère\n00:30 Le paradoxe : plus de ventes, moins de bénéfice\n01:08 Le secret des 100 pièces\n02:01 Pourquoi c'est aussi peu cher\n02:44 Le chiffre qui dit tout\n03:14 La France contre-attaque\n04:21 La vraie leçon\n\n📚 Sources principales\n• Prospectus de Shein (revenus, bénéfice, valorisations) : https://www.khaleejtimes.com/business/markets/shein-reveals-key-financials-ahead-of-hong-kong-ipo-2\n• Entrée en Bourse à Hong Kong (CNBC) : https://www.cnbc.com/2026/09/01/shein-ipo-market-debut-hong-kong.html\n• Loi anti-fast fashion (franceinfo) : https://www.franceinfo.fr/politique/le-parlement-adopte-definitivement-une-loi-pour-freiner-l-ultra-fast-fashion-qui-penalisera-les-entreprises-les-moins-vertueuses_8085233.html\nLes autres sources sont dans le commentaire épinglé.\n\nVidéo indépendante, sans lien avec Shein. Voix off et musique générées avec ElevenLabs. Animations originales.\n\n#Shein #FastFashion #Business",
+  "durationSec": 312,
+  "kitFiles": {
+   "shorts": [
+    {
+     "name": "V04-short1-secret.mp4",
+     "path": "fichiers/sh_short1.mp4",
+     "title": "Short 1 · Le secret des 100 pièces (54 s)",
+     "when": "samedi 19 déc., 12 h"
+    },
+    {
+     "name": "V04-short2-france.mp4",
+     "path": "fichiers/sh_short2.mp4",
+     "title": "Short 2 · La France contre Shein (45 s)",
+     "when": "lundi 21 déc., 12 h"
+    }
+   ],
+   "srt": {
+    "name": "V04-shein.fr.txt",
+    "path": "fichiers/sh_sous_titres.txt",
+    "rename": "V04-shein.fr.srt"
+   },
+   "thumbs": [
+    {
+     "letter": "A",
+     "lever": "Paradoxe",
+     "name": "V04-miniature.png",
+     "path": "fichiers/sh_miniature.png",
+     "preview": "fichiers/sh_apercu.jpg",
+     "text": "SHEIN · 41,8 MD$"
+    }
+   ]
+  },
+  "order": 4,
+  "pinnedComment": "Tu as déjà commandé sur Shein ? Tu continues ou tu as arrêté ? 👇\n\nAutres sources :\n• Modèle « 100 à 200 pièces » (Shein Group) : https://www.sheingroup.com/?p=4322\n• Exemple de réassort (contenu Shein sur Bloomberg) : https://sponsored.bloomberg.com/quicksight/shein/keeping-pace-with-fickle-fashionistas\n• Bénéfice et valorisations : https://thenextweb.com/news/shein-hong-kong-ipo-financials · https://www.bnnbloomberg.ca/business/company-news/2026/07/27/shein-will-struggle-to-justify-us40-50-billion-hong-kong-ipo-valuation/\n• Amende de 40 M€ (2025) : https://www.aljazeera.com/news/2025/11/4/what-sparked-a-french-furore-over-a-shein-store-in\n• Amendes DGCCRF juin 2026 : https://siecledigital.fr/2026/06/04/shein-rattrape-par-la-repression-des-fraudes-avec-une-amende-de-224-millions-deuros/\n• Refus de suspension et appel : https://fr.euronews.com/2025/12/19/shein-la-justice-refuse-de-suspendre-la-plateforme-en-france · https://www.lemondedudroit.fr/affaires/295-consommation/103555-pas-de-suspension-de-la-plateforme-shein-en-france-confirmation-en-appel.html\n• Détail de la loi (Ouest-France) : https://www.ouest-france.fr/economie/consommation/ultra-fast-fashion-publicite-interdite-malus-que-contient-la-loi-contre-la-mode-ephemere-adoptee-par-le-parlement-5253c68c-7477-11f1-847f-0515a70d2189",
+  "playlist": "Le vrai business des grandes marques",
+  "publishAt": "2026-12-18T18:00:00+01:00",
+  "publishWhy": "Vendredi 18 décembre à 18 h. Prévue le 27 novembre, la vidéo n'avait pas été mise en ligne : elle relance la chaîne et annonce Lidl (mardi 22). Rien dans la voix ne parle du Black Friday.",
+  "status": "publiée",
+  "tags": [
+   "shein",
+   "shein pas cher",
+   "comment shein vend si peu cher",
+   "shein france",
+   "loi fast fashion",
+   "shein amende",
+   "shein bourse",
+   "fast fashion",
+   "ultra fast fashion",
+   "économie expliquée"
+  ],
+  "title": "Shein : comment ils vendent si PEU CHER (et pourquoi la France veut les arrêter)",
+  "titles": [
+   "Shein : comment ils vendent si PEU CHER (et pourquoi la France veut les arrêter)"
+  ],
+  "videoNote": "Vidéo déjà publiée sur YouTube. Le fichier a été retiré du Kit pour faire de la place."
+ },
+ "ski": {
+  "category": "Éducation",
+  "checklist": [
+   {
+    "done": false,
+    "label": "Téléverser la vidéo et la miniature"
+   },
+   {
+    "done": false,
+    "label": "Coller le titre, la description et les tags"
+   },
+   {
+    "done": false,
+    "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+   },
+   {
+    "done": false,
+    "label": "Importer les sous-titres (.srt)"
+   },
+   {
+    "done": false,
+    "label": "Ajouter à la playlist « Ce que vous payez vraiment »"
+   },
+   {
+    "done": false,
+    "label": "Écran de fin à partir de 07:49 : « Meilleure pour le spectateur » + S'abonner"
+   },
+   {
+    "done": false,
+    "label": "Programmer : mardi 2 février 2027, 18 h"
+   },
+   {
+    "done": false,
+    "label": "Épingler le commentaire"
+   }
+  ],
+  "code": "V17",
+  "description": "En dix-sept ans, la journée de ski a pris 40 % en France, inflation déjà retirée. L'électricité ? Les actionnaires ? Les taxes ?\nNous avons ouvert le rapport de la Cour des comptes, les chiffres des exploitants et les comptes de la Compagnie des Alpes : trois suspects, une réponse, et trois réflexes pour payer moins.\n\n00:00 + 40 %, inflation déduite\n00:47 Les prix de cet hiver\n01:51 Suspect n°1 : l’électricité\n02:32 Suspect n°2 : les actionnaires\n03:35 Suspect n°3 : les taxes\n04:13 Qui décide du prix ?\n04:58 Le vrai responsable\n05:18 La preuve\n06:12 Les skieurs sont revenus\n06:43 Deux couples, deux additions\n07:11 Trois réflexes\n\n📚 Sources principales\n• Domaines skiables de France, Indicateurs et analyses 2026 : https://www.domaines-skiables.fr/news/indicateurs-et-analyses-2026/\n• Cour des comptes, Les stations de montagne face au changement climatique (février 2024) : https://www.ccomptes.fr/fr/publications/les-stations-de-montagne-face-au-changement-climatique\n• Interview de Laurent Reynaud, délégué général de Domaines skiables de France (7 février 2026) : https://www.mon-sejour-en-montagne.com/tutos/salaire-taxes-remontees-mecaniques-comment-sont-fixes-les-prix-des-forfaits-de-ski/\n• Compagnie des Alpes, résultats 2025-2026 : https://news.compagniedesalpes.com/resultats-annuels-2025-2026/?lang=fr\n• Alti-Mag, tarifs 2026-2027 : https://www.alti-mag.com/tarifs-forfaits-de-ski\nLes autres sources et nos calculs sont dans le commentaire épinglé.\n\nPrix relevés en décembre 2026, pour des adultes, au tarif public. Vérifiez-les sur le site de la station avant d'acheter.\n\nVidéos d'illustration : Pexels, Mixkit. Voix et musique générées avec ElevenLabs.\n\n#Ski #Forfait #Montagne",
+  "durationSec": 489,
+  "kitFiles": {
+   "srt": {
+    "name": "V17-ski.fr.txt",
+    "path": "/_blob/7ba47599638b56e74ac609f4354c1d57",
+    "rename": "V17-ski.fr.srt"
+   },
+   "thumbs": [
+    {
+     "letter": "A",
+     "lever": "Prix choc",
+     "name": "V17-miniature.jpg",
+     "path": "/_blob/83b864910d3a5c6c8fd02239073eb6d9",
+     "preview": "/_blob/83b864910d3a5c6c8fd02239073eb6d9",
+     "text": "84 € LA JOURNÉE DE SKI ?!"
+    }
+   ]
+  },
+  "order": 17,
+  "pinnedComment": "Combien avez-vous payé votre dernière journée de ski, et dans quelle station ? 👇\n\nAutres sources :\n• Chamonix, de 83 à 104 € (11 mai 2026) : https://www.mon-sejour-en-montagne.com/actualites/les-prix-des-forfaits-de-ski-en-hausse-pour-l-hiver-2026-2027-dans-une-grande-station-des-alpes/\n• 56,1 millions de journées de ski (23 septembre 2026) : https://www.domaines-skiables.fr/news/bilan-de-la-saison-dhiver-202526-la-france-redevient-premieres-destination-mondia/\n• Tignes et la taxe de la montagne (8 décembre 2026) : https://www.domaines-skiables.fr/news/stations-de-ski-rentables/\n• Skier moins cher le samedi : https://www.alti-mag.com/alti-guide/forfaits-de-ski-qui-baissent-le-samedi\n• Les 3 Vallées, Family Flex : https://www.les3vallees.com/fr/guide/tous-les-forfaits-de-ski/forfaits-journees\n\nNos calculs :\n• De 26,40 € (2009, en euros constants) à 37 € (2026) = + 40 %, soit 10,60 € par jour ; × 4 personnes × 6 jours = 254 €\n• Recettes : 58,6 millions × 26,40 € ≈ 1,55 milliard ; 56,1 millions × 37 € ≈ 2,08 milliards = + 34 %\n• Sophie et Marc : 421 € × 2 = 842 €. Nadia et Karim : 191 € × 2 = 382 €\n• Family Flex : (421 − 345) × 2 = 152 €, à partir de 3 personnes dont un enfant",
+  "playlist": "Ce que vous payez vraiment",
+  "publishAt": "2027-02-02T18:00:00+01:00",
+  "publishWhy": "Mardi 2 février à 18 h : quatre jours avant le début des vacances d'hiver, quand les familles achètent leurs forfaits.",
+  "season": "Vacances d'hiver, dès le 6 février",
+  "status": "Programmée",
+  "tags": [
+   "ski",
+   "forfait de ski",
+   "prix forfait ski",
+   "station de ski",
+   "3 vallées",
+   "chamonix",
+   "tignes",
+   "val d'isère",
+   "compagnie des alpes",
+   "remontées mécaniques",
+   "vacances au ski",
+   "ski pas cher",
+   "cour des comptes",
+   "vacances de février",
+   "économie expliquée"
+  ],
+  "thumbTestHow": "Nouvelle miniature choisie le 24 décembre 2026 : à remplacer sur YouTube avant le 2 février. Une seule miniature, sans « Tester et comparer ». Note de Claude : 8/10 (un avis, pas une mesure).",
+  "title": "Forfait de ski : pourquoi vous payez si cher",
+  "titles": [
+   "Forfait de ski : pourquoi vous payez si cher"
+  ],
+  "videoNote": "La vidéo est déjà programmée sur YouTube. Son fichier a été retiré du Kit pour faire de la place."
+ },
+ "soldes": {
+  "category": "Éducation",
+  "checklist": [
+   {
+    "done": true,
+    "label": "Miniature remplacée par la nouvelle"
+   },
+   {
+    "done": true,
+    "label": "Téléverser la vidéo et la miniature"
+   },
+   {
+    "done": false,
+    "label": "Coller le titre, la description et les tags"
+   },
+   {
+    "done": false,
+    "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+   },
+   {
+    "done": false,
+    "label": "Importer les sous-titres (.srt)"
+   },
+   {
+    "done": true,
+    "label": "Ajouter à la playlist « Ce que vous payez vraiment »"
+   },
+   {
+    "done": false,
+    "label": "Écran de fin à partir de 07:44 : vidéo Vinted + S'abonner"
+   },
+   {
+    "done": true,
+    "label": "Programmer : mardi 5 janvier 2027, 18 h"
+   },
+   {
+    "done": false,
+    "label": "Épingler le commentaire"
+   }
+  ],
+  "code": "V09",
+  "description": "Un manteau à 100 € soldé à −50 % : une fois la TVA et le manteau payés, il reste moins de 3 € au magasin. Alors, qui gagne vraiment de l'argent pendant les soldes ?\nOn a ouvert les rapports annuels, les enquêtes et les sanctions officielles. Et le grand gagnant est une entreprise qui écrit noir sur blanc qu'elle ne fait pas de soldes.\n\n00:00 Une gagnante qui ne fait pas de soldes\n00:34 Secret n°1 : une opération de sauvetage\n01:31 Secret n°2 : à −50 %, il ne reste presque rien\n02:48 Les commerçants s’y retrouvent-ils ?\n03:21 Secret n°3 : ils ont commencé sans vous\n03:54 La fausse réduction\n04:52 Le vrai gagnant\n06:21 La personne qui a cousu le vêtement\n06:49 Qui gagne vraiment ?\n07:03 3 conditions pour gagner, vous aussi\n\n📚 Sources\n• The TJX Companies, rapport annuel (10-K), exercice clos le 31 janvier 2026 : https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/tjx-20260131.htm\n• H&M Group, rapport annuel 2025 : https://hmgroup.com/wp-content/uploads/2026/01/H-M-Hennes-Mauritz-AB-Full-year-report-2025.pdf\n• CCI Paris Île-de-France, soldes d'hiver 2026 : https://www.cci-paris-idf.fr/sites/default/files/2026-01/soldes_hiver_2026.pdf\n• Les règles des soldes (Que Choisir) : https://www.quechoisir.org/commerce/marketing-fidelisation/actualite-soldes-des-regles-specifiques\nLes autres sources et les calculs sont dans le commentaire épinglé.\n\nLe calcul du manteau est un ordre de grandeur de la chaîne, fait avec la marge brute moyenne de H&M. Chaque enseigne a ses propres marges.\nVidéo indépendante, sans lien avec les marques citées. Certaines images sont des illustrations. Articles cités : captures des sites d'origine, phrases surlignées par nos soins. Voix et musique générées avec ElevenLabs.\n\n#Soldes #Mode #Business",
+  "durationSec": 480,
+  "kitFiles": {
+   "srt": {
+    "name": "V09-soldes.fr.txt",
+    "path": "/_blob/fad4f8b2f86c4f15911c6a71dd0ac34d",
+    "rename": "V09-soldes.fr.srt"
+   },
+   "thumbs": [
+    {
+     "letter": "A",
+     "lever": "Doute",
+     "name": "V09-nouvelle-miniature.jpg",
+     "path": "/_blob/ee4370deac50cae31365c2e73c6d89d5",
+     "preview": "/_blob/ee4370deac50cae31365c2e73c6d89d5",
+     "text": "BONNE AFFAIRE ?"
+    }
+   ]
+  },
+  "order": 9,
+  "pinnedComment": "Quel est votre pire achat en soldes ? 😅 (le nôtre porte encore son étiquette) 👇\n\nAutres sources :\n• « Une pure folie », Alliance du commerce (FashionUnited, 3 février 2026) : https://fashionunited.fr/actualite/retail/soldes-dhiver-encore-un-mauvais-cru-pour-les-grandes-enseignes-de-mode/2026020340620\n• 80 % de promotions avant les soldes, IFM (FashionUnited, 6 février 2026) : https://fashionunited.fr/actualite/retail/le-bilan-des-soldes-dhiver-2026-confirme-la-fin-dun-modele-commercial-obsolete/2026020640674\n• 34 % des achats de mode en promotion, IFM : https://www.ecommerce-nation.fr/mode-premier-semestre-2025-etude-ifm/\n• Shein, fausses promotions : https://www.quechoisir.org/actualite-fast-fashion-shein-champion-des-pratiques-commerciales-trompeuses-n168352/\n• Shein, enquête et amende de 40 M€ : https://www.linfodurable.fr/entreprises/shein-ecope-dune-amende-record-pour-pratiques-commerciales-trompeuses-51939\n• Boohoo, amende de 2,33 M€ : https://bourseinside.fr/economie/amende-de-233-me-pour-boohoo-comment-pres-de-la-moitie-de-ses-promotions-augmentaient-en-realite-les-prix/\n• Coût d'un tee-shirt, Clean Clothes Campaign : https://www.echodumardi.com/actualite/la-repartition-du-cout-dun-t-shirt-fabrique-dans-les-pays-emergents/\n\nNos calculs :\n• 100 € TTC ÷ 1,20 = 83,33 € hors taxes ; coût du manteau : 83,33 × (1 − 53,4 %) = 38,83 € ; reste 44,50 €\n• À −50 % : 41,67 − 38,83 = 2,84 €\n• À −70 % : 25 − 38,83 = −13,83 €\n• Bénéfice net pour 100 € vendus : H&M 12 085 ÷ 228 285 ≈ 5,3 € ; TJX 5 494 ÷ 60 372 ≈ 9,1 €",
+  "playlist": "Ce que vous payez vraiment",
+  "publishAt": "2027-01-05T18:00:00+01:00",
+  "publishWhy": "Mardi 5 janvier à 18 h : la veille du premier jour des soldes d'hiver (mercredi 6 janvier).",
+  "season": "Soldes d'hiver, le 6 janvier",
+  "status": "Programmée",
+  "tags": [
+   "soldes",
+   "soldes hiver 2027",
+   "soldes 2027",
+   "qui gagne pendant les soldes",
+   "fausses promotions",
+   "shein amende",
+   "tk maxx",
+   "tjx",
+   "marge vêtements",
+   "vente à perte",
+   "prix barré",
+   "business model",
+   "modèle économique",
+   "économie expliquée"
+  ],
+  "thumbTestHow": "Une seule miniature par vidéo, sans « Tester et comparer ». Note de Claude : 9/10 (un avis, pas une mesure).",
+  "title": "Soldes : qui gagne VRAIMENT de l'argent ?",
+  "titles": [
+   "Soldes : qui gagne VRAIMENT de l'argent ?"
+  ]
+ },
+ "temu": {
+  "category": "Éducation",
+  "checklist": [
+   {
+    "done": false,
+    "label": "Vers le 22 mars : demander à Claude de revérifier la décision finale de la Commission sur Temu, les frais de douane et la phrase « importateur » des conditions de Temu"
+   },
+   {
+    "done": false,
+    "label": "Téléverser la vidéo et la miniature"
+   },
+   {
+    "done": false,
+    "label": "Coller le titre, la description et les tags"
+   },
+   {
+    "done": false,
+    "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+   },
+   {
+    "done": false,
+    "label": "Importer les sous-titres (.srt)"
+   },
+   {
+    "done": false,
+    "label": "Ajouter à la playlist « Ce que vous payez vraiment »"
+   },
+   {
+    "done": false,
+    "label": "Écran de fin à partir de 06:01 : « Meilleure pour le spectateur » + S'abonner"
+   },
+   {
+    "done": false,
+    "label": "Programmer : vendredi 26 mars 2027, 18 h"
+   },
+   {
+    "done": false,
+    "label": "Épingler le commentaire"
+   }
+  ],
+  "code": "V32",
+  "description": "27 chargeurs achetés sur Temu, 27 passages au laboratoire : un seul respecte les normes européennes. C'est le résultat d'un test de Que Choisir. L'Europe a aussi fait commander sur Temu, puis a infligé une amende de 200 millions d'euros.\nLe vendeur, la douane, Temu : qui laisse entrer ces produits, et qui est responsable ? On a lu les conditions d'utilisation de Temu, et une phrase vous concerne.\n\n00:00 1 chargeur conforme sur 27\n00:34 Dans les colis : chargeurs et jouets\n01:41 Suspect n°1 : le vendeur\n02:08 Suspect n°2 : la douane\n02:42 Suspect n°3 : Temu\n03:32 La preuve : la phrase des conditions\n04:27 Ce que change la réforme\n04:47 Karim et Sophie : le calcul\n05:24 Trois réflexes\n\n📚 Sources principales\n• Commission européenne, 28 mai 2026 (amende de 200 M€) : https://ec.europa.eu/commission/presscorner/detail/fr/ip_26_1178\n• Commission européenne, 17 novembre 2026 (conclusions préliminaires) : https://ec.europa.eu/commission/presscorner/detail/fr/ip_26_2463\n• Que Choisir, 30 octobre 2025 : https://www.quechoisir.org/enquete-temu-shein-petits-prix-maxi-risques-n172256/\n• Temu France, conditions d'utilisation, version du 23 décembre 2026 (articles 13.2 et 13.6) : https://www.temu.com/fr/terms-of-use.html\n• RappelConso, fiche du 9 décembre 2024 : https://rappel.conso.gouv.fr/fiche-rappel/16867/interne\n• Douane française, petits colis : https://www.douane.gouv.fr/petits-colis-ce-qui-change-pour-vos-achats-en-ligne\n• Commission européenne, réforme des douanes : https://taxation-customs.ec.europa.eu/customs/eu-customs-reform_en\n• PDD Holdings (maison mère de Temu), rapport annuel 2025, formulaire 20-F, sec.gov\n• ici.fr (DGCCRF, 29 avril 2026) ; La Clé Publique, 1er novembre 2026\n\nÀ savoir : l'amende sanctionne une mauvaise évaluation des risques par Temu, que l'entreprise conteste. Les conclusions de novembre 2026 sont provisoires. Les tests visent des catégories à risque, pas tout le catalogue ; les colliers Temu testés par Que Choisir étaient presque tous conformes. Les conditions de Temu disent « pour certains produits » : vous gardez la garantie légale et le droit de rétractation. Le calcul suppose que les frais sont entièrement répercutés sur le client.\n\nImages : Pexels et Mixkit, images d'illustration ; photos des produits testés : Que Choisir. Voix et musique générées avec ElevenLabs. Cette vidéo n'est ni sponsorisée ni validée par les marques citées.\n\n#Temu #Consommation #PouvoirDachat",
+  "durationSec": 375,
+  "kitFiles": {
+   "srt": {
+    "name": "V32-temu.fr.txt",
+    "path": "/_blob/a09a53edd204f517ffac5a8ca2a9331b",
+    "rename": "V32-temu.fr.srt"
+   },
+   "thumbs": [
+    {
+     "letter": "A",
+     "lever": "Scène",
+     "name": "V32-miniature.jpg",
+     "path": "/_blob/2af95d84e04d8fcf620204f6932fce47",
+     "preview": "/_blob/2af95d84e04d8fcf620204f6932fce47",
+     "text": "VOUS L’AVEZ ?"
+    }
+   ],
+   "video": {
+    "name": "V32-temu.mp4",
+    "parts": [
+     {
+      "path": "/_blob/28b5e728a1612dfc5de29c2ac049dd9d",
+      "size": 12000000
+     },
+     {
+      "path": "/_blob/b939de100bc7f978a927fe8a67841685",
+      "size": 12000000
+     },
+     {
+      "path": "/_blob/c740437a7d10193068147d8428b67fe9",
+      "size": 12000000
+     },
+     {
+      "path": "/_blob/a978a88ced3017cde9f7f1918973edb7",
+      "size": 12000000
+     },
+     {
+      "path": "/_blob/f1c37aae78f9ea20b8ed3e8889a337ef",
+      "size": 12000000
+     },
+     {
+      "path": "/_blob/f1b4a73655268590fc3e630be971c86b",
+      "size": 12000000
+     },
+     {
+      "path": "/_blob/23995567e6726ed9918323ea2e217b9f",
+      "size": 12000000
+     },
+     {
+      "path": "/_blob/72ecf43a3fcf6a51d2a03e55a7b9037c",
+      "size": 12000000
+     },
+     {
+      "path": "/_blob/bba01feb1e8650c2e86cc495d15d4a3e",
+      "size": 12000000
+     },
+     {
+      "path": "/_blob/a5967773d5b6d3c4c3fd65dd4ab5109a",
+      "size": 12000000
+     },
+     {
+      "path": "/_blob/637509371e0aae3f0c6c31e7a360e952",
+      "size": 12000000
+     },
+     {
+      "path": "/_blob/43a04d16ccbf37205b20c3499522ad82",
+      "size": 1081439
+     }
+    ],
+    "size": 133081439
+   }
+  },
+  "order": 32,
+  "pinnedComment": "Quelle est la pire chose que vous ayez reçue dans un colis ? 👇\n\nNotre calcul, pour 20 € d'achats expédiés de Chine :\n• Karim, 4 fois le même tee-shirt : 5 € de frais\n• Sophie, 4 articles différents : 20 € de frais\nHypothèse : 3 € de douane + 2 € de traitement par catégorie d'article, entièrement répercutés sur le client.\nPour vérifier un produit : rappel.conso.gouv.fr",
+  "playlist": "Ce que vous payez vraiment",
+  "publishAt": "2027-03-26T18:00:00+01:00",
+  "publishWhy": "Vendredi 26 mars à 18 h. À revérifier quelques jours avant : la décision finale de la Commission et les frais de douane.",
+  "status": "programmée",
+  "tags": [
+   "temu",
+   "temu avis",
+   "temu danger",
+   "temu amende",
+   "chargeur temu",
+   "colis temu",
+   "que choisir",
+   "jouets dangereux",
+   "commission européenne",
+   "rappel conso",
+   "douane",
+   "taxe petits colis",
+   "shein",
+   "achat en ligne",
+   "pouvoir d'achat"
+  ],
+  "thumbTestHow": "Une seule miniature par vidéo, sans « Tester et comparer ». Note de Claude : 9/10 (un avis, pas une mesure).",
+  "title": "Temu : ce que l'Europe a trouvé dans vos colis",
+  "titles": [
+   "Temu : ce que l'Europe a trouvé dans vos colis"
+  ]
+ },
+ "tesla": {
+  "category": "Éducation",
+  "checklist": [
+   {
+    "done": false,
+    "label": "Téléverser la vidéo et la miniature"
+   },
+   {
+    "done": false,
+    "label": "Coller le titre, la description et les tags"
+   },
+   {
+    "done": false,
+    "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+   },
+   {
+    "done": false,
+    "label": "Importer les sous-titres (.srt)"
+   },
+   {
+    "done": false,
+    "label": "Ajouter à la playlist « Ce que vous payez vraiment »"
+   },
+   {
+    "done": false,
+    "label": "Écran de fin à partir de 06:43 : « Meilleure pour le spectateur » + S'abonner"
+   },
+   {
+    "done": false,
+    "label": "Programmer : vendredi 26 février 2027, 18 h"
+   },
+   {
+    "done": false,
+    "label": "Épingler le commentaire"
+   }
+  ],
+  "code": "V24",
+  "description": "8 500 € de moins, en une seule nuit : en janvier 2023, le prix de la Tesla Model 3 neuve s'effondre. Et la valeur de celles qui roulent déjà baisse avec lui.\nLa batterie ? Elon Musk ? L'électrique ? On a ouvert le rapport annuel de Tesla pour comprendre qui décide, vraiment, de ce que vaut votre voiture.\n\n00:00 8 500 € en une nuit\n00:55 Les prix baissent-ils vraiment ?\n01:36 Suspect n°1 : la batterie\n02:09 Suspect n°2 : Elon Musk\n02:53 Suspect n°3 : l’électrique\n03:19 Cette nuit de janvier\n04:10 La preuve\n05:16 Nadia et Thomas, même voiture\n06:10 Trois gestes avant de signer\n\n📚 Sources principales\n• Tesla, rapport annuel 2025 (10-K), déposé le 29 janvier 2026, sec.gov\n• L'argus, 13 janvier 2023, mis à jour le 14 avril 2023 (prix de la Model 3) : https://www.largus.fr/actualite-automobile/tesla-model-3-2023-prix-et-equipements-de-la-berline-electrique-30024299.html\n• Boursorama / Reuters, 13 janvier 2023 : https://www.boursorama.com/bourse/actualites/tesla-baisse-ses-tarifs-a-travers-le-monde-vers-une-guerre-des-prix-d0024a5ac924748b8f305fcbf70f4e90\n• L'Automobiliste, 24 mars 2025 (étude AutoScout24, 8 pays) : https://lautomobiliste.fr/24/03/2025/tesla-occasion-baisse-des-prix/\n• Tesla Mag, novembre et décembre 2026 (occasions et immatriculations, chiffres PFA) : https://www.tesla-mag.com/tesla-occasion-prix-baisse-novembre-2026/\n• Geotab, 13 janvier 2026 (22 700 voitures électriques) : https://www.geotab.com/fr/espace-presse/etude-sante-batterie-ve-recharge-rapide/\n\nÀ savoir : dans son rapport, Tesla parle du risque sur les voitures qu'elle loue ; le lien avec la vôtre est notre analyse. Nadia et Thomas sont des exemples : prix catalogue de la version de base, même revente à 30 000 € (médiane des Model 3 de 2023 vendues par Tesla en France, novembre 2026). D'autres facteurs jouent aussi : offre, demande, aides, état de la voiture. Ceci n'est pas un conseil d'achat. Vidéo préparée le 25 décembre 2026.\n\nImages d'illustration : Pexels, Mixkit et photos libres. Voix et musique générées avec ElevenLabs. Cette vidéo n'est ni sponsorisée ni validée par les marques citées.\n\n#Tesla #VoitureElectrique #Occasion",
+  "durationSec": 423,
+  "kitFiles": {
+   "srt": {
+    "name": "V24-tesla.fr.txt",
+    "path": "/_blob/876321625ab9f45eb84866aa25d887a4",
+    "rename": "V24-tesla.fr.srt"
+   },
+   "thumbs": [
+    {
+     "letter": "A",
+     "lever": "Émotion",
+     "name": "V24-miniature.jpg",
+     "path": "/_blob/e2e033368585e73081798b36af69e5ba",
+     "preview": "/_blob/e2e033368585e73081798b36af69e5ba",
+     "text": "−8 500 € en une nuit"
+    }
+   ]
+  },
+  "order": 24,
+  "pinnedComment": "Votre voiture : achetée ou louée ? 👇\n\nNos calculs (deux Model 3 Propulsion identiques, revendues 30 000 €) :\n• Nadia, décembre 2022 : payée 53 490 €, elle perd 23 490 €\n• Thomas, avril 2023 : payée 36 990 € avec le bonus, il perd 6 990 €\n• Différence : 16 500 €, pour quatre mois d'écart\nHypothèses : prix catalogue de la version de base, même état et même prix de revente.",
+  "playlist": "Ce que vous payez vraiment",
+  "publishAt": "2027-02-26T18:00:00+01:00",
+  "publishWhy": "Vendredi 26 février à 18 h. Rien à vérifier avant : les chiffres cités sont datés dans la vidéo.",
+  "status": "programmée",
+  "tags": [
+   "tesla",
+   "model 3",
+   "tesla occasion",
+   "voiture électrique",
+   "décote tesla",
+   "prix tesla",
+   "model y",
+   "voiture électrique occasion",
+   "elon musk",
+   "batterie voiture électrique",
+   "leasing voiture",
+   "pouvoir d'achat",
+   "acheter une voiture"
+  ],
+  "thumbTestHow": "Une seule miniature par vidéo, sans « Tester et comparer ». Note de Claude : 9/10 (un avis, pas une mesure).",
+  "title": "Tesla : ce que les propriétaires n'ont pas vu venir",
+  "titles": [
+   "Tesla : ce que les propriétaires n'ont pas vu venir"
+  ],
+  "videoNote": "La vidéo est déjà programmée sur YouTube. Son fichier a été retiré du Kit pour faire de la place."
+ },
+ "ubereats": {
+  "category": "Éducation",
+  "checklist": [
+   {
+    "done": false,
+    "label": "La veille : vérifier que la page tarifs d’Uber Eats affiche toujours 30 %, 33 % et 15 %"
+   },
+   {
+    "done": false,
+    "label": "Téléverser la vidéo et la miniature"
+   },
+   {
+    "done": false,
+    "label": "Coller le titre, la description et les tags"
+   },
+   {
+    "done": false,
+    "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+   },
+   {
+    "done": false,
+    "label": "Importer les sous-titres (.srt)"
+   },
+   {
+    "done": false,
+    "label": "Ajouter à la playlist « Ce que vous payez vraiment »"
+   },
+   {
+    "done": false,
+    "label": "Écran de fin à partir de 05:15 : « Meilleure pour le spectateur » + S'abonner"
+   },
+   {
+    "done": false,
+    "label": "Programmer : mardi 2 mars 2027, 18 h"
+   },
+   {
+    "done": false,
+    "label": "Épingler le commentaire"
+   }
+  ],
+  "code": "V25",
+  "description": "30 % : c'est la part qu'Uber Eats affiche aux restaurants pour une commande livrée. Un chiffre que vous ne verrez jamais sur votre ticket.\nLe livreur ? Les frais ? Le restaurant ? On a ouvert les comptes d'Uber pour comprendre pourquoi le même burger coûte plus cher sur l'application.\n\n00:00 30 % que vous ne voyez pas\n00:40 Est-ce vraiment plus cher ?\n01:21 Suspect n°1 : le livreur\n01:55 Suspect n°2 : les frais affichés\n02:15 Suspect n°3 : le restaurant\n02:51 Alors, où est l'argent ?\n03:29 La preuve\n04:27 Emma et Karim, même burger\n04:58 Trois gestes avant de commander\n\n📚 Sources principales\n• Uber, rapport annuel 2025 (10-K), sec.gov\n• Uber Eats, page tarifs pour les restaurants, relevée le 24 décembre 2026 : https://merchants.ubereats.com/fr/fr/pricing/\n• CLCV, 10 mars 2020 (menus comparés) : https://www.clcv.org/articles/plateformes-numeriques-de-livraison-de-repas-cest-le-consommateur-qui-paye\n• ARPE, analyse 2026 de l'activité des livreurs : https://www.arpe.gouv.fr/wp-content/uploads/2026/04/Rapport-ARPE-2026-_-indicateurs-dactivite-_-secteur-Livraison-_-vdef-1.pdf\n• Startup Daily, 18 décembre 2026 (étude de l'ACCC, Australie) : https://www.startupdaily.net/topic/global-tech/the-competition-watchdog-chowed-down-on-uber-eats-and-doordash-their-takeaway-is-you-pay-more-and-restaurants-get-less/\n\nÀ savoir : chaque restaurant fixe ses prix, et tous ne les augmentent pas sur l'application. Les contrats négociés par les grandes chaînes peuvent être différents. Le burger à 15 € est un exemple, avec une hausse de 20 % (moyenne proche de celle relevée en Australie). Vidéo préparée le 24 décembre 2026.\n\nImages d'illustration : Pexels, Mixkit et photos libres. Voix et musique générées avec ElevenLabs. Cette vidéo n'est ni sponsorisée ni validée par les marques citées.\n\n#UberEats #Livraison #Budget",
+  "durationSec": 335,
+  "kitFiles": {
+   "srt": {
+    "name": "V25-ubereats.fr.txt",
+    "path": "/_blob/4410d3b7fc1d95cdee7b3ed309991ecc",
+    "rename": "V25-ubereats.fr.srt"
+   },
+   "thumbs": [
+    {
+     "letter": "A",
+     "lever": "Émotion",
+     "name": "V25-miniature.jpg",
+     "path": "/_blob/0b79b67b39f783a2ea5630d128aa11cd",
+     "preview": "/_blob/0b79b67b39f783a2ea5630d128aa11cd",
+     "text": "30 % CACHÉS"
+    }
+   ]
+  },
+  "order": 25,
+  "pinnedComment": "Quel est l'écart le plus fou que vous ayez vu entre l'application et le comptoir ? 👇\n\nNos calculs (un burger à 15 € au comptoir, une fois par semaine) :\n• Emma, sur l'application : 18 € le burger + 4 € de frais = 22 €\n• Karim, qui passe le chercher : 15 €\n• Différence : 7 € par semaine, soit 364 € par an\nHypothèses : prix augmenté de 20 % sur l'application, 4 € de livraison et de service. Et le restaurant, lui, ne garde que 12,60 € sur les 18 €.",
+  "playlist": "Ce que vous payez vraiment",
+  "publishAt": "2027-03-02T18:00:00+01:00",
+  "publishWhy": "Mardi 2 mars à 18 h. À vérifier avant : les tarifs de merchants.ubereats.com (30 %, 33 %, 15 %).",
+  "status": "programmée",
+  "tags": [
+   "uber eats",
+   "livraison repas",
+   "commission uber eats",
+   "deliveroo",
+   "livreur",
+   "burger",
+   "restaurant",
+   "uber one",
+   "frais de livraison",
+   "prix uber eats",
+   "pouvoir d'achat",
+   "économiser",
+   "fast food"
+  ],
+  "thumbTestHow": "Une seule miniature par vidéo, sans « Tester et comparer ». Note de Claude : 9/10 (un avis, pas une mesure).",
+  "title": "Uber Eats : pourquoi votre burger coûte plus cher qu'au comptoir",
+  "titles": [
+   "Uber Eats : pourquoi votre burger coûte plus cher qu'au comptoir"
+  ],
+  "videoNote": "La vidéo est déjà programmée sur YouTube. Son fichier a été retiré du Kit pour faire de la place."
+ },
+ "vinted": {
+  "category": "Éducation",
+  "checklist": [
+   {
+    "done": true,
+    "label": "Miniature remplacée par la nouvelle"
+   },
+   {
+    "done": true,
+    "label": "Supprimer l'ancienne version de Vinted si elle est déjà sur YouTube"
+   },
+   {
+    "done": true,
+    "label": "Téléverser la nouvelle vidéo"
+   },
+   {
+    "done": false,
+    "label": "Coller le titre, la description et les tags"
+   },
+   {
+    "done": false,
+    "label": "Catégorie Éducation, langue française, « pas conçue pour les enfants »"
+   },
+   {
+    "done": false,
+    "label": "Importer les sous-titres (.srt)"
+   },
+   {
+    "done": true,
+    "label": "Ajouter à la playlist « Le vrai business des grandes marques »"
+   },
+   {
+    "done": false,
+    "label": "Écran de fin à partir de 06:51 : vidéo Lidl + S'abonner (remplacer Lidl par Costco après le 29 décembre)"
+   },
+   {
+    "done": true,
+    "label": "Programmer : vendredi 25 décembre 2026, 18 h"
+   },
+   {
+    "done": false,
+    "label": "Épingler le commentaire"
+   }
+  ],
+  "code": "V06",
+  "description": "Vendre sur Vinted, c'est 0 € de frais. Pourtant, l'entreprise a réalisé 1,1 milliard d'euros de chiffre d'affaires en 2025. Alors, qui paie ?\nOn a ouvert les chiffres officiels de Vinted et refait le calcul sur de vraies annonces : sur un article à 5 €, l'acheteur paie 19 % de plus. Et ce que Vinted garde vraiment à la fin va vous surprendre.\n\n00:00 Le cadeau que vous détestez\n00:41 Un déménagement en Lituanie\n01:11 Secret n°1 : les neuf mois\n02:18 Secret n°2 : moins c'est cher, plus on paie\n03:39 Secret n°3 : 10 € sur 100\n04:46 Là où ça devient étrange\n05:34 Qui gagne vraiment ?\n06:11 Avant de vendre : 2 choses à savoir\n06:37 La vraie leçon\n\n📚 Sources\n• Vinted, « Financial results 2025 » (communiqué du 9 avril 2026) : https://company.vinted.com/newsroom/financial-results-2025\n• Frais Vinted, centre d'aide officiel : https://www.vinted.fr/help/342\n• Déclaration des ventes (30 ventes / 2 000 €) : https://www.vinted.fr/help/1149\n• Biens d'occasion et impôts : https://www.impots.gouv.fr/particulier/questions/comment-declarer-mes-revenus-dactivites-annexes-telles-que-le-covoiturage-la\n• Baromètre Kantar pour eBay, décembre 2026 : https://www.journaldeleconomie.fr/noel-2026-pres-de-46-millions-de-cadeaux-pourraient-decevoir-les-francais/\nLes autres sources sont dans le commentaire épinglé.\n\nVidéo indépendante, sans lien avec Vinted. Photos du siège : Vinted. Articles cités : titre et phrase d'origine, mise en page par nos soins. Voix et musique générées avec ElevenLabs.\n\n#Vinted #Noël #Business",
+  "durationSec": 422,
+  "kitFiles": {
+   "srt": {
+    "name": "V06-vinted.fr.txt",
+    "path": "/_blob/2ec1f85b5b2165180876593e56c884f9",
+    "rename": "V06-vinted.fr.srt"
+   },
+   "thumbs": [
+    {
+     "letter": "A",
+     "lever": "Émotion",
+     "name": "V06-miniature-2.jpg",
+     "path": "/_blob/1b06b284c2c83f8c79843a96c936109d",
+     "preview": "/_blob/1b06b284c2c83f8c79843a96c936109d",
+     "text": "+19 % DE FRAIS SUR 5 €"
+    }
+   ]
+  },
+  "order": 6,
+  "pinnedComment": "C'est quoi, le pire cadeau que vous ayez reçu ? 🎁 (promis, on ne dira rien à votre famille) 👇\n\nAutres sources :\n• Les 9 mois et le choix de ne pas faire payer les vendeurs, entretien avec Thomas Plantenga (Journal du Net, 2019) : https://www.journaldunet.com/retail/1441002-thomas-plantenga-ceo-de-vinted/\n• Vinted Go, nombre de points de retrait (CM-CM, août 2026) : https://www.cm-cm.fr/post/vinted-go-quatre-ans-18-000-points-de-collecte-et-une-expansion-tous-azimuts\n• Classement IFM des ventes de mode en France (FashionUnited, mai 2025) : https://fashionunited.fr/actualite/retail/vinted-est-le-plus-grand-detaillant-de-mode-en-france/2025051538119\n• Action de groupe de l'UFC-Que Choisir (mai 2021) : https://www.quechoisir.org/action-ufc-que-choisir-vinted-l-ufc-que-choisir-lance-une-action-de-groupe-contre-vinted-n91282/\n• L'acheteur, seul à payer la plateforme (Économie Matin, janvier 2021) : https://www.economiematin.fr/?p=19040\n• Bénéfice en baisse et investissements (La Télé, avril 2026) : https://latele.ch/articles/vinted-toujours-dans-le-vert-en-2025-mais-benefice-net-en-recul\n• Vinted Pay (Ecommerce News, avril 2026) : https://ecommercenews.eu/vinted-reports-47-growth-in-gmv/\n• Bénéfices 2023 et 2024 (Retail Gazette) : https://www.retailgazette.co.uk/?p=186688\n• Remboursement de l'acheteur : https://www.vinted.fr/help/550\n• Origine de Vinted : https://en.wikipedia.org/wiki/Vinted\nCalculs : 1,1 Md€ ÷ 10,8 Md€ ≈ 10 % ; 62 M€ ÷ 10,8 Md€ ≈ 0,57 %.",
+  "playlist": "Le vrai business des grandes marques",
+  "publishAt": "2026-12-25T18:00:00+01:00",
+  "publishWhy": "Vendredi 25 décembre à 18 h : les cadeaux viennent d'être ouverts, et la question de les revendre se pose tout de suite.",
+  "season": "Noël",
+  "status": "publiée",
+  "tags": [
+   "vinted",
+   "comment vinted gagne de l'argent",
+   "frais vinted",
+   "protection acheteurs vinted",
+   "vendre sur vinted",
+   "revendre cadeau de noël",
+   "vinted go",
+   "vinted impôts",
+   "business model",
+   "modèle économique",
+   "seconde main",
+   "économie expliquée"
+  ],
+  "thumbTestHow": "Miniature remplacée le 26 décembre 2026 à la demande du créateur (l'ancienne « DÉJÀ EN VENTE ?! » : 1,5 % de clics sur 603 affichages). Note de Claude pour la nouvelle : 9/10 (un avis, pas une mesure).",
+  "title": "Vinted est gratuit… alors qui paie ?",
+  "titles": [
+   "Vinted est gratuit… alors qui paie ?"
+  ]
+ },
+ "main": {
+  "subscribers": 5,
+  "totalViews": 101,
+  "updatedAt": "2026-12-22",
+  "watchHours": 3.7
+ },
+ "plan": {
+  "items": [
+   {
+    "code": "V06",
+    "date": "2026-12-25",
+    "season": "Noël",
+    "status": "Programmée",
+    "title": "Vinted est gratuit… alors qui paie ?"
+   },
+   {
+    "code": "V07",
+    "date": "2026-12-29",
+    "status": "Programmée",
+    "title": "Costco gagne presque rien sur ce que vous achetez"
+   },
+   {
+    "code": "V08",
+    "date": "2027-01-01",
+    "season": "Bonnes résolutions",
+    "status": "Programmée",
+    "title": "Basic-Fit : le business des abonnés qui ne viennent pas"
+   },
+   {
+    "code": "V09",
+    "date": "2027-01-05",
+    "season": "Soldes d'hiver, le 6 janvier",
+    "status": "Programmée",
+    "title": "Soldes : qui gagne VRAIMENT de l'argent ?"
+   },
+   {
+    "code": "V10",
+    "date": "2027-01-08",
+    "status": "Programmée",
+    "title": "Pourquoi Nike s'effondre"
+   },
+   {
+    "code": "V11",
+    "date": "2027-01-12",
+    "status": "Programmée",
+    "title": "Ce que votre banque gagne avec votre compte gratuit"
+   },
+   {
+    "code": "V12",
+    "date": "2027-01-15",
+    "season": "Actualité : audience GiFi le 8 janvier",
+    "status": "À faire",
+    "title": "GiFi : pourquoi les clients sont partis"
+   },
+   {
+    "code": "V13",
+    "date": "2027-01-19",
+    "status": "Programmée",
+    "title": "Netflix : pourquoi vous payez toujours plus"
+   },
+   {
+    "code": "V14",
+    "date": "2027-01-22",
+    "status": "Programmée",
+    "title": "Médicaments : 517 millions d'euros remboursés pour rien"
+   },
+   {
+    "code": "V15",
+    "date": "2027-01-26",
+    "status": "Programmée",
+    "title": "Thomson, Brandt, Camaïeu : qui se cache vraiment derrière ?"
+   },
+   {
+    "code": "V16",
+    "date": "2027-01-29",
+    "status": "Programmée",
+    "title": "Marques distributeurs : qui fabrique vraiment ce que vous achetez ?"
+   },
+   {
+    "code": "V17",
+    "date": "2027-02-02",
+    "season": "Vacances d'hiver, dès le 6 février",
+    "status": "Programmée",
+    "title": "Forfait de ski : pourquoi vous payez si cher"
+   },
+   {
+    "code": "V18",
+    "date": "2027-02-05",
+    "season": "Saint-Valentin",
+    "status": "Programmée",
+    "title": "Saint-Valentin : ce qu'on ne vous dit pas sur vos roses"
+   },
+   {
+    "code": "V19",
+    "date": "2027-02-09",
+    "season": "Saint-Valentin",
+    "status": "Programmée",
+    "title": "Votre parfum de marque n'est pas fait par la marque"
+   },
+   {
+    "code": "V20",
+    "date": "2027-02-12",
+    "status": "Programmée",
+    "title": "IKEA : pourquoi vous repartez avec plus que prévu"
+   },
+   {
+    "code": "V21",
+    "date": "2027-02-16",
+    "status": "Programmée",
+    "title": "iPhone : tout ce que vous payez après l'achat"
+   },
+   {
+    "code": "V22",
+    "date": "2027-02-19",
+    "season": "Choix Parcoursup",
+    "status": "Programmée",
+    "title": "Écoles de commerce privées : où part vraiment votre argent ?"
+   },
+   {
+    "code": "V23",
+    "date": "2027-02-23",
+    "status": "Programmée",
+    "title": "Qui fabrique vraiment votre Coca-Cola ?"
+   },
+   {
+    "code": "V24",
+    "date": "2027-02-26",
+    "status": "Programmée",
+    "title": "Tesla : ce que les propriétaires n'ont pas vu venir"
+   },
+   {
+    "code": "V25",
+    "date": "2027-03-02",
+    "status": "Programmée",
+    "title": "Uber Eats : pourquoi votre burger coûte plus cher qu'au comptoir"
+   },
+   {
+    "code": "V26",
+    "date": "2027-03-05",
+    "status": "Programmée",
+    "title": "Imprimante : pourquoi l'encre coûte plus cher que la machine"
+   },
+   {
+    "code": "V27",
+    "date": "2027-03-09",
+    "status": "Programmée",
+    "title": "Qui fabrique vraiment vos affaires Decathlon ?"
+   },
+   {
+    "code": "V28",
+    "date": "2027-03-12",
+    "status": "programmée",
+    "title": "Assurance téléphone : ce que le vendeur ne vous dit pas"
+   },
+   {
+    "code": "V29",
+    "date": "2027-03-16",
+    "season": "Pâques, le 28 mars",
+    "status": "Programmée",
+    "title": "Le cacao a chuté. Pourquoi vos œufs de Pâques restent chers ?"
+   },
+   {
+    "code": "V30",
+    "date": "2027-03-19",
+    "status": "Programmée",
+    "title": "Lidl ne publie pas son bénéfice… mais ses chiffres officiels disent tout"
+   },
+   {
+    "code": "V31",
+    "date": "2027-03-23",
+    "status": "programmée",
+    "title": "Ray-Ban, Prada, Oakley : à qui achetez-vous vraiment vos lunettes ?"
+   },
+   {
+    "code": "V32",
+    "date": "2027-03-26",
+    "status": "programmée",
+    "title": "Temu : ce que l'Europe a trouvé dans vos colis"
+   },
+   {
+    "code": "V33",
+    "date": "2027-03-30",
+    "season": "Vacances de printemps, dès le 3 avril",
+    "status": "À faire",
+    "title": "Ryanair : comment un billet à 15 € peut être rentable"
+   },
+   {
+    "code": "V34",
+    "date": "2027-04-02",
+    "status": "À faire",
+    "title": "Carte bancaire : ce que Visa gagne sur vos achats"
+   },
+   {
+    "code": "V35",
+    "date": "2027-04-06",
+    "season": "Présidentielle, les 11 et 25 avril",
+    "status": "À faire",
+    "title": "Présidentielle : qui paie vraiment la campagne ?"
+   },
+   {
+    "date": "2027-04-09",
+    "status": "À faire",
+    "title": "Pourquoi Starbucks est en réalité une banque"
+   },
+   {
+    "date": "2027-04-13",
+    "status": "À faire",
+    "title": "Payer en 4 fois « sans frais » : qui paie ?"
+   },
+   {
+    "date": "2027-04-16",
+    "status": "À faire",
+    "title": "Spotify a mis 18 ans à gagner de l'argent"
+   },
+   {
+    "date": "2027-04-20",
+    "status": "À faire",
+    "title": "Crédit immobilier : ce que gagne la banque"
+   },
+   {
+    "date": "2027-04-23",
+    "status": "À faire",
+    "title": "Noz : le magasin qui vit des invendus des autres"
+   },
+   {
+    "date": "2027-04-27",
+    "status": "À faire",
+    "title": "Le business du permis de conduire"
+   },
+   {
+    "date": "2027-04-30",
+    "status": "À faire",
+    "title": "Pourquoi les Chinois quittent les châteaux bordelais"
+   },
+   {
+    "date": "2027-05-04",
+    "status": "À faire",
+    "title": "Airbnb : qui gagne vraiment ?"
+   },
+   {
+    "date": "2027-05-07",
+    "status": "À faire",
+    "title": "Pourquoi Amazon perd de l'argent sur Prime"
+   },
+   {
+    "date": "2027-05-11",
+    "season": "Tabaski, vers le 16 mai",
+    "status": "À faire",
+    "title": "Envoyer de l'argent au pays : qui se sert au passage ?"
+   },
+   {
+    "date": "2027-05-18",
+    "season": "Roland-Garros",
+    "status": "À faire",
+    "title": "Roland-Garros : la machine à cash"
+   },
+   {
+    "date": "2027-05-21",
+    "season": "Fête des mères, le 30 mai",
+    "status": "À faire",
+    "title": "Interflora : à qui profite votre bouquet ?"
+   },
+   {
+    "date": "2027-06-04",
+    "season": "Résultats Parcoursup",
+    "status": "À faire",
+    "title": "Prêt étudiant : le client que les banques s'arrachent"
+   },
+   {
+    "date": "2027-06-11",
+    "season": "Départs d'été et CAN, dès le 19 juin",
+    "status": "À faire",
+    "title": "Vols vers l'Afrique : pourquoi c'est si cher ?"
+   },
+   {
+    "date": "2027-06-15",
+    "season": "Été",
+    "status": "À faire",
+    "title": "Campings : pourquoi c'est devenu si cher"
+   },
+   {
+    "date": "2027-06-18",
+    "season": "Été",
+    "status": "À faire",
+    "title": "Disney et Parc Astérix : le vrai business des parcs"
+   },
+   {
+    "date": "2027-06-29",
+    "season": "Tour de France",
+    "status": "À faire",
+    "title": "Tour de France : gratuit pour vous, qui paie ?"
+   },
+   {
+    "date": "2027-07-06",
+    "season": "Départs en vacances",
+    "status": "À faire",
+    "title": "Péages : pourquoi vous payez toujours plus ?"
+   },
+   {
+    "date": "2027-07-13",
+    "season": "Été",
+    "status": "À faire",
+    "title": "Booking : la commission invisible"
+   },
+   {
+    "date": "2027-07-27",
+    "season": "Été",
+    "status": "À faire",
+    "title": "Casinos : pourquoi la maison gagne toujours"
+   },
+   {
+    "date": "2027-08-10",
+    "season": "Été",
+    "status": "À faire",
+    "title": "Festivals : pourquoi les places sont si chères"
+   },
+   {
+    "date": "2027-08-24",
+    "season": "Rentrée",
+    "status": "À faire",
+    "title": "Fournitures scolaires : qui s'enrichit à la rentrée ?"
+   },
+   {
+    "date": "2027-09-07",
+    "status": "À faire",
+    "title": "Ferrari gagne plus en limitant ses ventes"
+   },
+   {
+    "date": "2027-09-21",
+    "status": "À faire",
+    "title": "Mutuelles : où vont vos cotisations ?"
+   },
+   {
+    "date": "2027-10-05",
+    "status": "À faire",
+    "title": "Red Bull ne fabrique pas ses canettes ?"
+   },
+   {
+    "date": "2027-10-26",
+    "season": "Toussaint, le 1er novembre",
+    "status": "À faire",
+    "title": "Pompes funèbres : le business dont personne ne parle"
+   },
+   {
+    "date": "2027-11-09",
+    "status": "À faire",
+    "title": "Hermès : pourquoi on vous refuse un sac"
+   },
+   {
+    "date": "2027-11-16",
+    "season": "Black Friday, le 26 novembre",
+    "status": "À faire",
+    "title": "Black Friday 2027"
+   },
+   {
+    "date": "2027-11-30",
+    "season": "Journée contre le sida, le 1er décembre",
+    "status": "À faire",
+    "title": "Préservatifs : qui les fabrique vraiment ?"
+   },
+   {
+    "date": "2027-12-03",
+    "season": "Dons de fin d'année",
+    "status": "À faire",
+    "title": "Associations : où va votre don ?"
+   },
+   {
+    "date": "2027-12-07",
+    "season": "Noël",
+    "status": "À faire",
+    "title": "Le business caché des jouets"
+   },
+   {
+    "date": "2027-12-14",
+    "season": "Fêtes de fin d'année",
+    "status": "À faire",
+    "title": "Champagne : qui gagne sur votre bouteille ?"
+   },
+   {
+    "date": "2027-12-21",
+    "season": "Noël",
+    "status": "À faire",
+    "title": "FDJ : le vrai gagnant du Loto"
+   },
+   {
+    "date": "2027-12-28",
+    "season": "Après Noël",
+    "status": "À faire",
+    "title": "Cartes cadeaux : à qui profite l'argent oublié ?"
+   }
+  ],
+  "updatedAt": "2026-12-26"
+ },
+ "stats": {
+  "items": [
+   {
+    "date": "2026-12-25",
+    "label": "28 jours, du 27 novembre au 24 décembre 2026",
+    "longues": {
+     "avgViewSec": 178,
+     "ctr": 3.7,
+     "impressions": 839,
+     "views": 153
+    },
+    "note": "Par rapport au relevé précédent : vues des vidéos longues de 52 à 153, taux de clics de 2,9 à 3,7 %. Lidl en fait 94 à elle seule. Les Shorts font environ 1 000 vues mais seulement 1 abonné. Échantillon encore petit.",
+    "sources": [
+     [
+      "Navigation",
+      65.4
+     ],
+     [
+      "Recherche YouTube",
+      16.3
+     ],
+     [
+      "Suggestions",
+      13.7
+     ]
+    ],
+    "tout": {
+     "audience": 208,
+     "subsGained": 4,
+     "views": 1100,
+     "watchHours": 7.4
+    }
+   },
+   {
+    "apresClic": {
+     "avgViewSec": 107,
+     "views": 15,
+     "watchHours": 0.4
+    },
+    "date": "2026-12-22",
+    "label": "28 jours, du 24 novembre au 21 décembre 2026",
+    "longues": {
+     "avgViewSec": 170,
+     "ctr": 2.9,
+     "impressions": 515,
+     "views": 52
+    },
+    "note": "Les 52 vues des vidéos longues sont le chiffre à suivre ; les 409 autres viennent très probablement des anciens Shorts. Premier point à améliorer : le taux de clics (2,9 %). Échantillon encore trop petit pour conclure.",
+    "sources": [
+     [
+      "Suggestions",
+      44.2
+     ],
+     [
+      "Recherche YouTube",
+      36.5
+     ],
+     [
+      "Navigation",
+      15.4
+     ],
+     [
+      "Directe ou inconnue",
+      1.9
+     ],
+     [
+      "Pages de la chaîne",
+      1.9
+     ]
+    ],
+    "tout": {
+     "audience": 186,
+     "subsGained": 3,
+     "views": 461,
+     "watchHours": 2.6
+    }
+   }
+  ]
+ }
+}
