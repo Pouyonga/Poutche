@@ -1,6 +1,6 @@
 # CurioScope : les 20 prochaines vidéos (mercredi et samedi, 17 h)
 
-Déjà prêtes ou programmées, ne pas refaire : 28/12 ONU, 30/12 1er janvier, 2/1 café ou thé, 6/1 Chine, 9/1 Japonais, 13/1 Pacifique, 16/1 anglais, 23/1 ponts des euros.
+Déjà prêtes ou programmées, ne pas refaire : 28/12 ONU, 30/12 1er janvier, 2/1 café ou thé, 6/1 Chine, 9/1 Japonais, 13/1 Pacifique, 16/1 anglais, 23/1 ponts des euros. Prête aussi : 30/1 rats (n° 13).
 
 Notes : contrôle des faits / envie de cliquer, sur 100. Ce sont des avis de relecteurs, pas des mesures. Le numéro est celui à écrire : « CurioScope vidéo N ».
 
@@ -8,7 +8,7 @@ Notes : contrôle des faits / envie de cliquer, sur 100. Ce sont des avis de rel
 |---|---|---|---|---|---|
 | 11 | Mer 20 janvier | Riches à l'ouest, pauvres à l'est : pourquoi si souvent ? | est | contrôlé au 1er cabinet / 75 | prête, à programmer |
 | 12 | Mer 27 janvier | Pourquoi ce mot d'Abidjan est dans ton dictionnaire ? (s'enjailler) | abidjan, puis `C12_abidjan/` | recontrôlé / 71 | en cours : texte relu et corrigé, en attente de la voix, de l'avis et de la photo de l'Ivoirien (`C12_abidjan/MESSAGE_WHATSAPP.md`) ; ne pas lancer la voix de synthèse avant |
-| 13 | Sam 30 janvier | Plus grand que la France et sans rats : pourquoi ? | rats | 74 / 72 | à faire |
+| 13 | Sam 30 janvier | Plus grand que la France et sans rats : pourquoi ? | rats, puis `C13_rats/` | recontrôlé / 72 | prête, à programmer |
 | 14 | Mer 3 février | Ndiaye, Diarra, Traoré : pourquoi ces noms sont partout ? | noms | contrôlé au 1er cabinet / 73 | à faire |
 | 15 | Sam 6 février | En 1912, on a voulu faire rouler la France à gauche : pourquoi ? | gauche | 76 / 73 | à faire |
 | 16 | Mer 10 février | Pourquoi le Japon a deux électricités ? | japon | contrôlé au 1er cabinet / 72 | à faire |
@@ -31,7 +31,7 @@ Notes : contrôle des faits / envie de cliquer, sur 100. Ce sont des avis de rel
 Détail complet : `cabinet/rapports/labo_faits.md` et `labo_clic.md`. Ces corrections passent avant ce que dit le dossier.
 - **Toutes** : couper la phrase de fin qui annonce la vidéo suivante (abidjan, noms, japon, ghana).
 - **abidjan** : prononciation à faire valider ; l'origine du nouchi reste en partie inconnue.
-- **rats** : la cause est à réécrire. Cinq raisons officielles, dont la warfarine ; l'Alberta agit dès 1950, la Saskatchewan voisine seulement en 1963. Surfaces officielles à trouver pour le titre. La photo de rat du dossier vient de Bogotá : le dire ou la remplacer.
+- **rats** : corrigé dans `C13_rats/` (faits dans `sources/FAITS.md`). Huit raisons officielles, sans classement ; Alberta dès 1950, Saskatchewan en 1963 selon l'Alberta (1972 selon son propre guide) ; 661 190 km² contre environ 544 000 pour la France métropolitaine ; 44 rats confirmés en 2025. La photo de Bogotá est remplacée.
 - **noms** : la cause du nombre de Ndiaye n'est pas prouvée, le dire à l'écran. À sortir avant le Ramadan (vers le 8 février).
 - **gauche** : « a failli » exagère : projet adopté à une voix en commission, refusé en masse par les communes. Dire « la majorité des constructeurs ». Retrouver la page de La Vie automobile de 1910 (p. 250-251).
 - **madagascar** : « 30 femmes » est le milieu d'une fourchette de 3 à 746 : montrer la fourchette. Donner les deux avis sur l'arrivée. Recouper les nombres en maanyan de l'ouverture.

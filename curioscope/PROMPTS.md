@@ -1,6 +1,6 @@
 # Un prompt ciblé par vidéo (fabriqué par prompts.py)
 
-## 13 · Sam 30 janvier · Plus grand que la France et sans rats : pourquoi ? (à lancer)
+## 13 · Sam 30 janvier · Plus grand que la France et sans rats : pourquoi ? (prête)
 
 ```
 Fais la vidéo CurioScope numéro 13 : « Plus grand que la France et sans rats : pourquoi ? », pour le Sam 30 janvier 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.

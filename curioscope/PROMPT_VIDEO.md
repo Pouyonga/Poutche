@@ -57,6 +57,14 @@ Dans le chat et dans le Kit CurioScope : vidéo MP4, miniature avec sa note, un 
 - Captures : vérifier que la phrase entourée n'est pas coupée à droite et que la bande jaune ne mange pas les lignes voisines.
 - Chapitres : prendre le moment où la voix le dit, pas le début du paragraphe suivant.
 
+## Leçons de la vidéo 13
+- Animaux : iNaturalist (photos CC BY et CC0, créditées) donne de vrais animaux, souvent pris sur place, bien plus vivants qu'une banque d'images.
+- Miniature : le sujet qui touche le panneau (la patte posée dessus) relie l'image et le mot. Regarder le détourage agrandi, et vérifier en petit qu'aucun morceau ne ressemble à une lettre ou à un autre objet.
+- Preuve : ne pas afficher la page avant que la voix donne la surprise. Surligner toute la phrase traduite, pas deux mots.
+- Vieux documents : recadrer les passages voisins au vocabulaire blessant.
+- Lou et Globi : sur un décor de la vidéo, jamais sur un fond uni vide.
+- `controle.py` : un graphique dessiné dans une animation se déclare avec `analyse=True` dans `monter.py`.
+
 ## Règle du créateur : ça ne doit pas « faire IA »
 Il veut se démarquer des vidéos IA qui circulent partout.
 - **Miniature (ce qui compte le plus pour lui)** : vraie photo de préférence, libre de droits, créditée, avec ses petits défauts. Un dessin ou une illustration est permis s'il ne fait pas IA et s'il donne envie de cliquer (choix du créateur, 27 décembre 2026) : trait ou papier avec du caractère, pas d'aspect lisse ni de modèle tout fait. Jamais d'image générée. Modèle en photo : `C11_riches_ouest/miniature/photo.py`. Effacer numéros de rue, plaques et visages.

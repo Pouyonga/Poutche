@@ -116,7 +116,7 @@ out=[]
 for n,d,cle,t,note,*r in V:
     p=f"Fais la vidéo CurioScope numéro {n} : « {t} », pour le {d} 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.\n"+(note+"\n" if note else "")+"\n"
     p+=corps(n,f"Le dossier du sujet est curioscope/cabinet/sujets/{cle}.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier.",*r)
-    out.append(dict(n=n,date=d,titre=t,etat="provisoire" if "rovisoire" in note else ("sous condition" if n==19 else "à lancer"),prompt=p))
+    out.append(dict(n=n,date=d,titre=t,etat="provisoire" if "rovisoire" in note else ("prête" if n==13 else "sous condition" if n==19 else "à lancer"),prompt=p))
 p=f"""Choisis puis fais la prochaine vidéo CurioScope libre (numéros 26 à 30, du 17 au 31 mars 2027, 17 h). Je te joins les captures ou les fichiers de YouTube Studio.
 
 D'abord, sans rien fabriquer : regarde ce qui a marché (vues engagées, durée regardée, clics), cherche ce que les gens tapent et ce qui réussit sur de petites chaînes, puis donne-moi 3 sujets notés sur 100, dont une suite de notre meilleure vidéo. Sous 65, on ne fait pas. Attends mon choix.

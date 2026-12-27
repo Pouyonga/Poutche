@@ -1,0 +1,66 @@
+{
+ "p_rocher": {
+  "titre": "Rat brun, Italie",
+  "musee": "Gabriele Vaudano, iNaturalist (CC BY)"
+ },
+ "p_duo": {
+  "titre": "Rats bruns, Liverpool",
+  "musee": "Priya Sandhu, iNaturalist (CC BY)"
+ },
+ "p_spermo": {
+  "titre": "Spermophiles de Richardson, Alberta",
+  "musee": "Pam Hardy, iNaturalist (CC BY)"
+ },
+ "p_spermo2": {
+  "titre": "Spermophile, Calgary (Alberta)",
+  "musee": "Jenny Schuur, iNaturalist (CC BY)"
+ },
+ "p_musk": {
+  "titre": "Rat musqué, Ontario",
+  "musee": "Derek Spencer, iNaturalist (CC BY)"
+ },
+ "p_musk2": {
+  "titre": "Rat musqué, Winnipeg",
+  "musee": "Robert McLeod, iNaturalist (CC0)"
+ },
+ "p_vanc": {
+  "titre": "Rat près de Vancouver",
+  "musee": "« lucky », iNaturalist (CC BY)"
+ },
+ "p_plaine": {
+  "titre": "Photo d’illustration : ferme abandonnée dans la prairie",
+  "musee": "StockSnap (CC0)"
+ },
+ "p_ruine": {
+  "titre": "Photo d’illustration : ferme abandonnée",
+  "musee": "StockSnap (CC0)"
+ },
+ "p_rouge": {
+  "titre": "Photo d’illustration : grange",
+  "musee": "StockSnap (CC0)"
+ },
+ "p_porte": {
+  "titre": "Photo d’illustration : intérieur de grange",
+  "musee": "StockSnap (CC0)"
+ },
+ "p_vaches": {
+  "titre": "Photo d’illustration : étable",
+  "musee": "StockSnap (CC0)"
+ },
+ "p_neige": {
+  "titre": "Photo d’illustration : grange sous la neige",
+  "musee": "StockSnap (CC0)"
+ },
+ "p_hiver": {
+  "titre": "Photo d’illustration : hiver à la campagne",
+  "musee": "StockSnap (CC0)"
+ },
+ "p_mont": {
+  "titre": "Photo d’illustration : lac de montagne",
+  "musee": "StockSnap (CC0)"
+ },
+ "p_paille": {
+  "titre": "Photo d’illustration : paille",
+  "musee": "StockSnap (CC0)"
+ }
+}
