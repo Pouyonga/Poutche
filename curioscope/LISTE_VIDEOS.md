@@ -17,7 +17,7 @@ Notes : contrôle des faits / envie de cliquer, sur 100. Ce sont des avis de rel
 | 19 | Sam 20 février | Pourquoi les phares t'éblouissent ? | phares | 57 / 74 | seulement si la cause est réécrite |
 | 20 | Mer 24 février | Kuaför : pourquoi la Turquie a gardé ce mot français ? | turc | 61 / 67 | provisoire |
 | 21 | Sam 27 février | Pourquoi cette île de 40 habitants est le plan B de 44 000 vols ? | midway | contrôlé au 1er cabinet / 64 | provisoire |
-| 22 | Mer 3 mars | +33, +221 : pourquoi ton pays a ce numéro ? | indicatif | 65 / 62 | provisoire |
+| 22 | Mer 3 mars | Pourquoi YouTube ne paie pas dans 87 pays ? | youtube_pays | 73 au premier contrôle | à faire ; remplace les indicatifs +33 et +221 (accord du créateur, 27 décembre) |
 | 23 | Sam 6 mars | Pourquoi le Ghana et le Bénin portent le nom d'un royaume étranger ? | ghana | contrôlé au 1er cabinet / 68 | à faire ; 70 ans de l'indépendance du Ghana ce jour-là |
 | 24 | Mer 10 mars | Pourquoi les gares françaises mentaient sur l'heure ? | gares | contrôlé au 1er cabinet / 65 | à faire ; anniversaire de la nuit du 10 au 11 mars 1911 |
 | 25 | Sam 13 mars | Nguyen : pourquoi autant de monde porte ce nom ? | nguyen | 65 / 61 | provisoire |
@@ -26,6 +26,12 @@ Notes : contrôle des faits / envie de cliquer, sur 100. Ce sont des avis de rel
 « Provisoire » : note trop basse pour s'engager. Un meilleur sujet, ou la suite d'une vidéo qui marche, prend la place.
 
 Écartés par le labo : Sydney-Londres et Paris-Tahiti (le chiffre principal était mal lu), la vapeur de New York (59 / 58, aucune petite chaîne n'a réussi), les noms philippins (64 / 60 ; à reprendre seulement autour de la ville d'Oas et de la lettre R).
+
+Mis en réserve le 27 décembre : les indicatifs +33 et +221 (62).
+
+Proposé au créateur le 27 décembre, pas encore validé :
+- **Refaire « Guinée »** en vidéo longue sur les noms de pays (Guinée, Cameroun et ses crevettes, Gabon et son manteau, Sierra Leone et ses lions), 70 / 100, le 20 mars : loin de Ghana et Bénin (6 mars).
+- **« Pourquoi le Cameroun est appelé le continent ? »** seul : 54 / 100, écarté. Personne ne sait qui a lancé le surnom ; 5 vidéos sur 6 sous 3 500 vues, la meilleure à 21 154.
 
 ## À corriger dans les dossiers avant la voix
 Détail complet : `cabinet/rapports/labo_faits.md` et `labo_clic.md`. Ces corrections passent avant ce que dit le dossier.
@@ -39,5 +45,6 @@ Détail complet : `cabinet/rapports/labo_faits.md` et `labo_clic.md`. Ces correc
 - **phares** : la phrase « ton œil est absent du banc d'essai » est fausse (point de mesure B50L). Cause plus modeste : quelques points mesurés, voiture immobile et à plat. Relire la version en vigueur du règlement ONU 48. Sans cela, ne pas faire.
 - **turc** : le mot est attesté en 1929, la chasse aux mots commence en 1932. « Kuaför nommait autre chose que berber » est contredit par le dictionnaire officiel.
 - **midway** : 114 dollars par vol (notre calcul) contre 0,63 dollar dans un article : à résoudre.
-- **indicatif** : aucun document ne dit pourquoi 33. Titre à changer ; dire seulement « on a proposé » 22.
+- **youtube_pays** : aucune raison officielle trouvée, le dire ; recompter les 87 pays la veille.
+- **indicatif** (en réserve) : aucun document ne dit pourquoi 33. Titre à changer ; dire seulement « on a proposé » 22.
 - **nguyen** : la stèle de 1442 est postérieure à 1232 ; elle prouve « déjà là », jamais « d'où ».

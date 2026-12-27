@@ -76,7 +76,7 @@ Aucun de ces sujets n'est au calendrier : ils passent d'abord par le contrôle h
 - Des articles de 2026 disent le Sénégal exclu : la page officielle les contredit.
 - Concurrence : AJ+ français, « Pourquoi les youtubeurs ivoiriens ne sont pas monétisés ? », 99 136 vues en 2 mois, 5:50 (https://youtu.be/GBSVdHWcKGw) ; BadrKid, 51 479 vues en 5 jours, 13:36 (https://youtu.be/To56lGt7X-Q).
 
-**Note : 70/100** (jugement) : clic 22/30, demande 17/20, rétention 14/20, originalité 3/10, durée de vie 6/10, faisabilité 8/10. Non programmé.
+**Note : 70/100** (jugement) : clic 22/30, demande 17/20, rétention 14/20, originalité 3/10, durée de vie 6/10, faisabilité 8/10. Programmé le mercredi 3 mars 2027, en version élargie (voir plus bas).
 
 ## Public de CurioScope par pays (export Studio, 29 août 2021 au 26 décembre 2026)
 
@@ -86,3 +86,13 @@ Aucun de ces sujets n'est au calendrier : ils passent d'abord par le contrôle h
 - Sur 28 jours : 97,6 % de nouveaux spectateurs, 0 % de réguliers, 0,7 % du temps regardé par les abonnés.
 - Conclusion : ne pas compter sur les anciens abonnés. Viser de nouveaux spectateurs francophones, en France et en Afrique.
 - Piste : « pourquoi le Cameroun est appelé le continent » est une suggestion de recherche YouTube. À contrôler.
+
+## Suite du 27 décembre 2026 : version élargie, Cameroun, anciens succès
+**Dakar et Abidjan devient « Pourquoi YouTube ne paie pas dans 87 pays ? »** (mercredi 3 mars 2027, 73 / 100, jugement). La liste officielle compte 138 pays et territoires ; 87 des 193 pays de l'ONU n'y sont pas (notre compte), dont 41 des 54 pays d'Afrique, mais aussi Haïti, Cuba, Albanie, Monaco et Mongolie. Dossier : `curioscope/cabinet/sujets/youtube_pays.json`.
+
+**« Pourquoi le Cameroun est appelé le continent ? » : 54 / 100, écarté seul** (clic 16, demande 9, rétention 11, originalité 5, durée de vie 8, faisabilité 5).
+- La question est bien proposée par la recherche YouTube, mais la meilleure vidéo a 21 154 vues en 11 mois, les autres moins de 3 500.
+- [EthniAfrica](https://ethniafrica.com/fr/dossiers/cameroun-le-continent) : on ne sait pas qui a lancé le surnom, ni quand. Nous n'aurions pas de vraie réponse à donner.
+
+**Refaire nos anciens succès : oui, en version longue avec une nouvelle question.** Guinée (2 084 vues, 1:42), carburant dans les ailes (1 850, 1:33), pays en « -stan » (1 621, 4:27) : trop courtes pour les heures de visionnage. Meilleure candidate : Guinée, élargie aux noms de pays donnés par des marins. Le Cameroun y entre avec ses crevettes, le Gabon avec son manteau, la Sierra Leone avec ses lions. 70 / 100, le 20 mars, pas encore validée. Une vidéo du même thème a fait 51 725 vues en 3 semaines (AFRIGEN). Garder les anciennes en ligne.
+Les anciens films et séries (99,4 % des vues) ne se reprennent pas : les droits sont à d'autres.

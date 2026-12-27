@@ -220,24 +220,24 @@ J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. U
 À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour et sauvegarde (commit et push).
 ```
 
-## 22 · Mer 3 mars · +33, +221 : pourquoi ton pays a ce numéro ? (provisoire)
+## 22 · Mer 3 mars · Pourquoi YouTube ne paie pas dans 87 pays ? (à lancer)
 
 ```
-Fais la vidéo CurioScope numéro 22 : « +33, +221 : pourquoi ton pays a ce numéro ? », pour le Mer 3 mars 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
-Sujet provisoire. Le titre est à changer : aucun document ne dit pourquoi 33.
+Fais la vidéo CurioScope numéro 22 : « Pourquoi YouTube ne paie pas dans 87 pays ? », pour le Mer 3 mars 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
+Elle remplace les indicatifs +33 et +221 (accord du créateur, 27 décembre 2026). Le dossier du sujet est sur une autre branche : fais aussi git fetch origin claude/sharp-pascal-m6r348 && git merge --no-edit FETCH_HEAD
 
 Commence par récupérer le travail déjà fait :
 git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD
 
-Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/indicatif.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
+Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/youtube_pays.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
 
 CE QUI EST PROPRE À CETTE VIDÉO (des pistes à améliorer, pas des ordres, sauf les pièges)
-- Ouverture : Un vrai téléphone à cadran avec un numéro qui n'est pas le bon pour la France.
-- Jeu : Le spectateur doit deviner le pays à partir de l'indicatif, puis la logique du premier chiffre.
-- Moment fort : Une carte sans frontières se remplit code après code et une ancienne carte réapparaît.
-- Miniature : Un vrai vieux téléphone photographié de près, abîmé, avec un seul numéro dessus. Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
-- Pièges à corriger avant la voix : Dire seulement « on a proposé » 22, jamais « la France avait ». Faire arriver le +221 et l'Afrique de l'Ouest bien plus tôt que dans le dossier.
-- Touche humaine : Demande-moi une photo d'un vieux téléphone si un proche en a un.
+- Ouverture : La vraie liste officielle de YouTube : le Groenland y est. Monaco, non. La Côte d'Ivoire et Haïti, non plus.
+- Jeu : Oui ou non ? Le spectateur devine, pays par pays, si une chaîne de ce pays peut s'inscrire. Il cherche aussi le sien.
+- Moment fort : La carte du monde s'éteint : les 87 pays absents passent au noir un par un, avec un compteur.
+- Miniature : Un vrai objet qui dit l'argent (bouton de lecture, pièce, portefeuille vide) et 1 à 3 mots. Piste : 87 PAYS À ZÉRO, seulement si la vidéo le nuance. Ne pas copier « 41 PAYS EXCLUS » ni la carte d'Afrique de BadrKid. Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
+- Pièges à corriger avant la voix : Aucune raison officielle trouvée : le dire à l'écran, séparer faits et hypothèses ; sans piste solide, changer le titre. Recompter la liste la veille. Dire « une chaîne basée dans ce pays », jamais « personne n'y gagne rien ». Russie suspendue, Chine et Iran : autres histoires, ne pas mélanger. Vérifier Monaco avant l'ouverture. Ne pas expliquer comment tricher sur son pays.
+- Touche humaine : La vraie voix d'une personne qui crée des vidéos à Abidjan, Douala, Cotonou, Lomé ou Port-au-Prince. Prépare-moi un message court, avec demande d'accord, AVANT la voix.
 
 Vérifie que l'ouverture, le jeu et les couleurs sont différents des deux vidéos précédentes.
 
