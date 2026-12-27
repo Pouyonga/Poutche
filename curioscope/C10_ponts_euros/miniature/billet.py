@@ -55,7 +55,12 @@ def bil(w):
   a=np.asarray(i,float)/255;hs=a.max(2)-a.min(2);l=a.mean(2);y,x=np.mgrid[:i.height,:i.width]
   m=((hs<.30)&(l<.80)&(y>i.height*.05)&(y<i.height*.52)&(x>w*.07)&(x<w*.70)).astype('float32')
   m[(((x-616)/170)**2+((y-300)/198)**2<1)&(x>500)]=0   # l'interieur de l'arche reste clair
-  m=cv2.GaussianBlur(m,(0,0),4)[...,None]
+  # le mot specimen (gris neutre) et son lisere restent intacts
+  q=((hs<.075)&(l>.44)&(l<.62)).astype('uint8');q=cv2.morphologyEx(q,cv2.MORPH_OPEN,np.ones((5,5),'uint8'))
+  n,lab,st,_=cv2.connectedComponentsWithStats(q)
+  mot=np.isin(lab,[k for k in range(1,n) if st[k,4]>500]).astype('uint8');mot=cv2.dilate(mot,np.ones((15,15),'uint8'))
+  m*=np.clip((900-x)/130,0,1).astype('float32')   # pile droite adoucie
+  m=cv2.GaussianBlur(m,(0,0),4);m=(m*(1-cv2.GaussianBlur(mot.astype('float32'),(0,0),1.5)))[...,None];m[mot>0]=0
   a=a*(1-m)+(a*np.array([.66,.60,.70]))*m   # pont renforce pour se lire en petit
   i=Image.fromarray((a.clip(0,1)*255).astype('uint8'))
   return ImageEnhance.Contrast(ImageEnhance.Color(i).enhance(1.25)).enhance(1.08).convert('RGBA')
