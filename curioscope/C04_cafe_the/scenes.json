@@ -1,0 +1,2003 @@
+{
+ "accent": [
+  255,
+  210,
+  63
+ ],
+ "fond": [
+  16,
+  38,
+  74
+ ],
+ "rendu": {
+  "sat": 1.08,
+  "con": 1.05,
+  "bri": 1.0
+ },
+ "vignette": 90,
+ "grain": 0.02,
+ "fondu": 0.3,
+ "musique": {
+  "serie": 1,
+  "plan": [
+   [
+    0,
+    "tension"
+   ],
+   [
+    "s12",
+    "enquete"
+   ],
+   [
+    "s40",
+    "tension"
+   ],
+   [
+    "s46",
+    "enquete"
+   ],
+   [
+    "s59",
+    "conclusion"
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "start": "s0",
+   "type": "photo",
+   "src": "assets/p_roi.jpg",
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "centre": [
+    [
+     0.5,
+     0.4
+    ],
+    [
+     0.5,
+     0.3
+    ]
+   ],
+   "debut": 0,
+   "bri": 1.15,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s0/w:poison",
+     "text": "Un poison ?!",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Gustave III, Alexandre Roslin (Nationalmuseum, Stockholm)"
+    }
+   ]
+  },
+  {
+   "start": "s1",
+   "type": "doc",
+   "src": "assets/d_twin.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s1/w:jumeaux",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s1/w:jumeaux",
+     "text": "« une paire de vrais jumeaux », « condamnés à mort »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (anglais), Gustav III of Sweden’s coffee experiment"
+    }
+   ]
+  },
+  {
+   "start": "s2",
+   "type": "video",
+   "src": "assets/m47803.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s2/w:condition",
+     "text": "À une condition…",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s3",
+   "type": "video",
+   "src": "assets/m43941.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s3/w:trois",
+     "text": "3 pots de café par jour",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s4",
+   "type": "video",
+   "src": "assets/m9267.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s4/w:trois",
+     "text": "3 pots de thé par jour",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ],
+   "assombrir": 0.32
+  },
+  {
+   "start": "s5",
+   "type": "video",
+   "src": "assets/m48790.mp4",
+   "elements": []
+  },
+  {
+   "start": "s6",
+   "type": "video",
+   "src": "assets/m48919.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s6",
+     "text": "Lequel est mort",
+     "pos": [
+      620,
+      440
+     ],
+     "size": 92,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s6/w:premier",
+     "text": "le premier ?",
+     "pos": [
+      620,
+      570
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s8",
+   "type": "photo",
+   "src": "assets/p_tasses.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s8/w:café",
+     "text": "Café",
+     "pos": [
+      1610,
+      330
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s8/w:thé",
+     "text": "Thé",
+     "pos": [
+      330,
+      330
+     ],
+     "size": 110,
+     "color": [
+      37,
+      220,
+      225
+     ],
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Tasses à thé et à café, vers 1770 (Art Institute of Chicago)"
+    }
+   ]
+  },
+  {
+   "start": "s8/w:lequel",
+   "type": "video",
+   "src": "assets/m44956.mp4",
+   "assombrir": 0.35,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s8/w:meilleur",
+     "text": "Le meilleur",
+     "pos": [
+      1440,
+      250
+     ],
+     "size": 104,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s8/w:santé",
+     "text": "pour la santé ?",
+     "pos": [
+      1440,
+      380
+     ],
+     "size": 104,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s9",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s9+0.05",
+     "pos": [
+      560,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s10",
+     "pos": [
+      1340,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "texte",
+     "at": "s9+0.1",
+     "text": "Lou",
+     "pos": [
+      560,
+      150
+     ],
+     "size": 70,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s10",
+     "text": "Globi",
+     "pos": [
+      1340,
+      300
+     ],
+     "size": 70,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s11",
+   "type": "video",
+   "src": "assets/m40967.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s11/w:match",
+     "text": "Café contre thé",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s12",
+   "type": "video",
+   "src": "assets/m28883.mp4",
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s12+0.2",
+     "kicker": "Première manche",
+     "title": "L’énergie"
+    }
+   ]
+  },
+  {
+   "start": "s13",
+   "type": "doc",
+   "src": "assets/d_dose.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s13/w:café",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s13/w:café",
+     "text": "Café filtre : 90 mg. Thé noir : 50 mg.",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : EFSA, autorité européenne de sécurité des aliments"
+    }
+   ]
+  },
+  {
+   "start": "s15",
+   "type": "video",
+   "src": "assets/m20823.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s15/w:théine",
+     "text": "Et la théine ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ],
+   "assombrir": 0.32
+  },
+  {
+   "start": "s16",
+   "type": "video",
+   "src": "assets/m24363.mp4",
+   "assombrir": 0.2,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s16",
+     "text": "théine = caféine",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s18",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s18",
+     "kicker": "Café contre thé",
+     "title": "Le score",
+     "colonnes": [
+      "Manche",
+      "Café",
+      "Thé"
+     ],
+     "premiere": 0.5,
+     "lignes": [
+      {
+       "cells": [
+        "Énergie",
+        "1",
+        "0"
+       ],
+       "at": "s18/w:point",
+       "fort": true
+      }
+     ],
+     "y": 430,
+     "hauteur": 120
+    }
+   ]
+  },
+  {
+   "start": "s19",
+   "type": "video",
+   "src": "assets/m33550.mp4",
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s19+0.2",
+     "kicker": "Deuxième manche",
+     "title": "Le sommeil"
+    }
+   ],
+   "assombrir": 0.32
+  },
+  {
+   "start": "s20",
+   "type": "video",
+   "src": "assets/m23618.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s20/w:douze",
+     "text": "12 volontaires",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ],
+   "assombrir": 0.32
+  },
+  {
+   "start": "s20/w:six",
+   "type": "video",
+   "src": "assets/m31414.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s20/w:six",
+     "text": "6 heures avant de dormir",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 92,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s21",
+   "type": "doc",
+   "src": "assets/d_aasm.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s21/w:plus",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s21/w:plus",
+     "text": "« plus d’une heure » de sommeil en moins",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Académie américaine de médecine du sommeil, 2013"
+    }
+   ]
+  },
+  {
+   "start": "s22",
+   "type": "video",
+   "src": "assets/m48733.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s22/w:rendaient",
+     "text": "Ils ne le savaient pas !",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s23",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s23",
+     "kicker": "Café contre thé",
+     "title": "Le score",
+     "colonnes": [
+      "Manche",
+      "Café",
+      "Thé"
+     ],
+     "premiere": 0.5,
+     "lignes": [
+      {
+       "cells": [
+        "Énergie",
+        "1",
+        "0"
+       ],
+       "at": "s23",
+       "fort": false
+      },
+      {
+       "cells": [
+        "Sommeil",
+        "0",
+        "1"
+       ],
+       "at": "s23/w:point",
+       "fort": true
+      },
+      {
+       "cells": [
+        "Total",
+        "1",
+        "1"
+       ],
+       "at": "s24",
+       "fort": true
+      }
+     ],
+     "y": 430,
+     "hauteur": 120
+    }
+   ]
+  },
+  {
+   "start": "s25",
+   "type": "video",
+   "src": "assets/m4764.mp4",
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s25+0.2",
+     "kicker": "Troisième manche",
+     "title": "Vit-on plus longtemps ?"
+    }
+   ]
+  },
+  {
+   "start": "s26",
+   "type": "doc",
+   "src": "assets/d_bmj.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.05,
+   "entourer": "s26/w:deux",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s26/w:deux",
+     "text": "201 analyses passées en revue : l’effet le plus fort à 3 ou 4 tasses",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 40
+    },
+    {
+     "type": "source",
+     "text": "Source : British Medical Journal, 2017"
+    }
+   ]
+  },
+  {
+   "start": "s27",
+   "type": "video",
+   "src": "assets/m43938.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s27/w:trois",
+     "text": "3 à 4 tasses par jour",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 92,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s27/w:risque",
+   "type": "video",
+   "src": "assets/m4992.mp4",
+   "assombrir": 0.4,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s27/w:risque",
+     "text": "risque de mourir pendant l’étude",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 64,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s27/w:dix-sept",
+     "text": "−17 %",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 190,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s28",
+   "type": "video",
+   "src": "assets/m48159.mp4",
+   "assombrir": 0.25,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s28/w:demi-million",
+     "text": "498 043 personnes",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s28/w:onze",
+     "text": "suivies 11 ans",
+     "pos": [
+      960,
+      300
+     ],
+     "size": 76,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s29",
+   "type": "doc",
+   "src": "assets/d_nci.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s29/w:neuf",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s29/w:neuf",
+     "text": "Dès 2 tasses de thé : « 9 à 13 % » de risque en moins",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Institut national du cancer (États-Unis), 2022"
+    }
+   ]
+  },
+  {
+   "start": "s30",
+   "type": "video",
+   "src": "assets/m46058.mp4",
+   "assombrir": 0.35,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s30/w:gagne",
+     "text": "Le café gagne ?",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s31",
+   "type": "video",
+   "src": "assets/m40967.mp4",
+   "debut": 3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s31",
+     "text": "Pas si vite !",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 140,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s32",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s32",
+     "kicker": "Pourquoi on ne peut pas comparer",
+     "title": "Deux études très différentes",
+     "colonnes": [
+      "",
+      "Café",
+      "Thé"
+     ],
+     "premiere": 0.3,
+     "lignes": [
+      {
+       "cells": [
+        "Où ?",
+        "plusieurs pays",
+        "Royaume-Uni"
+       ],
+       "at": "s32/w:études"
+      },
+      {
+       "cells": [
+        "Comment ?",
+        "201 analyses",
+        "1 seule étude"
+       ],
+       "at": "s32/w:personnes"
+      },
+      {
+       "cells": [
+        "Comparées entre elles ?",
+        "non",
+        "non"
+       ],
+       "at": "s33",
+       "fort": true
+      }
+     ],
+     "y": 430,
+     "hauteur": 120
+    }
+   ]
+  },
+  {
+   "start": "s34",
+   "type": "video",
+   "src": "assets/m9339.mp4",
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s34+0.2",
+     "kicker": "Dernière manche",
+     "title": "Le cerveau"
+    }
+   ]
+  },
+  {
+   "start": "s35",
+   "type": "video",
+   "src": "assets/m5839.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s35/w:cent",
+     "text": "131 821 Américains",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 92,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Source : JAMA, 2026"
+    }
+   ],
+   "assombrir": 0.32
+  },
+  {
+   "start": "s35/w:certains",
+   "type": "video",
+   "src": "assets/m36147.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s35/w:quarante-trois",
+     "text": "jusqu’à 43 ans de suivi",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 92,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s36",
+   "type": "doc",
+   "src": "assets/d_sd.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s36/w:dix-huit",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s36/w:dix-huit",
+     "text": "« 18 % de risque en moins de développer une démence »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : ScienceDaily, 18 mars 2026 (étude du JAMA)"
+    }
+   ]
+  },
+  {
+   "start": "s36/w:ces",
+   "type": "video",
+   "src": "assets/m21449.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s36/w:mémoire",
+     "text": "la mémoire",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s37",
+   "type": "doc",
+   "src": "assets/d_sd2.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s38",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s38",
+     "text": "« Des résultats semblables » chez les buveurs de thé",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : ScienceDaily, 18 mars 2026 (étude du JAMA)"
+    }
+   ]
+  },
+  {
+   "start": "s39",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s39",
+     "text": "Égalité !",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 170,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s40",
+   "type": "video",
+   "src": "assets/m23193.mp4",
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s40/w:piège",
+     "text": "Un piège !",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 150,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s41",
+   "type": "video",
+   "src": "assets/m47783.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s41/w:observent",
+     "text": "Elles observent",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ],
+   "assombrir": 0.32
+  },
+  {
+   "start": "s42",
+   "type": "doc",
+   "src": "assets/d_psy.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s42/w:prouvent",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s42/w:prouvent",
+     "text": "Un lien, mais pas la preuve que le café protège",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : PsyPost, 10 février 2026"
+    }
+   ]
+  },
+  {
+   "start": "s43",
+   "type": "video",
+   "src": "assets/m17469.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s43/w:malade",
+     "text": "Il tombe malade…",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 92,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ],
+   "assombrir": 0.32
+  },
+  {
+   "start": "s44",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "etapes",
+     "at": "s44",
+     "y": 300,
+     "items": [
+      {
+       "text": "Les malades arrêtent le café",
+       "at": "s44+0.2",
+       "n": "1"
+      },
+      {
+       "text": "Il reste surtout des buveurs en bonne santé",
+       "at": "s44/w:café",
+       "n": "2"
+      },
+      {
+       "text": "On croit que le café protège…",
+       "at": "s45",
+       "n": "3"
+      }
+     ]
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s44+0.3",
+     "pos": [
+      1660,
+      1010
+     ],
+     "hauteur": 330,
+     "phase": 1.3
+    }
+   ]
+  },
+  {
+   "start": "s46",
+   "type": "video",
+   "src": "assets/m48385.mp4",
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s46+0.2",
+     "kicker": "Beaucoup plus solide",
+     "title": "3 conseils"
+    }
+   ]
+  },
+  {
+   "start": "s47",
+   "type": "video",
+   "src": "assets/m44956.mp4",
+   "debut": 7,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s47/w:laisse",
+     "text": "1. Laisse",
+     "pos": [
+      1440,
+      250
+     ],
+     "size": 110,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s47/w:refroidir",
+     "text": "refroidir",
+     "pos": [
+      1440,
+      380
+     ],
+     "size": 110,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ],
+   "assombrir": 0.32
+  },
+  {
+   "start": "s48",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "compteur",
+     "at": "s48",
+     "value": 65,
+     "suffix": " °C",
+     "pos": [
+      960,
+      470
+     ],
+     "size": 260,
+     "color": "ambre"
+    },
+    {
+     "type": "texte",
+     "at": "s48/w:cancérogène",
+     "text": "au-dessus : cancérogène probable",
+     "pos": [
+      960,
+      690
+     ],
+     "size": 68,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Source : Centre international de recherche sur le cancer (OMS), 2016"
+    }
+   ]
+  },
+  {
+   "start": "s49",
+   "type": "doc",
+   "src": "assets/d_65.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s49/w:chaleur",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s49/w:chaleur",
+     "text": "« C’est la température, plutôt que la boisson »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Organisation panaméricaine de la santé, 15 juin 2016"
+    }
+   ]
+  },
+  {
+   "start": "s50",
+   "type": "video",
+   "src": "assets/m36091.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s50/w:repas",
+     "text": "2. Pas pendant le repas",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ],
+   "assombrir": 0.32
+  },
+  {
+   "start": "s51",
+   "type": "doc",
+   "src": "assets/d_fer.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s51/w:deux",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s51/w:deux",
+     "text": "Fer des végétaux : « une réduction de moitié »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Santé.fr, 11 avril 2024"
+    }
+   ]
+  },
+  {
+   "start": "s52",
+   "type": "video",
+   "src": "assets/m45086.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s52",
+     "text": "1 heure après : OK",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ],
+   "assombrir": 0.32
+  },
+  {
+   "start": "s53",
+   "type": "video",
+   "src": "assets/m4982.mp4",
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s53/w:dose",
+     "text": "3. La dose",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s54",
+   "type": "doc",
+   "src": "assets/d_400.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s54/w:quatre",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s54/w:quatre",
+     "text": "Adulte en bonne santé : 400 mg par jour au maximum",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : EFSA"
+    }
+   ]
+  },
+  {
+   "start": "s54/w:peu",
+   "type": "video",
+   "src": "assets/m4992.mp4",
+   "debut": 6,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s54/w:quatre#2",
+     "text": "un peu plus de 4 tasses",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 92,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s55",
+   "type": "video",
+   "src": "assets/m47408.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s55/w:deux",
+     "text": "Grossesse : 200 mg",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s56",
+   "type": "doc",
+   "src": "assets/d_kid.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.05,
+   "entourer": "s56/w:dépend",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s56/w:dépend",
+     "text": "Enfants et ados : « 3 mg par kilo » et par jour",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : EFSA"
+    }
+   ]
+  },
+  {
+   "start": "s57",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "barres",
+     "at": "s57",
+     "kicker": "Un enfant de 30 kg",
+     "title": "Sa limite de caféine par jour",
+     "items": [
+      {
+       "label": "Limite : 3 mg × 30 kg",
+       "value": 90,
+       "decimals": 0,
+       "unit": " mg",
+       "at": "s57"
+      },
+      {
+       "label": "1 tasse de café filtre",
+       "value": 90,
+       "decimals": 0,
+       "unit": " mg",
+       "at": "s57/w:seule"
+      },
+      {
+       "label": "1 canette de boisson énergisante (250 ml)",
+       "value": 80,
+       "decimals": 0,
+       "unit": " mg",
+       "at": "s58/w:canette"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : EFSA ; calcul CurioScope"
+    }
+   ]
+  },
+  {
+   "start": "s59",
+   "type": "photo",
+   "src": "assets/p_tasses.jpg",
+   "zoom": [
+    1.2,
+    1.1
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s59/w:café",
+     "text": "Café",
+     "pos": [
+      1610,
+      300
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s59/w:thé",
+     "text": "Thé",
+     "pos": [
+      310,
+      300
+     ],
+     "size": 110,
+     "color": [
+      37,
+      220,
+      225
+     ],
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Tasses à thé et à café, vers 1770 (Art Institute of Chicago)"
+    }
+   ]
+  },
+  {
+   "start": "s60",
+   "type": "video",
+   "src": "assets/m40967.mp4",
+   "debut": 6,
+   "assombrir": 0.35,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s60",
+     "text": "Match nul !",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 180,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s61",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s61",
+     "kicker": "Café contre thé",
+     "title": "Aucun vainqueur",
+     "colonnes": [
+      "Manche",
+      "Café",
+      "Thé"
+     ],
+     "premiere": 0.5,
+     "lignes": [
+      {
+       "cells": [
+        "Énergie",
+        "1",
+        "0"
+       ],
+       "at": "s61",
+       "fort": false
+      },
+      {
+       "cells": [
+        "Sommeil",
+        "0",
+        "1"
+       ],
+       "at": "s61+0.3",
+       "fort": false
+      },
+      {
+       "cells": [
+        "Vie plus longue",
+        "=",
+        "="
+       ],
+       "at": "s61+0.6",
+       "fort": false
+      },
+      {
+       "cells": [
+        "Cerveau",
+        "=",
+        "="
+       ],
+       "at": "s61+0.9",
+       "fort": true
+      }
+     ],
+     "y": 430,
+     "hauteur": 120
+    }
+   ]
+  },
+  {
+   "start": "s62",
+   "type": "video",
+   "src": "assets/m25377.mp4",
+   "assombrir": 0.2,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s62/w:brûlant",
+     "text": "pas brûlant",
+     "pos": [
+      1420,
+      300
+     ],
+     "size": 92,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s62/w:trop",
+     "text": "pas trop",
+     "pos": [
+      1420,
+      440
+     ],
+     "size": 92,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s62/w:soir",
+     "text": "pas le soir",
+     "pos": [
+      1420,
+      580
+     ],
+     "size": 92,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s63",
+   "type": "video",
+   "src": "assets/m23014.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s63/w:jumeaux",
+     "text": "Et les jumeaux ?",
+     "pos": [
+      1330,
+      540
+     ],
+     "size": 90,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s64",
+   "type": "video",
+   "src": "assets/m17540.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s64/w:morts",
+     "text": "Les médecins : morts",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 92,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ],
+   "assombrir": 0.32
+  },
+  {
+   "start": "s65",
+   "type": "photo",
+   "src": "assets/p_sacre.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "bri": 1.2,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s65/w:Le",
+     "text": "Le roi",
+     "pos": [
+      320,
+      470
+     ],
+     "size": 90,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s65/w:assassiné",
+     "text": "assassiné",
+     "pos": [
+      320,
+      600
+     ],
+     "size": 80,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Gustave III en habit de sacre, Alexandre Roslin (Nationalmuseum, Stockholm)"
+    }
+   ]
+  },
+  {
+   "start": "s66",
+   "type": "video",
+   "src": "assets/m48919.mp4",
+   "debut": 12,
+   "elements": []
+  },
+  {
+   "start": "s67",
+   "type": "doc",
+   "src": "assets/d_83.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s67",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s67",
+     "text": "Le buveur de thé « est mort le premier, à 83 ans »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (anglais)"
+    }
+   ]
+  },
+  {
+   "start": "s69",
+   "type": "doc",
+   "src": "assets/d_auth.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s69/w:légende",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s69/w:légende",
+     "text": "« L’authenticité de l’événement est contestée »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (anglais)"
+    }
+   ]
+  },
+  {
+   "start": "s70",
+   "type": "doc",
+   "src": "assets/d_pop.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s70/w:impossible",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s70/w:impossible",
+     "text": "D’où vient l’histoire ? « Ce n’est pas clair du tout »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Popular Science, 20 novembre 2019"
+    }
+   ]
+  },
+  {
+   "start": "s71",
+   "type": "photo",
+   "src": "assets/p_roi2.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "bri": 1.15,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s71/w:roi",
+     "text": "1 roi",
+     "pos": [
+      300,
+      400
+     ],
+     "size": 80,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s71/w:deux",
+     "text": "2 jumeaux",
+     "pos": [
+      300,
+      520
+     ],
+     "size": 80,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s71/w:zéro",
+     "text": "0 preuve",
+     "pos": [
+      300,
+      650
+     ],
+     "size": 92,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Gustave III, Alexandre Roslin (Nationalmuseum, Stockholm)"
+    }
+   ]
+  },
+  {
+   "start": "s72",
+   "type": "video",
+   "src": "assets/m22999.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s72/w:vraies",
+     "text": "De vraies études",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s73",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s73",
+     "pos": [
+      480,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s73+0.3",
+     "pos": [
+      1560,
+      1040
+     ],
+     "hauteur": 300,
+     "phase": 1.3
+    },
+    {
+     "type": "texte",
+     "at": "s73/w:café",
+     "text": "Café ?",
+     "pos": [
+      1220,
+      280
+     ],
+     "size": 92,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s73/w:thé",
+     "text": "Thé ?",
+     "pos": [
+      1220,
+      410
+     ],
+     "size": 92,
+     "color": [
+      37,
+      220,
+      225
+     ],
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s73/w:chocolat",
+     "text": "Chocolat chaud ?",
+     "pos": [
+      1220,
+      540
+     ],
+     "size": 92,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s75",
+   "type": "video",
+   "src": "assets/m31042.mp4",
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s75",
+     "text": "La prochaine fois",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 64,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s75/w:Chine",
+     "text": "La Chine",
+     "pos": [
+      960,
+      310
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s75/w:immense",
+   "type": "video",
+   "src": "assets/m31010.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s75/w:seule",
+     "text": "une seule heure ?!",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "cle": "philippins",
+ "titre": "Pourquoi tant de noms en B dans cette ville ?",
+ "miniature": "Fond bleu nuit uni. Sujet unique, énorme (80 % de la hauteur) : une lettre B découpée dans une vieille page de catalogue jaunie, bords déchirés, avec une ficelle et une petite étiquette de bagage. Texte en haut à gauche, encre blanche : ENCORE UN B. Pas de carte, pas de drapeau, pas de visage, pas de nom de personne. Coin bas droit libre. La texture vient d'une vraie page du livre de 1849 (domaine public). Ce qu'on voit en premier : une lettre attachée comme une étiquette.",
+ "texte_miniature": "ENCORE UN B",
+ "note_clic": "6,5/10 : question bizarre, courte et vérifiable, que je n'ai pas vue ailleurs. Mais la lettre seule est froide, et rien ne dit au Français que cela le concerne avant qu'il clique.",
+ "titres_ecartes": [
+  "Pourquoi les Philippins portent des noms espagnols ? (déjà fait, et presque tous les essais visibles en français sont sous 2 200 vues)",
+  "Le livre qui a donné leur nom à des millions de gens (bon et honnête, plan B si le B paraît trop froid)",
+  "Une ville, une lettre : qui a choisi leurs noms ? (deuxième plan B)",
+  "Pourquoi toute une ville a un nom en R ? (faux : 72 % à Oas selon un généalogiste, pas tout le monde)",
+  "L'Espagne a renommé un pays en un jour (faux : application lente et inégale)",
+  "Ton nom a-t-il été choisi par l'État ? (trop large)"
+ ],
+ "miniatures_ecartees": [
+  "Carte des Philippines avec drapeau espagnol : attendu, public français peu concerné",
+  "Portrait du gouverneur Clavería : visage, et inconnu",
+  "Page entière du catalogue : illisible en petit",
+  "Bulletin de vote avec les vrais noms : personnes réelles, à éviter en miniature"
+ ],
+ "intro": [
+  {
+   "t": "0:00-0:03",
+   "voix": "Bermas. Bermundo. Bercasio. Belleza !",
+   "image": "Quatre étiquettes de papier tombent ; seul le B de chacune est rouge. Compris sans le son."
+  },
+  {
+   "t": "0:03-0:08",
+   "voix": "Bacacay, aux Philippines, élections de 2025 : onze candidats au conseil sur dix-huit ont un nom en B.",
+   "image": "Vraie capture de Rappler, noms de famille seulement, les B entourés. En petit : « résultats partiels, 100 % des bureaux »."
+  },
+  {
+   "t": "0:08-0:12",
+   "voix": "Pourquoi tant de noms en B dans cette ville ?",
+   "image": "Question en étiquette. Demi-seconde de silence."
+  },
+  {
+   "t": "0:12-0:17",
+   "voix": "Tu penses à une grande famille ? Un ancêtre commun ?",
+   "image": "Un arbre généalogique en papier se déplie."
+  },
+  {
+   "t": "0:17-0:25",
+   "voix": "Sauf qu'une autre ville de la province a surtout des noms en R. Et tout vient d'un livre imprimé pour ça.",
+   "image": "L'arbre se déchire. Derrière : le livre fermé, date 1849."
+  },
+  {
+   "t": "0:25-0:31",
+   "voix": "Environ soixante mille noms. Dont Loco, le fou. Tonto, l'idiot. Et Estornudo : l'éternuement.",
+   "image": "Vraies pages 76, 130 et 45, trois mots surlignés."
+  },
+  {
+   "t": "0:31-0:45",
+   "voix": "Imagine. Tu es père de famille, en 1850. On ouvre le livre devant toi. Abril, Lunes, Sapo : avril, lundi, crapaud. Tu as trois secondes. Choisis ! Ce nom, tes enfants le porteront après toi.",
+   "image": "Jeu : trois étiquettes, un sablier de papier. Lou prend Abril, Globi hésite sur Sapo."
+  }
+ ],
+ "plan": [
+  {
+   "m": "0:45",
+   "texte": "L'objet : le livre. 141 pages, environ 60 000 noms, de Aacain à Zurrar. Première réponse claire : la distribution se faisait par lettres, l'article 2 du décret le demande. À Albay, la province de Bacacay, l'alphabet a été donné ville par ville. Oas a reçu surtout des R : 72 % des noms, selon le généalogiste Todd Lucero ; 8 candidats sur 20 en 2025. Dans tout le livre, le R ne fait que 4 % des entrées. On peut le compter à l'écran."
+  },
+  {
+   "m": "1:55",
+   "texte": "Réponse évidente, testée : l'Espagne voulait des Espagnols. Pas si simple. Le livre mélange des noms espagnols, des noms des îles, des plantes, des lieux, des objets. Et avant 1849, beaucoup de Philippins prenaient déjà d'eux-mêmes des noms de saints : Santos, de la Cruz. Résultat utile : un nom espagnol ne prouve pas un ancêtre espagnol."
+  },
+  {
+   "m": "3:05",
+   "texte": "Un personnage, un choix : le gouverneur Narciso Clavería. Dans son texte, il se plaint : les gens prennent des noms de saints au hasard, les parents ne transmettent pas leur nom aux enfants, on ne sait plus qui est parent avec qui pour les mariages. Il fait imprimer le livre et l'envoie aux provinces. 75 secondes, portrait du Prado, une seule date à l'écran."
+  },
+  {
+   "m": "4:15",
+   "texte": "Changement de forme : on joue le recensement. Un village en papier, vingt maisons. Tour 1, avant : on appelle « de la Cruz ! », huit portes s'ouvrent. Tour 2, après : chaque famille a son étiquette en B, une seule porte s'ouvre. Le spectateur comprend l'utilité sans un mot de cours. Deux économistes lisent la règle ainsi : dans une commune, un nom, une famille."
+  },
+  {
+   "m": "5:25",
+   "texte": "L'ironie. Quel nom le décret écarte-t-il, parce qu'il est trop répandu ? De la Cruz. Quel nom est le plus fréquent dans une base de 20 millions de Philippins, relevée de 2008 à 2010 ? De la Cruz. Mais il ne fait que 0,32 %. Partie payante : le livre a échoué sur un nom, et réussi sur la diversité. En moyenne, près de 6 000 noms par commune étudiée."
+  },
+  {
+   "m": "6:30",
+   "texte": "La vraie cause, à 71 %. Une porte s'ouvre… sur un percepteur. Le texte parle d'impôts, de travaux obligatoires, de déplacements non autorisés, de contribuables cachés. Changer de nom après l'inscription : huit jours de prison au moins, ou trois pesos. Phrase clé : « Ce nom ne servait pas à dire qui tu es. Il servait à te retrouver. » Et le plan rate en partie : l'éditeur du livre, Domingo Abella, écrit que la liste d'impôts complète a largement échoué."
+  },
+  {
+   "m": "7:25",
+   "texte": "Et la France ? Silence. Loi du 23 mars 1882, Algérie. La France impose un nom de famille à toute la population musulmane. L'historien Mostefa Lacheraf décrit des villages entiers classés par ordre alphabétique, de A à Z. Une lettre, un village : la même idée, trente-trois ans plus tard, en français. Voilà pourquoi cette histoire est aussi dans des papiers de famille en France. Limite dite à voix haute : on ne sait pas combien de villages, et rien ne prouve que la France a copié l'Espagne."
+  },
+  {
+   "m": "8:20",
+   "texte": "La limite qui change le sens. Tout n'a pas été imposé : les familles pouvaient garder un nom porté depuis quatre générations, l'application a varié d'une province à l'autre, et beaucoup de Philippins sont aujourd'hui attachés à ce nom. Un nom donné par un bureau peut devenir un vrai nom de famille."
+  },
+  {
+   "m": "8:50",
+   "texte": "Réponse en deux phrases : ils ont un nom en B parce qu'un livre a été partagé par lettres entre les villes ; et on l'a partagé pour compter et retrouver les gens. Retour aux étiquettes du début : la ficelle se détache, le B reste. Question épinglée : « Ton nom de famille : tu sais d'où il vient, ou pas du tout ? » Fin à 9:10, sans annonce."
+  }
+ ],
+ "wow": "De 4:15 à 5:25 : le village qui répond. « De la Cruz ! », huit portes de papier claquent en même temps ; après le livre, une seule. Puis, à 6:30, la même porte s'ouvre sur l'homme aux impôts. Même décor, deuxième sens. Mention obligatoire : « scène simplifiée ».",
+ "sources": [
+  {
+   "nom": "Rappler, élections locales 2025, Bacacay",
+   "url": "https://ph.rappler.com/elections/2025/local-race/albay/bacacay",
+   "prouve": "Page lue et comptée : 11 noms en B sur 18 candidats au conseil (Bermas, Bermundo, Bercasio, Belleza, Bañares deux fois, Berango, Bombales, Buban, Bibal, Belga). Résultats dits partiels et non officiels. Même nom ne veut pas dire même famille"
+  },
+  {
+   "nom": "Rappler, élections locales 2025, Oas",
+   "url": "https://ph.rappler.com/elections/2025/local-race/albay/oas",
+   "prouve": "Page lue et comptée : 8 noms en R sur 20 candidats au conseil"
+  },
+  {
+   "nom": "Transcription ouverte du Catálogo alfabético de apellidos (1849)",
+   "url": "https://github.com/ruzcko/catalogo-1849",
+   "prouve": "Données téléchargées et interrogées : loco p. 76, tonto p. 130, sapo p. 117, lunes p. 78, abril p. 1, estornudo p. 45. Notre calcul : R = 2 578 entrées sur 59 099 (4,4 %), B = 5 334 (9,0 %). Lecture automatique en partie : vérifier chaque mot sur le scan. Licence CC BY 4.0"
+  },
+  {
+   "nom": "Livre virtuel du Catálogo, d'après l'introduction de Domingo Abella (1973)",
+   "url": "https://catalogo-1849.ruzcko.com/",
+   "prouve": "Lu. Albay : alphabet donné ville par ville (p. vii) ; application inégale et échec en grande partie de la liste d'impôts (p. xiii à xv)"
+  },
+  {
+   "nom": "KleioBase, analyse du décret article par article, d'après la traduction d'Abella",
+   "url": "https://kleiobase.com/blog/filipino-surnames-claveria-1849-catalogue",
+   "prouve": "Lu. Raisons, article 2 (par lettres), article 4, article 9 (quatre générations, sauf de la Cruz et de los Santos), article 21 (huit jours de prison ou trois pesos). Source secondaire qui cite le texte"
+  },
+  {
+   "nom": "Fafchamps et Labonne, Do Politicians' Relatives Get Better Jobs?, 2017",
+   "url": "https://web.stanford.edu/~fafchamp/nepotism.pdf",
+   "prouve": "PDF lu, p. 6 et 7. Un nom pour une seule famille par commune ; 5 998 noms en moyenne par commune étudiée ; De La Cruz, premier, 0,32 %"
+  },
+  {
+   "nom": "The FilAm, sur le livre de Todd Sales Lucero (2020)",
+   "url": "https://thefilam.net/archives/36372",
+   "prouve": "Lu. 72 % des noms d'Oas commencent par R. Le livre lui-même n'a pas été lu"
+  },
+  {
+   "nom": "The Freeman, dix faits sur le Catálogo, par Todd Sales Lucero, 2023",
+   "url": "https://www.philstar.com/the-freeman/opinion/2023/11/15/2311623/ten-things-know-about-catalogo",
+   "prouve": "Lu. 141 pages de noms, 53 517 noms sûrs sur environ 60 662, de Aacain à Zurrar"
+  },
+  {
+   "nom": "Filipino Genealogy Project, votre famille a-t-elle adopté son nom ?",
+   "url": "http://www.filipinogenealogy.com/2021/07/did-your-family-adopt-its-surname.html",
+   "prouve": "Lu. Application surtout à partir de mars-juin 1850 ; à Ilocos, 80 à 90 % des familles utilisaient déjà le deuxième nom du père"
+  },
+  {
+   "nom": "Benramdane et Yermeche, Symbolisme, nom propre et oralité, le cas de l'Algérie",
+   "url": "https://www.saso-djazair.com/archives/PUB_MEM_SASO/Z.Benramdane%20&%20Yermeche.pdf",
+   "prouve": "PDF lu, note 16, citation de Lacheraf 1998 p. 160 : « classer des villages entiers selon l'ordre alphabétique […] de A à Z »"
+  },
+  {
+   "nom": "Amorouayach, Synergies Algérie n° 24, 2017",
+   "url": "https://gerflint.fr/Base/Algerie24/amorouayach.pdf",
+   "prouve": "Lu (résumé). La loi du 23 mars 1882 organise un recensement et impose un patronyme à toute la population algérienne"
+  },
+  {
+   "nom": "Wikipédia, État civil indigène d'Algérie",
+   "url": "https://fr.wikipedia.org/wiki/État_civil_indigène_d'Algérie",
+   "prouve": "Lu. Noms commençant par la même lettre dans certains villages, notamment en Kabylie ; personnes « sans nom patronymique »"
+  },
+  {
+   "nom": "IMAGE : couverture du Catálogo, réimpression",
+   "url": "https://commons.wikimedia.org/wiki/File:Catalogo_Alfabetico_de_Apellidos.jpg",
+   "prouve": "Licence lue : domaine public, 2 480 x 3 639 pixels"
+  },
+  {
+   "nom": "IMAGE : portrait de Clavería, musée du Prado",
+   "url": "https://commons.wikimedia.org/wiki/File:El_teniente_general_Narciso_Clavería_y_Zaldúa,_conde_de_Manila_(Museo_del_Prado).jpg",
+   "prouve": "Licence lue : domaine public, 2 032 x 2 897 pixels"
+  },
+  {
+   "nom": "IMAGE : volcan Mayon vu d'Oas, décembre 2025, Ralff Nestor Nacor",
+   "url": "https://commons.wikimedia.org/wiki/File:View_of_Mayon_Volcano_from_Oas,_Albay,_Dec_2025_(2).jpg",
+   "prouve": "Licence lue : CC BY-SA 4.0, 4 033 x 3 036 pixels. Créditer"
+  },
+  {
+   "nom": "IMAGES : Bacacay, mairie, volcan, plage",
+   "url": "https://commons.wikimedia.org/wiki/Category:Bacacay",
+   "prouve": "Catégorie lue, 11 fichiers ; licence de chaque fichier à lire"
+  },
+  {
+   "nom": "VIDÉO : Mixkit, 5 clips des Philippines",
+   "url": "https://mixkit.co/free-stock-video/philippines/",
+   "prouve": "Page lue ; surtout drapeaux et paysages, offre pauvre"
+  }
+ ],
+ "risques": [
+  "LÉGENDE : « nom espagnol, donc ancêtre espagnol ». Fausse comme règle ; cela ne prouve pas non plus l'absence d'ancêtre",
+  "LÉGENDE : « les Philippins n'avaient pas de nom avant 1849 ». Trop simple : à Ilocos, 80 à 90 % des familles avaient presque un nom fixe",
+  "LÉGENDE : « l'Espagne a tout renommé en un jour » ou « tous les noms du livre sont espagnols ». Faux : application lente, noms locaux dans le livre",
+  "LÉGENDE : tableaux « telle ville, telle lettre » sur internet. Seuls Albay en général et Oas (72 %) sont un peu solides ; pour Bacacay, nous avons le bulletin et des commentaires de blog, pas un document de 1849. Dire « tout indique que »",
+  "Onze sur dix-huit : ce sont des candidats, pas la population ; certains peuvent être parents (deux Bañares)",
+  "Ne montrer que des noms de famille, jamais de photo ni de commentaire sur ces candidats réels",
+  "Algérie : sujet douloureux. Phrases courtes, sources à l'écran, pas de blague, pas les noms insultants. Le système par lettres est décrit par Lacheraf ; son étendue est inconnue",
+  "Ne pas dire que la France a copié l'Espagne",
+  "La réponse « par lettres » arrive tôt (0:45) : c'est voulu, le vrai pourquoi (retrouver les gens) attend 6:30. Si la relance de 1:55 est faible, le public part",
+  "Les mots drôles viennent d'une lecture automatique : pas de voix avant contrôle sur le scan"
+ ],
+ "notes": {
+  "clic": 19,
+  "demande": 9,
+  "retention": 16,
+  "originalite": 8,
+  "vie": 9,
+  "faisabilite": 7
+ },
+ "total": 68,
+ "demande": "Relevé du 27 décembre 2026. ANGLE D'ORIGINE, « noms espagnols des Philippins » : beaucoup d'échecs récents, souvent affichés avec un titre français : Phet Productions, 2 197 vues en 8 mois, 4 370 abonnés (https://youtu.be/nrPlfNtiWG0) ; The Halo-Halo Report, 1 834, 9 novembre 2026, 2 550 abonnés (https://youtu.be/8L4ryjT0l1s) ; Dr. Red Panda, 434, 23 juillet 2026, 1 130 abonnés (https://youtu.be/fmAgU7_ZDHc) ; Global Gist Report, 257 (https://youtu.be/LcjjCc56l_c) ; Entre les Lignes, 107, 53 abonnés (https://youtu.be/RomD9oiza14). Sujet voisin en français : La Carte des Mots, l'espagnol aux Philippines, 1 927 en 3 semaines (https://youtu.be/Nx4A5iRgV7k). RÉUSSITES : Philippine Untold, noms et registres de 1849, 62 245 vues, 17 août 2026, 154 abonnés, en anglais (https://youtu.be/nP6kAII9TBM) ; Kirby Araullo, 67 196 en 5 ans, 130 000 abonnés (https://youtu.be/KyVo55NZTGU). La vidéo de History Matters à 1 993 182 vues parle du nom du PAYS, pas des noms des gens : fausse preuve du premier tour (https://youtu.be/IDX1qzIV8NA). FIN ALGÉRIENNE, en français : Le Nom Attribué, 78 740 vues, 9 septembre 2026, 1 300 abonnés (https://youtu.be/UWwkOChQssg) ; ADN INTERDIT, 19 275 (https://youtu.be/secOb1Y7apU) ; Fellag, 1 722 893 en 8 ans (https://youtu.be/nG613e7QOD4) ; mais 598 vues pour une autre vidéo de la même chaîne (https://youtu.be/jza8nNhP-qE). SUGGESTIONS : rien en français pour « pourquoi les philippins » ; « origine des noms de famille algeriens » existe ; « why do filipino have spanish last names » existe en anglais.",
+ "certitude": "PARI. Le sujet philippin seul ne prend pas en français. L'angle de la lettre est neuf dans nos relevés, et la fin algérienne touche un public prouvé, mais personne n'a testé les deux ensemble.",
+ "musique_son": "Bruit de portes et de tampon : le tampon tombe à chaque lettre. Musique légère jusqu'à 6:30, puis presque rien pour l'Algérie : une voix, du papier, un silence d'une seconde.",
+ "critique": {
+  "depart": "1:55 (« l'Espagne voulait des Espagnols »)",
+  "raison": "Je clique par curiosité, le bulletin me surprend. Mais à 1:10 je sais déjà que les villes ont reçu des lettres : il me faut vite une autre question. Les mots drôles me tiennent jusqu'au jeu. Sans l'Algérie, je dis « et alors ? » : c'est loin de moi. Avec elle, j'envoie la vidéo à un ami.",
+  "corrige": "Titre d'origine abandonné. Ouverture par un document de 2025 que chacun peut recompter. Nouvelle question posée dès 1:55 : pourquoi un gouvernement voudrait-il cela ? Percepteur et Algérie gardés pour la fin. Fausse preuve de History Matters retirée. Note baissée de 78 (premier tour) à 68."
+ },
+ "a_verifier": [
+  "Lire l'introduction d'Abella et le décret dans le scan (Google Books dEMvAAAAMAAJ ou FamilySearch) : articles 2, 9, 21 et raisons",
+  "Trouver une source d'origine pour la lettre B à Bacacay ; sinon ouvrir sur Oas et le R (« tant de noms en R »), mieux sourcé",
+  "Lire Lacheraf, Des noms et des lieux, 1998, p. 160, et le texte de la loi de 1882 : Gallica et Cairn nous ont refusé l'accès, le site du CRASC n'était pas joignable",
+  "Contrôler loco, tonto, sapo, lunes, abril et estornudo sur l'image des pages",
+  "Images d'Algérie : aucune licence confirmée ; carte ou registre à trouver, sinon papier à nous",
+  "Droits du scan Google Books et Issuu : le texte de 1849 est du domaine public, l'introduction de 1973 non vérifiée",
+  "Personnes « sans nom patronymique » (SNP) : seconde source avant d'en parler"
+ ]
+}

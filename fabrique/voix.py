@@ -15,7 +15,7 @@ def tts(i, text):
         d = json.load(open(f))
         if d.get('text') == text and d.get('model', 'eleven_multilingual_v2') == MODEL and d.get('voice', VOICE) == VOICE: return d
     body = {"text": text, "model_id": MODEL, "voice_settings": SETTINGS}
-    if MODEL == "eleven_v3": body["language_code"] = "fr"
+    if MODEL in ("eleven_v3", "eleven_v4"): body["language_code"] = "fr"
     else:
         if i > 0: body["previous_text"] = paras[i - 1][-400:]
         if i + 1 < len(paras): body["next_text"] = paras[i + 1][:400]

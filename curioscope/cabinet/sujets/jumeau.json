@@ -1,0 +1,204 @@
+{
+ "cle": "jumeau",
+ "titre": "La France a un jumeau à l'autre bout du monde",
+ "miniature": "Fond : carte de classe en papier clair, mer turquoise #17B3C1, plis visibles, voisins en papier #FFF0CC. Ce qu'on voit en premier : la France découpée dans la carte, immense (45 % de l'image), centrée un peu à droite, bord blanc de 9 px et ombre. Dans le trou, pas de rouge : une vraie photo lumineuse d'une baie verte de la région d'Akaroa, en Nouvelle-Zélande, avec collines, prés et mer. On croit voir la Bretagne. Un liseré rouge #FF3D1F marque l'épaisseur du trou. Étiquette papier penchée de 2 degrés en haut à gauche, encre #0E1B3D, le mot « PAS » en rouge #D92A0F. Deux éléments et un texte, aucun drapeau, aucun visage, aucun signe égal (déjà pris par Fourium). Coin bas droit libre.",
+ "texte_miniature": "PAS EN FRANCE",
+ "note_clic": "7,5/10 : la forme de la France se reconnaît tout de suite et l'étiquette la contredit. Mais sans une photo qui trompe vraiment l'œil, l'effet tombe à 5, et cette photo n'est pas trouvée.",
+ "titres_ecartes": [
+  "Où se cache le jumeau de la France ?",
+  "Le jumeau de la France n'est pas en Europe (écarté : faux si l'on compte l'Espagne, qui a presque tous nos climats)",
+  "On a cherché le jumeau de la France dans 429 000 cases",
+  "Pourquoi il pleut comme à Rennes à 19 000 km d'ici ?",
+  "Quel pays a le même climat que la France ?",
+  "Ce village de Nouvelle-Zélande se prend pour la Bretagne",
+  "La France a failli avoir un jumeau… français",
+  "Ta ville a une jumelle de l'autre côté de la Terre",
+  "Pourquoi la Nouvelle-Zélande ressemble autant à la France ?",
+  "Le pays jumeau de la France est à l'autre bout du monde (écarté : l'Espagne, à côté, a un sosie pour 98 % de la France)",
+  "La France est en train de perdre son jumeau (écarté : fort, mais il faut déjà savoir qu'elle en a un ; gardé pour la fin de la vidéo)"
+ ],
+ "miniatures_ecartees": [
+  "France et Nouvelle-Zélande côte à côte, mêmes zones rouges, « 84 % » : c'est la vraie carte du calcul, mais trop scientifique en petit.",
+  "Photo d'une vraie plaque « Rue Lavaud » devant la mer, « 19 000 KM » : intrigant, mais on ne voit pas la France.",
+  "Une pièce de la France qui vole vers un globe et tombe dans l'océan Pacifique, « ICI ? » : joli, mais on ne sait pas ce que l'on compare.",
+  "Deux photos de prés identiques, séparées par une déchirure, « LAQUELLE EST FRANÇAISE ? » : bon jeu, mais 4 mots longs, illisibles sur téléphone."
+ ],
+ "intro": [
+  {
+   "t": "0:00-0:04",
+   "voix": "Cette côte, ce n'est pas la Bretagne. Elle est à dix-neuf mille kilomètres.",
+   "image": "Vraie vue d'une baie verte de la péninsule de Banks. Même cadre que la miniature : la forme de la France se découpe autour. Aucune légende tant que la voix n'a pas dit « pas »."
+  },
+  {
+   "t": "0:04-0:10",
+   "voix": "Température moyenne de la France : dix degrés cinq. Et de ce pays-là ? Dix degrés cinq !",
+   "image": "Le vrai fichier de l'université d'East Anglia dès 0:04, puis notre résultat, deux nombres identiques entourés avant 0:06. Étiquette : « moyennes 1961-1990, calcul CurioScope ». Le nom du pays est caché par un papier."
+  },
+  {
+   "t": "0:10-0:15",
+   "voix": "Alors, la France a-t-elle vraiment un jumeau à l'autre bout du monde ?",
+   "image": "Le trou en forme de France sur la carte papier. La pièce manque. Silence de 0,6 s."
+  },
+  {
+   "t": "0:15-0:22",
+   "voix": "Pour le savoir, on a comparé son climat à plus de quatre cent mille morceaux de Terre, hors d'Europe.",
+   "image": "Un balayage traverse la carte. Les cases s'éteignent par milliers. Compteur : 429 085 cases."
+  },
+  {
+   "t": "0:22-0:30",
+   "voix": "Il en reste moins d'un pour cent. Dedans, un village aux rues françaises. Et une mauvaise surprise : ce jumeau est en train de nous quitter.",
+   "image": "Quelques taches rouges restent. Plongée vers l'une d'elles, vraie plaque « Rue Lavaud ». Sur « nous quitter », la pièce rouge glisse et s'éloigne du trou."
+  }
+ ],
+ "plan": [
+  {
+   "m": "0:30",
+   "texte": "La règle du jeu, en 25 s. La Terre est découpée en cases d'environ 18 km. Pour chacune : température et pluie de chaque mois, soleil, écart entre le jour et la nuit. En dessous de la ligne de l'équateur, on décale de six mois. Une case est « française » si elle ressemble à au moins une case de France. Montrer le vrai fichier. Écrire « climat de 1961 à 1990 » dès cette étape."
+  },
+  {
+   "m": "1:10",
+   "texte": "On écarte l'Europe, et on dit pourquoi : l'Espagne contient à elle seule un sosie pour 98 % de la France. Trop facile, c'est la voisine. Wow n° 1 : hors d'Europe, 99,3 % des terres s'éteignent d'un coup."
+  },
+  {
+   "m": "2:00",
+   "texte": "Faux jumeau : Pigüé, en Argentine. En octobre 1884, au moins 165 Aveyronnais quittent leur région et traversent l'Atlantique. Ils y fondent une ville où quelques anciens parlent encore occitan (article de 2019). Mais le climat ? Moyenne de 14 degrés contre 10,2 à Rodez. Jumeau de cœur, pas de climat."
+  },
+  {
+   "m": "2:50",
+   "texte": "Les sosies de villes : Marseille trouve le sien en Turquie, près de Samsun, sur la mer Noire. 13,4 degrés contre 13,2, et 654 mm de pluie contre 671. Bordeaux ? Au nord de Melbourne. Rodez ? Au pied des montagnes Neigeuses, en Australie. Le spectateur cherche sa ville : tableau de 8 villes, une ligne à la fois."
+  },
+  {
+   "m": "3:50",
+   "texte": "Premier résultat du match : avec la température et la pluie seulement, l'Australie gagne nettement. 87 % de la France y trouve un sosie, contre 61 % en Nouvelle-Zélande. On pose la pièce… elle n'entre pas. Globi : « Et la nuit, il y fait froid pareil ? »"
+  },
+  {
+   "m": "4:40",
+   "texte": "Le renversement : on ajoute le soleil et l'écart entre le jour et la nuit. L'Australie passe à 81 %, la Nouvelle-Zélande à 84 %. Match nul, ou presque : le dire. Le vrai départage, c'est la question inverse : quelle part du pays ressemble à la France ? Australie 4 %, Nouvelle-Zélande 38 %. Un jumeau, ça doit marcher dans les deux sens. Le jumeau est trouvé."
+  },
+  {
+   "m": "5:40",
+   "texte": "Wow n° 1 bis : la carte apparaît, la France se colorie morceau par morceau. Brest, Rennes, Paris, Lille, Bordeaux, Toulouse ont un sosie là-bas. Restent en papier : l'Alsace, Lyon, Nice, Marseille, la Corse. Exemple montré ligne par ligne : près de Saint-Malo, 11,4 degrés et 786 mm de pluie ; au-dessus de la baie d'Akaroa, 11,4 degrés et 764 mm. L'été est quand même plus frais là-bas : 16 degrés contre 17,5 au mois le plus chaud."
+  },
+  {
+   "m": "6:30",
+   "texte": "Le coup de théâtre de l'histoire : cette baie d'Akaroa a failli devenir française. En mars 1840, une soixantaine d'émigrants, surtout des Français et quelques Allemands, partent de Rochefort. La Grande-Bretagne proclame sa souveraineté pendant leur voyage. En août, ils débarquent : le drapeau britannique flotte déjà. Ils s'installent quand même. Une directrice de musée prévient : la « course » entre les deux marines est très exagérée. Ne pas la raconter comme un fait."
+  },
+  {
+   "m": "7:30",
+   "texte": "La contre-preuve honnête : les noms de rues en français ? Un journal local raconte qu'ils viennent d'une campagne touristique des années 1960 ! En revanche, la petite maison Langlois-Eteveneaux, des années 1840, est bien un reste de cette histoire. On montre l'article et la maison."
+  },
+  {
+   "m": "8:10",
+   "texte": "Pourquoi si pareil ? Akaroa est à 43,8 degrés sud, presque la latitude d'Avignon au nord. Pourtant, elle a la température moyenne de Saint-Malo. L'agence néo-zélandaise du climat décrit des hivers assez doux sur cette presqu'île, et le rôle de la mer sur la côte. Fil jaune sur la même latitude des deux côtés du globe."
+  },
+  {
+   "m": "8:50",
+   "texte": "Wow n° 2, le vrai twist : on refait le calcul avec le climat de 1991 à 2020. La France a pris environ 1,1 degré. La part de France qui a un sosie en Nouvelle-Zélande tombe de 84 % à 56 %. Dijon et Toulouse décrochent, Lille est juste à la limite. Et la Turquie passe devant sur ce chiffre : 64 %. Dans les deux sens, la Nouvelle-Zélande reste première. Globi regarde la pièce s'éloigner. Silence."
+  },
+  {
+   "m": "9:50",
+   "texte": "La réponse : oui, la France a un jumeau de climat, hors d'Europe, à dix-neuf mille kilomètres. Mais ils se ressemblent de moins en moins. La pièce entre dans le trou… et il reste un vide sur le bord est. Limites à l'écran : nos seuils sont un choix, et une règle très stricte change le gagnant. Question : écris ta ville, on te donne sa jumelle. Phrase isolée vers une autre vidéo de carte, écran de fin de 10 s."
+  }
+ ],
+ "wow": "Deux cartes de France, le même calcul, à trente ans d'écart (8:50). À gauche, 84 % de rouge ; on tourne la page ; à droite, 56 % : l'est et une partie du sud redeviennent papier, case par case, avec un petit bruit de déchirure. Données et essai faits par le vérificateur : cab/rendus/calcul_jumeau/essai_jumeau_hier_aujourdhui.png, code dans verif_delta_1991_2020.py et verif_villes_hier_aujourdhui.py. À recoder en papier avec d3-geo.",
+ "sources": [
+  {
+   "nom": "Climatic Research Unit, université d'East Anglia, CRU CL 2.0 (moyennes 1961-1990)",
+   "url": "https://crudata.uea.ac.uk/cru/data/hrg/tmc/",
+   "prouve": "Température, pluie, soleil, écart jour-nuit pour 566 000 cases. Téléchargé, calcul fait. Licence ODbL, attribution et partage à l'identique, écrite sur la page générale https://crudata.uea.ac.uk/cru/data/hrg/"
+  },
+  {
+   "nom": "New, Lister, Hulme et Makin, Climate Research, 2002, vol. 21",
+   "url": "https://crudata.uea.ac.uk/cru/data/hrg/tmc/readme.txt",
+   "prouve": "Méthode et période des données (moyennes centrées sur 1961-1990). Le fichier lui-même écrit « 2000, vol. 21 » : ouvrir le PDF pour l'année exacte avant de la citer."
+  },
+  {
+   "nom": "Natural Earth, contours des pays",
+   "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+   "prouve": "Donne le pays de chaque case et le dessin des cartes. Domaine public. Seule, elle ne permet que la forme et la taille, pas le climat."
+  },
+  {
+   "nom": "Beck et al. 2023, cartes de climat Köppen-Geiger",
+   "url": "https://www.gloh2o.org/koppen/",
+   "prouve": "Autre contre-vérification possible (1991-2020), licence CC BY 4.0 lue. Téléchargement refusé aujourd'hui, donc pas faite."
+  },
+  {
+   "nom": "Wikipédia (anglais), Akaroa",
+   "url": "https://en.wikipedia.org/wiki/Akaroa",
+   "prouve": "Départ de Rochefort le 9 mars 1840 (une autre page Wikipédia dit le 8), souveraineté proclamée le 21 mai, maison Langlois-Eteveneaux. À recouper."
+  },
+  {
+   "nom": "Otago Daily Times, Akaroa's French connection",
+   "url": "https://www.odt.co.nz/star-news/star-lifestyle/akaroas-french-connection",
+   "prouve": "Directrice du musée d'Akaroa : 63 colons, surtout français avec quelques Allemands ; « course » exagérée ; noms de rues issus d'une promotion touristique des années 1960 ; drapeau britannique à l'arrivée. Lu."
+  },
+  {
+   "nom": "Wikipédia (anglais), Pigüé",
+   "url": "https://en.wikipedia.org/wiki/Pig%C3%BC%C3%A9",
+   "prouve": "165 émigrants de l'Aveyron, départ de Rodez le 23 octobre 1884, fondation le 4 décembre."
+  },
+  {
+   "nom": "Connexion France, 23 janvier 2019",
+   "url": "https://www.connexionfrance.com/magazine/argentine-town-created-by-aveyron-adventurers/482276",
+   "prouve": "Recoupe Pigüé et l'occitan. Donne 180 personnes : dire « environ 165 »."
+  },
+  {
+   "nom": "Climatic Research Unit, CRU TS 4.10 (1961-2020, mois par mois)",
+   "url": "https://crudata.uea.ac.uk/cru/data/hrg/cru_ts_4.10/",
+   "prouve": "Permet de refaire le calcul pour 1991-2020 : on ajoute au fichier d'origine l'écart entre les deux périodes. Même licence ODbL. Téléchargé, calcul fait."
+  },
+  {
+   "nom": "Heritage New Zealand, lieu du débarquement d'Akaroa",
+   "url": "https://www.heritage.org.nz/the-list/details/7330",
+   "prouve": "Drapeau britannique hissé le 11 août 1840, 57 colons français débarqués le 19 août. Lu. Source officielle, à préférer à Wikipédia."
+  },
+  {
+   "nom": "NIWA, climat de la région de Canterbury",
+   "url": "https://niwa.co.nz/climate-and-weather/regional-climatologies/canterbury",
+   "prouve": "Péninsule de Banks : hivers assez doux, pluies plutôt fortes avec un maximum en hiver. Lu."
+  },
+  {
+   "nom": "NIWA, rapport complet sur Canterbury (2e édition)",
+   "url": "https://webstatic.niwa.co.nz/static/web/canterbury_climatology_second_ed_niwa.pdf",
+   "prouve": "Rôle modérateur de la mer sur la côte. Pluie mesurée à Akaroa : 969 mm par an (1981-2010)."
+  }
+ ],
+ "risques": [
+  "Ne pas utiliser WorldClim, pourtant plus connu : sa licence interdit l'usage commercial sans accord.",
+  "Le gagnant dépend de la règle. Réglage choisi (2 degrés, 25 mm, 4 degrés d'écart jour-nuit, 16 points de soleil), 1961-1990 : Nouvelle-Zélande 84 %, Australie 81 %, États-Unis 53 %, Turquie 46 %. Réglage strict : Australie 21 %, États-Unis 15 %, Nouvelle-Zélande 14 %. Dans les deux sens à la fois, la Nouvelle-Zélande gagne sur 7 des 8 réglages testés pour 1961-1990 ; la Turquie gagne le plus strict. À dire dans la vidéo.",
+  "Le titre veut dire jumeau de climat, hors d'Europe : à préciser avant 0:45, sinon il devient trompeur.",
+  "Le thème du jumeau de forme est saturé : au moins 8 vidéos en 5 jours. Ne jamais comparer les formes.",
+  "Avec le climat de 1991-2020, le résultat faiblit : 56 % pour la Nouvelle-Zélande, 64 % pour la Turquie, 40 % pour l'Australie. Dans les deux sens, la Nouvelle-Zélande reste première au réglage choisi, mais la Turquie passe devant quand on serre la règle. C'est devenu le twist : ne surtout pas le cacher.",
+  "Photo d'Akaroa : trouver une image libre qui ressemble vraiment à la Bretagne. Non cherchée, Commons nous a limités.",
+  "ODbL : créditer l'université et publier notre tableau de résultats sous la même licence.",
+  "Une recherche de jumeau de plus en février peut sembler usée : une autre équipe du cabinet conseille de le remplacer le 24 février. Le climat et le twist sont la seule vraie défense."
+ ],
+ "notes": {
+  "clic": 22,
+  "demande": 12,
+  "retention": 17,
+  "originalite": 9,
+  "vie": 8,
+  "faisabilite": 7
+ },
+ "total": 75,
+ "demande": "Fourium, 2 250 abonnés, « Every Country Has a Secret Twin! » (en anglais, titre traduit par YouTube) : 713 034 vues en 4 jours, sur les formes (https://youtu.be/J56b8EX2KJ8). En français, « Le Québec a un jumeau en Europe » : seulement 1 076 vues, chaîne de 92 abonnés (https://youtu.be/TYglW6uy8DU). Le climat de la France attire : LIMIT, « Pourquoi la France se réchauffe plus vite que le reste du monde ? », 225 579 vues en 5 mois (https://youtu.be/fNGJvVPZPWc). Relevé du 27 décembre 2026.",
+ "certitude": "pari : le mot jumeau attire pour des formes, le climat attire en français, mais personne n'a prouvé que les deux ensemble attirent.",
+ "musique_son": "Mer et vent sans musique jusqu'à 0:10, musique d'enquête pendant le tri des cases, un petit tic de papier par case allumée, puis un clac net et 0,5 s de silence quand la pièce entre dans le trou.",
+ "critique": {
+  "depart": "0:18 dans l'ancienne version ; probablement 3:50 dans la nouvelle",
+  "raison": "Ancienne : on me montre une ville (Rennes), puis un calcul ; je ne vois pas ce que je risque ou ce que je gagne. Nouvelle : je reste pour le nom du pays et pour « il nous quitte ». Le match des pourcentages (3:50 à 5:40) est le passage le plus aride : deux nombres à l'écran au maximum. À Dakar, une ville française ne me parle pas : prévoir au moins une ligne « et Dakar ? » dans le commentaire épinglé.",
+  "corrige": "Preuve plus simple : la France et la Nouvelle-Zélande, 10,5 degrés chacune (1961-1990). Retiré : « deux courbes presque collées » pour Rennes et Akaroa, faux (5,2 à 18,4 degrés contre 6,7 à 15,9). Calcul refait avec 1991-2020 : 84 % devient 56 %, et cela donne un vrai twist. Corrigés : « quelques semaines » de retard (presque trois mois entre le 21 mai et le débarquement), les colons pas tous français, la « course » exagérée, les noms de rues."
+ },
+ "a_verifier": [
+  "Réchauffement : notre calcul donne +1,1 degré pour la France et seulement +0,15 pour la Nouvelle-Zélande entre 1961-1990 et 1991-2020. Le second chiffre paraît faible : le comparer à la série officielle néo-zélandaise avant de le dire. Vérifier le premier avec Météo-France.",
+  "Faire relire la méthode par une personne qui connaît le climat, ou dire clairement « notre calcul, nos seuils ».",
+  "Pluie : le fichier donne 764 mm au-dessus d'Akaroa, la station officielle 969 mm (1981-2010). Une case de 18 km n'est pas le village : le dire, ou ne pas parler de pluie.",
+  "Photo libre d'une baie d'Akaroa qui ressemble à la Bretagne : non trouvée. Commons nous a limités (429) et Openverse n'a pas répondu. Sans elle, changer de miniature.",
+  "Vraie photo libre de la plaque « Rue Lavaud » et de la maison Langlois-Eteveneaux.",
+  "Nombre de colons : 57 (Heritage New Zealand), 59 (Te Ara, vu seulement dans un résumé de recherche) ou 63. Dire « une soixantaine ».",
+  "Date du 21 mai 1840 : lue seulement sur Wikipédia. Te Ara nous a refusés (403).",
+  "Pigüé : 165 ou 180 personnes selon les sources.",
+  "Licence ODbL : créditer l'université et publier notre tableau de résultats sous la même licence."
+ ]
+}

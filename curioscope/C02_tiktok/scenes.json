@@ -1,0 +1,1936 @@
+{
+ "accent": [
+  255,
+  210,
+  63
+ ],
+ "fond": [
+  16,
+  38,
+  74
+ ],
+ "rendu": {
+  "sat": 1.08,
+  "con": 1.05,
+  "bri": 1.0
+ },
+ "vignette": 90,
+ "grain": 0.02,
+ "fondu": 0.3,
+ "musique": {
+  "serie": 2,
+  "plan": [
+   [
+    0,
+    "tension"
+   ],
+   [
+    "s15",
+    "enquete"
+   ],
+   [
+    "s47",
+    "tension"
+   ],
+   [
+    "s70",
+    "enquete"
+   ],
+   [
+    "s83",
+    "conclusion"
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "start": "s0",
+   "type": "video",
+   "src": "assets/u_femme.mp4",
+   "debut": 1,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s0/w:TikTok",
+     "text": "TikTok en Chine ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 96,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s1",
+   "type": "doc",
+   "src": "assets/d_snopes0.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.35,
+   "entourer": "s1+0.15",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s1+0.15",
+     "text": "« introuvable dans le magasin d’applications chinois »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Snopes, 23 mars 2023"
+    }
+   ]
+  },
+  {
+   "start": "s2",
+   "type": "video",
+   "src": "assets/m31061.mp4",
+   "debut": 0,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s2/w:chinoise",
+     "text": "Une entreprise chinoise",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s3",
+   "type": "video",
+   "src": "assets/m30977.mp4",
+   "assombrir": 0.35,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s3",
+     "text": "Pourquoi les Chinois ne l’ont pas ?",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 86,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s4",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "telephones",
+     "at": "s4",
+     "items": [
+      {
+       "x": 560,
+       "at": "s4",
+       "label": "Toi",
+       "couleur": [
+        37,
+        220,
+        225
+       ],
+       "clips": [
+        [
+         "s4",
+         "assets/m42315.mp4",
+         1
+        ]
+       ]
+      },
+      {
+       "x": 1360,
+       "at": "s5",
+       "label": "En Chine",
+       "couleur": [
+        255,
+        86,
+        96
+       ],
+       "clips": [
+        [
+         "s5",
+         "assets/u_femme_v.mp4",
+         5
+        ]
+       ],
+       "eteint": "s8/w:vingt-deux",
+       "heure": "22:00"
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "at": "s5",
+     "text": "≠",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 200,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s9",
+   "type": "video",
+   "src": "assets/m22760.mp4",
+   "assombrir": 0.45,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s9+0.2",
+     "text": "Recherche bloquée",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 110,
+     "color": [
+      255,
+      86,
+      96
+     ],
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s10",
+   "type": "video",
+   "src": "assets/m12741.mp4",
+   "assombrir": 0.25,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s10/w:troisième",
+     "text": "Un 3e TikTok ?",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s12",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s12+0.05",
+     "pos": [
+      560,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s13",
+     "pos": [
+      1340,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "texte",
+     "at": "s12+0.1",
+     "text": "Lou",
+     "pos": [
+      560,
+      150
+     ],
+     "size": 70,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s13",
+     "text": "Globi",
+     "pos": [
+      1340,
+      300
+     ],
+     "size": 70,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s15",
+   "type": "photo",
+   "src": "assets/carte_douyin.png",
+   "impact": true,
+   "zoom": [
+    1.0,
+    1.9
+   ],
+   "centre": [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.75,
+     0.37
+    ]
+   ],
+   "sat": 1.1,
+   "bri": 1.1,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s15+0.2",
+     "kicker": "Septembre 2016",
+     "title": "Tout commence à Pékin"
+    }
+   ]
+  },
+  {
+   "start": "s16/w:lance",
+   "type": "video",
+   "src": "assets/m11433.mp4",
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s17",
+     "text": "Douyin",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 170,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s18",
+   "type": "video",
+   "src": "assets/m28609.mp4",
+   "assombrir": 0.45,
+   "elements": [
+    {
+     "type": "compteur",
+     "at": "s18/w:atteint",
+     "value": 100,
+     "suffix": " millions",
+     "pos": [
+      960,
+      500
+     ],
+     "size": 190,
+     "color": "ambre"
+    },
+    {
+     "type": "texte",
+     "at": "s18/w:millions",
+     "text": "d’utilisateurs en un an",
+     "pos": [
+      960,
+      660
+     ],
+     "size": 64,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s19",
+   "type": "doc",
+   "src": "assets/d_wk2.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.3,
+   "entourer": "s20",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s20",
+     "text": "« La Chine, c’est seulement un cinquième des internautes »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Citation de Zhang Yiming, fondateur de ByteDance (Wikipédia, article TikTok)"
+    }
+   ]
+  },
+  {
+   "start": "s21",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "repartition",
+     "at": "s21",
+     "kicker": "À l’époque",
+     "title": "Les internautes du monde",
+     "total": 5,
+     "unit": " sur 5",
+     "items": [
+      {
+       "label": "En Chine : Douyin (2016)",
+       "value": 1,
+       "at": "s21+0.3",
+       "color": [
+        255,
+        86,
+        96
+       ]
+      },
+      {
+       "label": "Ailleurs : TikTok (2017)",
+       "value": 4,
+       "at": "s21/w:deux",
+       "color": [
+        37,
+        220,
+        225
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s22",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "telephones",
+     "at": "s22",
+     "items": [
+      {
+       "x": 960,
+       "at": "s22",
+       "label": "TikTok",
+       "couleur": [
+        37,
+        220,
+        225
+       ],
+       "clips": [
+        [
+         "s22",
+         "assets/m42308.mp4",
+         3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s22+0.3",
+     "pos": [
+      1500,
+      900
+     ],
+     "hauteur": 420,
+     "phase": 1.3,
+     "content": true
+    }
+   ]
+  },
+  {
+   "start": "s24",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s24",
+     "kicker": "Deux frères",
+     "title": "Qui est né le premier ?",
+     "colonnes": [
+      "Application",
+      "Naissance",
+      "Pour qui ?"
+     ],
+     "premiere": 0.34,
+     "lignes": [
+      {
+       "cells": [
+        "Douyin, l’aîné",
+        "septembre 2016",
+        "la Chine"
+       ],
+       "at": "s24/w:Douyin",
+       "fort": true
+      },
+      {
+       "cells": [
+        "TikTok, le petit frère",
+        "septembre 2017",
+        "l’étranger"
+       ],
+       "at": "s24/w:TikTok"
+      }
+     ],
+     "y": 470,
+     "hauteur": 130
+    }
+   ]
+  },
+  {
+   "start": "s25",
+   "type": "doc",
+   "src": "assets/d_cl1.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s26",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s26",
+     "text": "Une version différente, « pour les marchés hors de Chine »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Citizen Lab, université de Toronto, mars 2021"
+    }
+   ]
+  },
+  {
+   "start": "s27",
+   "type": "video",
+   "src": "assets/m34478.mp4",
+   "debut": 3,
+   "elements": []
+  },
+  {
+   "start": "s27/w:Chinoise",
+   "type": "video",
+   "src": "assets/u_femme.mp4",
+   "debut": 9,
+   "elements": []
+  },
+  {
+   "start": "s28",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "telephones",
+     "at": "s28",
+     "items": [
+      {
+       "x": 560,
+       "at": "s28",
+       "label": "TikTok",
+       "couleur": [
+        37,
+        220,
+        225
+       ],
+       "clips": [
+        [
+         "s28",
+         "assets/m42315.mp4",
+         7
+        ]
+       ]
+      },
+      {
+       "x": 1360,
+       "at": "s28",
+       "label": "Douyin",
+       "couleur": [
+        255,
+        86,
+        96
+       ],
+       "clips": [
+        [
+         "s28",
+         "assets/m28611.mp4",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "at": "s28/w:deux#2",
+     "text": "2",
+     "pos": [
+      960,
+      480
+     ],
+     "size": 200,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s28/w:mondes",
+     "text": "mondes",
+     "pos": [
+      960,
+      640
+     ],
+     "size": 70,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s29",
+   "type": "video",
+   "src": "assets/m4891.mp4",
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s29+0.3",
+     "kicker": "La vraie question",
+     "title": "Pourquoi pas une seule application ?"
+    }
+   ]
+  },
+  {
+   "start": "s30",
+   "type": "video",
+   "src": "assets/m13312.mp4",
+   "debut": 2,
+   "assombrir": 0.4,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s30/w:interdit",
+     "text": "TikTok interdit ?",
+     "pos": [
+      960,
+      500
+     ],
+     "size": 110,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s32",
+     "text": "Pas prouvé.",
+     "pos": [
+      960,
+      660
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s33",
+   "type": "doc",
+   "src": "assets/d_snopes.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s33/w:aucune",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s33/w:aucune",
+     "text": "« aucune preuve officielle » que la Chine ait interdit TikTok",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Snopes, 23 mars 2023"
+    }
+   ]
+  },
+  {
+   "start": "s34",
+   "type": "doc",
+   "src": "assets/d_tiktok_titre.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : TikTok, 17 avril 2023"
+    }
+   ]
+  },
+  {
+   "start": "s34/w:application",
+   "type": "doc",
+   "src": "assets/d_tiktok.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s34/w:application+0.6",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s34/w:application+0.6",
+     "text": "« TikTok, qui n’est pas disponible en Chine continentale »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : TikTok, 17 avril 2023"
+    }
+   ]
+  },
+  {
+   "start": "s35",
+   "type": "video",
+   "src": "assets/m31010.mp4",
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s35/w:loi",
+     "text": "La loi",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 180,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s36",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "etapes",
+     "at": "s36",
+     "y": 330,
+     "items": [
+      {
+       "text": "Un utilisateur publie une vidéo",
+       "at": "s36+0.2",
+       "n": "1"
+      },
+      {
+       "text": "L’application est responsable",
+       "at": "s36/w:responsable",
+       "n": "2"
+      },
+      {
+       "text": "Elle doit filtrer et retirer",
+       "at": "s37/w:filtrer",
+       "n": "3"
+      }
+     ]
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s36+0.3",
+     "pos": [
+      1560,
+      780
+     ],
+     "hauteur": 420,
+     "phase": 1.3
+    }
+   ]
+  },
+  {
+   "start": "s38",
+   "type": "doc",
+   "src": "assets/d_fh.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s38+0.3",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s38+0.3",
+     "text": "Presque tous les grands réseaux étrangers sont bloqués",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Freedom House, Freedom on the Net 2024"
+    }
+   ]
+  },
+  {
+   "start": "s39",
+   "type": "video",
+   "src": "assets/m31510.mp4",
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s39/w:seule",
+     "text": "1 application pour la planète ?",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 92,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s40",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s40",
+     "kicker": "Le dilemme",
+     "title": "Avec une seule application",
+     "colonnes": [
+      "Choix",
+      "Conséquence"
+     ],
+     "premiere": 0.45,
+     "lignes": [
+      {
+       "cells": [
+        "Règles chinoises",
+        "pour tout le monde"
+       ],
+       "at": "s40/w:règles"
+      },
+      {
+       "cells": [
+        "Règles d’ailleurs",
+        "fermée en Chine"
+       ],
+       "at": "s40/w:porte"
+      },
+      {
+       "cells": [
+        "Deux applications",
+        "chacun ses règles"
+       ],
+       "at": "s41",
+       "fort": true
+      }
+     ],
+     "y": 450,
+     "hauteur": 130
+    }
+   ]
+  },
+  {
+   "start": "s42",
+   "type": "doc",
+   "src": "assets/d_cl2_titre.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Citizen Lab, université de Toronto, mars 2021"
+    }
+   ]
+  },
+  {
+   "start": "s43/w:tapé",
+   "type": "doc",
+   "src": "assets/d_cl2.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.2,
+   "entourer": "s44",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s44",
+     "text": "Douyin bloque certains mots, TikTok « aucun de ceux testés »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Citizen Lab, université de Toronto, mars 2021"
+    }
+   ]
+  },
+  {
+   "start": "s45",
+   "type": "video",
+   "src": "assets/m7863.mp4",
+   "assombrir": 0.5,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s45",
+     "text": "Mots testés, bloqués sur TikTok",
+     "pos": [
+      960,
+      420
+     ],
+     "size": 66,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s46",
+     "text": "0",
+     "pos": [
+      960,
+      610
+     ],
+     "size": 240,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s47",
+   "type": "video",
+   "src": "assets/m35954.mp4",
+   "impact": true,
+   "debut": 6,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s47+0.3",
+     "kicker": "La grande différence",
+     "title": "Les enfants"
+    }
+   ]
+  },
+  {
+   "start": "s48",
+   "type": "video",
+   "src": "assets/u_shanghai.mp4",
+   "debut": 2,
+   "assombrir": 0.15,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s48/w:treize",
+     "text": "Tu as 13 ans",
+     "pos": [
+      960,
+      480
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s48/w:Shanghai",
+     "text": "à Shanghai",
+     "pos": [
+      960,
+      630
+     ],
+     "size": 90,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s49",
+   "type": "doc",
+   "src": "assets/d_mit4.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s49/w:mode",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s49/w:mode",
+     "text": "« mode adolescent obligatoire avant 14 ans » (2021)",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : MIT Technology Review, 8 mars 2023"
+    }
+   ]
+  },
+  {
+   "start": "s50",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "telephones",
+     "at": "s50",
+     "items": [
+      {
+       "x": 520,
+       "at": "s50",
+       "label": "Douyin, 13 ans",
+       "couleur": [
+        255,
+        86,
+        96
+       ],
+       "clips": [
+        [
+         "s50",
+         "assets/m4719.mp4",
+         2
+        ]
+       ],
+       "eteint": "s51/w:vingt-deux",
+       "heure": "22:00"
+      }
+     ]
+    },
+    {
+     "type": "compteur",
+     "at": "s50/w:quarante",
+     "value": 40,
+     "suffix": " min",
+     "pos": [
+      1330,
+      400
+     ],
+     "size": 210,
+     "color": "ambre"
+    },
+    {
+     "type": "texte",
+     "at": "s50/w:jour",
+     "text": "par jour",
+     "pos": [
+      1330,
+      545
+     ],
+     "size": 70,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s51/w:vingt-deux",
+     "text": "Coupé de 22 h à 6 h",
+     "pos": [
+      1330,
+      740
+     ],
+     "size": 78,
+     "color": [
+      255,
+      86,
+      96
+     ],
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s53",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "telephones",
+     "at": "s53",
+     "items": [
+      {
+       "x": 520,
+       "at": "s53",
+       "label": "Mode jeunesse",
+       "couleur": [
+        255,
+        86,
+        96
+       ],
+       "clips": [
+        [
+         "s53",
+         "assets/m4719.mp4",
+         6
+        ],
+        [
+         "s54/w:expositions",
+         "assets/m31010.mp4",
+         2
+        ],
+        [
+         "s54/w:lhistoire",
+         "assets/m28612.mp4",
+         1
+        ],
+        [
+         "s54/w:beaux",
+         "assets/m20806.mp4",
+         0
+        ],
+        [
+         "s55/w:farces",
+         "assets/m42308.mp4",
+         9
+        ]
+       ],
+       "barre": "s55/w:écartées"
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "at": "s54/w:expériences",
+     "text": "Expériences",
+     "pos": [
+      1330,
+      330
+     ],
+     "size": 76,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s54/w:expositions",
+     "text": "Expositions",
+     "pos": [
+      1330,
+      460
+     ],
+     "size": 76,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s54/w:lhistoire",
+     "text": "Histoire",
+     "pos": [
+      1330,
+      590
+     ],
+     "size": 76,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s54/w:paysages",
+     "text": "Paysages",
+     "pos": [
+      1330,
+      720
+     ],
+     "size": 76,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s55/w:farces",
+     "text": "Farces ✗",
+     "pos": [
+      1330,
+      850
+     ],
+     "size": 76,
+     "color": [
+      255,
+      86,
+      96
+     ],
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s56",
+   "type": "video",
+   "src": "assets/m39789.mp4",
+   "debut": 3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s56",
+     "text": "Et toi ?",
+     "pos": [
+      420,
+      300
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s57",
+   "type": "doc",
+   "src": "assets/d_aide.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s57/w:limite",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s57/w:limite",
+     "text": "13 à 17 ans : 1 heure, réglée par défaut",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : centre d’aide de TikTok, consulté le 25 décembre 2026"
+    }
+   ]
+  },
+  {
+   "start": "s58",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s58",
+     "kicker": "Comparaison",
+     "title": "La limite chez les plus jeunes",
+     "colonnes": [
+      "",
+      "Douyin (moins de 14 ans)",
+      "TikTok (13 à 17 ans)"
+     ],
+     "premiere": 0.24,
+     "lignes": [
+      {
+       "cells": [
+        "Par jour",
+        "40 minutes",
+        "1 heure"
+       ],
+       "at": "s58+0.1"
+      },
+      {
+       "cells": [
+        "Nuit",
+        "coupé 22 h - 6 h",
+        "pas de coupure"
+       ],
+       "at": "s58+0.5"
+      },
+      {
+       "cells": [
+        "On peut l’enlever ?",
+        "non",
+        "oui"
+       ],
+       "at": "s58/w:lenlever",
+       "fort": true
+      }
+     ],
+     "y": 470,
+     "hauteur": 120
+    }
+   ]
+  },
+  {
+   "start": "s59",
+   "type": "doc",
+   "src": "assets/d_sd1_titre.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Siècle Digital, 20 septembre 2021"
+    }
+   ]
+  },
+  {
+   "start": "s60",
+   "type": "video",
+   "src": "assets/m47002.mp4",
+   "debut": 8,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s60/w:parents",
+     "text": "Le téléphone des parents…",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s61",
+   "type": "video",
+   "src": "assets/m31029.mp4",
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s61+0.3",
+     "kicker": "La théorie",
+     "title": "Des épinards pour eux, l’opium pour nous ?"
+    }
+   ]
+  },
+  {
+   "start": "s61/w:épinards",
+   "type": "doc",
+   "src": "assets/d_mit1.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s61/w:lopium",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s61/w:lopium",
+     "text": "« la version épinards » chez eux, « la version opium » pour le monde",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Tristan Harris, cité par MIT Technology Review, 8 mars 2023"
+    }
+   ]
+  },
+  {
+   "start": "s62/w:ancien",
+   "type": "video",
+   "src": "assets/m43385.mp4",
+   "debut": 1,
+   "elements": []
+  },
+  {
+   "start": "s64",
+   "type": "doc",
+   "src": "assets/d_mit1_titre.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : MIT Technology Review, 8 mars 2023"
+    }
+   ]
+  },
+  {
+   "start": "s65",
+   "type": "doc",
+   "src": "assets/d_mit3.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s65/w:pression",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s65/w:pression",
+     "text": "La différence : « la rapidité et la force » du contrôle de l’État",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : MIT Technology Review, 8 mars 2023"
+    }
+   ]
+  },
+  {
+   "start": "s66",
+   "type": "video",
+   "src": "assets/m42111.mp4",
+   "assombrir": 0.35,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s67/w:télécommande",
+     "text": "C’est l’État qui décide",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s68",
+   "type": "video",
+   "src": "assets/m28616.mp4",
+   "assombrir": 0.35,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s68",
+     "text": "Pour les enfants",
+     "pos": [
+      960,
+      460
+     ],
+     "size": 80,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s69",
+     "text": "et pour les adultes",
+     "pos": [
+      960,
+      590
+     ],
+     "size": 80,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s70",
+   "type": "photo",
+   "src": "assets/carte_hk.png",
+   "impact": true,
+   "zoom": [
+    1.0,
+    1.35
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.56,
+     0.58
+    ]
+   ],
+   "sat": 1.1,
+   "bri": 1.1,
+   "elements": []
+  },
+  {
+   "start": "s71/w:Chine",
+   "type": "video",
+   "src": "assets/m31090.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s71/w:Chine",
+     "kicker": "Juillet 2020",
+     "title": "Une loi sur la sécurité nationale"
+    }
+   ]
+  },
+  {
+   "start": "s72",
+   "type": "doc",
+   "src": "assets/d_bbc.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.35,
+   "entourer": "s72/w:annonce",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s72/w:annonce",
+     "text": "TikTok annonce son départ de Hong Kong",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : BBC, 7 juillet 2020"
+    }
+   ]
+  },
+  {
+   "start": "s73",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s73",
+     "pos": [
+      960,
+      960
+     ],
+     "hauteur": 600,
+     "phase": 1.3
+    },
+    {
+     "type": "texte",
+     "at": "s73",
+     "text": "Et le 3e TikTok ?",
+     "pos": [
+      960,
+      190
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s74",
+   "type": "photo",
+   "src": "assets/carte_monde.png",
+   "zoom": [
+    1.5,
+    2.3
+   ],
+   "centre": [
+    [
+     0.35,
+     0.38
+    ],
+    [
+     0.23,
+     0.34
+    ]
+   ],
+   "sat": 1.1,
+   "bri": 1.1,
+   "elements": []
+  },
+  {
+   "start": "s76/w:mette",
+   "type": "video",
+   "src": "assets/m23219.mp4",
+   "assombrir": 0.35,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s76/w:données",
+     "text": "Les données des Américains",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 90,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s77",
+   "type": "doc",
+   "src": "assets/d_us1_titre.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : TikTok, 23 janvier 2026"
+    }
+   ]
+  },
+  {
+   "start": "s77/w:contrôlée",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "repartition",
+     "at": "s77/w:contrôlée",
+     "kicker": "Janvier 2026",
+     "title": "À qui est le TikTok américain ?",
+     "total": 100,
+     "unit": " %",
+     "decimals": 1,
+     "items": [
+      {
+       "label": "Investisseurs non chinois",
+       "value": 80.1,
+       "at": "s77/w:contrôlée+0.3",
+       "color": [
+        37,
+        220,
+        225
+       ]
+      },
+      {
+       "label": "ByteDance",
+       "value": 19.9,
+       "at": "s78",
+       "color": [
+        255,
+        86,
+        96
+       ]
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Engadget, 23 janvier 2026"
+    }
+   ]
+  },
+  {
+   "start": "s79",
+   "type": "doc",
+   "src": "assets/d_us1.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s79/w:réentraîné",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s79/w:réentraîné",
+     "text": "L’algorithme est réentraîné avec les données américaines",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : TikTok, 23 janvier 2026"
+    }
+   ]
+  },
+  {
+   "start": "s80",
+   "type": "photo",
+   "src": "assets/carte_monde.png",
+   "zoom": [
+    1.05,
+    1.3
+   ],
+   "centre": [
+    [
+     0.5,
+     0.4
+    ],
+    [
+     0.5,
+     0.38
+    ]
+   ],
+   "sat": 1.1,
+   "bri": 1.1,
+   "elements": []
+  },
+  {
+   "start": "s83",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "telephones",
+     "at": "s83",
+     "items": [
+      {
+       "x": 560,
+       "at": "s83",
+       "label": "Toi",
+       "couleur": [
+        37,
+        220,
+        225
+       ],
+       "clips": [
+        [
+         "s83",
+         "assets/m42316.mp4",
+         2
+        ]
+       ]
+      },
+      {
+       "x": 1360,
+       "at": "s83",
+       "label": "En Chine",
+       "couleur": [
+        255,
+        86,
+        96
+       ],
+       "clips": [
+        [
+         "s83",
+         "assets/m11166.mp4",
+         5
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "at": "s83",
+     "text": "≠",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 200,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s84",
+   "type": "video",
+   "src": "assets/m28000.mp4",
+   "debut": 2,
+   "assombrir": 0.2,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s84/w:tour",
+     "text": "Une vidéo n’a pas de frontières…",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 80,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s85",
+   "type": "video",
+   "src": "assets/m20806.mp4",
+   "assombrir": 0.25,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s85/w:lois",
+     "text": "… les lois, si.",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s86",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s86",
+     "pos": [
+      480,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s86+0.3",
+     "pos": [
+      1500,
+      1040
+     ],
+     "hauteur": 300,
+     "phase": 1.3
+    },
+    {
+     "type": "texte",
+     "at": "s87/w:quarante",
+     "text": "40 minutes par jour",
+     "pos": [
+      1260,
+      330
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s87/w:quatorze",
+     "text": "avant 14 ans",
+     "pos": [
+      1260,
+      440
+     ],
+     "size": 64,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s87/w:bonne",
+     "text": "Bonne idée ?",
+     "pos": [
+      1260,
+      570
+     ],
+     "size": 70,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s87/w:sévère",
+     "text": "Trop sévère ?",
+     "pos": [
+      1260,
+      670
+     ],
+     "size": 70,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s89",
+   "type": "video",
+   "src": "assets/m28902.mp4",
+   "assombrir": 0.2,
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s89+0.2",
+     "pos": [
+      1560,
+      980
+     ],
+     "hauteur": 380,
+     "phase": 1.3,
+     "content": true
+    },
+    {
+     "type": "texte",
+     "at": "s89+0.3",
+     "text": "La prochaine fois",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 64,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s89/w:lannée",
+     "text": "Pourquoi le 1er janvier ?",
+     "pos": [
+      960,
+      290
+     ],
+     "size": 96,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  }
+ ]
+}

@@ -11,3 +11,9 @@ videos/*/*.log
 videos/*/kit/
 videos/*/mixkit/
 videos/*/src_ecb/
+curioscope/**/*.mp4
+curioscope/**/*.wav
+curioscope/**/cache_voix/
+curioscope/**/apercus/
+curioscope/**/kit/
+curioscope/**/*.log

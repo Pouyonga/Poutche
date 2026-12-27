@@ -23,6 +23,14 @@ def refs(o):
     elif isinstance(o, list):
         for v in o: yield from refs(v)
 err = []
+def fichiers(o):
+    if isinstance(o, dict):
+        for v in o.values(): yield from fichiers(v)
+    elif isinstance(o, list):
+        for v in o: yield from fichiers(v)
+    elif isinstance(o, str) and o.startswith('assets/'): yield o
+for f in sorted(set(fichiers(S))):
+    if not os.path.exists(os.path.join(D, f)): err.append(f'fichier manquant : {f}')   # sinon le montage tourne sans fin
 for i, (s, a, b) in enumerate(zip(S, st, st[1:])):
     if b <= a: err.append(f'plan {i} ({s["start"]}) : durée négative')
     for k, r in refs(s):

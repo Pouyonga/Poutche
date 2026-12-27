@@ -1,0 +1,1992 @@
+{
+ "accent": [
+  255,
+  210,
+  63
+ ],
+ "fond": [
+  16,
+  38,
+  74
+ ],
+ "rendu": {
+  "sat": 1.08,
+  "con": 1.05,
+  "bri": 1.0
+ },
+ "vignette": 90,
+ "grain": 0.02,
+ "fondu": 0.3,
+ "musique": {
+  "serie": 1,
+  "plan": [
+   [
+    0,
+    "tension"
+   ],
+   [
+    "s13",
+    "enquete"
+   ],
+   [
+    "s40",
+    "tension"
+   ],
+   [
+    "s56",
+    "enquete"
+   ],
+   [
+    "s73",
+    "conclusion"
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "start": "s0",
+   "type": "photo",
+   "src": "assets/p_salis.jpg",
+   "zoom": [
+    1.0,
+    1.25
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.6,
+     0.45
+    ]
+   ],
+   "debut": 0,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Cathédrale de Salisbury, John Constable, vers 1825 (Metropolitan Museum)"
+    }
+   ]
+  },
+  {
+   "start": "s1",
+   "type": "doc",
+   "src": "assets/d_tombe.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.3,
+   "entourer": "s1+0.4",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s1+0.4",
+     "text": "« né le 13 mai 1683, mort le 19 février de la même année »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : université de Nottingham, « Historical Year and the Civil Year »"
+    }
+   ]
+  },
+  {
+   "start": "s3",
+   "type": "video",
+   "src": "assets/m48540.mp4",
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s3",
+     "text": "Mort avant d’être né ?",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s5",
+   "type": "photo",
+   "src": "assets/p_nef.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "bri": 1.5,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s5/w:aucune",
+     "text": "Aucune erreur",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 120,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Intérieur de la cathédrale de Salisbury, 1858 (Metropolitan Museum)"
+    }
+   ]
+  },
+  {
+   "start": "s6",
+   "type": "video",
+   "src": "assets/m39822.mp4",
+   "assombrir": 0.35,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s6/w:pourquoi",
+     "text": "Pourquoi",
+     "pos": [
+      960,
+      470
+     ],
+     "size": 90,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s6/w:premier",
+     "text": "le 1er janvier ?",
+     "pos": [
+      960,
+      610
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s7",
+   "type": "video",
+   "src": "assets/m46101.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s7/w:rien",
+     "text": "Rien de spécial dans le ciel",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 80,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s9",
+   "type": "video",
+   "src": "assets/m22752.mp4",
+   "assombrir": 0.4,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s9",
+     "text": "Quelqu’un l’a choisi.",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s10",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s10+0.05",
+     "pos": [
+      560,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s11",
+     "pos": [
+      1340,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "texte",
+     "at": "s10+0.1",
+     "text": "Lou",
+     "pos": [
+      560,
+      150
+     ],
+     "size": 70,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s11",
+     "text": "Globi",
+     "pos": [
+      1340,
+      300
+     ],
+     "size": 70,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s13",
+   "type": "video",
+   "src": "assets/m17412.mp4",
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s13+0.2",
+     "kicker": "Premier indice",
+     "title": "Il est caché dans le nom des mois"
+    }
+   ]
+  },
+  {
+   "start": "s14",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s14",
+     "kicker": "Regarde bien",
+     "title": "Un nombre dans chaque nom",
+     "colonnes": [
+      "Le mois",
+      "Le nombre caché"
+     ],
+     "premiere": 0.55,
+     "lignes": [
+      {
+       "cells": [
+        "SEPTembre",
+        "7"
+       ],
+       "at": "s14/w:sept"
+      },
+      {
+       "cells": [
+        "OCTObre",
+        "8"
+       ],
+       "at": "s15"
+      },
+      {
+       "cells": [
+        "NOVembre",
+        "9"
+       ],
+       "at": "s16"
+      },
+      {
+       "cells": [
+        "DÉCembre",
+        "10"
+       ],
+       "at": "s17"
+      }
+     ],
+     "y": 430,
+     "hauteur": 115
+    }
+   ]
+  },
+  {
+   "start": "s18",
+   "type": "photo",
+   "src": "assets/p_mois.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s18/w:douzième",
+     "text": "12e mois ?!",
+     "pos": [
+      360,
+      540
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Page de calendrier, XIIIe siècle (Metropolitan Museum)"
+    }
+   ]
+  },
+  {
+   "start": "s19",
+   "type": "video",
+   "src": "assets/m11122.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s19/w:départ",
+     "text": "L’année a changé de départ",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s20",
+   "type": "doc",
+   "src": "assets/d_ngmars.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s20/w:mars",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s20/w:mars",
+     "text": "« l’année commençait en mars »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : National Geographic, 1er mars 2023"
+    }
+   ]
+  },
+  {
+   "start": "s21",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s21",
+     "kicker": "Compte à partir de mars",
+     "title": "Tout redevient logique",
+     "colonnes": [
+      "Mois",
+      "Avec mars en premier",
+      "Aujourd’hui"
+     ],
+     "premiere": 0.34,
+     "lignes": [
+      {
+       "cells": [
+        "Mars",
+        "1er",
+        "3e"
+       ],
+       "at": "s21+0.1"
+      },
+      {
+       "cells": [
+        "Septembre",
+        "7e",
+        "9e"
+       ],
+       "at": "s22",
+       "fort": true
+      },
+      {
+       "cells": [
+        "Décembre",
+        "10e",
+        "12e"
+       ],
+       "at": "s22/w:septième"
+      }
+     ],
+     "y": 470,
+     "hauteur": 130
+    }
+   ]
+  },
+  {
+   "start": "s23",
+   "type": "photo",
+   "src": "assets/p_semer.jpg",
+   "zoom": [
+    1.25,
+    1.45
+   ],
+   "centre": [
+    [
+     0.4,
+     0.5
+    ],
+    [
+     0.55,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s23/w:sème",
+     "text": "On sème",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 90,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Les travaux des mois, broderie, XVIIe siècle (Metropolitan Museum)"
+    }
+   ]
+  },
+  {
+   "start": "s23/w:repart",
+   "type": "photo",
+   "src": "assets/p_guerrier.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s24/w:guerre",
+     "text": "Mars, dieu de la guerre",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Guerrier, relief romain, IIe siècle (Art Institute of Chicago)"
+    }
+   ]
+  },
+  {
+   "start": "s25",
+   "type": "video",
+   "src": "assets/m3370.mp4",
+   "assombrir": 0.2,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s26/w:nom",
+     "text": "Des mois sans nom",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 110,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s27",
+   "type": "photo",
+   "src": "assets/p_janustemple.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "sat": 0.9,
+   "bri": 0.8,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s27+0.2",
+     "kicker": "Plus tard",
+     "title": "Rome ajoute janvier"
+    },
+    {
+     "type": "source",
+     "text": "Temple de Janus, Piranèse, 1748 (Art Institute of Chicago)"
+    }
+   ]
+  },
+  {
+   "start": "s28/w:Janus",
+   "type": "photo",
+   "src": "assets/p_janus.jpg",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s28/w:Janus",
+     "text": "Janus",
+     "pos": [
+      960,
+      110
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s29/w:arrière",
+     "text": "le passé",
+     "pos": [
+      300,
+      560
+     ],
+     "size": 84,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s29/w:avant",
+     "text": "l’avenir",
+     "pos": [
+      1620,
+      560
+     ],
+     "size": 84,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Pièce romaine, 225-214 avant J.-C. (Art Institute of Chicago)"
+    }
+   ]
+  },
+  {
+   "start": "s31",
+   "type": "video",
+   "src": "assets/m1759.mp4",
+   "assombrir": 0.4,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s33",
+     "text": "L’administration !",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 140,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s34",
+   "type": "photo",
+   "src": "assets/p_consuls.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "sat": 0.9,
+   "bri": 0.72,
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s34/w:consuls",
+     "text": "Les consuls",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Sénateurs et soldats romains, dessin (Art Institute of Chicago)"
+    }
+   ]
+  },
+  {
+   "start": "s35",
+   "type": "doc",
+   "src": "assets/d_153.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s35/w:entrée",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s35/w:entrée",
+     "text": "153 av. J.-C. : entrée en poste « au 1er janvier »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : History.com, « When the New Year Wasn’t in January »"
+    }
+   ]
+  },
+  {
+   "start": "s36",
+   "type": "doc",
+   "src": "assets/d_hispania.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s36+0.3",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s36+0.3",
+     "text": "« à la suite de la révolte en Hispanie »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (anglais), New Year’s Day"
+    }
+   ]
+  },
+  {
+   "start": "s37",
+   "type": "photo",
+   "src": "assets/p_cesar.jpg",
+   "zoom": [
+    1.05,
+    1.25
+   ],
+   "centre": [
+    [
+     0.5,
+     0.4
+    ],
+    [
+     0.5,
+     0.3
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s37/w:Jules",
+     "text": "Jules César",
+     "pos": [
+      300,
+      540
+     ],
+     "size": 76,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Jules César, gravure, vers 1633 (Art Institute of Chicago)"
+    }
+   ]
+  },
+  {
+   "start": "s38",
+   "type": "photo",
+   "src": "assets/p_cesarpiece.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s38/w:retard",
+     "text": "Du retard !",
+     "pos": [
+      330,
+      540
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Denier à l’effigie de César, 42 avant J.-C. (Art Institute of Chicago)"
+    }
+   ]
+  },
+  {
+   "start": "s38/w:quatre",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "compteur",
+     "at": "s38/w:quatre",
+     "value": 445,
+     "suffix": " jours",
+     "pos": [
+      960,
+      480
+     ],
+     "size": 230,
+     "color": "ambre"
+    },
+    {
+     "type": "texte",
+     "at": "s38/w:quatre+0.3",
+     "text": "l’année la plus longue de Rome",
+     "pos": [
+      960,
+      680
+     ],
+     "size": 64,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (anglais), Julian calendar"
+    }
+   ]
+  },
+  {
+   "start": "s38/w:jours",
+   "type": "doc",
+   "src": "assets/d_445.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "entourer": "s38/w:jours+0.2",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s38/w:jours+0.2",
+     "text": "« l’an 46 av. J.-C. a duré 445 jours »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (anglais), Julian calendar"
+    }
+   ]
+  },
+  {
+   "start": "s40",
+   "type": "video",
+   "src": "assets/m31973.mp4",
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s42",
+     "kicker": "Moyen Âge",
+     "title": "Le 1er janvier perd sa place"
+    }
+   ]
+  },
+  {
+   "start": "s43",
+   "type": "photo",
+   "src": "assets/p_heures.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s43/w:sacré",
+     "text": "Un jour sacré",
+     "pos": [
+      960,
+      960
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Livre d’heures, vers 1420 (Art Institute of Chicago)"
+    }
+   ]
+  },
+  {
+   "start": "s44",
+   "type": "photo",
+   "src": "assets/p_nativ.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s44/w:Lyon",
+     "text": "Lyon",
+     "pos": [
+      400,
+      470
+     ],
+     "size": 90,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s44/w:Noël",
+     "text": "Noël",
+     "pos": [
+      400,
+      600
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "La Nativité, Fra Bartolomeo, 1504-1507 (Art Institute of Chicago)"
+    }
+   ]
+  },
+  {
+   "start": "s45",
+   "type": "photo",
+   "src": "assets/p_annon.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s45+0.1",
+     "text": "Ailleurs",
+     "pos": [
+      330,
+      470
+     ],
+     "size": 84,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s45/w:vingt-cinq",
+     "text": "25 mars",
+     "pos": [
+      330,
+      600
+     ],
+     "size": 104,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "L’Annonciation, 1490-1495 (Art Institute of Chicago)"
+    }
+   ]
+  },
+  {
+   "start": "s46",
+   "type": "photo",
+   "src": "assets/p_paques.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s46+0.1",
+     "text": "Ailleurs encore",
+     "pos": [
+      330,
+      470
+     ],
+     "size": 64,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s46/w:Pâques",
+     "text": "Pâques",
+     "pos": [
+      330,
+      600
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "La Résurrection, vers 1619-1620 (Art Institute of Chicago)"
+    }
+   ]
+  },
+  {
+   "start": "s47",
+   "type": "video",
+   "src": "assets/m34706.mp4",
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s47/w:change",
+     "text": "Pâques change de date",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s48",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "barres",
+     "at": "s48",
+     "kicker": "Quand l’année commence à Pâques",
+     "title": "Une année… élastique",
+     "unit": " jours",
+     "items": [
+      {
+       "label": "Pâques 1558 à Pâques 1559",
+       "value": 350,
+       "decimals": 0,
+       "unit": " jours",
+       "at": "s48/w:trois"
+      },
+      {
+       "label": "Pâques 1559 à Pâques 1560",
+       "value": 385,
+       "decimals": 0,
+       "unit": " jours",
+       "at": "s48/w:trois#2"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Calcul CurioScope, dates de Pâques du calendrier julien"
+    }
+   ]
+  },
+  {
+   "start": "s49",
+   "type": "photo",
+   "src": "assets/carte_france.png",
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.52
+    ]
+   ],
+   "sat": 1.1,
+   "bri": 1.1,
+   "elements": []
+  },
+  {
+   "start": "s49/w:changes",
+   "type": "doc",
+   "src": "assets/d_hero2.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s49/w:changes+0.3",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s49/w:changes+0.3",
+     "text": "« à Lyon, le 25 décembre ; ailleurs encore, Pâques »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Herodote.net, 9 août 1564"
+    }
+   ]
+  },
+  {
+   "start": "s50",
+   "type": "photo",
+   "src": "assets/p_charles.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.4,
+     0.4
+    ],
+    [
+     0.4,
+     0.35
+    ]
+   ],
+   "bri": 1.25,
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s50+0.2",
+     "text": "1564",
+     "pos": [
+      1540,
+      330
+     ],
+     "size": 150,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s50/w:Charles",
+     "text": "Charles IX",
+     "pos": [
+      1540,
+      500
+     ],
+     "size": 100,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s50/w:adolescent",
+     "text": "14 ans",
+     "pos": [
+      1540,
+      640
+     ],
+     "size": 84,
+     "color": [
+      37,
+      220,
+      225
+     ],
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Charles IX, style de François Clouet, vers 1561 (Metropolitan Museum)"
+    }
+   ]
+  },
+  {
+   "start": "s51",
+   "type": "doc",
+   "src": "assets/d_hero.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s51/w:toute",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s51/w:toute",
+     "text": "L’édit « fixe au 1er janvier le début de l’année »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Herodote.net, 9 août 1564"
+    }
+   ]
+  },
+  {
+   "start": "s52",
+   "type": "video",
+   "src": "assets/m35891.mp4",
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s52/w:poisson",
+     "text": "Le poisson d’avril ?",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s52/w:moqué",
+   "type": "video",
+   "src": "assets/m29435.mp4",
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s53",
+     "text": "Jolie histoire…",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 84,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s54",
+     "text": "pas prouvée",
+     "pos": [
+      960,
+      570
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s55",
+   "type": "doc",
+   "src": "assets/d_poisson.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s55/w:quinze",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s55/w:quinze",
+     "text": "Un poème de 1508 parle déjà d’un « poisson d’avril »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : National Geographic, 31 mars 2026"
+    }
+   ]
+  },
+  {
+   "start": "s56",
+   "type": "photo",
+   "src": "assets/carte_uk.png",
+   "zoom": [
+    1.0,
+    1.3
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.46,
+     0.38
+    ]
+   ],
+   "sat": 1.1,
+   "bri": 1.1,
+   "impact": true,
+   "elements": []
+  },
+  {
+   "start": "s57",
+   "type": "doc",
+   "src": "assets/d_lady.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s57/w:garde",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s57/w:garde",
+     "text": "Jusqu’en 1751, l’année anglaise commence « le 25 mars »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : université de Nottingham"
+    }
+   ]
+  },
+  {
+   "start": "s58",
+   "type": "video",
+   "src": "assets/m48574.mp4",
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s58/w:mille",
+     "text": "1752",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 200,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s59",
+   "type": "photo",
+   "src": "assets/p_salis.jpg",
+   "zoom": [
+    1.5,
+    1.7
+   ],
+   "centre": [
+    [
+     0.6,
+     0.4
+    ],
+    [
+     0.62,
+     0.38
+    ]
+   ],
+   "elements": []
+  },
+  {
+   "start": "s60",
+   "type": "photo",
+   "src": "assets/frise1.png",
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": []
+  },
+  {
+   "start": "s61",
+   "type": "photo",
+   "src": "assets/frise2.png",
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": []
+  },
+  {
+   "start": "s62/w:lannée",
+   "type": "photo",
+   "src": "assets/frise3.png",
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": []
+  },
+  {
+   "start": "s63",
+   "type": "photo",
+   "src": "assets/frise4.png",
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": []
+  },
+  {
+   "start": "s64",
+   "type": "doc",
+   "src": "assets/d_mars25.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.3,
+   "entourer": "s64+0.2",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s64+0.2",
+     "text": "« l’année allait de mars à mars »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : université de Nottingham"
+    }
+   ]
+  },
+  {
+   "start": "s65",
+   "type": "doc",
+   "src": "assets/d_282.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s65/w:deux",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s65/w:deux",
+     "text": "1751 : « une année courte, de seulement 282 jours »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Historic UK"
+    }
+   ]
+  },
+  {
+   "start": "s66",
+   "type": "video",
+   "src": "assets/m4155.mp4",
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s66+0.2",
+     "kicker": "Et aujourd’hui ?",
+     "title": "Le monde entier est-il d’accord ?"
+    }
+   ]
+  },
+  {
+   "start": "s68",
+   "type": "photo",
+   "src": "assets/carte_nouvelan.png",
+   "zoom": [
+    1.1,
+    1.5
+   ],
+   "centre": [
+    [
+     0.6,
+     0.42
+    ],
+    [
+     0.66,
+     0.42
+    ]
+   ],
+   "sat": 1.1,
+   "bri": 1.1,
+   "elements": []
+  },
+  {
+   "start": "s69/w:avec",
+   "type": "doc",
+   "src": "assets/d_eth.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s69/w:treize",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s69/w:treize",
+     "text": "« L’année éthiopienne dure 13 mois »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Africanews, 12 septembre 2019"
+    }
+   ]
+  },
+  {
+   "start": "s70",
+   "type": "video",
+   "src": "assets/m19161.mp4",
+   "assombrir": 0.35,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s70/w:deux",
+     "text": "2019",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 260,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s71",
+   "type": "video",
+   "src": "assets/m25185.mp4",
+   "assombrir": 0.35,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s71/w:Révolution",
+     "text": "La Révolution",
+     "pos": [
+      960,
+      460
+     ],
+     "size": 90,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s71/w:septembre",
+     "text": "nouvel an le 22 septembre",
+     "pos": [
+      960,
+      600
+     ],
+     "size": 90,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s72",
+   "type": "doc",
+   "src": "assets/d_rep.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s72+0.3",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s72+0.3",
+     "text": "« Napoléon l’a déclaré aboli » le 1er janvier 1806",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (anglais), calendrier républicain"
+    }
+   ]
+  },
+  {
+   "start": "s72/w:douzaine",
+   "type": "photo",
+   "src": "assets/p_napo.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s72/w:douzaine",
+     "text": "Fini en 1806",
+     "pos": [
+      290,
+      540
+     ],
+     "size": 70,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Napoléon Ier, tapisserie d’après Gérard, 1808-1811 (Metropolitan Museum)"
+    }
+   ]
+  },
+  {
+   "start": "s73",
+   "type": "video",
+   "src": "assets/m28889.mp4",
+   "assombrir": 0.25,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s73/w:premier",
+     "text": "Le 1er janvier ?",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s74",
+   "type": "video",
+   "src": "assets/m14428.mp4",
+   "assombrir": 0.2,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s74/w:ciel",
+     "text": "Pas le ciel ✗",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 110,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s75",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "etapes",
+     "at": "s75",
+     "y": 330,
+     "items": [
+      {
+       "text": "Deux consuls pressés (153 av. J.-C.)",
+       "at": "s75/w:deux",
+       "n": "1"
+      },
+      {
+       "text": "Un général qui aimait l’ordre (César)",
+       "at": "s75/w:général",
+       "n": "2"
+      },
+      {
+       "text": "Un roi de 14 ans (Charles IX)",
+       "at": "s75/w:roi",
+       "n": "3"
+      }
+     ]
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s75+0.3",
+     "pos": [
+      1660,
+      980
+     ],
+     "hauteur": 360,
+     "phase": 1.3
+    }
+   ]
+  },
+  {
+   "start": "s76",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s76",
+     "pos": [
+      480,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s76+0.3",
+     "pos": [
+      1560,
+      1040
+     ],
+     "hauteur": 300,
+     "phase": 1.3
+    },
+    {
+     "type": "texte",
+     "at": "s76+0.2",
+     "text": "Et toi, quel jour ?",
+     "pos": [
+      1220,
+      250
+     ],
+     "size": 92,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s77",
+     "text": "Au printemps ?",
+     "pos": [
+      1220,
+      400
+     ],
+     "size": 72,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s78",
+     "text": "À la rentrée ?",
+     "pos": [
+      1220,
+      520
+     ],
+     "size": 72,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s79/w:anniversaire",
+     "text": "À ton anniversaire ?",
+     "pos": [
+      1220,
+      640
+     ],
+     "size": 72,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s81",
+   "type": "video",
+   "src": "assets/m51539.mp4",
+   "assombrir": 0.15,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s81",
+     "text": "Bonne année !",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 170,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s82",
+   "type": "video",
+   "src": "assets/mcafe.mp4",
+   "assombrir": 0.35,
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s82+0.1",
+     "pos": [
+      960,
+      1000
+     ],
+     "hauteur": 460,
+     "phase": 1.3,
+     "content": true
+    },
+    {
+     "type": "texte",
+     "at": "s82",
+     "text": "La prochaine fois",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 64,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s82/w:café",
+     "text": "Café ou thé ?",
+     "pos": [
+      960,
+      310
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  }
+ ]
+}

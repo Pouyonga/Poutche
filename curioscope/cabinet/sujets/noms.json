@@ -1,0 +1,178 @@
+{
+ "cle": "noms",
+ "titre": "Ndiaye, Diarra, Traoré : pourquoi ces noms sont partout ?",
+ "miniature": "Fond : carte de classe claire de l'Afrique de l'Ouest (mer #17B3C1, terres #FFF0CC), plis et grain. Sujet : une grande étiquette de papier « NDIAYE » sur les deux tiers de la largeur, posée sur le Sénégal. Derrière elle, trois étiquettes NDIAYE identiques en éventail, pas plus. Un trou rouge #FF3D1F bordé de blanc, à la forme d'une étiquette arrachée. En haut à gauche, texte « 10 FOIS ! » en encre #0E1B3D, « 10 » en rouge #D92A0F, Bricolage Grotesque 800. On lit d'abord le nom, puis le nombre, et la première phrase de la vidéo le confirme. Aucun visage (exception à faire valider), coin bas droit libre pour la durée. À relire en 168 x 94.",
+ "texte_miniature": "10 FOIS !",
+ "note_clic": "7,5/10 : à Dakar, à Bamako ou dans une famille de la diaspora, on clique pour son propre nom. En France, quelqu'un sans lien avec ces noms peut passer son chemin. Miniature non maquettée : note à revoir sur l'image réelle.",
+ "titres_ecartes": [
+  "Ndiaye, Diop, Traoré : pourquoi tant de gens ont le même nom ? (les gens n'ont pas tous le même nom : phrase bancale)",
+  "Pourquoi tant d'Africains de l'Ouest portent le même nom ?",
+  "Pourquoi tant de Sénégalais s'appellent Ndiaye ou Diop ?",
+  "Pourquoi un Ndiaye peut devenir un Diarra au Mali ?",
+  "Pourquoi y a-t-il autant de Traoré en Afrique de l'Ouest ?",
+  "Pourquoi un Ndiaye a le droit de se moquer d'un Diop ?",
+  "Même nom, même famille ? Le secret des Ndiaye et des Traoré",
+  "Pourquoi ces noms de famille traversent toute l'Afrique de l'Ouest ?",
+  "Pourquoi ton nom change quand tu passes du Sénégal au Mali ?"
+ ],
+ "miniatures_ecartees": [
+  "Hémicycle vu de haut, dix sièges rouges parmi des sièges crème, texte « 10 NDIAYE » : très clair, mais on croit à un sujet politique.",
+  "Deux cartes d'identité en papier de part et d'autre d'une frontière, NDIAYE à gauche, DIARRA à droite, texte « MÊME NOM ? » : la plus maligne, mais elle donne la réponse et demande deux lectures.",
+  "Foule réelle à Dakar, étiquettes identiques au-dessus des têtes, texte « TOUS COUSINS ? » : trop petit sur téléphone, et colle un nom sur de vraies personnes.",
+  "Arbre généalogique en papier dont le tronc est découpé en rouge, texte « UNE FAMILLE ? » : joli, mais rien ne dit l'Afrique."
+ ],
+ "intro": [
+  {
+   "t": "0:00-0:04",
+   "voix": "Dans ce parlement, dix élus s'appellent Ndiaye. Dix !",
+   "image": "Vraie liste des 165 députés du Sénégal. Le premier Ndiaye est surligné dès 1,5 s, puis les autres, compteur de 1 à 10. Noms de famille seuls."
+  },
+  {
+   "t": "0:04-0:09",
+   "voix": "Et au Mali ? Sur cette liste officielle, onze Diarra.",
+   "image": "Vraie page du Journal officiel du Mali, décret du 3 décembre 2020. Onze lignes surlignées, compteur de 1 à 11, prénoms floutés."
+  },
+  {
+   "t": "0:09-0:14",
+   "voix": "Alors, pourquoi ces noms sont partout en Afrique de l'Ouest ?",
+   "image": "0,6 s de vide, puis la question en grand sur la carte de classe, étiquettes NDIAYE, DIARRA, TRAORÉ."
+  },
+  {
+   "t": "0:14-0:19",
+   "voix": "Une seule immense famille ? Un chercheur raconte bien autre chose.",
+   "image": "Capture de l'article de Bakary Traoré, titre lisible, phrase clé encore floutée."
+  },
+  {
+   "t": "0:19-0:24",
+   "voix": "Des gens prenaient carrément le nom des marchands qu'ils logeaient !",
+   "image": "La phrase « adoptaient le jamu (patronyme) des Jula qu'ils hébergeaient » s'éclaire. Une étiquette passe d'une porte à l'autre."
+  },
+  {
+   "t": "0:24-0:30",
+   "voix": "Et Ndiaye et Diarra ? Entre ces deux noms, il y a un lien que la liste ne montre pas.",
+   "image": "Les deux vraies listes côte à côte. Un fil jaune part de NDIAYE, s'approche de DIARRA et s'arrête juste avant. Coup sourd, 0,5 s de vide."
+  }
+ ],
+ "plan": [
+  {
+   "m": "0:30",
+   "texte": "Le comptage, vérifiable. Sénégal, élus de novembre 2024 : 10 Ndiaye sur 165, puis 7 Diop et 7 Faye. Environ un siège sur seize. Mali, conseil de transition nommé en décembre 2020 : 11 Diarra sur 121 (13 avec deux noms doubles), puis 7 Keita et 3 Traoré. Pour comparer : 4 Martin sur les 574 noms de la page de l'Assemblée française. On le dit : un parlement n'est pas un sondage, et la liste du Mali est de 2020. Mais tout le monde peut recompter. Lou et Globi, 2 secondes, crayon en main."
+  },
+  {
+   "m": "1:20",
+   "texte": "L'explication évidente : tous parents ? On ouvre l'histoire de Traoré. Un voyageur nommé Traoré arrive dans une ville inconnue. On le conduit chez des Traoré. Pas de Traoré ? Alors chez des Dembélé, ou encore chez des Koné ou des Diarra. Le chercheur écrit que ces noms sont « plus que des passeports ». Le mot « famille » ne veut donc pas dire « même grand-père »."
+  },
+  {
+   "m": "2:40",
+   "texte": "Première pièce : la route. Carte animée de Djenné à Bégho, puis vers la côte sénégambienne et le pays haoussa. Au plus tard au XVe siècle, des marchands mandingues sont présents dans l'actuel Burkina Faso. Jusqu'en pays haoussa, on trouve des Touré, des Cissé, des Coulibaly, des Fofana. Le nom suit le commerce."
+  },
+  {
+   "m": "4:00",
+   "texte": "Deuxième pièce : l'hôte change de nom. Phrase entourée en entier : les hôtes « adoptaient le jamu (patronyme) des Jula qu'ils hébergeaient ou établissaient une équivalence » entre les noms. Le nom gagne donc des porteurs sans aucune naissance. Autre cas étudié : le nom Ouattara se diffuse chez des groupes dominés. L'accueil n'explique pas tout, le pouvoir compte aussi."
+  },
+  {
+   "m": "5:20",
+   "texte": "Relance : et si ton nom n'existe pas là où tu arrives ? On te trouve un équivalent. Selon le même chercheur, chez les Moose, les Ouédraogo sont considérés comme des Traoré. Il prévient en note que cela change selon les lieux."
+  },
+  {
+   "m": "6:20",
+   "texte": "Le droit de se moquer. Le site Le360 Afrique le résume : un Ndiaye peut traiter un Diop de fou, « juste pour rire ». En 1889, un auteur, Béchet, note déjà qu'un Diakité peut tirer la barbe d'un « Dialos » sans qu'il ait le droit de se fâcher. En 2026, l'UNESCO inscrit cette pratique pour le Niger, le Mali et le Burkina Faso. Le Sénégal n'est pas dans ce dossier."
+  },
+  {
+   "m": "7:30",
+   "texte": "Le moment fort : retour aux deux listes. Le couple Ndiaye et Diop, au Sénégal, a un couple jumeau : Diarra et Traoré. Preuve : la note 19 d'Étienne Smith, « Ndiaye-Diop qui devient entre autre Diarra-Traoré ». Le nom le plus fréquent de la liste de Dakar a donc pour équivalent celui de la liste de Bamako. Et l'autre étude confirme le lien : Diarra et Traoré sont liés par la parenté à plaisanterie. Puis Kane-Ba et Diallo-Diakité, Sow-Barry et Sidibé-Sangaré."
+  },
+  {
+   "m": "8:40",
+   "texte": "Le piège. Est-ce une règle fixe, un changement de papiers à la frontière ? Non. Smith explique que ces liens, bien réels, ont été figés en « grammaire rigide » par des auteurs coloniaux, et que ce travail servait aussi à organiser un état civil. Beaucoup de gens connaissent leur cousin à plaisanterie, moins les équivalences : « affaire de vieux », « affaire de griots ». Et certaines alliances cachent une histoire de domination."
+  },
+  {
+   "m": "9:40",
+   "texte": "La réponse, honnête. Pour Traoré et les noms mandingues, des études montrent trois mécanismes : le nom voyage avec les marchands, il passe aux hôtes, il trouve un équivalent chez les voisins. Pour Ndiaye et Diop, nous avons la preuve de l'équivalence, pas celle de la cause de leur nombre. Personne, dans ce que nous avons lu, ne chiffre la part de chaque cause. Porter le même nom ne prouve donc pas un ancêtre commun proche."
+  },
+  {
+   "m": "10:25",
+   "texte": "Dernière image : les deux listes, le fil jaune enfin complet. Question à l'écran : « Et toi, avec quel nom as-tu le droit de plaisanter ? » Une phrase vers la vidéo suivante, fin à 10:40."
+  }
+ ],
+ "wow": "À 7:30, les deux vraies listes, Dakar à gauche, Bamako à droite. Les étiquettes NDIAYE et DIOP se détachent, traversent l'écran, se retournent (rotation Y de 180 degrés en 0,5 s, claquement de papier) et affichent DIARRA et TRAORÉ, juste sur les lignes surlignées du Journal officiel. Un fil jaune relie les deux couples. Puis la note 19 de Smith apparaît, surlignée. Pas de frontière qui change un nom : ce serait faux. Réalisable en HTML et Playwright.",
+ "sources": [
+  {
+   "nom": "Étienne Smith, « La nation par le côté », Cahiers d'études africaines, 2006, paragraphes 14 et 15, notes 18 et 19",
+   "url": "https://journals.openedition.org/etudesafricaines/15423",
+   "prouve": "L'étude sérieuse du sujet : Ndiaye-Diop devient entre autres Diarra-Traoré ; alliances réelles mais figées en « grammaire rigide » par les auteurs coloniaux ; équivalences moins connues que les alliances."
+  },
+  {
+   "nom": "Bakary Traoré, « Espaces commerciaux et micro-nationalismes », Science et technique, Burkina Faso, vol. 27, 2011, pages 12 à 14",
+   "url": "https://revuesciences-techniquesburkina.org/index.php/lettres_sciences_sociales_et_hum/article/download/821/703/2931",
+   "prouve": "Accueil des voyageurs selon le nom ; hôtes qui adoptent le nom de leurs invités ou établissent une équivalence ; équivalences variables selon les lieux ; Traoré lié aux Diarra et aux Koné par la parenté à plaisanterie ; noms mandingues jusqu'en pays haoussa."
+  },
+  {
+   "nom": "Cécile Canut et Étienne Smith, « Pactes, alliances et plaisanteries », 2006, paragraphes 1, 22 et 35",
+   "url": "https://journals.openedition.org/etudesafricaines/6198",
+   "prouve": "Citation de Béchet (1889) sur Diakité et « Dialos » ; diffusion du nom Ouattara chez des groupes dominés ; relevé colonial des équivalences entre noms."
+  },
+  {
+   "nom": "Journal officiel du Mali, 11 décembre 2020, décret n° 2020-0239/PT-RM du 3 décembre 2020, pages 1299 et 1300",
+   "url": "https://sgg-mali.ml/JO/2020/mali-jo-2020-32.pdf",
+   "prouve": "Liste de 121 membres nommés au Conseil national de la Transition : 11 Diarra, plus Diarra Barry et Diarra Savane ; 7 Keita ; 3 Traoré."
+  },
+  {
+   "nom": "Senego, liste des députés élus le 17 novembre 2024",
+   "url": "https://senego.com/liste-complete-des-deputes-elus-aux-legislatives-senegalaises-du-17-novembre-2024-conseil-constitutionnel_1776022.html",
+   "prouve": "Comptage fait nom par nom : 10 Ndiaye, 7 Diop, 7 Faye, 6 Diallo, 6 Diouf, 6 Ba."
+  },
+  {
+   "nom": "Vie-publique.sn, députés de la 15e législature",
+   "url": "https://www.vie-publique.sn/assemblee-nationale/deputes",
+   "prouve": "Deuxième liste, qui donne aussi 10 Ndiaye et 7 Diop (nom de famille affiché à part). La page compte 166 fiches : remplaçants possibles."
+  },
+  {
+   "nom": "Assemblée nationale française, liste alphabétique",
+   "url": "https://www2.assemblee-nationale.fr/deputes/liste/alphabetique",
+   "prouve": "574 noms sur la page le 27 décembre 2026, dont 4 Martin : Alexandra Martin (deux élues du même nom), Élisa Martin, Patrice Martin. Saint-Martin non compté."
+  },
+  {
+   "nom": "UNESCO, liste représentative",
+   "url": "https://ich.unesco.org/fr/RL/pratiques-et-expressions-de-la-parente-et-de-l-alliance-a-plaisanterie-au-niger-au-mali-et-au-burkina-faso-02427",
+   "prouve": "Inscription en 2026 de la pratique au Niger, au Mali et au Burkina Faso."
+  },
+  {
+   "nom": "Le360 Afrique, 1er décembre 2023",
+   "url": "https://afrique.le360.ma/societe/senegal-le-cousinage-a-plaisanterie-un-serieux-facteur-de-paix-et-de-stabilite-sociale_UK3EDRJ46VHJFOWXXOQAZ2WO6I/",
+   "prouve": "Phrase sur le Ndiaye qui peut traiter un Diop de fou, pour rire."
+  }
+ ],
+ "risques": [
+  "Le titre promet une cause pour Ndiaye. Les études expliquent surtout les noms mandingues comme Traoré. Le plan le dit à 9:40 : ne pas couper ce passage.",
+  "Ne pas dire « Ndiaye veut dire Diarra » ni « le nom change à la frontière » : c'est une équivalence sociale, variable selon les lieux.",
+  "La liste du Mali date de 2020, ses membres sont nommés et non élus, et certains ont contesté leur nomination. Dire « conseil », jamais « parlement élu », et flouter les prénoms.",
+  "« Un Sénégalais sur seize » (Forebears) : site refusé, chiffre privé, ne pas le dire. Le « un sur seize » du plan concerne seulement les sièges.",
+  "Domination et esclavage : une phrase sobre, sans plaisanterie."
+ ],
+ "notes": {
+  "clic": 22,
+  "demande": 12,
+  "retention": 16,
+  "originalite": 8,
+  "vie": 10,
+  "faisabilite": 9
+ },
+ "demande": "Autour du sujet : archive de Cheikh Anta Diop, 78 335 vues (https://youtu.be/xUgDu24LQnk) ; DW Afrique, 118 432 vues sur la parenté à plaisanterie (https://youtu.be/7iqN7OGuzbE) ; suggestion YouTube « origine du nom ndiaye ». Mais les petites vidéos françaises sur un seul nom font 482 (https://youtu.be/Z-wUAq178HY) à 8 254 vues (https://youtu.be/bhArL6u84wU). Relevé du 27 décembre 2026.",
+ "certitude": "probable pour le contenu, pari pour les vues : les mécanismes sont prouvés pour les noms mandingues, mais personne n'a testé cette question d'ensemble en français.",
+ "musique_son": "Kora ou percussion légère seulement si la licence est claire, sinon thème « enquête » ; coup de tampon à chaque nom compté, silence de 0,6 s avant la question, claquement de papier quand les étiquettes se retournent.",
+ "total": 77,
+ "critique": {
+  "depart": "4:00",
+  "raison": "Dans l'ancienne version, je partais à 0:07 : je ne suis pas venu pour compter des Martin à Paris, et le chiffre était faux. Dans la nouvelle, le risque est à 2:40 : la carte des routes ressemble à un cours. Si elle dépasse 60 secondes, je pars vers 4:00.",
+  "corrige": "Titre plus clair. Erreur de comptage corrigée : 4 Martin, pas 2. Ajout d'une vraie preuve à 0:04, 11 Diarra au Journal officiel du Mali, qui rend le moment fort bien plus surprenant. Effet « le nom change à la frontière » supprimé : aucune source ne le dit. Citation de Bakary Traoré remise en entier. « Dialos » rétabli dans la citation de 1889. Conclusion limitée à ce que les études prouvent. Miniature « 10 FOIS ! », avec trois petites étiquettes au lieu de six."
+ },
+ "a_verifier": [
+  "Capturer la vraie note 19 de Smith : elle a été lue par un outil de lecture, pas à l'écran (téléchargement direct coupé).",
+  "Chercher une étude qui explique le nombre de Ndiaye et de Diop au Sénégal. Rien trouvé ce jour.",
+  "Recompter les trois listes le jour de la fabrication. Pour le Mali, voir si le décret d'août 2023 (conseil élargi à 147 membres) peut remplacer celui de 2020.",
+  "Vérifier la date exacte de l'inscription UNESCO (la page dit seulement 2026).",
+  "Mesurer si la carte de 2:40 tient en 60 secondes.",
+  "Faire valider la miniature sans visage, puis la relire en petit."
+ ]
+}

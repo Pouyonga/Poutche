@@ -1,0 +1,891 @@
+1
+00:00:00,577 --> 00:00:01,342
+Budget.
+
+2
+00:00:01,577 --> 00:00:02,342
+Ticket.
+
+3
+00:00:02,423 --> 00:00:03,112
+Tennis.
+
+4
+00:00:03,346 --> 00:00:05,035
+Tu crois que ce sont des mots anglais ?
+
+5
+00:00:05,090 --> 00:00:06,625
+Regarde ce dictionnaire français.
+
+6
+00:00:07,013 --> 00:00:10,860
+Budget vient de « bougette » : un petit sac de cuir, en ancien
+
+7
+00:00:10,860 --> 00:00:11,702
+français !
+
+8
+00:00:11,812 --> 00:00:13,043
+Et tennis ?
+
+9
+00:00:13,043 --> 00:00:14,347
+Du verbe « tenir ».
+
+10
+00:00:14,582 --> 00:00:15,402
+« Tenez !
+
+11
+00:00:15,402 --> 00:00:17,886
+» C'est ce que criait le joueur, en lançant la balle.
+
+12
+00:00:18,242 --> 00:00:21,315
+Alors, pourquoi l'anglais est rempli de mots français ?
+
+13
+00:00:21,587 --> 00:00:24,741
+Dans un gros dictionnaire d'Oxford, plus d'un mot sur quatre
+
+14
+00:00:24,741 --> 00:00:25,891
+vient du français.
+
+15
+00:00:26,019 --> 00:00:30,862
+On accuse toujours le même homme : Guillaume le Conquérant, en 1066.
+
+16
+00:00:30,931 --> 00:00:32,238
+Sauf que…
+
+17
+00:00:32,238 --> 00:00:33,773
+les dates ne collent pas.
+
+18
+00:00:33,854 --> 00:00:37,508
+La plus grosse vague de mots arrive environ 300 ans après lui.
+
+19
+00:00:37,508 --> 00:00:39,542
+Et la raison est très bizarre…
+
+20
+00:00:40,090 --> 00:00:41,860
+Pour comprendre, on va jouer.
+
+21
+00:00:41,860 --> 00:00:43,052
+Moi, c'est Lou.
+
+22
+00:00:43,052 --> 00:00:44,475
+Lui, c'est Globi.
+
+23
+00:00:44,475 --> 00:00:46,744
+La règle est simple : trois mots anglais.
+
+24
+00:00:46,744 --> 00:00:48,206
+Deux viennent du français.
+
+25
+00:00:48,206 --> 00:00:49,937
+Le troisième, c'est l'intrus.
+
+26
+00:00:49,937 --> 00:00:51,856
+Tu as trois secondes pour le trouver !
+
+27
+00:00:52,126 --> 00:00:53,122
+Première manche.
+
+28
+00:00:53,511 --> 00:00:55,199
+Money, l'argent.
+
+29
+00:00:55,280 --> 00:00:57,161
+Sky, le ciel.
+
+30
+00:00:57,280 --> 00:00:59,276
+Mushroom, le champignon.
+
+31
+00:00:59,357 --> 00:01:00,430
+Où est l'intrus ?
+
+32
+00:01:03,004 --> 00:01:04,158
+C'est sky !
+
+33
+00:01:04,158 --> 00:01:06,000
+Lui, il vient des Vikings.
+
+34
+00:01:06,253 --> 00:01:09,711
+Money, c'est notre vieux mot « moneie » : la monnaie.
+
+35
+00:01:09,791 --> 00:01:11,022
+Et mushroom ?
+
+36
+00:01:11,022 --> 00:01:12,073
+C'est « mousseron » !
+
+37
+00:01:12,073 --> 00:01:14,788
+Un petit champignon, qu'on ramasse encore dans les prés.
+
+38
+00:01:15,144 --> 00:01:16,448
+Mousseron…
+
+39
+00:01:16,452 --> 00:01:17,217
+mushroom.
+
+40
+00:01:17,452 --> 00:01:18,371
+Tu l'entends ?
+
+41
+00:01:18,737 --> 00:01:20,579
+Deuxième manche, plus dure.
+
+42
+00:01:20,967 --> 00:01:23,002
+Squirrel, l'écureuil.
+
+43
+00:01:23,121 --> 00:01:24,656
+House, la maison.
+
+44
+00:01:24,967 --> 00:01:27,117
+Curfew, le couvre-feu.
+
+45
+00:01:29,689 --> 00:01:31,792
+L'intrus, c'est house !
+
+46
+00:01:31,792 --> 00:01:33,609
+Un vrai mot de vieil anglais.
+
+47
+00:01:33,767 --> 00:01:37,690
+Squirrel, c'est « escurel », l'écureuil d'autrefois.
+
+48
+00:01:37,690 --> 00:01:38,844
+Et curfew…
+
+49
+00:01:38,844 --> 00:01:39,456
+écoute bien.
+
+50
+00:01:39,767 --> 00:01:40,840
+Couvre-feu.
+
+51
+00:01:40,921 --> 00:01:41,917
+Curfew !
+
+52
+00:01:42,187 --> 00:01:45,029
+Au Moyen Âge, c'était un signal, le soir.
+
+53
+00:01:45,263 --> 00:01:47,533
+Il fallait couvrir le feu dans la cheminée.
+
+54
+00:01:47,533 --> 00:01:49,725
+Aujourd'hui, le feu a disparu.
+
+55
+00:01:49,725 --> 00:01:51,029
+Le mot est resté.
+
+56
+00:01:51,380 --> 00:01:52,376
+Dernière manche.
+
+57
+00:01:52,457 --> 00:01:54,414
+Attention, il y a un piège !
+
+58
+00:01:54,534 --> 00:01:55,991
+Water, l'eau.
+
+59
+00:01:56,226 --> 00:01:58,953
+Mortgage, le crédit pour acheter une maison.
+
+60
+00:01:58,995 --> 00:02:01,991
+Et Mayday, l'appel au secours des pilotes.
+
+61
+00:02:04,568 --> 00:02:06,949
+L'intrus, c'est water.
+
+62
+00:02:07,065 --> 00:02:10,988
+Mortgage, coupe-le en deux : « mort », et « gage ».
+
+63
+00:02:10,988 --> 00:02:12,245
+Un gage mort !
+
+64
+00:02:12,245 --> 00:02:14,369
+Pas très rassurant, pour un crédit…
+
+65
+00:02:14,583 --> 00:02:15,733
+Et Mayday ?
+
+66
+00:02:15,737 --> 00:02:17,387
+Rien à voir avec le mois de mai.
+
+67
+00:02:17,429 --> 00:02:19,583
+C'est du français : « m'aider » !
+
+68
+00:02:19,583 --> 00:02:22,621
+Partout dans le monde, un pilote en danger appelle au secours…
+
+69
+00:02:22,621 --> 00:02:23,579
+en français.
+
+70
+00:02:24,144 --> 00:02:25,144
+Trois sur trois ?
+
+71
+00:02:25,144 --> 00:02:26,144
+Bravo !
+
+72
+00:02:26,144 --> 00:02:29,811
+Mais certains mots ont fait encore plus fort : l'aller-retour !
+
+73
+00:02:29,811 --> 00:02:32,683
+Ils partent en Angleterre, ils changent de tête, et ils
+
+74
+00:02:32,683 --> 00:02:34,448
+reviennent chez nous, déguisés.
+
+75
+00:02:34,627 --> 00:02:38,546
+Desport, le vieux mot pour s'amuser, revient en « sport ».
+
+76
+00:02:38,858 --> 00:02:42,704
+Étiquette, un billet qu'on affiche, revient en « ticket ».
+
+77
+00:02:42,704 --> 00:02:46,392
+Et bougette, notre petit sac, revient en « budget ».
+
+78
+00:02:46,615 --> 00:02:50,462
+En 1798, un journal de Paris est furieux.
+
+79
+00:02:50,462 --> 00:02:53,051
+Des députés osent dire « budget » !
+
+80
+00:02:53,051 --> 00:02:55,262
+Il écrit : « Quelle barbarie !
+
+81
+00:02:55,262 --> 00:02:57,765
+» Il avait pourtant reconnu notre vieille bougette.
+
+82
+00:02:58,312 --> 00:02:59,042
+Bon.
+
+83
+00:02:59,042 --> 00:03:00,927
+Maintenant, on cherche le coupable.
+
+84
+00:03:00,927 --> 00:03:02,846
+Qui a mis tous ces mots dans l'anglais ?
+
+85
+00:03:03,017 --> 00:03:06,552
+Suspect numéro un : Guillaume, duc de Normandie.
+
+86
+00:03:06,863 --> 00:03:09,633
+En 1066, il traverse la Manche.
+
+87
+00:03:09,633 --> 00:03:11,594
+Il gagne la bataille de Hastings.
+
+88
+00:03:11,594 --> 00:03:13,475
+Et il devient roi d'Angleterre.
+
+89
+00:03:13,651 --> 00:03:16,612
+Il donne presque tous les postes importants à des Normands, qui
+
+90
+00:03:16,612 --> 00:03:17,570
+parlent français.
+
+91
+00:03:17,651 --> 00:03:22,036
+Le roi, les juges, les seigneurs : là-haut, on parle français.
+
+92
+00:03:22,036 --> 00:03:24,109
+En bas, le peuple parle anglais.
+
+93
+00:03:24,333 --> 00:03:26,948
+Et ces Normands ont même laissé leur accent !
+
+94
+00:03:26,948 --> 00:03:30,329
+Là où nous disons « gue », eux disaient souvent « we ».
+
+95
+00:03:30,523 --> 00:03:31,288
+Regarde.
+
+96
+00:03:31,600 --> 00:03:32,523
+Guerre…
+
+97
+00:03:32,523 --> 00:03:33,212
+war.
+
+98
+00:03:33,446 --> 00:03:34,523
+Garantie…
+
+99
+00:03:34,523 --> 00:03:35,523
+warranty.
+
+100
+00:03:35,523 --> 00:03:36,677
+Garde-robe…
+
+101
+00:03:36,677 --> 00:03:37,677
+wardrobe.
+
+102
+00:03:37,677 --> 00:03:38,600
+Et Guillaume ?
+
+103
+00:03:38,600 --> 00:03:39,519
+William !
+
+104
+00:03:40,085 --> 00:03:41,312
+Affaire classée ?
+
+105
+00:03:41,315 --> 00:03:42,235
+Pas si vite !
+
+106
+00:03:42,238 --> 00:03:43,158
+On fait un test.
+
+107
+00:03:43,469 --> 00:03:46,235
+Voici les cent mots les plus utilisés en anglais.
+
+108
+00:03:46,315 --> 00:03:49,892
+Le vieil anglais et les Vikings en ont donné la plus grande partie.
+
+109
+00:03:49,892 --> 00:03:52,158
+À ton avis, combien viennent d'ailleurs ?
+
+110
+00:03:54,056 --> 00:03:54,898
+Quatre !
+
+111
+00:03:54,979 --> 00:03:57,975
+D'après une étude, seulement quatre sur cent.
+
+112
+00:03:58,017 --> 00:04:00,825
+The, and, you, I…
+
+113
+00:04:00,825 --> 00:04:03,402
+Les mots de tous les jours sont restés bien anglais.
+
+114
+00:04:03,402 --> 00:04:06,287
+Et à eux seuls, ces cent petits mots remplissent environ la
+
+115
+00:04:06,287 --> 00:04:08,667
+moitié de tout ce qui s'écrit en anglais !
+
+116
+00:04:08,958 --> 00:04:10,932
+Les murs de la maison sont anglais.
+
+117
+00:04:10,932 --> 00:04:13,954
+C'est dans les placards que tu trouves du français, partout.
+
+118
+00:04:14,404 --> 00:04:18,708
+Premier indice, donc : le peuple n'a jamais arrêté de parler anglais.
+
+119
+00:04:18,788 --> 00:04:20,788
+Guillaume n'a pas remplacé la langue.
+
+120
+00:04:20,788 --> 00:04:23,400
+Alors, comment tous nos mots sont entrés dedans ?
+
+121
+00:04:23,773 --> 00:04:26,115
+Il y a une réponse que tout le monde raconte.
+
+122
+00:04:26,158 --> 00:04:28,923
+C'est notre suspect numéro deux : le cochon !
+
+123
+00:04:29,082 --> 00:04:32,001
+En anglais, le cochon vivant, c'est pig.
+
+124
+00:04:32,159 --> 00:04:34,001
+Dans l'assiette, c'est pork.
+
+125
+00:04:34,236 --> 00:04:36,159
+La vache, c'est cow.
+
+126
+00:04:36,159 --> 00:04:38,693
+Dans l'assiette, beef : le bœuf !
+
+127
+00:04:38,862 --> 00:04:40,704
+L'explication semble parfaite.
+
+128
+00:04:40,862 --> 00:04:43,131
+Les paysans anglais gardent les animaux.
+
+129
+00:04:43,131 --> 00:04:44,862
+Les seigneurs français les mangent.
+
+130
+00:04:44,862 --> 00:04:46,012
+Chacun son mot !
+
+131
+00:04:46,276 --> 00:04:48,712
+Mais qui a rendu cette histoire célèbre ?
+
+132
+00:04:48,712 --> 00:04:49,622
+Un bouffon…
+
+133
+00:04:49,622 --> 00:04:50,840
+dans un roman !
+
+134
+00:04:50,840 --> 00:04:53,468
+Ivanhoé, écrit en 1819.
+
+135
+00:04:53,468 --> 00:04:55,657
+Plus de 700 ans après Guillaume.
+
+136
+00:04:55,926 --> 00:04:59,311
+Pork et beef viennent bien du français, ça, c'est vrai.
+
+137
+00:04:59,311 --> 00:05:03,080
+Mais longtemps, beef a aussi voulu dire l'animal vivant.
+
+138
+00:05:03,080 --> 00:05:05,464
+Et mutton, le mouton, pareil.
+
+139
+00:05:05,464 --> 00:05:08,537
+La jolie séparation, elle, est venue bien plus tard.
+
+140
+00:05:09,008 --> 00:05:10,773
+Et voici le plus étrange.
+
+141
+00:05:10,854 --> 00:05:13,658
+Le grand dictionnaire d'Oxford a étudié les textes.
+
+142
+00:05:13,700 --> 00:05:17,504
+Avant Guillaume, l'anglais a à peine une poignée de mots français.
+
+143
+00:05:17,546 --> 00:05:18,850
+Et juste après lui ?
+
+144
+00:05:18,854 --> 00:05:20,235
+Presque pas plus !
+
+145
+00:05:20,443 --> 00:05:24,174
+Le français est pourtant partout : chez le roi, chez les juges,
+
+146
+00:05:24,174 --> 00:05:25,366
+dans les livres.
+
+147
+00:05:25,366 --> 00:05:27,366
+Mais il reste à côté de l'anglais.
+
+148
+00:05:27,366 --> 00:05:28,132
+Pas dedans.
+
+149
+00:05:28,389 --> 00:05:30,851
+Le grand déluge arrive bien plus tard.
+
+150
+00:05:30,851 --> 00:05:32,309
+Vers 1400 !
+
+151
+00:05:32,515 --> 00:05:35,050
+Alors, qu'est-ce qui s'est passé, à ce moment-là ?
+
+152
+00:05:35,054 --> 00:05:36,054
+Une invasion ?
+
+153
+00:05:36,054 --> 00:05:37,512
+Un nouveau roi français ?
+
+154
+00:05:37,721 --> 00:05:38,371
+Non.
+
+155
+00:05:38,413 --> 00:05:42,473
+Exactement le contraire. 1362.
+
+156
+00:05:42,862 --> 00:05:46,054
+Une loi reconnaît un gros problème : dans les tribunaux, on
+
+157
+00:05:46,054 --> 00:05:47,054
+parle français…
+
+158
+00:05:47,054 --> 00:05:49,242
+et les gens ne comprennent rien !
+
+159
+00:05:49,246 --> 00:05:52,858
+Imagine : on te juge, et tu ne sais même pas de quoi on t'accuse.
+
+160
+00:05:53,079 --> 00:05:55,844
+La loi ordonne donc de parler anglais au tribunal.
+
+161
+00:05:56,079 --> 00:05:58,537
+Et tu sais dans quelle langue elle est écrite, cette loi ?
+
+162
+00:05:58,617 --> 00:06:02,237
+En français ! 1399.
+
+163
+00:06:02,237 --> 00:06:04,518
+Henri IV devient roi d'Angleterre.
+
+164
+00:06:04,518 --> 00:06:07,352
+C'est le premier, depuis Guillaume, dont la langue maternelle
+
+165
+00:06:07,352 --> 00:06:08,313
+est l'anglais.
+
+166
+00:06:08,313 --> 00:06:10,540
+Il a fallu plus de 300 ans !
+
+167
+00:06:10,909 --> 00:06:12,498
+Tu comprends, maintenant ?
+
+168
+00:06:12,498 --> 00:06:14,755
+L'anglais s'est rempli de mots français…
+
+169
+00:06:14,755 --> 00:06:17,601
+au moment où les puissants d'Angleterre ont arrêté de parler
+
+170
+00:06:17,601 --> 00:06:18,366
+français !
+
+171
+00:06:19,105 --> 00:06:20,528
+C'est comme un déménagement.
+
+172
+00:06:20,528 --> 00:06:23,066
+Pendant des siècles, ils ont vécu en français.
+
+173
+00:06:23,066 --> 00:06:25,797
+Puis ils changent de maison, et ils passent à l'anglais.
+
+174
+00:06:25,797 --> 00:06:27,409
+Mais ils emportent leurs meubles !
+
+175
+00:06:27,627 --> 00:06:31,242
+Pour parler de justice, de gouvernement ou d'argent, l'anglais
+
+176
+00:06:31,242 --> 00:06:32,704
+écrit manque de mots.
+
+177
+00:06:32,704 --> 00:06:34,431
+Alors, ils gardent les leurs.
+
+178
+00:06:34,550 --> 00:06:35,315
+Justice.
+
+179
+00:06:35,627 --> 00:06:36,392
+Government.
+
+180
+00:06:36,704 --> 00:06:37,315
+Money.
+
+181
+00:06:37,550 --> 00:06:38,623
+Parliament.
+
+182
+00:06:38,885 --> 00:06:41,397
+Et si tu parles deux langues, tu connais ça !
+
+183
+00:06:41,397 --> 00:06:45,654
+À Dakar, à Abidjan ou à Paris, tu commences ta phrase dans une langue…
+
+184
+00:06:45,654 --> 00:06:47,342
+et tu prends un mot dans l'autre.
+
+185
+00:06:47,797 --> 00:06:50,793
+Et ça, c'est une astuce en or pour tes cours d'anglais.
+
+186
+00:06:51,105 --> 00:06:53,832
+Souvent, il existe deux mots pour la même chose.
+
+187
+00:06:53,874 --> 00:06:55,874
+Le petit mot simple est anglais.
+
+188
+00:06:55,874 --> 00:06:57,793
+Le mot chic vient du français !
+
+189
+00:06:57,953 --> 00:07:00,257
+Pour toi, « commencer », c'est banal.
+
+190
+00:07:00,414 --> 00:07:02,684
+Mais en anglais, on dit begin…
+
+191
+00:07:02,684 --> 00:07:04,641
+et « commence », ça fait très sérieux.
+
+192
+00:07:04,953 --> 00:07:05,872
+Une maison ?
+
+193
+00:07:05,876 --> 00:07:06,564
+House.
+
+194
+00:07:06,799 --> 00:07:08,795
+Une énorme maison de riche ?
+
+195
+00:07:08,799 --> 00:07:09,564
+Mansion.
+
+196
+00:07:09,722 --> 00:07:12,949
+Oui : notre « maison » a un cousin milliardaire !
+
+197
+00:07:13,205 --> 00:07:15,893
+Et parfois, il n'y a presque rien à traduire.
+
+198
+00:07:16,205 --> 00:07:16,970
+Table.
+
+199
+00:07:17,051 --> 00:07:17,816
+Orange.
+
+200
+00:07:17,974 --> 00:07:18,739
+Village.
+
+201
+00:07:18,974 --> 00:07:19,739
+Forest.
+
+202
+00:07:19,974 --> 00:07:20,586
+Fruit.
+
+203
+00:07:20,897 --> 00:07:23,743
+Tu connais déjà beaucoup plus d'anglais que tu ne le crois !
+
+204
+00:07:23,743 --> 00:07:26,936
+Donc, si un mot te manque, tente le mot français avec l'accent.
+
+205
+00:07:26,936 --> 00:07:28,820
+Ça marche étonnamment souvent.
+
+206
+00:07:28,820 --> 00:07:32,701
+Mais pas toujours : « library », ce n'est pas la librairie.
+
+207
+00:07:32,743 --> 00:07:34,201
+C'est la bibliothèque !
+
+208
+00:07:34,651 --> 00:07:37,916
+Et il reste un endroit où le français n'est jamais parti.
+
+209
+00:07:38,036 --> 00:07:39,686
+Le Parlement de Londres.
+
+210
+00:07:39,805 --> 00:07:43,113
+Encore aujourd'hui, quand le roi approuve une loi, on prononce
+
+211
+00:07:43,113 --> 00:07:45,339
+cette phrase : « Le Roy le veult.
+
+212
+00:07:45,651 --> 00:07:46,878
+» Le roi le veut !
+
+213
+00:07:47,090 --> 00:07:48,779
+Et regarde ses armoiries.
+
+214
+00:07:48,860 --> 00:07:51,360
+En bas : « Dieu et mon droit ».
+
+215
+00:07:51,360 --> 00:07:52,702
+En français, bien sûr.
+
+216
+00:07:53,262 --> 00:07:53,873
+Voilà.
+
+217
+00:07:54,108 --> 00:07:55,642
+Guillaume a ouvert la porte.
+
+218
+00:07:55,954 --> 00:07:58,377
+Mais les mots français sont entrés en masse quand les
+
+219
+00:07:58,377 --> 00:08:00,873
+puissants, eux, ont quitté le français.
+
+220
+00:08:01,320 --> 00:08:03,731
+Et toi, quel mot t'a le plus surpris ?
+
+221
+00:08:03,731 --> 00:08:06,089
+Et si tu parles une autre langue, donne-moi un mot qu'elle a
+
+222
+00:08:06,089 --> 00:08:07,166
+pris au français.
+
+223
+00:08:07,166 --> 00:08:08,547
+Dis-le-moi en commentaire !

@@ -1,0 +1,208 @@
+{
+ "cle": "japon",
+ "titre": "Pourquoi le Japon a deux électricités ?",
+ "miniature": "Image faite : images/final/japon.jpg. Concept changé : aucune photo libre de prise japonaise n'a pu être récupérée (Wikimedia Commons répond 429, Pexels 403), et deux prises plus une carte faisaient trop d'éléments. Nouvelle image : une carte en papier bleu très pâle, déchirée de haut en bas par un énorme éclair rouge vif, en vrai bord de papier arraché. L'éclair coupe le Japon entre Itoigawa et la Fuji-gawa, la vraie limite : l'ouest en bleu, l'est en jaune (Natural Earth, carte simplifiée, l'île de Sado est cachée par l'éclair). Étiquette blanche en haut à gauche, police Bricolage, sur deux lignes : JAMAIS RÉPARÉ. Le texte est vrai pour le pays entier, mais la vidéo doit dire que Kyushu, elle, a été unifiée en 1960. Aucun chiffre 50 ou 60. Pas de visage (exception à faire valider). Coin bas droit libre.",
+ "texte_miniature": "JAMAIS RÉPARÉ",
+ "note_clic": "7/10 : le pays cassé se lit vite et le texte contredit le titre, mais « électricité » reste un mot froid, sans enjeu pour quelqu'un qui ne pense pas déjà au Japon.",
+ "titres_ecartes": [
+  "Pourquoi cette rivière coupe l'électricité du Japon en deux ?",
+  "Pourquoi le Japon est coupé en deux par l'électricité ? (trop proche d'une vidéo française existante)",
+  "Même ville, deux électricités : que se passe-t-il au Japon ?",
+  "Pourquoi Tokyo et Osaka n'ont pas le même courant ?",
+  "Pourquoi le Japon n'arrive pas à réparer cette erreur de 1895 ?",
+  "Pourquoi le Japon ne peut pas partager son électricité ?",
+  "Pourquoi une horloge japonaise peut avancer de 12 minutes par heure ?",
+  "Pourquoi le Japon a la même prise, mais pas le même courant ?",
+  "La rivière qui sépare deux Japon électriques",
+  "Au Japon, ce pont change l'électricité : pourquoi ? (plus concret, mais il faudrait une miniature avec le pont, et le Japon ne s'y reconnaît pas)"
+ ],
+ "miniatures_ecartees": [
+  "Photo d'un pont japonais, moitié gauche bleue, moitié droite orange, texte « 2 COURANTS » : le Japon ne se reconnaît pas en petit",
+  "Deux vieilles horloges identiques avec une heure différente, texte « LAQUELLE MENT ? » : joli, mais on pense au décalage horaire",
+  "Tokyo de nuit, une moitié éteinte, texte « PANNE TOTALE ? » : trompeur, la panne de 2011 n'était pas totale",
+  "Deux portraits d'époque face à face, texte « LEUR DISPUTE » : personne ne les connaît, et la rivalité reste une hypothèse",
+  "Japon cassé avec la même prise photographiée deux fois, « LA MÊME PRISE ! » : remplacé, pas de photo libre obtenue et trop d'éléments en petit"
+ ],
+ "intro": [
+  {
+   "t": "0:00-0:04",
+   "voix": "Au Japon, tu passes ce pont… et l'électricité change.",
+   "image": "Vue réelle d'un pont sur la Fuji-gawa ; un trait rouge se déchire au milieu de la rivière."
+  },
+  {
+   "t": "0:04-0:08",
+   "voix": "Regarde cette télé locale : même ville, deux électricités !",
+   "image": "À 0:04, vraie capture de l'article de SBS (12 mars 2023), titre surligné, traduction en étiquette."
+  },
+  {
+   "t": "0:08-0:11",
+   "voix": "La prise est la même. Pas le courant.",
+   "image": "Deux gros plans de la même prise à deux fentes ; l'étiquette passe de 50 à 60."
+  },
+  {
+   "t": "0:11-0:14",
+   "voix": "Pourquoi le Japon a deux électricités ?",
+   "image": "Question en étiquette papier sur la carte cassée. Demi-seconde de silence."
+  },
+  {
+   "t": "0:14-0:19",
+   "voix": "Du mauvais côté, une vieille horloge peut avancer de douze minutes… par heure !",
+   "image": "Vraie horloge ancienne ; les aiguilles filent, un compteur affiche +12 min. Tag « horloge réglée par le courant, notre calcul »."
+  },
+  {
+   "t": "0:19-0:25",
+   "voix": "En deux mille onze, Tokyo manque de courant. L'ouest pourrait aider… mais le passage est minuscule.",
+   "image": "Carte : l'est s'assombrit, l'ouest reste clair ; un fil jaune bute sur le trou rouge. Capture IEEE Spectrum."
+  },
+  {
+   "t": "0:25-0:30",
+   "voix": "Le plus fou ? Ils ont déjà réparé une île entière. Pourquoi pas le reste ?",
+   "image": "L'île de Kyushu, bicolore, devient d'une seule couleur. Coupe sèche avant toute date."
+  }
+ ],
+ "plan": [
+  {
+   "m": "0:30",
+   "texte": "Le test de la rivière. À Fuji, la rive gauche de la Fuji-gawa est à 50 hertz, la rive droite à 60. La ville est coupée depuis une fusion de communes. Une phrase pour comprendre : le courant fait des allers-retours, 50 ou 60 par seconde. Lou passe le pont, Globi compte. L'article cite aussi l'autre repère de la frontière, au nord : Itoigawa. Étiquette « carte simplifiée » : la frontière ne suit pas la rivière partout."
+  },
+  {
+   "m": "1:20",
+   "texte": "Ce que ça change chez toi. Liste de SBS à l'écran : télé et ordinateur, aucun souci ; ventilateur, mixeur, aspirateur, ils peuvent marcher moins bien ; certains lave-linge, frigos et micro-ondes à vérifier avant de brancher. MOMENT FORT : deux horloges identiques, 50 et 60. Au bout d'une heure, l'une affiche 1 h 12 (calcul à nous). On laisse le spectateur faire le calcul : 60 divisé par 50. Nuance dite tout de suite : les appareils récents acceptent souvent les deux."
+  },
+  {
+   "m": "2:20",
+   "texte": "Et ta prise à toi ? À Paris, Dakar et Abidjan, on trouve la même prise de type E et le même courant : 230 volts, 50 hertz. Environ 4 900 km entre Paris et Abidjan, et la même fiche entre. Au Japon, un pont de 400 mètres suffit pour changer de courant, avec la même prise et les mêmes 100 volts. Une phrase seulement sur le reste du monde : 15 types de prises. Ailleurs, le trou dans le mur te prévient souvent d'un changement. Ici, rien ne te prévient. (La norme de 1986 est retirée du plan : hors sujet, elle fait partir.)"
+  },
+  {
+   "m": "3:35",
+   "texte": "Premier indice : au début, c'était pire. Osaka allume sa première centrale le 20 mai 1889 avec une machine américaine à 125 hertz. Chaque centrale vit dans son coin et choisit son rythme. Donc le problème n'est pas « deux courants ». C'est : pourquoi en reste-t-il exactement deux ?"
+  },
+  {
+   "m": "4:30",
+   "texte": "Deux achats. Septembre 1895 : la centrale d'Asakusa, à Tokyo, commence à fournir du courant, avec des machines allemandes AEG à 50 hertz. Mars 1897 : Osaka lance une machine américaine General Electric à 60 hertz. Les deux réseaux grandissent, comme deux taches d'encre, et se rejoignent au milieu du pays. À l'écran : « la télé SBS dit 1896, l'historien dit septembre 1895 ; les sources ne comptent pas la même étape ». Relance : pourquoi Tokyo n'a-t-elle pas acheté américain, alors qu'elle utilisait déjà les machines d'Edison ?"
+  },
+  {
+   "m": "5:25",
+   "texte": "L'homme au milieu. Iwadare Kunihiko, Japonais, travaille chez Edison. Osaka le recrute. Il choisit le courant alternatif, alors qu'Edison défend le continu, et rapporte à Osaka l'exclusivité japonaise du fournisseur américain, qui se fondra dans General Electric. Pour acheter la même marque, Tokyo aurait donc dû passer par son rival. L'historien Oshima Masaaki écrit que si cela s'était fait, tout le Japon serait sans doute à 60 hertz. L'aveu, dit clairement : aucun document ne prouve que Tokyo ait demandé ou qu'Osaka ait refusé. La rivalité est son hypothèse. Le Japan Times donne la version simple : personne n'imaginait que ces réseaux se toucheraient un jour. On montre les deux."
+  },
+  {
+   "m": "6:35",
+   "texte": "Le jour où ça coûte cher. 11 mars 2011 : séisme et tsunami. Plus de 27 gigawatts de centrales à l'arrêt selon IEEE Spectrum, coupures tournantes autour de Tokyo. L'ouest peut aider, mais trois stations ne laissent passer que 1,2 gigawatt au plus : 27 perdus, 1,2 qui passe. Visuel : une piscine d'un côté, une paille au milieu. Ton sobre, aucune image de victimes."
+  },
+  {
+   "m": "7:25",
+   "texte": "La machine qui traduit. À Sakuma, depuis 1965, une station transforme le 50 en 60 et l'inverse : une première mondiale. Le train rapide Tokyo-Osaka, lui, roule en 60 hertz partout ; à l'est de la rivière, la compagnie transforme le courant avant de le lui donner. Aujourd'hui, les stations peuvent faire passer 2,1 gigawatts. L'agrandissement en cours prend du retard : un document officiel du 30 juillet 2026 annonce mars 2030 ou plus tard, à cause de terrains difficiles à obtenir."
+  },
+  {
+   "m": "8:15",
+   "texte": "Le retournement promis : ils savent le réparer ! L'île de Kyushu avait elle aussi deux courants. Le gouvernement décide l'unification en décembre 1949. Il faut convaincre les mines de charbon et les usines, et partager la facture. Le 50 hertz y disparaît le 30 juin 1960 : plus de dix ans pour une seule île. Alors pourquoi pas tout le pays ? L'estimation faite après 2011 : environ 10 000 milliards de yens rien que pour les équipements des compagnies d'électricité, et plus de 40 ans de travaux. Et de quel côté ? Celui qui change paie."
+  },
+  {
+   "m": "9:05",
+   "texte": "La réponse, puis retour au pont. Deux achats sans plan commun, puis deux réseaux trop grands pour changer. La pièce « querelle entre deux villes » n'entre qu'à moitié dans le trou : aucun document. La pièce « personne n'avait prévu que les réseaux se toucheraient » entre. Même premier plan du pont, avec un cercle jaune sur la prise."
+  },
+  {
+   "m": "9:35",
+   "texte": "Fin. Question à épingler : « Tu as déjà voyagé avec un appareil qui ne marchait plus ? Dans quel pays ? » Vidéo suivante en une phrase, isolée. Fin vers 9:50."
+  }
+ ],
+ "wow": "Vers 1:50, les deux horloges. Deux copies de la même horloge partent à midi, l'une sur la rive 50, l'autre sur la rive 60, posées sur la carte. En 6 secondes d'écran, une heure passe : la première montre 13 h 00, la seconde 13 h 12. Codable en Playwright : aiguilles tournées par script, vitesses dans un rapport exact de 6 sur 5, un tic différent à gauche et à droite dans le son, puis silence. Condition à dire : horloge ancienne, faite pour 50 hertz, dont le moteur suit le courant.",
+ "sources": [
+  {
+   "nom": "SBS / TBS News Dig, 12 mars 2023 (japonais)",
+   "url": "https://newsdig.tbs.co.jp/articles/sbs/373392?display=1",
+   "prouve": "Relu. Ville de Fuji coupée par la rivière, appareils concernés, environ 10 000 milliards de yens pour les seuls équipements des compagnies, plus de 40 ans. ATTENTION : sa légende parle d'un pont de « quelques dizaines de mètres », c'est faux ; et il date la machine de Tokyo de 1896"
+  },
+  {
+   "nom": "Oshima Masaaki, bulletin d'histoire de l'Institut japonais des ingénieurs électriciens, n° 83, 2020 (japonais)",
+   "url": "http://www2.iee.or.jp/~fms/tech_a/ahee/newsletters/pdf/n83.pdf",
+   "prouve": "Relu en japonais. 20 mai 1889 à 125 hertz, septembre 1895, mars 1897 à 60 hertz, exclusivité d'Osaka, hypothèse de la rivalité ; il écrit lui-même qu'il n'a trouvé aucun document sur une demande ou un refus"
+  },
+  {
+   "nom": "Japan Times, 19 juillet 2011",
+   "url": "https://www.japantimes.co.jp/news/2011/07/19/reference/japans-incompatible-power-grids/",
+   "prouve": "Relu. Machines allemandes et américaines, frontière, horloges électriques concernées, trois stations d'environ 1 gigawatt, personne ne pensait à la compatibilité"
+  },
+  {
+   "nom": "IEEE Spectrum, 2011",
+   "url": "https://spectrum.ieee.org/why-japans-fragmented-grid-cant-cope",
+   "prouve": "Lu. Plus de 27 gigawatts perdus, coupures tournantes, ouest capable d'aider mais bloqué, 1,2 gigawatt au plus"
+  },
+  {
+   "nom": "OCCTO, document 3 du 30 juillet 2026 (japonais)",
+   "url": "https://www.occto.or.jp/assets/iinkai/kouikikeitouseibi_hyouka/14/hyouka_14_03_01.pdf",
+   "prouve": "Lu. Fin de l'agrandissement prévue en mars 2030 ou plus tard, terrains difficiles"
+  },
+  {
+   "nom": "OCCTO, capacités des liaisons, 2026 (japonais)",
+   "url": "https://www.occto.or.jp/assets/iinkai/unyouyouryou/26002/2026_2_2.pdf",
+   "prouve": "Lu. Liaison Tokyo-Chubu : 2,1 gigawatts, station par station. Remplace Wikipédia"
+  },
+  {
+   "nom": "JR Central, communiqué sur ses convertisseurs (japonais)",
+   "url": "https://jr-central.co.jp/news/release/_pdf/000041081.pdf",
+   "prouve": "Lu. Le train rapide roule en 60 hertz sur toute la ligne ; à l'est de la Fuji-gawa, le courant à 50 est converti. Remplace Wikipédia"
+  },
+  {
+   "nom": "Préfecture de Shizuoka, centenaire du pont de la Fuji-gawa (japonais)",
+   "url": "https://www.pref.shizuoka.jp/machizukuri/dobokujimusho/fujidoboku/1046023/1065031.html",
+   "prouve": "Lu. Longueur du pont : 399,4 mètres"
+  },
+  {
+   "nom": "Fiche patrimoine de Sakuma, Institut japonais des ingénieurs électriciens",
+   "url": "https://www.iee.jp/file/foundation/data02/ishi-10/ishi-0809.pdf",
+   "prouve": "Relu. 1965, première station de ce type au monde pour un réseau public, premier lien entre l'est et l'ouest"
+  },
+  {
+   "nom": "The Shashi, histoire de Kyushu Electric (japonais)",
+   "url": "https://the-shashi.com/tse/9508/decisions/frequency-unification-1952/",
+   "prouve": "Relu. Décision de décembre 1949, fin le 30 juin 1960. Site secondaire qui cite l'histoire officielle de l'entreprise ; mêmes dates (1949, juin 1960) sur Wikipédia japonais, qui cite une étude universitaire"
+  },
+  {
+   "nom": "Wikipédia japonais, fréquence du réseau",
+   "url": "https://ja.wikipedia.org/wiki/%E5%95%86%E7%94%A8%E9%9B%BB%E6%BA%90%E5%91%A8%E6%B3%A2%E6%95%B0",
+   "prouve": "Relu. Rives gauche et droite de la Fuji-gawa, exceptions locales, dates de Kyushu. N'est plus la source des 2,1 gigawatts ni du train"
+  },
+  {
+   "nom": "WorldStandards, prises par pays et prise N",
+   "url": "https://www.worldstandards.eu/electricity/plug-voltage-by-country/",
+   "prouve": "Lu. Japon A/B 100 V ; France, Sénégal, Côte d'Ivoire type E, 230 V, 50 hertz. Prise N : https://www.worldstandards.eu/electricity/plugs-and-sockets/n/"
+  }
+ ],
+ "risques": [
+  "Date de Tokyo : 1893, 1895 ou 1896 selon les sources. Dire « septembre 1895, la centrale commence à fournir du courant » (Oshima)",
+  "La rivalité est une hypothèse d'historien : garder le point d'interrogation et l'aveu",
+  "Quelques zones font exception près de la frontière (île de Sado, parties de Nagano) : écrire « carte simplifiée »",
+  "Deuxième vidéo sur le Japon en peu de temps après le 9 janvier : espacer",
+  "Images libres du pont, de la prise et de l'horloge à trouver : Commons a limité nos demandes",
+  "Ne pas dire « tous les appareils tombent en panne » ni « rien ne passe » : dire « le passage est minuscule »",
+  "Le sujet se remplit : en français, 1 092 vues (25:56), une vidéo de 9:00 sortie il y a 2 semaines (1 vue, https://youtu.be/FOkQa_8kyk0). Ne reprendre ni titre ni plan",
+  "L'intro promet la réparation : la montrer à 8:15 au plus tard, et la rappeler vers 4:30 et 6:35"
+ ],
+ "notes": {
+  "clic": 21,
+  "demande": 14,
+  "retention": 17,
+  "originalite": 5,
+  "vie": 9,
+  "faisabilite": 8
+ },
+ "total": 74,
+ "demande": "Relevé du 27 décembre 2026 : « 60 Hz aux États-Unis, 50 Hz en France » a 468 011 vues en 1 mois environ (https://youtu.be/ZUyE3euxk5E), un sujet proche 55 252 en 2 mois (https://youtu.be/GLTFgLhpy9w), et Half as Interesting 1 687 259 en 5 ans sur le Japon (https://youtu.be/Mo88zA5nq4Q). Mais sur le Japon même, les essais récents sont faibles : 1 092 vues en français (https://youtu.be/OEFM9ad5eJk) et 5 288 en anglais (https://youtu.be/-VyFzxWYQrg), en 2 mois chacun.",
+ "certitude": "pari appuyé : l'intérêt pour 50 contre 60 hertz est prouvé, mais les essais récents sur le Japon sont tous restés sous 6 000 vues.",
+ "musique_son": "Deux bourdonnements électriques, 50 hertz à gauche et 60 hertz à droite, doublés une octave plus haut pour les téléphones, qui se croisent sur le pont ; musique d'enquête légère, silence complet sur « 13 h 12 ».",
+ "critique": {
+  "depart": "0:26 dans l'ancienne version ; 2:20 dans la nouvelle",
+  "raison": "Je clique une fois sur deux : le pays cassé m'accroche, « électricité » me refroidit. Avant, la « vieille rivalité » de 0:26 sentait la légende, et le script avouait à 5:25 n'avoir aucune preuve : je me sentais trompé. Maintenant je reste pour savoir pourquoi on ne répare pas. Le passage sur les prises du monde (2:20) reste le moment où je peux partir.",
+  "corrige": "Intro réécrite (pont d'abord, promesse de Kyushu à la place de la rivalité). Pont de « quelques dizaines de mètres » corrigé en 400 mètres (source officielle). Fin corrigée : la pièce « deux villes qui ne se sont pas accordées » présentait une hypothèse comme la réponse. 2,1 gigawatts et train rapide appuyés sur OCCTO et JR au lieu de Wikipédia. Norme de 1986 retirée. Coût et durée précisés. Miniature : prises beaucoup plus grandes. Note baissée de 81 à 74."
+ },
+ "a_verifier": [
+  "Trouver une vraie horloge ancienne à moteur synchrone et une source qui explique l'avance (les 12 minutes sont notre calcul : 60 divisé par 50)",
+  "Date de Tokyo : 1895 (Oshima) ou 1896 (SBS). Garder la phrase à l'écran qui le dit",
+  "Kyushu : lire l'étude universitaire de Kashima (2016) ou l'histoire officielle de Kyushu Electric avant de dire « 30 juin 1960 »",
+  "Coût et durée : retrouver le document du ministère japonais cité par SBS (10 000 milliards de yens, 40 ans)",
+  "Images libres du pont, de la prise japonaise et de l'horloge : aucune confirmée (Commons était surchargé)",
+  "Miniature sans visage : accord du créateur",
+  "Droit de montrer les captures de SBS et d'IEEE Spectrum : courte citation, voir droits.md"
+ ]
+}

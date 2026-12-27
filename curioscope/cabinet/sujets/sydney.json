@@ -1,0 +1,238 @@
+{
+ "cle": "sydney",
+ "titre": "Paris-Tahiti : pourquoi passer par la douane américaine ?",
+ "verdict": "changer_angle",
+ "titre_demande_refuse": "« Pourquoi Sydney-Londres est le vol le plus dur du monde ? » est la traduction du titre de Manicule, « Why Sydney to London Is the Hardest Flight on Earth », que YouTube affiche même en français sous le titre « Pourquoi Sydney–Londres est le vol le plus difficile du monde ». Titre, angle et preuves sont déjà pris. Écarté.",
+ "miniature": "Fond bleu uni. Un seul sujet : une vraie valise cabine, photographiée, énorme (85 % de la hauteur), avec une grande étiquette de bagage en papier : FRANCE → FRANCE. Aucun autre texte. Pas d'avion, pas de carte, pas de drapeau, pas de faux tampon officiel. Coin bas droit libre. L'image pose l'absurdité, le titre dit où est le piège. Photo de valise libre pas encore choisie.",
+ "texte_miniature": "FRANCE → FRANCE",
+ "note_clic": "6,5/10 : l'idée se comprend en une seconde avec le titre, mais une valise seule est moins forte qu'un avion ou un animal, et l'étiquette doit rester lisible au téléphone.",
+ "titres_ecartes": [
+  "Pourquoi Sydney-Londres est le vol le plus dur du monde ? (copie d'un succès de Manicule)",
+  "Réussi en 1989 : pourquoi Londres-Sydney attend encore ? (honnête, mais Isthmus a fait la même question : 28 vues)",
+  "Pourquoi l'avion Paris-Tahiti ne peut pas voler d'une traite ? (faux : il l'a fait)",
+  "15 715 km sans quitter la France (titre d'une autre chaîne)",
+  "Le vol le plus long de France s'arrête en Amérique (froid)"
+ ],
+ "miniatures_ecartees": [
+  "Avion géant et kérosène : déjà utilisé sur notre ancienne vidéo d'avions",
+  "Carte avec une ligne courbe : trop proche du Pacifique (13/1) et d'Avions",
+  "Passeport français avec un tampon américain : imite un document officiel",
+  "Boeing de 1989, texte DÉJÀ FAIT : public de passionnés seulement"
+ ],
+ "intro": [
+  {
+   "t": "0:00-0:03",
+   "voix": "Tu pars de France. Tu arrives… en France.",
+   "image": "Valise réelle, étiquette FRANCE → FRANCE. Compris sans le son."
+  },
+  {
+   "t": "0:03-0:08",
+   "voix": "Et au milieu, un agent américain te prend en photo, avec tes empreintes.",
+   "image": "Vraie capture du guide de voyage : « Contrôle du passeport, prise d'empreintes et photo » entouré."
+  },
+  {
+   "t": "0:08-0:12",
+   "voix": "Paris-Tahiti : pourquoi passer par la douane américaine ?",
+   "image": "Question en étiquette, deux punaises : Paris et Papeete."
+  },
+  {
+   "t": "0:12-0:18",
+   "voix": "On te répond toujours la même chose : c'est trop loin, aucun avion ne peut le faire d'une traite.",
+   "image": "Capture d'un site de voyage : « dépasse le rayon d'action des avions de ligne »."
+  },
+  {
+   "t": "0:18-0:25",
+   "voix": "Sauf qu'en deux mille vingt, une compagnie l'a fait. Et pas une fois : quatre !",
+   "image": "Rapport annuel 2020 d'Air Tahiti Nui, « first direct flight » et « three other direct flights » surlignés."
+  },
+  {
+   "t": "0:25-0:30",
+   "voix": "Avant deux minutes, tu sauras ce que ces avions ont dû laisser au sol.",
+   "image": "Balance en papier : d'un côté un bidon, de l'autre un siège."
+  },
+  {
+   "t": "0:30-0:45",
+   "voix": "Mais d'abord, parie. S'arrêter à Los Angeles, ça rallonge la route de combien ? Cinq cents kilomètres ? Mille ? Deux mille ? Choisis… La réponse, c'est à peu près zéro !",
+   "image": "Trois jetons à choisir, compte à rebours. Puis les deux tracés se superposent : 15 714 km et 15 714 km. Étiquette « calcul CurioScope, chemin le plus court sur une sphère »."
+  }
+ ],
+ "plan": [
+  {
+   "m": "0:45",
+   "texte": "Le détour qui n'existe pas. Paris-Los Angeles : 9 103 km. Los Angeles-Papeete : 6 611 km. Total : 15 714 km, comme le trajet le plus court. Los Angeles est posé presque exactement sur la ligne. San Francisco n'ajoute qu'environ 12 km. Dire que les vraies routes changent avec le vent et les règles. Réponse partielle : s'arrêter ne coûte presque pas de chemin, seulement du temps."
+  },
+  {
+   "m": "1:20",
+   "texte": "Ce que l'avion a laissé au sol (promesse payée avant 2:00). Nuit du 14 au 15 mars 2020 : les États-Unis viennent de se fermer aux voyageurs venus d'Europe. Air Tahiti Nui rentre d'une traite : 15 h 57 et 16 161 km parcourus, selon son rapport. À bord, un peu plus de 130 passagers : TourMaG explique que l'avion doit être léger. Ce qui manque, ce sont des gens. Lequel des quatre vols portait ce nombre : à écrire prudemment."
+  },
+  {
+   "m": "2:15",
+   "texte": "Pourquoi le carburant chasse les passagers. Pour brûler du carburant à la 16e heure, il faut le porter pendant quinze heures, et le porter en brûle aussi. Exemple mesuré, un autre très long vol : Perth-Londres. Vers l'ouest, environ 16 sièges vides par vol, bloqués pour le poids ; au retour, un seul. Et depuis mars 2026, l'aller s'arrête à Singapour, le retour non. Même avion, même ligne !"
+  },
+  {
+   "m": "3:10",
+   "texte": "Un sens facile, un sens dur. Les vols records vers Paris profitaient de vents dans le dos ; TourMaG note que cela n'est possible que d'ouest en est. 20 secondes au plus sur le vent : la vidéo du Pacifique l'explique déjà. Réponse partielle : aujourd'hui, on peut rentrer de Tahiti d'une traite avec peu de monde ; y aller, c'est une autre histoire."
+  },
+  {
+   "m": "3:50",
+   "texte": "CHANGEMENT DE FORME : choisis ton escale. Quatre cartes à jouer en papier avec les kilomètres en plus : Los Angeles 0, San Francisco 12, Vancouver 78, Pointe-à-Pitre 1 405. Le spectateur choisit. Surprise : la Guadeloupe, c'est la France ! On peut donc aller de France en France en s'arrêtant… en France. Impossible ? C'est arrivé."
+  },
+  {
+   "m": "4:45",
+   "texte": "La solution sans douane américaine a existé. Mars 2020 : French bee puis Air Tahiti Nui passent par Pointe-à-Pitre. Été 2020 : les trois compagnies passent par Vancouver. Et le rapport d'Air Tahiti Nui avoue que Vancouver était plus simple et limitait les retards habituels de Los Angeles, à cause de l'immigration et du transit. Rappel de l'énigme : « Moins de contrôles, moins de retards, à peine 78 kilomètres de plus… Alors pourquoi sont-ils revenus ? » Preuve : retour à Los Angeles le 18 novembre 2021, dès la réouverture."
+  },
+  {
+   "m": "6:20",
+   "texte": "LA VRAIE CAUSE (71 %) : Los Angeles n'est pas une station-service, c'est un deuxième client. L'avion ne vend pas un voyage, il en vend trois : Paris-Tahiti, Paris-Los Angeles, Los Angeles-Tahiti. Document officiel, la chambre territoriale des comptes : en 2022, chez Air Tahiti Nui, la route Los Angeles-Paris rapporte 10,5 milliards de francs Pacifique, plus que Tahiti-Los Angeles, 9,7 milliards (environ 88 et 81 millions d'euros). Et en 2025, 42 % des touristes de Polynésie viennent d'Amérique du Nord. À Vancouver, à l'été 2020, les compagnies n'avaient pas le droit de vendre ces tronçons. Des sièges peuvent changer d'occupant au milieu de la route."
+  },
+  {
+   "m": "7:20",
+   "texte": "Alors pourquoi la douane ? Parce qu'aux États-Unis, une correspondance internationale passe quand même par l'entrée dans le pays : autorisation ESTA, contrôle, sécurité, puis on remonte. Le passager Paris-Tahiti paie en temps et en formalités une escale qui sert aussi à remplir l'avion. Montrer la page officielle avant de l'affirmer."
+  },
+  {
+   "m": "7:55",
+   "texte": "Le contre-exemple. Qantas veut faire l'inverse : Sydney-Londres sans escale, annoncé pour octobre 2027, billets en février 2027. Le prix du sans-escale : 238 sièges, contre 375 à 400 dans la version classique selon Airbus, et des billets environ 20 % plus chers, selon sa patronne. La limite n'est donc pas seulement l'avion : c'est qui accepte de payer. Et pour toi : devant une escale bizarre, à Casablanca, Istanbul ou Los Angeles, demande-toi qui monte dans l'avion pendant que tu attends."
+  },
+  {
+   "m": "8:35",
+   "texte": "Réponse en deux phrases, retour à la valise : « Un avion peut relier Tahiti à Paris d'une traite, il l'a déjà fait. Mais à Los Angeles, il ne fait pas que le plein de carburant : il fait le plein de passagers. » Question à épingler : « Ta pire escale, c'était où ? » Fin à 8:55."
+  }
+ ],
+ "wow": "De 3:50 à 4:45, puis à 6:20. Vue de dessus, un avion en papier avec des rangées de sièges de couleur : jaune Paris-Tahiti, bleu Paris-Los Angeles, rouge Los Angeles-Tahiti. À l'escale, les bleus se lèvent, les rouges s'assoient, les jaunes attendent à la douane et reviennent. On refait à Vancouver : personne de nouveau ne monte, les sièges restent vides. Étiquette obligatoire « exemple, pas les vrais chiffres d'un vol ».",
+ "visuels": "Trouvés, licence lue : Boeing 787-9 d'Air Tahiti Nui (CC BY-SA 4.0, Liam Thompson) https://commons.wikimedia.org/wiki/File:F-OVAA.jpg ; A350 de French bee à Los Angeles, celui du vol de mai 2020 (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:French_bee_A350-900_F-HREY_@_LAX.jpg ; aéroport de Los Angeles vu de l'espace (NASA) https://images.nasa.gov/details/iss074e0622240 ; Los Angeles (NASA) https://images.nasa.gov/details/PIA02679 ; îles de Polynésie (NASA) https://images.nasa.gov/details/PIA06660 ; décollages (Mixkit) https://mixkit.co/free-stock-video/airliner-taking-off-as-the-sun-sets-28012/ et https://mixkit.co/free-stock-video/airplane-taking-off-before-sunset-27822/ . Captures : rapport annuel d'Air Tahiti Nui, chambre des comptes, ISPF, TourMaG, Air Journal. Manquent : une valise libre pour la miniature et un contrôle d'aéroport (Mixkit a limité nos demandes).",
+ "legendes_fausses": [
+  "« Aucun avion de ligne ne peut faire Paris-Tahiti d'une traite » : faux pour Tahiti-Paris. Quatre vols en 2020 chez Air Tahiti Nui, un chez French bee en mai 2020",
+  "« Un seul vol, 15 715 km, record » : répété partout, contredit par le rapport de la compagnie (premier vol de 16 161 km parcourus, puis trois autres, dont un de 16 436 km). 15 715 km est la distance théorique",
+  "« L'escale à Los Angeles est un grand détour » : faux. Écart presque nul sur le chemin le plus court",
+  "« Direct » et « sans escale » : pas la même chose. Un vol direct peut s'arrêter",
+  "« C'est une règle de sécurité ou une obligation légale » (sites de voyage) : aucune source officielle trouvée ; l'usage de Vancouver et de Pointe-à-Pitre montre le contraire",
+  "Pour Sydney-Londres : « jamais fait » est faux. Qantas a relié Londres à Sydney en 1989 en 20 h 09, avec 16 passagers non payants et 2 membres de cabine ; 23 personnes en tout"
+ ],
+ "sources": [
+  {
+   "nom": "Air Tahiti Nui, rapport annuel 2020 (en anglais)",
+   "url": "https://de.airtahitinui.com/sites/default/files/medias/files/2023-04/atn-annualreport2020.pdf",
+   "prouve": "Passages lus. Premier vol sans escale dans la nuit du 14 au 15 mars 2020, trois autres ensuite, distances et durées ; Vancouver plus simple et moins de retards que Los Angeles"
+  },
+  {
+   "nom": "Chambre territoriale des comptes de Polynésie française, Air Tahiti Nui, exercices 2018-2022",
+   "url": "https://www.ccomptes.fr/sites/default/files/2024-04/PFR2024002_0.pdf",
+   "prouve": "Passages lus. Chiffre d'affaires 2022 : Los Angeles-Paris 10,5 milliards F CFP, Tahiti-Los Angeles 9,7 ; Paris prolonge aussi Seattle pour mieux remplir le premier tronçon"
+  },
+  {
+   "nom": "ISPF, tourisme, décembre 2025",
+   "url": "https://www.ispf.pf/content//uploads/1517_PC_Tourisme_2025_12_9e5f74a421.pdf",
+   "prouve": "Lu. 281 227 touristes en 2025, dont 118 192 d'Amérique du Nord, soit 42,0 %"
+  },
+  {
+   "nom": "TourMaG, vol sans escale de mars 2020",
+   "url": "https://www.tourmag.com/Air-Tahiti-Nui-realise-le-vol-domestique-le-plus-long-15%C2%A0000-kilometres-du-monde-_a102872.html",
+   "prouve": "Lu. Un peu plus de 130 passagers, avion allégé, possible seulement d'ouest en est"
+  },
+  {
+   "nom": "TourMaG, record de French bee",
+   "url": "https://www.tourmag.com/Record-du-monde-du-vol-le-plus-long-battu-par-French-Bee_a103640.html",
+   "prouve": "Lu. 14-15 mai 2020, 16 h 49, 16 129 km"
+  },
+  {
+   "nom": "Air Journal, escale à Pointe-à-Pitre, mars 2020",
+   "url": "https://www.air-journal.fr/?p=218859",
+   "prouve": "Lu. French bee et Air Tahiti Nui passent par la Guadeloupe"
+  },
+  {
+   "nom": "Air Journal, escale à Vancouver, juillet 2020",
+   "url": "https://www.air-journal.fr/?p=221299",
+   "prouve": "Lu. Trois compagnies, et aucune n'a alors de droits de trafic à Vancouver"
+  },
+  {
+   "nom": "TourMaG, retour à Los Angeles, 18 novembre 2021",
+   "url": "https://www.tourmag.com/Air-Tahiti-Nui-reprend-ses-vols-directs-entre-Paris-et-Los-Angeles_a111156.html",
+   "prouve": "Lu. Retour dès la réouverture ; Los Angeles vendu aussi comme destination finale"
+  },
+  {
+   "nom": "My Little Polynesia, guide du transit",
+   "url": "https://www.mylittlepolynesia.com/transit-usa-escale-tahiti/",
+   "prouve": "Lu. Déroulé : descente, contrôle du passeport, empreintes, photo, sécurité, réembarquement"
+  },
+  {
+   "nom": "InfoTahiti, escales 2026",
+   "url": "https://www.infotahiti.fr/post/vol-direct-tahiti-ou-escale",
+   "prouve": "Lu. French bee par San Francisco, Air France et Air Tahiti Nui par Los Angeles ; contient aussi l'idée fausse du rayon d'action"
+  },
+  {
+   "nom": "French bee, page Tahiti",
+   "url": "https://www.frenchbee.com/fr/destinations/tahiti",
+   "prouve": "Lu. 20 h 50 avec une escale à San Francisco"
+  },
+  {
+   "nom": "airtraveler.club, Perth-Londres par Singapour",
+   "url": "https://www.airtraveler.club/news/qantas-perth-london-singapore-reroute/",
+   "prouve": "Lu. Environ 16 sièges vides vers l'ouest, 1 vers l'est ; retour toujours sans escale. Source secondaire"
+  },
+  {
+   "nom": "Airways, économie du vol de 22 heures, 2026",
+   "url": "https://www.airwaysmag.com/new-post/qantas-project-sunrise-economics-22-hour-flight",
+   "prouve": "Lu. Escale à Singapour « pour garder l'avion plein » selon Qantas, 375 à 400 sièges en version classique, supplément d'environ 20 %"
+  },
+  {
+   "nom": "Airbus, A350-1000ULR, juin 2026",
+   "url": "https://www.airbus.com/en/newsroom/stories/2026-06-countdown-to-the-worlds-longest-commercial-flights-the-airbus-a350-1000ulr",
+   "prouve": "Lu. 238 passagers, réservoir de 20 000 litres, première livraison prévue en avril 2027"
+  },
+  {
+   "nom": "Air Journal, Sydney-Londres, 18 juin 2026",
+   "url": "https://www.air-journal.fr/en/2026-06-18-sydney-london-non-stop-qantas-finally-launches-its-commercial-service-with-the-a350-1000-ulr-5282969.html",
+   "prouve": "Lu. Octobre 2027, vente en février 2027"
+  },
+  {
+   "nom": "Traveller, Londres-Sydney 1989",
+   "url": "https://www.traveller.com.au/how-a-qantas-boeing-747438-made-its-first-recordbreaking-nonstop-flight-from-london-to-sydney-in-1989-h0y0y4",
+   "prouve": "Lu. 20 h 09, 16 passagers, avion tracté jusqu'à la piste. Hors plan, gardé pour mémoire"
+  },
+  {
+   "nom": "Manicule, vidéo à ne pas copier",
+   "url": "https://youtu.be/B5-yXuSYZhI",
+   "prouve": "Description et chapitres lus : globe, carburant, sièges, corps, monde. Notre ancien angle est entièrement couvert"
+  }
+ ],
+ "risques": [
+  "Public plus étroit : Tahiti fait rêver, mais peu de spectateurs ont fait ce vol. L'angle vaut par « France → France », à montrer dès la première image",
+  "Troisième vidéo d'avions après Avions et Pacifique (13/1). Ne pas reprendre la ficelle sur le globe ni finir par « le coupable, ce sont les passagers »",
+  "« Zéro kilomètre » est un calcul entre aéroports sur une sphère, pas la route réelle : l'écrire à l'écran",
+  "La part Los Angeles-Paris du chiffre d'affaires peut comprendre des voyageurs Paris-Tahiti répartis par tronçon : ne pas dire « seulement des Américains »",
+  "L'explication commerciale relie des documents officiels ; aucune compagnie lue ne l'écrit en une phrase. Dire « tout indique »",
+  "Chiffres de 2022 : donner l'année",
+  "Règles d'entrée aux États-Unis : elles changent, dater la capture",
+  "Ne pas présenter Vancouver comme impossible aujourd'hui : un ancien article annonce des droits accordés",
+  "Projet de Qantas soumis à certification : dire « annoncé »"
+ ],
+ "notes": {
+  "clic": 18,
+  "demande": 9,
+  "retention": 18,
+  "originalite": 9,
+  "vie": 6,
+  "faisabilite": 7
+ },
+ "total": 67,
+ "demande": "Relevé du 27 décembre 2026. Ancien angle, réussite : Manicule, 1 892 904 vues depuis le 27 octobre 2026, 12 800 abonnés, 9:46 (https://youtu.be/B5-yXuSYZhI). Mais les copies échouent presque toutes : Overroute 3 834 avec 6 abonnés (seule petite percée, https://youtu.be/g8UGzbkeoUE), Airplane Systems Explained 1 733, Mote 553, AISHCULE 527, Reasonable Things 347, FlightIQ 190, Sea Lane Atlas 78, Curious World 59, UNFOLD A 4. En français : Chronodéclic, même sujet, 464 vues en 12 jours, 73 abonnés, 13:05 (https://youtu.be/3fXzbp8MIkY). Aviation longue en français : Question de Luxe 267 229 en 2 mois, 44 700 abonnés (https://youtu.be/8Q5eRD-yuTs), Airside 174 693 en 4 mois, 17 200 abonnés (https://youtu.be/i4qKqQWxZSU). Nouvel angle : aucune vidéo trouvée qui pose cette question. Voisines : Carnets de vol 3 987 en 2 semaines, 5:28, abonnés non lus (https://youtu.be/XHiBRVtqcA4) ; escale à San Francisco pour Tahiti 9 845 en 3 ans (https://youtu.be/soO8vMrPy8w) ; en anglais, Half as Interesting, plus long vol intérieur, 299 715 depuis juin 2026, 2,95 M abonnés (https://youtu.be/p0cLeC_2uVg), Noel Philips 411 992 en 1 an. Suggestions : « vol paris tahiti », « vol paris tahiti french bee », « paris papeete air tahiti nui » ; rien pour « tahiti escale ».",
+ "certitude": "Faits : PROUVÉ sur documents officiels pour l'essentiel. Goût du public français pour les vols extrêmes : PROBABLE. Ce titre précis : PARI. Note prévue si l'on gardait le titre demandé : 45, à cause de la copie.",
+ "musique_son": "Ronron de cabine très bas, coupé net au mot « zéro » (0:44) et avant « un deuxième client » (6:20). Un seul coup de tampon, à 0:05. Piano et basse, jamais d'ukulélé.",
+ "critique": {
+  "depart": "2:15, si l'explication du carburant devient un cours ; 7:20, après la réponse",
+  "raison": "Je clique pour l'absurdité. Le pari à 0:30 me tient, le choix d'escale à 3:50 me réveille. À 7:20, j'ai ma réponse : il faut que la douane et Qantas soient rapides.",
+  "corrige": "Sujet Sydney-Londres abandonné comme question principale : copie. Paris-Tahiti adopté, plus proche d'un Français. Légende du vol unique corrigée par le rapport de la compagnie. Cause déplacée du carburant (évident) vers la vente des tronçons (documentée). Sydney-Londres réduit à 40 secondes."
+ },
+ "a_verifier": [
+  "Page officielle américaine sur le transit et l'ESTA : travel.state.gov nous a refusé l'accès. À lire avant la voix. Prix de l'ESTA : 40,27 ou 40,62 dollars selon les sites, donc ne pas le citer sans le site officiel",
+  "Date du premier vol : nuit du 14 au 15 mars 2020 selon la compagnie, 15-16 mars selon TourMaG. Il s'agit peut-être de deux vols ; dire « mi-mars 2020 » et ne pas attribuer les 130 passagers à un vol précis",
+  "Passagers payants sur les quatre vols et sur celui de French bee : non établi",
+  "Nombre de sièges du 787-9 d'Air Tahiti Nui : non trouvé dans une source lue, nécessaire pour comparer aux 130 passagers",
+  "16 sièges vides sur Perth-Londres : une seule source secondaire. Trouver les chiffres publics australiens ou retirer",
+  "Reprise du sans-escale Perth-Londres annoncée pour février 2027 : revérifier avant la sortie",
+  "Ouverture de la vente Sydney-Londres en février 2027 : revérifier la semaine de sortie",
+  "Escales des trois compagnies au moment de la sortie",
+  "Photo de valise libre de droits pour la miniature",
+  "Droits de trafic à Vancouver aujourd'hui"
+ ]
+}

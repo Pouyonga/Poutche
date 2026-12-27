@@ -1,0 +1,206 @@
+{
+ "cle": "phares",
+ "titre": "Pourquoi les phares t'éblouissent, même bien réglés ?",
+ "miniature": "Fond : bleu nuit uni, sans route ni décor. Sujet unique : un vrai phare LED moderne photographié de près, détouré, énorme (80 % de la hauteur), allumé, avec un halo blanc qui mange le bord du cadre. Dessus, un vrai tampon encreur vert, légèrement de travers : AUX NORMES. Coin bas droit libre. Ce qu'on voit en premier : une lumière qui fait mal aux yeux. Ce qui surprend : le tampon dit que tout va bien. Aucun logo de marque visible (à effacer), pas de visage, pas de voiture entière.",
+ "texte_miniature": "AUX NORMES",
+ "note_clic": "7,5/10 : sensation connue de tous les conducteurs et contradiction lisible en 2 mots. Limites : un phare en gros plan ressemble aux vidéos de réparation (« phares jaunis »), très présentes dans les mêmes recherches, et ceux qui ne conduisent pas passent.",
+ "titres_ecartes": [
+  "Pourquoi les phares éblouissent de plus en plus ? (titre de départ : « de plus en plus » est ressenti partout, mais aucune mesure longue de l'éblouissement réel n'a été trouvée)",
+  "Comment les phares sont-ils devenus si éblouissants ? (titre de Radio-Canada, interdit)",
+  "Pourquoi les phares LED sont si aveuglants ? (déjà pris, 618 vues, et accuse une seule cause)",
+  "Phares trop puissants ? Ils respectent pourtant la règle (faux pour les 4,77 % mal orientés au contrôle technique)",
+  "Ce phare t'aveugle, et c'est légal (« légal » trop fort : éblouir les autres reste interdit dans l'usage)",
+  "La règle des phares a oublié tes yeux (bon, mais donne la réponse)"
+ ],
+ "miniatures_ecartees": [
+  "Deux voitures face à face, petite et haute, texte « 1 DEGRÉ » : deux sujets, et cela livre une partie de la réponse",
+  "Œil en gros plan ébloui : visage interdit",
+  "Phare jaune de Citroën contre phare blanc, texte « AVANT ? » : ferait croire que le jaune éblouissait moins, ce qui n'est pas prouvé",
+  "Molette de réglage en gros plan, texte « TU CONNAIS ? » : intrigante, mais illisible au téléphone"
+ ],
+ "intro": [
+  {
+   "t": "0:00-0:03",
+   "voix": "Ce phare t'aveugle. Et il est aux normes.",
+   "image": "Phare énorme de la miniature, le tampon AUX NORMES tombe à 0:01. Compris sans le son."
+  },
+  {
+   "t": "0:03-0:08",
+   "voix": "Au Royaume-Uni, quatre-vingt-dix-sept conducteurs sur cent se disent éblouis, souvent ou parfois.",
+   "image": "Vraie page du rapport TRL, ligne « 97% of drivers » entourée. En bas : 1 850 personnes, 2025."
+  },
+  {
+   "t": "0:08-0:12",
+   "voix": "Alors, pourquoi les phares t'éblouissent, même bien réglés ?",
+   "image": "Question en étiquette de papier. Demi-seconde de silence."
+  },
+  {
+   "t": "0:12-0:18",
+   "voix": "La faute aux LED, trop blanches et trop fortes ? C'est ce qu'on répond presque toujours.",
+   "image": "Phare LED réel, étiquette « LED ? »."
+  },
+  {
+   "t": "0:18-0:25",
+   "voix": "Sauf qu'aux tests américains, les phares trop éblouissants sont passés de vingt et un à trois pour cent.",
+   "image": "Vraie page de l'IIHS, « 21% » et « 3% » surlignés. En bas : modèles 2017 contre modèles 2025."
+  },
+  {
+   "t": "0:25-0:30",
+   "voix": "Et avant deux minutes, je te montre une petite molette que tu as peut-être sous la main.",
+   "image": "Main de papier vers un tableau de bord ; la molette reste cachée par un trou rouge."
+  },
+  {
+   "t": "0:30-0:45",
+   "voix": "D'abord, un jeu. Deux voitures, une basse, une haute. Même ampoule, même réglage, route plate : aucune ne t'éblouit. Maintenant, je penche la route d'un seul degré. Une seule te vise dans les yeux. Laquelle ? La plus haute.",
+   "image": "Maquette en papier vue de côté, deux faisceaux réglables, un œil dessiné dans une voiture. La route pivote de 1 degré, le faisceau de la voiture haute touche l'œil. Étiquette : « notre calcul, hypothèses à l'écran »."
+  }
+ ],
+ "plan": [
+  {
+   "m": "0:45",
+   "texte": "L'OBJET DU SPECTATEUR (promesse payée à 1:25). La molette marquée 0, 1, 2, 3 près du volant, présente dans beaucoup de voitures : elle baisse les phares quand le coffre est chargé. Coffre plein : l'arrière descend, l'avant se lève, les phares aussi. Geste utile tout de suite : chargé, on descend les phares ; vide, on remet à 0. Dire « si ta voiture en a une » : beaucoup se règlent seules. Réponse partielle numéro 1 : parfois, c'est simplement mal réglé."
+  },
+  {
+   "m": "1:45",
+   "texte": "COMBIEN SONT MAL RÉGLÉS ? Vrai bilan du contrôle technique 2025 : 4,77 % des contrôles ont une contre-visite pour un feu de croisement mal orienté, sur 23 127 004 contrôles. Environ 1,1 million (notre calcul). C'est beaucoup. Mais 97 conducteurs sur 100 se plaignent au Royaume-Uni : le mauvais réglage n'explique donc pas tout. Ne pas soustraire les deux chiffres : pays et questions différents."
+  },
+  {
+   "m": "2:40",
+   "texte": "LA RÉPONSE ÉVIDENTE, TESTÉE HONNÊTEMENT : la LED. Ce qui est vrai : plus la scène est lumineuse, plus les gens appuient sur le bouton « ébloui » (TRL, saut au-delà de 40 000 candelas par mètre carré). Une lumière plus bleue est jugée plus gênante. Ce qui l'est moins : à éclairement égal, elle ne fait pas rater plus de cibles (Bullough 2004). Et TRL écrit que le rôle des LED et des SUV reste à confirmer. Réponse partielle numéro 2 : la LED gêne, mais « interdire la LED » ne règle pas tout."
+  },
+  {
+   "m": "3:45",
+   "texte": "UNE SEULE SCÈNE HUMAINE : la voiture au bouton. Printemps 2025, routes de nuit près de Londres. Un observateur assis à côté du conducteur appuie chaque fois qu'il est ébloui ; une caméra mesure la lumière à hauteur d'œil. Environ 50 heures. Où appuie-t-on ? En montée et dans les virages à droite (on roule à gauche là-bas : chez nous, ce serait plutôt à gauche, notre déduction). La route compte autant que l'ampoule."
+  },
+  {
+   "m": "4:50",
+   "texte": "CHANGEMENT DE FORME : le trajet en trois pièges. On conduit une voiture en papier. Piège 1, le haut d'une côte. Piège 2, le ralentisseur. Piège 3, le virage. À chaque piège, le spectateur doit dire avant l'image si le faisceau va monter. Rappel à 5:35 : « tous ces phares sont pourtant bien réglés… alors, bien réglés par rapport à quoi ? »"
+  },
+  {
+   "m": "5:55",
+   "texte": "LA VRAIE CAUSE (71 %) : on règle le phare, pas ton œil. Lecture de la règle internationale numéro 48 : le faisceau est réglé voiture presque vide, avec une personne à bord. Et surprise : pour une lampe à 65 cm ou à 95 cm du sol, la même pente de départ est permise, de 1 à 1,5 %. Une lampe plus haute de 30 cm garde un faisceau plus haut de 30 cm. Puis la phrase clé du rapport TRL : les règles testent la lumière à des points définis par rapport au phare, « not the potential observer », pas celui qui la reçoit. Et elles comptent des candelas, pas la luminance, qui est ce que l'œil ressent. MOMENT FORT : l'œil de papier, absent du banc d'essai."
+  },
+  {
+   "m": "7:00",
+   "texte": "LE CONTRE-EXEMPLE QUI CHANGE LE SENS. Ton œil change aussi : la lumière parasite dans l'œil double vers 65 ans et triple vers 77 ans, même en bonne santé. Et les accidents ? Dans 11 États américains, l'éblouissement reste cité dans 1 ou 2 accidents de nuit sur 1 000, sans hausse de 2015 à 2023. Pendant ce temps, de meilleurs phares sauvent des piétons : 23 % d'accidents de nuit avec piéton en moins. Donc on ne veut pas des phares faibles, mais des phares qui savent où tu es."
+  },
+  {
+   "m": "7:45",
+   "texte": "CE QUI CHANGE. Règle modifiée : réglage automatique de la hauteur pour les nouveaux types de véhicules à partir du 1er septembre 2027. Pas pour les voitures déjà en circulation. Les phares qui découpent l'ombre autour de toi existent déjà en Europe."
+  },
+  {
+   "m": "8:05",
+   "texte": "RÉPONSE EN DEUX PHRASES. « Un phare peut respecter la règle et t'éblouir, parce que la règle regarde le phare, sur le plat. Toi, tu es dans une côte, plus bas, avec tes yeux à toi. » Retour au tampon AUX NORMES, qui se décolle et se pose à côté d'un œil en papier avec un point d'interrogation. Fin vers 8:20, rien après. Question à épingler : « Où es-tu le plus ébloui : en ville, en côte, ou par la voiture de derrière ? »"
+  }
+ ],
+ "wow": "0:30 puis 5:55 : la route qui penche. Même maquette, même œil. Sur le plat, à 30 m, faisceau à 35 cm (lampe à 65 cm) et à 65 cm (lampe à 95 cm) : sous l'œil, placé à 110 cm. On penche de 1 degré : 87 cm et 117 cm. Seule la voiture haute passe au-dessus de l'œil. Notre calcul, pente du faisceau 1 %, à afficher en entier. Codable en canvas avec un curseur. Une seule phrase : « Rien n'a changé dans le phare. »",
+ "sources": [
+  {
+   "nom": "TRL pour le ministère britannique des Transports, Glare from vehicle lighting on UK roads, PPR2069, octobre 2025",
+   "url": "https://www.trl.co.uk/uploads/trl/documents/PPR2069-Glare-from-road-vehicle-lighting.pdf",
+   "prouve": "Lu dans le texte. 97 % éblouis (39 % régulièrement, 58 % parfois), 1 850 personnes, environ 50 heures de mesures, seuil de 40 000 cd/m², montées et virages, « not the potential observer » (considération 4, page 8 du PDF). SUV et LED : à traiter comme une spéculation, dit le rapport"
+  },
+  {
+   "nom": "TRL, revue des études sur l'éblouissement, PPR2072, janvier 2025",
+   "url": "https://www.trl.co.uk/Uploads/TRL/Documents/PPR2072---Glare-from-vehicle-lighting-on-UK-roads---Supplementary-literature-review.pdf",
+   "prouve": "Lu. Lumière parasite doublée à 65 ans et triplée à 77 ans (Van den Berg 2007) ; couleur plus bleue jugée plus gênante, sans baisse de performance à éclairement égal ; la taille de la source n'a pas d'effet dans l'essai de Bullough 2004"
+  },
+  {
+   "nom": "IIHS (assureurs américains), étude sur les accidents, octobre 2025",
+   "url": "https://www.iihs.org/news/detail/headlight-complaints-abound-but-glare-related-crashes-havent-increased",
+   "prouve": "Lu. 1 ou 2 accidents de nuit sur 1 000 dans 11 États, stable de 2015 à 2023 ; phares trop éblouissants : 21 % des modèles 2017 testés, 3 % des modèles 2025 ; 23 % d'accidents de nuit avec piéton en moins avec de bons phares"
+  },
+  {
+   "nom": "Règlement ONU numéro 48, version Rev.7 (série 04), copie de l'autorité irlandaise",
+   "url": "https://nsai.ie/images/uploads/certification-automotive/UNECE-R48-04.pdf",
+   "prouve": "Lu, paragraphe 6.2.6. Réglage initial de 1 à 1,5 % sous 0,8 m ET entre 0,8 et 1 m, véhicule à vide avec une personne ; réglage manuel admis. Version ancienne : la version en vigueur doit être relue"
+  },
+  {
+   "nom": "UTAC-OTC, bilan du contrôle technique 2025",
+   "url": "https://www.utac-otc.com/Bilan%20Annuel/Derni%C3%A8res%20publications/document_integral_VL_2025.pdf",
+   "prouve": "Lu dans le texte. 23 127 004 contrôles périodiques ; 4,77 % pour l'orientation d'un feu de croisement"
+  },
+  {
+   "nom": "ONU, amendement 09 au Règlement 48 (ECE/TRANS/WP.29/2024/28)",
+   "url": "https://unece.org/sites/default/files/2024-01/ECE_TRANS_WP.29_2024_28e.pdf",
+   "prouve": "Page refusée (erreur 403). Lu seulement par extraits de recherche : réglage automatique, nouveaux types au 1er septembre 2027"
+  },
+  {
+   "nom": "Which?, article sur les phares, 2026",
+   "url": "https://www.which.co.uk/news/article/are-car-headlights-getting-brighter-aoZS57A98pGn",
+   "prouve": "Lu en résumé. Confirme septembre 2027 et les causes ; cite aussi environ 280 accidents par an au Royaume-Uni liés à l'éblouissement, chiffre qui nuance l'IIHS"
+  },
+  {
+   "nom": "Consultation de Transports Canada, CP24, décembre 2026",
+   "url": "https://www.cp24.com/news/canada/2026/12/03/drivers-blinded-by-headlight-glare-call-for-updated-vehicle-light-regulations-survey",
+   "prouve": "Lu en résumé. Plus de 361 000 réponses, 92 % jugent le problème grave. Répondants volontaires, pas un échantillon ; d'autres médias écrivent 379 772"
+  },
+  {
+   "nom": "IMAGE : Seat Ateca, phares, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Seat_Ateca_-_headlights.jpg",
+   "prouve": "CC BY-SA 4.0, auteur Antoineets, 5 312 x 2 988. Page lue. Marque à effacer. Partage à l'identique : à respecter pour l'image modifiée"
+  },
+  {
+   "nom": "IMAGE : phares de Citroën DS21, 1972, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:1972_Citroen_DS21_headlights.jpg",
+   "prouve": "Domaine public. Page lue"
+  },
+  {
+   "nom": "IMAGES : catégories phares LED (124 fichiers) et phares jaunes (137 fichiers), Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:LED_headlamps_of_automobiles",
+   "prouve": "Existence vérifiée. Licence à lire fichier par fichier"
+  },
+  {
+   "nom": "VIDÉO : 4x4 de nuit phares allumés, Mixkit",
+   "url": "https://mixkit.co/free-stock-video/man-driving-a-jeep-in-the-desert-at-night-40045/",
+   "prouve": "Mixkit Free License, usage commercial permis. Page lue"
+  },
+  {
+   "nom": "VIDÉOS À NE PAS PRENDRE : « Headlights of a modern car » et « Headlights out of focus », Mixkit",
+   "url": "https://mixkit.co/free-stock-video/headlights-of-a-modern-car-24822/",
+   "prouve": "Licence RESTREINTE, usage personnel seulement (clips 24822 et 29447). Lire la licence de chaque clip Mixkit"
+  }
+ ],
+ "risques": [
+  "LÉGENDE NON PROUVÉE : « les phares jaunes français éblouissaient moins ». L'obligation date d'un arrêté du 3 novembre 1936 et finit en 1993, mais aucune mesure d'origine n'a été trouvée. À dire « pas prouvé », pas « faux »",
+  "LÉGENDE NON PROUVÉE : « l'armée a imposé le jaune pour reconnaître les voitures françaises ». Répété partout, sans document d'origine trouvé. Ne pas l'utiliser",
+  "LÉGENDE TROMPEUSE : « les phares LED vont être interdits ». Aucun texte trouvé qui le prévoit ; la règle de 2027 porte sur le réglage automatique",
+  "SIMPLIFICATION : « c'est la lumière bleue de la LED ». Elle gêne plus, mais ne rend pas forcément moins performant à éclairement égal",
+  "SIMPLIFICATION : « plus la lampe est petite, plus elle éblouit ». Le calcul de luminance va dans ce sens, un essai sur piste ne trouve pas d'effet. Ne pas en faire la preuve",
+  "Ne jamais dire que TRL accuse les SUV ou les LED : le rapport demande de confirmer",
+  "« De plus en plus » : ressenti, pas mesuré. Le titre l'évite",
+  "Titre : « même bien réglés » ne veut pas dire que tous le sont. Le contrôle technique arrive à 1:45",
+  "Accidents : les sources ne disent pas la même chose (États-Unis stables, Royaume-Uni environ 280 par an). Montrer que c'est cité, pas mesuré",
+  "Voix « candelas » et « luminance » : une seule fois, avec une image (même lumière sur une assiette ou sur une pièce)",
+  "Concurrence récente en français : Radio-Canada, 18 min 58, 19 octobre 2026. Différence à montrer tôt : le jeu de 1 degré, la molette, la règle lue à l'écran",
+  "Afrique francophone : aucune donnée trouvée. Ne rien affirmer sur Dakar ou Abidjan ; le jeu et la molette restent valables partout",
+  "Clips Mixkit : une partie est en licence restreinte, interdite pour la chaîne"
+ ],
+ "notes": {
+  "clic": 23,
+  "demande": 16,
+  "retention": 15,
+  "originalite": 5,
+  "vie": 9,
+  "faisabilite": 6
+ },
+ "total": 74,
+ "demande": "Relevé du 27 décembre 2026. RÉUSSITES : « Why Modern Car Headlights Are Blinding Everyone », 176 394 vues en 16 jours pour une chaîne de 429 abonnés (https://youtu.be/4G7khjOXIHI) ; Chill Dude Explains Engineering, 47 673 vues en 2 mois (https://youtu.be/YPGGXo7ySp8, abonnés non lus) ; The Drive, 499 922 vues, 31 octobre 2025, 1,98 M d'abonnés (https://youtu.be/D4BAgYQ32RI) ; en français, Radio-Canada, 123 107 vues en 10 semaines, 19 octobre 2026, 1,26 M d'abonnés (https://youtu.be/zNyabGVdU4Y) ; M6 Info, 28 577 vues, 18 novembre 2025, 337 k (https://youtu.be/ElcBRFsUHxg). ÉCHECS en français : Anatoly Emelyanoff, 618 vues, 27 mars 2026, 3,43 k (https://youtu.be/BE72r-K1Slg) ; Yoann en VE, 957 vues en 1 an (https://youtu.be/oSBuo_pzG1E) ; VisuAll Laboratory, 54 vues en 8 mois (https://youtu.be/3mlt-3x03HU) ; phares jaunes, 333 vues, 26 novembre 2026, 187 abonnés (https://youtu.be/bwCELuMMxjc). SUGGESTIONS YouTube : en anglais, « why are headlights so bright now » en premier. En français, rien sur l'éblouissement : seulement réparation et nettoyage. Le sujet se gagne sur l'accueil, pas par la recherche. Test de l'attaque (deux petites chaînes) : une seule preuve complète, en anglais ; aucune petite réussite française.",
+ "certitude": "PROUVÉ : le sujet marche en anglais, même sur une très petite chaîne, et chez un grand média en français. PARI : une petite chaîne française. Saison : l'hiver est probablement le bon moment ; sortir avant fin février, sinon attendre novembre.",
+ "musique_son": "Presque rien : le ronronnement d'une voiture de nuit, coupé net à chaque éblouissement. Même petit clic de bouton chaque fois que le faisceau touche l'œil (repris de l'étude). Silence complet de 0,8 seconde à 5:55, avant « on règle le phare, pas ton œil ». Aucun bruit fort sur les flashs blancs, et pas de clignotement rapide à l'écran (confort et photosensibilité).",
+ "critique": {
+  "depart": "2:40",
+  "raison": "Je clique en hiver, le soir, après un trajet pénible. Le danger est 2:40 : la LED, je crois déjà savoir. Si la voix cite deux études de suite, je pars. Et sans permis, je n'ai pas de raison d'entrer. À Dakar, la molette me garde, le contrôle technique français non.",
+  "corrige": "Titre changé : le ressenti « de plus en plus » est remplacé par une contradiction vérifiable. SUV et LED ne sont plus les coupables. Jeu de 1 degré ajouté et calculé. Molette promise à 0:25 et payée à 1:25. Âge et accidents gardés comme limite honnête. Note de 80 (premier tour) baissée à 74 : grand concurrent français récent, échecs français, images de nuit libres rares."
+ },
+ "a_verifier": [
+  "Version du Règlement 48 en vigueur : relire la pente permise selon la hauteur (EUR-Lex) avant la voix. La série 09 resserre le réglage initial",
+  "Date du 1er septembre 2027 : lire le texte de l'ONU lui-même (accès refusé ici)",
+  "Hauteur d'œil de 1,10 m et hauteurs de lampe de 65 et 95 cm : hypothèses à nous ; mesurer une citadine et un SUV réels ou citer une norme",
+  "Virage à gauche en France : déduction par symétrie, à présenter comme telle",
+  "Photo de la molette : aucune image libre confirmée. Le plus simple : une photo prise par le créateur dans une voiture (10 secondes). Sinon, objet en papier",
+  "Vidéo d'une voiture qui éblouit de face, sur route : aucune libre confirmée. Commons a limité nos demandes (erreur 429)",
+  "Part des SUV en France : chiffres de presse contradictoires (« plus de 50 % » ou 59 % en 2025). Ne pas l'utiliser sans source officielle",
+  "Captures TRL et IIHS : courte citation avec source à l'écran ; ne pas reprendre leurs photos"
+ ]
+}

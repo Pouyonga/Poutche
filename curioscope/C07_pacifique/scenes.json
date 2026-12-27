@@ -1,0 +1,3310 @@
+{
+ "accent": [
+  255,
+  210,
+  63
+ ],
+ "fond": [
+  16,
+  38,
+  74
+ ],
+ "rendu": {
+  "sat": 1.08,
+  "con": 1.05,
+  "bri": 1.0
+ },
+ "vignette": 90,
+ "grain": 0.02,
+ "fondu": 0.3,
+ "musique": {
+  "serie": 2,
+  "plan": [
+   [
+    0,
+    "tension"
+   ],
+   [
+    "s15",
+    "enquete"
+   ],
+   [
+    "s50",
+    "tension"
+   ],
+   [
+    "s95",
+    "enquete"
+   ],
+   [
+    "s121",
+    "enquete"
+   ],
+   [
+    "s132",
+    "tension"
+   ],
+   [
+    "s153",
+    "enquete"
+   ],
+   [
+    "s174",
+    "conclusion"
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "start": "s0",
+   "type": "video",
+   "src": "assets/m22206.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s0/w:mars",
+     "text": "17 mars 2003",
+     "pos": [
+      960,
+      200
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Images d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s1",
+   "type": "photo",
+   "src": "assets/k_2003.png",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.35,
+     0.7
+    ],
+    [
+     0.5,
+     0.35
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Carte CurioScope, fond satellite NASA"
+    }
+   ]
+  },
+  {
+   "start": "s2",
+   "type": "video",
+   "src": "assets/m6852.mp4",
+   "assombrir": 0.1,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s2/w:moteurs",
+     "text": "2 moteurs…",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s2/w:huile",
+   "type": "video",
+   "src": "assets/m13935.mp4",
+   "assombrir": 0.35,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s2/w:huile",
+     "text": "plus d’huile !",
+     "pos": [
+      960,
+      250
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s3",
+   "type": "video",
+   "src": "assets/m6770.mp4",
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s3/w:léteindre",
+     "text": "moteur éteint",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s4",
+   "type": "video",
+   "src": "assets/m44372.mp4",
+   "assombrir": 0.2,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s5/w:leau",
+     "text": "De l’eau.",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 150,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s6",
+   "type": "video",
+   "src": "assets/m2079.mp4",
+   "assombrir": 0.25,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s7/w:leau",
+     "text": "De l’eau.",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 150,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s8",
+   "type": "doc",
+   "src": "assets/d_fg.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s8+0.6",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s8+0.6",
+     "text": "« le plus long trajet de secours sur un seul moteur »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 42
+    },
+    {
+     "type": "source",
+     "text": "Source : FlightGlobal, 25 mars 2003"
+    }
+   ]
+  },
+  {
+   "start": "s11",
+   "type": "video",
+   "src": "assets/m9188.mp4",
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s11/w:évitent",
+     "text": "« Les avions évitent le Pacifique »",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 82,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s11/w:trop",
+   "type": "video",
+   "src": "assets/m9704.mp4",
+   "assombrir": 0.25,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s11/w:trop",
+     "text": "TROP DANGEREUX",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 150,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s12",
+   "type": "video",
+   "src": "assets/m8937.mp4",
+   "assombrir": 0.18,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s13/w:faux",
+     "text": "presque FAUX !",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 150,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s14",
+   "type": "video",
+   "src": "assets/m28186.mp4",
+   "assombrir": 0.4,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s14/w:avions",
+     "text": "Pourquoi les avions",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 100,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s14/w:survolent",
+     "text": "ne survolent pas le Pacifique ?",
+     "pos": [
+      960,
+      580
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s15",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s15+0.05",
+     "pos": [
+      560,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s16",
+     "pos": [
+      1340,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "texte",
+     "at": "s15+0.1",
+     "text": "Lou",
+     "pos": [
+      560,
+      150
+     ],
+     "size": 70,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s16",
+     "text": "Globi",
+     "pos": [
+      1340,
+      300
+     ],
+     "size": 70,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s17",
+   "type": "video",
+   "src": "assets/m4437.mp4",
+   "assombrir": 0.4,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s17/w:coupable",
+     "text": "Le coupable ?",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 120,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s18",
+     "text": "tu le connais…",
+     "pos": [
+      960,
+      600
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s19",
+   "type": "photo",
+   "src": "assets/k_ocean.png",
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s19+0.2",
+     "kicker": "L’océan géant",
+     "title": "165 millions de km²"
+    },
+    {
+     "type": "source",
+     "text": "Carte CurioScope, fond satellite NASA"
+    }
+   ]
+  },
+  {
+   "start": "s20",
+   "type": "video",
+   "src": "assets/m48120.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s20/w:continents",
+     "text": "Tous les continents…",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s22",
+   "type": "doc",
+   "src": "assets/d_noaap.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.1,
+   "entourer": "s22+0.3",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s22+0.3",
+     "text": "« Tous les continents pourraient tenir dans le Pacifique »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 40
+    },
+    {
+     "type": "source",
+     "text": "Source : NOAA, agence américaine de l’océan"
+    }
+   ]
+  },
+  {
+   "start": "s24",
+   "type": "video",
+   "src": "assets/m45036.mp4",
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s24/w:tiers",
+     "text": "presque 1/3 de la planète",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s25",
+   "type": "photo",
+   "src": "assets/k_nemo.png",
+   "zoom": [
+    1.0,
+    1.3
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Carte CurioScope, fond satellite NASA"
+    }
+   ]
+  },
+  {
+   "start": "s27",
+   "type": "doc",
+   "src": "assets/d_nemo.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.1,
+   "entourer": "s28/w:deux",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s28/w:deux",
+     "text": "2 688 km jusqu’à la terre la plus proche",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : NOAA, agence américaine de l’océan"
+    }
+   ]
+  },
+  {
+   "start": "s29",
+   "type": "video",
+   "src": "assets/m4680.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s29/w:petit",
+     "text": "Tu es ici",
+     "pos": [
+      960,
+      250
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s30",
+   "type": "video",
+   "src": "assets/m12057.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s30/w:voisins",
+     "text": "Tes voisins ?",
+     "pos": [
+      960,
+      250
+     ],
+     "size": 120,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s31",
+   "type": "video",
+   "src": "assets/m45204.mp4",
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s31/w:astronautes",
+     "text": "LES ASTRONAUTES !",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s32",
+   "type": "doc",
+   "src": "assets/d_iss.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.1,
+   "entourer": "s32/w:quatre",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s32/w:quatre",
+     "text": "« les humains les plus proches seraient des astronautes »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 40
+    },
+    {
+     "type": "source",
+     "text": "Source : BBC Sky at Night Magazine"
+    }
+   ]
+  },
+  {
+   "start": "s33",
+   "type": "doc",
+   "src": "assets/d_cim.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.08,
+   "entourer": "s34",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s34",
+     "text": "Le cimetière des satellites et des stations spatiales",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 42
+    },
+    {
+     "type": "source",
+     "text": "Source : Live Science, 2 décembre 2023"
+    }
+   ]
+  },
+  {
+   "start": "s35",
+   "type": "video",
+   "src": "assets/m35659.mp4",
+   "assombrir": 0.1,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s35/w:tomber",
+     "text": "Ils tombent ici",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s36",
+   "type": "video",
+   "src": "assets/m28000.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s36/w:aucun",
+     "text": "Aucun avion ?",
+     "pos": [
+      960,
+      200
+     ],
+     "size": 130,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s38",
+   "type": "video",
+   "src": "assets/m2453.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s38/w:document",
+     "text": "Un document officiel",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s39",
+   "type": "doc",
+   "src": "assets/d_faa.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "impact": true,
+   "entourer": "s41",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s41",
+     "text": "« 660 vols par jour en moyenne » dans cette zone",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : FAA, aviation civile américaine, mars 2007 (zone océanique d’Oakland, Californie)"
+    }
+   ]
+  },
+  {
+   "start": "s43",
+   "type": "video",
+   "src": "assets/m23151.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s43/w:jour",
+     "text": "chaque jour !",
+     "pos": [
+      960,
+      200
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s45",
+   "type": "photo",
+   "src": "assets/k_nord.png",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.25
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s46/w:autoroute",
+     "text": "une autoroute",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Carte CurioScope, fond satellite NASA"
+    }
+   ]
+  },
+  {
+   "start": "s47",
+   "type": "photo",
+   "src": "assets/k_deux.png",
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.72,
+     0.85
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Carte CurioScope, fond satellite NASA"
+    }
+   ]
+  },
+  {
+   "start": "s48",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "etapes",
+     "at": "s48",
+     "y": 300,
+     "items": [
+      {
+       "text": "Suspect 1 : la peur",
+       "at": "s48/w:peur",
+       "n": "1"
+      },
+      {
+       "text": "Suspect 2 : la carte",
+       "at": "s48/w:carte",
+       "n": "2"
+      },
+      {
+       "text": "Suspect 3 : ???",
+       "at": "s49/w:troisième",
+       "n": "3"
+      }
+     ]
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s48+0.3",
+     "pos": [
+      1660,
+      1010
+     ],
+     "hauteur": 330,
+     "phase": 1.3
+    }
+   ]
+  },
+  {
+   "start": "s50",
+   "type": "video",
+   "src": "assets/m45243.mp4",
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s50+0.2",
+     "kicker": "Suspect numéro 1",
+     "title": "La peur de la panne"
+    }
+   ]
+  },
+  {
+   "start": "s51",
+   "type": "video",
+   "src": "assets/m34008.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s51/w:mille",
+     "text": "1956",
+     "pos": [
+      960,
+      250
+     ],
+     "size": 190,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s52",
+   "type": "photo",
+   "src": "assets/h_pa.jpg",
+   "zoom": [
+    1.25,
+    1.0
+   ],
+   "centre": [
+    [
+     0.5,
+     0.3
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s52/w:trente",
+     "text": "31 personnes à bord",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Photo : garde-côtes américains, 1956 (domaine public)"
+    }
+   ]
+  },
+  {
+   "start": "s54",
+   "type": "video",
+   "src": "assets/m4059.mp4",
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s54/w:moteur",
+     "text": "1 moteur en panne…",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 100,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s55/w:deuxième",
+     "text": "puis 2 !",
+     "pos": [
+      960,
+      590
+     ],
+     "size": 140,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s56",
+   "type": "doc",
+   "src": "assets/d_pan1.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.1,
+   "entourer": "s56/w:carburant",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s56/w:carburant",
+     "text": "« pas assez de carburant » pour San Francisco ni pour Honolulu",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 38
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia, Pan Am Flight 6 (anglais)"
+    }
+   ]
+  },
+  {
+   "start": "s58",
+   "type": "doc",
+   "src": "assets/d_pan2.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.08,
+   "entourer": "s58/w:navire",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s58/w:navire",
+     "text": "Un navire des garde-côtes, au milieu du trajet",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia, Pan Am Flight 6 (anglais)"
+    }
+   ]
+  },
+  {
+   "start": "s60",
+   "type": "video",
+   "src": "assets/m4166.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s61/w:tourne",
+     "text": "Il tourne autour du bateau",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 90,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s62",
+     "text": "toute la nuit",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s63",
+   "type": "video",
+   "src": "assets/m15209.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s63/w:lever",
+     "text": "Le lever du soleil",
+     "pos": [
+      960,
+      200
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s64",
+   "type": "photo",
+   "src": "assets/h_pa.jpg",
+   "zoom": [
+    1.0,
+    1.35
+   ],
+   "centre": [
+    [
+     0.5,
+     0.4
+    ],
+    [
+     0.52,
+     0.3
+    ]
+   ],
+   "sujet": "h_pa2",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s64/w:six",
+     "text": "6 h 15",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 170,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Photo : garde-côtes américains, 1956 (domaine public)"
+    }
+   ]
+  },
+  {
+   "start": "s65",
+   "type": "video",
+   "src": "assets/m7271.mp4",
+   "assombrir": 0.25,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s66/w:Vingt",
+     "text": "20 minutes plus tard…",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s67",
+   "type": "video",
+   "src": "assets/m6016.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s68/w:combien",
+     "text": "Combien de survivants ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s69",
+   "type": "doc",
+   "src": "assets/d_pan3.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.15,
+   "impact": true,
+   "entourer": "s69",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s69",
+     "text": "31 sur 31 : tous sauvés !",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : NYCAviation"
+    }
+   ]
+  },
+  {
+   "start": "s71",
+   "type": "doc",
+   "src": "assets/d_r60.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.1,
+   "entourer": "s71/w:règle",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s71/w:règle",
+     "text": "« la règle des 60 minutes, en 1953 »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia, ETOPS"
+    }
+   ]
+  },
+  {
+   "start": "s72",
+   "type": "video",
+   "src": "assets/m7374.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s72/w:soixante",
+     "text": "60 minutes maximum",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s72/w:aéroport",
+     "text": "d’un aéroport",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s73",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s73",
+     "pos": [
+      480,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "texte",
+     "at": "s74/w:test",
+     "text": "Fais le test !",
+     "pos": [
+      1240,
+      300
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s74/w:cercle",
+     "text": "un cercle",
+     "pos": [
+      1240,
+      470
+     ],
+     "size": 90,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s74/w:chaque",
+     "text": "autour de chaque aéroport",
+     "pos": [
+      1240,
+      590
+     ],
+     "size": 62,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s75",
+   "type": "photo",
+   "src": "assets/k_cercles.png",
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.68,
+     0.75
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Carte CurioScope, fond satellite NASA"
+    }
+   ]
+  },
+  {
+   "start": "s77",
+   "type": "video",
+   "src": "assets/m6758.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s77/w:blague",
+     "text": "La blague des pilotes",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 96,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s77/w:ETOPS",
+     "text": "ETOPS",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 170,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s78",
+   "type": "doc",
+   "src": "assets/d_swim.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s78/w:Engines",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s78/w:Engines",
+     "text": "« Engines Turn Or Passengers Swim »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Airways Magazine"
+    }
+   ]
+  },
+  {
+   "start": "s79",
+   "type": "video",
+   "src": "assets/m22618.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s79/w:moteurs",
+     "text": "les moteurs tournent…",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s80",
+   "type": "video",
+   "src": "assets/m287.mp4",
+   "assombrir": 0.2,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s80/w:nagent",
+     "text": "ou les passagers nagent !",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s81",
+   "type": "video",
+   "src": "assets/m23990.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s81/w:progressé",
+     "text": "Des moteurs bien plus fiables",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 88,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s82",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "barres",
+     "at": "s82",
+     "kicker": "Distance maximale à un aéroport",
+     "title": "En minutes de vol, sur un seul moteur",
+     "y": 390,
+     "items": [
+      {
+       "label": "1953",
+       "value": 60,
+       "decimals": 0,
+       "unit": "",
+       "at": "s82+0.3"
+      },
+      {
+       "label": "1985",
+       "value": 120,
+       "decimals": 0,
+       "unit": "",
+       "at": "s83"
+      },
+      {
+       "label": "1988",
+       "value": 180,
+       "decimals": 0,
+       "unit": "",
+       "at": "s84"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Airways Magazine ; Wikipédia, ETOPS"
+    }
+   ]
+  },
+  {
+   "start": "s85",
+   "type": "video",
+   "src": "assets/m4003.mp4",
+   "assombrir": 0.35,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s85/w:trois",
+     "text": "jusqu’à 370 minutes",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Images d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s86",
+   "type": "doc",
+   "src": "assets/d_r370.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.1,
+   "entourer": "s86+0.3",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s86+0.3",
+     "text": "Un trajet de secours « de 6 heures », sur un seul moteur",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 42
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia, ETOPS (anglais), à propos de l’Airbus A350"
+    }
+   ]
+  },
+  {
+   "start": "s87",
+   "type": "photo",
+   "src": "assets/k_2003.png",
+   "zoom": [
+    1.2,
+    1.5
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.53,
+     0.42
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s87/w:deux",
+     "text": "Et le vol de 2003 ?",
+     "pos": [
+      480,
+      130
+     ],
+     "size": 64,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Carte CurioScope, fond satellite NASA"
+    }
+   ]
+  },
+  {
+   "start": "s88",
+   "type": "doc",
+   "src": "assets/d_fg2.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s88/w:cent",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s88/w:cent",
+     "text": "« 190 à 193 minutes » sur un seul moteur",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : FlightGlobal, 25 mars 2003"
+    }
+   ]
+  },
+  {
+   "start": "s89",
+   "type": "video",
+   "src": "assets/m6933.mp4",
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s90/w:posé",
+     "text": "Il s’est posé…",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 110,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s91",
+     "text": "normalement !",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s92",
+   "type": "doc",
+   "src": "assets/d_fg3.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.12,
+   "entourer": "s92/w:digne",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s92/w:digne",
+     "text": "Un vol « digne d’un manuel »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : FlightGlobal, 25 mars 2003"
+    }
+   ]
+  },
+  {
+   "start": "s93",
+   "type": "video",
+   "src": "assets/m7030.mp4",
+   "assombrir": 0.45,
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s94/w:relâché",
+     "text": "RELÂCHÉ !",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 190,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s95",
+   "type": "video",
+   "src": "assets/m21617.mp4",
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s95+0.2",
+     "kicker": "Suspect numéro 2",
+     "title": "La carte"
+    }
+   ]
+  },
+  {
+   "start": "s96",
+   "type": "video",
+   "src": "assets/m5940.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s96/w:classe",
+     "text": "dans ta classe !",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s97",
+   "type": "video",
+   "src": "assets/m21613.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s97/w:règle",
+     "text": "une règle, un trait…",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s97/w:trait",
+   "type": "photo",
+   "src": "assets/k_regle.png",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Carte CurioScope, fond satellite NASA"
+    }
+   ]
+  },
+  {
+   "start": "s98",
+   "type": "photo",
+   "src": "assets/k_arc.png",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.35
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s99/w:évite",
+     "text": "un détour ?!",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Carte CurioScope, fond satellite NASA"
+    }
+   ]
+  },
+  {
+   "start": "s100",
+   "type": "video",
+   "src": "assets/m34314.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s100/w:ronde",
+     "text": "La Terre est ronde",
+     "pos": [
+      960,
+      200
+     ],
+     "size": 100,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s100/w:plate",
+     "text": "ta carte est plate",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s101",
+   "type": "video",
+   "src": "assets/m35994.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s101/w:ficelle",
+     "text": "un globe + une ficelle",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s102",
+   "type": "photo",
+   "src": "assets/k_ficelle.png",
+   "zoom": [
+    1.0,
+    1.55
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.38
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Carte CurioScope, fond satellite NASA"
+    }
+   ]
+  },
+  {
+   "start": "s105",
+   "type": "doc",
+   "src": "assets/d_aero.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.1,
+   "entourer": "s105/w:virage",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s105/w:virage",
+     "text": "« Cet arc vers le nord est le chemin le plus court »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : AeroCorner"
+    }
+   ]
+  },
+  {
+   "start": "s106",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s106",
+     "kicker": "Los Angeles – Tokyo",
+     "title": "Quel chemin est le plus court ?",
+     "colonnes": [
+      "",
+      "Distance"
+     ],
+     "premiere": 0.6,
+     "lignes": [
+      {
+       "cells": [
+        "Le trait droit sur la carte",
+        "9 240 km"
+       ],
+       "at": "s106+0.2"
+      },
+      {
+       "cells": [
+        "Le grand virage par le nord",
+        "8 750 km"
+       ],
+       "at": "s106/w:quatre",
+       "fort": true
+      }
+     ],
+     "y": 430,
+     "hauteur": 140
+    },
+    {
+     "type": "source",
+     "text": "Calcul CurioScope, d’aéroport à aéroport"
+    }
+   ]
+  },
+  {
+   "start": "s107",
+   "type": "video",
+   "src": "assets/m12425.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s107/w:au-dessus",
+     "text": "Au-dessus du Pacifique…",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 96,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s107/w:tout",
+     "text": "presque tout le voyage !",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s108",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s108",
+     "pos": [
+      560,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s108+0.1",
+     "pos": [
+      1340,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "texte",
+     "at": "s109/w:sens",
+     "text": "Et au retour ?",
+     "pos": [
+      960,
+      160
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s112",
+   "type": "video",
+   "src": "assets/m11303.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s112/w:rivière",
+     "text": "une rivière de vent",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 100,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s112/w:jet-stream",
+     "text": "le jet-stream",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s113",
+   "type": "video",
+   "src": "assets/m46128.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s113/w:surfe",
+     "text": "il surfe !",
+     "pos": [
+      960,
+      250
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s114",
+   "type": "video",
+   "src": "assets/m2684.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s114/w:léviter",
+     "text": "il l’évite",
+     "pos": [
+      960,
+      250
+     ],
+     "size": 130,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s115",
+   "type": "doc",
+   "src": "assets/d_aero2.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.1,
+   "entourer": "s115/w:jour",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s115/w:jour",
+     "text": "« La meilleure route est redessinée chaque jour »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : AeroCorner"
+    }
+   ]
+  },
+  {
+   "start": "s116",
+   "type": "video",
+   "src": "assets/m2681.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s116/w:menti",
+     "text": "La carte a menti !",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s117",
+   "type": "photo",
+   "src": "assets/k_deux.png",
+   "zoom": [
+    1.2,
+    1.6
+   ],
+   "centre": [
+    [
+     0.72,
+     0.6
+    ],
+    [
+     0.72,
+     0.95
+    ]
+   ],
+   "sujet": "k_deux2",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Carte CurioScope, fond satellite NASA"
+    }
+   ]
+  },
+  {
+   "start": "s119",
+   "type": "video",
+   "src": "assets/m12742.mp4",
+   "assombrir": 0.4,
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s119/w:coupable",
+     "text": "COUPABLE…",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 170,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s120",
+     "text": "à moitié",
+     "pos": [
+      960,
+      630
+     ],
+     "size": 150,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s121",
+   "type": "video",
+   "src": "assets/m18045.mp4",
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s121+0.2",
+     "kicker": "Petite surprise",
+     "title": "Le voyage dans le temps"
+    }
+   ]
+  },
+  {
+   "start": "s122",
+   "type": "photo",
+   "src": "assets/k_ligne.png",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.48,
+     0.4
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s122/w:invisible",
+     "text": "la ligne de changement de date",
+     "pos": [
+      1130,
+      940
+     ],
+     "size": 70,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Carte CurioScope, fond satellite NASA"
+    }
+   ]
+  },
+  {
+   "start": "s123",
+   "type": "video",
+   "src": "assets/m20107.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s123/w:premier",
+     "text": "1er janvier, minuit passé",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 92,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s124",
+   "type": "video",
+   "src": "assets/m4155.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s124/w:Bonne",
+     "text": "Bonne année !",
+     "pos": [
+      960,
+      250
+     ],
+     "size": 140,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s125",
+   "type": "video",
+   "src": "assets/m4204.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s126/w:trente",
+     "text": "31 décembre",
+     "pos": [
+      960,
+      250
+     ],
+     "size": 140,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s127/w:lannée",
+     "text": "de l’année d’avant !",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s128",
+   "type": "doc",
+   "src": "assets/d_ny.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.1,
+   "entourer": "s129/w:quatorze",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s129/w:quatorze",
+     "text": "« 14 vols de passagers »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Aerospace Global News, d’après AeroRoutes"
+    }
+   ]
+  },
+  {
+   "start": "s130",
+   "type": "video",
+   "src": "assets/m6781.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s130/w:fêter",
+     "text": "Le nouvel an…",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 120,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s131",
+     "text": "2 fois !",
+     "pos": [
+      960,
+      610
+     ],
+     "size": 190,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s132",
+   "type": "video",
+   "src": "assets/m22598.mp4",
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s132+0.2",
+     "kicker": "Suspect numéro 3",
+     "title": "???"
+    }
+   ]
+  },
+  {
+   "start": "s134",
+   "type": "photo",
+   "src": "assets/k_vide.png",
+   "zoom": [
+    1.0,
+    1.03
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Carte CurioScope, fond satellite NASA"
+    }
+   ]
+  },
+  {
+   "start": "s137",
+   "type": "video",
+   "src": "assets/m1200.mp4",
+   "assombrir": 0.25,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s137/w:entre",
+     "text": "et entre les deux ?",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 110,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s138",
+   "type": "video",
+   "src": "assets/m2091.mp4",
+   "assombrir": 0.35,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s138",
+     "text": "RIEN.",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 230,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s139",
+   "type": "doc",
+   "src": "assets/d_slash.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.1,
+   "entourer": "s139+0.6",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s139+0.6",
+     "text": "Pacifique Sud : « presque aucune infrastructure »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : SlashGear"
+    }
+   ]
+  },
+  {
+   "start": "s141",
+   "type": "video",
+   "src": "assets/m4401.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s141/w:cent",
+     "text": "Sur 100 habitants…",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 100,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s141/w:nord",
+     "text": "combien au nord ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s142",
+   "type": "photo",
+   "src": "assets/k_hemi.png",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s142",
+     "text": "87",
+     "pos": [
+      960,
+      330
+     ],
+     "size": 260,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s143/w:treize",
+     "text": "13",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 200,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Carte CurioScope, fond satellite NASA ; chiffres : Wikipédia, Northern Hemisphere (2015)"
+    }
+   ]
+  },
+  {
+   "start": "s144",
+   "type": "doc",
+   "src": "assets/d_nh.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.1,
+   "entourer": "s144+0.3",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s144+0.3",
+     "text": "87 % de la population mondiale vit au nord",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia, Northern Hemisphere (anglais)"
+    }
+   ]
+  },
+  {
+   "start": "s145",
+   "type": "video",
+   "src": "assets/m34004.mp4",
+   "assombrir": 0.25,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s145/w:joli",
+     "text": "joli…",
+     "pos": [
+      960,
+      250
+     ],
+     "size": 120,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s146",
+   "type": "video",
+   "src": "assets/m27760.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s146/w:gens",
+     "text": "là où des gens veulent aller",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 88,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s147",
+   "type": "video",
+   "src": "assets/m24185.mp4",
+   "assombrir": 0.15,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s148/w:peu",
+     "text": "très peu de voyageurs",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s149",
+   "type": "video",
+   "src": "assets/m4154.mp4",
+   "assombrir": 0.4,
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s149/w:coupable",
+     "text": "Le coupable :",
+     "pos": [
+      960,
+      400
+     ],
+     "size": 110,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s150",
+     "text": "NOUS !",
+     "pos": [
+      960,
+      600
+     ],
+     "size": 240,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s151",
+   "type": "video",
+   "src": "assets/m4642.mp4",
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s151",
+     "text": "Les passagers",
+     "pos": [
+      960,
+      200
+     ],
+     "size": 110,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s152",
+   "type": "video",
+   "src": "assets/m4455.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s152/w:géante",
+     "text": "Une ville géante au point Nemo ?",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 84,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s152/w:avions",
+     "text": "des avions toute la journée !",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 92,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Images d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s153",
+   "type": "video",
+   "src": "assets/m4065.mp4",
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s153+0.1",
+     "kicker": "La preuve",
+     "title": "Santiago – Sydney"
+    }
+   ]
+  },
+  {
+   "start": "s155",
+   "type": "photo",
+   "src": "assets/k_antar.png",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "centre": [
+    [
+     0.5,
+     0.3
+    ],
+    [
+     0.5,
+     0.4
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s156/w:Onze",
+     "text": "11 300 km",
+     "pos": [
+      1560,
+      150
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Carte CurioScope, fond satellite NASA"
+    }
+   ]
+  },
+  {
+   "start": "s157",
+   "type": "doc",
+   "src": "assets/d_qf.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.08,
+   "entourer": "s157/w:éviter",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s157/w:éviter",
+     "text": "« un détour au-dessus du continent glacé »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Aviacionline"
+    }
+   ]
+  },
+  {
+   "start": "s158",
+   "type": "video",
+   "src": "assets/m25244.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s158/w:lAntarctique",
+     "text": "L’Antarctique !",
+     "pos": [
+      960,
+      200
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Images d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s159",
+   "type": "video",
+   "src": "assets/m21692.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s159/w:plateaux-repas",
+     "text": "avec les plateaux-repas !",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 96,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s159/w:banquise",
+   "type": "video",
+   "src": "assets/m26939.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s159/w:banquise",
+     "text": "sur la banquise",
+     "pos": [
+      960,
+      200
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s160",
+   "type": "doc",
+   "src": "assets/d_qf330.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.1,
+   "entourer": "s161",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s161",
+     "text": "330 minutes = 5 h 30 sur un seul moteur",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia, ETOPS (anglais), à propos du Boeing 787"
+    }
+   ]
+  },
+  {
+   "start": "s163",
+   "type": "photo",
+   "src": "assets/h_sc.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s163/w:mille",
+     "text": "1928",
+     "pos": [
+      300,
+      170
+     ],
+     "size": 150,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s163/w:première",
+     "text": "la première traversée",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 90,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Le « Southern Cross » (photo ancienne, Wikimedia Commons)"
+    }
+   ]
+  },
+  {
+   "start": "s163/w:sarrêter",
+   "type": "photo",
+   "src": "assets/k_1928.png",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Carte CurioScope, fond satellite NASA"
+    }
+   ]
+  },
+  {
+   "start": "s164",
+   "type": "doc",
+   "src": "assets/d_ks.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.08,
+   "entourer": "s164/w:trente-quatre",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s164/w:trente-quatre",
+     "text": "Une étape de plus de 34 heures",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia, Southern Cross (anglais)"
+    }
+   ]
+  },
+  {
+   "start": "s165",
+   "type": "video",
+   "src": "assets/m5507.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s165/w:évitent",
+     "text": "Un endroit vraiment évité ?",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 92,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s166",
+   "type": "video",
+   "src": "assets/m45413.mp4",
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s168/w:Tibet",
+     "text": "LE TIBET",
+     "pos": [
+      960,
+      250
+     ],
+     "size": 190,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s169",
+   "type": "doc",
+   "src": "assets/d_tib.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.1,
+   "entourer": "s169/w:descendre",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s169/w:descendre",
+     "text": "Descendre vite à 10 000 pieds (3 000 mètres)",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Your Mileage May Vary"
+    }
+   ]
+  },
+  {
+   "start": "s170",
+   "type": "doc",
+   "src": "assets/d_tib2.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.1,
+   "entourer": "s170/w:quatre",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s170/w:quatre",
+     "text": "« une altitude moyenne de plus de 4 500 mètres »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia, Tibetan Plateau (anglais)"
+    }
+   ]
+  },
+  {
+   "start": "s171",
+   "type": "video",
+   "src": "assets/m4508.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s171/w:problème",
+     "text": "Problème !",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s172",
+   "type": "video",
+   "src": "assets/m4396.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s172/w:montagne",
+     "text": "Une montagne…",
+     "pos": [
+      960,
+      250
+     ],
+     "size": 110,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s173/w:océan",
+     "text": "plus gênante qu’un océan",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 96,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s174",
+   "type": "video",
+   "src": "assets/m7179.mp4",
+   "assombrir": 0.35,
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s174/w:pourquoi",
+     "text": "Alors, pourquoi ?",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 150,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s175",
+   "type": "photo",
+   "src": "assets/k_nord.png",
+   "zoom": [
+    1.25,
+    1.0
+   ],
+   "centre": [
+    [
+     0.5,
+     0.2
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s176/w:centaines",
+     "text": "des centaines par jour !",
+     "pos": [
+      960,
+      920
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Carte CurioScope, fond satellite NASA"
+    }
+   ]
+  },
+  {
+   "start": "s177",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "etapes",
+     "at": "s177",
+     "y": 300,
+     "items": [
+      {
+       "text": "Au nord : la carte ment",
+       "at": "s177/w:carte",
+       "n": "1"
+      },
+      {
+       "text": "Au sud : trop peu de passagers",
+       "at": "s178/w:personne",
+       "n": "2"
+      },
+      {
+       "text": "La peur : du passé",
+       "at": "s179/w:peur",
+       "n": "3"
+      }
+     ]
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s177+0.3",
+     "pos": [
+      1660,
+      1010
+     ],
+     "hauteur": 330,
+     "phase": 1.3
+    }
+   ]
+  },
+  {
+   "start": "s180",
+   "type": "video",
+   "src": "assets/m40102.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s180/w:six",
+     "text": "6 h loin de tout aéroport",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 92,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s180/w:oui",
+     "text": "Oui…",
+     "pos": [
+      560,
+      900
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s181",
+     "text": "ou jamais ?",
+     "pos": [
+      1300,
+      900
+     ],
+     "size": 130,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s182",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s182",
+     "pos": [
+      560,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s182+0.1",
+     "pos": [
+      1340,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "texte",
+     "at": "s182/w:commentaire",
+     "text": "Réponds-moi !",
+     "pos": [
+      960,
+      150
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s183",
+   "type": "video",
+   "src": "assets/m4383.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s183/w:samedi",
+     "text": "Samedi",
+     "pos": [
+      960,
+      200
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s183/w:prises",
+     "text": "Pourquoi pas les mêmes prises ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 90,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  }
+ ]
+}

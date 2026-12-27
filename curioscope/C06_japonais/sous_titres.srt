@@ -1,0 +1,783 @@
+1
+00:00:00,577 --> 00:00:01,342
+Imagine.
+
+2
+00:00:01,654 --> 00:00:04,804
+Un journaliste passe une matinée dans une école de Tokyo.
+
+3
+00:00:04,885 --> 00:00:07,077
+Et quelque chose le dérange…
+
+4
+00:00:07,077 --> 00:00:08,881
+mais il n'arrive pas à dire quoi.
+
+5
+00:00:09,002 --> 00:00:11,540
+Au bout de quelques heures, il comprend.
+
+6
+00:00:11,540 --> 00:00:14,887
+Dans cette école, il n'y a pas un seul enfant en surpoids.
+
+7
+00:00:14,887 --> 00:00:15,690
+Aucun !
+
+8
+00:00:15,916 --> 00:00:17,297
+Et ce n'est pas un hasard.
+
+9
+00:00:17,455 --> 00:00:21,147
+Aux États-Unis, plus de quatre adultes sur dix sont obèses.
+
+10
+00:00:21,147 --> 00:00:23,109
+En France, un sur huit.
+
+11
+00:00:23,109 --> 00:00:23,993
+Au Japon ?
+
+12
+00:00:23,993 --> 00:00:25,066
+Un sur vingt.
+
+13
+00:00:25,244 --> 00:00:29,090
+Pourtant, les Japonais adorent les nouilles, les fritures…
+
+14
+00:00:29,090 --> 00:00:30,971
+et ils ont des McDonald's partout.
+
+15
+00:00:31,013 --> 00:00:33,471
+Alors, pourquoi les Japonais ne grossissent pas ?
+
+16
+00:00:33,642 --> 00:00:34,715
+Moi, c'est Lou.
+
+17
+00:00:34,950 --> 00:00:36,177
+Lui, c'est Globi.
+
+18
+00:00:36,412 --> 00:00:38,177
+Aujourd'hui, on mène l'enquête.
+
+19
+00:00:38,258 --> 00:00:39,600
+On a trois suspects.
+
+20
+00:00:39,642 --> 00:00:42,681
+Et je te préviens : la réponse se cache sur une île…
+
+21
+00:00:42,681 --> 00:00:44,254
+où tout a mal tourné.
+
+22
+00:00:44,619 --> 00:00:47,196
+Suspect numéro un : les gènes.
+
+23
+00:00:47,196 --> 00:00:49,846
+Peut-être que les Japonais sont simplement nés comme ça ?
+
+24
+00:00:50,056 --> 00:00:53,414
+Pour le savoir, il faudrait prendre des Japonais, les installer
+
+25
+00:00:53,414 --> 00:00:55,513
+dans un autre pays, et attendre.
+
+26
+00:00:55,825 --> 00:00:57,667
+Eh bien, l'histoire l'a fait !
+
+27
+00:00:57,778 --> 00:01:00,970
+Il y a plus de 100 ans, des milliers de Japonais sont partis
+
+28
+00:01:00,970 --> 00:01:03,893
+travailler à Hawaï, dans les champs de canne à sucre.
+
+29
+00:01:03,893 --> 00:01:05,829
+Leurs descendants y vivent toujours.
+
+30
+00:01:05,829 --> 00:01:09,005
+Ils ont presque les mêmes gènes que leurs cousins restés au Japon.
+
+31
+00:01:09,116 --> 00:01:10,074
+Résultat ?
+
+32
+00:01:10,116 --> 00:01:13,232
+À Hawaï, ils sont quatre fois plus souvent obèses.
+
+33
+00:01:13,232 --> 00:01:14,343
+Quatre fois !
+
+34
+00:01:14,526 --> 00:01:18,834
+Et le plus étrange, c'est cette étude, commencée en 1965, sur
+
+35
+00:01:18,834 --> 00:01:20,411
+plus de douze mille hommes.
+
+36
+00:01:20,411 --> 00:01:22,911
+Ceux d'Hawaï ne mangeaient pas beaucoup plus de calories que
+
+37
+00:01:22,911 --> 00:01:24,064
+ceux du Japon.
+
+38
+00:01:24,064 --> 00:01:27,137
+Mais dans leur assiette, il y avait deux fois plus de gras.
+
+39
+00:01:27,395 --> 00:01:29,164
+Donc ce n'est pas dans le sang.
+
+40
+00:01:29,164 --> 00:01:31,391
+Suspect numéro un : innocent !
+
+41
+00:01:31,765 --> 00:01:34,188
+Suspect numéro deux : la loi.
+
+42
+00:01:34,188 --> 00:01:35,662
+Oui, la loi !
+
+43
+00:01:35,662 --> 00:01:38,992
+Au Japon, une fois par an, on mesure ton tour de taille.
+
+44
+00:01:39,112 --> 00:01:43,650
+Depuis 2008, entre 40 et 74 ans, c'est le mètre ruban pour tout
+
+45
+00:01:43,650 --> 00:01:44,381
+le monde.
+
+46
+00:01:44,381 --> 00:01:49,031
+La limite : 85 cm pour les hommes, 90 pour les femmes.
+
+47
+00:01:49,144 --> 00:01:51,833
+Si tu dépasses, pas de prison, rassure-toi !
+
+48
+00:01:51,837 --> 00:01:53,640
+Tu as rendez-vous avec un conseiller.
+
+49
+00:01:53,683 --> 00:01:57,140
+Par contre, ton entreprise, elle, peut payer une amende.
+
+50
+00:01:57,316 --> 00:01:59,419
+Alors, c'est ça, le secret ?
+
+51
+00:01:59,419 --> 00:02:02,509
+Des chercheurs ont suivi plus de 74 000 hommes.
+
+52
+00:02:02,509 --> 00:02:05,278
+Tu sais combien ces conseils leur ont fait perdre, en moyenne,
+
+53
+00:02:05,278 --> 00:02:06,236
+au bout d'un an ?
+
+54
+00:02:06,611 --> 00:02:08,188
+Moins de 300 grammes.
+
+55
+00:02:08,188 --> 00:02:09,944
+Le poids d'une pomme et demie !
+
+56
+00:02:09,944 --> 00:02:13,222
+Et quelques années plus tard, il ne restait presque plus rien.
+
+57
+00:02:13,401 --> 00:02:16,705
+Suspect numéro deux : innocent, lui aussi.
+
+58
+00:02:17,068 --> 00:02:20,026
+Reste le suspect numéro trois : l'assiette.
+
+59
+00:02:20,068 --> 00:02:22,218
+Et là, ça devient intéressant.
+
+60
+00:02:22,329 --> 00:02:23,479
+Regarde ces chiffres.
+
+61
+00:02:23,713 --> 00:02:27,713
+En France, il y a environ 3 400 calories disponibles par jour
+
+62
+00:02:27,713 --> 00:02:28,710
+et par personne.
+
+63
+00:02:29,021 --> 00:02:31,790
+Au Japon, à peine plus de 2 900.
+
+64
+00:02:31,790 --> 00:02:34,406
+Presque 500 de moins, chaque jour !
+
+65
+00:02:34,406 --> 00:02:36,290
+C'est à peu près un Big Mac en moins…
+
+66
+00:02:36,290 --> 00:02:37,633
+tous les jours de l'année.
+
+67
+00:02:37,811 --> 00:02:42,964
+Même chose pour le gras : 148 grammes par jour chez nous, 87 au Japon.
+
+68
+00:02:42,964 --> 00:02:45,938
+Et pourtant, attention : ils ne se privent pas.
+
+69
+00:02:45,938 --> 00:02:47,349
+Ils mangent autrement.
+
+70
+00:02:47,349 --> 00:02:49,191
+La preuve, en trois indices.
+
+71
+00:02:49,325 --> 00:02:53,017
+Premier indice : un repas classique, c'est cinq petits plats au
+
+72
+00:02:53,017 --> 00:02:54,056
+lieu d'un gros.
+
+73
+00:02:54,056 --> 00:02:57,398
+Une soupe, du riz, du poisson, des légumes…
+
+74
+00:02:57,600 --> 00:03:00,369
+Et on ne finit pas un plat avant de passer au suivant.
+
+75
+00:03:00,369 --> 00:03:04,062
+Une gorgée de soupe, une bouchée de riz, une bouchée de poisson…
+
+76
+00:03:04,062 --> 00:03:05,292
+et on recommence.
+
+77
+00:03:05,292 --> 00:03:07,519
+On appelle ça manger en triangle.
+
+78
+00:03:07,681 --> 00:03:11,715
+Deuxième indice : une vieille règle, apprise dès l'enfance.
+
+79
+00:03:11,835 --> 00:03:12,985
+Hara hachi bu.
+
+80
+00:03:13,219 --> 00:03:17,138
+En français : arrête-toi quand ton ventre est plein à 80 %.
+
+81
+00:03:17,262 --> 00:03:20,377
+Ce n'est pas bête du tout : ton corps met du temps à comprendre
+
+82
+00:03:20,377 --> 00:03:21,719
+qu'il a assez mangé.
+
+83
+00:03:21,800 --> 00:03:25,258
+Si tu te sens plein à table, c'est que tu as déjà trop mangé !
+
+84
+00:03:25,569 --> 00:03:29,300
+Fais le test ce soir : arrête-toi juste avant d'avoir le ventre plein.
+
+85
+00:03:29,300 --> 00:03:31,719
+Tu vas voir, c'est plus difficile qu'on ne le croit.
+
+86
+00:03:31,889 --> 00:03:34,193
+Troisième indice : les portions.
+
+87
+00:03:34,274 --> 00:03:35,838
+Même au McDonald's !
+
+88
+00:03:35,838 --> 00:03:38,812
+Un grand soda américain est une fois et demie plus grand qu'un
+
+89
+00:03:38,812 --> 00:03:40,236
+grand soda japonais.
+
+90
+00:03:40,236 --> 00:03:42,505
+Là-bas, le grand est même plus petit…
+
+91
+00:03:42,505 --> 00:03:44,120
+que le moyen américain.
+
+92
+00:03:44,120 --> 00:03:47,809
+Et quand le verre est plus petit, tu bois moins, sans même y penser.
+
+93
+00:03:47,966 --> 00:03:50,531
+Retiens bien ces mots : sans y penser.
+
+94
+00:03:50,531 --> 00:03:52,039
+C'est la clé de l'enquête.
+
+95
+00:03:52,411 --> 00:03:53,487
+Attends, attends…
+
+96
+00:03:53,487 --> 00:03:54,945
+Et les sumos, alors ?
+
+97
+00:03:55,060 --> 00:03:56,162
+Justement !
+
+98
+00:03:56,162 --> 00:03:58,906
+Les sumos sont la preuve que ça marche dans les deux sens.
+
+99
+00:03:58,906 --> 00:04:02,406
+Pour grossir, ils font tout à l'envers : pas de petit déjeuner,
+
+100
+00:04:02,406 --> 00:04:04,483
+un énorme repas à midi…
+
+101
+00:04:04,483 --> 00:04:06,133
+et une sieste juste après.
+
+102
+00:04:06,248 --> 00:04:08,552
+Ce sont pourtant des Japonais comme les autres.
+
+103
+00:04:08,633 --> 00:04:11,244
+Change les habitudes, et tu changes le corps.
+
+104
+00:04:11,598 --> 00:04:14,521
+Il y a aussi un indice que personne ne remarque, parce qu'il
+
+105
+00:04:14,521 --> 00:04:16,594
+est sous tes yeux : les pieds !
+
+106
+00:04:16,708 --> 00:04:20,285
+Un homme japonais fait en moyenne presque 7 000 pas par jour.
+
+107
+00:04:20,285 --> 00:04:22,208
+Une femme, presque 6 000.
+
+108
+00:04:22,208 --> 00:04:25,473
+Pas pour faire du sport : juste pour aller prendre le train !
+
+109
+00:04:25,661 --> 00:04:28,891
+D'ailleurs, là où il y a beaucoup de trains, comme à Tokyo ou à
+
+110
+00:04:28,891 --> 00:04:31,007
+Osaka, on marche plus.
+
+111
+00:04:31,007 --> 00:04:34,426
+À la campagne, où tout le monde prend sa voiture, on marche moins.
+
+112
+00:04:34,587 --> 00:04:38,356
+Et une étude géante, avec les téléphones de 700 000 personnes,
+
+113
+00:04:38,356 --> 00:04:40,663
+a montré quelque chose de surprenant.
+
+114
+00:04:40,663 --> 00:04:43,702
+Dans les pays où il y a peu d'obésité, tout le monde marche à
+
+115
+00:04:43,702 --> 00:04:44,779
+peu près autant.
+
+116
+00:04:44,779 --> 00:04:47,740
+Il n'y a pas d'un côté les sportifs, et de l'autre ceux qui ne
+
+117
+00:04:47,740 --> 00:04:48,737
+bougent jamais.
+
+118
+00:04:49,105 --> 00:04:49,755
+Bon.
+
+119
+00:04:49,797 --> 00:04:52,986
+De petits plats, une règle, des trains…
+
+120
+00:04:53,105 --> 00:04:55,182
+Mais qui apprend tout ça aux Japonais ?
+
+121
+00:04:55,182 --> 00:04:56,639
+Retournons dans notre école.
+
+122
+00:04:56,752 --> 00:04:57,517
+Il est midi.
+
+123
+00:04:57,752 --> 00:05:01,367
+Ici, pas de self, et pas de sandwich apporté de la maison.
+
+124
+00:05:01,367 --> 00:05:04,213
+Des élèves enfilent une blouse blanche, et ce sont eux qui
+
+125
+00:05:04,213 --> 00:05:05,517
+servent leurs camarades.
+
+126
+00:05:05,629 --> 00:05:07,356
+Tout le monde mange la même chose.
+
+127
+00:05:07,398 --> 00:05:11,590
+Un repas préparé sur place, d'environ 650 calories, calculé par
+
+128
+00:05:11,590 --> 00:05:12,975
+une nutritionniste.
+
+129
+00:05:12,975 --> 00:05:15,732
+Et devine qui goûte en premier, avant les enfants ?
+
+130
+00:05:15,732 --> 00:05:17,578
+Le directeur de l'école !
+
+131
+00:05:17,578 --> 00:05:20,702
+Et pendant le repas, elle explique à quoi sert chaque aliment.
+
+132
+00:05:20,912 --> 00:05:24,369
+Le journaliste demande à une fille de 10 ans ce qu'elle préfère manger.
+
+133
+00:05:24,604 --> 00:05:25,604
+Sa réponse ?
+
+134
+00:05:25,604 --> 00:05:26,681
+Les légumes verts.
+
+135
+00:05:26,681 --> 00:05:27,959
+Comme le brocoli !
+
+136
+00:05:27,988 --> 00:05:30,912
+Un garçon de 11 ans, lui, adore le riz…
+
+137
+00:05:30,912 --> 00:05:32,681
+parce qu'il paraît que ça rend fort.
+
+138
+00:05:32,681 --> 00:05:34,523
+Le journaliste a cru à une blague…
+
+139
+00:05:34,734 --> 00:05:36,396
+Est-ce que ça marche vraiment ?
+
+140
+00:05:36,426 --> 00:05:40,349
+Des chercheurs ont comparé des collèges avec cantine et sans cantine.
+
+141
+00:05:40,349 --> 00:05:43,195
+Pour l'ensemble des élèves, l'effet n'est pas clair.
+
+142
+00:05:43,195 --> 00:05:45,862
+Mais chez les enfants des familles modestes, c'est net :
+
+143
+00:05:45,862 --> 00:05:47,618
+jusqu'à un kilo de moins.
+
+144
+00:05:47,618 --> 00:05:49,961
+Et l'effet dure encore plusieurs années après.
+
+145
+00:05:50,139 --> 00:05:52,751
+Et le plus fou, c'est que tout ça est récent !
+
+146
+00:05:52,986 --> 00:05:55,883
+Il y a 100 ans, beaucoup de Japonais mangeaient mal, et ne
+
+147
+00:05:55,883 --> 00:05:58,113
+vivaient en moyenne que 43 ans.
+
+148
+00:05:58,113 --> 00:06:00,832
+C'est surtout après la guerre que le pays a appris à toute une
+
+149
+00:06:00,832 --> 00:06:02,443
+génération à bien manger.
+
+150
+00:06:02,799 --> 00:06:06,184
+Donc, si c'est une habitude, ça peut aussi se perdre.
+
+151
+00:06:06,184 --> 00:06:08,257
+Et c'est là qu'on arrive sur notre île.
+
+152
+00:06:08,387 --> 00:06:10,767
+Okinawa, tout au sud du Japon.
+
+153
+00:06:10,848 --> 00:06:15,040
+Une île de rêve, célèbre dans le monde entier pour ses centenaires.
+
+154
+00:06:15,040 --> 00:06:18,383
+Longtemps, on y vivait plus vieux que partout ailleurs dans le pays.
+
+155
+00:06:18,494 --> 00:06:21,302
+Mais après la guerre, l'île est restée sous contrôle américain
+
+156
+00:06:21,302 --> 00:06:23,494
+jusqu'en 1972.
+
+157
+00:06:23,494 --> 00:06:25,263
+Les soldats sont arrivés…
+
+158
+00:06:25,263 --> 00:06:28,029
+avec leurs hamburgers et leur viande en boîte.
+
+159
+00:06:28,151 --> 00:06:30,493
+Petit à petit, l'assiette a changé.
+
+160
+00:06:30,536 --> 00:06:32,493
+Plus de gras, moins de légumes.
+
+161
+00:06:32,536 --> 00:06:35,613
+Et aujourd'hui, devine quelle région du Japon a l'indice de
+
+162
+00:06:35,613 --> 00:06:37,993
+poids le plus élevé, sur 47 ?
+
+163
+00:06:38,301 --> 00:06:39,297
+Okinawa.
+
+164
+00:06:39,378 --> 00:06:40,874
+L'île des centenaires.
+
+165
+00:06:40,993 --> 00:06:43,605
+Pour l'espérance de vie, ses hommes sont même tombés de la
+
+166
+00:06:43,609 --> 00:06:46,339
+quatrième à la 26e place du pays.
+
+167
+00:06:46,339 --> 00:06:48,682
+Au Japon, ça a été un vrai choc.
+
+168
+00:06:48,907 --> 00:06:52,522
+Réfléchis : c'est la même île, ce sont les mêmes familles, et
+
+169
+00:06:52,522 --> 00:06:53,714
+la même loi.
+
+170
+00:06:53,714 --> 00:06:57,676
+Une seule chose a vraiment changé : leur façon de vivre et de manger.
+
+171
+00:06:57,676 --> 00:06:58,980
+Voilà notre preuve !
+
+172
+00:06:59,331 --> 00:07:01,558
+Avant de finir, il faut être honnête.
+
+173
+00:07:01,792 --> 00:07:03,942
+Le Japon n'est pas un paradis.
+
+174
+00:07:04,064 --> 00:07:06,795
+D'abord, des Japonais grossissent aussi.
+
+175
+00:07:06,795 --> 00:07:09,911
+Chez les hommes de 40 ans, près de quatre sur dix dépassent la
+
+176
+00:07:09,911 --> 00:07:13,214
+limite fixée par leur pays, qui est plus sévère que la nôtre.
+
+177
+00:07:13,344 --> 00:07:16,613
+Et chez les jeunes femmes, c'est l'inverse : une sur cinq est
+
+178
+00:07:16,613 --> 00:07:17,767
+trop maigre.
+
+179
+00:07:17,767 --> 00:07:20,960
+La pression pour rester mince peut faire du mal, elle aussi.
+
+180
+00:07:20,960 --> 00:07:24,921
+Et puis, la France se défend bien : on vit en moyenne 83 ans,
+
+181
+00:07:24,921 --> 00:07:27,267
+et les Japonais presque 85.
+
+182
+00:07:27,267 --> 00:07:29,110
+À peine plus d'un an d'écart !
+
+183
+00:07:29,469 --> 00:07:32,546
+Alors, pourquoi les Japonais ne grossissent pas, ou beaucoup
+
+184
+00:07:32,546 --> 00:07:33,427
+moins que nous ?
+
+185
+00:07:33,546 --> 00:07:34,927
+Pas grâce à leurs gènes.
+
+186
+00:07:35,008 --> 00:07:36,619
+Pas grâce au mètre ruban.
+
+187
+00:07:36,739 --> 00:07:39,509
+Mais parce que, dès l'école, tout les aide sans qu'ils y
+
+188
+00:07:39,509 --> 00:07:43,355
+pensent : de petites portions, des repas variés, et un train à
+
+189
+00:07:43,355 --> 00:07:44,393
+prendre à pied.
+
+190
+00:07:44,393 --> 00:07:46,175
+Ce n'est pas une question de volonté.
+
+191
+00:07:46,175 --> 00:07:47,889
+C'est une question de décor !
+
+192
+00:07:48,100 --> 00:07:51,985
+Et toi, à la cantine, c'était comment : plutôt brocoli…
+
+193
+00:07:51,985 --> 00:07:53,305
+ou plutôt frites ?
+
+194
+00:07:53,305 --> 00:07:54,712
+Raconte-moi en commentaire !
+
+195
+00:07:54,890 --> 00:07:58,352
+Et mercredi, on monte dans un avion : pourquoi les avions
+
+196
+00:07:58,352 --> 00:08:00,656
+évitent-ils de survoler le Pacifique ?

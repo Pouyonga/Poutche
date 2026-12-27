@@ -1,0 +1,222 @@
+{
+ "cle": "indicatif",
+ "titre": "+33, +221 : pourquoi ton pays a ce numéro ?",
+ "miniature": "Fond : bleu vif uni. Sujet unique : un vrai téléphone à cadran jaune, détouré, énorme, vu de face, le cadran occupe la moitié de l'image. Au centre du cadran, à la place de l'étiquette du numéro, une étiquette de papier : FRANCE +22, le 22 en rouge. Coin bas droit libre. Ce qu'on voit en premier : un gros téléphone jaune. Ce qui surprend : tout le monde sait que la France, c'est +33. Pas de visage, pas de carte, pas de drapeau.",
+ "texte_miniature": "FRANCE +22",
+ "note_clic": "6,5/10 : l'erreur apparente se voit en une seconde et la vidéo la prouve dès 0:03. Limites : un vieux téléphone fait « histoire », et un Sénégalais ne se sent pas visé par la miniature (le titre rattrape). Le 22 doit être lisible sur téléphone.",
+ "titres_ecartes": [
+  "Pourquoi la France a le +33 et le Sénégal le +221 ? (titre de départ : le document n'explique pas pourquoi exactement 33 ; la promesse serait trop précise)",
+  "Pourquoi la France a failli être le +22 ? (« failli » trop fort : c'était une proposition, pas une décision)",
+  "Pourquoi chaque pays a son propre indicatif ? (titre d'une autre chaîne, 90 vues)",
+  "+221 : la carte disparue cachée dans ton numéro (donne la fin)",
+  "Pourquoi l'Afrique a trois chiffres et pas la France ? (faux : l'Égypte et l'Afrique du Sud en ont deux)",
+  "Le jour où la Suisse a perdu son numéro (joli, mais la Suisse n'est pas notre public)"
+ ],
+ "miniatures_ecartees": [
+  "Clavier de téléphone actuel avec +33 barré : dix fois vu, ressemble à une vidéo sur les arnaques",
+  "Carte du monde coupée en neuf zones : la carte par défaut, trop proche des autres miniatures de la chaîne",
+  "Écran d'appel entrant « +221 », texte « QUI APPELLE ? » : très cliquable, mais promet une arnaque",
+  "Cadran seul, texte « 33 ou 22 ? » : illisible en petit"
+ ],
+ "intro": [
+  {
+   "t": "0:00-0:03",
+   "voix": "Un jour, on a proposé le plus vingt-deux pour la France.",
+   "image": "Téléphone jaune de la miniature, étiquette FRANCE +22. Compris sans le son."
+  },
+  {
+   "t": "0:03-0:08",
+   "voix": "C'est écrit ici, dans un livre officiel du téléphone, daté de mille neuf cent soixante.",
+   "image": "Vraie page 190 du Livre rouge de l'UIT : ligne « France », ancien code 33 et code proposé 22, entourés."
+  },
+  {
+   "t": "0:08-0:12",
+   "voix": "Alors, plus trente-trois, plus deux cent vingt et un : pourquoi ton pays a ce numéro ?",
+   "image": "Deux étiquettes de papier. Demi-seconde de silence."
+  },
+  {
+   "t": "0:12-0:18",
+   "voix": "Les pays riches se sont servis en premier ? C'est ce qu'on raconte.",
+   "image": "Pièces de monnaie posées sur un cadran."
+  },
+  {
+   "t": "0:18-0:25",
+   "voix": "Sauf que la Suisse avait déjà son numéro, le soixante-six. Et on le lui a repris.",
+   "image": "Vraie page 43 du Livre rouge, « 66 Switzerland » entouré ; puis l'étiquette 66 est arrachée, 41 dessous."
+  },
+  {
+   "t": "0:25-0:30",
+   "voix": "Avant deux minutes, tu sauras lire le premier chiffre de n'importe quel numéro.",
+   "image": "Une liste de contacts en papier : +1, +44, +225, +86."
+  },
+  {
+   "t": "0:30-0:45",
+   "voix": "Écoute un vieux cadran. Trois, c'est trois clics. Donc la France : six clics. Le Sénégal, deux, deux, un : cinq clics seulement ! Le numéro le plus long tourne le moins. Alors, à quoi sert ce troisième chiffre ?",
+   "image": "Gros plan réel d'un cadran qui tourne (Mixkit 100893), compteur de clics en papier : 6 contre 5. Hors temps entre les chiffres, à écrire à l'écran."
+  }
+ ],
+ "plan": [
+  {
+   "m": "0:45",
+   "texte": "LE TÉLÉPHONE DU SPECTATEUR (promesse payée à 1:35). « Ouvre tes contacts, regarde ce qui suit le plus. » Le premier chiffre range le monde : 1 Amérique du Nord, 2 Afrique, 3 et 4 Europe, 5 Amérique latine, 6 Océanie et Asie du Sud-Est, 7 URSS, 8 Asie de l'Est, 9 Moyen-Orient et Asie du Sud. Petit jeu : un numéro en +225 sonne, de quelle partie du monde ? Réponse partielle numéro 1 : le premier chiffre dit la zone, fixée en 1964. Précision : le Groenland et Aruba sont aussi dans le 2."
+  },
+  {
+   "m": "1:50",
+   "texte": "POURQUOI DEUX OU TROIS CHIFFRES. La vraie phrase de 1964 : le nombre de chiffres suit le développement prévu du téléphone et de la population. En 1960 : 2 193 711 lignes fixes en France, 9 494 au Sénégal, 231 fois moins (Banque mondiale). Un numéro complet a une longueur maximale : un code court laisse plus de place derrière. L'argent compte donc un peu, par le nombre de téléphones. Ce que cela n'explique PAS : la Suisse, 1,39 million de téléphones en 1958, a quand même perdu son 66."
+  },
+  {
+   "m": "3:00",
+   "texte": "LE NUMÉRO PLUS VIEUX QUE LE PLAN. On ouvre le livre de 1958 : France 33, déjà. À l'époque, ces codes servent aux opératrices, entre l'Europe et la Méditerranée ; le Sénégal n'y est pas. Alger a son code, le 21 ; en 1960 la ligne devient « Algeria (France) ». Une seule scène : une opératrice, une fiche, un code. Honnêteté : pourquoi 33 et pas 34 ? Aucun document trouvé ne le dit. On remarque seulement 22 Belgique, 33 France, 44 Grande-Bretagne, 55 Pays-Bas, 66 Suisse. Est-ce voulu ? Le livre ne répond pas."
+  },
+  {
+   "m": "4:15",
+   "texte": "CHANGEMENT DE FORME : le jeu « gardé ou perdu ? ». Liste de 1960 contre liste de 1964, étiquettes qu'on arrache. Espagne 50, perdu, devient 34. Belgique 22, perdu, devient 32. Pays-Bas 55, perdu, devient 31. Italie 39, gardé. Allemagne 49, gardé. Au total, sept gardent leur numéro : Grèce, France, Turquie, Italie, Royaume-Uni, Suède, Allemagne. Le livre les marque d'une étoile. Regarde-les : que des 3 et des 4 ! Rappel à 5:40 : « et ce 22 proposé à la France, alors ? »"
+  },
+  {
+   "m": "5:55",
+   "texte": "LA VRAIE RAISON DU 33 (70 %) : on a posé la zone autour des anciens numéros. En 1960 il faut numéroter le monde. L'Allemagne propose de tout refaire selon le nombre de téléphones : France 22. L'Australie propose l'inverse : donner à l'Europe les chiffres 3 et 4, pour pouvoir GARDER des codes comme 33, 39, 44, 46 et 49. En 1964, le monde adopte l'Europe en 3 et 4. La France n'a pas gagné son numéro : le 33 était déjà dans la bonne case. MOMENT FORT : le grand 3 de papier vient se poser sur le 33, qui ne bouge pas. Dire « probablement » : le texte de 1964 explique les deux zones par le nombre de pays européens, pas par le 33."
+  },
+  {
+   "m": "6:55",
+   "texte": "LE 221 : LA CARTE DISPARUE. On lit la liste de 1964 sans rien dire : 221 Sénégal, 222 Mauritanie, 223 Mali, 224 Guinée, 225 Côte d'Ivoire, 226 Haute-Volta, 227 Niger, 228 Togo, 229 Dahomey. Huit de ces neuf pays formaient l'Afrique-Occidentale française, dissoute quelques années plus tôt, capitale Dakar. La carte de l'AOF se colorie numéro par numéro. En 1962, la réunion du plan pour l'Afrique s'est tenue à Dakar. Le livre ne dit pas pourquoi cet ordre : on montre la trace, on ne prétend pas prouver l'intention. Détail : la Gambie, entourée par le Sénégal mais encore britannique, reçoit le 220 et figure tout en bas de la liste."
+  },
+  {
+   "m": "7:50",
+   "texte": "LA LIMITE. Un numéro, « sans signification politique » ? C'est la phrase que l'Iran veut faire écrire en 1964, en pleine dispute sur Bahreïn. Le même mois, on se bat aussi pour savoir si les deux Allemagnes auront un ou deux codes. Et en 2011, le Sud-Soudan reçoit le 211 : l'UIT y voit un symbole de souveraineté."
+  },
+  {
+   "m": "8:15",
+   "texte": "RÉPONSE EN DEUX PHRASES. « Ton numéro dit ta zone, puis le nombre de téléphones qu'on t'imaginait dans les années soixante. Le 33 est un vieux code qui a survécu ; le 221 garde peut-être la trace d'une carte disparue. » Retour au téléphone jaune : l'étiquette 22 tombe, 33 dessous. Fin vers 8:35, rien après. Question à épingler : « Quel est l'indicatif le plus loin dans tes contacts ? »"
+  }
+ ],
+ "wow": "6:55 à 7:20 : la carte qui réapparaît. Une carte de l'Afrique de l'Ouest en papier blanc, sans frontières. À chaque code lu, une pièce tombe à sa place avec un clic de cadran. Quand tout est posé, le contour de l'ancienne AOF se dessine, avec un seul intrus, le Togo, d'une autre couleur. Voix : trois secondes de silence, puis « Tu reconnais cette carte ? ». Codable avec un fond de frontières libre (Natural Earth, domaine public).",
+ "sources": [
+  {
+   "nom": "UIT, Livre rouge 1960 (New Delhi), volume VI, question 2/XIII, pages 188 à 193",
+   "url": "https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/4.253.43.en.1008.pdf",
+   "prouve": "Lu. Proposition allemande : France 33 devient 22 (page imprimée 190, PDF 193) ; proposition australienne : Europe 3 et 4, garder 33, 39, 44, 46, 49, 30, 35, 36, 47 (PDF 196) ; Suisse 1,39 million de téléphones en 1958"
+  },
+  {
+   "nom": "UIT, Livre rouge 1960, volume II bis, recommandation E.29, page 43",
+   "url": "https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/4.253.43.en.1003.pdf",
+   "prouve": "Lu et image vérifiée. 22 Belgique, 33 France, 44 Grande-Bretagne, 50 Espagne, 55 Pays-Bas, 66 Suisse, « 21 Algeria (France) » (PDF 47)"
+  },
+  {
+   "nom": "UIT, assemblée spéciale de Genève 1958, volume II",
+   "url": "https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/4.251.43.en.1003.pdf",
+   "prouve": "Lu. France 33 et Algérie 21 déjà dans la liste de 1958, pour l'Europe et la Méditerranée"
+  },
+  {
+   "nom": "UIT, Livre bleu 1964 (Genève), volume VI, recommandation Q.11, pages 28 à 35",
+   "url": "https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/4.254.43.en.1007.pdf",
+   "prouve": "Lu. Règle des 1, 2 ou 3 chiffres selon le développement téléphonique et démographique prévu ; Europe en 3 et 4 ; étoile = même code qu'avant (sept pays) ; liste 220 à 229"
+  },
+  {
+   "nom": "UIT, Livre bleu 1964, volume I, comptes rendus de l'assemblée",
+   "url": "https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/4.254.43.en.1001.pdf",
+   "prouve": "Lu. Réunion du plan pour l'Afrique à Dakar, 22 janvier au 2 février 1962 (PDF 135) ; plan mondial préparé à Rome fin 1963 (PDF 70) ; Bahreïn et l'Iran (PDF 98) ; dispute sur les deux Allemagnes"
+  },
+  {
+   "nom": "UIT, Livre blanc 1968, volume II-A",
+   "url": "https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/4.255.43.en.1002.pdf",
+   "prouve": "Lu. Le signe + devant l'indicatif est recommandé ; liste révisée, Sénégal toujours 221"
+  },
+  {
+   "nom": "A. M. Rutkowski, historique de la numérotation, document IETF",
+   "url": "https://datatracker.ietf.org/doc/html/draft-rutkowski-enum-basis-00",
+   "prouve": "Lu. Codes à deux chiffres dès 1954 ; « seulement sept pays européens » gardent leur code en 1964. Deuxième source"
+  },
+  {
+   "nom": "Banque mondiale, abonnements au téléphone fixe, 1960",
+   "url": "https://api.worldbank.org/v2/country/SEN;FRA/indicator/IT.MLT.MAIN?date=1960&format=json",
+   "prouve": "Lu. France 2 193 711, Sénégal 9 494. Valeurs répétées de 1960 à 1964 dans la base : ne citer que 1960"
+  },
+  {
+   "nom": "Universalis, Afrique-Occidentale française",
+   "url": "https://www.universalis.fr/encyclopedie/afrique-occidentale-francaise-aof/",
+   "prouve": "Vu par extrait de recherche, avec Wikipédia et les Archives nationales. Huit territoires, 1895 à 1958, Dakar capitale"
+  },
+  {
+   "nom": "UIT, communiqué du 14 juillet 2011",
+   "url": "https://www.itu.int/net/pressoffice/press_releases/2011/25-fr.aspx",
+   "prouve": "Lu en résumé. +211 au Sud-Soudan, « symbole de souveraineté et d'indépendance »"
+  },
+  {
+   "nom": "The Guardian, Notes and Queries",
+   "url": "https://www.theguardian.com/notesandqueries/query/0,5753,-2211,00.html",
+   "prouve": "Lu. ORIGINE PROBABLE DE LA LÉGENDE : un lecteur y écrit que la France et le Royaume-Uni ont pris les plus jolis numéros, sans source. Wikipédia le cite"
+  },
+  {
+   "nom": "IMAGE : téléphone à cadran jaune, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:2018-09-22_Yellow_rotary_dial_telephone.jpg",
+   "prouve": "CC BY-SA 4.0, Maksym Kozlenko, 3 024 x 3 312. Page lue. Bon candidat pour la miniature ; appareil photographié en Australie, donc pas « un téléphone français »"
+  },
+  {
+   "nom": "IMAGE : standardiste du CNRZ, 1958, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:1958_CNRZ_standardiste_Clich%C3%A9_Jean-Joseph_Weber.jpg",
+   "prouve": "CC BY 2.0, Jean-Joseph Weber / INRA. Page lue. Vraie photo française de 1958"
+  },
+  {
+   "nom": "IMAGE : opératrices, 1958, archives de Seattle, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Switchboard_operators,_1958_(54269050227).jpg",
+   "prouve": "CC BY 2.0. Page lue. Dire que c'est Seattle"
+  },
+  {
+   "nom": "CARTE : zones des indicatifs, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Country_calling_codes_map.svg",
+   "prouve": "CC BY-SA 2.0, Maximilian Dörrbecker. Page lue. Mieux vaut refaire la nôtre"
+  },
+  {
+   "nom": "CARTE : AOF, carte murale des écoles, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:French_West_Africa",
+   "prouve": "Fichier vu dans la catégorie, 39 autres cartes dans une sous-catégorie. Licence non lue"
+  },
+  {
+   "nom": "VIDÉO : gros plan de cadran, Mixkit",
+   "url": "https://mixkit.co/free-stock-video/extreme-close-up-of-rotary-dial-100893/",
+   "prouve": "Mixkit Free License, usage commercial permis. Page lue"
+  }
+ ],
+ "risques": [
+  "LÉGENDE SANS PREUVE : « la France et le Royaume-Uni ont pris les plus beaux numéros parce qu'ils dominaient ». Vient d'une réponse de lecteur. Les livres de l'UIT montrent autre chose : des codes déjà là, et une zone placée autour",
+  "LÉGENDE FAUSSE : « tous les indicatifs datent de 1960 ». La liste de 1960 couvre l'Europe et la Méditerranée ; le Sénégal n'arrive qu'en 1964",
+  "LÉGENDE FAUSSE : « 33 parce que la France est le 33e pays, ou par ordre alphabétique ». La Belgique est à 22, l'Autriche à 23, l'Allemagne à 49 dans la même liste",
+  "LÉGENDE NON PROUVÉE : « 1 pour les États-Unis, 7 pour l'URSS à cause de la guerre froide ». L'Australie proposait 1 et 2. Aucun document trouvé ne donne cette raison",
+  "Le chiffre exact 33 reste inexpliqué. Le dire clairement à 3:50, sinon le spectateur se sentira trompé",
+  "Lien entre la proposition australienne et le plan de 1964 : très probable, pas écrit noir sur blanc. Garder « probablement »",
+  "AOF : c'est une observation sur l'ordre de la liste, pas une décision prouvée. Le Togo n'en faisait pas partie. Une explication purement géographique reste possible",
+  "Ne jamais dire « classement des pays » ni « troisième choix » pour l'Afrique : l'Irlande et le Portugal ont aussi trois chiffres",
+  "« Seulement neuf mille lignes » : dire « en 1960 », l'année de l'indépendance, sans moquerie",
+  "Cinq clics contre six : vrai pour les impulsions d'un cadran décimal, sans la pause entre les chiffres. À écrire à l'écran",
+  "Bahreïn, deux Allemagnes : 20 secondes, neutre, avec la page à l'écran",
+  "Beaucoup de documents : jamais plus de deux pages de suite, toujours un geste entre les deux"
+ ],
+ "notes": {
+  "clic": 19,
+  "demande": 9,
+  "retention": 15,
+  "originalite": 10,
+  "vie": 8,
+  "faisabilite": 9
+ },
+ "total": 70,
+ "demande": "Relevé du 27 décembre 2026. RÉUSSITE : Luke O'Sullivan, « How did every country agree to be numbered? », 1 072 315 vues en 1 an, 23 décembre 2025, 108 k abonnés, 13:18 (https://youtu.be/WDL4l8ZnzGQ). Sujet voisin : Noles Explores, numéros de téléphone, 217 769 vues en 8 mois (https://youtu.be/fLBCoFIm_Ac). Les listes de codes sans explication font 1 à 2,6 millions, mais ce public cherche un code. ÉCHECS : BRIGHT SIDE, 26 574 vues en 3 ans (https://youtu.be/1ZqBsZkjLvA) ; sa version française SYMPA, 4 280 vues, 17 décembre 2023, 7,69 M d'abonnés (https://youtu.be/8MYXQw9Q6BY) ; History of Simple Things, 6 328 vues, 8 octobre 2025, 1,06 M (https://youtu.be/nrS1zgemsbE) ; Edutaining History, titre français, 90 vues, 12 février 2026, 2,74 k (https://youtu.be/1NS62rkXiJI) ; Jo-Tech, 899 vues, 28 septembre 2025, 1,35 k (https://youtu.be/hJgJJ_kMHNo) ; Chelton, 350 vues en 4 mois (https://youtu.be/529uPq9Mi_I) ; Hidden Technology Docs, 78 vues, 18 abonnés (https://youtu.be/MC1PTcMS5lg). SUGGESTIONS YouTube : « indicatif téléphonique France, Algérie, Côte d'Ivoire, Maroc, Mali », « indicatif Sénégal » ; rien avec « pourquoi ». Le public veut un numéro, pas une histoire. Aucune réussite française trouvée ; le test de l'attaque (deux petites chaînes) n'est PAS rempli.",
+ "certitude": "PARI. Un seul vrai succès, en anglais, contre sept échecs, dont tous les essais français. Notre force est ailleurs : des pages d'origine que nous n'avons vues dans aucun titre ni description de vidéo (22 pour la France, 66 pour la Suisse, la liste du 221). Le contenu des vidéos concurrentes n'a pas été visionné.",
+ "musique_son": "Le clic du cadran est le fil sonore : il compte les chiffres, marque les pièces de la carte et s'arrête net. Musique légère type standard téléphonique, sans chanson. À 6:55, aucune musique : neuf clics, puis trois secondes de silence. Tonalité « occupé » très brève quand un pays perd son numéro.",
+ "critique": {
+  "depart": "3:00",
+  "raison": "Je clique parce que « France +22 » est faux. À 3:00, on ouvre un deuxième vieux livre : je crains un cours d'administration. À 4:15 le jeu me reprend. À Dakar, je clique sur +221, puis j'attends près de sept minutes : il faut parler du Sénégal toutes les 90 secondes (clics à 0:30, lignes à 1:50, absence du livre à 3:00).",
+  "corrige": "Angle changé : on ne promet plus d'expliquer le chiffre 33 lui-même. Ouverture sur la page du 22, jamais vue ailleurs. La réponse « les zones » passe de réponse finale à réponse partielle, à 1:35. Deux révélations après 70 %. Mots « probablement » et « trace » ajoutés. Sénégal cité dans chaque partie. Note finale 70 : beau dossier, demande française faible."
+ },
+ "a_verifier": [
+  "Livres de l'UIT en français : les versions françaises n'ont pas répondu à l'adresse essayée (erreur 404). Traduction à l'écran sous la page anglaise, ou demander à la bibliothèque de l'UIT",
+  "Droit de montrer les pages de l'UIT : courte citation avec source ; conditions du site à lire",
+  "Liste de 1954 (Livre vert) : connue seulement par Rutkowski. Dire « dès 1958 », prouvé par la page",
+  "Compte rendu de Dakar 1962 : le trouver dirait peut-être pourquoi 221 pour le Sénégal. C'est la pièce qui ferait monter la note",
+  "Rapport de Rome 1963 : même chose pour l'Europe en 3 et 4",
+  "AOF : lire une page complète (Archives nationales ou Universalis) avant la voix, dates exactes de dissolution",
+  "Date à laquelle le +221 a vraiment servi à un abonné : inconnue, ne pas la donner",
+  "Liste actuelle : 228 Togo, 229 Bénin et 226 Burkina Faso, noms d'aujourd'hui à écrire à côté des noms de 1964",
+  "Licence de la carte murale de l'AOF et photo libre de Dakar vers 1960 : Commons a limité nos demandes"
+ ]
+}

@@ -1,0 +1,391 @@
+1
+00:00:00,577 --> 00:00:03,650
+Dans une cathédrale anglaise, une pierre tombale raconte une
+
+2
+00:00:03,731 --> 00:00:05,269
+histoire impossible.
+
+3
+00:00:05,269 --> 00:00:09,115
+Un petit garçon, né le treize mai 1683…
+
+4
+00:00:09,115 --> 00:00:11,650
+et mort le dix-neuf février de la même année.
+
+5
+00:00:11,813 --> 00:00:13,352
+Mort avant d'être né ?
+
+6
+00:00:13,352 --> 00:00:13,925
+Non.
+
+7
+00:00:13,967 --> 00:00:16,194
+Et il n'y a aucune erreur sur la pierre.
+
+8
+00:00:16,320 --> 00:00:19,705
+Pour comprendre, il faut répondre à une question toute bête :
+
+9
+00:00:19,705 --> 00:00:22,162
+pourquoi l'année commence-t-elle le premier janvier ?
+
+10
+00:00:22,285 --> 00:00:26,204
+Parce que dans le ciel, ce jour-là, il ne se passe rien de spécial.
+
+11
+00:00:26,285 --> 00:00:29,631
+Ce n'est ni le début d'une saison, ni le jour le plus court.
+
+12
+00:00:29,631 --> 00:00:30,973
+Quelqu'un l'a choisi.
+
+13
+00:00:31,135 --> 00:00:32,131
+Moi, c'est Lou.
+
+14
+00:00:32,288 --> 00:00:33,592
+Lui, c'est Globi.
+
+15
+00:00:33,827 --> 00:00:35,208
+On remonte le temps !
+
+16
+00:00:35,677 --> 00:00:38,908
+Premier indice : il est caché dans le nom des mois.
+
+17
+00:00:38,908 --> 00:00:40,985
+Dans septembre, il y a sept.
+
+18
+00:00:40,985 --> 00:00:42,519
+Dans octobre, huit.
+
+19
+00:00:42,754 --> 00:00:44,408
+Novembre, neuf.
+
+20
+00:00:44,408 --> 00:00:46,036
+Décembre, dix.
+
+21
+00:00:46,036 --> 00:00:48,442
+Sauf que décembre, c'est le douzième mois !
+
+22
+00:00:48,621 --> 00:00:52,160
+Personne ne s'est trompé : c'est l'année qui a changé de départ.
+
+23
+00:00:52,160 --> 00:00:56,083
+Au tout début de Rome, selon la tradition, elle commençait en mars.
+
+24
+00:00:56,083 --> 00:00:57,813
+Compte à partir de mars…
+
+25
+00:00:57,813 --> 00:01:00,079
+et septembre est bien le septième.
+
+26
+00:01:00,212 --> 00:01:04,515
+Mars, c'est le retour du printemps : on sème, et on repart à la guerre.
+
+27
+00:01:04,827 --> 00:01:07,285
+Le mois porte d'ailleurs le nom du dieu de la guerre.
+
+28
+00:01:07,596 --> 00:01:08,570
+Et l'hiver ?
+
+29
+00:01:08,570 --> 00:01:11,131
+Au départ, ses mois n'avaient même pas de nom.
+
+30
+00:01:11,250 --> 00:01:13,250
+Janvier est ajouté plus tard.
+
+31
+00:01:13,250 --> 00:01:16,404
+Il doit son nom à Janus, le dieu des commencements.
+
+32
+00:01:16,404 --> 00:01:20,558
+Il a deux visages : l'un regarde en arrière, l'autre en avant.
+
+33
+00:01:20,558 --> 00:01:21,938
+Plutôt bien trouvé, non ?
+
+34
+00:01:22,110 --> 00:01:25,187
+Mais ce n'est pas un dieu qui a fait commencer l'année en janvier.
+
+35
+00:01:25,187 --> 00:01:26,187
+C'est…
+
+36
+00:01:26,187 --> 00:01:27,490
+l'administration.
+
+37
+00:01:27,765 --> 00:01:30,496
+À Rome, chaque année, deux nouveaux chefs prennent leurs
+
+38
+00:01:30,496 --> 00:01:32,338
+fonctions : les consuls.
+
+39
+00:01:32,458 --> 00:01:36,112
+En 153 avant Jésus-Christ, leur entrée en poste est avancée au
+
+40
+00:01:36,112 --> 00:01:37,227
+premier janvier.
+
+41
+00:01:37,227 --> 00:01:39,992
+Une révolte a éclaté en Espagne, il faut faire vite.
+
+42
+00:01:40,110 --> 00:01:43,956
+Un siècle plus tard, Jules César remet le calendrier en ordre.
+
+43
+00:01:43,956 --> 00:01:48,314
+Il y a un tel retard à rattraper qu'une année dure 445 jours !
+
+44
+00:01:48,314 --> 00:01:50,798
+Et la suivante démarre un premier janvier.
+
+45
+00:01:51,065 --> 00:01:52,322
+Affaire réglée ?
+
+46
+00:01:52,322 --> 00:01:53,062
+Pas du tout.
+
+47
+00:01:53,296 --> 00:01:56,292
+Au Moyen Âge, le premier janvier perd sa place.
+
+48
+00:01:56,426 --> 00:02:00,080
+Pour beaucoup de chrétiens, l'année doit commencer un jour sacré.
+
+49
+00:02:00,080 --> 00:02:01,772
+À Lyon, c'est Noël.
+
+50
+00:02:01,772 --> 00:02:05,118
+Ailleurs, c'est le vingt-cinq mars, le jour où l'ange annonce à
+
+51
+00:02:05,118 --> 00:02:06,926
+Marie la naissance de Jésus.
+
+52
+00:02:06,926 --> 00:02:08,884
+Ailleurs encore, c'est Pâques.
+
+53
+00:02:08,996 --> 00:02:11,612
+Sauf que Pâques change de date tous les ans.
+
+54
+00:02:11,612 --> 00:02:17,146
+Résultat : certaines années duraient 350 jours, et d'autres 385.
+
+55
+00:02:17,271 --> 00:02:20,810
+Imagine : tu traverses la France, et tu changes d'année en
+
+56
+00:02:20,810 --> 00:02:21,960
+changeant de ville !
+
+57
+00:02:22,224 --> 00:02:26,916
+En 1564, le roi Charles IX, encore adolescent, fait un grand
+
+58
+00:02:26,916 --> 00:02:28,263
+tour de son royaume.
+
+59
+00:02:28,263 --> 00:02:31,609
+Et il tranche : pour toute la France, l'année commencera le
+
+60
+00:02:31,609 --> 00:02:32,682
+premier janvier.
+
+61
+00:02:32,858 --> 00:02:35,781
+On raconte souvent que le poisson d'avril vient de là : on se
+
+62
+00:02:35,781 --> 00:02:39,165
+serait moqué de ceux qui fêtaient encore le nouvel an au printemps.
+
+63
+00:02:39,165 --> 00:02:40,704
+L'histoire est jolie…
+
+64
+00:02:40,704 --> 00:02:42,473
+mais elle n'est pas prouvée.
+
+65
+00:02:42,473 --> 00:02:46,473
+Un poème parlait déjà de poisson d'avril en 1508, cinquante-six
+
+66
+00:02:46,473 --> 00:02:47,392
+ans plus tôt !
+
+67
+00:02:47,752 --> 00:02:50,363
+Les autres pays suivent, chacun à son rythme.
+
+68
+00:02:50,598 --> 00:02:53,637
+L'Angleterre, elle, garde le vingt-cinq mars…
+
+69
+00:02:53,637 --> 00:02:55,829
+jusqu'en 1752.
+
+70
+00:02:55,829 --> 00:02:57,210
+Tu vois où je veux en venir ?
+
+71
+00:02:57,430 --> 00:03:00,699
+Notre petit garçon naît en mai 1683.
+
+72
+00:03:00,699 --> 00:03:04,738
+Puis viennent l'été, Noël, janvier, février.
+
+73
+00:03:04,738 --> 00:03:08,545
+Mais pour les Anglais, on est encore en 1683 : l'année dure
+
+74
+00:03:08,545 --> 00:03:10,084
+jusqu'au vingt-quatre mars.
+
+75
+00:03:10,084 --> 00:03:11,776
+Il a donc vécu neuf mois.
+
+76
+00:03:11,776 --> 00:03:13,195
+Le mystère est résolu.
+
+77
+00:03:13,459 --> 00:03:16,455
+Et quand l'Angleterre a enfin changé, elle a eu une année
+
+78
+00:03:16,459 --> 00:03:21,301
+minuscule : 1751 n'a duré que 282 jours.
+
+79
+00:03:21,673 --> 00:03:24,285
+Et aujourd'hui, le monde entier est d'accord ?
+
+80
+00:03:24,365 --> 00:03:25,285
+Pas tout à fait.
+
+81
+00:03:25,519 --> 00:03:27,900
+Le nouvel an chinois tombera le six février.
+
+82
+00:03:28,135 --> 00:03:31,058
+Et l'Éthiopie fête le sien en septembre, avec une année de
+
+83
+00:03:31,058 --> 00:03:32,019
+treize mois.
+
+84
+00:03:32,019 --> 00:03:34,208
+Là-bas, on est en 2019 !
+
+85
+00:03:34,366 --> 00:03:37,789
+Même la France a essayé autre chose : pendant la Révolution,
+
+86
+00:03:37,789 --> 00:03:39,636
+l'année commençait en septembre.
+
+87
+00:03:39,636 --> 00:03:42,901
+Napoléon a arrêté l'expérience au bout d'une douzaine d'années.
+
+88
+00:03:43,258 --> 00:03:46,284
+Alors, pourquoi l'année commence le premier janvier ?
+
+89
+00:03:46,284 --> 00:03:47,562
+Pas à cause du ciel.
+
+90
+00:03:47,642 --> 00:03:50,604
+À cause de deux consuls pressés, d'un général qui aimait
+
+91
+00:03:50,604 --> 00:03:53,946
+l'ordre, et d'un roi qui voulait mettre tout le monde d'accord.
+
+92
+00:03:54,166 --> 00:03:57,140
+Et si tu pouvais choisir, elle commencerait quel jour ?
+
+93
+00:03:57,140 --> 00:03:57,987
+Au printemps ?
+
+94
+00:03:57,987 --> 00:03:58,936
+À la rentrée ?
+
+95
+00:03:58,936 --> 00:04:00,474
+Le jour de ton anniversaire ?
+
+96
+00:04:00,474 --> 00:04:01,859
+Dis-le-moi en commentaire.
+
+97
+00:04:01,859 --> 00:04:02,855
+Et bonne année !
+
+98
+00:04:03,016 --> 00:04:07,243
+La prochaine fois : café ou thé, que disent vraiment les études ?

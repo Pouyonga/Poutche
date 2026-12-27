@@ -1,0 +1,19 @@
+const {chromium}=require('playwright'),fs=require('fs');const b64=f=>fs.readFileSync(f).toString('base64');
+const an=fs.readdirSync('/home/user/Poutche/miniatures/polices').find(f=>/anton/i.test(f));
+const css=`@font-face{font-family:A;src:url(data:font/ttf;base64,${b64('/home/user/Poutche/miniatures/polices/'+an)})}*{margin:0;box-sizing:border-box}body{width:1280px;height:720px;overflow:hidden;position:relative;font-family:A,sans-serif;background:#c8161d}`;
+const F=`data:image/png;base64,${b64('fille.png')}`,L=`data:image/png;base64,${b64('ban2.png')}`,D=`data:image/png;base64,${b64('flag.png')}`;
+const tel=(x,y,w,r,barre,ly=.46)=>`<div style="position:absolute;left:${x}px;top:${y}px;width:${w}px;height:${w*1.85}px;background:#000;border:10px solid #fff;border-radius:46px;transform:rotate(${r}deg);box-shadow:0 20px 50px rgba(0,0,0,.6);overflow:hidden"><img src="${L}" style="position:absolute;left:${w*.12}px;top:${w*ly}px;width:${w*.66}px">${barre||''}</div>`;
+const st='-webkit-text-stroke:14px #0b0b0f;paint-order:stroke fill;';
+const M={
+a:`<div style="position:absolute;inset:0;background:#33539c"></div><img src="${D}" style="position:absolute;left:-90px;top:95px;width:1500px;height:844px;object-fit:cover;transform:scaleX(-1);filter:saturate(1.3) brightness(1.25)"><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.4),transparent 40%)"></div>
+<img src="${F}" style="position:absolute;left:-150px;top:62px;width:1170px;filter:contrast(1.1) saturate(1.15) drop-shadow(0 0 5px #fff)">
+${tel(672,178,290,7,"",.26)}<svg style="position:absolute;left:690px;top:440px" width="260" height="240" viewBox="40 25 310 310"><path d="M85 70L305 290M305 70L85 290" stroke="#fff" stroke-width="58" stroke-linecap="round"/><path d="M85 70L305 290M305 70L85 290" stroke="#ec1320" stroke-width="40" stroke-linecap="round"/></svg>
+<div style="position:absolute;left:30px;top:2px;font-size:172px;line-height:1.1;color:#fff;${st}">INTROUVABLE</div><div style="position:absolute;right:22px;top:34px;font-size:112px;line-height:1;padding:6px 20px 12px;background:#FFD23F;color:#0b0b0f;transform:rotate(-2deg)">EN CHINE</div>`,
+b:`<img src="${D}" style="position:absolute;inset:0;width:1280px;height:720px;object-fit:cover;filter:saturate(1.25) brightness(1.05)">
+<img src="${F}" style="position:absolute;left:-250px;top:-10px;width:1290px;filter:contrast(1.1) saturate(1.15) drop-shadow(0 0 5px #fff)">
+${tel(905,215,270,7,'<svg style="position:absolute;inset:0" width="250" height="480"><path d="M30 90L220 330M220 90L30 330" stroke="#e8101c" stroke-width="34" stroke-linecap="round"/></svg>')}
+<div style="position:absolute;right:26px;top:14px;text-align:right;font-size:150px;line-height:1.1;color:#fff;${st}">PAS EN CHINE<span style="color:#FFD23F"> ?!</span></div>`,
+c:`<div style="position:absolute;inset:0;width:640px;background:#1ec8d0"></div><img src="${D}" style="position:absolute;left:640px;width:640px;height:720px;object-fit:cover;object-position:20% 0;filter:saturate(1.25)">
+<img src="${F}" style="position:absolute;left:-200px;top:60px;width:1130px;filter:contrast(1.1) saturate(1.15) drop-shadow(0 0 5px #fff);clip-path:inset(0 25.6% 0 0)">${tel(800,190,290,6)}
+<div style="position:absolute;left:0;right:0;text-align:center;top:0;font-size:176px;line-height:1.1;color:#fff;${st}">PAS LE MÊME !</div><div style="position:absolute;left:560px;top:330px;font-size:230px;line-height:1;color:#FFD23F;font-family:Arial;font-weight:900;${st}">≠</div>`};
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1280,height:720},deviceScaleFactor:1.5});for(const k in M){await p.setContent(`<style>${css}</style>${M[k]}`);await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(300);await p.screenshot({path:`mini_${k}.png`})}await b.close()})()

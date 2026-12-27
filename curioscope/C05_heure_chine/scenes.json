@@ -1,0 +1,1806 @@
+{
+ "accent": [
+  255,
+  210,
+  63
+ ],
+ "fond": [
+  16,
+  38,
+  74
+ ],
+ "rendu": {
+  "sat": 1.08,
+  "con": 1.05,
+  "bri": 1.0
+ },
+ "vignette": 90,
+ "grain": 0.02,
+ "fondu": 0.3,
+ "musique": {
+  "serie": 1,
+  "plan": [
+   [
+    0,
+    "tension"
+   ],
+   [
+    "s13",
+    "enquete"
+   ],
+   [
+    "s29",
+    "tension"
+   ],
+   [
+    "s33",
+    "enquete"
+   ],
+   [
+    "s44",
+    "tension"
+   ],
+   [
+    "s48",
+    "enquete"
+   ],
+   [
+    "s66",
+    "conclusion"
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "start": "s0",
+   "type": "video",
+   "src": "assets/m46119.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s0/w:neuf",
+     "text": "9 h du matin",
+     "pos": [
+      960,
+      200
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s1/w:nuit",
+     "text": "Il fait nuit ?!",
+     "pos": [
+      960,
+      370
+     ],
+     "size": 130,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s2",
+   "type": "video",
+   "src": "assets/m39196.mp4",
+   "assombrir": 0.2,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s2/w:pôle",
+     "text": "Pôle Nord ? Non !",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s3",
+   "type": "photo",
+   "src": "assets/k_kachgar.png",
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "centre": [
+    [
+     0.35,
+     0.45
+    ],
+    [
+     0.2,
+     0.4
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Carte simplifiée CurioScope"
+    }
+   ]
+  },
+  {
+   "start": "s4",
+   "type": "doc",
+   "src": "assets/d_gais.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.1,
+   "entourer": "s4/w:dix",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s4/w:dix",
+     "text": "Lever du soleil à Kachgar : 10 h 17",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Gaisma, horaires du soleil à Kachgar (Kashi), décembre et janvier"
+    }
+   ]
+  },
+  {
+   "start": "s5",
+   "type": "photo",
+   "src": "assets/k_jour_nuit.png",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Carte simplifiée CurioScope"
+    }
+   ]
+  },
+  {
+   "start": "s6",
+   "type": "photo",
+   "src": "assets/p_mur.jpg",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s6",
+     "text": "À l’ouest",
+     "pos": [
+      480,
+      300
+     ],
+     "size": 84,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s6",
+     "text": "À l’est",
+     "pos": [
+      1440,
+      300
+     ],
+     "size": 84,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s6/w:exactement",
+     "text": "9 h",
+     "pos": [
+      480,
+      500
+     ],
+     "size": 230,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s6/w:exactement",
+     "text": "9 h",
+     "pos": [
+      1440,
+      500
+     ],
+     "size": 230,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s7",
+   "type": "video",
+   "src": "assets/m31042.mp4",
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s7/w:immense",
+     "text": "Un pays immense…",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 92,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s7/w:seule",
+   "type": "video",
+   "src": "assets/m13312.mp4",
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s7/w:seule",
+     "text": "une seule heure ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s8",
+   "type": "video",
+   "src": "assets/m24206.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s9/w:France",
+     "text": "Et en France ?!",
+     "pos": [
+      470,
+      300
+     ],
+     "size": 92,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s10",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s10+0.05",
+     "pos": [
+      560,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s11",
+     "pos": [
+      1340,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "texte",
+     "at": "s10+0.1",
+     "text": "Lou",
+     "pos": [
+      560,
+      150
+     ],
+     "size": 70,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s11",
+     "text": "Globi",
+     "pos": [
+      1340,
+      300
+     ],
+     "size": 70,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s13",
+   "type": "video",
+   "src": "assets/m28892.mp4",
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s13+0.2",
+     "kicker": "Pour comprendre",
+     "title": "Comment marche l’heure ?"
+    }
+   ]
+  },
+  {
+   "start": "s14",
+   "type": "video",
+   "src": "assets/m29351.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s14/w:vingt-quatre",
+     "text": "1 tour = 24 heures",
+     "pos": [
+      1390,
+      860
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s15",
+   "type": "video",
+   "src": "assets/m34314.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s15/w:midi",
+     "text": "midi ici…",
+     "pos": [
+      420,
+      250
+     ],
+     "size": 92,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s15/w:nuit",
+     "text": "nuit là-bas",
+     "pos": [
+      420,
+      370
+     ],
+     "size": 92,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s16",
+   "type": "video",
+   "src": "assets/m50794.mp4",
+   "assombrir": 0.4,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s16/w:vingt-quatre",
+     "text": "24 tranches",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 150,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s16/w:fuseaux",
+   "type": "photo",
+   "src": "assets/k_fuseaux.png",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s16/w:horaires",
+     "text": "24 fuseaux horaires",
+     "pos": [
+      960,
+      990
+     ],
+     "size": 76,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s17/w:heure",
+     "text": "1 tranche = 1 heure de différence",
+     "pos": [
+      960,
+      80
+     ],
+     "size": 64,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Carte simplifiée CurioScope"
+    }
+   ]
+  },
+  {
+   "start": "s18",
+   "type": "photo",
+   "src": "assets/k_bandes.png",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s18/w:cinq",
+     "text": "5 tranches !",
+     "pos": [
+      400,
+      930
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Carte simplifiée CurioScope"
+    }
+   ]
+  },
+  {
+   "start": "s20",
+   "type": "doc",
+   "src": "assets/d_five.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.1,
+   "entourer": "s20/w:cinq",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s20/w:cinq",
+     "text": "« le pays s’étend sur cinq fuseaux horaires »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (anglais), Time in China"
+    }
+   ]
+  },
+  {
+   "start": "s21",
+   "type": "doc",
+   "src": "assets/d_1918.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.05,
+   "entourer": "s21/w:observatoire",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s21/w:observatoire",
+     "text": "1918 : « diviser le pays en cinq fuseaux »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : CLI, école de chinois (Guilin)"
+    }
+   ]
+  },
+  {
+   "start": "s21/w:cinq",
+   "type": "photo",
+   "src": "assets/k_bandes1918.png",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s21/w:cinq",
+     "text": "Au même instant, 5 heures différentes",
+     "pos": [
+      960,
+      80
+     ],
+     "size": 70,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Carte simplifiée CurioScope : fuseaux de 1918"
+    }
+   ]
+  },
+  {
+   "start": "s22",
+   "type": "video",
+   "src": "assets/m4437.mp4",
+   "assombrir": 0.4,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s22/w:bazar",
+     "text": "Le bazar !",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 170,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s23",
+   "type": "video",
+   "src": "assets/m23372.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s23/w:guerre",
+     "text": "La guerre civile",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 110,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s24",
+   "type": "video",
+   "src": "assets/m31010.mp4",
+   "assombrir": 0.2,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s24/w:mille",
+     "text": "1949",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 190,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s25",
+   "type": "video",
+   "src": "assets/m28660.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s25/w:pays",
+     "text": "réunir un pays immense",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 92,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s26",
+   "type": "photo",
+   "src": "assets/k_une.png",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "impact": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Carte simplifiée CurioScope"
+    }
+   ]
+  },
+  {
+   "start": "s27",
+   "type": "video",
+   "src": "assets/m28611.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s27",
+     "text": "1 pays",
+     "pos": [
+      560,
+      900
+     ],
+     "size": 120,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s27/w:une",
+     "text": "1 heure",
+     "pos": [
+      1360,
+      900
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s28",
+   "type": "doc",
+   "src": "assets/d_unity.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.1,
+   "entourer": "s28/w:donnée",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s28/w:donnée",
+     "text": "« pour promouvoir l’unité nationale »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : CLI, école de chinois (Guilin)"
+    }
+   ]
+  },
+  {
+   "start": "s29",
+   "type": "video",
+   "src": "assets/m51689.mp4",
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s29+0.2",
+     "kicker": "Résultat",
+     "title": "Une frontière folle"
+    }
+   ]
+  },
+  {
+   "start": "s30",
+   "type": "photo",
+   "src": "assets/k_saut.png",
+   "zoom": [
+    1.0,
+    1.25
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.58,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Carte simplifiée CurioScope"
+    }
+   ]
+  },
+  {
+   "start": "s31",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "compteur",
+     "at": "s31",
+     "value": 3.5,
+     "decimals": 1,
+     "suffix": " h",
+     "pos": [
+      960,
+      470
+     ],
+     "size": 280,
+     "color": "ambre"
+    },
+    {
+     "type": "texte",
+     "at": "s31/w:trois",
+     "text": "+ 3 heures 30 en un seul pas",
+     "pos": [
+      960,
+      720
+     ],
+     "size": 72,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s32",
+   "type": "doc",
+   "src": "assets/d_saut.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.05,
+   "entourer": "s32",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s32",
+     "text": "« Le plus grand changement d’heure à une frontière »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Business Insider, juin 2019"
+    }
+   ]
+  },
+  {
+   "start": "s33",
+   "type": "video",
+   "src": "assets/m11164.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s33+0.9",
+     "text": "Et à l’ouest ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s34",
+   "type": "video",
+   "src": "assets/m50754.mp4",
+   "debut": 2,
+   "assombrir": 0.2,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s34/w:tout",
+     "text": "Tout est décalé",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 100,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s35",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s35",
+     "kicker": "La même vie, deux heures plus tard",
+     "title": "À la montre officielle",
+     "colonnes": [
+      "",
+      "Pékin",
+      "Xinjiang"
+     ],
+     "premiere": 0.3,
+     "lignes": [
+      {
+       "cells": [
+        "On se lève",
+        "8 h",
+        "10 h"
+       ],
+       "at": "s35/w:lève",
+       "fort": true
+      },
+      {
+       "cells": [
+        "Soleil au plus haut (janvier)",
+        "12 h 20",
+        "15 h"
+       ],
+       "at": "s36/w:soleil"
+      }
+     ],
+     "y": 430,
+     "hauteur": 130
+    },
+    {
+     "type": "source",
+     "text": "Sources : Wikipédia (Xinjiang Time) ; calcul solaire pour Pékin et Kachgar, 6 janvier"
+    }
+   ]
+  },
+  {
+   "start": "s37",
+   "type": "video",
+   "src": "assets/m6850.mp4",
+   "assombrir": 0.25,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s37/w:trois",
+     "text": "Midi… à 15 h !",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 130,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s38",
+   "type": "doc",
+   "src": "assets/d_xt.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.1,
+   "entourer": "s38/w:heure#2",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s38/w:heure#2",
+     "text": "L’heure du Xinjiang : « deux heures de moins que Pékin »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (anglais), Xinjiang Time"
+    }
+   ]
+  },
+  {
+   "start": "s40",
+   "type": "video",
+   "src": "assets/m28896.mp4",
+   "assombrir": 0.2,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s40/w:midi",
+     "text": "Rendez-vous à midi…",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 92,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s40/w:midi#2",
+     "text": "midi de qui ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s41",
+   "type": "video",
+   "src": "assets/m39782.mp4",
+   "assombrir": 0.25,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s41/w:Apple",
+     "text": "2014 : Apple s’emmêle",
+     "pos": [
+      1330,
+      170
+     ],
+     "size": 72,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s42",
+   "type": "doc",
+   "src": "assets/d_apple.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.1,
+   "entourer": "s42/w:changé",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s42/w:changé",
+     "text": "L’heure changée « silencieusement » sur les iPhone",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (anglais), Xinjiang Time"
+    }
+   ]
+  },
+  {
+   "start": "s43",
+   "type": "video",
+   "src": "assets/m50753.mp4",
+   "assombrir": 0.25,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s43/w:deux",
+     "text": "2 heures trop tard !",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s44",
+   "type": "video",
+   "src": "assets/m3653.mp4",
+   "assombrir": 0.3,
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s44/w:sérieux",
+     "text": "Très sérieux…",
+     "pos": [
+      1300,
+      900
+     ],
+     "size": 110,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s45",
+   "type": "doc",
+   "src": "assets/d_hrw.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.1,
+   "entourer": "s45/w:arrêté",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s45/w:arrêté",
+     "text": "« emmené pour avoir réglé sa montre » sur l’heure locale",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Human Rights Watch, 9 septembre 2018 (témoignage)"
+    }
+   ]
+  },
+  {
+   "start": "s46",
+   "type": "video",
+   "src": "assets/m26532.mp4",
+   "assombrir": 0.2,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s46/w:soleil",
+     "text": "le soleil…",
+     "pos": [
+      960,
+      300
+     ],
+     "size": 110,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s47",
+   "type": "video",
+   "src": "assets/m28612.mp4",
+   "assombrir": 0.2,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s47/w:pouvoir",
+     "text": "le pouvoir",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s48",
+   "type": "video",
+   "src": "assets/m31671.mp4",
+   "impact": true,
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s48+0.2",
+     "kicker": "Et chez nous ?",
+     "title": "L’heure de la France"
+    }
+   ]
+  },
+  {
+   "start": "s49",
+   "type": "photo",
+   "src": "assets/k_eu1.png",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Carte simplifiée CurioScope"
+    }
+   ]
+  },
+  {
+   "start": "s51",
+   "type": "video",
+   "src": "assets/m4079.mp4",
+   "debut": 2,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s51/w:Londres",
+     "text": "La même heure que Londres ?",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s52",
+   "type": "video",
+   "src": "assets/m30462.mp4",
+   "assombrir": 0.4,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s52/w:quarante",
+     "text": "1940",
+     "pos": [
+      960,
+      200
+     ],
+     "size": 180,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s52/w:occupe",
+     "text": "la France occupée",
+     "pos": [
+      960,
+      360
+     ],
+     "size": 76,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s52/w:impose",
+   "type": "photo",
+   "src": "assets/k_eu2.png",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Carte simplifiée CurioScope (heure d’hiver)"
+    }
+   ]
+  },
+  {
+   "start": "s53",
+   "type": "doc",
+   "src": "assets/d_paris.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.08,
+   "entourer": "s53",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s53",
+     "text": "« La France occupée passe à l’heure allemande »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Ville de Paris, paris.fr"
+    }
+   ]
+  },
+  {
+   "start": "s54",
+   "type": "doc",
+   "src": "assets/d_1945.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.08,
+   "entourer": "s54/w:gardé",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s54/w:gardé",
+     "text": "14 août 1945 : « une heure de décalage »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Ville de Paris, paris.fr"
+    }
+   ]
+  },
+  {
+   "start": "s55",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s55",
+     "kicker": "À Paris",
+     "title": "Le soleil est au plus haut à…",
+     "colonnes": [
+      "",
+      "Heure de la montre"
+     ],
+     "premiere": 0.45,
+     "lignes": [
+      {
+       "cells": [
+        "En hiver (6 janvier)",
+        "12 h 56"
+       ],
+       "at": "s55/w:treize"
+      },
+      {
+       "cells": [
+        "En été (9 juillet)",
+        "13 h 55"
+       ],
+       "at": "s55/w:quatorze",
+       "fort": true
+      }
+     ],
+     "y": 430,
+     "hauteur": 130
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s55+0.3",
+     "pos": [
+      1660,
+      1020
+     ],
+     "hauteur": 300,
+     "phase": 1.3
+    },
+    {
+     "type": "source",
+     "text": "Calcul solaire CurioScope, vérifié avec sunrise-sunset.org"
+    }
+   ]
+  },
+  {
+   "start": "s56",
+   "type": "video",
+   "src": "assets/m4348.mp4",
+   "assombrir": 0.35,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s56",
+     "text": "Pas à midi !",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 150,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s57",
+   "type": "video",
+   "src": "assets/m21607.mp4",
+   "assombrir": 0.25,
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s58/w:quel",
+     "text": "Quel pays a le plus",
+     "pos": [
+      960,
+      170
+     ],
+     "size": 84,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s58/w:fuseaux",
+     "text": "de fuseaux horaires ?",
+     "pos": [
+      960,
+      290
+     ],
+     "size": 84,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s59",
+   "type": "video",
+   "src": "assets/m22506.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s59",
+     "text": "La Russie ?",
+     "pos": [
+      1350,
+      300
+     ],
+     "size": 110,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s60",
+   "type": "video",
+   "src": "assets/m4442.mp4",
+   "assombrir": 0.42,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s60",
+     "text": "Les États-Unis ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s61",
+   "type": "video",
+   "src": "assets/m4353.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s62/w:France",
+     "text": "La France !",
+     "pos": [
+      620,
+      300
+     ],
+     "size": 150,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s62+0.55",
+   "type": "doc",
+   "src": "assets/d_guin.png",
+   "largeur": 1560,
+   "hauteur": 800,
+   "dy": -40,
+   "zoom_hl": 1.08,
+   "entourer": "s62+0.9",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s62+0.9",
+     "text": "La France a « 12 fuseaux horaires »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Guinness World Records"
+    }
+   ]
+  },
+  {
+   "start": "s63+0.6",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "barres",
+     "at": "s63+0.6",
+     "kicker": "Record du monde",
+     "title": "Nombre de fuseaux horaires",
+     "items": [
+      {
+       "label": "France",
+       "value": 12,
+       "decimals": 0,
+       "unit": "",
+       "at": "s63+0.6"
+      },
+      {
+       "label": "Russie et États-Unis (chacun)",
+       "value": 11,
+       "decimals": 0,
+       "unit": "",
+       "at": "s63+0.9"
+      },
+      {
+       "label": "Chine",
+       "value": 1,
+       "decimals": 0,
+       "unit": "",
+       "at": "s63+1.2"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Guinness World Records"
+    }
+   ]
+  },
+  {
+   "start": "s63/w:Tahiti",
+   "type": "photo",
+   "src": "assets/k_france12.png",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Carte CurioScope, d’après Guinness World Records"
+    }
+   ]
+  },
+  {
+   "start": "s64",
+   "type": "photo",
+   "src": "assets/k_taille.png",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s64/w:dix-sept",
+     "text": "17 fois plus grande",
+     "pos": [
+      1570,
+      170
+     ],
+     "size": 62,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Même échelle ; hors territoires d’outre-mer"
+    }
+   ]
+  },
+  {
+   "start": "s66",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "etapes",
+     "at": "s66",
+     "y": 300,
+     "items": [
+      {
+       "text": "Un pays large de cinq fuseaux",
+       "at": "s66+0.2",
+       "n": "1"
+      },
+      {
+       "text": "1949 : un nouveau pouvoir à Pékin",
+       "at": "s66/w:Chine",
+       "n": "2"
+      },
+      {
+       "text": "Une seule heure pour tous",
+       "at": "s66/w:seule",
+       "n": "3"
+      }
+     ]
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s66+0.3",
+     "pos": [
+      1660,
+      1010
+     ],
+     "hauteur": 330,
+     "phase": 1.3
+    }
+   ]
+  },
+  {
+   "start": "s67",
+   "type": "video",
+   "src": "assets/m13312.mp4",
+   "debut": 9,
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s67/w:uni",
+     "text": "un pays bien uni",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 110,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s68",
+   "type": "video",
+   "src": "assets/m31629.mp4",
+   "debut": 4,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s68/w:soleil",
+     "text": "plutôt que le soleil",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s69",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s69",
+     "pos": [
+      480,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s69+0.3",
+     "pos": [
+      1560,
+      1040
+     ],
+     "hauteur": 300,
+     "phase": 1.3
+    },
+    {
+     "type": "texte",
+     "at": "s69/w:lever",
+     "text": "Le soleil ?",
+     "pos": [
+      1220,
+      300
+     ],
+     "size": 96,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s69/w:même",
+     "text": "La même heure ?",
+     "pos": [
+      1220,
+      440
+     ],
+     "size": 96,
+     "color": [
+      37,
+      220,
+      225
+     ],
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s71",
+   "type": "video",
+   "src": "assets/m22066.mp4",
+   "debut": 6,
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s71/w:samedi",
+     "text": "À samedi !",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  }
+ ]
+}

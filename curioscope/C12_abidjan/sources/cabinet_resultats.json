@@ -1,0 +1,643 @@
+{
+  "summary": "Cabinet de la vidéo 12 (s’enjailler, né à Abidjan) : faits, concurrence, photos réelles, puis spectateur sévère",
+  "agentCount": 4,
+  "logs": [],
+  "result": {
+    "faits": {
+      "resume": "Le sujet tient. L'ouverture « Larousse dit : mot nouchi » est solide, texte relu ce jour sur le site.\n\nQUATRE TROUVAILLES ABSENTES DU DOSSIER\n1. Le mot a fait un aller-retour. L'ancien français enjoir a donné l'anglais enjoy, qui donne s'enjailler à Abidjan (selon Larousse), puis le mot revient en France.\n2. Il est chanté en France dès 2000 par les Neg'Marrons, dans « Le Bilan », soit 16 ans avant l'annonce du Petit Robert.\n3. À Abidjan, « bôrô d'enjaillement » a été le nom d'un jeu mortel sur le toit des bus : cinq lycéens morts, d'après la presse du 31 mars 1999.\n4. Quand le nouchi est devenu trop compris, des jeunes l'ont recodé avec des noms connus : « Djorkaeff » veut dire « rentrer ».\n\nÀ CORRIGER DANS LE DOSSIER\n- Vers Paris, le mot n'est pas passé par « 1er Gaou » : la chanson des Neg'Marrons date de 2000, le succès français de « 1er Gaou » de 2002.\n- « Go » ne doit pas être dit né à Abidjan. Son origine n'est pas tranchée : bambara selon la presse, et ce mot bambara viendrait lui-même de girl ou de gosse. Le mot, au sens de fille, est au Robert en ligne mais pas au Larousse en ligne.\n- « Gaou » n'est dans aucun des deux dictionnaires en ligne, malgré le tube.\n- « Nouchi » : ne donner aucune étymologie comme un fait. Larousse écrit « poils de nez », d'autres disent le contraire.\n\nÀ DIRE AVEC PRUDENCE\n- Citations de 1924 : elles sont mot à mot dans l'étude de Kouamé (2012). L'original n'a pas été retrouvé : une seule source moderne. D'après la règle des deux sources, ne garder qu'une phrase, attribuée à l'étude, ou couper.\n- Paroles de Woya de 1985 : l'existence du titre est confirmée par Deezer, mais les paroles viennent d'une seule étude, lue dans un extrait repris par un blog.\n- Le New York Times (2023, extrait repris par un blog) fait remonter « enjailler » aux jeunes qui sautaient des bus dans les années 1980. Les sources de 1999 et 2013 datent le jeu des bus de 1998 : ne pas dire que le mot vient de là.\n\nNON OUVERT\n- Le Monde (article non retrouvé), l'original de Fraternité Matin 1986, le mémoire de 1988.\n- HAL (contrôle anti-robot), SHS Conférences (403), France 24 Observateurs (403), Etymonline (403, lu seulement en extrait de recherche), Genius (403). Je n'ai pas insisté.\n- Côté API, Wikipédia et MusicBrainz ont refusé (trop de requêtes).",
+      "elements": [
+        {
+          "sujet": "1a. S'enjailler dans le Larousse (texte exact actuel)",
+          "verdict": "solide",
+          "detail": "Page ouverte le 27/12/2026. Attention : Larousse dit « En Côte d'Ivoire », puis parle de la France entre parenthèses. À surligner : « mot nouchi » et la phrase entre parenthèses.",
+          "citation_exacte": "s'enjailler, verbe pronominal (mot nouchi, altération de l'anglais to enjoy, s'amuser) Familier. En Côte d'Ivoire, faire la fête, s'amuser : Aller s'enjailler en boîte de nuit. (Le terme tend à se répandre en France, dans le vocabulaire des jeunes.)",
+          "url": "https://www.larousse.fr/dictionnaires/francais/enjailler",
+          "fichier": "/tmp/claude-0/s/261772280566/scratchpad/c12/faits/lar_enj.html"
+        },
+        {
+          "sujet": "1b. S'enjailler dans Le Robert en ligne",
+          "verdict": "solide",
+          "detail": "Le Robert en ligne ne mentionne ni la Côte d'Ivoire, ni le nouchi, ni enjoy. Contraste intéressant : le Larousse dit d'où vient le mot, la page gratuite du Robert ne le dit pas. Ne pas étendre cette remarque au Petit Robert papier, non consulté.",
+          "citation_exacte": "enjailler (s') verbe pronominal familier : S'amuser, faire la fête.",
+          "url": "https://dictionnaire.lerobert.com/definition/enjailler"
+        },
+        {
+          "sujet": "1c. Entrée au Petit Robert, millésime 2017",
+          "verdict": "solide",
+          "detail": "Dossier de presse de l'éditeur, plus la presse du 16 mai 2016. Le mot est annoncé en mai 2016 pour l'édition 2017 : dire « le Petit Robert 2017 ». Le dossier contient une phrase savoureuse à montrer.",
+          "citation_exacte": "Si vous vous enjaillez en faisant la chouille, vous risquez d'être en chien le lendemain et de vite grimper dans les tours.",
+          "url": "https://www.lerobert.com/sites/default/files/common/docs/2017-CP-mots-nouveaux.pdf"
+        },
+        {
+          "sujet": "1d. Entrée au Larousse en 2021 (édition 2022)",
+          "verdict": "fragile",
+          "detail": "Une seule source, Le Temps (juillet 2021), qui dit que le verbe « vient de rentrer » sans donner l'édition pour ce mot précis. Aucune liste de Larousse retrouvée. À dire : « signalé au Larousse en 2021 par le journal Le Temps », ou seulement « il est au Larousse ».",
+          "citation_exacte": "Le verbe, courant en Afrique depuis longtemps, vient de rentrer dans le dictionnaire Larousse, temple de la langue de Molière.",
+          "url": "https://www.letemps.ch/culture/langue-moliere-senjaille-afrique"
+        },
+        {
+          "sujet": "1e. Origine de s'enjailler : enjoy ?",
+          "verdict": "solide si on dit « selon Larousse »",
+          "detail": "Pour enjoy : Larousse, Chonou (université d'Abidjan), Boutin et Dodo (extrait repris sur un blog), L'Orient-Le Jour 1999 (« enjoyment »). « Peut-être » selon Le Temps, « probablement » selon le Dictionnaire de la Zone. Pistes concurrentes citées par le Wiktionnaire, qui juge l'origine exacte « douteuse » : « faire la jaille » (Anjou, Bretagne, Vendée) et une formation sur jaillir (revue de Saint-Louis du Sénégal, 2006). Sens ivoirien plus large que la fête : plaire, séduire, être content ou amoureux. C'est une bonne question pour l'Ivoirien.",
+          "citation_exacte": "Enjailler (de l'anglais enjoy « s'amuser »)",
+          "url": "https://www.diacronia.ro/ro/indexing/details/A23924/pdf"
+        },
+        {
+          "sujet": "1f. Première attestation de s'enjailler",
+          "verdict": "fragile",
+          "detail": "Le Wiktionnaire dit « années 1980 » sans preuve datée. Plus anciennes traces datées trouvées : presse du 31 mars 1999 (« enjaillement ») et chanson des Neg'Marrons en 2000. Le dictionnaire de Lafage (2002) n'a pas été consulté. Ne pas affirmer « né en 1980 ».",
+          "citation_exacte": "Ce verbe est à l'origine un mot nouchi de la Côte d'Ivoire, dans les années 1980.",
+          "url": "https://fr.wiktionary.org/wiki/enjailler"
+        },
+        {
+          "sujet": "SURPRISE 1. Enjoy vient lui-même de l'ancien français",
+          "verdict": "solide (la dernière étape dépend de Larousse)",
+          "detail": "Merriam-Webster : moyen anglais enjoien, de l'anglo-français enjoir, enjoier. Etymonline et le Middle English Dictionary donnent aussi l'ancien français enjoir (lus en extraits de recherche seulement). Dates différentes : fin du XIVe siècle selon Etymonline, XVe selon Merriam-Webster ; dire « au Moyen Âge ». Formule possible : « Le mot anglais venait déjà de l'ancien français. S'enjailler est donc, en partie, un mot qui rentre à la maison. » Cela renverse aussi le titre « Paris pique ».",
+          "citation_exacte": "Middle English enjoien, from Anglo-French enjoir, enjoier to gladden, enjoy, from en- + joie joy",
+          "url": "https://www.merriam-webster.com/dictionary/enjoy"
+        },
+        {
+          "sujet": "SURPRISE 2 / point 8. Le mot est chanté en France dès 2000",
+          "verdict": "solide",
+          "detail": "Neg'Marrons, « Le Bilan », album Le Bilan (Deezer : 27 mars 2000). Vers relu sur trois sites de paroles et cité par le Dictionnaire de la Zone et le Wiktionnaire. Le texte parle de Garges-Sarcelles. Cela contredit l'idée que « 1er Gaou » (succès en France en 2002) a ouvert la porte à ce mot. Citer une ligne à l'écran, ne pas passer la musique. Dire « au plus tard en 2000 », pas « la première fois ».",
+          "citation_exacte": "L'excès de curiosité était tel qu'on s'enjaillait / En suivant les aînés qui étaient pour nous des modèles",
+          "url": "https://www.dictionnairedelazone.fr/dictionary/definition/enjailler"
+        },
+        {
+          "sujet": "8. Suite du voyage en France, preuves datées",
+          "verdict": "solide pour les dates, piste pour la cause",
+          "detail": "2000 : Neg'Marrons. 2011 : La Fouine, en chanson et sur Ado FM (concours de « j'm'enjaille »). 2012 : Opak. 2016 : annonce du Petit Robert 2017. 2017 : 20 Minutes, cité par le Wiktionnaire. 2021 : Ouest-France, exemple du Robert. Causes proposées par Le Temps : diasporas et artistes comme Aya Nakamura. Le journal cite la chanteuse pour son vocabulaire en général, pas comme celle qui aurait apporté « s'enjailler ». Témoignage dans le Christian Science Monitor (14 juillet 2026) : un Ivoirien surpris, environ dix ans plus tôt, d'entendre un jeune Français dire « je m'enjaille ».",
+          "citation_exacte": "He turned around, expecting to see a fellow Ivorian […] Instead, he saw a young Frenchman.",
+          "url": "https://www.csmonitor.com/World/Africa/2026/0714/african-french-francophonie-nouchi-darija"
+        },
+        {
+          "sujet": "SURPRISE 3. Le « bôrô d'enjaillement », jeu mortel sur les bus d'Abidjan",
+          "verdict": "solide",
+          "detail": "Trois articles : L'Orient-Le Jour (31 mars 1999), Connection ivoirienne / Alerte-info (décembre 2013), Nord-Sud sur Abidjan.net (3 avril 2010, un élève mort l'année d'avant). Sens : bôrô = sac, plus enjaillement. Jeu apparu vers 1998, à Yopougon. Origines rapportées différentes : bus trop pleins (frère d'un pionnier) ou documentaire sur le Brésil (presse de 1999). Ton grave, sans images d'acrobaties, sans mode d'emploi ; ne pas nommer la personne décédée. Mettre une phrase claire de prévention, car le public peut être jeune.",
+          "citation_exacte": "Selon la SOTRA, la société de transport urbain d'Abidjan, cinq lycéens sont morts et plusieurs ont été grièvement blessés en se livrant à ce « jeu ».",
+          "url": "https://www.lorientlejour.com/article/310827/Boro_denjaillement_mortel.html"
+        },
+        {
+          "sujet": "« Enjailler » viendrait des jeunes qui sautaient des bus dans les années 1980 (New York Times, 2023)",
+          "verdict": "fragile",
+          "detail": "Lu dans un extrait repris par le blog Languagehat. Contredit par les sources de 1999 et 2013, qui datent le jeu de 1998, et par Larousse, qui part de enjoy. À sortir de la vidéo comme origine du mot.",
+          "citation_exacte": "the word originally came from Abidjan to describe how adrenaline-seeking young Ivorians in the 1980s jumped on and off buses racing through the streets",
+          "url": "https://languagehat.com/how-africans-are-changing-french/"
+        },
+        {
+          "sujet": "2a. « Go » : sens et entrée au Petit Robert",
+          "verdict": "solide",
+          "detail": "Édition 2023, annoncée en 2022 : CIDJ (27 octobre 2022) et Connexion France. Le sens « fille » est au Robert en ligne, mais PAS dans le Larousse en ligne, qui n'a que le jeu japonais et des expressions. Autre point utile : « L'histoire continue : un dictionnaire dit oui, l'autre pas encore. »",
+          "citation_exacte": "nom féminin familier : Jeune fille, jeune femme. Petite amie.",
+          "url": "https://dictionnaire.lerobert.com/definition/go"
+        },
+        {
+          "sujet": "2b. Étymologie de « go »",
+          "verdict": "fragile",
+          "detail": "Connexion France : bambara. Dictionnaire de la Zone : bambara go, lui-même dérivé de l'anglais girl. Wiktionnaire : bambara, issu du français gosse ou dérivé de girl. Aucune étude de linguiste ouverte ne tranche. À dire : « passé par le bambara, d'après la presse ; la suite se discute ». Ne pas dire « né à Abidjan ».",
+          "citation_exacte": "Du bambara go (même sens), dérivé du mot anglais girl « fille ».",
+          "url": "https://www.dictionnairedelazone.fr/dictionary/search/go/go"
+        },
+        {
+          "sujet": "3a. Woya 1985, « les hautes go »",
+          "verdict": "fragile sur les paroles, solide sur l'existence du titre",
+          "detail": "« Oh! loubard » figure sur l'album Kacou Ananzé (Deezer), album daté de 1985 par musiques-afrique.net. Les paroles viennent de Boutin et Kouadio N'Guessan (2015), cités par Boutin et Dodo (2018), lus sur un blog. L'original sur HAL est derrière un contrôle anti-robot, non ouvert. À garder hors de l'ouverture, avec « une étude cite ces paroles », ou à faire écouter par l'Ivoirien pour confirmer.",
+          "citation_exacte": "Nous loubards là / On n'a pas les pierres pour les hauts gazoils / Ni les pierres pour les hautes go",
+          "url": "https://pancocojams.blogspot.com/2021/07/2018-pdf-excerpt-view-on-updating-of.html"
+        },
+        {
+          "sujet": "3b. Fraternité Matin, 1986",
+          "verdict": "fragile",
+          "detail": "Titre et auteurs donnés par Boutin et Dodo (extrait repris sur un blog). L'article lui-même est non trouvé et aucun mois n'est donné. Formuler « selon deux linguistes » et ne pas fabriquer de fausse page de journal.",
+          "citation_exacte": "In 1986 Nouchi was first discussed in the press, in an article titled 'Le nouchi, un langage à la mode' by Alain Coulibaly and Bernard Ahua published in the state-run daily newspaper Fraternité Matin.",
+          "url": "https://pancocojams.blogspot.com/2021/07/2018-pdf-excerpt-view-on-updating-of.html"
+        },
+        {
+          "sujet": "3c. Mémoire de 1988 à Paris",
+          "verdict": "fragile",
+          "detail": "Même source unique ; mémoire non trouvé. Titre donné : « Étude sur les particularités lexicales d'un parler franco-ivoirien national : Nouchi ». Peut être coupé sans perte.",
+          "citation_exacte": "In 1988, the first academic study on Nouchi was conducted, a Mémoire de maîtrise by Lucien Gouedan Aké in Paris",
+          "url": "https://pancocojams.blogspot.com/2021/07/2018-pdf-excerpt-view-on-updating-of.html"
+        },
+        {
+          "sujet": "4a. « Gaou » : sens et origine",
+          "verdict": "solide pour le sens, fragile pour l'origine",
+          "detail": "Kossonou (université d'Abidjan, 2015) : « personne non éveillée, non cultivée ». Selon lui, qui cite Lafage (1991), le mot viendrait du mooré dawa, « homme » (Burkina Faso). Wiktionnaire : personne naïve, qui ne discerne pas. « Naïf, qui se fait avoir » est plus juste que « idiot ». Absent du Larousse et du Robert en ligne le 27/12/2026 : surprenant pour un mot du titre d'un tube. À faire confirmer par l'Ivoirien.",
+          "citation_exacte": "l'un des termes zouglou le plus populaire est le mot [gawu] gaou",
+          "url": "https://www.diacronia.ro/indexing/details/A20790/pdf"
+        },
+        {
+          "sujet": "4b. « 1er Gaou » : dates",
+          "verdict": "solide",
+          "detail": "Red Bull Music Academy, article avec entretien d'A'Salfo : enregistré à Abidjan en 1999, numéro 4 des ventes en France à l'été 2002, relancé par un remix de Bob Sinclar. Détail : le producteur, David Tayorault, est un ancien de Woya, le groupe de « Oh! loubard » : joli pont entre 1985 et 1999.",
+          "citation_exacte": "By the summer of 2002, three years after \"1er Gaou\"'s initial release, the song had reached #4 on the French charts",
+          "url": "https://daily.redbullmusicacademy.com/2019/10/key-tracks-1er-gaou-magic-system"
+        },
+        {
+          "sujet": "5a. Le mot « nouchi » : origines proposées",
+          "verdict": "fragile : discuté, à dire comme tel",
+          "detail": "(1) « Poils de nez », mandingue : Larousse, N'Goran Kouacou citant Ayewa 2005, Vido 2014. (2) Mot du soussou, langue de Guinée, ou du dioula : Aboa 2011. (3) « Voleur » : témoin cité par Boutin et Dodo. (4) « an nou siya », « comme nous, notre clan » : simple commentaire de blog repris par le Wiktionnaire, à écarter. L'explication « jeunes trop démunis pour prendre soin d'eux » est blessante : ne pas la reprendre.",
+          "citation_exacte": "nouchi, nom masculin (mot malinké « poils de nez ») Argot parlé en Côte d'Ivoire principalement par les jeunes, mélange de dioula, de malinké et de français.",
+          "url": "https://www.larousse.fr/dictionnaires/francais/nouchi"
+        },
+        {
+          "sujet": "5b. Date et lieu de naissance du nouchi",
+          "verdict": "solide seulement avec les deux dates",
+          "detail": "Années 1970, quartier d'Arras à Treichville, jeunes d'origine soussou : Dodo et N'Zi (2020), Boutin et Dodo. Années 1980 : Kouadio 1990, université Laval. À dire : « entre les années 1970 et 1980, à Abidjan ». Boutin et Dodo jugent les origines « partly a mystery ». Éviter de coller le mot « délinquants » aux Guinéens.",
+          "citation_exacte": "À l'origine, le nouchi est une variété de français apparue dans les années 70 dans les quartiers populaires abidjanais, précisément à Arras un quartier de Treichville.",
+          "url": "https://www.diacronia.ro/indexing/details/A30936/pdf"
+        },
+        {
+          "sujet": "6. Citations de 1924",
+          "verdict": "fragile",
+          "detail": "Relues mot à mot dans Kouamé (2012, université Laval), qui les attribue à un arrêté du gouverneur général de l'AOF et à la circulaire jointe. Original non trouvé : huit numéros du Journal officiel de Guinée de 1924 fouillés, sans résultat (texte scanné imparfait). Deux recherches de la phrase exacte : rien. La réorganisation de l'enseignement du 1er mai 1924 est bien attestée, sans ces phrases. Une seule source : garder une phrase avec « cité par le chercheur Kouamé », ou couper. Le mot « indigènes » figure dans le texte : ne pas le masquer par […] sans le dire.",
+          "citation_exacte": "La langue française est la seule qui doive nous occuper et que nous ayons à propager. […] « Le français doit être imposé au plus grand nombre d'indigènes et servir de langue véhiculaire dans toute l'étendue de l'Ouest africain français. »",
+          "url": "https://www.odsef.fss.ulaval.ca/sites/odsef.fss.ulaval.ca/files/odsef_nr_kouame_web.pdf",
+          "fichier": "/tmp/claude-0/s/261772280566/scratchpad/c12/faits/kouame.txt"
+        },
+        {
+          "sujet": "7a. L'argot codé change ses mots",
+          "verdict": "solide sur le caractère codé, une seule source pour le remplacement",
+          "detail": "Caractère crypté : N'Goran Kouacou citant Kouadio 1990 (« langage secret »), Dodo et N'Zi 2020. Remplacement des mots devenus connus : Boutin et Dodo seulement, appuyé indirectement par le nouchi brodé.",
+          "citation_exacte": "When these words became known outside the original group, they were replaced by other words in this first circle of insiders.",
+          "url": "https://pancocojams.blogspot.com/2021/07/2018-pdf-excerpt-view-on-updating-of.html"
+        },
+        {
+          "sujet": "SURPRISE 4 / 7b. Le « nouchi brodé » : recoder un argot trop connu",
+          "verdict": "solide",
+          "detail": "Dodo et N'Zi (2020), confirmé par le résumé d'une autre étude sur HAL (« retour aux sources du nouchi originellement crypté »). On remplace un mot par un nom connu qui sonne pareil : Djorkaeff pour djor (rentrer), Tombouctou pour tomber, Gainsbourg pour gainze (être saoul), Dabakala (ville ivoirienne) pour manger. Idéal comme jeu : montrer Djorkaeff et Tombouctou, faire deviner. Éviter Chirac, Jérémie Njitap et Gainsbourg (sens vulgaires ou alcool).",
+          "citation_exacte": "(47) Djorkaef pour djor : rentrer […] (54) Tombouctou pour tomber […] (56) Je vais dabakala, pour dire je vais manger",
+          "url": "https://www.diacronia.ro/indexing/details/A30936/pdf"
+        },
+        {
+          "sujet": "« Bras môgô »",
+          "verdict": "solide",
+          "detail": "Vido (2014) : bras (français) + môgô (dioula, homme). Graphie courante aussi : bramôgô.",
+          "citation_exacte": "il s'agit d'un mot composé de bras (français) et de môgô (dioula=homme) qui signifie littéralement « un ami ou…",
+          "url": "https://bec.uac.bj/uploads/publication/58dd70d31b1857ef7e65cdeba87172af.pdf"
+        },
+        {
+          "sujet": "9. Critères des dictionnaires",
+          "verdict": "solide",
+          "detail": "Petit Robert : fréquence, diffusion, pérennité (CIDJ). Petit Larousse : un mot très utilisé, et utilisé par toutes les générations et tous les milieux. Environ 150 nouveautés par an. Aucun texte officiel complet trouvé. Phrase possible : « il ne suffit pas d'être à la mode, il faut durer ».",
+          "citation_exacte": "3 critères : la fréquence d'usage du mot, sa diffusion dans la littérature, les médias ou sur les réseaux sociaux, mais aussi sa pérennité.",
+          "url": "https://www.cidj.com/bien-vivre/ses-loisirs/ma-go-iel-les-bails-genance-les-nouveaux-mots-du-petit-robert-2023"
+        },
+        {
+          "sujet": "9 bis. Critères du Petit Larousse",
+          "verdict": "solide",
+          "detail": "L'Info durable, sur l'édition 2026. Propos semblables de Carine Girac (Larousse) dans d'autres articles, lus en extraits de recherche.",
+          "citation_exacte": "la quantité – le mot doit être très utilisé – et la qualité – il doit être utilisé par toutes les générations et tous les milieux socio-professionnels",
+          "url": "https://www.linfodurable.fr/culture/le-larousse-2026-devoile-ses-nouveaux-mots-ecolos-50528"
+        },
+        {
+          "sujet": "10a. Jeu : mots qui SONT au Larousse en ligne",
+          "verdict": "solide (pages ouvertes le 27/12/2026)",
+          "detail": "Côte d'Ivoire : zouglou (mot nouchi, musique née chez les étudiants d'Abidjan au début des années 1990) ; coupé-décalé (danse) ; boucantier (personne qui aime afficher son aisance) ; nouchi ; maquis (« 4. En Afrique, bar, dancing »). Afrique : cadeauter (offrir un cadeau, aussi au Robert) ; siester (faire la sieste) ; essencerie (Sénégal, poste d'essence) ; alphabète (qui sait lire et écrire) ; taxieur (Algérie) ; ambiancer ; mafé ; bissap ; foutou ; ndolé ; tiep bou dièn. Brouteur y est aussi, mais à éviter. Réserve : le Larousse en ligne n'est pas exactement le Petit Larousse papier ; dire « dans le Larousse en ligne ».",
+          "citation_exacte": "cadeauter, verbe transitif. En Afrique, offrir un cadeau : Il m'a cadeauté ce livre. (On écrit aussi cadoter.)",
+          "url": "https://www.larousse.fr/dictionnaires/francais/cadeauter"
+        },
+        {
+          "sujet": "10b. Jeu : mots ABSENTS",
+          "verdict": "solide pour les pages testées, à revérifier avant publication",
+          "detail": "Page sans définition le 27/12/2026 au Larousse et au Robert en ligne : gaou, gbaka, garba, goumin, djo, alloco, enjaillement. Attiéké : pas de page trouvée non plus, mais l'adresse avec accents a pu fausser le test au Robert. Dire « nous ne l'avons pas trouvé dans les deux dictionnaires en ligne ». Quatuor conseillé : cadeauter (oui), siester (oui, au Larousse), zouglou (oui, au Larousse), gaou (non). Le « non » est la surprise.",
+          "url": "https://www.larousse.fr/dictionnaires/francais/gaou"
+        },
+        {
+          "sujet": "10c. Le mot « maquis », bon exemple de mot qui change de vie",
+          "verdict": "solide",
+          "detail": "Un seul article de Larousse porte tout le voyage : mot corse pour la broussaille, puis les résistants, puis un bar en Afrique. Le Robert donne une version négative (« clandestin ou mal famé »), ce qui ne correspond pas forcément à l'usage actuel à Abidjan : bonne question pour l'Ivoirien.",
+          "citation_exacte": "maquis nom masculin (corse macchia, tache) […] 4. En Afrique, bar, dancing.",
+          "url": "https://www.larousse.fr/dictionnaires/francais/maquis"
+        },
+        {
+          "sujet": "Citation de Kouadio N'Guessan sur la « vingtaine de mots »",
+          "verdict": "fragile",
+          "detail": "Trouvée seulement en anglais dans Connexion France, d'après Le Monde. Original français non trouvé. Ne pas la mettre entre guillemets en français ; au mieux, la résumer en l'attribuant.",
+          "citation_exacte": "I think that in the case of Côte d'Ivoire, about twenty words and expressions could be included in the dictionary without any problem.",
+          "url": "https://www.connexionfrance.com/magazine/la-go-brouteur-do-you-know-these-french-words-in-petit-robert-2023/167221"
+        },
+        {
+          "sujet": "« Dindin man n'a pas luck »",
+          "verdict": "fragile : à sortir",
+          "detail": "Sens de « dindin » toujours non trouvé."
+        }
+      ],
+      "conseil": "Changer le fil de la vidéo : raconter un aller-retour, pas un vol. Ancien français enjoir, anglais enjoy, Abidjan, Garges-Sarcelles en 2000, dictionnaire. La réponse finale (« le mot rentre en partie à la maison ») arrive après 70 % et reste honnête grâce à « selon Larousse ». Aucune des versions du dossier ne contient cette chute.\n\nOrdre proposé pour les preuves :\n1. Ouverture : capture Larousse, « mot nouchi ».\n2. Jeu : « lequel est au dictionnaire ? » avec cadeauter, siester, zouglou, gaou. Seul gaou n'y est pas.\n3. Milieu : l'argot codé, puis le nouchi brodé (deviner « Djorkaeff »).\n4. Moment grave et court : le jeu des bus de 1998-1999, sans acrobaties à l'image, avec la capture de L'Orient-Le Jour. À retirer si le ton gêne, surtout pour un public jeune.\n5. Fausse piste à casser : « c'est 1er Gaou qui a apporté le mot ». Non, un rap français le chante déjà en 2000.\n6. Fin : l'ancien français.\n\nÀ sortir ou à baisser : mémoire de 1988, proverbe « Dindin », citation traduite de Kouadio N'Guessan, étymologie de nouchi présentée comme sûre, « go » né à Abidjan. La ligne de Woya ne doit pas porter l'ouverture. Pour 1924, une seule phrase attribuée à l'étude, ou rien.\n\nQuestions utiles pour l'Ivoirien :\n(a) « Enjailler quelqu'un », est-ce lui plaire ou le faire rire ?\n(b) Un gaou, c'est un naïf ou un idiot ? Est-ce méchant ?\n(c) Dit-on encore « bramôgô », et connaît-il « Djorkaeff » pour « rentrer » ?\nLui faire aussi écouter « Oh! loubard » pour confirmer « les hautes go ».\n\nAvant publication : rouvrir les pages gaou, alloco, attiéké et go dans les deux dictionnaires en ligne, car elles peuvent changer."
+    },
+    "rival": {
+      "resume": "Le sujet est peu traité, mais la demande est modeste. Aucune vidéo trouvée ne raconte le voyage complet du mot « s'enjailler ». Les pages de définition ou de reportage font peu de vues ; les jeux, l'humour et la fierté en font beaucoup plus.\n\nTrouvaille principale : le mot est un aller-retour. Selon Merriam-Webster, « enjoy » vient de l'anglo-français « enjoir / enjoier », formé sur « joie ». Selon Larousse, Abidjan a fait « s'enjailler » à partir de « enjoy ». Le mot est ensuite passé en France. Aucune vidéo trouvée ne raconte cela.\n\nDeuxième trouvaille : le « bôrô d'enjaillement », jeu dangereux sur le toit des bus d'Abidjan. Une vidéo ivoirienne sur le sujet atteint 43 059 vues en 2 mois.\n\nLimites :\n- Chiffres relevés sur les pages de recherche YouTube le 27/12/2026.\n- Commentaires YouTube non lus : YouTube a demandé une connexion (contrôle anti-robot), je n'ai pas insisté. Ce qui est dit des réactions vient des titres et des vues.\n- Nombres d'abonnés non trouvés.\n- Refus : Morandini et Etymonline (403), une étude HAL (accès refusé). Le PDF de SHS Conferences n'a pas pu être ouvert et Afrique-sur7 bloque les robots.",
+      "elements": [
+        {
+          "sujet": "1. Ce qui existe sur « s'enjailler » lui-même",
+          "verdict": "Presque vide, et faible",
+          "detail": "RTI Officiel, « Le mot s'enjailler désormais dans le dictionnaire français » : 386 vues en 9 ans (4:43). C à dire, avec s'enjailler dans le titre : 420 vues en 5 ans (9:32). Donc la place est libre, mais le mot seul et l'entrée au dictionnaire seule ne font pas cliquer. Aucune vidéo longue consacrée au voyage du mot n'a été trouvée.",
+          "url": "https://youtu.be/xy_sD02lQLc"
+        },
+        {
+          "sujet": "2. Succès : le nouchi en jeu ou en humour",
+          "verdict": "C'est ce qui marche le mieux",
+          "detail": "Côte d'Ivoire contre Cameroun, défi d'argot (Nourya Sangaré) : 362 096 vues, 5 ans, 10:35. Gohou s'exprime en nouchi (Parlement du rire) : 316 727, 3 ans, 4:52. « Le nouchi s'apprend même à l'école » (La petite Noya) : 301 196, 2 ans, 6:00. Accent français contre ivoirien (FM Beauty) : 250 011, 6 ans, 17:46. « Elle devine les mots nouchi » (Poppy) : 223 445, 6 ans, 10:26. À retenir : faire deviner. À ne pas imiter : l'accent dont on rit.",
+          "url": "https://youtu.be/WwCDnz-2BAg"
+        },
+        {
+          "sujet": "3. Succès : l'explication portée par une personne",
+          "verdict": "Bon mais ancien, ou court",
+          "detail": "Le Média Positif Afrique, « Le nouchi, langue populaire officielle ? » : 149 541 vues, 6 ans, 6:13. Brut Afrique, la Chinoise la plus nouchi : 142 227, 1 an, 4:27. AFP : 54 969, 17 ans, 2:00. France 24 : 52 105, 3 ans, 1:54. BBC, How Ivory Coast is making the French language their own : 47 436, 6 ans, 5:15. En anglais, le reste est petit : LaGoKenyane 11 530 en 7 ans, BROWN And STRONG 3 788 en 5 ans.",
+          "url": "https://youtu.be/yjI4CO7q2tM"
+        },
+        {
+          "sujet": "4. Échecs récents : le reportage générique",
+          "verdict": "À éviter absolument",
+          "detail": "MEDIA D'AFRIQUE, « Nouchi : comment la rue d'Abidjan a inventé une langue » : 1 225 vues en 1 an (5:47). We are Africa, « Le nouchi brise les frontières et colonise le monde » : 524 vues en 8 jours (8:57). CÔTE D'HISTOIRE, langage secret des élèves des années 90 : 5 831 en 5 mois (15:35), alors que la même chaîne dépasse souvent 40 000. Le mot « nouchi » dans le titre ne porte donc pas la vidéo. MR BUZZ IVOIR répète le sujet : souvent 1 500 à 7 500 vues, mais 25 044 en 2 mois avec « Les Ivoiriens et leurs expressions en français, tout le monde est fan ».",
+          "url": "https://youtu.be/Rvms1DJ0Ym0"
+        },
+        {
+          "sujet": "5. Sujets voisins qui montent en ce moment",
+          "verdict": "Bon signe pour le format",
+          "detail": "Argorama, « 8 mots belges que les Français ne comprennent pas » : 82 900 vues en 5 jours (9:44). Terre de Langues, « Pourquoi le Vietnam a effacé le français alors que l'Afrique l'a gardé » : 25 416 en 8 jours (16:08), alors que ses vidéos sur le Québec font 69 et 505. L'Accent Voyageur, « Le français vient du latin. Pourquoi ne ressemble-t-il pas à l'italien ? » : 64 365 en 4 semaines (10:47). Learnfrenchwithcarole, « 8 mots français d'origine arabe que tu utilises sans le savoir » : 438 609 en 2 mois (5:22). Point commun : une surprise sur NOTRE langue, comprise sans connaître aucun mot étranger.",
+          "url": "https://youtu.be/ThakxJJ_wD0"
+        },
+        {
+          "sujet": "6. Le trou : le mot aller-retour",
+          "verdict": "Meilleure différence trouvée",
+          "detail": "Merriam-Webster fait venir « enjoy » de l'anglo-français, sur « joie ». Larousse fait venir « s'enjailler » de « enjoy ». Le chemin joie > enjoy > Abidjan > France est donc appuyé par deux dictionnaires, chacun pour sa moitié. Un article de Demotivateur l'écrivait déjà d'après un livre d'Aurore Vincenti (chroniqueuse de France Inter, éditions Le Robert) : l'idée existe à l'écrit, mais je ne l'ai pas trouvée en vidéo. Prudence : dire « selon Merriam-Webster » et « selon Larousse ». Le Temps écrit « peut-être influencé » par enjoy, et Fouille-mot propose aussi « jaillir ». Ne pas dire que le mot « est né en France » : « enjoir » est donné comme anglo-français, c'est-à-dire le français parlé en Angleterre.",
+          "url": "https://www.merriam-webster.com/dictionary/enjoy",
+          "citation_exacte": "Middle English enjoien, from Anglo-French enjoir, enjoier to gladden, enjoy, from en- + joie joy"
+        },
+        {
+          "sujet": "7. Fait fort : le bôrô d'enjaillement",
+          "verdict": "Excellent moment, à traiter avec gravité",
+          "detail": "À Abidjan, des élèves montaient sur le toit des bus en marche. Cela s'appelait « bôrô d'enjaillement » : bôrô, « sac » en dioula, et enjaillement, d'après l'anglais enjoyment (Wiktionnaire). CÔTE D'HISTOIRE, « 1997 : pourquoi les élèves ivoiriens montaient sur le toit des bus » : 43 059 vues en 2 mois (15:26). Les dates divergent : vers 1990 pour le mot (Wiktionnaire), 1997 dans ce titre, début des années 2000 pour la pratique (France 24). Un garçon de 15 ans est mort en janvier 2012 (France 24). Donc 20 à 30 secondes, sans rire, sans montrer de geste à imiter, et sans jamais dire que « s'enjailler » vient de ce jeu : aucune source ne le dit.",
+          "url": "https://observers.france24.com/en/20120417-ivory-coast-abidjan-video-youth-dancing-atop-moving-bus-sparks-concern-over-deadly-sport"
+        },
+        {
+          "sujet": "8. Preuve possible que le mot était en France avant le dictionnaire",
+          "verdict": "À faire vérifier",
+          "detail": "La fiche Fouille-mot cite le groupe de rap Neg'Marron, « Le Bilan », 2000, avec « on s'enjaillait ». Ce serait seize ans avant l'annonce du Petit Robert 2017. Vérifier la parole et la date sur la pochette ou une source de paroles. La citer en texte, sans passer la musique.",
+          "url": "https://fouille-mot.fr/wp-content/uploads/2020/05/Enjailler.pdf",
+          "citation_exacte": "L'excès de curiosité était tel qu'on s'enjaillait"
+        },
+        {
+          "sujet": "9. Ce que les gens tapent",
+          "verdict": "Demande réelle sur le sens et le dictionnaire",
+          "detail": "Suggestions Google France : « enjailler veut dire quoi », « s'enjailler origine », « s'enjailler dictionnaire », « enjailler larousse », « mot ivoirien dans le dictionnaire », « mots nouchi dans le dictionnaire français », « mots africains dans la langue française », « go argot ivoirien », « pourquoi les Ivoiriens parlent français ». Sur YouTube, « enjailler » et « nouchi » renvoient surtout vers de la musique (« nouchi in paris », Sindika : 9 439 459 vues en 5 mois). La vidéo devra donc vivre des recommandations plus que de la recherche YouTube. Le volume réel des recherches n'est pas donné par ces suggestions."
+        },
+        {
+          "sujet": "10. Émotions des titres qui marchent",
+          "verdict": "Fierté et jeu devant, colère à éviter",
+          "detail": "Fierté : « tout le monde est fan », « le monde entier en parle ». Humour : deviner, France contre Côte d'Ivoire. Colère : « Les Ivoiriens sont de gros paresseux », 12 461 vues en 3 jours et 5 687 en 1 jour, dispute actuelle avec le Cameroun. Cela attire, mais ne convient pas à une chaîne familiale. Je n'ai pas pu lire les commentaires : aucune citation de spectateur à donner, ne pas en inventer.",
+          "url": "https://youtu.be/sI-4aLP3ZSM"
+        },
+        {
+          "sujet": "11. Mots nouchis qui reviennent",
+          "verdict": "Liste utile, à faire confirmer par l'Ivoirien",
+          "detail": "Vus dans les suggestions et les titres : s'enjailler / enjaillement, go, môgô, gaou, goumin, bara, yako, dohi, boucantier, brouteur, babi (Abidjan), tchapeu, soutrali. Ce relevé n'est pas une mesure de fréquence. Attention : « yako » est demandé comme mot ivoirien, pas forcément nouchi. Pour un jeu simple : go, gaou, môgô, goumin (sens à faire confirmer), puis enjailler. Éviter brouteur (arnaques)."
+        },
+        {
+          "sujet": "12. Sujets qui fâchent",
+          "verdict": "Cinq pièges",
+          "detail": "1) L'origine : Boutin et Dodo rapportent un témoin selon qui le nouchi a été créé à Treichville par de jeunes Guinéens soussous, puis « nationalisé » par les Ivoiriens après des bagarres et une mort. Rester à « l'origine reste en partie un mystère ». 2) Le même témoin dit que « nouchi » voulait dire « voleur » : ne pas confondre le mot, les gens et la langue. 3) « Les Ivoiriens ne savent pas parler français, ils parlent seulement nouchi » est un vrai titre (4 613 vues) : ne jamais le laisser entendre. 4) L'idée que des Ivoiriens veulent garder le nouchi secret aux étrangers est aussi un vrai titre (1 582 vues) : une bonne question à poser à l'Ivoirien. 5) La rivalité avec le Cameroun, chaude cette semaine : aucune comparaison. Débat école contre nouchi : des travaux de linguistes existent, mais aucune interdiction officielle trouvée.",
+          "url": "https://pancocojams.blogspot.com/2021/07/2018-pdf-excerpt-view-on-updating-of.html"
+        },
+        {
+          "sujet": "13. Ce que nous faisons de différent",
+          "verdict": "Une enquête sur un seul mot",
+          "detail": "Les autres expliquent le nouchi ou listent des expressions. Nous suivons UN mot, avec une page de dictionnaire à chaque étape, et une fin qui surprend les deux publics : le français doit ce retour à Abidjan. Plus la vraie voix d'un Ivoirien, au lieu d'un accent imité. L'ancien angle (« Paris pique des mots ») donnait la réponse tout de suite ; celui-ci garde le lien avec « joie » pour après 70 %."
+        },
+        {
+          "sujet": "14. Les 8 titres, du meilleur au moins bon",
+          "verdict": "Choix : le n° 1",
+          "detail": "1) « Pourquoi ce mot d'Abidjan est dans ton dictionnaire ? » : clair sans connaître le mot, fier, proche de ce que les gens tapent. Vérifié pour Larousse et Petit Robert ; « ton » suppose une édition récente. 2) « Tu parles déjà un peu comme à Abidjan (et tu ne le sais pas) » : fort, mais faux pour qui n'emploie aucun de ces mots. 3) « Comment Abidjan a mis un mot dans le dictionnaire ? » : fier, moins naturel. 4) « Le mot d'Abidjan que la France a adopté » : simple, sans question. 5) « S'enjailler : le mot qui a fait le tour du monde » : joli mais exagéré, et freine ceux qui ignorent le mot. 6) « Pourquoi Paris pique des mots à Abidjan ? » : titre actuel, « pique » accuse et il faut l'expliquer. 7) « Pourquoi les jeunes Français parlent comme à Abidjan ? » : clique bien, mais trop large et peut attirer des commentaires hostiles. 8) « Pourquoi on s'enjaille en France ? » : drôle, illisible si on ne connaît pas le mot. Écarté : tout titre avec « joie » ou « parti de France », qui donne la réponse et enlève sa fierté à Abidjan."
+        },
+        {
+          "sujet": "15. Note de potentiel",
+          "verdict": "Environ 68/100 avec le nouvel angle",
+          "detail": "Jugement, pas une mesure. Pour : place libre, format langue en hausse, fierté, jeu facile. Contre : aucune vidéo sur « s'enjailler » n'a marché, le mot est inconnu d'une partie des Français, et le succès de 43 059 vues sur les bus vient d'une chaîne déjà suivie en Côte d'Ivoire. Au-dessus du seuil de 65, mais de peu : la vidéo dépendra beaucoup de la miniature."
+        }
+      ],
+      "conseil": "Garder le sujet et changer l'angle : non plus « Paris pique des mots », mais « le mot qui a fait un aller-retour ».\n\nTitre conseillé : « Pourquoi ce mot d'Abidjan est dans ton dictionnaire ? »\n\nOrdre conseillé :\n1. Un Ivoirien dit le mot de sa vraie voix, puis la page Larousse avec « mot nouchi » entouré avant 8 s.\n2. Expliquer le mot en une phrase dès le début, pour les Français qui ne le connaissent pas.\n3. Un jeu avant 1:15 : trois mots, trois secondes, tu devines.\n4. Au milieu, le bôrô d'enjaillement, court et grave.\n5. Après 70 %, le déclic : dans « enjoy », il y a « joie ». Le mot revient, mais transformé par Abidjan.\n\nPhrase de fin possible : « Le français avait prêté sa joie. Abidjan l'a rendue plus joyeuse. » Abidjan doit rester l'inventeur : ne jamais conclure « donc c'était français depuis le début », cela blesserait et ce serait faux.\n\nÀ vérifier avant d'écrire :\n- le lien enjoy / joie dans une deuxième source, par exemple l'Oxford English Dictionary ou le CNRTL ;\n- la parole de Neg'Marron en 2000 ;\n- la date du bôrô d'enjaillement.\n\nQuestions utiles à l'Ivoirien :\n- Dit-on encore « s'enjailler » à Abidjan, ou est-ce déjà démodé ?\n- Est-ce que cela te fait plaisir ou te gêne que les Français l'emploient ?\n- As-tu connu le bôrô d'enjaillement, et comment l'expliquerais-tu ?\n\nSa réponse à la deuxième question peut devenir le moment humain que les autres vidéos trouvées n'ont pas."
+    },
+    "images": {
+      "resume": "La meilleure maquette part d'une vraie page de titre du Larousse de 1909 : papier jauni, pli, déchirure. Une étiquette de papier « MADE IN ABIDJAN » est posée dessus. À 168 px de large, tout se lit, même si l'on ne connaît pas « s'enjailler ». Note : 8,5/10, donc sous le seuil de 9 : l'étiquette est fabriquée à l'ordinateur et il n'y a pas de scène vécue. Une photo de téléphone prise à Abidjan (décrite plus bas) peut faire passer au-dessus.\n\nDeux trouvailles pour la vidéo. (1) Le Larousse de 1909, à la lettre ENJ : « enjablure » est suivi directement de « enjaler ». La place de « enjailler » est là, et elle est vide. (2) 17 vraies photos de rues d'Abidjan en 4624 x 3468, sous licence CC BY-SA 4.0, avec taxis orange, woro-woro bleus et minibus peints.\n\nSources qui ont refusé et que je n'ai pas contournées : Commons, Openverse, Mixkit, serveur d'images Flickr et Shopify (429) ; Pexels, Pixabay, Gallica, Europeana et StockSnap (403) ; Unsplash (401). Non trouvé en libre de droits : fête, maquis, enseigne peinte en gros plan, plaque, cassette. Aucune vidéo libre d'Abidjan trouvée non plus.",
+      "elements": [
+        {
+          "sujet": "MAQUETTE 1 (retenue) : LAROUSSE / MADE IN ABIDJAN",
+          "verdict": "8,5/10 : la meilleure, sous le seuil de 9",
+          "detail": "Fond réel : page de titre du Larousse pour tous, 1909. Le mot LAROUSSE est d'origine, avec son encre rouge orangé. Notes : lisible à 168 px 10 ; compréhensible sans connaître le mot 10 ; surprise 9 ; une seule chose énorme 8 (deux blocs) ; ne fait pas IA 8 (papier réel, étiquette faite à l'ordinateur) ; émotion ou scène 6. Coin bas droit libre. L'orange, le blanc cassé et le vert rappellent la Côte d'Ivoire sans drapeau. Retouches : signature manuscrite d'un ancien propriétaire et petites lignes du bas effacées. À savoir : (a) « Larousse » est une marque actuelle ; c'est une page de 1909, montrée pour parler du mot, mais la formule est une exagération que la voix doit corriger vite (« un mot né à Abidjan, pas tout le Larousse ») ; (b) Abidjan est déjà dans le titre : la miniature n'ajoute pas la réponse, mais elle répète un mot.",
+          "fichier": "/tmp/claude-0/s/261772280566/scratchpad/c12/directeur_artistique/out/m1.jpg"
+        },
+        {
+          "sujet": "MAQUETTE 1 bis : DICTIONNAIRE / MADE IN ABIDJAN (sans marque)",
+          "verdict": "8/10 : solution de repli si l'on veut éviter la marque",
+          "detail": "Vrai mot DICTIONNAIRE imprimé dans le Petit Larousse de 1911, posé sur le vrai papier de 1909. Très lisible en petit. Moins fort que LAROUSSE, et le noir est plus terne.",
+          "fichier": "/tmp/claude-0/s/261772280566/scratchpad/c12/directeur_artistique/out/m1b.jpg"
+        },
+        {
+          "sujet": "MAQUETTE 2 : PARIS barré, ABIDJAN écrit au feutre",
+          "verdict": "6,5/10 : bonne idée, mais PARIS trop petit",
+          "detail": "Bas de la même page de 1909, où « PARIS » est vraiment imprimé au-dessus de « LIBRAIRIE LAROUSSE ». Le geste est clair en grand. À 168 px, PARIS disparaît et l'on ne lit plus qu'ABIDJAN. L'écriture vient d'une police de caractères : cela se voit. À refaire seulement avec une vraie main et un vrai feutre.",
+          "fichier": "/tmp/claude-0/s/261772280566/scratchpad/c12/directeur_artistique/out/m2.jpg"
+        },
+        {
+          "sujet": "MAQUETTE 3 : S'ENJAILLER scotché dans le vieux dictionnaire",
+          "verdict": "6/10 en miniature, excellente image pour la vidéo",
+          "detail": "Vraie page ENJ de 1909. Belle matière, mais un spectateur qui ne connaît pas le mot passe, et le bandeau est moins lisible. À garder comme moment fort : la page avec le trou, puis quelqu'un colle le mot.",
+          "fichier": "/tmp/claude-0/s/261772280566/scratchpad/c12/directeur_artistique/out/m3.jpg"
+        },
+        {
+          "sujet": "Autres idées de miniature (non maquettées)",
+          "verdict": "Notes estimées, sans maquette",
+          "detail": "5) Étiquette de bagage ABIDJAN vers PARIS nouée à un vieux dictionnaire : 7,5, joli, mais il faut photographier l'objet. 6) Arrière d'un taxi orange avec un mot peint à la main : 7 ; les vrais taxis portent bien des phrases (« LE PARDON » se lit sur adjame_41), mais le lien avec le dictionnaire se perd et il ne faut pas truquer la phrase. 7) Tampon rouge ABIDJAN sur une page : 6, trop fin en petit. 8) Trou découpé dans la page avec « MOT VOLÉ ? » : 6, accusateur et déjà proche de l'ancienne image. 9) Vrai dictionnaire posé dans une rue d'Abidjan avec un carton écrit au feutre : la seule qui peut dépasser 9, elle demande la photo du contact."
+        },
+        {
+          "sujet": "PHOTO À DEMANDER AU CONTACT IVOIRIEN",
+          "verdict": "La photo qui manque pour viser 9 ou plus",
+          "detail": "Demande prête à envoyer : « Prends un dictionnaire français, même vieux ou abîmé. Écris ABIDJAN au gros feutre noir sur un morceau de carton, en très grandes lettres. Pose le carton sur le dictionnaire, en laissant voir le mot DICTIONNAIRE ou LAROUSSE. Mets le tout sur une table de maquis ou sur le capot d'un taxi orange, avec la rue floue derrière. Téléphone couché (en largeur), en plein jour à l'ombre, à 50 cm. Pas de visage ni de plaque. Fais 5 photos, dont une avec ta main qui tient le carton. Envoie-les sur WhatsApp en DOCUMENT, pas en photo, pour garder la qualité. » S'il n'a pas de dictionnaire : le carton seul devant un gbaka ou un taxi orange, et je le détoure sur la page de 1909 à la place de l'étiquette verte. Il faut son accord écrit pour l'utilisation."
+        },
+        {
+          "sujet": "Le Larousse pour tous, tome 1 (1909) : page de titre",
+          "verdict": "À UTILISER : base de la miniature",
+          "detail": "Auteur : Claude Augé (dir.), Librairie Larousse, Paris. 2608 x 3962 px. Ouvrage de 1909, directeur mort en 1924 : domaine public selon mon analyse. La fiche archive.org n'affiche pas de mention de droits. Scan en couleur avec pli, déchirure et papier rapporté.",
+          "url": "https://archive.org/details/lelaroussepourto01laro",
+          "fichier": "/tmp/claude-0/s/261772280566/scratchpad/c12/directeur_artistique/dict/l4.jpg"
+        },
+        {
+          "sujet": "Le Larousse pour tous, 1909 : page ENJ, la place vide",
+          "verdict": "TROUVAILLE pour l'ouverture ou le moment fort",
+          "detail": "Vue n593 du scan, regardée. Dans l'ordre alphabétique, « enjailler » viendrait entre « enjablure » et « enjaler ». Il n'y est pas, et les deux mots se suivent. À dire simplement : « En 1909, entre ces deux mots, il n'y a rien. » Prudence : cela prouve seulement l'absence dans cette édition.",
+          "citation_exacte": "enjablure [an] n. f. Action d'enjabler. / enjaler [an-ja-lé] ou enjauler [an-jô-lé] v. a.",
+          "url": "https://archive.org/details/lelaroussepourto01laro",
+          "fichier": "/tmp/claude-0/s/261772280566/scratchpad/c12/directeur_artistique/dict/l593.jpg"
+        },
+        {
+          "sujet": "Petit Larousse illustré 1911 : titre, page 337 et page 338",
+          "verdict": "À utiliser : dictionnaire réel",
+          "detail": "5100 x 6601 px. La fiche porte la marque Domaine public. a8.jpg : titre en noir et blanc. 1911_350.jpg : vraie photo du livre épais, tranche jaunie visible, page 337 (ENF-ENG), très belle pour un plan d'objet. 1911_351.jpg : page 338 (ENG-ENJ). Édition 1924 aussi téléchargée (1924_369.jpg, page 356, domaine public).",
+          "url": "https://archive.org/details/petitlarousseillustre1911",
+          "fichier": "/tmp/claude-0/s/261772280566/scratchpad/c12/directeur_artistique/dict/1911_350.jpg"
+        },
+        {
+          "sujet": "Carte postale de Radio Abidjan, 20 décembre 1979",
+          "verdict": "Bel objet réel, droits non précisés",
+          "detail": "Carte de confirmation d'écoute (QSL) de la Radiodiffusion Télévision Ivoirienne : « SWL de Radio Abidjan », avec le contour de l'Afrique et des ronds au stylo. 2225 x 1165 px. Une autre, du 8 juillet 1982, est dans dict/qsl2.jpg (https://archive.org/details/ivory-coast-r-abidjan-82-07-08). Aucune licence sur les fiches : à montrer brièvement comme document cité, avec la source, jamais en miniature. Remplace bien une cassette d'illustration dans la partie sur 1985.",
+          "url": "https://archive.org/details/jerry-johnston-qsl-158",
+          "fichier": "/tmp/claude-0/s/261772280566/scratchpad/c12/directeur_artistique/dict/qsl1.jpg"
+        },
+        {
+          "sujet": "17 vraies photos de rues d'Abidjan : planche",
+          "verdict": "À UTILISER dans la vidéo, pas en miniature",
+          "detail": "Panoramax, compte osm-operon, 29 août au 13 septembre 2024, 4624 x 3468 px, CC BY-SA 4.0 lue dans les données de chaque photo. Vues depuis une voiture : le tableau de bord et un bord noir (haut droit) sont à recadrer, garder le milieu. Plaques et visages semblent floutés par le site ; vérifier chaque plan recadré (homme de face à gauche sur plateau_4 : à couper). Crédit : « Photo osm-operon / Panoramax, CC BY-SA 4.0 ». La licence demande de partager à l'identique une image dérivée : une raison de plus de ne pas en faire la miniature.",
+          "url": "https://panoramax.openstreetmap.fr",
+          "fichier": "/tmp/claude-0/s/261772280566/scratchpad/c12/directeur_artistique/photos/planche_abidjan.jpg"
+        },
+        {
+          "sujet": "Treichville : photo treichville_18",
+          "verdict": "La meilleure pour la partie sur Treichville",
+          "detail": "Boutiques à étages, fils électriques, taxi bleu au premier plan, taxi orange derrière, 3 septembre 2024. Elle fait partie d'une suite de photos prises en roulant : on peut en tirer un vrai trajet image par image (collection 82abbea7-9336-43d5-8869-e526569fa488). Plan rare et impossible à confondre avec de l'IA. Autre vue : treichville_27.jpg.",
+          "url": "https://api.panoramax.xyz/api/collections/82abbea7-9336-43d5-8869-e526569fa488/items/b02d62eb-8547-4f60-be33-cdf9c0ceb642",
+          "fichier": "/tmp/claude-0/s/261772280566/scratchpad/c12/directeur_artistique/photos/treichville_18.jpg"
+        },
+        {
+          "sujet": "Adjamé : taxi orange « LE PARDON » (adjame_41)",
+          "verdict": "Très bon : des mots écrits sur les voitures",
+          "detail": "Taxi orange avec sa phrase peinte, ciel bleu, 9 septembre 2024. Montre que la ville écrit partout. Aussi adjame_29.jpg (taxi rouge avec une phrase à l'arrière, à relire en grand) et adjame_40.jpg (minibus peint, sans doute un gbaka ; à faire confirmer par le contact). Identifiants Panoramax : 41 = 8fe20b8f-ecf8-42f5-af34-0386c7019a29 ; 29 = d6a1ef85-4dd8-4a94-929b-29925e70805d ; 40 = 17a25a42-58cc-4f02-b47a-1b6c74264380.",
+          "fichier": "/tmp/claude-0/s/261772280566/scratchpad/c12/directeur_artistique/photos/adjame_41.jpg"
+        },
+        {
+          "sujet": "Plateau, Marcory, Yopougon, Abobo",
+          "verdict": "Utilisables",
+          "detail": "plateau_9 (minibus peint et taxis, le plus coloré : 2b005d49-553b-40c8-b2e9-3504c22c669a), plateau_4 (tour : fe52b1b1-558f-4bc3-925c-c2fe3f9422fb), plateau_11 (avenue : bf96b665-2d26-4c6d-8e8c-c1996568b598), marcory_76 (fin de journée et grues : f5486744-1867-480b-ab02-fa28dbc6f496), marcory_82 et 83 (tours et bus), yopougon_59 et 60 (taxis rouge et bleu), abobo_90, 91 et 96 (marché, palmiers, rue). Montrer aussi les tours et les avenues, pas seulement les quartiers populaires. La liste complète des identifiants et des adresses est dans pano_sel.json, dans le dossier au-dessus.",
+          "fichier": "/tmp/claude-0/s/261772280566/scratchpad/c12/directeur_artistique/photos/plateau_9.jpg"
+        },
+        {
+          "sujet": "Pistes non ouvertes : gbaka sur Wikimedia Commons",
+          "verdict": "NON VÉRIFIÉ",
+          "detail": "Une recherche web signale « Gbaka à Abidjan en Côte d'Ivoire.jpg », « Gbaka à Abidjan.png », « Apprenti Gbaka.jpg » et « Taxi-Abidjan.JPG ». Commons a répondu 429 : licence, taille et image non vues. À rouvrir plus tard. Flickr indique aussi « Le Gbaka (Mini-car de transport urbain) » d'aureliengdeouon, CC BY 2.0 d'après la liste de résultats, grande taille affichée de 1024 px, téléchargement refusé.",
+          "url": "https://commons.wikimedia.org/wiki/File:Gbaka_%C3%A0_Abidjan_en_C%C3%B4te_d'Ivoire.jpg"
+        },
+        {
+          "sujet": "Code des maquettes",
+          "verdict": "Réutilisable",
+          "detail": "maq.py contient les outils (papier déchiré, encre de feutre, lumière, grain) ; m1.py, m1b.py, m2.py et m3.py font les images. À lancer depuis ce dossier. Aucun fichier du dépôt n'a été modifié. Les polices de feutre (Permanent Marker) ont été téléchargées ; leur licence n'a pas été relue.",
+          "fichier": "/tmp/claude-0/s/261772280566/scratchpad/c12/directeur_artistique/maq.py"
+        }
+      ],
+      "conseil": "Garder la maquette 1 comme solution prête, sans la livrer tout de suite : elle vaut 8,5, pas 9. Demander au contact la photo du dictionnaire avec le carton ABIDJAN écrit à la main, devant un taxi orange ou sur une table de maquis. Si sa photo est nette, refaire la miniature avec son carton à la place de l'étiquette verte. Autre moyen, à Paris : le créateur imprime la page de 1909, pose dessus une vraie étiquette en papier déchiré écrite au feutre et la photographie près d'une fenêtre.\n\nPour la vidéo : ouvrir sur la vraie page de 1909 (« entre enjablure et enjaler, il n'y a rien »), puis montrer le Larousse d'aujourd'hui avec le mot. Faire entrer Treichville par le trajet réel en photos. Dire tôt que « made in Abidjan » parle d'un mot, pas de tout le Larousse."
+    },
+    "juge": {
+      "resume": "Avis des deux spectateurs simulés (un jugement, pas une mesure).\n\nNOTE : 71/100 avec le nouveau plan et la vraie voix ivoirienne. 66 sans cette voix. 60 pour l'ancien plan du dossier, donc sous 65 : ne pas le tourner tel quel.\n\nJE CLIQUE ? Léa : oui, avec « MADE IN ABIDJAN » sur un dictionnaire ; non, avec « S'ENJAILLER » seul. Serge : oui, si on parle d'une invention ; non, avec « Paris pique », car l'histoire est encore racontée depuis Paris.\nJE L'ENVOIE ? Léa : oui, à l'amie qui dit « on s'enjaille ». Serge : oui, si on entend un vrai Ivoirien et si la chute ne lui reprend pas le mot.\n\nTITRE UNIQUE : « Pourquoi ce mot d'Abidjan est dans ton dictionnaire ? »\nMINIATURE UNIQUE : un vrai dictionnaire usé, photographié à Abidjan, avec un carton « MADE IN ABIDJAN » écrit au feutre par l'Ivoirien.\nFAUSSE ÉVIDENCE : « s'enjailler, c'est juste de l'anglais déformé. »\n\nTROUVAILLE POUR LE MOMENT FORT : la page 576 du Larousse de 1909 a DEUX places vides utiles. L'une, entre « enjablure » et « enjaler », pour s'enjailler. L'autre, entre « enjointé » et « enjôlement », pour « enjoir », ancien verbe à l'origine de l'anglais enjoy. Le dictionnaire anglo-normand donne même la forme « s'enjoi » (se réjouir), datée du XIIe siècle. Le premier trou ouvre la vidéo, le second donne la réponse vers 6:20.",
+      "elements": [
+        {
+          "sujet": "Est-ce que je clique ?",
+          "verdict": "Léa : oui avec la nouvelle miniature. Serge : oui, avec méfiance",
+          "detail": "Léa : « Je dis peut-être ce mot, donc je veux savoir d'où il sort. Mais une page de dictionnaire pleine de petites lignes, je passe. » Serge : « Abidjan écrit en énorme sur un dictionnaire, je clique. Paris pique, non : on nous vole ou on nous sauve, et c'est encore Paris le héros. » Point faible : un Français qui ne connaît pas le mot n'a que la miniature pour être curieux."
+        },
+        {
+          "sujet": "Est-ce que je l'envoie ?",
+          "verdict": "Oui, à condition de garder deux moments",
+          "detail": "Léa envoie la révélation du deuxième trou. Serge envoie le jeu (« gaou n'y est même pas ! ») et le passage où un Ivoirien donne son avis. Il ne l'envoie pas si la fin sonne comme « finalement, c'était français »."
+        },
+        {
+          "sujet": "À quelle seconde je pars avec le plan du dossier ?",
+          "verdict": "Léa vers 0:16, ou au plus tard à 1:15. Serge à 2:05",
+          "detail": "Léa : à 0:14, la vidéo quitte « s'enjailler » pour une chanson de 1985 et un autre mot, « go ». À 1:15, on recommence avec ce deuxième mot : elle a déjà eu sa réponse (enjoy, Abidjan, Paris). Serge : à 2:05, la première fausse piste est « du français mal parlé » ; même démentie, c'est la phrase qu'il est fatigué d'entendre. À 3:00, 1924 puis 1960 et les 60 langues donnent un cours. La réponse finale (« les gens voyagent, le dictionnaire note ») n'étonne personne."
+        },
+        {
+          "sujet": "TITRE UNIQUE",
+          "verdict": "« Pourquoi ce mot d'Abidjan est dans ton dictionnaire ? »",
+          "detail": "Clair sans connaître le mot, fier, et proche des recherches relevées. Il corrige l'exagération de la miniature : un mot, pas tout le dictionnaire. Défaut assumé : « Abidjan » apparaît deux fois, dans le titre et dans l'image."
+        },
+        {
+          "sujet": "MINIATURE UNIQUE",
+          "verdict": "Photo réelle à demander ; la maquette m1 vaut 8/10 pour moi, donc ne pas la livrer en l'état",
+          "detail": "Garder l'idée de m1, mais avec un vrai objet : un dictionnaire usé posé sur une table de maquis ou un capot de taxi orange, et un carton déchiré « MADE IN ABIDJAN » écrit au gros feutre par l'Ivoirien. Le mot ABIDJAN doit prendre environ les deux tiers de la largeur ; le mot DICTIONNAIRE ou LAROUSSE reste visible ; le coin bas droit reste libre. Regardées à 168 px : m1 est la plus lisible, m1b suit, m2 perd PARIS, m3 est illisible autour du mot. Ce qui trahit m1 : bord déchiré trop régulier, police parfaite, vert très uni. Si la photo n'arrive pas : imprimer la page de 1909 à Paris, écrire le carton à la main et le photographier près d'une fenêtre.",
+          "fichier": "/tmp/claude-0/s/261772280566/scratchpad/c12/directeur_artistique/out/m1.jpg"
+        },
+        {
+          "sujet": "FAUSSE ÉVIDENCE À CASSER",
+          "verdict": "« S'enjailler, c'est juste de l'anglais déformé »",
+          "detail": "C'est ce que Léa pense dès qu'on lui dit « enjoy », et Larousse parle bien d'une « altération de l'anglais ». La vidéo la laisse s'installer, puis montre que le mot anglais venait lui-même d'un ancien verbe français. Ne pas prendre « c'est 1er Gaou qui l'a apporté » comme grande fausse évidence : presque personne ne le croit. Une phrase suffit."
+        },
+        {
+          "sujet": "MOMENT FORT : les deux trous de la même page",
+          "verdict": "Non vu dans les vidéos relevées par le cabinet ; page vérifiée à l'œil",
+          "detail": "Page 576 du Larousse pour tous, 1909, colonne du milieu. « enjablure » est suivi de « enjaler » : pas de s'enjailler. Plus bas, « enjointé » est suivi de « enjôlement » : pas d'enjoir. Un mot absent parce qu'il n'est pas encore né, l'autre parce que cette édition ne l'a pas gardé. À l'écran : un vrai doigt descend la même page, s'arrête au second vide, et une bande de papier relie les deux places en passant par enjoy et Abidjan. Prudence : la page prouve l'absence dans cette édition seulement. Ne pas dire « le mot a quitté la France en telle année ».",
+          "citation_exacte": "enjointé, e [an] adj. Fauconn. […] / enjôlement [an, man] n. m. Action d'enjôler ; son résultat.",
+          "url": "https://archive.org/details/lelaroussepourto01laro",
+          "fichier": "/tmp/claude-0/s/261772280566/scratchpad/c12/directeur_artistique/dict/l593.jpg"
+        },
+        {
+          "sujet": "NOUVELLE PREUVE : « s'enjoi » au XIIe siècle",
+          "verdict": "Solide pour l'existence du verbe ; lien avec s'enjailler fait par nous",
+          "detail": "L'Anglo-Norman Dictionary date « enjoir » du troisième quart du XIIe siècle. Le vers est connu par un manuscrit du XIVe siècle. Le verbe s'y emploie aussi avec « se », au sens de se réjouir. Page lue par un outil de lecture automatique : la rouvrir pour la capture et relire la phrase. Merriam-Webster confirme enjoir > enjoy ; le Wiktionnaire anglais donne « enjoier ». Larousse donne enjoy > s'enjailler. Aucune source lue ne réunit toute la chaîne avec ce verbe pronominal : dire « on a mis les dictionnaires bout à bout ». Préciser « le français parlé en Angleterre après Guillaume le Conquérant », pas « le français de Paris ».",
+          "citation_exacte": "Merveille sey le roy e forment s'enjoi",
+          "url": "https://anglo-norman.net/entry/enjoir"
+        },
+        {
+          "sujet": "BLOC 1, 0:00-0:50 : le trou",
+          "verdict": "Ouverture sur une voix humaine et une page, sans carte ni villes. VRAIE VOIX n° 1 à 0:00",
+          "detail": "0:00 : l'Ivoirien, son de téléphone gardé brut : « Ce soir, on va s'enjailler ! » Le mot s'écrit en très grand ; petite étiquette avec son prénom et sa ville, s'il est d'accord. 0:03 : le sens en une phrase, faire la fête. 0:05 : vraie page Larousse, « mot nouchi » entouré avant 8 s ; « le nouchi, l'argot d'Abidjan ». 0:10 : question du titre. 0:14 : page de 1909, le doigt glisse entre « enjablure » et « enjaler » : rien. 0:25 : ce que tout le monde croit, « c'est l'anglais enjoy, un peu déformé ». Larousse va dans ce sens. 0:35 : « Sauf que sur cette même page, il y a une deuxième place vide. Et elle change l'histoire. » Seule promesse de la vidéo."
+        },
+        {
+          "sujet": "BLOC 2, 0:50-1:50 : le jeu « dedans ou dehors ? »",
+          "verdict": "Jeu différent de la 11. VRAIE VOIX n° 2 de 0:55 à 1:25",
+          "detail": "L'Ivoirien dit quatre mots : cadeauter, siester, zouglou, gaou. Consigne : « Un seul n'est pas dans le Larousse en ligne. Tu lèves la main quand tu l'entends. » Trois secondes, puis quatre vraies captures. Réponse : gaou, le mot du titre d'un tube, n'y est pas. Préciser que cadeauter et siester sont notés « Afrique », pas « Abidjan ». Revérifier les pages la semaine de sortie. Relance : alors, comment s'enjailler a-t-il réussi à entrer ?"
+        },
+        {
+          "sujet": "BLOC 3, 1:50-2:55 : la ville qui fabrique des mots",
+          "verdict": "Abidjan au présent, sans misère. VRAIE VOIX n° 3 vers 2:15",
+          "detail": "Trajet réel à Treichville image par image, puis tours, avenues et taxi « LE PARDON ». Il prononce « bramôgô », que Lou et Globi démontent en papier : bras (français) + môgô (homme, en dioula) = un ami. Le français est arrivé avec la colonisation et est resté langue officielle en 1960 : deux phrases calmes, sans la citation de 1924, qui n'a qu'une source. Le nouchi apparaît entre les années 1970 et 1980, origine en partie inconnue. Ne pas prononcer « français mal parlé ». Relance : au début, ces mots n'étaient pas faits pour toi."
+        },
+        {
+          "sujet": "BLOC 4, 2:55-3:55 : l'argot qui change la serrure",
+          "verdict": "Deuxième petit jeu, drôle. VRAIE VOIX n° 4 vers 3:10, seulement s'il connaît l'usage",
+          "detail": "Quand trop de monde comprend, des jeunes recodent. « Je vais Djorkaeff » : trois secondes pour deviner, réponse « rentrer » (djor). Puis Tombouctou, « tomber ». Montrer l'étude de Dodo et N'Zi, phrase entourée. S'il ne connaît pas ces mots, la voix de Lou les lit et dit « relevé par une étude de 2020 ». Relance : un argot secret qui finit dans un dictionnaire, il a bien fallu une fuite."
+        },
+        {
+          "sujet": "BLOC 5, 3:55-5:00 : la trace en France",
+          "verdict": "Enquête datée, sans musique",
+          "detail": "On remonte le temps : Petit Robert 2017 (dossier de presse avec sa phrase drôle), puis une chanson de rap de 2000, Neg'Marrons, « on s'enjaillait », qui parle de Garges-Sarcelles. Une ligne à l'écran, aucun extrait sonore. Correction en une phrase : 1er Gaou n'a eu son succès en France qu'en 2002. Dire « au plus tard en 2000 », pas « la première fois ». Ne pas inventer qui l'a apporté : personne ne l'a prouvé."
+        },
+        {
+          "sujet": "BLOC 6, 5:00-6:10 : la porte du dictionnaire",
+          "verdict": "Réponse partielle à la question du titre",
+          "detail": "Critères montrés à l'écran : être très employé, partout, et durer. Contraste : la page gratuite du Robert ne dit pas d'où vient s'enjailler, Larousse le dit. Voilà pourquoi il est entré. Mais d'où vient-il vraiment ? Larousse répond « enjoy ». « Très bien. On ouvre un dictionnaire américain, et on cherche enjoy. » Fin du bloc sur la page 1909 et le doigt qui redescend."
+        },
+        {
+          "sujet": "BLOC 7, 6:10-7:25 : le deuxième trou",
+          "verdict": "MOMENT FORT et vraie réponse vers 6:20, soit environ 74 % d'une vidéo de 8:35",
+          "detail": "Une seconde de silence. Le doigt s'arrête entre « enjointé » et « enjôlement ». Merriam-Webster : enjoy vient d'enjoir, formé sur « joie ». Puis le vers du XIIe siècle : « s'enjoi », se réjouir. L'ancien français avait enjoir. L'anglais en a fait enjoy. Abidjan en a fait s'enjailler. Et le français l'a repris. La bande de papier relie les deux trous. Tout de suite après, la phrase pour Serge : « Ce n'est pas la France qui récupère son mot. Personne ne l'avait gardé. C'est Abidjan qui en a fait un neuf. » Dire « ce dictionnaire ne l'avait pas gardé » si l'on reste strictement sur la preuve."
+        },
+        {
+          "sujet": "BLOC 8, 7:25-8:35 : la limite, puis lui",
+          "verdict": "VRAIE VOIX n° 5 vers 7:50 : son avis. VRAIE VOIX n° 6 à la dernière phrase",
+          "detail": "Limite honnête en 20 secondes : le lien avec enjoy est donné par Larousse, mais Le Temps écrit « peut-être » et d'autres pistes existent, comme « jaille » dans l'ouest de la France. La date exacte de naissance du mot est inconnue. Puis 10 à 15 secondes non réécrites de sa réponse à : « Qu'est-ce que ça te fait d'entendre des Français dire s'enjailler ? » Garder sa réponse même si elle est négative. Retour à la page de 1909 : on glisse le mot à la main dans le trou. Il redit seulement : « S'enjailler. » Question : « Quel mot de chez toi manque au dictionnaire ? » Pas d'annonce de la vidéo suivante."
+        },
+        {
+          "sujet": "Le jeu mortel des bus (bôrô d'enjaillement)",
+          "verdict": "À couper, contre l'avis d'un des rapports",
+          "detail": "Serge : « Une vidéo joyeuse sur Abidjan, et il faut encore des enfants morts. » Léa : le changement de ton casse l'élan. Les dates divergent et aucun lien solide avec l'origine du mot. Risque aussi avec un jeune public. Cela mérite une autre vidéo, pas 25 secondes ici."
+        },
+        {
+          "sujet": "À sortir aussi",
+          "verdict": "Allègement",
+          "detail": "« Go », Woya 1985, mémoire de 1988, Fraternité Matin 1986, chiffres de l'OIF, citation de 1924, citation traduite de Kouadio N'Guessan, proverbe « Dindin », sens du mot « nouchi », Aya Nakamura présentée comme cause."
+        },
+        {
+          "sujet": "Ce qu'il faut demander à l'Ivoirien pour ce plan",
+          "verdict": "Dépendance principale",
+          "detail": "Enregistrer : « Ce soir, on va s'enjailler ! », « s'enjailler » seul, cadeauter, siester, zouglou, gaou, bramôgô, « je vais Djorkaeff » s'il le dit vraiment. Questions : 1) Enjailler quelqu'un, ça veut dire quoi pour toi ? 2) Un gaou, c'est un naïf ou une insulte ? 3) Qu'est-ce que ça te fait d'entendre des Français dire s'enjailler ? Photo : dictionnaire et carton. Accord écrit pour la voix, la photo, et le prénom ou non. S'il emploie une autre phrase, garder la sienne."
+        },
+        {
+          "sujet": "NOTE : 71/100",
+          "verdict": "Au-dessus de 65, sans marge confortable",
+          "detail": "Clic 21/30 : bonne miniature si la photo arrive, mot inconnu d'une partie du public. Rétention 17/20 : deux jeux et un deuxième trou promis dès 0:35. Originalité 13/15 : l'aller-retour et la page de 1909. Demande 7/15 : les vidéos sur ce mot précis ont fait très peu de vues. Partage et fierté 8/10. Faisabilité 5/10 : dépend d'une personne et d'une photo. Total 71. Sans vraie voix : 66. Avec l'ancien plan : 60, sous le seuil."
+        }
+      ],
+      "conseil": "Garder le sujet, jeter l'ancien plan. Suivre un seul mot et une seule page, avec deux places vides : la première ouvre la vidéo, la seconde donne la réponse vers 6:20.\n\nTrois règles pour ne perdre ni Léa ni Serge :\n1. Toujours finir l'aller-retour sur Abidjan qui invente, jamais sur « c'était français ».\n2. L'Ivoirien donne un avis, il ne sert pas seulement de bruitage. Garder sa réponse même si elle dérange.\n3. Une page de dictionnaire ne reste jamais plein cadre sans doigt, surlignage ou zoom sur une seule ligne.\n\nAvant d'écrire : rouvrir https://anglo-norman.net/entry/enjoir pour capturer « s'enjoi » (XIIe siècle), et relire l'ordre des mots de la page 576 : enjablure / enjaler, puis enjointé / enjôlement.\n\nMiniature : ne pas livrer m1 à 8. Demander la photo du dictionnaire avec le carton « MADE IN ABIDJAN » écrit à la main.\n\nÀ dire franchement au créateur : la demande sur ce mot est faible (386 et 420 vues pour les deux vidéos trouvées). La vidéo dépendra de la miniature et de la vraie voix. Ce 71 est un avis, pas une prévision."
+    }
+  },
+  "workflowProgress": [
+    {
+      "type": "workflow_phase",
+      "index": 1,
+      "title": "Enquête"
+    },
+    {
+      "type": "workflow_phase",
+      "index": 2,
+      "title": "Jugement"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 1,
+      "label": "faits",
+      "phaseIndex": 1,
+      "phaseTitle": "Enquête",
+      "agentId": "a4c54fd4b806c3bb3",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798396015950,
+      "queuedAt": 1798396015939,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "Le sujet tient. L'ouverture « Larousse dit : mot nouchi » e…",
+      "promptPreview": "Vidéo YouTube CurioScope n° 12, en français, 8 à 9 min, pour le mercredi 27 janvier 2027 : « s'enjailler », un mot né à Abidjan et entré au dictionnaire. Lis d'abord /home/user/Poutche/curioscope/cabinet/sujets/abidjan.json (dossier existant), les lignes abidjan de /home/user/Poutche/curioscope/LISTE_VIDEOS.md et la fin de /home/user/Poutche/curioscope/PROMPT_VIDEO.md. Ne modifie aucun fichier du …",
+      "promptFramed": true,
+      "lastProgressAt": 1798396463314,
+      "tokens": 239186,
+      "toolCalls": 47,
+      "durationMs": 447361,
+      "resultPreview": "{\"resume\":\"Le sujet tient. L'ouverture « Larousse dit : mot nouchi » est solide, texte relu ce jour sur le site.\\n\\nQUATRE TROUVAILLES ABSENTES DU DOSSIER\\n1. Le mot a fait un aller-retour. L'ancien français enjoir a donné l'anglais enjoy, qui donne s'enjailler à Abidjan (selon Larousse), puis le mot revient en France.\\n2. Il est chanté en France dès 2000 par les Neg'Marrons, dans « Le Bilan », so…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 2,
+      "label": "rival",
+      "phaseIndex": 1,
+      "phaseTitle": "Enquête",
+      "agentId": "ae62145254e193abf",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798396015952,
+      "queuedAt": 1798396015939,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "Le sujet est peu traité, mais la demande est modeste. Aucun…",
+      "promptPreview": "Vidéo YouTube CurioScope n° 12, en français, 8 à 9 min, pour le mercredi 27 janvier 2027 : « s'enjailler », un mot né à Abidjan et entré au dictionnaire. Lis d'abord /home/user/Poutche/curioscope/cabinet/sujets/abidjan.json (dossier existant), les lignes abidjan de /home/user/Poutche/curioscope/LISTE_VIDEOS.md et la fin de /home/user/Poutche/curioscope/PROMPT_VIDEO.md. Ne modifie aucun fichier du …",
+      "promptFramed": true,
+      "lastProgressAt": 1798396336492,
+      "tokens": 171838,
+      "toolCalls": 32,
+      "durationMs": 319749,
+      "resultPreview": "{\"resume\":\"Le sujet est peu traité, mais la demande est modeste. Aucune vidéo trouvée ne raconte le voyage complet du mot « s'enjailler ». Les pages de définition ou de reportage font peu de vues ; les jeux, l'humour et la fierté en font beaucoup plus.\\n\\nTrouvaille principale : le mot est un aller-retour. Selon Merriam-Webster, « enjoy » vient de l'anglo-français « enjoir / enjoier », formé sur «…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 3,
+      "label": "images",
+      "phaseIndex": 1,
+      "phaseTitle": "Enquête",
+      "agentId": "ad2932f7c02bda7f6",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798396015953,
+      "queuedAt": 1798396015939,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "La meilleure maquette part d'une vraie page de titre du Lar…",
+      "promptPreview": "Vidéo YouTube CurioScope n° 12, en français, 8 à 9 min, pour le mercredi 27 janvier 2027 : « s'enjailler », un mot né à Abidjan et entré au dictionnaire. Lis d'abord /home/user/Poutche/curioscope/cabinet/sujets/abidjan.json (dossier existant), les lignes abidjan de /home/user/Poutche/curioscope/LISTE_VIDEOS.md et la fin de /home/user/Poutche/curioscope/PROMPT_VIDEO.md. Ne modifie aucun fichier du …",
+      "promptFramed": true,
+      "lastProgressAt": 1798396699240,
+      "tokens": 200553,
+      "toolCalls": 43,
+      "durationMs": 682495,
+      "resultPreview": "{\"resume\":\"La meilleure maquette part d'une vraie page de titre du Larousse de 1909 : papier jauni, pli, déchirure. Une étiquette de papier « MADE IN ABIDJAN » est posée dessus. À 168 px de large, tout se lit, même si l'on ne connaît pas « s'enjailler ». Note : 8,5/10, donc sous le seuil de 9 : l'étiquette est fabriquée à l'ordinateur et il n'y a pas de scène vécue. Une photo de téléphone prise à …"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 4,
+      "label": "juge",
+      "phaseIndex": 2,
+      "phaseTitle": "Jugement",
+      "agentId": "aecbf6eb3a92e1fe0",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798396699249,
+      "queuedAt": 1798396699245,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "Avis des deux spectateurs simulés (un jugement, pas une mes…",
+      "promptPreview": "Vidéo YouTube CurioScope n° 12, en français, 8 à 9 min, pour le mercredi 27 janvier 2027 : « s'enjailler », un mot né à Abidjan et entré au dictionnaire. Lis d'abord /home/user/Poutche/curioscope/cabinet/sujets/abidjan.json (dossier existant), les lignes abidjan de /home/user/Poutche/curioscope/LISTE_VIDEOS.md et la fin de /home/user/Poutche/curioscope/PROMPT_VIDEO.md. Ne modifie aucun fichier du …",
+      "promptFramed": true,
+      "lastProgressAt": 1798396818675,
+      "tokens": 136135,
+      "toolCalls": 14,
+      "durationMs": 119425,
+      "resultPreview": "{\"resume\":\"Avis des deux spectateurs simulés (un jugement, pas une mesure).\\n\\nNOTE : 71/100 avec le nouveau plan et la vraie voix ivoirienne. 66 sans cette voix. 60 pour l'ancien plan du dossier, donc sous 65 : ne pas le tourner tel quel.\\n\\nJE CLIQUE ? Léa : oui, avec « MADE IN ABIDJAN » sur un dictionnaire ; non, avec « S'ENJAILLER » seul. Serge : oui, si on parle d'une invention ; non, avec « …"
+    }
+  ],
+  "totalTokens": 747712,
+  "totalToolCalls": 136
+}

@@ -1,0 +1,2498 @@
+{
+ "accent": [
+  255,
+  210,
+  63
+ ],
+ "fond": [
+  12,
+  80,
+  100
+ ],
+ "rendu": {
+  "sat": 1.05,
+  "con": 1.03,
+  "bri": 1.0
+ },
+ "vignette": 60,
+ "grain": 0.015,
+ "fondu": 0.2,
+ "musique": {
+  "serie": 2,
+  "plan": [
+   [
+    0,
+    "tension"
+   ],
+   [
+    "s12",
+    "enquete"
+   ],
+   [
+    "s33",
+    "tension"
+   ],
+   [
+    "s36",
+    "enquete"
+   ],
+   [
+    "s60",
+    "tension"
+   ],
+   [
+    "s89",
+    "enquete"
+   ],
+   [
+    "s143",
+    "tension"
+   ],
+   [
+    "s155",
+    "enquete"
+   ],
+   [
+    "s181",
+    "enquete"
+   ],
+   [
+    "s194",
+    "conclusion"
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "start": "s0",
+   "type": "video",
+   "src": "assets/a_ouverture.mp4",
+   "elements": []
+  },
+  {
+   "start": "s1/w:caché",
+   "type": "doc",
+   "src": "assets/d_swan50.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.15,
+   "entourer": "s1/w:caché+0.35",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s1/w:caché+0.35",
+     "text": "« Le 50, c’est le Rialto, à Venise »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : 99% Invisible, épisode 458"
+    }
+   ]
+  },
+  {
+   "start": "s2",
+   "type": "photo",
+   "src": "assets/p_carte.jpg",
+   "zoom": [
+    1.15,
+    1.35
+   ],
+   "centre": [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.5,
+     0.42
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Le Rialto, carte postale ancienne · Rijksmuseum"
+    }
+   ]
+  },
+  {
+   "start": "s3",
+   "type": "video",
+   "src": "assets/a_refaire.mp4",
+   "elements": []
+  },
+  {
+   "start": "s4",
+   "type": "video",
+   "src": "assets/a_question.mp4",
+   "elements": []
+  },
+  {
+   "start": "s5",
+   "type": "video",
+   "src": "assets/a_cinq.mp4",
+   "elements": []
+  },
+  {
+   "start": "s7",
+   "type": "doc",
+   "src": "assets/d_kitsch_titre.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : 99% Invisible, « Fact Follows Fiction »"
+    }
+   ]
+  },
+  {
+   "start": "s9",
+   "type": "doc",
+   "src": "assets/d_euronews.png",
+   "largeur": 960,
+   "hauteur": 960,
+   "dy": -20,
+   "dy_hl": -85,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Euronews, 27 juillet 2026"
+    }
+   ]
+  },
+  {
+   "start": "s10",
+   "type": "video",
+   "src": "assets/a_sept_a.mp4",
+   "elements": []
+  },
+  {
+   "start": "s12",
+   "type": "video",
+   "src": "assets/a_billet.mp4",
+   "elements": []
+  },
+  {
+   "start": "s17",
+   "type": "doc",
+   "src": "assets/d_bce.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.15,
+   "entourer": "s17/w:aucun",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Banque centrale européenne"
+    }
+   ]
+  },
+  {
+   "start": "s18",
+   "type": "doc",
+   "src": "assets/d_sens.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.15,
+   "entourer": "s19",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s19",
+     "text": "Des ponts pour relier les peuples d’Europe",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Euronews, 27 juillet 2026"
+    }
+   ]
+  },
+  {
+   "start": "s20",
+   "type": "video",
+   "src": "assets/m4457.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s20/w:vrai",
+     "text": "un VRAI pont ?",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s21",
+   "type": "photo",
+   "src": "assets/p_pontneuf.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.25,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s21/w:milliers",
+     "text": "DES MILLIERS !",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 170,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Le Pont-Neuf, Charles Meryon, 1853 · The Met"
+    }
+   ]
+  },
+  {
+   "start": "s22",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s22+0.05",
+     "pos": [
+      560,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s23",
+     "pos": [
+      1340,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "texte",
+     "at": "s22",
+     "text": "Lou",
+     "pos": [
+      560,
+      150
+     ],
+     "size": 70,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s23",
+     "text": "Globi",
+     "pos": [
+      1340,
+      300
+     ],
+     "size": 70,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s24",
+   "type": "photo",
+   "src": "assets/p_carte2.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.35,
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s24/w:enquête",
+     "text": "L’ENQUÊTE",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 210,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Le Rialto, carte postale ancienne · Rijksmuseum"
+    }
+   ]
+  },
+  {
+   "start": "s25",
+   "type": "photo",
+   "src": "assets/p_europe.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "bandeau",
+     "at": "s25+0.1",
+     "kicker": "Décembre 1996",
+     "title": "Le concours de la future monnaie"
+    },
+    {
+     "type": "source",
+     "text": "Carte satirique de l’Europe, 1870 · Rijksmuseum"
+    }
+   ]
+  },
+  {
+   "start": "s27",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "etapes",
+     "at": "s27",
+     "y": 330,
+     "items": [
+      {
+       "text": "44 projets",
+       "at": "s27+0.05",
+       "n": "1"
+      },
+      {
+       "text": "1 gagnant",
+       "at": "s28/w:gagnant",
+       "n": "2"
+      },
+      {
+       "text": "7 billets, 7 ponts",
+       "at": "s28/w:sept",
+       "n": "3"
+      },
+      {
+       "text": "0 vrai pont… normalement",
+       "at": "s29/w:sept",
+       "n": "4"
+      }
+     ]
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s27+0.1",
+     "pos": [
+      1560,
+      900
+     ],
+     "hauteur": 480,
+     "phase": 1.3
+    }
+   ]
+  },
+  {
+   "start": "s30",
+   "type": "doc",
+   "src": "assets/d_sondage.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s31",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s31",
+     "text": "1 896 personnes interrogées",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Banque centrale européenne, livret sur la création des billets"
+    }
+   ]
+  },
+  {
+   "start": "s32",
+   "type": "video",
+   "src": "assets/m5015.mp4",
+   "assombrir": 0.25,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s32",
+     "text": "TOUT VA BIEN ?",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 170,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s33",
+   "type": "video",
+   "src": "assets/m4135.mp4",
+   "assombrir": 0.35,
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s33/w:non",
+     "text": "NON.",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 260,
+     "color": "rouge",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s34",
+   "type": "photo",
+   "src": "assets/p_pontlevis.jpg",
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.35,
+     0.55
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s35/w:passionné",
+     "text": "UN PASSIONNÉ",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 160,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Pont-levis à Noorden, Jan Hendrik Weissenbruch · Rijksmuseum"
+    }
+   ]
+  },
+  {
+   "start": "s36",
+   "type": "doc",
+   "src": "assets/d_mag.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.15,
+   "entourer": "s37/w:magazine",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s37/w:magazine",
+     "text": "Rédacteur en chef d’un magazine sur les ponts",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : 99% Invisible, épisode 458"
+    }
+   ]
+  },
+  {
+   "start": "s39",
+   "type": "photo",
+   "src": "assets/p_forth.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s39/w:ravi",
+     "text": "IL EST RAVI",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 150,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Pont du Forth, Écosse, vers 1890 · The Met"
+    }
+   ]
+  },
+  {
+   "start": "s40",
+   "type": "video",
+   "src": "assets/m21594.mp4",
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s41/w:cinq",
+     "text": "LE 500 €",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 220,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s42",
+   "type": "photo",
+   "src": "assets/p_ouilly.jpg",
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s42/w:vu",
+     "text": "DÉJÀ VU",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 160,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s44",
+     "text": "EN FRANCE !",
+     "pos": [
+      960,
+      640
+     ],
+     "size": 180,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Pont d’Ouilly, 1850 · The Met"
+    }
+   ]
+  },
+  {
+   "start": "s46",
+   "type": "video",
+   "src": "assets/a_jeu.mp4",
+   "elements": []
+  },
+  {
+   "start": "s54",
+   "type": "video",
+   "src": "assets/m1590.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s54/w:fax",
+     "text": "PAR FAX",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 150,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s55",
+   "type": "doc",
+   "src": "assets/d_monpont.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.15,
+   "entourer": "s55/w:pont",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s55/w:pont",
+     "text": "« C’est mon pont, je le reconnais ! »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : 99% Invisible, épisode 458"
+    }
+   ]
+  },
+  {
+   "start": "s57",
+   "type": "photo",
+   "src": "assets/p_hunger.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.4,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s57/w:tribunal",
+     "text": "PRÊT À LE JURER",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 150,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s57/w:tribunal+0.3",
+     "text": "devant un tribunal",
+     "pos": [
+      960,
+      700
+     ],
+     "size": 90,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Pont de Hungerford, Londres, vers 1845 · The Met"
+    }
+   ]
+  },
+  {
+   "start": "s58",
+   "type": "video",
+   "src": "assets/m1590.mp4",
+   "assombrir": 0.35,
+   "debut": 8,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s58",
+     "text": "UN FAUX PONT… VRAI",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 130,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s59",
+     "text": "ET LES AUTRES ?",
+     "pos": [
+      960,
+      620
+     ],
+     "size": 170,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s60",
+   "type": "video",
+   "src": "assets/m21594.mp4",
+   "debut": 6,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s60/w:livres",
+     "text": "il cherche…",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 110,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s61",
+   "type": "photo",
+   "src": "assets/p_carte.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s61/w:Rialto",
+     "text": "LE RIALTO",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 170,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Le Rialto, carte postale ancienne · Rijksmuseum"
+    }
+   ]
+  },
+  {
+   "start": "s62",
+   "type": "video",
+   "src": "assets/m4470.mp4",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s63",
+   "type": "photo",
+   "src": "assets/p_canaletto.jpg",
+   "zoom": [
+    1.0,
+    1.7
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.33,
+     0.6
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s63/w:personne",
+     "text": "PERSONNE NE L’A VU",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 140,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Le Grand Canal et le Rialto · Rijksmuseum"
+    }
+   ]
+  },
+  {
+   "start": "s65",
+   "type": "video",
+   "src": "assets/a_rialto.mp4",
+   "impact": true,
+   "elements": []
+  },
+  {
+   "start": "s71",
+   "type": "video",
+   "src": "assets/a_tombent.mp4",
+   "elements": []
+  },
+  {
+   "start": "s73",
+   "type": "photo",
+   "src": "assets/p_segovie.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s73/w:dix",
+     "text": "10 € : SÉGOVIE",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 150,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Aqueduc de Ségovie, photo du XIXe siècle · Rijksmuseum"
+    }
+   ]
+  },
+  {
+   "start": "s74",
+   "type": "photo",
+   "src": "assets/p_hokusai.jpg",
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.5
+    ]
+   ],
+   "assombrir": 0.22,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s74/w:cinq",
+     "text": "LE 5 €…",
+     "pos": [
+      420,
+      170
+     ],
+     "size": 130,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s76",
+     "text": "UN PONT DE BATEAUX",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 140,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Pont de bateaux de Sano, Hokusai, vers 1830 · The Met"
+    }
+   ]
+  },
+  {
+   "start": "s77",
+   "type": "photo",
+   "src": "assets/p_burke.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s77/w:beaucoup",
+     "text": "Khairabad, vers 1879",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 90,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Pont de bateaux de Khairabad, John Burke, vers 1879 · Cleveland Museum of Art"
+    }
+   ]
+  },
+  {
+   "start": "s78",
+   "type": "photo",
+   "src": "assets/p_cologne.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s78/w:Cologne",
+     "text": "COLOGNE",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 150,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Pont de bateaux à Cologne · Rijksmuseum"
+    }
+   ]
+  },
+  {
+   "start": "s79",
+   "type": "doc",
+   "src": "assets/d_inde.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.15,
+   "entourer": "s79/w:gravure",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s79/w:gravure",
+     "text": "« la gravure d’une construction ancienne, en Inde »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : 99% Invisible, épisode 458"
+    }
+   ]
+  },
+  {
+   "start": "s80",
+   "type": "video",
+   "src": "assets/a_inde.mp4",
+   "elements": []
+  },
+  {
+   "start": "s83",
+   "type": "video",
+   "src": "assets/a_mystere.mp4",
+   "elements": []
+  },
+  {
+   "start": "s89",
+   "type": "video",
+   "src": "assets/m4135.mp4",
+   "assombrir": 0.3,
+   "debut": 8.8,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s89/w:télévision",
+     "text": "À LA TÉLÉ",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 190,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "D’après : 99% Invisible, épisode 458"
+    }
+   ]
+  },
+  {
+   "start": "s90",
+   "type": "video",
+   "src": "assets/m41192.mp4",
+   "assombrir": 0.4,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s90/w:première",
+     "text": "PREMIÈRE PAGE",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 160,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s91/w:Finlande",
+     "text": "Finlande… Brésil !",
+     "pos": [
+      960,
+      640
+     ],
+     "size": 130,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Image d’illustration · D’après : 99% Invisible, épisode 458"
+    }
+   ]
+  },
+  {
+   "start": "s92",
+   "type": "photo",
+   "src": "assets/p_beaunant.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.5,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s93/w:ponts",
+     "text": "« Je croyais que ces ponts",
+     "pos": [
+      960,
+      400
+     ],
+     "size": 96,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s93/w:assez",
+     "text": "étaient assez ordinaires. »",
+     "pos": [
+      960,
+      520
+     ],
+     "size": 96,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s94",
+     "text": "« Apparemment, non. »",
+     "pos": [
+      960,
+      690
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "D’après : 99% Invisible, épisode 458"
+    },
+    {
+     "type": "source",
+     "text": "Aqueduc romain de Beaunant, vers 1857 · Cleveland Museum of Art"
+    }
+   ]
+  },
+  {
+   "start": "s95",
+   "type": "photo",
+   "src": "assets/p_caserta.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s95/w:reprendre",
+     "text": "TOUT REPRENDRE",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 150,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "L’aqueduc de Caserte, 1789 · Cleveland Museum of Art"
+    }
+   ]
+  },
+  {
+   "start": "s97",
+   "type": "photo",
+   "src": "assets/p_segovie2.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s97/w:nimporte",
+     "text": "pas n’importe comment",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Aqueduc de Ségovie, vers 1545 · The Met"
+    }
+   ]
+  },
+  {
+   "start": "s98",
+   "type": "doc",
+   "src": "assets/d_livret_ponts.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.15,
+   "entourer": "s99",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Banque centrale européenne, livret sur la création des billets"
+    }
+   ]
+  },
+  {
+   "start": "s100",
+   "type": "doc",
+   "src": "assets/d_livret_poids.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.15,
+   "entourer": "s100/w:supporter",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Banque centrale européenne, livret sur la création des billets"
+    }
+   ]
+  },
+  {
+   "start": "s101",
+   "type": "photo",
+   "src": "assets/p_forth.jpg",
+   "zoom": [
+    1.4,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.35,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s101/w:ingénieurs",
+     "text": "DES INGÉNIEURS",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 140,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s103",
+     "text": "pour des ponts qui n’existent pas !",
+     "pos": [
+      960,
+      640
+     ],
+     "size": 100,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "D’après : 99% Invisible, épisode 458"
+    },
+    {
+     "type": "source",
+     "text": "Pont du Forth, Écosse, vers 1890 · The Met"
+    }
+   ]
+  },
+  {
+   "start": "s104",
+   "type": "video",
+   "src": "assets/a_repare.mp4",
+   "elements": []
+  },
+  {
+   "start": "s107",
+   "type": "video",
+   "src": "assets/a_code.mp4",
+   "elements": []
+  },
+  {
+   "start": "s117",
+   "type": "video",
+   "src": "assets/a_quiz.mp4",
+   "elements": []
+  },
+  {
+   "start": "s126",
+   "type": "video",
+   "src": "assets/m4470.mp4",
+   "debut": 10,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s127/w:mal",
+     "text": "Pourquoi tant de mal ?",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 110,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s128",
+   "type": "photo",
+   "src": "assets/p_rialtov.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s129",
+     "text": "OÙ EST LE PROBLÈME ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 140,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Le Rialto, photo du XIXe siècle · Rijksmuseum"
+    }
+   ]
+  },
+  {
+   "start": "s130",
+   "type": "video",
+   "src": "assets/a_jaloux.mp4",
+   "elements": []
+  },
+  {
+   "start": "s141",
+   "type": "doc",
+   "src": "assets/d_pieces.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.15,
+   "entourer": "s141/w:commun",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Banque centrale européenne, livret sur la création des billets"
+    }
+   ]
+  },
+  {
+   "start": "s141/w:choisi",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s141/w:choisi+0.05",
+     "kicker": "L’astuce des pièces",
+     "title": "Pièce ou billet ?",
+     "hauteur": 210,
+     "y": 460,
+     "taille": 54,
+     "premiere": 0.22,
+     "colonnes": [
+      "",
+      "Un côté",
+      "L’autre côté"
+     ],
+     "lignes": [
+      {
+       "at": "s141/w:choisi+0.1",
+       "cells": [
+        "Une pièce",
+        "le même partout",
+        "choisi par le pays"
+       ]
+      },
+      {
+       "at": "s142",
+       "cells": [
+        "Un billet",
+        "le même partout",
+        "le même partout"
+       ],
+       "fort": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s143",
+   "type": "photo",
+   "src": "assets/p_reine.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.35,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s143/w:piège",
+     "text": "UN PIÈGE PRÉVU",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 160,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "L’Europe en reine, carte ancienne · Rijksmuseum"
+    }
+   ]
+  },
+  {
+   "start": "s144",
+   "type": "doc",
+   "src": "assets/d_jury_titre.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.25,
+   "impact": true,
+   "entourer": "s145/w:confidentiel",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s145/w:confidentiel",
+     "text": "Rapport du jury, 26 septembre 1996",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Banque centrale européenne (Institut monétaire européen)"
+    }
+   ]
+  },
+  {
+   "start": "s146",
+   "type": "doc",
+   "src": "assets/d_jury.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.25,
+   "entourer": "s146/w:préjugé",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s146/w:préjugé",
+     "text": "« éviter tout préjugé national »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Banque centrale européenne, rapport du jury"
+    }
+   ]
+  },
+  {
+   "start": "s147",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "etapes",
+     "at": "s147",
+     "y": 400,
+     "items": [
+      {
+       "text": "Pas de héros",
+       "at": "s147+0.05",
+       "n": "1"
+      },
+      {
+       "text": "Pas de symbole",
+       "at": "s148",
+       "n": "2"
+      },
+      {
+       "text": "Pas de monument d’un pays",
+       "at": "s149",
+       "n": "3"
+      }
+     ]
+    },
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s147+0.05",
+     "pos": [
+      1560,
+      1090
+     ],
+     "hauteur": 820,
+     "parle": true
+    }
+   ]
+  },
+  {
+   "start": "s150",
+   "type": "photo",
+   "src": "assets/p_carte2.jpg",
+   "zoom": [
+    1.5,
+    1.65
+   ],
+   "centre": [
+    [
+     0.5,
+     0.4
+    ],
+    [
+     0.5,
+     0.4
+    ]
+   ],
+   "assombrir": 0.4,
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s150",
+     "text": "VOILÀ LA RÉPONSE",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 180,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Le Rialto, carte postale ancienne · Rijksmuseum"
+    }
+   ]
+  },
+  {
+   "start": "s151",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s151+0.05",
+     "kicker": "La réponse",
+     "title": "Pourquoi de faux ponts ?",
+     "hauteur": 210,
+     "y": 460,
+     "taille": 66,
+     "premiere": 0.3,
+     "colonnes": [
+      "",
+      "Son adresse",
+      "Il est à…"
+     ],
+     "lignes": [
+      {
+       "at": "s151+0.2",
+       "cells": [
+        "Un vrai pont",
+        "dans un pays",
+        "ce pays"
+       ]
+      },
+      {
+       "at": "s153",
+       "cells": [
+        "Un faux pont",
+        "nulle part",
+        "tout le monde !"
+       ],
+       "fort": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s155",
+   "type": "video",
+   "src": "assets/m4691.mp4",
+   "assombrir": 0.35,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s155/w:sarrêter",
+     "text": "FIN ?",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 220,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s156",
+   "type": "video",
+   "src": "assets/a_spij.mp4",
+   "elements": []
+  },
+  {
+   "start": "s158",
+   "type": "doc",
+   "src": "assets/d_blague.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.15,
+   "entourer": "s158/w:blague",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s158/w:blague",
+     "text": "« une blague de graphiste »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Binnenlands Bestuur (Pays-Bas)"
+    }
+   ]
+  },
+  {
+   "start": "s159",
+   "type": "video",
+   "src": "assets/m4015.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s159/w:quartier",
+     "text": "un quartier entouré d’eau",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s160",
+   "type": "doc",
+   "src": "assets/d_sept.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.25,
+   "impact": true,
+   "entourer": "s161",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s161",
+     "text": "« sept ponts étaient prévus »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Binnenlands Bestuur (Pays-Bas)"
+    }
+   ]
+  },
+  {
+   "start": "s162",
+   "type": "doc",
+   "src": "assets/d_accord.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.25,
+   "entourer": "s163/w:oppose",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s163/w:oppose",
+     "text": "« Ils n’avaient pas d’objection »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Binnenlands Bestuur (Pays-Bas)"
+    }
+   ]
+  },
+  {
+   "start": "s164",
+   "type": "doc",
+   "src": "assets/d_dates.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s164/w:deux",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s164/w:deux",
+     "text": "De 2011 à 2013",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (en anglais)"
+    }
+   ]
+  },
+  {
+   "start": "s165",
+   "type": "video",
+   "src": "assets/a_sept_b.mp4",
+   "impact": true,
+   "elements": []
+  },
+  {
+   "start": "s169",
+   "type": "doc",
+   "src": "assets/d_pont5.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s169",
+     "text": "Le 5 : décoré d’un seul côté",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (en anglais) · photos : ScWikiSc, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s170",
+   "type": "doc",
+   "src": "assets/d_cote.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.15,
+   "entourer": "s170/w:seul",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s170/w:seul",
+     "text": "« un seul côté représente le billet »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (en anglais)"
+    }
+   ]
+  },
+  {
+   "start": "s171",
+   "type": "doc",
+   "src": "assets/d_pont20.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s171",
+     "text": "Comme au cinéma !",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (en anglais) · photos : ScWikiSc, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s172",
+   "type": "doc",
+   "src": "assets/d_kitsch.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.15,
+   "entourer": "s172/w:drôle",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s172/w:drôle",
+     "text": "Kalina s’est dit amusé",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : 99% Invisible, « Fact Follows Fiction »"
+    }
+   ]
+  },
+  {
+   "start": "s174",
+   "type": "doc",
+   "src": "assets/d_pont100.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s174",
+     "text": "… et un peu kitsch !",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia (en anglais) · photos : ScWikiSc, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s175",
+   "type": "doc",
+   "src": "assets/d_budget.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s175/w:coûté",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s175/w:coûté",
+     "text": "« pas plus cher que le budget prévu »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Binnenlands Bestuur (Pays-Bas)"
+    }
+   ]
+  },
+  {
+   "start": "s176",
+   "type": "video",
+   "src": "assets/m43605.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s176/w:fallait",
+     "text": "il en fallait déjà !",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s177",
+   "type": "video",
+   "src": "assets/a_meme.mp4",
+   "elements": []
+  },
+  {
+   "start": "s181",
+   "type": "video",
+   "src": "assets/m2560.mp4",
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s181/w:fini",
+     "text": "PAS FINI !",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 170,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s182",
+   "type": "doc",
+   "src": "assets/d_2030_titre.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Banque centrale européenne, 14 décembre 2026"
+    }
+   ]
+  },
+  {
+   "start": "s183",
+   "type": "doc",
+   "src": "assets/d_millions.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.15,
+   "entourer": "s183/w:dix",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Banque centrale européenne, 14 décembre 2026"
+    }
+   ]
+  },
+  {
+   "start": "s184",
+   "type": "photo",
+   "src": "assets/p_grue.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Martin-pêcheur · Rijksmuseum"
+    }
+   ]
+  },
+  {
+   "start": "s185",
+   "type": "doc",
+   "src": "assets/d_oiseaux.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.25,
+   "entourer": "s185/w:fleuves",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Banque centrale européenne, 14 décembre 2026"
+    }
+   ]
+  },
+  {
+   "start": "s186",
+   "type": "photo",
+   "src": "assets/p_martin.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s186/w:dix",
+     "text": "10 000 F CFA",
+     "pos": [
+      560,
+      865
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Martin-pêcheur · Rijksmuseum"
+    }
+   ]
+  },
+  {
+   "start": "s187",
+   "type": "doc",
+   "src": "assets/d_touraco.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.25,
+   "entourer": "s187/w:deux",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s187/w:deux",
+     "text": "Des touracos !",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : BCEAO"
+    }
+   ]
+  },
+  {
+   "start": "s188",
+   "type": "doc",
+   "src": "assets/d_batiments.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.15,
+   "entourer": "s188/w:vrais",
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s188/w:vrais",
+     "text": "« des bâtiments réels »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : WhiteMAD"
+    }
+   ]
+  },
+  {
+   "start": "s190",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s190+0.05",
+     "kicker": "Au dos des prochains billets",
+     "title": "De vrais bâtiments, mais à tous",
+     "hauteur": 210,
+     "y": 460,
+     "taille": 62,
+     "premiere": 0.34,
+     "colonnes": [
+      "",
+      "Où ?",
+      "À qui ?"
+     ],
+     "lignes": [
+      {
+       "at": "s190+0.1",
+       "cells": [
+        "Parlement",
+        "Strasbourg",
+        "à toute l’Europe"
+       ]
+      },
+      {
+       "at": "s190/w:Banque",
+       "cells": [
+        "Banque centrale",
+        "Francfort",
+        "à toute l’Europe"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "D’après : WhiteMAD"
+    }
+   ]
+  },
+  {
+   "start": "s192",
+   "type": "doc",
+   "src": "assets/d_2030.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.15,
+   "entourer": "s192/w:début",
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Banque centrale européenne, 14 décembre 2026"
+    }
+   ]
+  },
+  {
+   "start": "s193",
+   "type": "video",
+   "src": "assets/m2560.mp4",
+   "debut": 8,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s193/w:garderont",
+     "text": "Ils gardent leur valeur",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s194",
+   "type": "video",
+   "src": "assets/a_fin.mp4",
+   "elements": []
+  },
+  {
+   "start": "s199",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s199+0.02",
+     "pos": [
+      560,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s199+0.1",
+     "pos": [
+      1340,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "texte",
+     "at": "s199/w:pont",
+     "text": "Ton pont sur un billet ?",
+     "pos": [
+      960,
+      130
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s200",
+     "text": "Dis-le-moi en commentaire !",
+     "pos": [
+      1290,
+      985
+     ],
+     "size": 76,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  }
+ ]
+}

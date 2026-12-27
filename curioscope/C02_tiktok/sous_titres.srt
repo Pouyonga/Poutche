@@ -1,0 +1,447 @@
+1
+00:00:00,577 --> 00:00:03,996
+Ouvre un magasin d'applications en Chine, et cherche TikTok.
+
+2
+00:00:04,038 --> 00:00:05,342
+Tu ne le trouveras pas.
+
+3
+00:00:05,461 --> 00:00:09,187
+C'est quand même étrange : TikTok vient d'une entreprise chinoise.
+
+4
+00:00:09,230 --> 00:00:11,072
+Alors pourquoi les Chinois ne l'ont pas ?
+
+5
+00:00:11,199 --> 00:00:12,503
+Parce qu'ils en ont un autre.
+
+6
+00:00:12,737 --> 00:00:13,426
+Un jumeau.
+
+7
+00:00:13,738 --> 00:00:15,657
+Il lui ressemble beaucoup…
+
+8
+00:00:15,661 --> 00:00:18,118
+mais il ne suit pas du tout les mêmes règles.
+
+9
+00:00:18,194 --> 00:00:21,040
+Pour les plus jeunes, il se ferme à vingt-deux heures.
+
+10
+00:00:21,040 --> 00:00:23,190
+Et certaines recherches y sont bloquées.
+
+11
+00:00:23,257 --> 00:00:26,180
+Tu vas même découvrir que depuis cette année, il existe un
+
+12
+00:00:26,180 --> 00:00:27,603
+troisième TikTok.
+
+13
+00:00:27,603 --> 00:00:29,638
+Et il n'est pas là où tu l'attends.
+
+14
+00:00:29,944 --> 00:00:31,017
+Moi, c'est Lou.
+
+15
+00:00:31,175 --> 00:00:32,479
+Lui, c'est Globi.
+
+16
+00:00:32,637 --> 00:00:34,402
+On passe de l'autre côté de l'écran !
+
+17
+00:00:34,863 --> 00:00:37,363
+On remonte en septembre 2016.
+
+18
+00:00:37,363 --> 00:00:41,094
+À Pékin, une jeune entreprise, ByteDance, lance une application
+
+19
+00:00:41,094 --> 00:00:42,402
+de vidéos courtes.
+
+20
+00:00:42,402 --> 00:00:44,090
+Son nom : Douyin.
+
+21
+00:00:44,218 --> 00:00:47,603
+En un an, elle atteint cent millions d'utilisateurs.
+
+22
+00:00:47,603 --> 00:00:50,218
+Mais son fondateur regarde déjà plus loin.
+
+23
+00:00:50,218 --> 00:00:53,445
+Il fait un calcul tout simple : la Chine, c'est seulement un
+
+24
+00:00:53,449 --> 00:00:55,445
+cinquième des internautes du monde.
+
+25
+00:00:55,558 --> 00:00:58,246
+Pour aller chercher les quatre autres, il lance une deuxième
+
+26
+00:00:58,404 --> 00:01:01,596
+application, en 2017, réservée à l'étranger.
+
+27
+00:01:01,596 --> 00:01:03,058
+Celle-là, tu la connais.
+
+28
+00:01:03,058 --> 00:01:04,169
+C'est TikTok.
+
+29
+00:01:04,429 --> 00:01:07,963
+Eh oui : c'est Douyin l'aîné, et TikTok le petit frère.
+
+30
+00:01:08,275 --> 00:01:10,621
+Les deux partagent une bonne partie de leur code…
+
+31
+00:01:10,621 --> 00:01:13,579
+mais ce sont deux applications complètement séparées.
+
+32
+00:01:13,708 --> 00:01:17,169
+Donc si tu publies une vidéo sur TikTok, une Chinoise qui ouvre
+
+33
+00:01:17,169 --> 00:01:19,396
+Douyin ne tombera pas sur ton compte.
+
+34
+00:01:19,477 --> 00:01:21,704
+Deux applications, deux mondes.
+
+35
+00:01:22,168 --> 00:01:25,130
+Mais pourquoi ne pas avoir fait une seule application pour tout
+
+36
+00:01:25,130 --> 00:01:25,934
+le monde ?
+
+37
+00:01:25,938 --> 00:01:29,472
+On entend souvent : parce que la Chine a interdit TikTok.
+
+38
+00:01:29,553 --> 00:01:30,630
+Eh bien…
+
+39
+00:01:30,630 --> 00:01:31,857
+ce n'est pas prouvé.
+
+40
+00:01:31,976 --> 00:01:35,361
+Le site de vérification Snopes a cherché : aucune preuve
+
+41
+00:01:35,361 --> 00:01:37,049
+officielle d'une interdiction.
+
+42
+00:01:37,207 --> 00:01:41,053
+TikTok, de son côté, l'écrit noir sur blanc : son application
+
+43
+00:01:41,053 --> 00:01:43,434
+n'est pas disponible en Chine continentale.
+
+44
+00:01:43,614 --> 00:01:45,687
+La vraie explication, c'est la loi.
+
+45
+00:01:45,999 --> 00:01:48,999
+En Chine, une application est responsable de tout ce que
+
+46
+00:01:48,999 --> 00:01:50,457
+publient ses utilisateurs.
+
+47
+00:01:50,691 --> 00:01:54,380
+Elle doit donc filtrer, et retirer ce que le pouvoir interdit.
+
+48
+00:01:54,501 --> 00:01:59,651
+YouTube, Instagram, WhatsApp, Snapchat : là-bas, tous sont bloqués.
+
+49
+00:01:59,762 --> 00:02:02,873
+Imagine une seule application pour toute la planète.
+
+50
+00:02:02,915 --> 00:02:05,762
+Il aurait fallu choisir : les règles chinoises pour tout le
+
+51
+00:02:05,762 --> 00:02:08,296
+monde, ou la porte fermée en Chine.
+
+52
+00:02:08,377 --> 00:02:11,219
+Avec deux applications, plus besoin de choisir.
+
+53
+00:02:11,400 --> 00:02:12,862
+Et ça se vérifie.
+
+54
+00:02:12,862 --> 00:02:15,746
+Des chercheurs de l'université de Toronto ont tapé les mêmes
+
+55
+00:02:15,746 --> 00:02:18,054
+mots politiques dans les deux applications.
+
+56
+00:02:18,054 --> 00:02:19,836
+Douyin en bloquait une partie.
+
+57
+00:02:19,836 --> 00:02:20,682
+TikTok ?
+
+58
+00:02:20,682 --> 00:02:22,396
+Aucun de ceux qu'ils ont testés.
+
+59
+00:02:22,850 --> 00:02:26,769
+Mais la différence la plus étonnante, elle concerne les enfants.
+
+60
+00:02:26,850 --> 00:02:30,077
+Imagine : tu as treize ans, et tu habites à Shanghai.
+
+61
+00:02:30,195 --> 00:02:33,961
+Sur Douyin, avant quatorze ans, le mode jeunesse est obligatoire.
+
+62
+00:02:33,964 --> 00:02:36,272
+Tu as droit à quarante minutes par jour.
+
+63
+00:02:36,272 --> 00:02:38,730
+Et de vingt-deux heures à six heures du matin…
+
+64
+00:02:38,734 --> 00:02:39,653
+écran noir.
+
+65
+00:02:39,920 --> 00:02:41,536
+Même les vidéos changent.
+
+66
+00:02:41,536 --> 00:02:45,189
+Des expériences scientifiques, des expositions, de l'histoire,
+
+67
+00:02:45,189 --> 00:02:46,766
+de beaux paysages.
+
+68
+00:02:46,766 --> 00:02:49,378
+Les vidéos de farces, elles, sont écartées.
+
+69
+00:02:49,549 --> 00:02:50,814
+Et de ton côté ?
+
+70
+00:02:50,934 --> 00:02:54,357
+Sur TikTok, entre treize et dix-sept ans, la limite est réglée
+
+71
+00:02:54,357 --> 00:02:55,472
+sur une heure.
+
+72
+00:02:55,472 --> 00:02:58,468
+Mais c'est un simple réglage : tu peux l'enlever quand tu veux.
+
+73
+00:02:58,651 --> 00:03:01,920
+En Chine, la règle a quand même une faille : elle vise les
+
+74
+00:03:01,920 --> 00:03:05,032
+comptes enregistrés avec le vrai nom et le vrai âge.
+
+75
+00:03:05,112 --> 00:03:07,955
+Avec le téléphone des parents, c'est une autre histoire.
+
+76
+00:03:08,417 --> 00:03:11,982
+De là est née une théorie que tu as peut-être déjà entendue :
+
+77
+00:03:11,982 --> 00:03:14,994
+la Chine garderait les épinards pour ses enfants, et enverrait
+
+78
+00:03:14,994 --> 00:03:16,337
+l'opium aux nôtres.
+
+79
+00:03:16,494 --> 00:03:19,721
+L'image vient de Tristan Harris, un ancien de Google.
+
+80
+00:03:19,832 --> 00:03:21,212
+Elle marque les esprits.
+
+81
+00:03:21,524 --> 00:03:24,755
+Mais la revue technologique du MIT n'y voit pas de complot.
+
+82
+00:03:24,755 --> 00:03:28,062
+Son explication : sans la pression du gouvernement chinois,
+
+83
+00:03:28,062 --> 00:03:30,905
+Douyin ressemblerait sans doute beaucoup à TikTok.
+
+84
+00:03:31,020 --> 00:03:34,132
+Autrement dit, ce n'est pas l'application qui est plus sage.
+
+85
+00:03:34,174 --> 00:03:36,016
+C'est l'État qui tient la télécommande.
+
+86
+00:03:36,251 --> 00:03:37,636
+Pour les enfants…
+
+87
+00:03:37,636 --> 00:03:39,016
+et pour les adultes.
+
+88
+00:03:39,481 --> 00:03:41,400
+D'ailleurs, regarde Hong Kong.
+
+89
+00:03:41,481 --> 00:03:44,246
+En juillet 2020, la Chine y impose une loi sur la
+
+90
+00:03:44,250 --> 00:03:45,762
+sécurité nationale.
+
+91
+00:03:45,762 --> 00:03:48,092
+Aussitôt, TikTok annonce qu'il s'en va.
+
+92
+00:03:48,352 --> 00:03:50,301
+Et le troisième TikTok, alors ?
+
+93
+00:03:50,301 --> 00:03:51,313
+Il est…
+
+94
+00:03:51,313 --> 00:03:52,194
+aux États-Unis.
+
+95
+00:03:52,506 --> 00:03:55,275
+Washington avait peur que la Chine mette la main sur les
+
+96
+00:03:55,275 --> 00:03:56,579
+données des Américains.
+
+97
+00:03:56,702 --> 00:04:00,163
+Résultat : en janvier 2026, le TikTok américain
+
+98
+00:04:00,163 --> 00:04:03,698
+passe à une nouvelle société, contrôlée en majorité par des Américains.
+
+99
+00:04:04,010 --> 00:04:06,587
+ByteDance n'en garde même pas vingt pour cent.
+
+100
+00:04:06,587 --> 00:04:09,929
+Et l'algorithme est réentraîné avec les données des Américains.
+
+101
+00:04:10,099 --> 00:04:11,791
+Un TikTok pour la Chine.
+
+102
+00:04:11,791 --> 00:04:13,214
+Un pour les États-Unis.
+
+103
+00:04:13,214 --> 00:04:14,095
+Et le tien.
+
+104
+00:04:14,469 --> 00:04:17,696
+Alors, pourquoi les Chinois n'ont pas le même TikTok que toi ?
+
+105
+00:04:17,777 --> 00:04:21,085
+Parce qu'une vidéo peut faire le tour du monde en une seconde…
+
+106
+00:04:21,085 --> 00:04:23,773
+mais que les lois, elles, s'arrêtent aux frontières.
+
+107
+00:04:24,044 --> 00:04:25,502
+Et toi, tu en penses quoi ?
+
+108
+00:04:25,737 --> 00:04:28,813
+Quarante minutes par jour avant quatorze ans : bonne idée, ou
+
+109
+00:04:28,813 --> 00:04:29,916
+trop sévère ?
+
+110
+00:04:29,916 --> 00:04:31,194
+Dis-le-moi en commentaire.
+
+111
+00:04:31,362 --> 00:04:34,362
+La prochaine fois, on remonte le temps : pourquoi l'année
+
+112
+00:04:34,362 --> 00:04:36,128
+commence-t-elle un premier janvier ?

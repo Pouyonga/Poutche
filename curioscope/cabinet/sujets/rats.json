@@ -1,0 +1,209 @@
+{
+ "cle": "rats",
+ "titre": "Plus grand que la France et sans rats : pourquoi ?",
+ "verdict": "faire",
+ "miniature": "Fond jaune uni. Un seul sujet : un vrai rat brun, photographié, détouré, dressé sur ses pattes, énorme (85 % de la hauteur), un peu à droite du centre. Étiquette blanche en haut à gauche, encre noire : ILLÉGAL ICI. Coin bas droit libre. Pas de carte, pas de drapeau, pas de poison, pas de rat mort. Première chose vue : un animal que tout le monde reconnaît, traité comme un hors-la-loi. Photo de base trouvée et regardée : iNaturalist 133708756 (CC BY, Juan Carlos Caicedo Hernández) ; la fleur rouge disparaît au détourage. À contrôler à la taille d'un téléphone.",
+ "texte_miniature": "ILLÉGAL ICI",
+ "note_clic": "7,5/10 : l'animal provoque une réaction immédiate et le texte est vrai (posséder un rat y est interdit). Perd des points : une partie du public fuit les images de rats, et la miniature ne montre pas qu'il s'agit d'un lieu ; le titre doit faire ce travail.",
+ "titres_ecartes": [
+  "Pourquoi une province du Canada n'a pas de rats ? (exact, mais froid : le mot « province » n'accroche pas, et la même question existe déjà en anglais chez au moins cinq chaînes)",
+  "Le seul endroit au monde sans rats (faux : la Géorgie du Sud et des îles n'en ont plus ; trop proche aussi de Half as Interesting)",
+  "Pourquoi le Canada a déclaré la guerre aux rats ? (c'est une province, pas le pays ; proche de « The Great Canadian Rat War »)",
+  "Ici, avoir un rat est interdit par la loi (vrai, mais ne pose pas la question)",
+  "5 millions d'habitants et pas un rat (faux : quelques dizaines sont trouvées par an)"
+ ],
+ "miniatures_ecartees": [
+  "Carte de l'Alberta trouée dans une carte grise de rats : encore une carte, déjà notre moule",
+  "Affiche de propagande de 1948 en grand : superbe, mais droits à demander aux Archives provinciales ; à garder pour l'intérieur de la vidéo",
+  "Sac de poudre à l'arsenic : donne le moment fort, et risque d'être mal classé",
+  "Une botte avec un rat dedans : drôle, mais illisible en petit"
+ ],
+ "intro": [
+  {
+   "t": "0:00-0:03",
+   "voix": "Ici, garder un rat chez toi, c'est interdit par la loi.",
+   "image": "Dès la première image : vrai rat détouré, énorme, étiquette papier INTERDIT. Compris sans le son."
+  },
+  {
+   "t": "0:03-0:08",
+   "voix": "Même un rat blanc, même en cage. C'est écrit sur le site du gouvernement !",
+   "image": "Vraie capture d'alberta.ca, phrase « It is illegal to own pet rats in Alberta » entourée, lisible au téléphone."
+  },
+  {
+   "t": "0:08-0:12",
+   "voix": "Cet endroit est plus grand que la France et sans rats : pourquoi ?",
+   "image": "Silhouette papier de l'Alberta posée sur celle de la France métropolitaine, même échelle."
+  },
+  {
+   "t": "0:12-0:18",
+   "voix": "Facile, tu te dis : c'est le Canada, il y fait trop froid pour eux.",
+   "image": "Plaine sous la neige, thermomètre papier qui descend."
+  },
+  {
+   "t": "0:18-0:25",
+   "voix": "Sauf que, juste à côté, la province voisine a la même plaine, le même genre d'hiver… et des rats.",
+   "image": "Ligne de frontière toute droite. À droite, des rats en papier ; à gauche, rien."
+  },
+  {
+   "t": "0:25-0:30",
+   "voix": "Dans deux minutes, tu sauras par quelle porte ils essaient d'entrer. Il n'y en a qu'une.",
+   "image": "Une vraie porte de grange, entrouverte, plantée sur la frontière."
+  },
+  {
+   "t": "0:30-0:45",
+   "voix": "D'abord, un test. Trois animaux. Un seul est un rat : lequel ? Trois… deux… un. Rassure-toi : en deux mille vingt et un, les habitants ont signalé quatre cent soixante « rats ». Quatre cent vingt-neuf n'en étaient pas !",
+   "image": "Rat musqué, spermophile et rat brun côte à côte, numérotés 1, 2, 3. Compte à rebours, puis capture CBC avec 460 et 429 surlignés. Première petite réponse payée : ils ne savent plus à quoi ressemble un rat."
+  }
+ ],
+ "plan": [
+  {
+   "m": "0:45",
+   "texte": "L'honnêteté d'abord. « Sans rats » ne veut pas dire zéro rat : officiellement, aucune population installée. On en trouve chaque année, souvent arrivés en voiture : 31 en 2021. Septembre 2026 : un rat mort à Bowden fait les informations. Réponse partielle : la règle n'est pas « aucun rat n'entre », c'est « aucun rat ne fonde une famille »."
+  },
+  {
+   "m": "1:30",
+   "texte": "La porte unique (promesse payée avant 2:00). Carte en papier, on ferme trois côtés : montagnes Rocheuses à l'ouest, forêt boréale au nord, prairie presque vide au sud. Reste l'est. La Province y surveille une bande de 600 km sur 29 km, de Cold Lake au Montana. Mais une montagne n'explique pas tout : elle a une route. Question suivante : pourquoi un rat ne traverse-t-il pas une forêt ?"
+  },
+  {
+   "m": "2:25",
+   "texte": "Le secret du rat. Le rat brun vit de nous. Selon l'Alberta, il ne survit pas en pleine nature et ne passe pas l'hiver dans les champs : il lui faut un bâtiment. Donc le froid ne tue pas les rats de la région, il les enferme dans les granges. Conséquence énorme : pour trouver les rats, il suffit de contrôler les bâtiments. Ce n'est pas une forêt à fouiller, c'est une liste d'adresses. Même fait vu ailleurs : au Sénégal, l'IRD décrit le rat noir arrivé par bateau au milieu du 15e siècle, puis entré dans les terres par les fleuves, le rail et la route. Il voyage avec nous."
+  },
+  {
+   "m": "3:25",
+   "texte": "CHANGEMENT DE FORME : le jeu du 1 qui devient 15 000. La Province donne cette estimation : un couple, conditions idéales, 15 000 descendants en un an. Sol de grange en papier, compteur qui s'emballe. Puis la vraie courbe de l'Alberta : 1 foyer connu en 1950, 573 en 1955. Ils étaient en train de perdre ! Rappel de l'énigme : « Alors, qu'est-ce qui a tout changé ? Pas le froid : il était déjà là. »"
+  },
+  {
+   "m": "4:25",
+   "texte": "Le prix que l'affiche ne montre pas. De juin 1952 à juillet 1953, 63 600 kg de poudre contenant 73 % de trioxyde d'arsenic, soufflés sous 8 000 bâtiments dans 2 700 fermes. Le site officiel le reconnaît : des habitants n'ont pas été prévenus, du bétail, des volailles et des animaux de compagnie ont été empoisonnés. Des lettres d'avertissement partent jusqu'en 1955. Une seule scène, sobre, document surligné. Réponse partielle : ce poison a fait gagner du temps, il n'a pas gagné la guerre."
+  },
+  {
+   "m": "5:20",
+   "texte": "Ce qui a tenu : des voisins. Un inspecteur par commune, chaque ferme de la bande visitée, des affiches, des procès (3 condamnations en 1956). Une ville est coupée en deux par la frontière, Lloydminster : les deux provinces décident que la loi de l'Alberta vaut aussi pour la moitié d'en face. Après 1959, les foyers s'effondrent ; aujourd'hui, 1 à 5 par an dans la zone. Relance : « Mais Paris, New York et Londres ont aussi des inspecteurs. Pourquoi eux n'y arrivent pas ? »"
+  },
+  {
+   "m": "6:20",
+   "texte": "LA VRAIE CAUSE (72 %) : ils ont vu arriver le premier. Le rat brun débarque sur la côte est vers 1775 et avance avec les fermes ; il atteint la Saskatchewan dans les années 1920, puis avance d'environ 24 km par an. Quand il touche l'Alberta, en 1950, c'est 175 ans plus tard. Et le plus beau : personne ne le cherchait. Une équipe de santé étudiait la peste chez un écureuil terrestre et tombe sur des rats dans une ferme près d'Alsask. La loi qui oblige chacun à détruire les nuisibles existait déjà depuis 1942. Partout ailleurs, on a commencé la lutte quand le rat était chez lui. Ici, on l'a vu sur le pas de la porte. Appui : la responsable actuelle dit que la clé fut de les éliminer dès leur arrivée. Dire à l'écran : « notre lecture, à partir des documents officiels »."
+  },
+  {
+   "m": "7:20",
+   "texte": "Le contre-exemple qui change la réponse. Calgary, 2023 : deux centres de recyclage infestés, loin de la frontière. Le rat ne passe plus par la porte de l'est, il voyage sous le capot. La grande menace n'est plus la ferme, c'est ta voiture et ta poubelle. Et l'Alberta n'est pas « le seul endroit au monde » : la Géorgie du Sud a été débarrassée de ses rats, déclarée libre en 2018."
+  },
+  {
+   "m": "8:00",
+   "texte": "Et chez toi ? Pour une ville déjà habitée par les rats, l'Alberta n'est pas une recette : le premier rat est arrivé depuis longtemps. Mais une règle marche partout, car le rat dépend de nous : pas de nourriture dehors, pas d'abri. C'est ce que dit aussi le guide officiel. Phrase à garder : « Un rat ne vit pas à côté de nous. Il vit de nous. »"
+  },
+  {
+   "m": "8:30",
+   "texte": "Réponse en deux phrases, puis retour à l'image 1 : « L'Alberta n'est pas trop froide pour les rats. Elle est tombée sur le premier, par hasard, avant qu'il s'installe… et n'a plus jamais arrêté de regarder. » Une main referme la porte de grange. Question à épingler : « Chez toi, on voit des rats dans la rue ? Dis-moi ta ville. » Fin à 8:50, stop."
+  }
+ ],
+ "wow": "De 3:25 à 4:05. La grange qui se remplit : deux rats en papier, puis des centaines qui se multiplient par vagues au rythme des portées, compteur en haut, jusqu'à 15 000 (étiquette « estimation officielle, conditions idéales »). Coupe nette, et la même animation repart avec les vrais chiffres : points rouges le long de la frontière, 1 en 1950, 573 en 1955, puis extinction après 1959. Codable en canvas. Ne pas inventer la position des points : étiquette « positions illustratives ».",
+ "visuels": "Trouvés, licence lue : rat brun (CC BY) https://www.inaturalist.org/observations/133708756 ; rats en groupe (CC0) https://www.inaturalist.org/observations/116678795 ; rat dans une botte (CC BY) https://www.inaturalist.org/observations/69139935 ; rat musqué (CC0) https://www.inaturalist.org/observations/47133823 ; néotoma (CC0) https://www.inaturalist.org/observations/102794281 ; spermophile de Richardson, l'« écureuil » de 1950 (CC0) https://www.inaturalist.org/observations/393713220 ; rat brun du National Park Service (petit, 267 x 360) https://commons.wikimedia.org/wiki/File:Rattus_norvegicus_1.jpg ; silos de Mossleigh, Alberta (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:2017-11-03_Mossleigh_AB_(38290605016).jpg ; Lloydminster (CC BY 2.0) https://commons.wikimedia.org/wiki/File:50TH_AVENUE_LOOKING_NORTH_LLOYDMINSTER.jpg ; drapeaux des deux provinces (domaine public) https://commons.wikimedia.org/wiki/File:Flags-of-SK-Canada-AB.jpg ; Alberta vue de l'espace (NASA) https://images.nasa.gov/details/iss074e0623368 ; vidéo prairie (Mixkit) https://mixkit.co/free-stock-video/prairie-view-of-a-ranch-with-horses-19475/ . Captures : alberta.ca, CBC, franceinfo. Affiche de 1948 (cote A17202b) : à montrer seulement dans la capture de la page officielle, droits auprès des Archives provinciales.",
+ "legendes_fausses": [
+  "« Le seul endroit au monde sans rats » : faux. La CBC cite la Géorgie du Sud, débarrassée de ses rats en 2018. L'Alberta dit seulement ne pas avoir de population installée",
+  "« Il n'y a aucun rat » : faux. 26 trouvés en 2020, 31 en 2021 (460 signalements moins 429 classés « pas un rat »)",
+  "« Il fait trop froid » : à moitié faux. Le froid les empêche de vivre dehors, pas dans les bâtiments ; 573 foyers en 1955 malgré le même hiver",
+  "« Les Rocheuses les arrêtent » : trop court. Des rats de Colombie-Britannique arrivent en voiture",
+  "« L'Alberta n'a aucun animal appelé rat » : faux. Le néotoma, ou rat des bois, est natif",
+  "« Un rat par habitant dans les grandes villes » : règle sans mesure générale ; Le Blob donne de moins de 0,1 à 1,8 selon les quartiers. Ne pas l'utiliser",
+  "« 573 foyers en 1959 » (CBC) : le site officiel dit 573 en 1955. Suivre la source d'origine"
+ ],
+ "sources": [
+  {
+   "nom": "Gouvernement de l'Alberta, History of rat control in Alberta",
+   "url": "https://www.alberta.ca/history-of-rat-control-in-alberta",
+   "prouve": "Lu en entier. 1775, années 1920, 24 km par an, découverte de 1950 par une équipe étudiant la peste, loi de 1942, bande de 600 x 29 km, arsenic (63 600 kg, 8 000 bâtiments, 2 700 fermes), habitants non prévenus, 573 foyers en 1955, Lloydminster, 1 à 5 foyers par an, interdiction des rats de compagnie"
+  },
+  {
+   "nom": "Alberta Agriculture, The History of Rat Control in Alberta (Agdex 682-1), copie du comté de Wetaskiwin",
+   "url": "https://county.wetaskiwin.ab.ca/DocumentCenter/View/344",
+   "prouve": "Lu en partie. Raisons du succès : géographie, climat, voisinage rural, anticoagulants, personnes. Les colonies d'hiver se limitent aux bâtiments. Donne 520 km de front utile, contre 600 km pour la zone entière"
+  },
+  {
+   "nom": "Gouvernement de l'Alberta, Rat prevention and control",
+   "url": "https://www.alberta.ca/rat-control-methods",
+   "prouve": "Lu. Trois barrières, dépendance à l'humain, 15 000 descendants par an en conditions idéales. Cite l'article de la conférence de 1998"
+  },
+  {
+   "nom": "Gouvernement de l'Alberta, page du programme",
+   "url": "https://www.alberta.ca/rats",
+   "prouve": "Lu. Définition exacte de « sans rats » ; interdiction de posséder un rat"
+  },
+  {
+   "nom": "CBC, 10 mai 2025, 75 ans de lutte",
+   "url": "https://www.cbc.ca/lite/story/1.7531268",
+   "prouve": "Lu. Karen Wickerson : la clé fut de les éliminer dès leur arrivée ; inspections deux fois par an ; Géorgie du Sud ; Calgary 2023"
+  },
+  {
+   "nom": "CBC, signalements de 2021",
+   "url": "https://www.cbc.ca/lite/story/1.6385519",
+   "prouve": "Lu. 460 signalements, 222 rats musqués, 429 « pas un rat » ; la plupart des rats arrivent en véhicule"
+  },
+  {
+   "nom": "CBC, signalements de 2020",
+   "url": "https://www.cbc.ca/lite/story/1.5877889",
+   "prouve": "Lu. 481 signalements, 26 rats trouvés"
+  },
+  {
+   "nom": "CBC, Calgary, 2023",
+   "url": "https://www.cbc.ca/lite/story/1.7016797",
+   "prouve": "Lu. Deux centres de recyclage infestés"
+  },
+  {
+   "nom": "The Weather Network, 14 octobre 2026",
+   "url": "https://www.theweathernetwork.com/en/news/nature/animals/how-alberta-went-rat-free-and-why-it-needs-your-help-to-stay-that-way",
+   "prouve": "Lu. Pas plus de 8 foyers par an depuis les années 1990 ; rat mort de Bowden ; passagers clandestins en hausse"
+  },
+  {
+   "nom": "franceinfo, 27 septembre 2026",
+   "url": "https://youtu.be/EkNlaNamrUY",
+   "prouve": "Description lue. Le rat de Bowden déclenche l'alerte"
+  },
+  {
+   "nom": "IRD et CBGP, Jean-Marc Duplantier, 2015",
+   "url": "https://infotron.ird.fr/cbgp-gas/affiches/Duplantier-20150616.pdf",
+   "prouve": "Lu. Rat noir arrivé en Afrique de l'Ouest au milieu du 15e siècle, puis fleuves, rail et route"
+  },
+  {
+   "nom": "Le Blob, trop de rats en ville",
+   "url": "https://leblob.fr/en/ecology-too-many-rats-city",
+   "prouve": "Lu. Moins de 0,1 à 1,8 rat par habitant selon les lieux"
+  }
+ ],
+ "risques": [
+  "La demande en français est faible : c'est la vraie limite du dossier. Le public français cherche « rats Paris », pas « Alberta »",
+  "Plusieurs petites chaînes ont raté ce sujet en anglais ces deux derniers mois",
+  "Dire « sans rats » exige la définition dans la première minute, sinon le titre devient trompeur",
+  "La cause « vus dès le premier jour » est notre lecture ; la Province cite plusieurs raisons ensemble. Le dire",
+  "Arsenic : citer seulement ce que dit le site officiel. Aucune source lue sur des victimes humaines, donc ne rien suggérer",
+  "Rat brun (Alberta) et rat noir (Sénégal) : deux espèces, ne pas les mélanger",
+  "« Même genre d'hiver » : nuancer, ne pas dire « exactement le même climat »",
+  "Pas d'images d'animaux tués : gêne le public et la publicité"
+ ],
+ "notes": {
+  "clic": 21,
+  "demande": 11,
+  "retention": 18,
+  "originalite": 5,
+  "vie": 8,
+  "faisabilite": 8
+ },
+ "total": 71,
+ "demande": "Relevé du 27 décembre 2026. Réussites en anglais : Half as Interesting, 1 555 156 vues, 29 juin 2021, 2,95 M abonnés, 5:43 (https://youtu.be/-iq9ake0fek) ; Strange Aeons, 571 899 vues, 15 mai 2025, 1,25 M abonnés, 22:16 (https://youtu.be/vMOMa-4D1yQ). Toutes deux restent SOUS leur nombre d'abonnés : ce ne sont pas des percées. Échecs : Kyle Marshall 3 910 en 8 ans (https://youtu.be/s2GhwNJEgX4), Lincoln's Nature Adventures 447 en 2 mois (https://youtu.be/uswnxvgKBqE), 5 Minute World History 145 (https://youtu.be/kTRtSW8zz1g), Circle of 4tress 43 (https://youtu.be/koij0PldtXA), The Shape of Canada 25 (https://youtu.be/xJ9mvyLHz0w), abonnés non lus. En français : franceinfo 10 554 vues en 3 mois avec 1,17 M abonnés, 4:11 ; Radio Canada International 1 221 en 9 ans ; aucune vidéo longue explicative trouvée. Attention : Half as Interesting apparaît aussi avec un titre français dans la recherche. Le mot « rats » marche en France : Le Parisien 635 460 en 1 an (https://youtu.be/AFYLrixau0s). Suggestions : « alberta has no rats », « why alberta has no rats », « why is alberta rat free » en anglais ; « rats paris » et ses variantes en français ; rien pour « pays sans rats » ni « pourquoi les rats ».",
+ "certitude": "Faits : PROUVÉ, dossier le plus solide des deux. Demande en français : PARI. Aucune petite chaîne n'a percé avec ce sujet.",
+ "musique_son": "Grattements dans le bois, une seule fois, très bas, à 0:25 puis à 6:20. Musique sèche, pizzicati graves. Silence d'une seconde avant « personne ne le cherchait ». Aucun cri de rat.",
+ "critique": {
+  "depart": "1:30 si la géographie tourne au cours ; 5:20 si les règles s'empilent",
+  "raison": "Je clique pour l'animal et l'interdiction. Je reste grâce au test des trois animaux. Le passage 5:20 est le plus fragile : inspecteurs, procès, communes. Il faut y mettre Lloydminster, une ville coupée en deux, tout de suite.",
+  "corrige": "« Seul endroit au monde » et « aucun rat » retirés. Le froid devient la fausse évidence. Arsenic traité avec le texte officiel, y compris la faute de l'administration. Chiffre de 573 replacé en 1955. Découverte par hasard gardée pour 6:20. Note tenue à 71 à cause des échecs des petites chaînes."
+ },
+ "a_verifier": [
+  "Superficies : 661 848 km² pour l'Alberta, trouvé dans des encyclopédies seulement (Statistique Canada nous a refusé l'accès) ; France métropolitaine à sourcer (Insee ou IGN)",
+  "État des rats en Saskatchewan aujourd'hui : programme actif confirmé, mais aucun chiffre récent lu. Une source avant la phrase « et des rats »",
+  "Article de Bourne, conférence de 1998 : accès refusé (erreur 403), connu seulement par la citation du site officiel",
+  "Chiffres de 2025 et 2026 : le site officiel les donne en graphiques, à ouvrir à l'écran",
+  "« Pourquoi Paris, Londres et New York n'y arrivent pas » : une source avant la voix, sinon garder la question sans affirmer",
+  "Droits de l'affiche de 1948 aux Archives provinciales de l'Alberta",
+  "Nombre exact d'abonnés des petites chaînes : non lu (YouTube a bloqué)"
+ ]
+}
