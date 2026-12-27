@@ -8,3 +8,18 @@ GTA 6 J+32 : 22 vues. McDonald's J+28 : 29 vues. Shein J+4 : 13 vues. (affichage
 Lidl J+1 : 193 affichages, 5,2 %, 49 vues, 1:58 (35,65 %). J+3 : 337 affichages, 3,3 %, 94 vues mais 18 « vues engagées » et 13 spectateurs uniques, 1:53 (34,2 %). Courbe : 88 % puis 62 % vers 10-13 s, 37 % à 1:10, puis assez plate. Navigation 94,7 %.
 Vinted H+11 : 603 affichages, 1,5 %, 27 vues, 3:04 (44 %). Miniature changée le 26/12 à 5 h 04. H+23 : 722 affichages, 1,7 %, 69 vues, 22 engagées, 3:09 (45 %), +1 abonné. Navigation 84,1 %.
 Captures demandées au créateur le 27/12 (peuvent arriver) : couverture de Shein, McDonald's, GTA 6, Vinted ; courbes de Vinted et Black Friday ; audience ; revenus.
+
+## Captures YouTube Studio du créateur, 27/12/2026, vers 9 h 48 (depuis la publication)
+| Vidéo | Affichages | Clics | Vues | Heures | Durée moyenne | Provenance |
+|---|---|---|---|---|---|---|
+| Black Friday (39 j) | 826 | 1,4 % | 32 | 0,9 | 2:11 (32,4 %) | suggestions 62,5, directe 12,5, navigation 12,5, recherche 6,2, autre 6,3 |
+| GTA 6 (36 j) | environ 1 100 | 0,7 % | 23 | 0,3 | non affichée | suggestions 60,9, recherche 34,8, page de la chaîne 4,4 |
+| McDonald's (32 j) | 172 | 4,1 % | 29 | 1,4 | 4:16 (57,6 %) | suggestions 37,9, recherche 34,5, navigation 24,1, chaîne 3,4 |
+| Shein (8 j) | 240 | 4,6 % | 18 | 0,6 | 2:39 (50,9 %) | suggestions 55,6, recherche 22,2, navigation 11,1, directe 5,6, chaîne 5,6 |
+| Lidl (4 j) | 344 | 3,2 % | 97 | 0,6 | 1:47 (32,4 %) | navigation 93,8, recherche 3,1, chaîne 2,1, directe 1,0 |
+Vinted : 75 vues, 4 j'aime, 1 commentaire (liste des vidéos). Shein : +1 abonné.
+- Affichages : donnés presque tous le premier jour puis arrêt pour Black Friday (environ 740), GTA 6 (environ 1 050) et Shein (environ 210) ; Lidl plafonne après environ 2 jours ; McDonald's monte lentement pendant 32 jours.
+- Courbes lues à l'œil sur les captures (approximatif) : Black Friday environ 48 % à 0:32, 37 % à 1:10, 28 % à 2:25 puis plat. Lidl environ 58 % à 0:13, 42 % à 0:57, 37 % à 1:10, 26 % à 2:37. Shein environ 66 % à 0:10, 54 % à 0:19, puis plat jusqu'à la fin (47 %). McDonald's environ 83 % jusqu'à 0:36, 61 % à 0:58, 55 % à 1:34, 50 % à la fin.
+- Vidéos qui suggèrent les nôtres. McDonald's : cinq vidéos de restauration rapide (McDonald's, Burger King deux fois, Flunch, kebab), donc un bon voisinage. Black Friday : cashback, taxer les riches, immigration au Canada, gestion commerciale, PC gamer. Shein : Vinted (la nôtre), bourses d'études, vieillissement, business IA, développement personnel. Voisinage sans rapport.
+- Recherche Lidl : « lidl » 66,7 %. Test A/B de GTA 6 encore en cours.
+- Pas reçu : courbe de Vinted, audience, revenus.
