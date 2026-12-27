@@ -3,7 +3,7 @@
 **Titre** : En 1912, on a voulu faire rouler la France à gauche : pourquoi ?
 
 **Description**
-1912 : une commission officielle demande que tout le monde roule à gauche. En Angleterre ? Non, en France ! Pour copier les Anglais ? Pas vraiment. La vraie raison est imprimée dans un journal de 1910, et elle n'a rien à voir avec Londres.
+1912 : une commission officielle demande que tout le monde roule à gauche. En Angleterre ? Non, en France ! Pour copier les Anglais ? Pas vraiment. La vraie raison est imprimée dans un journal de 1910, et ce n'est pas celle qu'on croit.
 
 Avec Lou et Globi, prends le volant d'une voiture de 1912 : te voilà coincé derrière une charrette de foin. Tu doubles, ou pas ? Ensuite, on ouvre les vieux papiers, on passe par le Ghana, et on compte les voix.
 
