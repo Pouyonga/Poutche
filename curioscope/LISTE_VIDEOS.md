@@ -9,7 +9,7 @@ Notes : contrôle des faits / envie de cliquer, sur 100. Ce sont des avis de rel
 | 11 | Mer 20 janvier | Riches à l'ouest, pauvres à l'est : pourquoi si souvent ? | est | contrôlé au 1er cabinet / 75 | prête, à programmer |
 | 12 | Mer 27 janvier | Pourquoi ce mot d'Abidjan est dans ton dictionnaire ? (s'enjailler) | abidjan, puis `C12_abidjan/` | recontrôlé / 71 | en cours : texte relu et corrigé, en attente de la voix, de l'avis et de la photo de l'Ivoirien (`C12_abidjan/MESSAGE_WHATSAPP.md`) ; ne pas lancer la voix de synthèse avant |
 | 13 | Sam 30 janvier | Plus grand que la France et sans rats : pourquoi ? | rats | 74 / 72 | à faire |
-| 14 | Mer 3 février | Ndiaye, Diarra, Traoré : pourquoi ces noms sont partout ? | noms | contrôlé au 1er cabinet / 73 | à faire |
+| 14 | Mer 3 février | Ndiaye, Diarra, Traoré : pourquoi ces noms sont partout ? | noms, puis `C14_noms/` | contrôlé au 1er cabinet / 73 | prête, à programmer |
 | 15 | Sam 6 février | En 1912, on a voulu faire rouler la France à gauche : pourquoi ? | gauche | 76 / 73 | à faire |
 | 16 | Mer 10 février | Pourquoi le Japon a deux électricités ? | japon | contrôlé au 1er cabinet / 72 | à faire |
 | 17 | Sam 13 février | Madagascar est en Afrique. Sa langue, d'Asie. Pourquoi ? | madagascar | 71 / 71 | à faire |

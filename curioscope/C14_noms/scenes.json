@@ -1,0 +1,1351 @@
+{
+ "accent": [
+  255,
+  122,
+  92
+ ],
+ "fond": [
+  35,
+  43,
+  107
+ ],
+ "rendu": {
+  "sat": 1.03,
+  "con": 1.02,
+  "bri": 1.0
+ },
+ "vignette": 60,
+ "grain": 0.015,
+ "fondu": 0.2,
+ "musique": {
+  "serie": 3,
+  "plan": [
+   [
+    0,
+    "tension"
+   ],
+   [
+    "s15",
+    "enquete"
+   ],
+   [
+    "s40",
+    "tension"
+   ],
+   [
+    "s58",
+    "enquete"
+   ],
+   [
+    "s73",
+    "tension"
+   ],
+   [
+    "s77",
+    "enquete"
+   ],
+   [
+    "s96",
+    "enquete"
+   ],
+   [
+    "s109",
+    "tension"
+   ],
+   [
+    "s122",
+    "enquete"
+   ],
+   [
+    "s143",
+    "tension"
+   ],
+   [
+    "s152",
+    "conclusion"
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "start": "s0",
+   "type": "video",
+   "src": "assets/a_ouverture.mp4",
+   "elements": []
+  },
+  {
+   "start": "s5",
+   "type": "video",
+   "src": "assets/a_mali.mp4",
+   "elements": []
+  },
+  {
+   "start": "s7",
+   "type": "video",
+   "src": "assets/a_titre.mp4",
+   "impact": true,
+   "elements": []
+  },
+  {
+   "start": "s8",
+   "type": "video",
+   "src": "assets/a_arbre.mp4",
+   "elements": []
+  },
+  {
+   "start": "s10/w:historien-0.2",
+   "type": "doc",
+   "src": "assets/e_titre.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s10/w:Traoré",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s10/w:Traoré",
+     "text": "Un historien : Bakary Traoré",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Bakary Traoré, « Espaces commerciaux… », Science et technique, 2011"
+    }
+   ]
+  },
+  {
+   "start": "s11-0.5",
+   "type": "video",
+   "src": "assets/a_invites.mp4",
+   "elements": []
+  },
+  {
+   "start": "s12",
+   "type": "video",
+   "src": "assets/a_lien.mp4",
+   "elements": []
+  },
+  {
+   "start": "s15",
+   "type": "video",
+   "src": "assets/a_jeu.mp4",
+   "elements": []
+  },
+  {
+   "start": "s25",
+   "type": "video",
+   "src": "assets/a_paire.mp4",
+   "elements": []
+  },
+  {
+   "start": "s27",
+   "type": "video",
+   "src": "assets/a_pays.mp4",
+   "elements": []
+  },
+  {
+   "start": "s30",
+   "type": "video",
+   "src": "assets/a_seize.mp4",
+   "elements": []
+  },
+  {
+   "start": "s36",
+   "type": "doc",
+   "src": "assets/d_insee.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s36",
+     "text": "Les naissances en France",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Insee, fichier des noms de famille (1891-2000)"
+    }
+   ]
+  },
+  {
+   "start": "s38-0.3",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "courbe",
+     "at": "s38-0.2",
+     "duree": 5.5,
+     "kicker": "Naissances en France",
+     "title": "TRAORÉ",
+     "unit": "",
+     "decimals": 0,
+     "points": [
+      {
+       "label": "1951-60",
+       "value": 35
+      },
+      {
+       "label": "1961-70",
+       "value": 142
+      },
+      {
+       "label": "1971-80",
+       "value": 864
+      },
+      {
+       "label": "1981-90",
+       "value": 2873
+      },
+      {
+       "label": "1991-2000",
+       "value": 2752
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Insee, fichier des noms de famille, métropole et outre-mer"
+    }
+   ]
+  },
+  {
+   "start": "s40",
+   "type": "video",
+   "src": "assets/a_voyageur.mp4",
+   "impact": true,
+   "elements": []
+  },
+  {
+   "start": "s44",
+   "type": "photo",
+   "src": "assets/p_marche.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.15,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s45",
+     "text": "« TON NOM ? »",
+     "pos": [
+      960,
+      880
+     ],
+     "size": 96
+    },
+    {
+     "type": "source",
+     "text": "Marché de Djenné, Mali, 2006 · photo Ferdinand Reus · CC BY-SA 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s47",
+   "type": "video",
+   "src": "assets/a_portes.mp4",
+   "elements": []
+  },
+  {
+   "start": "s52",
+   "type": "doc",
+   "src": "assets/e_dembele.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s52+0.2",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s52+0.2",
+     "text": "« conduit chez des Dembélé »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Bakary Traoré, « Espaces commerciaux… », Science et technique, 2011"
+    }
+   ]
+  },
+  {
+   "start": "s53",
+   "type": "doc",
+   "src": "assets/e_passeport.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s53+0.3",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s53+0.3",
+     "text": "« Ces noms sont plus que des passeports »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Bakary Traoré, « Espaces commerciaux… », Science et technique, 2011"
+    }
+   ]
+  },
+  {
+   "start": "s54",
+   "type": "photo",
+   "src": "assets/p_dupont.jpg",
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s55",
+     "text": "L’HÔTEL, C’EST PAR LÀ",
+     "pos": [
+      960,
+      880
+     ],
+     "size": 96
+    },
+    {
+     "type": "source",
+     "text": "Photo Our House OM10, CC BY 2.0 · retouchée"
+    }
+   ]
+  },
+  {
+   "start": "s56",
+   "type": "video",
+   "src": "assets/a_accueil.mp4",
+   "elements": []
+  },
+  {
+   "start": "s58",
+   "type": "photo",
+   "src": "assets/p_niger.jpg",
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s58/w:vend",
+     "text": "IL VEND !",
+     "pos": [
+      960,
+      880
+     ],
+     "size": 96
+    },
+    {
+     "type": "source",
+     "text": "Le fleuve Niger au Mali, vu de l’espace · NASA"
+    }
+   ]
+  },
+  {
+   "start": "s59",
+   "type": "video",
+   "src": "assets/a_route.mp4",
+   "elements": []
+  },
+  {
+   "start": "s61",
+   "type": "doc",
+   "src": "assets/e_jamu.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s63-0.3",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s63-0.3",
+     "text": "« ceux-ci adoptaient le jamu… »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Bakary Traoré, « Espaces commerciaux… », Science et technique, 2011"
+    }
+   ]
+  },
+  {
+   "start": "s65",
+   "type": "video",
+   "src": "assets/a_valent.mp4",
+   "elements": []
+  },
+  {
+   "start": "s66",
+   "type": "video",
+   "src": "assets/a_reste.mp4",
+   "elements": []
+  },
+  {
+   "start": "s68",
+   "type": "video",
+   "src": "assets/a_quatre.mp4",
+   "elements": []
+  },
+  {
+   "start": "s70",
+   "type": "doc",
+   "src": "assets/e_titre.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s70/w:étude",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s70/w:étude",
+     "text": "La seule étude claire que j’ai trouvée",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Bakary Traoré, « Espaces commerciaux… », Science et technique, 2011"
+    }
+   ]
+  },
+  {
+   "start": "s71",
+   "type": "video",
+   "src": "assets/a_dixla.mp4",
+   "elements": []
+  },
+  {
+   "start": "s73",
+   "type": "video",
+   "src": "assets/a_blanc1.mp4",
+   "elements": []
+  },
+  {
+   "start": "s74",
+   "type": "doc",
+   "src": "assets/e_gai.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s74+0.5",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s74+0.5",
+     "text": "« des esclaves adoptaient le nom de leur maître » (traduit)",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 44
+    },
+    {
+     "type": "source",
+     "text": "Source : Paolo Gaibazzi, Revue européenne des migrations internationales, 2013 (Haute-Gambie)"
+    }
+   ]
+  },
+  {
+   "start": "s75",
+   "type": "video",
+   "src": "assets/a_blanc2.mp4",
+   "elements": []
+  },
+  {
+   "start": "s77",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s77+0.05",
+     "pos": [
+      560,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s77+0.15",
+     "pos": [
+      1340,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "texte",
+     "at": "s77+0.1",
+     "text": "COMMENT ON SE SALUE ?",
+     "pos": [
+      960,
+      130
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s78",
+   "type": "doc",
+   "src": "assets/d_sant.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s79",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s79",
+     "text": "« sant » : le nom, et remercier",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : université de Boston, cours de wolof"
+    }
+   ]
+  },
+  {
+   "start": "s80",
+   "type": "doc",
+   "src": "assets/d_salut.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s80+0.3",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s80+0.3",
+     "text": "Répéter le nom : plus de respect",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Five College Center, salutations au Sénégal"
+    }
+   ]
+  },
+  {
+   "start": "s81",
+   "type": "video",
+   "src": "assets/a_echo.mp4",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s81+0.05",
+     "pos": [
+      560,
+      1090
+     ],
+     "hauteur": 620,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s81+0.1",
+     "pos": [
+      1360,
+      1010
+     ],
+     "hauteur": 420,
+     "phase": 1.3
+    }
+   ]
+  },
+  {
+   "start": "s84",
+   "type": "video",
+   "src": "assets/a_fou.mp4",
+   "elements": []
+  },
+  {
+   "start": "s86/w:traiter",
+   "type": "doc",
+   "src": "assets/d_360.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s86/w:traiter+0.2",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s86/w:traiter+0.2",
+     "text": "« un Ndiaye peut traiter un Diop de fou »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Le360 Afrique"
+    }
+   ]
+  },
+  {
+   "start": "s87",
+   "type": "video",
+   "src": "assets/a_cousins.mp4",
+   "elements": []
+  },
+  {
+   "start": "s89",
+   "type": "doc",
+   "src": "assets/d_unesco.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s91-0.6",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s91-0.6",
+     "text": "Inscrite le 2 décembre 2026",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Burkina24, 2 décembre 2026"
+    }
+   ]
+  },
+  {
+   "start": "s91",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s91+0.05",
+     "kicker": "Patrimoine de l’UNESCO",
+     "title": "La parenté à plaisanterie",
+     "hauteur": 170,
+     "y": 440,
+     "taille": 62,
+     "premiere": 0.5,
+     "colonnes": [
+      "Pays",
+      "Dans le dossier"
+     ],
+     "lignes": [
+      {
+       "at": "s91+0.1",
+       "cells": [
+        "Niger",
+        "depuis 2014"
+       ]
+      },
+      {
+       "at": "s91/w:Mali",
+       "cells": [
+        "Mali, Burkina Faso",
+        "depuis 2026"
+       ]
+      },
+      {
+       "at": "s92+0.1",
+       "cells": [
+        "Sénégal",
+        "non, mais on y plaisante"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : UNESCO, décision 21.COM 7.B.56"
+    }
+   ]
+  },
+  {
+   "start": "s93",
+   "type": "video",
+   "src": "assets/a_couple2.mp4",
+   "elements": []
+  },
+  {
+   "start": "s96",
+   "type": "video",
+   "src": "assets/a_equiv.mp4",
+   "elements": []
+  },
+  {
+   "start": "s100",
+   "type": "doc",
+   "src": "assets/e_guerre.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s102/w:vieille",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s102/w:vieille",
+     "text": "« vieilles aristocraties guerrières du Mali »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Bakary Traoré, « Espaces commerciaux… », Science et technique, 2011"
+    }
+   ]
+  },
+  {
+   "start": "s103",
+   "type": "video",
+   "src": "assets/a_rang.mp4",
+   "elements": []
+  },
+  {
+   "start": "s105",
+   "type": "doc",
+   "src": "assets/e_wolof.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s107-0.2",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s107-0.2",
+     "text": "« ce seraient les Diouf ou les Diop »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Bakary Traoré, « Espaces commerciaux… », Science et technique, 2011"
+    }
+   ]
+  },
+  {
+   "start": "s108",
+   "type": "video",
+   "src": "assets/a_coin.mp4",
+   "elements": []
+  },
+  {
+   "start": "s109",
+   "type": "video",
+   "src": "assets/a_retourne.mp4",
+   "impact": true,
+   "elements": []
+  },
+  {
+   "start": "s117",
+   "type": "doc",
+   "src": "assets/d_keita.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s118",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s118",
+     "text": "Traoré → Diop, Diarra → Ndiaye",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Chérif Keïta, « Stories untold », Africa Is a Country, 17 juin 2024"
+    }
+   ]
+  },
+  {
+   "start": "s120",
+   "type": "video",
+   "src": "assets/a_dixonze.mp4",
+   "elements": []
+  },
+  {
+   "start": "s122",
+   "type": "video",
+   "src": "assets/a_rail.mp4",
+   "elements": []
+  },
+  {
+   "start": "s124",
+   "type": "photo",
+   "src": "assets/p_senegal.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s124/w:Sissoko-0.2",
+     "text": "SISSOKO",
+     "pos": [
+      960,
+      880
+     ],
+     "size": 96
+    },
+    {
+     "type": "source",
+     "text": "La côte du Sénégal vue de l’espace · NASA"
+    }
+   ]
+  },
+  {
+   "start": "s124/w:pour-0.1",
+   "type": "doc",
+   "src": "assets/d_sissoko.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s124/w:clan-0.8",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s124/w:clan-0.8",
+     "text": "Bagayoko et Sissoko : le même clan",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Chérif Keïta, « Stories untold », Africa Is a Country, 17 juin 2024"
+    }
+   ]
+  },
+  {
+   "start": "s125-0.1",
+   "type": "video",
+   "src": "assets/a_rail.mp4",
+   "debut": 11.9,
+   "elements": []
+  },
+  {
+   "start": "s130",
+   "type": "video",
+   "src": "assets/a_frontiere.mp4",
+   "elements": []
+  },
+  {
+   "start": "s132",
+   "type": "video",
+   "src": "assets/a_tableau.mp4",
+   "elements": []
+  },
+  {
+   "start": "s138",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s138+0.05",
+     "pos": [
+      560,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s138+0.15",
+     "pos": [
+      1340,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "texte",
+     "at": "s138+0.1",
+     "text": "C’EST NORMAL",
+     "pos": [
+      960,
+      130
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Source : Étienne Smith, 2006 (enquête à Dakar, Diourbel, Bignona et Ziguinchor)"
+    }
+   ]
+  },
+  {
+   "start": "s140",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s140+0.05",
+     "text": "« AFFAIRE DE VIEUX »",
+     "pos": [
+      960,
+      300
+     ],
+     "size": 130,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s140",
+     "pos": [
+      640,
+      960
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s141",
+     "pos": [
+      1280,
+      1090
+     ],
+     "hauteur": 620,
+     "parle": true
+    },
+    {
+     "type": "source",
+     "text": "Source : Étienne Smith, 2006 (enquête à Dakar, Diourbel, Bignona et Ziguinchor)"
+    }
+   ]
+  },
+  {
+   "start": "s142",
+   "type": "video",
+   "src": "assets/a_varie.mp4",
+   "elements": []
+  },
+  {
+   "start": "s143",
+   "type": "video",
+   "src": "assets/a_colle.mp4",
+   "elements": []
+  },
+  {
+   "start": "s145",
+   "type": "doc",
+   "src": "assets/d_carte.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s145/w:cartes",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s145/w:cartes",
+     "text": "« l’identité est devenue fixe » (traduit)",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Chérif Keïta, « Stories untold », Africa Is a Country, 17 juin 2024"
+    }
+   ]
+  },
+  {
+   "start": "s146",
+   "type": "doc",
+   "src": "assets/e_loi.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s146/w:loi",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s146/w:loi",
+     "text": "Loi sénégalaise de 1974",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Sénégal, loi n° 74-57 du 28 novembre 1974"
+    }
+   ]
+  },
+  {
+   "start": "s146/w:lorthographe",
+   "type": "video",
+   "src": "assets/a_apostrophe.mp4",
+   "elements": []
+  },
+  {
+   "start": "s147",
+   "type": "doc",
+   "src": "assets/e_lettre.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s147+0.4",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s147+0.4",
+     "text": "Une loi sur « la transcription des noms propres »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Sénégal, lettre du président Senghor, 1974"
+    }
+   ]
+  },
+  {
+   "start": "s148-0.2",
+   "type": "doc",
+   "src": "assets/e_bouches.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s148+0.4",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s148+0.4",
+     "text": "« peu d’aptitude qu’ont les bouches françaises »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Sénégal, loi n° 74-57 du 28 novembre 1974, exposé des motifs"
+    }
+   ]
+  },
+  {
+   "start": "s150",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "barres",
+     "at": "s150+0.1",
+     "kicker": "Naissances en France, 1991-2000",
+     "title": "N’DIAYE OU NDIAYE ?",
+     "items": [
+      {
+       "at": "s150+0.4",
+       "value": 756,
+       "label": "N’Diaye",
+       "unit": "",
+       "decimals": 0,
+       "color": "ambre"
+      },
+      {
+       "at": "s151/w:sans-0.3",
+       "value": 676,
+       "label": "Ndiaye",
+       "unit": "",
+       "decimals": 0
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Insee, fichier des noms de famille (et 78 « N Diaye » avec une espace)"
+    }
+   ]
+  },
+  {
+   "start": "s152",
+   "type": "video",
+   "src": "assets/a_clan.mp4",
+   "impact": true,
+   "elements": []
+  },
+  {
+   "start": "s154",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s154+0.02",
+     "pos": [
+      1580,
+      820
+     ],
+     "hauteur": 430,
+     "phase": 1.3
+    },
+    {
+     "type": "etapes",
+     "at": "s154",
+     "y": 380,
+     "items": [
+      {
+       "text": "Ton père te le donne",
+       "at": "s154+0.05",
+       "n": "1"
+      },
+      {
+       "text": "Un invité a pu le laisser",
+       "at": "s155",
+       "n": "2"
+      },
+      {
+       "text": "Ailleurs, on pouvait le traduire",
+       "at": "s156",
+       "n": "3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s157",
+   "type": "video",
+   "src": "assets/a_dixla2.mp4",
+   "elements": []
+  },
+  {
+   "start": "s159",
+   "type": "video",
+   "src": "assets/a_couronne.mp4",
+   "elements": []
+  },
+  {
+   "start": "s165",
+   "type": "video",
+   "src": "assets/a_fin.mp4",
+   "elements": []
+  },
+  {
+   "start": "s170",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s170+0.02",
+     "pos": [
+      560,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s170+0.1",
+     "pos": [
+      1340,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "texte",
+     "at": "s170+0.2",
+     "text": "AVEC QUEL NOM PLAISANTES-TU ?",
+     "pos": [
+      960,
+      130
+     ],
+     "size": 100,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s172",
+     "text": "Écris-le-moi !",
+     "pos": [
+      1290,
+      985
+     ],
+     "size": 76,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  }
+ ]
+}
