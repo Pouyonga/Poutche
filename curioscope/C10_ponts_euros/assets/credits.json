@@ -1,0 +1,127 @@
+{
+ "p_rialtoc": {
+  "titre": "Pont du Rialto, photo coloriée, XIXe siècle",
+  "musee": "Rijksmuseum",
+  "licence": "domaine public / CC0"
+ },
+ "p_carte": {
+  "titre": "Le Rialto, carte postale ancienne",
+  "musee": "Rijksmuseum",
+  "licence": "domaine public / CC0"
+ },
+ "p_carte2": {
+  "titre": "Le Rialto, carte postale ancienne",
+  "musee": "Rijksmuseum",
+  "licence": "domaine public / CC0"
+ },
+ "p_rialtov": {
+  "titre": "Le Rialto, photo du XIXe siècle",
+  "musee": "Rijksmuseum",
+  "licence": "domaine public / CC0"
+ },
+ "p_canaletto": {
+  "titre": "Le Grand Canal et le Rialto",
+  "musee": "Rijksmuseum",
+  "licence": "domaine public / CC0"
+ },
+ "p_canal2": {
+  "titre": "Le Grand Canal vers le Rialto, Canaletto, vers 1730",
+  "musee": "The Met",
+  "licence": "domaine public / CC0"
+ },
+ "p_segovie": {
+  "titre": "Aqueduc de Ségovie, photo du XIXe siècle",
+  "musee": "Rijksmuseum",
+  "licence": "domaine public / CC0"
+ },
+ "p_segovie2": {
+  "titre": "Aqueduc de Ségovie, vers 1545",
+  "musee": "The Met",
+  "licence": "domaine public / CC0"
+ },
+ "p_cologne": {
+  "titre": "Pont de bateaux à Cologne",
+  "musee": "Rijksmuseum",
+  "licence": "domaine public / CC0"
+ },
+ "p_burke": {
+  "titre": "Pont de bateaux de Khairabad, John Burke, vers 1879",
+  "musee": "Cleveland Museum of Art",
+  "licence": "domaine public / CC0"
+ },
+ "p_hokusai": {
+  "titre": "Pont de bateaux de Sano, Hokusai, vers 1830",
+  "musee": "The Met",
+  "licence": "domaine public / CC0"
+ },
+ "p_hunger": {
+  "titre": "Pont de Hungerford, Londres, vers 1845",
+  "musee": "The Met",
+  "licence": "domaine public / CC0"
+ },
+ "p_forth": {
+  "titre": "Pont du Forth, Écosse, vers 1890",
+  "musee": "The Met",
+  "licence": "domaine public / CC0"
+ },
+ "p_pontneuf": {
+  "titre": "Le Pont-Neuf, Charles Meryon, 1853",
+  "musee": "The Met",
+  "licence": "domaine public / CC0"
+ },
+ "p_beaunant": {
+  "titre": "Aqueduc romain de Beaunant, vers 1857",
+  "musee": "Cleveland Museum of Art",
+  "licence": "domaine public / CC0"
+ },
+ "p_caserta": {
+  "titre": "L’aqueduc de Caserte, 1789",
+  "musee": "Cleveland Museum of Art",
+  "licence": "domaine public / CC0"
+ },
+ "p_ouilly": {
+  "titre": "Pont d’Ouilly, 1850",
+  "musee": "The Met",
+  "licence": "domaine public / CC0"
+ },
+ "p_reichstag": {
+  "titre": "Le Reichstag, vue ancienne",
+  "musee": "Rijksmuseum",
+  "licence": "domaine public / CC0"
+ },
+ "p_eiffel": {
+  "titre": "La tour Eiffel, photo ancienne",
+  "musee": "Rijksmuseum",
+  "licence": "domaine public / CC0"
+ },
+ "p_europe": {
+  "titre": "Carte satirique de l’Europe, 1870",
+  "musee": "Rijksmuseum",
+  "licence": "domaine public / CC0"
+ },
+ "p_reine": {
+  "titre": "L’Europe en reine, carte ancienne",
+  "musee": "Rijksmuseum",
+  "licence": "domaine public / CC0"
+ },
+ "p_pontlevis": {
+  "titre": "Pont-levis à Noorden, Jan Hendrik Weissenbruch",
+  "musee": "Rijksmuseum",
+  "licence": "domaine public / CC0"
+ },
+ "p_martin": {
+  "titre": "Martin-pêcheur",
+  "musee": "Rijksmuseum",
+  "licence": "domaine public / CC0"
+ },
+ "p_grue": {
+  "titre": "Martin-pêcheur",
+  "musee": "Rijksmuseum",
+  "licence": "domaine public / CC0"
+ },
+ "p_marieschi": {
+  "titre": "Le Grand Canal, Marieschi, 1741",
+  "musee": "Cleveland Museum of Art",
+  "licence": "domaine public / CC0"
+ }
+}

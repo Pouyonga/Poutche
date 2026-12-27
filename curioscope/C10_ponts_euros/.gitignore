@@ -1,0 +1,10 @@
+assets/m*.mp4
+assets/a_*.mp4
+liste.txt
+da/
+miniature/node_modules
+cache_voix/
+voice.wav
+mix.wav
+video.mp4
+apercus/
