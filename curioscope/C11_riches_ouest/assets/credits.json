@@ -1,0 +1,86 @@
+{
+ "p_petty": {
+  "titre": "William Petty, gravure ancienne",
+  "musee": "Wellcome Collection",
+  "licence": "domaine public / CC0",
+  "f": "V0004638"
+ },
+ "p_chem": {
+  "titre": "Cheminées d’usine, gravure ancienne",
+  "musee": "Wellcome Collection",
+  "licence": "domaine public / CC0",
+  "f": "V0039424"
+ },
+ "p_usine": {
+  "titre": "Usine de laine, Écosse, gravure ancienne",
+  "musee": "Wellcome Collection",
+  "licence": "domaine public / CC0",
+  "f": "V0039761"
+ },
+ "p_perth": {
+  "titre": "Usine à Perth, Écosse, gravure ancienne",
+  "musee": "Wellcome Collection",
+  "licence": "domaine public / CC0",
+  "f": "V0039758ER"
+ },
+ "p_buck": {
+  "titre": "Palais de Buckingham, carte postale ancienne",
+  "musee": "Bibliothèque du Congrès",
+  "licence": "domaine public / CC0",
+  "f": "1b01900"
+ },
+ "p_banquet": {
+  "titre": "Whitehall, gravure de 1815",
+  "musee": "Art Institute of Chicago",
+  "licence": "domaine public / CC0",
+  "f": "banquet"
+ },
+ "p_whitehall": {
+  "titre": "Le palais de Whitehall, gravure de 1647",
+  "musee": "Art Institute of Chicago",
+  "licence": "domaine public / CC0",
+  "f": "whitehall"
+ },
+ "p_londres": {
+  "titre": "Londres, gravure du XVIIe siècle",
+  "musee": "Art Institute of Chicago",
+  "licence": "domaine public / CC0",
+  "f": "londres1643"
+ },
+ "p_charing": {
+  "titre": "Claude Monet, Charing Cross Bridge, 1901",
+  "musee": "Art Institute of Chicago",
+  "licence": "domaine public / CC0",
+  "f": "charing"
+ },
+ "p_parlement": {
+  "titre": "Claude Monet, Le Parlement de Londres",
+  "musee": "Art Institute of Chicago",
+  "licence": "domaine public / CC0",
+  "f": "parlement"
+ },
+ "p_waterloo": {
+  "titre": "Claude Monet, Waterloo Bridge",
+  "musee": "Art Institute of Chicago",
+  "licence": "domaine public / CC0",
+  "f": "waterloo"
+ },
+ "p_boulevard": {
+  "titre": "Un boulevard à Paris, photo de 1843",
+  "musee": "Art Institute of Chicago",
+  "licence": "domaine public / CC0",
+  "f": "boulevard"
+ },
+ "p_tiroir": {
+  "titre": "Phalènes du bouleau, les deux formes",
+  "musee": "iNaturalist",
+  "licence": "CC0",
+  "f": "229657853"
+ },
+ "p_tiroir2": {
+  "titre": "Phalènes du bouleau, les deux formes",
+  "musee": "iNaturalist",
+  "licence": "CC0",
+  "f": "229664416"
+ }
+}

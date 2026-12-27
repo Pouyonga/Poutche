@@ -1,0 +1,219 @@
+{
+ "cle": "newyork",
+ "titre": "Les rues de New York fument. Et sous Paris ?",
+ "miniature": "Fond uni bleu nuit. Sujet unique, énorme : une cheminée de chantier rayée orange et blanc, fabriquée en papier par nous, plantée dans un petit disque de bitume. Un gros panache de coton blanc en sort et touche le haut du cadre. Pas de rue, pas de taxi, pas de gratte-ciel, pas de personne. Étiquette blanche en haut à gauche : SOUS PARIS AUSSI. Coin bas droit libre. Ce qu'on voit en premier : un tuyau rayé qui crache du blanc. Le panache doit garder un bord net pour rester lisible à 168 x 94 pixels.",
+ "texte_miniature": "SOUS PARIS AUSSI",
+ "note_clic": "7/10 : objet rayé très visible et question que tous les films ont posée. Mais beaucoup de Français n'ont jamais remarqué ce tuyau, et le texte ne prend son sens qu'avec le titre.",
+ "titres_ecartes": [
+  "Pourquoi de la fumée sort des rues de New York ? (titre de départ : c'est presque le titre français affiché par YouTube pour Cheddar, « Pourquoi de la vapeur s'échappe des rues de New York »)",
+  "Pourquoi New York fume, et pas Paris ? (faux possible : rien ne prouve que Paris ne fume jamais)",
+  "Pourquoi New York fume ? (titre de Jeireem, 856 vues)",
+  "La fumée de New York n'est pas de la fumée",
+  "À New York, la pluie fait fumer les rues",
+  "New York vend de la vapeur, et ça se voit"
+ ],
+ "miniatures_ecartees": [
+  "Taxi jaune dans la vapeur : image vue partout, et deux sujets au lieu d'un",
+  "Plaque d'égout fumante vue de dessus : ressemble à une assiette en petit",
+  "Casserole géante posée sur Manhattan : jolie idée, mais trois choses à comprendre",
+  "Explosion de 2007 : il y a eu un mort, et c'est un autre sujet"
+ ],
+ "intro": [
+  {
+   "t": "0:00-0:03",
+   "voix": "Une rue qui fume. Et pourtant, aucun feu !",
+   "image": "La cheminée rayée de la miniature, vraie photo, panache plein cadre. Se comprend sans le son."
+  },
+  {
+   "t": "0:03-0:08",
+   "voix": "Le site officiel de la ville le dit : c'est de la vapeur, et c'est normal.",
+   "image": "Vraie capture de NYC 311 : « Steam rising from a sewer manhole is a natural occurrence » entourée."
+  },
+  {
+   "t": "0:08-0:12",
+   "voix": "Alors, pourquoi les rues de New York fument ? Et sous Paris ?",
+   "image": "Question en étiquette, demi-seconde de silence."
+  },
+  {
+   "t": "0:12-0:18",
+   "voix": "Le métro ? Les égouts ? C'est souvent la première idée.",
+   "image": "Un métro de papier passe sous la rue, le panache ne bouge pas."
+  },
+  {
+   "t": "0:18-0:25",
+   "voix": "Sauf que sous Manhattan, il y a cent soixante-neuf kilomètres de tuyaux remplis de vapeur brûlante.",
+   "image": "Vraie capture de Con Edison : 105 miles. Conversion écrite en petit."
+  },
+  {
+   "t": "0:25-0:30",
+   "voix": "Et l'été, cette vapeur brûlante sert à fabriquer… du froid. La preuve avant deux minutes.",
+   "image": "Un tuyau rouge entre dans un immeuble, un glaçon en sort."
+  },
+  {
+   "t": "0:30-0:45",
+   "voix": "Regarde une casserole. La vraie vapeur est invisible. Ce nuage blanc, ce sont de minuscules gouttes d'eau, nées quand elle refroidit. Donc, dans la rue, tu ne vois pas de la fumée. Tu vois un nuage, fabriqué sur place. Mais avec l'eau de qui ?",
+   "image": "Vraie casserole filmée, flèche sur l'espace vide juste au-dessus de l'eau, puis sur le nuage. Première petite réponse avant 0:45 ; dernière phrase = énigme."
+  }
+ ],
+ "plan": [
+  {
+   "m": "0:45",
+   "texte": "À QUOI ÇA SERT ? Une seule grande chaudière partagée au lieu d'une par immeuble. La vapeur chauffe l'Empire State Building, stérilise des instruments d'hôpital, règle l'humidité de musées. PROMESSE PAYÉE vers 1:35 : elle fait aussi du froid. Geste simple : souffle sur ta main mouillée, l'eau qui s'évapore refroidit. La machine utilise ce principe, et la vapeur chaude relance le cycle. Con Edison annonce environ 700 000 tonnes de froid (unité américaine : l'expliquer ou ne pas la dire). Réponse partielle : New York a un chauffage de ville, et il tourne toute l'année."
+  },
+  {
+   "m": "2:00",
+   "texte": "LA RÉPONSE ÉVIDENTE, TESTÉE. « Donc, les tuyaux fuient. » C'est vrai, parfois. La cheminée orange se pose quand Con Edison connaît un problème contrôlable et a prévu la réparation ; elle envoie le nuage au-dessus des voitures. Mais la même page ajoute une deuxième cause, que presque personne ne lit : une fuite… d'EAU. Réponse partielle : la cheminée est un pansement, pas une usine. Ce que cela n'explique pas : les plaques qui fument alors qu'aucun tuyau de vapeur n'est percé."
+  },
+  {
+   "m": "3:10",
+   "texte": "UN SEUL RÉCIT : 3 MARS 1882. Une banque de Broadway reçoit de la vapeur par la rue : c'est le premier client. En décembre, 62 clients. En 1886, 350 clients et 8 km de tuyaux. Pourquoi ça tient depuis plus de 140 ans ? Des immeubles serrés, et de la place gagnée en sous-sol. 60 secondes au plus. Réponse partielle : si la vapeur est encore là, c'est parce que la ville est dense."
+  },
+  {
+   "m": "4:15",
+   "texte": "CHANGEMENT DE FORME : ON DESCEND SOUS PARIS. Devine : quelle ville a le plus long réseau de vapeur ? Con Edison annonce 105 miles, soit 169 km. Le document de la Ville de Paris (chiffres 2019) donne 398 km de lignes vapeur, avec 235 degrés en moyenne. Plus du double ! Tu marches peut-être dessus. Preuve : tableau officiel, on additionne les quatre cases à l'écran. En 2019, 11 fuites sur ce réseau de vapeur. Réponse partielle et honnête : avoir de la vapeur sous les pieds ne suffit pas à faire fumer une rue."
+  },
+  {
+   "m": "5:25",
+   "texte": "L'INDICE. Retour à New York : pendant et après les fortes pluies, Con Edison va contrôler ses regards sous les plaques (amNY). Bizarre : pourquoi surveiller des tuyaux brûlants justement quand il pleut ? L'eau froide devrait éteindre, pas allumer. Le spectateur cherche. On remontre la dernière phrase de l'ouverture : « l'eau de qui ? »"
+  },
+  {
+   "m": "6:00",
+   "texte": "LA VRAIE CAUSE (71 %). Silence. Souvent, ce nuage n'est PAS la vapeur que New York vend. C'est de l'eau venue d'ailleurs, pluie, neige fondue ou tuyau d'eau percé, qui tombe sur un tuyau brûlant ou sur une plaque. Phrase officielle de NYC 311 surlignée : « water falling on a steam pipe or manhole cover, or a steam leak ». Démonstration filmée : quelques gouttes sur une poêle chaude, le nuage part. Dire « souvent », jamais « toujours » ni « 90 % » : personne ne publie la proportion."
+  },
+  {
+   "m": "7:00",
+   "texte": "CE QUI CHANGE LE SENS. Ce joli nuage est aussi un signal. Con Edison demande d'appeler si la vapeur sort d'une plaque sans cheminée. Le 18 juillet 2007, après une forte pluie, un tuyau explose près de Grand Central : une personne meurt. Selon le rapport cité par amNY, l'eau de pluie avait refroidi le tuyau, trop d'eau s'était formée dedans, et un purgeur était bouché par un produit de réparation. 45 secondes, ton sobre, pas d'effet."
+  },
+  {
+   "m": "7:55",
+   "texte": "LA RÉPONSE EN DEUX PHRASES. « Les rues de New York fument parce qu'une chaudière géante court sous Manhattan, et que la moindre eau qui la touche devient un nuage. Sous Paris, un réseau encore plus long travaille, bien plus discret. » Retour à la cheminée : on verse un verre d'eau, le nuage repart. Question épinglée : « Tu as déjà vu une rue fumer chez toi ? Quelle ville ? » Fin 8:20, sans annonce."
+  }
+ ],
+ "wow": "De 6:00 à 6:25 : coupe de rue en papier. Il pleut des confettis bleus ; ils glissent par la plaque, touchent un tuyau rouge et éclatent en coton blanc qui remonte jusqu'à la rue. Fondu avec une vraie poêle chaude où tombent trois gouttes. Aucun chiffre, une seule phrase : « C'est la pluie qui fume. » Codable en canvas (particules bleues qui deviennent blanches au contact). Prise réelle : poêle filmée, ou animation si le créateur n'a pas le temps.",
+ "sources": [
+  {
+   "nom": "NYC 311, manhole cover",
+   "url": "https://portal.311.nyc.gov/article/?kanumber=KA-01669",
+   "prouve": "Relu. Vapeur d'une plaque : phénomène normal, surtout en hiver ; causée par de l'eau tombant sur un tuyau de vapeur ou une plaque, ou par une fuite de vapeur"
+  },
+  {
+   "nom": "Con Edison, Steam Safety",
+   "url": "https://www.coned.com/en/safety/energy-safety/steam-safety",
+   "prouve": "Relu. La cheminée signale une fuite de vapeur contrôlable OU une fuite d'eau souterraine qui produit de la vapeur ; appeler si la vapeur sort d'une plaque ou d'une fissure"
+  },
+  {
+   "nom": "Con Edison, How we source our steam",
+   "url": "https://www.coned.com/en/about-us/how-we-source-our-energy/steam",
+   "prouve": "Relu. 105 miles de conduites, 3 000 regards, 1 800 clients (une autre page dit un peu plus de 1 500)"
+  },
+  {
+   "nom": "Con Edison, Steam Long-Range Plan",
+   "url": "https://www.coned.com/-/media/files/coned/documents/our-energy-future/our-energy-vision/long-range-plans/steam-long-range-plan.pdf",
+   "prouve": "Relu. Plus grand réseau de vapeur de ville des États-Unis, Empire State et Chrysler, usages, place gagnée, 60 % de vapeur issue de la production d'électricité"
+  },
+  {
+   "nom": "Con Edison, Steam FAQs",
+   "url": "https://www.coned.com/en/commercial-industrial/steam/faq",
+   "prouve": "Relu. Vapeur à environ 358 °F (181 °C) ; deux façons de faire du froid avec elle"
+  },
+  {
+   "nom": "Ville de Paris, schéma directeur du réseau de chaleur 2020-2050, partie 2",
+   "url": "https://cdn.paris.fr/paris/2022/10/19/cabffef9193280d1fda756c3d86df263.pdf",
+   "prouve": "Relu, tableau 1, page 110. Vapeur : 346 + 31 + 19 + 2 = 398 km en 2019 (avec les communes voisines) ; 235 °C en moyenne ; 11 fuites sur la vapeur et 94 sur le retour d'eau en 2019 ; concession de 1927"
+  },
+  {
+   "nom": "Slate, What is the steam rising from below New York City streets?, 2012",
+   "url": "https://www.slate.com/blogs/browbeat/2012/11/23/what_is_the_steam_rising_from_below_new_york_city_streets_our_latest_what.html",
+   "prouve": "Relu. Une grande partie n'est pas la vapeur du réseau, mais de l'eau d'ailleurs chauffée à son contact. PIÈGE : la phrase « plus de vapeur après la pluie ou la neige » s'y trouve dans une MAUVAISE réponse du quiz : interdite de citation"
+  },
+  {
+   "nom": "amNY, NYC steam system, 2018",
+   "url": "https://www.amny.com/news/nyc-steam-system-1-20146953/",
+   "prouve": "Relu. Rapport ABS sur 2007 : forte pluie, tuyau inondé, purgeur bouché ; regards contrôlés pendant et après les fortes pluies"
+  },
+  {
+   "nom": "IEEE Spectrum, Source of New York steam blast…",
+   "url": "https://spectrum.ieee.org/source-of-new-york-steam-blast-is-a-literal-mystery",
+   "prouve": "Relu. 62 clients en 1882, 350 quatre ans plus tard, environ 5 miles de conduites. Se trompe de jour pour l'explosion (16 au lieu du 18 juillet)"
+  },
+  {
+   "nom": "cultureNOW, 1st New York Steam Plant",
+   "url": "https://culturenow.org/site/1st-new-york-steam-plant",
+   "prouve": "Relu. 3 mars 1882, premier client United Bank Building, 88-92 Broadway"
+  },
+  {
+   "nom": "Institut royal météorologique de Belgique, composition des nuages",
+   "url": "https://www.meteo.be/fr/infos/dico-meteo/nuages-composition",
+   "prouve": "Lu par outil. La vapeur d'eau est un gaz invisible"
+  },
+  {
+   "nom": "IMAGE : cheminée orange, Madison Avenue, 2018, 5472 x 3648, CC BY-SA 4.0 (Tdorante10)",
+   "url": "https://commons.wikimedia.org/wiki/File:56th_St_Madison_Av_td_(2018-08-16)_04_-_Steam_Funnel.jpg",
+   "prouve": "Licence lue"
+  },
+  {
+   "nom": "IMAGE : vapeur sortant d'un égout, mai 1973, 3000 x 2012, domaine public (Chester Higgins, agence EPA)",
+   "url": "https://commons.wikimedia.org/wiki/File:STEAM_RISING_FROM_SEWER_-_NARA_-_547695.jpg",
+   "prouve": "Licence lue. La meilleure : ancienne, libre, grande"
+  },
+  {
+   "nom": "IMAGE : rue en travaux et vapeur, 6016 x 4016, CC0 (Ian Schneider)",
+   "url": "https://commons.wikimedia.org/wiki/File:Steam_in_new_york_street_(Unsplash).jpg",
+   "prouve": "Licence CC0 lue, mais fichier marqué « à vérifier » sur Commons"
+  },
+  {
+   "nom": "IMAGE : vapeur et taxi, 2013, 3264 x 2448, CC BY-SA 2.0 (jehangreco)",
+   "url": "https://commons.wikimedia.org/wiki/File:Smoke_and_taxi_(13578982475)_(2).jpg",
+   "prouve": "Licence lue"
+  },
+  {
+   "nom": "IMAGE : explosion du 18 juillet 2007, 1201 x 1780, CC BY-SA 2.0 (arvind grover)",
+   "url": "https://commons.wikimedia.org/wiki/File:NYC_steam_explosion_4.jpg",
+   "prouve": "Licence lue. Une seule fois, sans gros plan sur des personnes"
+  },
+  {
+   "nom": "IMAGES : 138 fichiers sur la vapeur de New York",
+   "url": "https://commons.wikimedia.org/wiki/Category:New_York_City_steam_system",
+   "prouve": "Catégorie lue ; licence à lire fichier par fichier"
+  }
+ ],
+ "risques": [
+  "PIÈGE DE LICENCE : le clip Mixkit « Steam coming out of the bottom » et le clip de pluie dans la rue (48004) sont réservés à un usage PERSONNEL. Ne pas les utiliser",
+  "LÉGENDE : « c'est la vapeur du métro ». Aucune source officielle ne le dit pour les cas habituels ; ne pas dire pour autant que rien ne sort jamais du métro",
+  "LÉGENDE : « ce sont toujours des fuites », et l'inverse, « ce n'est jamais la vapeur du réseau ». Les deux sont faux : la ville cite les deux causes",
+  "LÉGENDE : « New York a le plus grand réseau du monde ». Con Edison dit seulement le plus grand du pays. Paris est plus long ; ne pas dire que Paris vend plus de vapeur, on ne l'a pas vérifié",
+  "Pourquoi Paris fume moins : NON PROUVÉ. Aucune source ne compare. Dire les faits (longueur, 11 fuites) et s'arrêter là",
+  "Le chiffre parisien inclut 33 km hors de Paris et date de 2019 ; les 47 km de branchements n'y sont pas. Le chiffre de New York inclut les raccordements",
+  "Explosion de 2007 : un mort et des dizaines de blessés, ton sobre. Un autre rapport, commandé par des avocats, accuse une soudure : dire « selon le rapport de… »",
+  "La cause finale se devine tôt chez un spectateur bricoleur : l'énigme « l'eau de qui ? » doit être posée clairement",
+  "Photos CC BY-SA : créditer l'auteur dans la description ; pour la miniature, fabriquer notre propre cheminée",
+  "Extraits de films (Taxi Driver, etc.) interdits : citer seulement"
+ ],
+ "notes": {
+  "clic": 22,
+  "demande": 9,
+  "retention": 14,
+  "originalite": 5,
+  "vie": 6,
+  "faisabilite": 9
+ },
+ "total": 65,
+ "demande": "Relevé du 27 décembre 2026 (yt-dlp). ANGLAIS, réussites : Cheddar 2 365 121 vues, janvier 2021, 1,08 million d'abonnés, 9:44, et YouTube l'affiche en français sous un titre traduit (https://youtu.be/QRKzA8JlYBU) ; New York Times 691 133 (https://youtu.be/mAB1gesb8cQ, date non lue) ; Cheddar 348 892, 01/04/2022 (https://youtu.be/sUq5nQXczEg). Ce sont de grosses chaînes : pas une preuve pour nous. ANGLAIS, échecs de petites chaînes : Never Obsolete 101 vues, 04/11/2026, 1 abonné (https://youtu.be/5_iYbKPIHAg) ; City Machines 412 (https://youtu.be/YWApzPV8sNk) ; Map Motive 218 (https://youtu.be/pfKhES9LyU0) ; Old American Home Secrets 85 (https://youtu.be/50PE1xSiRbc) ; quatre autres entre 2 et 6 vues (dates et abonnés non lus). FRANÇAIS : Jeireem, « POURQUOI NEW YORK FUME ? », 856 vues, 18/05/2021, 2 500 abonnés, 2:47 (https://youtu.be/LkoDRX-VGs0) ; cnewyork, 1 189 vues, 22 secondes. Aucune vidéo française de plus de 5 minutes trouvée. PARIS : Circuit Caché, 157 vues (https://youtu.be/pC415hcVKf8). SUGGESTIONS YouTube fr : presque rien, seulement « fumee a new york » ; « new york fumée » mène aux incendies du Canada. En anglais : « new york steam system », « new york steam vents ».",
+ "certitude": "PROUVÉ : la vapeur, les deux causes, les longueurs des réseaux, la pluie de 2007 selon le rapport. PROBABLE : l'eau extérieure cause une grande partie des nuages (Slate), proportion inconnue. PARI : la demande en français ; aucune petite chaîne n'a réussi ce sujet dans notre relevé.",
+ "musique_son": "Le souffle de la vapeur est le fil sonore : léger partout, coupé net à 6:00. Puis trois gouttes et leur « tss » sur la poêle : c'est le son de la réponse. Basse discrète, aucune musique pendant l'explosion de 2007.",
+ "critique": {
+  "depart": "0:50, puis 3:10",
+  "raison": "Beaucoup savent déjà que « c'est le chauffage » : si je l'entends à 0:50, je pense avoir fini. Seul le froid fabriqué avec du chaud me garde. À 3:10, 1882 est le moment faible : 60 secondes, un immeuble, une date. Paris à 4:15 est la vraie raison de cliquer pour un Français. À Abidjan ou Dakar, le lien est mince : la casserole et la clim, pas le chauffage.",
+  "corrige": "Titre changé : le titre de départ doublait celui de Cheddar en français. Paris passe au centre. « Paris ne fume pas » retiré, faute de preuve. La pluie devient la vraie cause, à 71 %. « Plus grand réseau du monde » retiré. Deux clips Mixkit écartés pour licence. Note 65 au lieu de 78 : aucune réussite d'une petite chaîne, aucune suggestion française, réponse de base trop connue."
+ },
+ "a_verifier": [
+  "« Plus de vapeur quand il pleut » : aucune mesure trouvée, ne pas l'affirmer. S'appuyer sur NYC 311 et sur les contrôles pendant et après les fortes pluies",
+  "Rapport de Con Edison sur 2007 : le site des investisseurs a refusé l'accès (403) ; le résumé vient d'amNY. Un document de tribunal de 2022 décrit aussi l'eau d'égout qui touche les tuyaux : accès refusé, vu en extrait seulement, ne pas le montrer",
+  "Pourquoi Paris fume moins (caniveaux, isolation, fuites) : poser la question à l'exploitant, ou garder le silence",
+  "Réseau de Paris : nouvel exploitant au 1er janvier 2027 et chiffres de 2019 : chercher un chiffre plus récent et écrire la date",
+  "Nombre de blessés de 2007 : les pages lues parlent de « plus de quarante » ; à recouper avant de donner un nombre",
+  "700 000 tonnes de froid : vu en extrait de la page « steam maintenance tips » de Con Edison, non daté : chiffre facultatif",
+  "Prise réelle de la casserole et de la poêle : le créateur peut-il la filmer en 1 minute ? Sinon, chercher un clip à licence commerciale",
+  "Photo CC0 d'Unsplash : statut « à vérifier » sur Commons, préférer celle de 1973"
+ ]
+}

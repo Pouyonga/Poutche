@@ -1,0 +1,52 @@
+# Prompt maître : une vidéo CurioScope d'expert
+
+À coller dans une nouvelle session, en changeant seulement le numéro.
+
+---
+
+**Fais la vidéo CurioScope numéro [N]. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature.**
+
+Commence par récupérer le travail déjà fait :
+`git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD`
+Lis ensuite `curioscope/LISTE_VIDEOS.md` (sujet, date, titre), `curioscope/PROMPT_VIDEO.md` (la méthode), `curioscope/cabinet/rapports/v2_retention.md`, `v2_miniatures.md`, et le dossier du sujet dans `curioscope/cabinet/sujets/`. Le modèle de fabrication est `curioscope/C11_riches_ouest/`.
+
+J'autorise l'utilisation de plusieurs agents en parallèle (outil Workflow) pour le cabinet et l'agence. Ne me pose une question que si tu es bloqué.
+
+## Étape 1. Le cabinet (avant d'écrire)
+1. **Le vérificateur** rouvre les sources d'origine. Un fait clé sans deux sources sérieuses sort de la vidéo. Les légendes sont dites comme des légendes.
+2. **Le chercheur** regarde ce qui existe déjà en français et en anglais : vues, abonnés, date, succès et échecs. Il dit ce que nous faisons de différent.
+3. **Le spectateur sévère** répond : est-ce que je clique ? est-ce que je l'envoie à quelqu'un ?
+4. Si le sujet tombe sous 65/100, le dire et proposer le suivant de la liste.
+
+## Étape 2. Le texte
+- 8 à 10 minutes, 7 000 à 8 000 signes, « tu », phrases courtes, un chiffre à la fois.
+- **0 à 45 s** : l'anomalie se voit sans le son ; une preuve entourée avant 8 s ; la question du titre avant 13 s ; ce que tout le monde croit ; le fait qui le casse ; une seule promesse.
+- Un jeu ou un geste avant 1 min 15, puis un changement de forme toutes les 60 à 90 secondes.
+- Chaque partie donne une petite réponse et ouvre la suivante. **La vraie réponse arrive après 70 %.**
+- Dire honnêtement la limite. Finir par un retour à la première image et une question simple.
+- Interdits : « trois suspects », « Moi, c'est Lou », la réponse dès l'ouverture, l'annonce de la vidéo suivante, une phrase qui résume la phrase d'avant.
+- Le français du quotidien et l'Afrique francophone doivent pouvoir se reconnaître dans la vidéo.
+
+## Étape 3. L'agence attaque le texte (avant la voix)
+Quatre relecteurs séparés : faits, rétention, trois spectateurs différents, direction artistique. Corriger tout ce qui est « bloquant » ou « important ». Refaire une relecture si le texte a beaucoup changé.
+
+## Étape 4. Voix, images, montage
+- Vérifier d'abord le solde ElevenLabs. Voix « Victoire », réglages de `script.py`. **Une seule prise.**
+- Images : vraies captures des sources avec la phrase entourée, vraies photos libres de droits avec leur crédit, animations en papier faites pour ce sujet. Jamais la même image plus de 2 fois, jamais plus de 4 secondes sans mouvement dans l'ouverture.
+- Un « moment fort » que l'on ne trouve dans aucune autre vidéo sur le sujet.
+- Lou et Globi dans des petits rôles utiles. Bruitages rares, 9 musiques existantes.
+
+## Étape 5. La miniature
+- Au moins 6 idées, 3 maquettes, regardées à 168 pixels de large à côté de vraies miniatures concurrentes.
+- Une seule chose énorme, fond simple, 0 à 3 mots, sans visage, coin bas droit libre. Elle pose la question et ne donne jamais la réponse.
+- Note sur 10 critère par critère, sans la gonfler. Sous 9, recommencer ; si une photo manque, dire laquelle.
+
+## Étape 6. Le contrôle final (avant de livrer)
+- `fabrique/controle.py` doit passer. Regarder des images de toute la vidéo, pas seulement du début.
+- Un agent qui n'a rien fabriqué regarde les planches et le texte : fautes, texte illisible, image qui contredit la voix, répétitions.
+- Vérifier durée, son, sous-titres.
+
+## Étape 7. Livrer
+Dans le chat et dans le Kit CurioScope : vidéo MP4, miniature avec sa note, un seul titre, description avec chapitres et sources, tags, sous-titres, commentaire à épingler, date et heure. Dire les points faibles honnêtement. Mettre à jour `LISTE_VIDEOS.md`, puis commit et push.
+
+**Une promesse à ne jamais faire :** personne ne peut garantir qu'une vidéo sera virale. Le but est d'enlever toutes les raisons de ne pas cliquer et de partir.

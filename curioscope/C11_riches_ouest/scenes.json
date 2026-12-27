@@ -1,0 +1,2278 @@
+{
+ "accent": [
+  255,
+  210,
+  63
+ ],
+ "fond": [
+  12,
+  80,
+  100
+ ],
+ "rendu": {
+  "sat": 1.05,
+  "con": 1.03,
+  "bri": 1.0
+ },
+ "vignette": 60,
+ "grain": 0.015,
+ "fondu": 0.2,
+ "musique": {
+  "serie": 2,
+  "plan": [
+   [
+    0,
+    "tension"
+   ],
+   [
+    "s12",
+    "enquete"
+   ],
+   [
+    "s31",
+    "tension"
+   ],
+   [
+    "s39",
+    "enquete"
+   ],
+   [
+    "s72",
+    "tension"
+   ],
+   [
+    "s85",
+    "enquete"
+   ],
+   [
+    "s106",
+    "tension"
+   ],
+   [
+    "s128",
+    "enquete"
+   ],
+   [
+    "s145",
+    "enquete"
+   ],
+   [
+    "s161",
+    "tension"
+   ],
+   [
+    "s177",
+    "conclusion"
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "start": "s0",
+   "type": "video",
+   "src": "assets/a_ouverture.mp4",
+   "elements": []
+  },
+  {
+   "start": "s3",
+   "type": "doc",
+   "src": "assets/e_villes.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.15,
+   "entourer": "s3/w:même",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s3/w:même",
+     "text": "Le « côté est » de Londres, New York ou Paris",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Heblich, Trew et Zylberberg, « East-Side Story », Journal of Political Economy, 2021"
+    }
+   ]
+  },
+  {
+   "start": "s4",
+   "type": "video",
+   "src": "assets/a_question.mp4",
+   "impact": true,
+   "elements": []
+  },
+  {
+   "start": "s5",
+   "type": "photo",
+   "src": "assets/p_buck.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s5/w:rois",
+     "text": "LES ROIS ?",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 190,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Palais de Buckingham, carte postale ancienne · Bibliothèque du Congrès"
+    }
+   ]
+  },
+  {
+   "start": "s7",
+   "type": "photo",
+   "src": "assets/p_usine.jpg",
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s7/w:sans",
+     "text": "SANS PALAIS",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 150,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Usine de laine, Écosse, gravure ancienne · Wellcome Collection"
+    }
+   ]
+  },
+  {
+   "start": "s8",
+   "type": "doc",
+   "src": "assets/e_titre.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s8+0.2",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s8+0.2",
+     "text": "L’étude de 3 chercheurs",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Heblich, Trew et Zylberberg, « East-Side Story », Journal of Political Economy, 2021"
+    }
+   ]
+  },
+  {
+   "start": "s8/w:soixante-0.3",
+   "type": "video",
+   "src": "assets/a_villes70.mp4",
+   "debut": 1.08,
+   "elements": []
+  },
+  {
+   "start": "s10",
+   "type": "photo",
+   "src": "assets/p_londres.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.4,
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s10",
+     "text": "UN HOMME AVAIT DEVINÉ",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 130,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s11",
+     "text": "EN 1662 !",
+     "pos": [
+      960,
+      640
+     ],
+     "size": 200,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Londres, gravure du XVIIe siècle · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s12",
+   "type": "video",
+   "src": "assets/a_test.mp4",
+   "elements": []
+  },
+  {
+   "start": "s17",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s17+0.05",
+     "pos": [
+      560,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s17+0.15",
+     "pos": [
+      1340,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "texte",
+     "at": "s17+0.1",
+     "text": "GARDE TA RÉPONSE",
+     "pos": [
+      960,
+      130
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s19",
+   "type": "video",
+   "src": "assets/a_paris.mp4",
+   "elements": []
+  },
+  {
+   "start": "s22",
+   "type": "doc",
+   "src": "assets/d_insee.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.15,
+   "entourer": "s22+0.2",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s22+0.2",
+     "text": "18e, 19e, 20e : entre 20 % et 30 %",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Insee, chiffres 2021"
+    }
+   ]
+  },
+  {
+   "start": "s23",
+   "type": "video",
+   "src": "assets/a_penche.mp4",
+   "elements": []
+  },
+  {
+   "start": "s27",
+   "type": "doc",
+   "src": "assets/d_mars.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.15,
+   "entourer": "s28/w:pauvre",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s28/w:pauvre",
+     "text": "Marseille : nord et sud",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Insee, données 2012"
+    }
+   ]
+  },
+  {
+   "start": "s29",
+   "type": "video",
+   "src": "assets/m3417.mp4",
+   "assombrir": 0.35,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s29/w:souvent",
+     "text": "SOUVENT.",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 190,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s30",
+     "text": "PAS TOUJOURS.",
+     "pos": [
+      960,
+      660
+     ],
+     "size": 150,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s31",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s31+0.05",
+     "pos": [
+      560,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s31+0.15",
+     "pos": [
+      1340,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "texte",
+     "at": "s31/w:rois",
+     "text": "LES ROIS, LES NOBLES ?",
+     "pos": [
+      960,
+      130
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s32",
+   "type": "photo",
+   "src": "assets/p_boulevard.jpg",
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s33/w:louest",
+     "text": "DÉJÀ VERS L’OUEST",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 140,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Un boulevard à Paris, photo de 1843 · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s34",
+   "type": "video",
+   "src": "assets/a_manch.mp4",
+   "elements": []
+  },
+  {
+   "start": "s35",
+   "type": "photo",
+   "src": "assets/p_perth.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Usine à Perth, Écosse, gravure ancienne · Wellcome Collection"
+    }
+   ]
+  },
+  {
+   "start": "s35/w:usines#2",
+   "type": "photo",
+   "src": "assets/p_usine.jpg",
+   "zoom": [
+    1.35,
+    1.2
+   ],
+   "centre": [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Usine de laine, Écosse, gravure ancienne · Wellcome Collection"
+    }
+   ]
+  },
+  {
+   "start": "s35/w:usines#3",
+   "type": "photo",
+   "src": "assets/p_chem.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.2,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s35/w:usines#3",
+     "text": "DES USINES !",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 160,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Cheminées d’usine, gravure ancienne · Wellcome Collection"
+    }
+   ]
+  },
+  {
+   "start": "s36",
+   "type": "video",
+   "src": "assets/a_nordest.mp4",
+   "elements": []
+  },
+  {
+   "start": "s37",
+   "type": "doc",
+   "src": "assets/e_mosley.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.15,
+   "entourer": "s37+0.3",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s37+0.3",
+     "text": "Les fumées de Manchester partaient vers le nord-est",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 44
+    },
+    {
+     "type": "source",
+     "text": "Source : Heblich, Trew et Zylberberg, « East-Side Story », Journal of Political Economy, 2021"
+    }
+   ]
+  },
+  {
+   "start": "s38",
+   "type": "photo",
+   "src": "assets/p_charing.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s38/w:autre",
+     "text": "AUTRE CHOSE ?",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 170,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Claude Monet, Charing Cross Bridge, 1901 · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s39",
+   "type": "doc",
+   "src": "assets/e_titre.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s39/w:idée",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s39/w:idée",
+     "text": "« L’histoire du côté est »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Heblich, Trew et Zylberberg, « East-Side Story », Journal of Political Economy, 2021"
+    }
+   ]
+  },
+  {
+   "start": "s40",
+   "type": "doc",
+   "src": "assets/e_figa.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s40+1.6",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s40+1.6",
+     "text": "Vieilles cartes anglaises",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : plans anglais, dans Heblich, Trew et Zylberberg, « East-Side Story », Journal of Political Economy, 2021"
+    }
+   ]
+  },
+  {
+   "start": "s41",
+   "type": "doc",
+   "src": "assets/e_figb.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.15,
+   "entourer": "s41/w:cheminées",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s41/w:cheminées",
+     "text": "« Chimney » : cheminée",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : plans anglais, dans Heblich, Trew et Zylberberg, « East-Side Story », Journal of Political Economy, 2021"
+    }
+   ]
+  },
+  {
+   "start": "s42",
+   "type": "video",
+   "src": "assets/a_compte.mp4",
+   "elements": []
+  },
+  {
+   "start": "s46",
+   "type": "photo",
+   "src": "assets/p_waterloo.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s46/w:fumée",
+     "text": "ET LA FUMÉE ?",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 150,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Claude Monet, Waterloo Bridge · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s47",
+   "type": "doc",
+   "src": "assets/e_mesure.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s47/w:personne",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s47/w:personne",
+     "text": "Des mesures précises… bien plus tard",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Heblich, Trew et Zylberberg, « East-Side Story », Journal of Political Economy, 2021"
+    }
+   ]
+  },
+  {
+   "start": "s48",
+   "type": "video",
+   "src": "assets/a_temoin.mp4",
+   "impact": true,
+   "elements": []
+  },
+  {
+   "start": "s53",
+   "type": "video",
+   "src": "assets/a_cherche.mp4",
+   "elements": []
+  },
+  {
+   "start": "s59",
+   "type": "video",
+   "src": "assets/a_suie.mp4",
+   "elements": []
+  },
+  {
+   "start": "s63",
+   "type": "photo",
+   "src": "assets/p_tiroir.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s63/w:changé",
+     "text": "DEUX FORMES",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Phalènes du bouleau, les deux formes · iNaturalist"
+    }
+   ]
+  },
+  {
+   "start": "s64",
+   "type": "doc",
+   "src": "assets/d_phal.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s64/w:sombres",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s64/w:sombres",
+     "text": "La forme sombre dominait dans les zones industrielles",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 44
+    },
+    {
+     "type": "source",
+     "text": "Source : Butterfly Conservation (Royaume-Uni)"
+    }
+   ]
+  },
+  {
+   "start": "s65",
+   "type": "doc",
+   "src": "assets/e_releves.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s65/w:vieux",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s65/w:vieux",
+     "text": "54 relevés de papillons",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Heblich, Trew et Zylberberg, « East-Side Story », Journal of Political Economy, 2021"
+    }
+   ]
+  },
+  {
+   "start": "s66",
+   "type": "photo",
+   "src": "assets/p_tiroir2.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s66",
+     "text": "ÇA COLLE !",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 160,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Phalènes du bouleau, les deux formes · iNaturalist"
+    }
+   ]
+  },
+  {
+   "start": "s67",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s67+0.05",
+     "kicker": "Les papillons parlent",
+     "title": "Quel air, quel papillon ?",
+     "hauteur": 210,
+     "y": 460,
+     "taille": 66,
+     "premiere": 0.36,
+     "colonnes": [
+      "",
+      "Les clairs",
+      "Les sombres"
+     ],
+     "lignes": [
+      {
+       "at": "s67+0.2",
+       "cells": [
+        "Air propre",
+        "nombreux",
+        "rares"
+       ]
+      },
+      {
+       "at": "s67/w:sale",
+       "cells": [
+        "Air très sale",
+        "rares",
+        "nombreux"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "D’après : Heblich, Trew et Zylberberg, « East-Side Story », Journal of Political Economy, 2021"
+    }
+   ]
+  },
+  {
+   "start": "s68",
+   "type": "video",
+   "src": "assets/a_cent.mp4",
+   "elements": []
+  },
+  {
+   "start": "s69",
+   "type": "doc",
+   "src": "assets/e_chem.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s69/w:carte",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s69/w:carte",
+     "text": "Plus de 5 000 cheminées sur la carte",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Heblich, Trew et Zylberberg, « East-Side Story », Journal of Political Economy, 2021"
+    }
+   ]
+  },
+  {
+   "start": "s70",
+   "type": "photo",
+   "src": "assets/p_petty.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.5,
+     0.35
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s71/w:deviné",
+     "text": "IL L’AVAIT DEVINÉ",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 140,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "William Petty, gravure ancienne · Wellcome Collection"
+    }
+   ]
+  },
+  {
+   "start": "s72",
+   "type": "video",
+   "src": "assets/a_maisons.mp4",
+   "elements": []
+  },
+  {
+   "start": "s80",
+   "type": "video",
+   "src": "assets/m3977.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s80/w:coupable",
+     "text": "LE COUPABLE",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s82",
+   "type": "video",
+   "src": "assets/m52419.mp4",
+   "assombrir": 0.2,
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s82",
+     "text": "LE VENT !",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 280,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s83",
+   "type": "video",
+   "src": "assets/a_complice.mp4",
+   "elements": []
+  },
+  {
+   "start": "s85",
+   "type": "doc",
+   "src": "assets/e_ouest.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s85/w:surtout",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s85/w:surtout",
+     "text": "« surtout de l’ouest et du sud-ouest »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Heblich, Trew et Zylberberg, « East-Side Story », Journal of Political Economy, 2021"
+    }
+   ]
+  },
+  {
+   "start": "s86",
+   "type": "video",
+   "src": "assets/a_vent.mp4",
+   "debut": 4.11,
+   "elements": []
+  },
+  {
+   "start": "s89",
+   "type": "doc",
+   "src": "assets/e_poids.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s89/w:pèse",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s89/w:pèse",
+     "text": "30,59 à Ancoats, 6,25 à Bowdon",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Heblich, Trew et Zylberberg, « East-Side Story », Journal of Political Economy, 2021"
+    }
+   ]
+  },
+  {
+   "start": "s90-0.3",
+   "type": "video",
+   "src": "assets/a_pese.mp4",
+   "elements": []
+  },
+  {
+   "start": "s94",
+   "type": "doc",
+   "src": "assets/e_pekin.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s94/w:Manchester",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s94/w:Manchester",
+     "text": "Manchester, Oldham, Liverpool : au-dessus des pics de Pékin",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 42
+    },
+    {
+     "type": "source",
+     "text": "Source : Heblich, Trew et Zylberberg, « East-Side Story », Journal of Political Economy, 2021 (dioxyde de soufre, modèle)"
+    }
+   ]
+  },
+  {
+   "start": "s95",
+   "type": "video",
+   "src": "assets/a_partir.mp4",
+   "elements": []
+  },
+  {
+   "start": "s97",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s97+0.05",
+     "kicker": "Une question honnête",
+     "title": "Qui est arrivé en premier ?",
+     "hauteur": 210,
+     "y": 460,
+     "taille": 66,
+     "premiere": 0.3,
+     "colonnes": [
+      "",
+      "D’abord",
+      "Ensuite"
+     ],
+     "lignes": [
+      {
+       "at": "s97+0.2",
+       "cells": [
+        "Piste 1",
+        "les usines",
+        "les pauvres"
+       ]
+      },
+      {
+       "at": "s98/w:pauvres",
+       "cells": [
+        "Piste 2",
+        "les pauvres",
+        "les usines"
+       ],
+       "fort": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s99",
+   "type": "video",
+   "src": "assets/a_temps.mp4",
+   "elements": []
+  },
+  {
+   "start": "s101",
+   "type": "doc",
+   "src": "assets/e_1817.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s101/w:ressemblent",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s101/w:ressemblent",
+     "text": "1817 : « aucune preuve » d’une pauvreté plus forte ici",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 44
+    },
+    {
+     "type": "source",
+     "text": "Source : Heblich, Trew et Zylberberg, « East-Side Story », Journal of Political Economy, 2021"
+    }
+   ]
+  },
+  {
+   "start": "s102",
+   "type": "video",
+   "src": "assets/a_temps.mp4",
+   "debut": 8.81,
+   "elements": []
+  },
+  {
+   "start": "s104",
+   "type": "doc",
+   "src": "assets/e_forces.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s105/w:choisir",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s105/w:choisir",
+     "text": "Manchester : les plus pauvres « forcés » de vivre près des usines",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 42
+    },
+    {
+     "type": "source",
+     "text": "Source : Heblich, Trew et Zylberberg, « East-Side Story », Journal of Political Economy, 2021"
+    }
+   ]
+  },
+  {
+   "start": "s106",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "etapes",
+     "at": "s106",
+     "y": 330,
+     "items": [
+      {
+       "text": "Le coupable : le vent",
+       "at": "s106+0.05",
+       "n": "1"
+      },
+      {
+       "text": "La preuve : 1817, puis 1881",
+       "at": "s106+0.5",
+       "n": "2"
+      },
+      {
+       "text": "Le complice : ?",
+       "at": "s107",
+       "n": "3"
+      }
+     ]
+    },
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s106+0.05",
+     "pos": [
+      1560,
+      1090
+     ],
+     "hauteur": 820,
+     "parle": true
+    }
+   ]
+  },
+  {
+   "start": "s109",
+   "type": "video",
+   "src": "assets/m4264.mp4",
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s109",
+     "text": "UN GROS PROBLÈME",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 160,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s110",
+   "type": "video",
+   "src": "assets/a_efface.mp4",
+   "impact": true,
+   "elements": []
+  },
+  {
+   "start": "s112",
+   "type": "photo",
+   "src": "assets/p_parlement.jpg",
+   "zoom": [
+    1.3,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s112",
+     "text": "LONDRES, 1952",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Claude Monet, Le Parlement de Londres · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s112/w:brouillard",
+   "type": "doc",
+   "src": "assets/d_smog.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s112/w:quatre",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s112/w:quatre",
+     "text": "Environ 4 000 morts",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Met Office, service météo britannique"
+    }
+   ]
+  },
+  {
+   "start": "s113",
+   "type": "doc",
+   "src": "assets/d_lois.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s113/w:loi",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s113/w:loi",
+     "text": "1956, puis 1968 : fini la fumée noire",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Met Office, service météo britannique"
+    }
+   ]
+  },
+  {
+   "start": "s114",
+   "type": "video",
+   "src": "assets/m4263.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s114/w:charbon",
+     "text": "PLUS DE CHARBON",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s115",
+   "type": "video",
+   "src": "assets/a_revient.mp4",
+   "elements": []
+  },
+  {
+   "start": "s117",
+   "type": "video",
+   "src": "assets/a_melange.mp4",
+   "elements": []
+  },
+  {
+   "start": "s119",
+   "type": "doc",
+   "src": "assets/e_reste.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s119/w:deux",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s119/w:deux",
+     "text": "2011, quarante ans après",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Heblich, Trew et Zylberberg, « East-Side Story », Journal of Political Economy, 2021"
+    }
+   ]
+  },
+  {
+   "start": "s121",
+   "type": "video",
+   "src": "assets/a_reste.mp4",
+   "impact": true,
+   "elements": []
+  },
+  {
+   "start": "s122",
+   "type": "doc",
+   "src": "assets/e_prix.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s122+0.7",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s122+0.7",
+     "text": "environ 40 % d’écart de prix",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Heblich, Trew et Zylberberg, « East-Side Story », Journal of Political Economy, 2021"
+    }
+   ]
+  },
+  {
+   "start": "s123/w:Manchester",
+   "type": "video",
+   "src": "assets/a_prix.mp4",
+   "debut": 3.15,
+   "elements": []
+  },
+  {
+   "start": "s124",
+   "type": "video",
+   "src": "assets/a_pasville.mp4",
+   "elements": []
+  },
+  {
+   "start": "s126",
+   "type": "photo",
+   "src": "assets/p_waterloo.jpg",
+   "zoom": [
+    1.3,
+    1.45
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.4,
+   "impact": true,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s126",
+     "text": "LA VRAIE ÉNIGME",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 180,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Claude Monet, Waterloo Bridge · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s127",
+   "type": "video",
+   "src": "assets/m3977.mp4",
+   "debut": 5,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s127/w:voisin",
+     "text": "CHOISIR TON VOISIN ?",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s128",
+   "type": "video",
+   "src": "assets/a_rue.mp4",
+   "elements": []
+  },
+  {
+   "start": "s134",
+   "type": "video",
+   "src": "assets/m4263.mp4",
+   "assombrir": 0.3,
+   "debut": 7,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s134",
+     "text": "PAS BEAUCOUP",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 170,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s135",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s135+0.05",
+     "kicker": "Deux freins",
+     "title": "Pourquoi ils ne reviennent pas ?",
+     "hauteur": 210,
+     "y": 460,
+     "taille": 60,
+     "premiere": 0.2,
+     "colonnes": [
+      "",
+      "Le frein"
+     ],
+     "lignes": [
+      {
+       "at": "s135+0.1",
+       "cells": [
+        "1",
+        "Les riches s’installent près des riches"
+       ]
+      },
+      {
+       "at": "s136-0.4",
+       "cells": [
+        "2",
+        "Déménager coûte cher"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s136",
+   "type": "video",
+   "src": "assets/m2302.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s136/w:cher",
+     "text": "ÇA COÛTE CHER",
+     "pos": [
+      960,
+      865
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s137",
+   "type": "video",
+   "src": "assets/a_bloque.mp4",
+   "elements": []
+  },
+  {
+   "start": "s140",
+   "type": "doc",
+   "src": "assets/e_tip.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s140/w:point",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s140/w:point",
+     "text": "« une dynamique de basculement »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Heblich, Trew et Zylberberg, « East-Side Story », Journal of Political Economy, 2021"
+    }
+   ]
+  },
+  {
+   "start": "s141",
+   "type": "video",
+   "src": "assets/a_memoire.mp4",
+   "impact": true,
+   "elements": []
+  },
+  {
+   "start": "s144",
+   "type": "video",
+   "src": "assets/m4263.mp4",
+   "assombrir": 0.45,
+   "debut": 11.5,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s144/w:retiens",
+     "text": "RETIENS BIEN ÇA",
+     "pos": [
+      960,
+      330
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s144/w:pas",
+     "text": "PAS LA FAUTE",
+     "pos": [
+      960,
+      560
+     ],
+     "size": 190,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s144/w:ceux",
+     "text": "DE CEUX QUI Y VIVENT",
+     "pos": [
+      960,
+      750
+     ],
+     "size": 130,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Image d’illustration"
+    }
+   ]
+  },
+  {
+   "start": "s145",
+   "type": "video",
+   "src": "assets/a_gateau.mp4",
+   "elements": []
+  },
+  {
+   "start": "s148",
+   "type": "doc",
+   "src": "assets/e_vingt.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s148/w:part-0.3",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s148/w:part-0.3",
+     "text": "« jusqu’à 20 % », pas plus",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Heblich, Trew et Zylberberg, « East-Side Story », Journal of Political Economy, 2021"
+    }
+   ]
+  },
+  {
+   "start": "s149",
+   "type": "video",
+   "src": "assets/a_gateau.mp4",
+   "debut": 7.89,
+   "elements": []
+  },
+  {
+   "start": "s151",
+   "type": "video",
+   "src": "assets/a_parisvent.mp4",
+   "elements": []
+  },
+  {
+   "start": "s155",
+   "type": "photo",
+   "src": "assets/p_boulevard.jpg",
+   "zoom": [
+    1.3,
+    1.12
+   ],
+   "centre": [
+    [
+     0.35,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s155/w:avant",
+     "text": "AVANT LES USINES",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 140,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Un boulevard à Paris, photo de 1843 · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s156",
+   "type": "video",
+   "src": "assets/a_doigt.mp4",
+   "elements": []
+  },
+  {
+   "start": "s161",
+   "type": "photo",
+   "src": "assets/p_londres.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.3,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s161/w:mille",
+     "text": "LONDRES, 1662",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 150,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Londres, gravure du XVIIe siècle · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s162",
+   "type": "doc",
+   "src": "assets/d_petty_titre.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : William Petty, 1662 (Project Gutenberg)"
+    }
+   ]
+  },
+  {
+   "start": "s163",
+   "type": "photo",
+   "src": "assets/p_petty.jpg",
+   "zoom": [
+    1.15,
+    1.0
+   ],
+   "centre": [
+    [
+     0.5,
+     0.35
+    ],
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s163/w:William",
+     "text": "WILLIAM PETTY",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 150,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "William Petty, gravure ancienne · Wellcome Collection"
+    }
+   ]
+  },
+  {
+   "start": "s164",
+   "type": "photo",
+   "src": "assets/p_whitehall.jpg",
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.25,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s165/w:côté",
+     "text": "DE QUEL CÔTÉ ?",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 140,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Le palais de Whitehall, gravure de 1647 · Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "start": "s166",
+   "type": "doc",
+   "src": "assets/d_petty.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s167/w:vent",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s167/w:vent",
+     "text": "« le vent vient de l’ouest, près des 3/4 de l’année »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 44
+    },
+    {
+     "type": "source",
+     "text": "Source : William Petty, 1662 (Project Gutenberg)"
+    }
+   ]
+  },
+  {
+   "start": "s168",
+   "type": "doc",
+   "src": "assets/d_puant.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s168/w:fumées",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s168/w:fumées",
+     "text": "« fumées, vapeurs et puanteurs »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : William Petty, 1662 (Project Gutenberg)"
+    }
+   ]
+  },
+  {
+   "start": "s169",
+   "type": "doc",
+   "src": "assets/d_chelsea.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s169+0.3",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s169+0.3",
+     "text": "« Le palais du roi sera près de Chelsea »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : William Petty, 1662 (Project Gutenberg)"
+    }
+   ]
+  },
+  {
+   "start": "s170",
+   "type": "video",
+   "src": "assets/a_londres.mp4",
+   "elements": []
+  },
+  {
+   "start": "s175",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "etapes",
+     "at": "s175",
+     "y": 400,
+     "items": [
+      {
+       "text": "1662 : une idée",
+       "at": "s175+0.05",
+       "n": "1"
+      },
+      {
+       "text": "2021 : la vérification",
+       "at": "s176/w:chercheurs-0.4",
+       "n": "2"
+      }
+     ]
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s175+0.1",
+     "pos": [
+      1500,
+      960
+     ],
+     "hauteur": 560,
+     "phase": 1.3
+    }
+   ]
+  },
+  {
+   "start": "s177",
+   "type": "video",
+   "src": "assets/a_fin.mp4",
+   "elements": []
+  },
+  {
+   "start": "s180",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s180+0.02",
+     "pos": [
+      560,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s180+0.1",
+     "pos": [
+      1340,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "texte",
+     "at": "s180/w:cher",
+     "text": "Le côté cher, chez toi ?",
+     "pos": [
+      960,
+      130
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s182",
+     "text": "Dis-le-moi en commentaire !",
+     "pos": [
+      1290,
+      985
+     ],
+     "size": 76,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  }
+ ]
+}

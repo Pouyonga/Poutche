@@ -1,0 +1,63 @@
+import json
+P=[("Londres. Paris. New York. On y raconte la même chose : les beaux quartiers seraient tous du même côté.",.35),
+("Alors, riches à l'ouest, pauvres à l'est : pourquoi si souvent ?",.5),
+("La faute des rois ? C'est ce qu'on répond souvent. Sauf qu'on retrouve la même histoire dans une ville d'usines, sans le moindre palais !",.4),
+("Trois chercheurs ont fouillé soixante-dix villes anglaises. Leur coupable est invisible. Et un homme l'avait déjà deviné… en mille six cent soixante-deux !",.7),
+
+("D'abord, un test. Pense à la grande ville la plus proche. Le quartier trop cher pour toi, il est où ? Montre-le du doigt. Tu as trois secondes.",3.2),
+("Garde ta réponse. On va la mettre à l'épreuve.",.5),
+("À Paris, un seul arrondissement a moins de dix pour cent de pauvreté : il est à l'ouest. Et les trois plus touchés ? Regarde la carte : au nord et à l'est. Là, au moins une personne sur cinq est pauvre.",.4),
+("Mais la ville penche, elle n'est pas coupée en deux. Le seizième, à l'ouest, est célèbre pour ses riches. Le douzième, à l'est, beaucoup moins. Et pourtant, l'Insee les range dans le même groupe !",.4),
+("Et à Marseille, la règle tombe à l'eau. Là-bas, c'est plus pauvre au nord, et plus aisé au sud. Donc : souvent. Pas toujours.",.6),
+
+("Alors, les rois et les nobles ? À Paris, la piste est sérieuse. Il y a trois cents ans, les nouveaux riches préfèrent déjà s'installer à l'ouest, parfois tout près des nobles.",.4),
+("Mais voici notre ville sans palais : Manchester, en Angleterre. Des usines, des usines, et encore des usines ! Et pourtant, les plus pauvres se retrouvent, eux aussi, d'un seul côté : au nord-est.",.5),
+("Le roi n'explique pas Manchester. Il faut chercher autre chose.",.7),
+
+("Les chercheurs ont une idée un peu folle. Sur les vieilles cartes anglaises, les dessinateurs notaient tout. Même les cheminées d'usine ! Alors, ils les comptent. Une par une. Dans soixante-dix villes.",.4),
+("Résultat : plus de cinq mille cheminées.",1.1),
+("Mais une carte ne dit pas où tombait la fumée. Et à l'époque, presque personne ne la mesurait. Il leur faut un témoin. Un témoin vivant… que la fumée a marqué.",.6),
+("Le voici. C'est un papillon de nuit : la phalène du bouleau.",.5),
+("Au début, il est surtout clair. Posé sur une écorce claire, tu ne le vois presque pas. Cherche-le ! Trois secondes.",3.2),
+("Il est là ! Et les oiseaux, eux aussi, avaient du mal à le voir.",.4),
+("Puis les usines arrivent. La suie noircit les arbres. Et là, le papillon clair devient une cible ! Une forme sombre, très rare, prend sa place. Aucun papillon n'a changé de couleur. Les papillons sombres se font moins manger, alors ils ont plus de petits.",.45),
+("Les chercheurs ressortent donc de vieux relevés de papillons. Et ça colle avec leur carte ! Là où l'air était le plus sale, les papillons sombres sont bien plus nombreux. Entre l'endroit le plus propre et le plus sale, sur cent papillons, il y en a environ soixante de plus !",.45),
+("La carte de la fumée tient la route. Il manque le coupable. Celui que notre homme de mille six cent soixante-deux avait deviné.",.7),
+
+("À toi de jouer. On est en mille huit cent quatre-vingts. Voici une usine. Et voici deux maisons, à la même distance de la cheminée. Même taille, même jardin. Tu habites où ? À gauche, ou à droite ?",3.0),
+("Je te montre une journée ordinaire.",3.6),
+("Voilà le coupable. Tu l'as peut-être senti sur ta joue ce matin. Le vent !",.6),
+("Mais il n'a pas agi seul. Son complice arrive.",.6),
+("En Angleterre, le vent souffle surtout de l'ouest et du sud-ouest. Donc, jour après jour, la fumée part le plus souvent du même côté. Vers l'est. Vers le nord-est.",.45),
+("À Manchester, en mille neuf cent quinze, on pèse la saleté qui tombe du ciel. Au sud-ouest, loin des usines : six grammes par mètre carré. Près du centre : trente grammes. Presque cinq fois plus ! Bonne chance pour faire sécher ton linge.",.45),
+("Et selon leurs calculs, pour un gaz très irritant, certains quartiers de Manchester et de Liverpool dépassaient même les pires pics de Pékin, de nos jours !",.5),
+("Alors, celui qui peut payer s'en va. Et celui qui ne peut pas reste sous la fumée, près de l'usine.",.6),
+("Mais attends. Et si on avait simplement construit les usines à côté des pauvres ? Alors, les chercheurs remontent le temps. Ils regardent les métiers des habitants. En mille huit cent dix-sept, avant la grande fumée, ces quartiers ressemblent aux autres. Soixante-quatre ans plus tard… on y trouve plus de petits métiers, donc plus de familles pauvres.",.45),
+("La fumée n'a pas inventé la pauvreté. Mais elle a aidé à choisir où elle s'installe.",.9),
+
+("Affaire classée ? Non. Il y a un problème. Un gros. Regarde le ciel de ces villes, aujourd'hui.",.6),
+("La grande fumée noire a disparu !",2.6),
+("En mille neuf cent cinquante-deux, un brouillard de pollution tue environ quatre mille personnes à Londres. Le pays vote une loi, puis une deuxième, beaucoup plus dure. Et le charbon quitte les villes.",.45),
+("Les arbres redeviennent clairs. Et les papillons clairs reviennent ! Donc, dans les villes aussi, tout devrait se mélanger à nouveau. Non ?",.7),
+("Les chercheurs regardent les chiffres de deux mille onze. Quarante ans après. Et le dessin est toujours là.",1.0),
+("Même dans les prix ! Avec l'écart de fumée qu'il y avait à Manchester, ils calculent environ quarante pour cent de différence sur le prix des logements d'aujourd'hui.",.6),
+("Le papillon a changé. Pas la ville.",.8),
+("Voilà la vraie énigme. Comment une fumée disparue peut-elle encore choisir ton voisin ?",.7),
+("Imagine une rue. Sous la fumée, les maisons sont moins chères. Donc ceux qui arrivent ont moins d'argent. Puis la fumée s'en va. Et ceux qui ont de l'argent… ils reviennent ?",.6),
+("Pas beaucoup. Ils préfèrent s'installer près de ceux qui en ont déjà. Et déménager, ça coûte cher.",.5),
+("Et regarde ce détail. Les quartiers qui avaient reçu un peu de fumée se sont doucement rapprochés des autres. Les plus enfumés, eux, sont restés bloqués. Comme s'il existait un point de non-retour.",.7),
+("Voilà le complice : la mémoire de la ville. Dans ces villes anglaises, le vent a aidé à choisir le côté. Et la ville s'en est souvenue.",.9),
+("Alors, retiens bien ça : si un quartier est pauvre, ce n'est pas la faute de ceux qui y vivent.",1.1),
+
+("Est-ce que cette vieille fumée explique tout ? Non ! Imagine un gâteau, coupé en cinq. Elle en explique une part, au maximum. Le reste, c'est le travail, les logements, les transports… et l'histoire de chaque ville.",.45),
+("Et à Paris ? Le vent vient aussi de l'ouest, sept fois sur dix. C'est donc une piste. Mais ces chercheurs-là n'ont pas testé Paris. Et souviens-toi : les riches allaient déjà vers l'ouest avant les grandes usines.",.5),
+("Alors, reprends ton doigt du début. Il montrait quel côté ? À Abidjan, à Dakar, à Bruxelles ou à Lyon, pose-toi deux questions. D'où vient le vent ? Et où étaient les usines ?",.7),
+
+("Et notre homme de mille six cent soixante-deux ? Voici son livre. Il s'appelle William Petty. À Londres, on brûle déjà du charbon. Et il se demande de quel côté la ville va se déplacer.",.45),
+("Réponse : vers l'ouest. Parce que le vent vient de l'ouest, près des trois quarts de l'année. Et que là-bas, on respire beaucoup moins les fumées et les puanteurs.",.5),
+("Il fait même un pari. Dans cinq cents ans, le palais du roi sera près de Chelsea. À son époque, il est ici, à Whitehall. Aujourd'hui, il est là : à Buckingham. Plus à l'ouest, sur le chemin de Chelsea ! Et il lui reste cent trente-cinq ans pour gagner.",.6),
+("Il avait eu l'idée du vent. Plus de trois cent cinquante ans avant que des chercheurs aillent la vérifier !",.8),
+("La prochaine fois que tu traverses ta ville, lève les yeux. La fumée est partie. Le vent, lui, est toujours là.",.8),
+("Et chez toi, le côté cher, c'est l'ouest, l'est… ou autre chose ? Dis-le-moi en commentaire, avec le nom de ta ville !",.8)]
+json.dump(dict(voice_id="O31r762Gb3WFygrEOGh0",model_id="eleven_v4",voice_settings={"stability":.45},tempo=1.04,paragraphs=[p for p,_ in P],pauses=[q for _,q in P]),open('script.json','w'),ensure_ascii=False,indent=1)
+print(sum(len(p.split()) for p,_ in P),sum(len(p) for p,_ in P),len(P),sum(q for _,q in P))

@@ -1,0 +1,245 @@
+{
+ "cle": "madagascar",
+ "titre": "Madagascar est en Afrique. Sa langue, d'Asie. Pourquoi ?",
+ "miniature": "Fond uni jaune chaud, sans décor. Sujet unique, énorme : l'île de Madagascar découpée dans un épais papier rouge, bord blanc déchiré, légèrement penchée, avec une vraie étiquette de bagage d'avion accrochée par un élastique à la pointe nord. Sur l'étiquette, en gros : 7 000 KM. L'île occupe environ 80 % de la hauteur, l'étiquette au moins un tiers de la largeur. Coin bas droit libre. Pas de carte autour, pas de drapeau, pas de personne, pas de visage. Ce qu'on voit en premier : une île qui a voyagé comme une valise. À vérifier en 168 x 94 pixels : la forme de l'île doit se reconnaître sans le titre.",
+ "texte_miniature": "7 000 KM",
+ "note_clic": "7/10 : un seul objet et un chiffre qui étonne. Mais la forme de Madagascar n'est pas connue de tous les Français, et une forme de pays rappelle nos autres miniatures à carte.",
+ "titres_ecartes": [
+  "Madagascar est en Afrique… alors pourquoi sa langue vient d'Asie ? (titre de départ, 66 signes : trop long)",
+  "Pourquoi Madagascar parle une langue de Bornéo ? (traduction presque exacte du titre de TheLanguageMap)",
+  "Qui sont vraiment les Malgaches ? (titre de MadaRacines, et il parle des personnes, pas de la langue)",
+  "Madagascar : 30 femmes ont tout changé (faux : c'est l'estimation d'un modèle, pas une liste de passagères)",
+  "Sur cette île d'Afrique, on compte comme à Bornéo",
+  "Cette île d'Afrique parle une langue venue de Bornéo",
+  "L'île d'Afrique dont la langue a traversé un océan"
+ ],
+ "miniatures_ecartees": [
+  "Bouche ou langue géante tirée : c'est un visage, et le jeu de mots ne se lit pas",
+  "Deux personnes, une d'Afrique et une d'Asie : interdit, on parle de langue, jamais d'apparence",
+  "Vache en papier avec une bulle OMBY : drôle, mais incompréhensible sans la vidéo",
+  "Carte de l'océan Indien avec une longue flèche : déjà vue sur presque toutes les vidéos anglaises",
+  "Chapeau de raphia géant, MOT MALGACHE : proche du quotidien, mais trop loin du titre"
+ ],
+ "intro": [
+  {
+   "t": "0:00-0:03",
+   "voix": "Cinq, à Madagascar : dimy. Cinq, à Bornéo : dime !",
+   "image": "L'île rouge de la miniature, étiquette 7 000 KM. Deux mots énormes : DIMY / DIME. Se comprend sans le son."
+  },
+  {
+   "t": "0:03-0:08",
+   "voix": "Cette étude le dit : la langue la plus proche du malgache se parle à Bornéo.",
+   "image": "Vraie capture de l'étude Serva et coll., la phrase sur le maanyan entourée, zoom lisible au téléphone."
+  },
+  {
+   "t": "0:08-0:12",
+   "voix": "Madagascar est en Afrique. Alors pourquoi sa langue vient d'Asie ?",
+   "image": "La question en étiquette. Demi-seconde de silence."
+  },
+  {
+   "t": "0:12-0:18",
+   "voix": "Tu penses à des marins venus d'Indonésie ? Logique. Et c'est en partie vrai.",
+   "image": "Bateau de papier qui traverse l'océan en une seconde."
+  },
+  {
+   "t": "0:18-0:25",
+   "voix": "Sauf que le peuple qui parle cette langue sœur vit dans les terres, et n'est pas connu pour naviguer en haute mer.",
+   "image": "Le bateau s'arrête : à Bornéo, le point est loin de la côte. Capture de Kusuma et coll., phrase sur l'absence de maîtrise de la navigation."
+  },
+  {
+   "t": "0:25-0:30",
+   "voix": "Et cette langue a laissé un mot dans ton placard. Tu le vois avant deux minutes.",
+   "image": "Porte de placard en papier, entrouverte, puis coupe."
+  },
+  {
+   "t": "0:30-0:45",
+   "voix": "Un jeu. Maso, c'est l'œil. Andro, le jour. Alors masoandro, l'œil du jour ? Le soleil ! Et en malais ? Mata, l'œil, hari, le jour : matahari. Oui, comme la célèbre espionne !",
+   "image": "Un œil et un jour en papier s'assemblent en soleil. Puis vraie photo de Mata Hari (1910, domaine public) deux secondes. Première petite réponse payée avant 0:45."
+  }
+ ],
+ "plan": [
+  {
+   "m": "0:45",
+   "texte": "TON PLACARD. Un sac, un chapeau, un lien de jardin : raphia. Vraie page du dictionnaire CNRTL surlignée : emprunté au malgache. Tu parles donc déjà un mot de malgache. Puis le jeu des nombres, de trois à sept, malgache contre maanyan : telo/telo, efatra/epat, dimy/dime, enina/enem, fito/pitu. PROMESSE PAYÉE vers 1:15. Réponse partielle : ce ne sont pas quelques mots empruntés, le cœur de la langue est de la même famille. Honnêteté : cousines, pas la même langue ; on ne se comprend pas pour autant."
+  },
+  {
+   "m": "2:00",
+   "texte": "LA RÉPONSE ÉVIDENTE, TESTÉE. « Des marins de Bornéo ont traversé. » Le trajet : plus de 7 000 km entre le sud de Bornéo et l'île, contre environ 400 km depuis l'Afrique. L'étude de 2016 note que les Maanyans vivent à l'intérieur et ne montrent pas de maîtrise particulière de la navigation. Réponse partielle : la langue vient bien de là. Ce que cela n'explique pas : qui tenait le bateau."
+  },
+  {
+   "m": "3:05",
+   "texte": "UN SEUL RÉCIT : LE BATEAU DES AUTRES. À l'époque, la mer entrait peut-être de 100 à 200 km dans le sud de Bornéo. Un port malais s'y était installé. Les Malais, eux, naviguaient. L'indice est resté dans la langue : le nord se dit avaratra, un mot tiré du malais barat, qui veut dire… l'ouest ! La boussole a tourné en route, et l'auteur n'explique pas comment : on le dit. Réponse partielle : des voyages menés par des Malais. Attention, l'ancienne idée d'esclaves emmenés de force : le même linguiste l'a nuancée en 2016."
+  },
+  {
+   "m": "4:15",
+   "texte": "CHANGEMENT DE FORME : LA FERME. À toi de jouer : Asie ou Afrique ? Omby, le bœuf : Afrique. Osy, la chèvre : Afrique. Ondry, le mouton : Afrique. Amboa, le chien : Afrique, du swahili. On compte en asiatique, on appelle ses bêtes en africain. Clin d'œil au public : en swahili, ng'ombe. Réponse partielle : deux mondes se sont rencontrés dans cette langue. La poule est un piège : son origine est discutée, ne pas la mettre dans le jeu."
+  },
+  {
+   "m": "5:15",
+   "texte": "LE RIZ, ET LE PARADOXE. Fouilles de 18 sites : sur la côte africaine, surtout du sorgho et du mil ; aux Comores et à Madagascar, surtout du riz, à partir des 8e-10e siècles. L'Asie a donc laissé des grains, pas seulement des mots. Puis le coup de théâtre : dans une étude de 257 villages, la part africaine de l'ADN est en moyenne de 59 %, la part asiatique de 37 %. Alors, pourquoi la langue de la plus petite part a gagné ? Une phrase, un schéma de papier, aucune photo de personne."
+  },
+  {
+   "m": "6:20",
+   "texte": "LA VRAIE CAUSE (70 %). Silence d'une seconde. L'explication proposée par cette étude : la langue d'une île peut venir de ceux qui s'y installent les premiers, EN FAMILLE. Dans la plus grande partie de l'île, les lignées des mères viennent surtout d'Asie, celles des pères surtout d'Afrique. Les auteurs proposent : des familles parlant la langue de Bornéo d'abord, puis surtout des hommes venus d'Afrique. Document surligné : cela « explique » à la fois ces lignées et la langue. Et le groupe de départ était minuscule : un autre modèle donne environ 30 femmes, dont 93 % d'origine indonésienne. PLAN FORT : 30 silhouettes de papier, puis toute l'île s'allume."
+  },
+  {
+   "m": "7:25",
+   "texte": "CE QUI SE DISCUTE. Le grand spécialiste de la langue, Alexander Adelaar, voit les choses autrement : le mélange aurait commencé avant l'arrivée, sur la côte africaine ou aux Comores. Les deux scénarios à l'écran, côte à côte. Ce qui tient dans les deux : un petit groupe fondateur et une base de Bornéo. Ce qui manque : aucun texte, aucun bateau retrouvé. Dire « c'est l'explication la plus solide proposée », pas « c'est prouvé »."
+  },
+  {
+   "m": "8:05",
+   "texte": "ET EN FRANCE ? Cette histoire continue dans un département français : à Mayotte, 18 % des habitants de 15 ans ou plus déclarent maîtriser le kibushi, proche du malgache (Insee, enquête 2019). Une langue de cette famille asiatique, dans une école de la République."
+  },
+  {
+   "m": "8:35",
+   "texte": "LA RÉPONSE EN DEUX PHRASES. « La langue de Madagascar vient d'Asie parce que de petites familles l'y ont sans doute installée très tôt. Les Africains arrivés ensuite, ou avec elles, ont donné au malgache ses bêtes, et l'ont adopté. » Retour à l'île rouge : on retourne l'étiquette, il est écrit OMBY. Question épinglée : « Dans ta langue, comment dis-tu bœuf et cinq ? » Fin 8:55, sans annonce."
+  }
+ ],
+ "wow": "De 6:20 à 6:50 : l'île de papier est vide et sombre. Trente petites silhouettes découpées, sans visage, posées sur la côte. Chacune porte un mot : dimy, vato, masoandro. À chaque battement, un village s'allume et reprend le mot, jusqu'à couvrir l'île. Puis d'autres silhouettes arrivent d'Afrique avec omby, osy, amboa : ces mots s'ajoutent sans éteindre les premiers. Codable en canvas (propagation de points). Étiquette obligatoire : « schéma, pas une reconstitution ».",
+ "sources": [
+  {
+   "nom": "Pierron et coll., Genomic landscape of human diversity across Madagascar, PNAS, 2017, texte complet (HAL)",
+   "url": "https://hal.science/hal-02112696v1",
+   "prouve": "Relu dans le texte. 257 villages, 2 704 personnes ; 59,4 % de part africaine et 36,6 % asiatique en moyenne ; mères surtout d'Asie hors du nord, pères surtout d'Afrique ; Austronésiens premiers = explique lignées maternelles ET langue ; environ 400 km de l'Afrique"
+  },
+  {
+   "nom": "Cox et coll., A small cohort of Island Southeast Asian women founded Madagascar, 2012",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3367776/",
+   "prouve": "Relu. Modèle : environ 1 200 ans, environ 30 femmes, environ 93 % d'origine indonésienne ; traversée involontaire = hypothèse seulement ; épaves de la Seconde Guerre mondiale venues de Sumatra et Java jusqu'à Madagascar, dont un survivant"
+  },
+  {
+   "nom": "Adelaar, A linguist's perspective on the settlement history of Madagascar, NUSA 61, 2016",
+   "url": "https://tufs.repo.nii.ac.jp/record/1402/files/04Adelaar.pdf",
+   "prouve": "Relu. Langue du groupe barito du sud-est ; mots bantous communs à tous les dialectes ; mélange probable avant l'arrivée ; plutôt des partenaires des Malais que des captifs"
+  },
+  {
+   "nom": "Adelaar, chapitre 4 de The Austronesians, presses de l'ANU",
+   "url": "https://press-files.anu.edu.au/downloads/press/p69411/html/ch04s02.html",
+   "prouve": "Lu par outil. Avaratra (nord) vient du malais barat (ouest) ; andrefana (ouest) du malais « devant » ; peu de compétences marines chez les Dayaks du Barito ; ancienne idée des subordonnés"
+  },
+  {
+   "nom": "Kusuma et coll., Contrasting linguistic and genetic origins, Scientific Reports, 2016",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4870696/",
+   "prouve": "Relu. Maanyan = langue la plus proche connue ; population de l'intérieur, sans maîtrise particulière de la navigation, sans lien génétique fort ; golfe peut-être long de 100 à 200 km"
+  },
+  {
+   "nom": "Brucato et coll., Malagasy genetic ancestry comes from an historical Malay trading post, 2016",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4989113/",
+   "prouve": "Résumé relu. Les Banjars, dans des voyages menés par des Malais, sont la source asiatique la plus probable parmi les groupes étudiés"
+  },
+  {
+   "nom": "Serva et coll., Malagasy dialects and the peopling of Madagascar, 2011",
+   "url": "https://arxiv.org/pdf/1102.2180",
+   "prouve": "Relu. Maanyan le plus proche ; environ 45 % de vocabulaire de base en commun (Dyen, 1953) ; les locuteurs du maanyan vivent le long des rivières"
+  },
+  {
+   "nom": "Blench, The Austronesians in Madagascar and their interaction with the Bantu (noms d'animaux), 2006",
+   "url": "https://sil-philippines-languages.org/ical/papers/Blench-Malagasy%20animal%20names.pdf",
+   "prouve": "Relu. Omby, osy : bantou de la côte ; amboa, ondry : swahili ou parlers proches ; origine de akoho (poule) non tranchée"
+  },
+  {
+   "nom": "Crowther et coll., Ancient crops…, PNAS, 2016, version auteur (UCL)",
+   "url": "https://discovery.ucl.ac.uk/id/eprint/1497181/1/Fuller_Ancient%20crops%20and%20westward%20Austronesian%20expansion%20final%20ms.pdf",
+   "prouve": "Relu. 18 sites ; plantes africaines sur la côte d'Afrique, riz dominant (environ 70 à 100 % des restes) aux Comores et à Madagascar aux 8e-10e siècles"
+  },
+  {
+   "nom": "CNRTL, Trésor de la langue française, raphia",
+   "url": "https://www.cnrtl.fr/definition/raphia",
+   "prouve": "Relu. Emprunté au malgache, traces de 1773"
+  },
+  {
+   "nom": "Dictionnaire malgache en ligne, masoandro",
+   "url": "http://malagasyword.org/bins/teny2/masoandro",
+   "prouve": "Relu. Maso + andro = soleil"
+  },
+  {
+   "nom": "Wordsmith, Mata Hari",
+   "url": "https://wordsmith.org/words/mata_hari.html",
+   "prouve": "Vu en extrait de recherche. Malais mata (œil) + hari (jour) = soleil. Deuxième source : Etymonline (accès refusé, extrait seulement)"
+  },
+  {
+   "nom": "Insee Analyses Mayotte n° 33, 2022",
+   "url": "https://www.insee.fr/fr/statistiques/6467148",
+   "prouve": "Relu. 18 % des 15 ans ou plus déclarent maîtriser le kibushi, 75 % le shimaoré (enquête 2019)"
+  },
+  {
+   "nom": "Wikipédia anglais, Malagasy language, tableau des nombres",
+   "url": "https://en.wikipedia.org/wiki/Malagasy_language",
+   "prouve": "Lu par outil. Nombres malgaches et maanyans de 1 à 10 : à recouper avant la voix"
+  },
+  {
+   "nom": "IMAGE : raphia tressé par un artisan, 6016 x 4016, CC BY-SA 4.0 (Anai171)",
+   "url": "https://commons.wikimedia.org/wiki/File:Artisant_du_raphia_-_Madagascar_01.jpg",
+   "prouve": "Licence lue. Cadrer mains et fibres, sans visage"
+  },
+  {
+   "nom": "IMAGE : fibres de raphia, 2589 x 1728, CC BY-SA 3.0 (Ragesoss)",
+   "url": "https://commons.wikimedia.org/wiki/File:Raffia_fibers.jpg",
+   "prouve": "Licence lue"
+  },
+  {
+   "nom": "IMAGE : Mata Hari, 1910, 2480 x 3476, domaine public",
+   "url": "https://commons.wikimedia.org/wiki/File:Mata-Hari_1910.jpg",
+   "prouve": "Licence lue"
+  },
+  {
+   "nom": "IMAGE : pirogue près de Tamatave, 2006, 1024 x 756, CC0 (Agamitsudo)",
+   "url": "https://commons.wikimedia.org/wiki/File:Pirogue-environs-tamatave-madagascar.jpg",
+   "prouve": "Licence lue ; petite taille, à montrer en carte posée"
+  },
+  {
+   "nom": "IMAGE : commerce sur le fleuve Barito, 1910-1930, 700 x 527, CC BY-SA 3.0 (Wereldmuseum)",
+   "url": "https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Handel_op_de_rivier_Barito_in_Kalimantan_TMnr_10002493.jpg",
+   "prouve": "Licence lue ; petite taille, photo ancienne. 47 fichiers : https://commons.wikimedia.org/wiki/Category:Barito_River"
+  },
+  {
+   "nom": "IMAGES : Madagascar vue de l'espace, 131 fichiers",
+   "url": "https://commons.wikimedia.org/wiki/Category:Satellite_pictures_of_Madagascar",
+   "prouve": "Catégorie lue, licence à vérifier image par image"
+  },
+  {
+   "nom": "VIDÉO : mer turquoise, 1920 x 1080, Mixkit Stock Video Free License",
+   "url": "https://mixkit.co/free-stock-video/turquoise-ocean-background-with-foaming-waves-2091/",
+   "prouve": "Page lue : usage commercial ou personnel"
+  }
+ ],
+ "risques": [
+  "LÉGENDE : « Madagascar a été fondée par 30 Indonésiennes naufragées ». Le chiffre est un nombre estimé par un modèle à partir des lignées maternelles, pas une liste de passagères. Le naufrage est une hypothèse des auteurs",
+  "LÉGENDE : « le malgache, c'est de l'indonésien » ou « du philippin ». Même grande famille, langue la plus proche au sud de Bornéo",
+  "LÉGENDE : « des esclaves emmenés par les Malais ». Le linguiste qui l'avait proposé privilégie en 2016 des partenaires des Malais",
+  "DÉSACCORD RÉEL : Pierron 2017 (arrivées séparées) contre Adelaar 2016 (mélange avant l'arrivée). La vraie cause doit être dite comme l'explication proposée, jamais comme un fait clos",
+  "DATE discutée : 7e-8e siècle pour les linguistes, vers 830 pour Cox. Dire « il y a plus de mille ans »",
+  "Une présence humaine plus ancienne est discutée (abri de Lakaton'i Anja) : ne pas dire « île vide », dire « presque vide » seulement avec une source, ou se taire",
+  "Sujet sensible : parler de langue, de riz et de bateaux. Jamais d'apparence, jamais « vrais Malgaches »",
+  "Commentaires malgaches exigeants : faire relire les mots et la prononciation par un locuteur ou un enregistrement libre ; la voix ElevenLabs risque de mal dire masoandro, ondry, efatra",
+  "Concurrence qui monte vite : au moins 4 chaînes françaises en 2026, et une vague de clones anglais de la vidéo TheLanguageMap",
+  "Ne pas dire « 90 % du vocabulaire » : chiffre très répandu, non retrouvé dans nos sources"
+ ],
+ "notes": {
+  "clic": 21,
+  "demande": 15,
+  "retention": 17,
+  "originalite": 5,
+  "vie": 7,
+  "faisabilite": 8
+ },
+ "total": 73,
+ "demande": "Relevé du 27 décembre 2026 (yt-dlp). FRANÇAIS, réussites : Code d'Origine, « Pourquoi Les Malgaches Ont-Ils Des Origines Si Différentes… » 150 927 vues, 28/08/2026, 13 600 abonnés, 53 min (https://youtu.be/X1MCFIY4FzA) ; explore mada30s, 59 954 vues, 26/09/2026, 885 abonnés (https://youtu.be/ee7v3N2AmDE) et 19 271 vues, 17/09/2026 (https://youtu.be/iHu93v4ztVg) ; MadaRacines, environ 48 000 vues, 3 660 abonnés (https://youtu.be/Gq8F8dXn6Ew, relevé du 1er tour) ; L'ADN des Peuples, 24 876 vues, 28/11/2026, 13 400 abonnés (https://youtu.be/Dy_Wzi4HP6Y). Deux petites chaînes dépassent donc largement 5 fois leurs abonnés. FRANÇAIS, échecs : question exacte 78 vues (https://youtu.be/4VGUFdfW4eU, relevé du 2e tour) ; Traces d'histoire 3 080 (https://youtu.be/-7cMWWQFyqQ, date non lue). ANGLAIS, réussite : TheLanguageMap 79 685 vues, 19/11/2026, 7 490 abonnés (https://youtu.be/RpLUjWfZJBU). ANGLAIS, échecs avec presque la même question : 241 vues (https://youtu.be/aFXUNEc2z-k), 187 (https://youtu.be/ezi7OirBqlU), 151 (https://youtu.be/xhrc1rAUsa0), 97 (https://youtu.be/izLK1iwGD2g), 25 (https://youtu.be/NnjsZ7SBMpM). SUGGESTIONS YouTube fr : « les origines des malgaches », « origine du peuple malgache », « langue malgache », « pourquoi madagascar est séparé de l'afrique ». Aucune pour « madagascar asie ».",
+ "certitude": "Demande PROUVÉE pour l'origine des Malgaches en français, surtout auprès d'un public qui s'intéresse à l'île. PARI pour la langue seule : la même question a fait 80 000 vues une fois et moins de 250 au moins six fois. Faits : langue et mots PROUVÉS ; la cause finale est PROBABLE (deux équipes en désaccord sur l'ordre des arrivées).",
+ "musique_son": "Percussion légère sur les nombres du jeu, un coup par mot. Vagues très basses pendant le récit du bateau. Silence d'une seconde à 6:20, puis une seule note tenue qui grossit pendant que l'île s'allume. Pas de musique « exotique ».",
+ "critique": {
+  "depart": "2:00 à 3:05, puis 7:25",
+  "raison": "Le jeu Mata Hari et le raphia me retiennent. Je risque de partir à 2:00 si le bateau devient un cours sur les empires : un seul nom de peuple à l'écran, le reste en images. À 7:25, le désaccord entre chercheurs peut sonner comme « on ne sait pas » : 40 secondes au plus, et finir par ce qui tient dans les deux cas. À 0:18, la phrase doit rester simple : « ils vivent dans les terres ».",
+  "corrige": "Titre ramené à 56 signes. La poule sort du jeu (origine non tranchée). Les 30 femmes passent de l'accroche à la preuve finale, avec le mot « modèle ». « Esclaves » retiré. Mayotte ajoutée pour le lien français. Note 73 et non 81 (rapport géographie) : la preuve n'est pas close et la question exacte a souvent échoué ; mais plus que 66, car deux petites chaînes françaises prouvent la demande."
+ },
+ "a_verifier": [
+  "Nombres de trois à sept en maanyan : une seule source lue (Wikipédia). Recouper dans la base ABVD, dont les listes n'ont pas répondu",
+  "Traduction de andro par « jour » et étymologie de Mata Hari : ouvrir une deuxième page lisible pour la capture",
+  "Mots ondry et osy : montrer la page de Blench, qui les donne pour certains dialectes",
+  "Distance : plus de 7 000 km calculés à vol d'oiseau entre Banjarmasin et la côte nord-est ; Crowther écrit 6 000 km depuis l'Asie du Sud-Est. Afficher « à vol d'oiseau »",
+  "Prononciation malgache et maanyan : trouver un enregistrement ou ne montrer que l'écrit",
+  "Dates et abonnés de plusieurs vidéos : YouTube a bloqué une partie des pages",
+  "Part de 18 % à Mayotte : enquête de 2019, à dater à l'écran",
+  "Miniature à carte découpée : vérifier qu'il n'y en a pas deux de suite dans le calendrier"
+ ]
+}

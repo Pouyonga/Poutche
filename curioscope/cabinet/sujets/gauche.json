@@ -1,0 +1,255 @@
+{
+ "cle": "gauche",
+ "titre": "Pourquoi la France a failli rouler à gauche ?",
+ "miniature": "Fond uni jaune. Une seule chose, énorme : un vrai volant de voiture ancienne (vers 1912), découpé dans une photo libre, posé tout à droite d'un pare-brise en papier, coupé par le bord du cadre. Étiquette blanche, encre noire, police Bricolage : EN FRANCE. Coin bas droit libre. Pas de drapeau, pas de bus rouge, aucun visage. Variante à comparer avant de choisir : panneau rond bleu français avec sa flèche tournée vers la gauche, même étiquette (plus rapide à comprendre, mais il faut le fabriquer et le dire). Préférence actuelle : la variante panneau, si elle est étiquetée comme montage à l'écran.",
+ "texte_miniature": "EN FRANCE",
+ "note_clic": "7,5/10 : « failli » crée un vrai étonnement et touche tous ceux qui conduisent ; le volant seul peut sembler être un simple sujet de voiture ancienne.",
+ "titres_ecartes": [
+  "Pourquoi les Anglais roulent à gauche ? (déjà utilisé mot pour mot par au moins six chaînes, dont une à 50 vues en 4 mois)",
+  "Pourquoi ton train roule à gauche, comme les Anglais ? (sujet saturé : 9 vidéos trouvées, dont 5 sorties depuis trois semaines à un mois)",
+  "Pourquoi les Français ne conduisent-ils plus à gauche ? (titre d'une autre chaîne, et idée fausse)",
+  "À une voix près, tu roulais à gauche (faux : la voix d'écart est celle d'une commission, le projet devait encore passer)",
+  "1912 : la France choisit de rouler à gauche (faux : c'était un projet)"
+ ],
+ "miniatures_ecartees": [
+  "Bus rouge à impériale : banal, dit Londres et non l'anomalie française",
+  "Carte du monde en deux couleurs : déjà vue partout sur ce sujet",
+  "Chevalier avec son épée : illustre une légende non prouvée",
+  "Rue de Stockholm en 1967 : photo formidable, mais ce n'est pas notre histoire ; à garder pour l'intérieur"
+ ],
+ "intro": [
+  {
+   "t": "0:00-0:04",
+   "voix": "« Prendre à gauche pour croiser. » Ce n'est pas la loi anglaise.",
+   "image": "Dès l'image 1, vraie page de la revue du ministère : « Art. 15… prendre à gauche pour croiser » surligné. Trois mots : À GAUCHE. EN FRANCE."
+  },
+  {
+   "t": "0:04-0:09",
+   "voix": "C'est le projet de Code de la route français. Mille neuf cent douze.",
+   "image": "Couverture du projet de 1912 dans le même document, puis route de papier : les voitures passent d'un côté à l'autre."
+  },
+  {
+   "t": "0:09-0:13",
+   "voix": "Alors pourquoi la France a failli rouler à gauche ?",
+   "image": "Question sur étiquette. Demi-seconde de silence."
+  },
+  {
+   "t": "0:13-0:18",
+   "voix": "Pour copier les Anglais et leurs chevaliers ? C'est l'histoire que tout le monde raconte.",
+   "image": "Épée en papier qui passe du mauvais côté."
+  },
+  {
+   "t": "0:18-0:25",
+   "voix": "Sauf qu'à l'époque, en France, on se croisait déjà à droite. C'était écrit depuis des années.",
+   "image": "Vraie page du décret du 10 août 1852 ; « doit se ranger à sa droite » surligné."
+  },
+  {
+   "t": "0:25-0:30",
+   "voix": "Et ce qui a tout déclenché tient dans tes mains quand tu conduis.",
+   "image": "Trou rouge rond, à la place d'un volant. Rien ne le remplit."
+  },
+  {
+   "t": "0:30-0:45",
+   "voix": "D'abord, un test. Le dernier train que tu as pris, il roulait de quel côté ? À gauche ! Presque partout en France. Et là, ça ne choque personne.",
+   "image": "Vraie photo d'une gare française à deux voies ; Lou pose une flèche au sol, Globi la corrige. Réponse écrite : À GAUCHE. Première petite réponse payée à 0:43."
+  }
+ ],
+ "plan": [
+  {
+   "m": "0:45",
+   "texte": "Ton train (partielle 1 : un côté, ça s'hérite). Le réseau français roule à gauche, sauf en Alsace et dans une partie de la Moselle ; réponse officielle à un député. L'explication courante, donnée par la bibliothèque de Lyon : un héritage des Britanniques, premiers constructeurs. À la limite de l'ancienne frontière, des ponts font passer les trains d'un côté à l'autre. Et pourquoi ne pas unifier ? Trop cher pour ce que ça rapporte, dit le ministère. Retenir cette phrase : elle revient à la fin. Fini à 1:40."
+  },
+  {
+   "m": "1:40",
+   "texte": "Les épées et Napoléon, testés honnêtement (partielle 2 : personne n'a la preuve du départ). L'épée dans la main droite : très répandu, mais les pages lues la racontent sans document d'époque. Napoléon qui impose la droite partout : aucune preuve écrite connue, selon Wikipédia. Ce qui est écrit, en France : le décret de 1852, la droite pour se croiser. Ce que ça n'explique pas : pourquoi des experts voudraient changer soixante ans plus tard."
+  },
+  {
+   "m": "2:35",
+   "texte": "Un pont trop étroit (partielle 3 : la vraie trace anglaise). Une seule scène. Londres, 1722. Un seul grand pont, une rue d'environ 6 mètres entre les maisons, des charrettes coincées. La Ville poste des gardiens à chaque bout : ceux qui viennent de Southwark, côté ouest ; les autres, en face. Dessiner la flèche : cela donne la gauche. En 1835, la loi l'étend aux routes, amende à la clé. Ce n'est pas l'origine prouvée de l'habitude : c'est la trace d'un embouteillage."
+  },
+  {
+   "m": "3:45",
+   "texte": "Changement de forme : une nuit au Ghana (partielle 4 : ce sont les voisins qui poussent). Carte en papier, frontière d'Aflao, entre le Togo et le Ghana. D'un côté on roule à droite, de l'autre à gauche. Le 4 août 1974, le Ghana change : opération « Keep Right ». Slogan de l'époque : « Nifa, nifa… ». Raison donnée par le journal Graphic : s'aligner sur les voisins et faciliter les échanges ; l'agence de sécurité routière insiste aussi sur la sécurité. Le Nigeria l'avait fait en 1972, avec quatre voisins francophones. Donc on change pour faire comme ses voisins."
+  },
+  {
+   "m": "5:00",
+   "texte": "Le mystère se retourne. En 1912, la gauche est déjà très minoritaire dans le monde. Si l'on suit les voisins, la France n'a aucune raison de partir à gauche ! Et pourtant la commission le propose… à une voix de majorité. Montrer la phrase. Énigme rappelée avec un indice neuf : dans la salle, il y a un constructeur d'automobiles, le comte de Dion."
+  },
+  {
+   "m": "5:30",
+   "texte": "L'objet sous nos yeux. Vraies voitures françaises de 1912 : où est le volant ? À droite. Alors qu'on roule à droite ! Comme le cocher d'autrefois, assis à droite pour manier son fouet. Problème : derrière une charrette, le conducteur ne voit rien. Test en papier : on glisse la caméra à la place du chauffeur, siège à droite puis siège à gauche. Chiffres de taxis parisiens relevés en 1910 : 1,5 % d'accidents volant à gauche, 6 à 7 % volant à droite. On croit que la solution est simple : déplacer le volant."
+  },
+  {
+   "m": "6:10",
+   "texte": "La vraie cause (71 %). Silence. « Les constructeurs refusent de déplacer le volant. » Leurs clients trouvent la droite plus digne : une question de mode, écrit l'historien Jean Orselli. Alors la commission se résigne à l'autre solution : ne pas déplacer le conducteur… mais déplacer la route. Voilà pourquoi la France a failli rouler à gauche. Ni épée, ni Anglais : un siège."
+  },
+  {
+   "m": "6:55",
+   "texte": "Qui a dit non ? On demande aux communes. Majorité écrasante contre. Dans le Loiret : 287 sur 307. Trois cent sept petites cases, 287 basculent à droite. Puis la guerre bloque le texte. Le Code sort le 27 mai 1921 : à droite. Et le volant ? Regarde ta voiture : c'est lui qui a fini par bouger. Limite à dire : le rapport savait sans doute que l'idée avait peu de chances, selon l'historien."
+  },
+  {
+   "m": "7:40",
+   "texte": "Et les Anglais, alors ? Eux n'ont pas eu ce problème : volant à droite, route à gauche, le conducteur est déjà au milieu. En 1994, le gouvernement chiffre le changement : au moins 2 milliards de livres, pour presque aucun gain. La phrase du train revient. En Europe, quatre pays roulent encore à gauche : Royaume-Uni, Irlande, Malte, Chypre. Lou pose les quatre : que des îles. Notre lecture, à présenter comme telle : sans file de voisins à la frontière, moins de raisons de changer."
+  },
+  {
+   "m": "8:20",
+   "texte": "Réponse en deux phrases, retour à la page de 1912 : « La France a failli changer toutes ses routes pour ne pas déplacer un volant. Finalement, c'est le volant qui a changé de côté. » La flèche rouge se retourne. Commentaire épinglé : « Tu as déjà conduit de l'autre côté ? Où ? » Fin vers 8:40, sans annonce."
+  }
+ ],
+ "wow": "6:10 à 6:45, « on déplace la route ». Vue du dessus, papier. Une voiture de 1912, volant à droite, coincée derrière une charrette ; un cône de vue montre que le conducteur ne voit rien. Une main essaie de pousser le volant à gauche : il résiste, bruit sec. Silence. Alors la main attrape la route entière et la fait glisser sous la voiture. Le cône de vue s'ouvre. Phrase unique : « Plus simple de déplacer la France. » À étiqueter « schéma ». Codable en canvas : tout est géométrique.",
+ "sources": [
+  {
+   "nom": "Jean Orselli, naissance du Code de la route, revue « Pour mémoire » n° 6, été 2009, publié par l'Observatoire de la sécurité routière",
+   "url": "https://www.onisr.securite-routiere.gouv.fr/sites/default/files/2019-11/Naissance%20code%20de%20la%20route%20Jean%20Orselli.pdf",
+   "prouve": "LU dans le texte, pages 54 à 61. Projet de 1912, article 15, majorité d'une voix, refus des constructeurs, siège à droite, taxis de Paris, 287 communes sur 307 dans le Loiret, abandon en 1921. SOURCE PRINCIPALE"
+  },
+  {
+   "nom": "The Connexion, 28 mai 2021",
+   "url": "https://www.connexionfrance.com/practical/frances-first-highway-code-introduced-100-years-ago-in-may-1921/410584",
+   "prouve": "LU. Deuxième source : projet 1912-1913 pour la gauche, soutenu par une majorité, abandonné ensuite. Donne d'autres raisons (sécurité, piétons) et ne parle pas du volant"
+  },
+  {
+   "nom": "Décret du 10 août 1852 sur la police du roulage, texte ressaisi",
+   "url": "https://piles.cerema.fr/IMG/pdf/1852_-_08_-_10_charges_civiles_-_ressaisie_cle7ca577-1.pdf",
+   "prouve": "LU, article 9 : « doit se ranger à sa droite, à l'approche de toute autre voiture »"
+  },
+  {
+   "nom": "Assemblée nationale, réponse ministérielle, 11e législature, question 71114",
+   "url": "https://questions.assemblee-nationale.fr/dyn/11/questions/QANR5L11QE71114.pdf",
+   "prouve": "LU. Trains à droite en Alsace et dans une partie de la Moselle, à gauche ailleurs ; ponts « sauts-de-mouton » ; coût jugé sans rapport avec l'avantage"
+  },
+  {
+   "nom": "Guichet du Savoir, Bibliothèque de Lyon, février 2026",
+   "url": "https://www.guichetdusavoir.org/question/voir/140067",
+   "prouve": "LU. Héritage britannique des trains, au conditionnel. Attention : cette page répète aussi la légende de Napoléon"
+  },
+  {
+   "nom": "Chronicles of London Bridge, 1827, Projet Gutenberg",
+   "url": "https://gutenberg.org/cache/epub/47475/pg47475-images.html",
+   "prouve": "LU. 1722, maire Gerard Conyers : trois personnes, voitures venant de Southwark côté ouest, les autres à l'opposé ; rue de 20 pieds de large"
+  },
+  {
+   "nom": "Highway Act 1835, article 78, site officiel des lois britanniques",
+   "url": "https://www.legislation.gov.uk/ukpga/Will4/5-6/50/section/78",
+   "prouve": "LU. « on the left or near side of the road », amende"
+  },
+  {
+   "nom": "Wikipédia anglais, circulation à gauche et à droite",
+   "url": "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic",
+   "prouve": "LU EN PARTIE. Règle du pont dès 1669 et loi de 1756 ; pas de document prouvant le rôle de Napoléon ; un guide de 1827 dit que Paris n'a pas de règle établie"
+  },
+  {
+   "nom": "Daily Graphic (Ghana), rubrique d'août 2026",
+   "url": "https://www.graphic.com.gh/features/reality-zone/ghana-news-throwback-august-4-1974-historic-feat-as-ghana-changed-over-to-driving-on-the-left.html",
+   "prouve": "LU. 4 août 1974, alignement sur les voisins, circulation des personnes et commerce, slogan"
+  },
+  {
+   "nom": "Ghana News Agency, 6 août 2025",
+   "url": "https://gna.org.gh/2025/08/51-years-of-right-hand-driving-nrsa-urges-road-users-to-reflect-on-history-drive-responsibly/",
+   "prouve": "LU. « Operation Keep Right », sécurité et harmonisation avec la région"
+  },
+  {
+   "nom": "Within Nigeria, 2 avril 2023",
+   "url": "https://www.withinnigeria.com/2023/04/02/april-2-today-in-history-nigeria-changed-from-right-to-left-hand-drive/",
+   "prouve": "LU. 2 avril 1972 ; voisins Bénin, Cameroun, Niger, Tchad. Date confirmée par WorldStandards"
+  },
+  {
+   "nom": "Parlement britannique, réponse du 25 février 1994",
+   "url": "https://api.parliament.uk/historic-hansard/written-answers/1994/feb/25/left-hand-driving",
+   "prouve": "LU. Étude de 1969 revue en 1992 ; au moins 2 milliards de livres ; gains économiques minimes ; sécurité"
+  },
+  {
+   "nom": "Parlement britannique, réponse du 16 décembre 1970",
+   "url": "https://api.parliament.uk/historic-hansard/written-answers/1970/dec/16/rule-of-the-road",
+   "prouve": "LU. Aucun projet ; coût possible de plus de 250 millions de livres"
+  },
+  {
+   "nom": "WorldStandards",
+   "url": "https://www.worldstandards.eu/cars/driving-on-the-left/",
+   "prouve": "LU EN PARTIE. Quatre pays européens à gauche ; Nigeria 1972, Ghana 1974. Site privé : il raconte aussi l'épée et Napoléon sans preuve"
+  },
+  {
+   "nom": "IMAGE : Le Zèbre Type C de 1912, 2830 x 5311",
+   "url": "https://commons.wikimedia.org/wiki/File:Le_Zèbre_Type_C_1.jpg",
+   "prouve": "CC BY-SA 4.0, auteur Blood Destructor. Position du volant à contrôler à l'œil"
+  },
+  {
+   "nom": "IMAGES : De Dion-Bouton de 1912, 17 fichiers",
+   "url": "https://commons.wikimedia.org/wiki/Category:1912_De_Dion-Bouton_automobiles",
+   "prouve": "La marque du comte de Dion. Licence de chaque fichier à lire"
+  },
+  {
+   "nom": "IMAGE : taxi Unic de 1912, 1280 x 857",
+   "url": "https://commons.wikimedia.org/wiki/File:LF5795_1912_Unic_Taxi_Cab.jpg",
+   "prouve": "CC BY 3.0. Taxi de fabrication française, mais londonien : ne pas le présenter comme parisien"
+  },
+  {
+   "nom": "IMAGE : vieux pont de Londres, Samuel Scott, 1757, 2622 x 1532",
+   "url": "https://commons.wikimedia.org/wiki/File:London_Bridge_before_the_alteration_in_1757_by_Samuel_Scott.png",
+   "prouve": "Domaine public"
+  },
+  {
+   "nom": "IMAGE : frontière Ghana-Togo à Aflao, 2016, 5312 x 2988",
+   "url": "https://commons.wikimedia.org/wiki/File:Ghana_Togo_Border_at_Aflao.jpg",
+   "prouve": "CC BY-SA 4.0, auteur Enock4seth. Visages éventuels à flouter"
+  },
+  {
+   "nom": "IMAGE : départ de TGV, gare de Valence TGV, 2025, 5445 x 3631",
+   "url": "https://commons.wikimedia.org/wiki/File:Vue_en_plongée_du_départ_du_TGV_POS-Duplex_725_de_la_voie_3_de_la_gare_de_Valence_TGV.jpg",
+   "prouve": "CC BY-SA 4.0, auteur Remontees. En gare, le côté peut tromper : préférer une pleine voie"
+  },
+  {
+   "nom": "IMAGE : panneau « Drive on the left », frontière anglo-écossaise, 1280 x 960",
+   "url": "https://commons.wikimedia.org/wiki/File:Drive_on_the_left_-_geograph.org.uk_-_3509541.jpg",
+   "prouve": "CC BY-SA 2.0, Alan Murray-Rust"
+  },
+  {
+   "nom": "IMAGE : Stockholm, 3 septembre 1967, 3821 x 2777",
+   "url": "https://commons.wikimedia.org/wiki/File:Kungsgatan_1967.jpg",
+   "prouve": "Domaine public en Suède seulement selon la page. Droits en France non confirmés : facultative"
+  }
+ ],
+ "risques": [
+  "LÉGENDE : l'épée et les chevaliers. Partout, jamais accompagnée d'un document d'époque dans les pages lues. Dire « on raconte »",
+  "LÉGENDE : Napoléon a imposé la droite à l'Europe. Pas de preuve documentaire connue",
+  "LÉGENDE : « les Français roulaient à gauche avant la Révolution ». Non établi. Ne pas l'utiliser",
+  "La cause du volant repose sur un seul historien, Orselli, qui cite des documents de 1904 à 1913. The Connexion donne d'autres raisons. Dire « selon l'historien Jean Orselli »",
+  "« À une voix près » : vote de la commission, pas du pays ni du Parlement",
+  "Article 15 : projet jamais appliqué. Le mot PROJET doit rester à l'écran",
+  "Droite avant 1921 : règle sur les grandes routes et à Paris, règles différentes ailleurs. Ne pas dire « partout »",
+  "Taxis de 1910 : chiffres d'un partisan du volant à gauche. Dire « selon un rapport de l'époque »",
+  "Pont de Londres : première règle parfois datée de 1669 ou 1756. Ne pas dire « la première règle du monde » ni « l'origine »",
+  "Îles : constat vrai pour l'Europe, cause supposée. Contre-exemples ailleurs : Inde, Kenya, Thaïlande, Afrique du Sud",
+  "Crédit CC BY-SA : si une photo est modifiée, indiquer la licence et la modification. À éviter pour la miniature si possible",
+  "Vidéo d'Ingénierie France sur un sujet voisin, sortie il y a un mois (25:42) : la visionner avant l'écriture"
+ ],
+ "notes": {
+  "clic": 22,
+  "demande": 12,
+  "retention": 17,
+  "originalite": 8,
+  "vie": 9,
+  "faisabilite": 7
+ },
+ "total": 75,
+ "demande": "Relevé du 27 décembre 2026 (vues affichées par la recherche YouTube). QUESTION D'ORIGINE, saturée : e-penser, 1,14 million d'abonnés, 741 045 vues en 12 ans (https://youtu.be/Zm7spNAg4WA) ; Pourquoi, 474 abonnés, 12 049 vues en 9 ans (https://youtu.be/c_NZmwAB5DQ) ; ÉCHECS : Leovicc, 16 500 abonnés, 1 062 vues en 3 ans (https://youtu.be/IGqmXFcYFDA) ; OUF LE PROF, 969 en 2 ans (https://youtu.be/a3cGnYNkvUQ) ; Wow ComSebO, 459 en 1 an (https://youtu.be/lybrGr2dXo0) ; Va Savoir, 50 vues en 4 mois (https://youtu.be/DmwxxujrY3c) ; Le Secret des Choses, 148 vues en 4 jours (https://youtu.be/8AYZ7NPAXT0). ANGLE « LA FRANCE » : Ingénierie France, 2 680 abonnés, 19 257 vues en 1 mois, 25:42 (https://youtu.be/DgfUmfkzO30), soit environ 7 fois ses abonnés ; mais Dossiers Secrets d'État, 585 vues en 2 semaines (https://youtu.be/jOdJXkXjDHw). Voisin : Robin Faure PVO, 39 800 abonnés, 65 716 vues en 2 ans, 10:47 (https://youtu.be/h6u29G4KDCY). EN ANGLAIS : The British Life Desk with Thomas, 4 250 abonnés, 151 977 vues en 3 semaines, 19:47 (https://youtu.be/0fVISWvY0ew) ; History of Simple Things, 1,06 million d'abonnés, 666 888 en 1 an (https://youtu.be/4FApm6G_AXw) ; échec : Stickman Time Machine, 373 abonnés, 1 559 en 1 mois (https://youtu.be/O-YyqGEUCAo). TRAINS : Clé 2 Berne, 64 000 abonnés, 234 189 en 5 ans (https://youtu.be/ozffs-HC9Ec) ; L'envers du rail, 256 en 1 mois (https://youtu.be/BA38tBp-JXk). GHANA : archive de la télévision ghanéenne, 29 934 vues en 13 ans (https://youtu.be/h4pRYfl9uP0). Suggestions YouTube : « pourquoi les anglais roulent à gauche », « pourquoi on roule à droite », « pourquoi les trains roulent ils à gauche » existent ; rien sur 1912. Aucune vidéo trouvée avec notre titre ni l'histoire du volant dans son titre.",
+ "certitude": "probable pour le thème, pari pour l'angle : une petite chaîne française a dépassé 7 fois ses abonnés ce mois-ci sur une question voisine, une autre a échoué. La règle maison (deux petites réussites françaises) n'est pas remplie.",
+ "musique_son": "Moteur ancien au ralenti en fil sonore ; il cale à chaque fausse piste. Ferry et klaxons légers à la frontière d'Aflao. À 6:10, volant qui bloque, bruit sec, 0,8 s de silence, puis long glissement de papier quand la route bouge.",
+ "critique": {
+  "depart": "1:40 et 2:35",
+  "raison": "La page de 1912 me retient : je croyais connaître le sujet, je me trompais. Le danger est entre 1:40 et 3:45 : épées, Napoléon et pont de Londres sont ce que toutes les autres vidéos racontent. Si ces deux blocs dépassent deux minutes, je pars. Autre faiblesse : l'histoire n'a presque aucun enjeu pour quelqu'un qui ne conduit pas ; le train et la frontière du Ghana y répondent en partie.",
+  "corrige": "Sujet retourné : de « les Anglais » à « la France a failli ». Volant annoncé à 0:25 sans être nommé. Ghana placé avant la réponse, pour rendre le choix de 1912 absurde. Légendes signalées. Îles présentées comme notre lecture. Titre « à une voix près » retiré car trompeur."
+ },
+ "a_verifier": [
+  "PRIORITÉ : deuxième source sur le volant. Chercher sur Gallica La Vie Automobile (8 octobre 1904, p. 645 ; 1910, p. 250) et Omnia (21 septembre 1907), cités par Orselli",
+  "Dépêche de juillet 1911 dans un journal néo-zélandais (site Papers Past, code HC, 14 ou 15 juillet 1911) : « France has decided to adopt, in 1912, the British rule of the road ». Vue en résumé de recherche seulement, page inaccessible. Capture très forte si on la retrouve",
+  "Droit de montrer les pages d'Orselli : courte citation avec source, à faire valider",
+  "Visionner Ingénierie France (25:42) : parle-t-elle de 1912 et du volant ?",
+  "Voir en vrai les photos de 1912 : volant bien à droite et sans visage ; licence de chaque De Dion-Bouton",
+  "Photo de train français en pleine voie, deux voies visibles, circulation à gauche nette : non trouvée",
+  "Nombre exact de gardiens du pont : le texte dit trois personnes présentes chaque jour à chaque bout. Dire « des gardiens » si doute",
+  "Prononciation de « Nifa, nifa » (langue akan) et sens exact, avec un locuteur",
+  "Quand le volant est vraiment passé à gauche en France : aucune date vérifiée. Ne pas en donner",
+  "Miniature panneau : la présenter comme un montage, jamais comme un vrai panneau de 1912"
+ ]
+}

@@ -1,0 +1,217 @@
+{
+ "cle": "turc",
+ "titre": "Kuaför : pourquoi la Turquie a gardé ce mot français ?",
+ "miniature": "Fond uni turquoise. Une seule chose, énorme : la vraie enseigne KUAFÖR découpée dans une photo libre de Paul Keller (Istanbul, 2008), un peu penchée, bord de papier déchiré, sur les trois quarts de la largeur. Dessous, étiquette blanche, encre noire, police Bricolage : PAS UNE FAUTE. Coin bas droit libre. Aucun drapeau, aucune carte, aucun visage, aucun portrait d'Atatürk. Ce qu'on voit en premier : un mot qu'on lit à voix haute et qu'on reconnaît d'un coup.",
+ "texte_miniature": "PAS UNE FAUTE",
+ "note_clic": "6,5/10 : le mot se comprend à l'oreille et amuse tout de suite, mais « Turquie » et « langue » ne touchent pas tout le monde, et personne ne tape cette question dans la recherche.",
+ "titres_ecartes": [
+  "Pourquoi les Turcs vont chez le « kuaför » ? (proposé au départ : la réponse évidente, « pour se couper les cheveux », affaiblit la question)",
+  "Kuaför, şoför, asansör : pourquoi ces mots sonnent français ?",
+  "La Turquie chassait les mots étrangers. Pas celui-ci (plus fort à l'oral, mais on ne sait pas de quel mot on parle)",
+  "Pourquoi le turc est rempli de mots français ? (trop proche d'une leçon)",
+  "Tu parles déjà turc sans le savoir (promesse exagérée, et proche de « 10 langues qui parlent français sans le savoir »)"
+ ],
+ "miniatures_ecartees": [
+  "KUAFÖR contre COIFFEUR, deux étiquettes : deux choses à lire, on dirait un exercice",
+  "Ciseaux géants qui coupent le mot : dit « coiffeur », pas l'étonnement",
+  "Carte de la Turquie avec une Tour Eiffel : cliché, et laisse croire à une colonie",
+  "Portrait d'Atatürk au tableau : visage, sujet politique, faux sujet"
+ ],
+ "intro": [
+  {
+   "t": "0:00-0:03",
+   "voix": "Lis ce mot à voix haute. Kuaför.",
+   "image": "Vraie enseigne KUAFÖR plein cadre dès la première image (photo Paul Keller). Mot écrit : KUAFÖR."
+  },
+  {
+   "t": "0:03-0:09",
+   "voix": "Oui, c'est bien « coiffeur ». Et ce n'est pas une faute : c'est dans le dictionnaire officiel turc.",
+   "image": "Vraie capture de sozluk.gov.tr ; « Fransızca coiffeur » surligné. Le mot turc passe avant, entouré."
+  },
+  {
+   "t": "0:09-0:14",
+   "voix": "Alors pourquoi la Turquie a gardé ce mot français ?",
+   "image": "Question sur étiquette. Demi-seconde de silence."
+  },
+  {
+   "t": "0:14-0:19",
+   "voix": "À cause d'une colonie ? La Turquie n'a jamais été une colonie française.",
+   "image": "Carte en papier : le trou rouge en forme de Turquie, l'étiquette COLONIE qu'on retire."
+  },
+  {
+   "t": "0:19-0:27",
+   "voix": "Et surtout : dans les années 1930, ce pays s'est mis à chasser les mots étrangers de sa langue.",
+   "image": "Des étiquettes de mots tombent d'un mur, une par une. Date à l'écran : 1932."
+  },
+  {
+   "t": "0:27-0:33",
+   "voix": "Même « école », même « noir » : on leur cherche un remplaçant. Mais kuaför, lui, est toujours sur les vitrines.",
+   "image": "Mektep et siyah reçoivent chacun une étiquette de remplacement (okul, kara) ; l'enseigne reste accrochée."
+  },
+  {
+   "t": "0:33-0:45",
+   "voix": "À toi. Asansör… Abajur… Kamyon… Facile. Maintenant, okul. C'est l'école. Français, ou turc ? Garde ta réponse : elle va changer.",
+   "image": "Trois vrais objets en papier découpé, un mot par seconde et demie. Puis une porte d'école avec OKUL. Lou pose un jeton, Globi l'autre."
+  }
+ ],
+ "plan": [
+  {
+   "m": "0:45",
+   "texte": "L'oreille avant l'orthographe (réponse partielle 1 : pourquoi le mot a cette tête). Le 1er novembre 1928, le Parlement vote l'alphabet latin ; ses lettres notent les sons, « aucune lettre inutile ou muette » (Karaağaç). On écrit donc ce qu'on entend : coiffeur devient kuaför, chauffeur devient şoför, abat-jour devient abajur. Geste : une main de papier retire toutes nos lettres muettes. Rapport au quotidien : combien de fautes de dictée disparaîtraient ? Fini avant 1:45."
+  },
+  {
+   "m": "1:45",
+   "texte": "Combien y en a-t-il ? (partielle 2 : ce n'est pas un accident). Environ 5 000 mots venus du français : 4 974 ou 5 540 selon l'édition du dictionnaire officiel, contre 518 venus de l'anglais en 2011. Trajet court dans une vraie journée : asansör, kamyon, garson, bilet, şoför, tous vérifiés dans le dictionnaire. Rappel de l'énigme : « et tout cela a survécu à la chasse »."
+  },
+  {
+   "m": "2:35",
+   "texte": "L'explication évidente, testée honnêtement (partielle 3 : comment les mots sont entrés). Une seule scène : le lycée de Galatasaray à Istanbul, ouvert en 1868 avec l'aide de la France. On y apprend surtout en français, et beaucoup d'élèves deviennent hauts responsables. Le français est la langue des études et de la mode. Ce que cela n'explique pas : l'arabe et le persan aussi étaient des langues prestigieuses, et eux ont été chassés. Une seule date à l'écran."
+  },
+  {
+   "m": "3:45",
+   "texte": "Changement de forme : le jeu des flèches. Dans le dictionnaire officiel, une petite flèche renvoie d'un mot vers celui que l'institution préfère. Mektep (arabe) renvoie à okul. Siyah (persan, noir) renvoie à kara. Et surprise : şoför (français) renvoie à sürücü ! Donc les mots français n'étaient pas intouchables. Kuaför ? Pas de flèche. L'énigme se resserre : qu'est-ce qu'il a de plus ?"
+  },
+  {
+   "m": "4:50",
+   "texte": "Le faux « vrai mot turc » (partielle 4). On se dit : ils ont bien un mot à eux, berber. Clic sur le dictionnaire : berber vient… de l'italien ! Et la définition officielle de kuaför dit autre chose : la personne qui coupe et coiffe les cheveux des femmes. Berber : cheveux et barbe, « erkek berberi », coiffeur pour hommes. Deux mots, deux métiers à l'origine. Kuaför n'a donc pas volé la place d'un mot turc : il nommait autre chose. Honnêteté : aujourd'hui les enseignes mélangent, la photo d'ouverture dit MAN & WOMAN."
+  },
+  {
+   "m": "6:05",
+   "texte": "La vraie cause (71 %). Silence. Puis : « La chasse n'était pas ouverte sur tous les mots étrangers. » Elle visait surtout l'arabe et le persan, la langue du monde ottoman. Le linguiste Louis Bazin, cité par une thèse de Harvard : même dans les années les plus strictes, les emprunts occidentaux, surtout français, ont été épargnés… et ont augmenté. Montrer la phrase surlignée. Et la date qui retourne tout : les plus anciennes traces de kuaför trouvées par le dictionnaire de Nişanyan sont des journaux de 1929. Le mot n'a pas survécu à la chasse. Il est arrivé par l'autre porte, juste au moment où on fermait la première."
+  },
+  {
+   "m": "7:15",
+   "texte": "Okul change de camp (contre-exemple qui déplace la réponse). Le jeton de l'intro est payé. Okul remplace l'arabe mektep : il est fabriqué avec oku-, « lire » en turc. On essaie okulağ, puis okula, puis okul en mai 1935. Un chercheur, Sedat Balyemez, juge possible qu'on ait enlevé le dernier « a » pour ressembler au français école ; Nişanyan, lui, dit que l'inspiration est évidente. Montrer les deux avis. Donc : un mot français accepté sans se cacher, et un mot turc qui ressemble peut-être exprès au français."
+  },
+  {
+   "m": "8:05",
+   "texte": "Réponse en deux phrases et retour à l'enseigne : « La Turquie n'a pas chassé tous les mots étrangers, elle a surtout tourné le dos à ceux de l'Orient ottoman. Kuaför arrivait de l'autre côté, avec un métier nouveau. » Commentaire épinglé : « Quel mot français entends-tu dans une autre langue que tu parles ? » (question ouverte pour l'Afrique francophone et les familles bilingues). Fin vers 8:30, sans annonce."
+  }
+ ],
+ "wow": "6:05 à 6:40, les deux portes. Un mur en papier avec deux portes. Au-dessus de la première, une horloge avance de 1928 à 1935 : les étiquettes de mots arabes et persans sortent, une par une. Coupure du son. La caméra glisse de 30 centimètres : la deuxième porte est grande ouverte, et kuaför, asansör, şoför, abajur entrent en file. Une seule phrase : « Personne ne gardait cette porte. » Étiquette « image de principe » obligatoire. Codable en canvas dans Playwright.",
+ "sources": [
+  {
+   "nom": "Institut de la langue turque (TDK), dictionnaire officiel : kuaför, berber, okul, mektep, siyah, şoför, bilet, asansör, abajur, kamyon, garson",
+   "url": "https://sozluk.gov.tr/gts?ara=kuaför",
+   "prouve": "LU, réponse brute du site. kuaför = « Fransızca coiffeur », définition : cheveux des femmes. berber = « İtalyanca berbiere ». mektep (arabe) renvoie à okul, siyah (persan) renvoie à kara, şoför renvoie à sürücü"
+  },
+  {
+   "nom": "Nişanyan Sözlük, dictionnaire étymologique",
+   "url": "https://www.nisanyansozluk.com/kelime/kuaf%C3%B6r",
+   "prouve": "LU. Deuxième source pour kuaför = coiffeur ; plus anciennes traces relevées : journaux Akşam et İkdam, 1929. Page okul : okulağ ou okula en 1934, okul vers mai 1935. Page berber : italien, trace de 1564"
+  },
+  {
+   "nom": "Scott Ahearn, thèse de Harvard sur la réforme (2023)",
+   "url": "https://dash.harvard.edu/server/api/core/bitstreams/be8bdb89-5e86-4603-9038-e68949d51bf2/content",
+   "prouve": "EXTRAITS LUS. Cible surtout arabo-persane ; selon Louis Bazin, les emprunts occidentaux, alors surtout français, ont été épargnés et ont même augmenté"
+  },
+  {
+   "nom": "Wikipédia anglais, réforme de la langue turque",
+   "url": "https://en.wikipedia.org/wiki/Turkish_language_reform",
+   "prouve": "LU EN PARTIE. Lancée en 1932 ; mots occidentaux pas traités de la même façon ; beaucoup sont venus combler les vides. Confirmation, pas source principale"
+  },
+  {
+   "nom": "Sedat Balyemez, « Okul kelimesi, ekol'den mi geliyor ? », 2017",
+   "url": "https://dergipark.org.tr/download/article-file/321204",
+   "prouve": "CONCLUSION LUE. Racine et éléments turcs ; influence du français possible seulement sur la chute du « a » final d'okula ; liste corrective du 9 mai 1935"
+  },
+  {
+   "nom": "H. K. Erkınay Tamtamış, Belleten du TDK, 2021",
+   "url": "https://tdkbelleten.gov.tr/tam-metin-pdf/1056/tur",
+   "prouve": "EXTRAIT LU. 5 540 mots venus du français et 518 de l'anglais (Türkçe Sözlük 2011, p. 2674)"
+  },
+  {
+   "nom": "U. Özgür et Y. Topaloğlu, 2024",
+   "url": "https://dergipark.org.tr/en/download/article-file/4007565",
+   "prouve": "EXTRAIT LU. 4 974 mots venus du français dans la version 2015 consultée : l'écart avec 5 540 oblige à dire « environ 5 000 »"
+  },
+  {
+   "nom": "Article universitaire turc, comptes de 2011",
+   "url": "https://dergipark.org.tr/en/download/article-file/1566918",
+   "prouve": "EXTRAIT LU. 6 516 mots venus de l'arabe, 5 540 du français, 1 375 du persan : l'arabe reste premier, la chasse n'a pas tout effacé"
+  },
+  {
+   "nom": "Nurcan Delen Karaağaç, emprunts au français en turc, 2013 (en français)",
+   "url": "https://www.diacronia.ro/indexing/details/A17724/pdf",
+   "prouve": "LU EN PARTIE. Alphabet de 1928 fondé sur les sons, aucune lettre muette. Bonne capture : le texte est en français"
+  },
+  {
+   "nom": "Encyclopedia.com, Galatasaray Lycée",
+   "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/galatasaray-lycee",
+   "prouve": "LU. 1868, soutien du gouvernement français, enseignement surtout en français, élèves passés à l'école d'administration"
+  },
+  {
+   "nom": "Université Galatasaray, histoire officielle",
+   "url": "https://gsu.edu.tr/en/university/generalinformation/history",
+   "prouve": "EXTRAIT LU. École conçue sur le modèle français"
+  },
+  {
+   "nom": "IMAGE : KUAFÖR MAN & WOMAN, Paul Keller, Istanbul (Sultanahmet), 2008, 3687 x 2468",
+   "url": "https://commons.wikimedia.org/wiki/File:KUAFÖR_MAN_%26_WOMAN_(3654538001).jpg",
+   "prouve": "CC BY 2.0, crédit obligatoire. Page lue ; image non vue (téléchargement refusé, trop de demandes)"
+  },
+  {
+   "nom": "IMAGE : KUAFÖRÜ, Paul Keller, Istanbul (Beyoğlu), 2008, 3872 x 2592",
+   "url": "https://commons.wikimedia.org/wiki/File:KUAFÖRÜ_(3654543195).jpg",
+   "prouve": "CC BY 2.0, crédit obligatoire. Image non vue"
+  },
+  {
+   "nom": "IMAGE : KUAFÖR, aachim3, Pendik, 3264 x 2448",
+   "url": "https://commons.wikimedia.org/wiki/File:KUAFÖR_-_panoramio.jpg",
+   "prouve": "CC BY 3.0, crédit obligatoire. Troisième choix pour la miniature"
+  },
+  {
+   "nom": "IMAGE : lycée impérial (Galatasaray), Abdullah Frères, entre 1880 et 1893",
+   "url": "https://commons.wikimedia.org/wiki/File:Mekteb-i_Sultani_(Galatasaray_Lisesi)_between_1880_and_1893_r1.jpg",
+   "prouve": "Domaine public (Bibliothèque du Congrès). Petite : 640 x 550, à montrer en carte postale"
+  },
+  {
+   "nom": "IMAGE : nouvel alphabet présenté à Kayseri, 20 septembre 1928",
+   "url": "https://commons.wikimedia.org/wiki/File:Ataturk-September_20,_1928.jpg",
+   "prouve": "Domaine public en Turquie selon la page, 800 x 1162. Droits en France non confirmés. Usage bref ou remplacer par un tableau noir en papier"
+  },
+  {
+   "nom": "IMAGES : catégorie réforme de l'alphabet, journaux de 1929",
+   "url": "https://commons.wikimedia.org/wiki/Category:Alphabet_Reform_in_Turkey",
+   "prouve": "22 fichiers, licence de chacun à lire"
+  }
+ ],
+ "risques": [
+  "LÉGENDE : « la Turquie a été une colonie française ». Faux. Mais ne pas dire « jamais occupée » : des troupes françaises ont été présentes après 1918",
+  "LÉGENDE : « okul vient de école ». Trop simple : la racine est turque, l'influence du français est discutée",
+  "LÉGENDE : « Atatürk a supprimé tous les mots étrangers ». Faux : 6 516 mots venus de l'arabe restaient dans le dictionnaire de 2011",
+  "LÉGENDE : « les mots français n'ont jamais été visés ». Faux : şoför renvoie à sürücü. Dire « surtout l'arabe et le persan »",
+  "Les traces de 1929 sont les plus anciennes trouvées par un dictionnaire, pas la naissance prouvée du mot",
+  "Kelime et siyah sont encore employés : dire « on leur cherche un remplaçant », jamais « ils ont disparu »",
+  "« Kuaför = métier nouveau pour femmes » : la définition est prouvée, mais le lien avec la survie du mot est notre lecture. Dire « sans doute »",
+  "Sujet sensible en Turquie : pas de jugement sur Atatürk, l'islam ou l'arabe",
+  "Kelime n'a pas de flèche dans le dictionnaire : sözcük y est donné comme synonyme. Ne pas dire « remplacé » pour ce mot",
+  "Risque de cours : une seule date à l'écran à la fois, aucune liste de plus de trois mots"
+ ],
+ "notes": {
+  "clic": 19,
+  "demande": 11,
+  "retention": 16,
+  "originalite": 8,
+  "vie": 7,
+  "faisabilite": 8
+ },
+ "total": 69,
+ "demande": "Relevé du 27 décembre 2026 (vues affichées par la recherche YouTube). RÉUSSITES : « 10 langues qui parlent français sans le savoir », Le Fil des Langues, 53 abonnés, 11 572 vues en 1 jour, 12:57 (https://youtu.be/hOv5ZQqhoRs) : signal frais et fort, mais large, pas turc ; ses autres vidéos font 165 à 526 vues. « Türkçe vs. Fransızca », Envol Istanbul, 1 430 abonnés, 27 900 vues en 11 ans, 1:59 (https://youtu.be/03um6WRunN0). « L'influence du français sur le turc », Histoire des Turcs, 2 420 abonnés, 26 400 vues depuis le 2 décembre 2015, 1:36 (https://youtu.be/tHWpL5mApq8). En anglais, Bahador Alast, 341 000 abonnés, 338 216 vues en 7 ans, 10:03 (https://youtu.be/JVdqgVmnSeg). En turc, 708 018 vues en 11 ans pour Karnaval (https://youtu.be/kZ2eXpkpxoc) et 105 121 en 2 ans pour OMNIBUS (https://youtu.be/pdBJ4zno_Xk). ÉCHECS : « 50 mots turcs d'origine française », Istanbul fans, 2 680 vues en 4 ans (https://youtu.be/2RDSgoX7VOc) ; « Turkish Language Reform », Celebi, 63 vues en 5 mois (https://youtu.be/1-dZDbc9bFg) ; « 12 similar words in French and Turkish », 341 vues en 6 ans (https://youtu.be/XGRh_8U5534). Suggestions YouTube : « pourquoi les turcs » ne renvoie rien ; « mots français en turc » renvoie seulement « mots en turc ». Donc pas de demande par la recherche : tout dépend de l'accueil et du clic. Aucune vidéo française posant cette question exacte trouvée.",
+ "certitude": "pari : preuves solides et place libre, mais demande faible en recherche. La seule réussite récente porte sur dix langues, pas sur le turc.",
+ "musique_son": "Ciseaux de coiffeur en rythme léger au début, coupés net sur la question ; clic de papier pour chaque flèche du dictionnaire ; silence de 0,8 s avant la deuxième porte à 6:05. Pas de musique « orientale » de cliché.",
+ "critique": {
+  "depart": "1:45 et 2:35",
+  "raison": "Je m'amuse en lisant kuaför, puis j'ai peur d'une liste de mots, puis d'un cours sur un lycée. À 2:35, sans la phrase « ce que ça n'explique pas », je pars. Pour quelqu'un qui n'a aucun lien avec la Turquie, l'enjeu reste léger : c'est la vraie faiblesse, et aucune mise en scène ne la supprime.",
+  "corrige": "Titre changé pour poser la vraie énigme. Devinettes réduites à 12 secondes. Berber italien ajouté : il casse l'idée du « vrai mot turc ». Date de 1929 ajoutée : elle change la réponse (arrivé, pas survécu). Okul présenté avec les deux avis. Note baissée de 70 à 69 par rapport à l'attaque, car aucune requête de recherche n'existe."
+ },
+ "a_verifier": [
+  "Regarder les trois photos KUAFÖR en taille réelle : visages, lisibilité, fautes. La page Commons affiche CC BY 2.0 et, dans les données, CC BY 3.0 : garder 2.0 et créditer",
+  "Phrase exacte de Louis Bazin dans l'original (1985) : lue seulement à travers la thèse de Harvard",
+  "Date de l'alphabet : 1er novembre 1928 (vote) et 3 novembre (publication). La source lue ne donne que le 3 novembre",
+  "Mots français dans les langues d'Afrique (bambara lakɔli, wolof ekool) : origine non confirmée, donc non utilisés. Poser la question au public à la place",
+  "Voix : prononciation turque de kuaför, okul, mektep, siyah à contrôler dans ElevenLabs",
+  "Abonnés d'« Istanbul fans » non confirmés",
+  "Contenu réel de « 10 langues qui parlent français » non visionné : contrôler qu'elle ne raconte pas déjà la même scène"
+ ]
+}

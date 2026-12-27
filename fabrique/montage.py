@@ -344,7 +344,7 @@ def scene_frame(sc, t, a, b):
         y = int(H / 2 - ch / 2 + sc.get('dy', 0) - up + (1 - apr) * 40); x = int(W / 2 - cw / 2)
         if q:
             hx = 34 * s + (hl['x'] + hl['w'] / 2) * (cw - 68 * s); hy = 34 * s + (hl['y'] + hl['h'] / 2) * (ch - 68 * s)
-            x = int(x + (W / 2 - hx - x) * q); y = int(y + (H / 2 + sc.get('dy_hl', 0) - hy - y) * q)
+            x = int(x + (0 if sc.get('fixe_x') else W / 2 - hx - x) * q); y = int(y + (H / 2 + sc.get('dy_hl', 0) - hy - y) * q)
         sh = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ImageDraw.Draw(sh).rectangle((x + 10, y + 16, x + cw + 10, y + ch + 22), fill=(0, 0, 0, int(170 * apr)))
         lay.alpha_composite(sh.filter(ImageFilter.GaussianBlur(18)))
         vx0, vy0, vx1, vy1 = max(0, x), max(0, y), min(W, x + cw), min(H, y + ch)   # on ne calcule que la partie visible

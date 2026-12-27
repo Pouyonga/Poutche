@@ -1,0 +1,210 @@
+{
+ "cle": "nguyen",
+ "titre": "D'où viennent tous ces Nguyen ?",
+ "miniature": "Fond jaune uni. Sujet unique, énorme (80 % de la hauteur) : un interphone d'immeuble en papier découpé, trois gros boutons, et sur chaque bouton la même étiquette blanche en encre noire : NGUYEN. Un des boutons est enfoncé. Pas de carte, pas de drapeau, pas de visage, pas de roi, coin bas droit libre. Ce qu'on voit en premier, même en petit : trois fois le même nom sur un objet que tout le monde connaît. C'est un objet fabriqué par nous, pas une photo d'un vrai interphone.",
+ "texte_miniature": "(aucun texte ajouté : le mot NGUYEN est sur l'objet)",
+ "note_clic": "6,5/10 : l'objet est quotidien et la répétition se lit en une seconde. Mais une vidéo à 337 283 vues occupe déjà la première place en français, avec doublage, et une douzaine de vidéos proches sont sorties en cinq semaines.",
+ "titres_ecartes": [
+  "Pourquoi 4 Vietnamiens sur 10 s'appellent Nguyen ? (titre presque identique à la vidéo à succès et à celle de Vietnam Facts ; chiffre contesté : 31,5 ou 38,4 %)",
+  "Pourquoi un tiers du Vietnam s'appelle Nguyen ? (déjà pris en anglais par Hidden Chapter)",
+  "Pourquoi tant de Vietnamiens s'appellent Nguyen ? (déjà pris par plusieurs chaînes)",
+  "Pourquoi le Vietnam a si peu de noms de famille ? (juste et libre, mais le mot Nguyen, le seul connu, disparaît)",
+  "Nguyen : la pierre qui contredit les rois (bon, mais dévoile la preuve finale)",
+  "Nguyen : tout le monde accuse le mauvais roi (faux : les sources ne disent pas « tout le monde »)"
+ ],
+ "miniatures_ecartees": [
+  "Carte du Vietnam remplie de NGUYEN : image attendue, trop proche des vidéos de cartes sur le même sujet",
+  "Stèle de Hanoï sur sa tortue, en photo : très belle, mais illisible en petit et dévoile la fin",
+  "Caractère 阮 géant : personne en France ne peut le lire",
+  "Trois passeports identiques : fait penser à une fraude, blessant"
+ ],
+ "intro": [
+  {
+   "t": "0:00-0:03",
+   "voix": "Nguyen. Nguyen. Encore Nguyen !",
+   "image": "L'interphone en papier de la miniature. Un doigt de papier appuie sur trois boutons, trois sonneries. Compris sans le son."
+  },
+  {
+   "t": "0:03-0:08",
+   "voix": "Au Vietnam, entre trois et quatre personnes sur dix portent ce nom.",
+   "image": "Dix silhouettes de papier ; trois s'allument, la quatrième clignote. En petit : « 31,5 % ou 38,4 % selon les sources »."
+  },
+  {
+   "t": "0:08-0:11",
+   "voix": "Alors, d'où viennent tous ces Nguyen ?",
+   "image": "Question en étiquette. Demi-seconde de silence."
+  },
+  {
+   "t": "0:11-0:17",
+   "voix": "La réponse qu'on entend partout : une dynastie, les rois Nguyen, au pouvoir en 1802.",
+   "image": "Couronne de papier posée sur la carte, date 1802."
+  },
+  {
+   "t": "0:17-0:25",
+   "voix": "Sauf qu'en 1805, trois ans plus tard, dans un registre du nord, plus d'un propriétaire sur trois s'appelle déjà Nguyen.",
+   "image": "Vraie capture de l'étude vietnamienne ; « 164/460 = 35,7% » entouré. Étiquette : « un canton, 460 propriétaires »."
+  },
+  {
+   "t": "0:25-0:30",
+   "voix": "Trois ans pour rebaptiser tout un pays ? Il y a plus ancien. C'est gravé dans la pierre.",
+   "image": "Une forme de stèle recouverte d'un papier brun. On ne montre ni la date ni les noms."
+  },
+  {
+   "t": "0:30-0:45",
+   "voix": "D'abord, un test. Prends une foule, puis dix fois plus de monde. En France, tu trouves environ huit fois plus de noms. Au Vietnam ? Même pas deux fois plus. Voilà ton premier indice : les noms ne se renouvellent presque pas.",
+   "image": "Deux bocaux de papier. À gauche les étiquettes débordent, à droite le même NGUYEN revient. Mention : « d'après l'étude de Baek, Kiet et Kim, 2007 »."
+  }
+ ],
+ "plan": [
+  {
+   "m": "0:45",
+   "texte": "Le nom et toi. En France, une base généalogique compte 7 058 naissances Nguyen de 1891 à 1990 : une seule avant 1916, 5 500 après 1965. Tu en as sûrement croisé un à l'école ou au travail. Réponse utile tout de suite : porter ce nom ne prouve pas une parenté. Lou et Globi essaient de le prononcer, 5 secondes, avec un enregistrement fiable. On explique le test des bocaux : 10 puissance 0,90 donne 7,9 pour la France ; 10 puissance 0,27 donne 1,9 pour le Vietnam (annuaire de Hô Chi Minh-Ville, 2004). Un annuaire n'est pas un recensement : on le dit."
+  },
+  {
+   "m": "1:55",
+   "texte": "Réponse évidente, testée honnêtement : la dynastie. Elle a pu ajouter des porteurs. Mais le registre foncier de 1805 du canton de Cổ Dũng (nord) donne déjà 164 Nguyen sur 460 propriétaires, et seulement 24 noms en tout. Même document contre la deuxième légende : « ce sont les Français qui ont distribué le nom ». L'administration française arrive après 1858. Nous n'avons trouvé aucun texte colonial qui l'ordonne. Réponse partielle : ni 1802, ni la colonisation n'ont pu créer cette masse."
+  },
+  {
+   "m": "3:05",
+   "texte": "Une personne, un choix. En 1232, le général Trần Thủ Độ veut effacer la dynastie précédente, les Lý. La chronique dit : on change Lý en Nguyễn, parce que Lý est aussi le nom d'un ancêtre du nouveau roi, donc interdit, et pour que le peuple cesse d'espérer leur retour. Vraie capture du texte traduit. Réponse partielle : oui, un nom peut être changé par ordre. Mais la chronique ne donne aucun nombre."
+  },
+  {
+   "m": "4:15",
+   "texte": "Le même livre doute de lui-même. Juste après, il raconte que les Lý auraient été enterrés vivants, puis ajoute que ce fait n'est peut-être pas réel. Une source ancienne qui se corrige : beau moment de confiance. Question relancée : qui a écrit ce livre ? On garde le nom pour la fin."
+  },
+  {
+   "m": "5:00",
+   "texte": "Changement de forme : jeu de cartes. À chaque chute de famille, on retourne une carte : 1407, les Hồ ; 1592, les Mạc. On raconte que des vaincus prennent le nom Nguyen pour se cacher. Étiquette « raconté, peu documenté ». Puis la vraie question : pourquoi toujours CE nom ? Pour se cacher, on choisit la foule la plus grande. Donc la foule existait déjà. C'est une déduction, on le dit. Rappel de la pierre."
+  },
+  {
+   "m": "6:25",
+   "texte": "La preuve, à 71 %. On retire le papier brun : la première stèle du Temple de la Littérature, à Hanoï. Elle porte les reçus de l'examen de 1442 ; elle a été gravée en 1484. On compte ensemble, caractère par caractère : 阮, 阮, 阮. Treize sur trente-trois. 39 %. Trois cent soixante ans avant la dynastie Nguyen. Coup de tonnerre calme : silence, puis un seul chiffre à l'écran."
+  },
+  {
+   "m": "7:20",
+   "texte": "Est-ce un hasard ? On étale les dix premières pierres, de 1442 à 1502 : 161 Nguyen sur 427 noms gravés, 38 %. Et la surprise dans la surprise : parmi les 33 de 1442, il y a Ngô Sĩ Liên. C'est lui qui, en 1479, achève la chronique qui raconte le changement de 1232. L'homme qui raconte l'histoire est gravé sur la preuve."
+  },
+  {
+   "m": "8:05",
+   "texte": "La limite. Des lettrés ne sont pas tout le peuple ; certains noms peuvent revenir sur deux pierres ; et 1232 ou 1407 ont pu aider avant. Personne, dans ce que nous avons lu, n'a mesuré la part de chaque événement. Ce qui tombe : 1592, 1802 et les Français arrivent trop tard pour être l'origine."
+  },
+  {
+   "m": "8:40",
+   "texte": "Réponse en deux phrases : Nguyen était déjà partout il y a presque six siècles ; ensuite les vaincus l'ont rejoint, et peu de nouveaux noms sont venus le concurrencer. Les rois n'ont pas créé la foule, ils sont sortis d'elle. Retour à l'interphone : un doigt appuie, une voix répond « Oui ? », trois fenêtres s'allument. Question épinglée : « Quel est le nom le plus porté autour de toi ? » Fin à 9:00, sans annonce."
+  }
+ ],
+ "wow": "De 6:25 à 7:20 : la vraie stèle plein écran, chaque caractère 阮 s'allume un par un avec un petit coup de ciseau, compteur de 1 à 13. Puis les dix pierres côte à côte et la barre s'arrête à 38 %. Le spectateur vérifie avec ses yeux un signe qu'il ne sait pas lire.",
+ "sources": [
+  {
+   "nom": "Institut d'études Hán Nôm (Vietnam), texte et liste de la stèle de 1442",
+   "url": "https://hannom.vass.gov.vn/bia-van-mieu-ha-noi/1-van-bia-de-danh-tien-si-khoa-nham-tuat-nien-hieu-dai-bao-nam-thu-3-1442-505966",
+   "prouve": "Lu et compté nom par nom : 33 reçus, 13 Nguyễn (39,4 %). Ngô Sĩ Liên est dans la liste. Stèle datée du 15e jour du 8e mois de Hồng Đức 15 (1484)"
+  },
+  {
+   "nom": "Même institut, stèles 1 à 10 (1442, 1448, 1463, 1466, 1475, 1478, 1481, 1487, 1496, 1502)",
+   "url": "https://hannom.vass.gov.vn/bia-van-mieu-ha-noi",
+   "prouve": "NOTRE comptage du 27/12/2026 : 13/33, 11/27, 15/44, 10/27, 17/43, 23/62, 13/40, 25/60, 11/30, 23/61, soit 161 sur 427 (37,7 %). À recompter à la main avant la voix"
+  },
+  {
+   "nom": "Dossier UNESCO, Mémoire du monde, stèles des examens royaux",
+   "url": "https://media.unesco.org/sites/default/files/webform/mow001/vietnam_stone_stele_records_royal_examinations_le_mac_dynasties.pdf",
+   "prouve": "Lu. 82 stèles, examens de 1442 à 1779, première stèle posée en 1484, 1 304 lauréats"
+  },
+  {
+   "nom": "Đàm Thị Uyên et Phan Thị Hoan, TNU Journal of Science and Technology 228(11), 2023, registres fonciers de 1805",
+   "url": "https://doi.org/10.34238/tnu-jst.7938",
+   "prouve": "PDF lu. Canton de Cổ Dũng (Bắc Giang) : 24 noms pour 460 propriétaires, Nguyễn 164, soit 35,7 %. Attention : le texte se trompe pour Lê (48/460 écrit 23,5 % au lieu de 10,4 %)"
+  },
+  {
+   "nom": "Nghiên cứu quốc tế, traduction citée de la chronique Đại Việt sử ký toàn thư, année 1232",
+   "url": "https://nghiencuuquocte.org/2020/07/25/dai-viet-duoi-thoi-tran-thai-tong/",
+   "prouve": "Lu. Changement de Lý en Nguyễn, deux raisons, massacre jugé incertain par la chronique elle-même"
+  },
+  {
+   "nom": "Nhân Dân, l'historien Ngô Sĩ Liên",
+   "url": "https://nhandan.vn/nha-su-hoc-ngo-si-lien-post596959.html",
+   "prouve": "Lu. Reçu à l'examen de 1442, chronique achevée en 1479 ; révisée ensuite par d'autres"
+  },
+  {
+   "nom": "Baek, Kiet et Kim, Family name distributions, Physical Review E, 2007",
+   "url": "https://arxiv.org/pdf/0807.2078",
+   "prouve": "PDF lu, tableau I. Nombre de noms : N puissance 0,27 au Vietnam (annuaire 2004), 0,90 en France. Les auteurs notent aussi les changements de nom après les chutes de dynasties, hors de leur modèle"
+  },
+  {
+   "nom": "VTC News, parts des noms selon l'équipe de Lê Trung Hoa",
+   "url": "https://vtcnews.vn/tram-ho-cua-nguoi-viet-nam-la-nhung-ho-nao-ar834318.html",
+   "prouve": "Lu. 38,4 %, année de l'échantillon non donnée"
+  },
+  {
+   "nom": "Wikipédia en vietnamien, noms de famille",
+   "url": "https://vi.wikipedia.org/wiki/Họ_người_Việt_Nam",
+   "prouve": "Lu. 31,5 % d'après le livre « 100 họ phổ biến ở Việt Nam » (2022), livre non lu"
+  },
+  {
+   "nom": "Znews, noms des reçus aux grands examens, 1075-1919",
+   "url": "https://lifestyle.zingnews.vn/dong-ho-nao-co-nhieu-nguoi-do-tien-si-nhat-nuoc-ta-post959735.html",
+   "prouve": "Lu. 1 063 Nguyễn. Un autre comptage donne 2 894 docteurs au total : le rapport de 37 % serait notre calcul, à ne pas dire sans le livre"
+  },
+  {
+   "nom": "Filae, nom NGUYEN",
+   "url": "https://www.filae.com/nom-de-famille/NGUYEN.html",
+   "prouve": "Lu. 1, 88, 1 469 et 5 500 naissances par période ; 835e rang. Contredit le « 54e nom de France » de Wikipédia en anglais"
+  },
+  {
+   "nom": "IMAGE : BiaTienSi1442.jpg, la stèle de 1442",
+   "url": "https://commons.wikimedia.org/wiki/File:BiaTienSi1442.jpg",
+   "prouve": "Licence lue : CC BY-SA 3.0, auteur Ngokhong, 1 442 x 1 900 pixels. Créditer. Vérifier que les noms sont lisibles"
+  },
+  {
+   "nom": "IMAGE : stèles des docteurs, Daderot",
+   "url": "https://commons.wikimedia.org/wiki/File:Stelae_of_Doctors_-_Temple_of_Literature,_Hanoi_-_DSC04561.JPG",
+   "prouve": "Licence lue : CC0, 5 472 x 3 648 pixels. Toute la série est dans la catégorie Stelae of Doctors (81 fichiers)"
+  },
+  {
+   "nom": "IMAGE : Doctors' Stelae, Caitriana Nicholson",
+   "url": "https://commons.wikimedia.org/wiki/File:Doctors'_Stelae_(4855738969).jpg",
+   "prouve": "Licence lue : CC BY-SA 2.0, 4 320 x 3 240 pixels"
+  },
+  {
+   "nom": "VIDÉO : Mixkit, 52 clips du Vietnam (Hanoï la nuit, circulation, lac Hoan Kiem)",
+   "url": "https://mixkit.co/free-stock-video/vietnam/",
+   "prouve": "Page lue ; licence de chaque clip à relire au téléchargement"
+  }
+ ],
+ "risques": [
+  "LÉGENDE : « 40 % ». Répandu, mais les chiffres lus vont de 31,5 à 38,4 %, sans recensement officiel trouvé. Dire « entre trois et quatre sur dix »",
+  "LÉGENDE : « la dynastie Nguyen de 1802 a créé la masse ». Contredite par 1442 et très improbable d'après 1805",
+  "LÉGENDE : « les Français ont donné Nguyen à ceux qui n'avaient pas de nom ». Répétée partout, aucun texte d'époque trouvé. Dire « nous n'avons pas trouvé de preuve », pas « c'est faux »",
+  "Le récit de 1232 est bien dans la chronique, contrairement à ce que laisse croire une vidéo récente. Mais le texte dit « changer la dynastie Lý en Nguyễn » : le nombre de personnes est inconnu",
+  "1407 et 1592 : histoires répandues, preuves faibles trouvées. Étiquette obligatoire",
+  "La stèle prouve l'ancienneté chez les lettrés, pas la cause première. Ne jamais dire que le mystère est résolu",
+  "Dire « noms gravés », pas « personnes » : au moins deux noms (Nguyễn Nguyên Chẩn, Trịnh Thiết Trường) sont sur les stèles de 1442 et 1448",
+  "Marché saturé : au moins douze vidéos sur ce sujet en cinq semaines, presque toutes sous 900 vues",
+  "Ne pas se moquer de la prononciation"
+ ],
+ "notes": {
+  "clic": 20,
+  "demande": 13,
+  "retention": 14,
+  "originalite": 4,
+  "vie": 8,
+  "faisabilite": 8
+ },
+ "total": 67,
+ "demande": "Relevé du 27 décembre 2026. RÉUSSITE : The Script Map, 337 283 vues, publiée le 2 décembre 2026, environ 3 340 abonnés, avec titre français affiché en premier (https://youtu.be/ft4xWynfrIw). Autres : Sepulang Sekolah, indonésien, 734 776 vues en 5 ans, 2,5 M d'abonnés (https://youtu.be/0vXpR2KcD9g) ; Asian Boss, 131 872 en 4 ans, 4,17 M d'abonnés, faible pour elle (https://youtu.be/mZN4HC4u6BY). ÉCHECS récents : Vietnam Facts, titre presque identique au nôtre, 817 vues, 27 novembre, 142 abonnés (https://youtu.be/5GYDXuEdFdw) ; Still Like This?, 616, 23 abonnés (https://youtu.be/0yYkobD3w_0) ; Between Two Asias, 223, 49 abonnés (https://youtu.be/7YrbDQD7nNU) ; Hidden Chapter, 190, 112 abonnés (https://youtu.be/DrqUFNnLb5M) ; Every Last Name, 43 (https://youtu.be/9ID1L7obtl4) ; About Vietnam, 14 (https://youtu.be/OB6_d9Zuzps). EN FRANÇAIS d'origine : whitedragon, 9 070 en 4 ans, 1 190 abonnés (https://youtu.be/YqtSZZr9AFs) ; Passion Asie, 1 054 en 6 ans ; Xaame, 875 en 1 an ; Choses à savoir, 637 en 3 ans. SUGGESTIONS : « why is nguyen so common » existe en anglais ; aucune suggestion utile en français pour « pourquoi nguyen » ou « nguyen origine ».",
+ "certitude": "PARI. La demande est prouvée une fois, par une seule petite chaîne, et déjà servie en français par son doublage. Les copies ont échoué. Notre avantage prouvé : la pierre de 1442 comptée à l'écran, vue dans aucun titre relevé (contenu des vidéos non vérifié).",
+ "musique_son": "Une sonnette d'interphone revient comme un refrain ; petits coups de ciseau sur la pierre au comptage ; tout s'arrête une seconde avant le chiffre 13 sur 33.",
+ "critique": {
+  "depart": "5:00 (les cartes 1407 et 1592)",
+  "raison": "Je clique si j'ai connu un Nguyen à l'école ; sinon je passe. Le danger : trois dates de suite, donc un cours. Et si j'ai déjà vu la vidéo à 337 000 vues, je pars à 3:05, sur le récit de 1232 que je connais. Sans la pierre, cette vidéo n'a aucune raison d'exister.",
+  "corrige": "Titre et miniature sortis du moule « 40 % ». La dynastie est cassée dès 0:17 par un registre de 1805. La pierre est promise à 0:25 et ouverte à 6:25. Les dates 1407 et 1592 deviennent un jeu de 80 secondes. Note baissée de 81 (premier tour) à 67 : marché saturé en trois semaines. CONSEIL : ne pas en faire une priorité ; attendre fin février et vérifier si le sujet monte encore."
+ },
+ "a_verifier": [
+  "Recompter à la main les dix stèles et comparer aux caractères chinois ; compter les 82 si possible",
+  "Trouver un recensement ou lire le livre de 2022 pour la part de Nguyễn",
+  "Lire la chronique dans une édition savante ou sur l'image du texte ancien (année 1232)",
+  "Prononciation : enregistrement d'une personne vietnamienne, accord compris",
+  "Photo de la stèle de 1442 : les treize noms doivent être visibles, sinon utiliser une copie de l'estampage avec licence",
+  "Regarder en entier The Script Map et Turns Out (X1v0e_x8Ntc) pour savoir si la stèle y est déjà montrée"
+ ]
+}

@@ -1,0 +1,799 @@
+1
+00:00:00,577 --> 00:00:01,342
+Londres.
+
+2
+00:00:01,500 --> 00:00:02,112
+Paris.
+
+3
+00:00:02,269 --> 00:00:03,188
+New York.
+
+4
+00:00:03,269 --> 00:00:06,385
+On y raconte la même chose : les beaux quartiers seraient tous
+
+5
+00:00:06,385 --> 00:00:07,342
+du même côté.
+
+6
+00:00:07,470 --> 00:00:11,851
+Alors, riches à l'ouest, pauvres à l'est : pourquoi si souvent ?
+
+7
+00:00:12,121 --> 00:00:13,429
+La faute des rois ?
+
+8
+00:00:13,429 --> 00:00:14,929
+C'est ce qu'on répond souvent.
+
+9
+00:00:14,929 --> 00:00:17,660
+Sauf qu'on retrouve la même histoire dans une ville d'usines,
+
+10
+00:00:17,660 --> 00:00:19,117
+sans le moindre palais !
+
+11
+00:00:19,289 --> 00:00:22,405
+Trois chercheurs ont fouillé 70 villes anglaises.
+
+12
+00:00:22,405 --> 00:00:24,520
+Leur coupable est invisible.
+
+13
+00:00:24,520 --> 00:00:26,559
+Et un homme l'avait déjà deviné…
+
+14
+00:00:26,559 --> 00:00:28,362
+en 1662 !
+
+15
+00:00:28,830 --> 00:00:30,287
+D'abord, un test.
+
+16
+00:00:30,599 --> 00:00:32,557
+Pense à la grande ville la plus proche.
+
+17
+00:00:32,599 --> 00:00:34,907
+Le quartier trop cher pour toi, il est où ?
+
+18
+00:00:34,907 --> 00:00:35,826
+Montre-le du doigt.
+
+19
+00:00:35,984 --> 00:00:37,287
+Tu as trois secondes.
+
+20
+00:00:40,146 --> 00:00:41,450
+Garde ta réponse.
+
+21
+00:00:41,454 --> 00:00:42,988
+On va la mettre à l'épreuve.
+
+22
+00:00:43,265 --> 00:00:47,214
+À Paris, un seul arrondissement a moins de 10 % de pauvreté :
+
+23
+00:00:47,214 --> 00:00:48,381
+il est à l'ouest.
+
+24
+00:00:48,381 --> 00:00:49,650
+Et les trois plus touchés ?
+
+25
+00:00:49,650 --> 00:00:52,458
+Regarde la carte : au nord et à l'est.
+
+26
+00:00:52,458 --> 00:00:55,415
+Là, au moins une personne sur cinq est pauvre.
+
+27
+00:00:55,582 --> 00:00:58,270
+Mais la ville penche, elle n'est pas coupée en deux.
+
+28
+00:00:58,351 --> 00:01:01,543
+Le seizième, à l'ouest, est célèbre pour ses riches.
+
+29
+00:01:01,543 --> 00:01:04,043
+Le douzième, à l'est, beaucoup moins.
+
+30
+00:01:04,043 --> 00:01:06,809
+Et pourtant, l'Insee les range dans le même groupe !
+
+31
+00:01:06,969 --> 00:01:09,546
+Et à Marseille, la règle tombe à l'eau.
+
+32
+00:01:09,546 --> 00:01:13,085
+Là-bas, c'est plus pauvre au nord, et plus aisé au sud.
+
+33
+00:01:13,085 --> 00:01:14,350
+Donc : souvent.
+
+34
+00:01:14,585 --> 00:01:15,581
+Pas toujours.
+
+35
+00:01:15,937 --> 00:01:17,987
+Alors, les rois et les nobles ?
+
+36
+00:01:17,987 --> 00:01:20,129
+À Paris, la piste est sérieuse.
+
+37
+00:01:20,129 --> 00:01:22,667
+Il y a trois cents ans, les nouveaux riches préfèrent déjà
+
+38
+00:01:22,667 --> 00:01:25,625
+s'installer à l'ouest, parfois tout près des nobles.
+
+39
+00:01:25,791 --> 00:01:29,480
+Mais voici notre ville sans palais : Manchester, en Angleterre.
+
+40
+00:01:29,714 --> 00:01:33,510
+Des usines, des usines, et encore des usines !
+
+41
+00:01:33,510 --> 00:01:36,407
+Et pourtant, les plus pauvres se retrouvent, eux aussi, d'un
+
+42
+00:01:36,407 --> 00:01:38,326
+seul côté : au nord-est.
+
+43
+00:01:38,581 --> 00:01:40,542
+Le roi n'explique pas Manchester.
+
+44
+00:01:40,542 --> 00:01:42,115
+Il faut chercher autre chose.
+
+45
+00:01:42,570 --> 00:01:44,643
+Les chercheurs ont une idée un peu folle.
+
+46
+00:01:44,955 --> 00:01:47,951
+Sur les vieilles cartes anglaises, les dessinateurs notaient tout.
+
+47
+00:01:48,186 --> 00:01:49,566
+Même les cheminées d'usine !
+
+48
+00:01:49,878 --> 00:01:51,451
+Alors, ils les comptent.
+
+49
+00:01:51,493 --> 00:01:52,489
+Une par une.
+
+50
+00:01:52,493 --> 00:01:54,028
+Dans 70 villes.
+
+51
+00:01:54,209 --> 00:01:57,051
+Résultat : plus de 5 000 cheminées.
+
+52
+00:01:57,905 --> 00:02:00,362
+Mais une carte ne dit pas où tombait la fumée.
+
+53
+00:02:00,597 --> 00:02:03,209
+Et à l'époque, presque personne ne la mesurait.
+
+54
+00:02:03,443 --> 00:02:04,593
+Il leur faut un témoin.
+
+55
+00:02:04,828 --> 00:02:06,251
+Un témoin vivant…
+
+56
+00:02:06,251 --> 00:02:07,747
+que la fumée a marqué.
+
+57
+00:02:08,103 --> 00:02:08,945
+Le voici.
+
+58
+00:02:08,949 --> 00:02:12,099
+C'est un papillon de nuit : la phalène du bouleau.
+
+59
+00:02:12,378 --> 00:02:14,220
+Au début, il est surtout clair.
+
+60
+00:02:14,455 --> 00:02:17,570
+Posé sur une écorce claire, tu ne le vois presque pas.
+
+61
+00:02:17,570 --> 00:02:18,374
+Cherche-le !
+
+62
+00:02:18,378 --> 00:02:19,451
+Trois secondes.
+
+63
+00:02:22,312 --> 00:02:23,312
+Il est là !
+
+64
+00:02:23,312 --> 00:02:26,386
+Et les oiseaux, eux aussi, avaient du mal à le voir.
+
+65
+00:02:26,642 --> 00:02:28,177
+Puis les usines arrivent.
+
+66
+00:02:28,219 --> 00:02:30,292
+La suie noircit les arbres.
+
+67
+00:02:30,335 --> 00:02:33,215
+Et là, le papillon clair devient une cible !
+
+68
+00:02:33,258 --> 00:02:36,254
+Une forme sombre, très rare, prend sa place.
+
+69
+00:02:36,335 --> 00:02:38,331
+Aucun papillon n'a changé de couleur.
+
+70
+00:02:38,412 --> 00:02:41,565
+Les papillons sombres se font moins manger, alors ils ont plus
+
+71
+00:02:41,565 --> 00:02:42,408
+de petits.
+
+72
+00:02:42,623 --> 00:02:45,777
+Les chercheurs ressortent donc de vieux relevés de papillons.
+
+73
+00:02:45,777 --> 00:02:47,520
+Et ça colle avec leur carte !
+
+74
+00:02:47,520 --> 00:02:50,546
+Là où l'air était le plus sale, les papillons sombres sont bien
+
+75
+00:02:50,546 --> 00:02:51,662
+plus nombreux.
+
+76
+00:02:51,662 --> 00:02:54,469
+Entre l'endroit le plus propre et le plus sale, sur cent
+
+77
+00:02:54,469 --> 00:02:57,542
+papillons, il y en a environ soixante de plus !
+
+78
+00:02:57,751 --> 00:02:59,786
+La carte de la fumée tient la route.
+
+79
+00:02:59,828 --> 00:03:01,055
+Il manque le coupable.
+
+80
+00:03:01,366 --> 00:03:04,747
+Celui que notre homme de 1662 avait deviné.
+
+81
+00:03:05,207 --> 00:03:06,241
+À toi de jouer.
+
+82
+00:03:06,361 --> 00:03:08,245
+On est en 1880.
+
+83
+00:03:08,245 --> 00:03:09,472
+Voici une usine.
+
+84
+00:03:09,514 --> 00:03:12,784
+Et voici deux maisons, à la même distance de la cheminée.
+
+85
+00:03:12,784 --> 00:03:14,707
+Même taille, même jardin.
+
+86
+00:03:14,707 --> 00:03:15,719
+Tu habites où ?
+
+87
+00:03:15,719 --> 00:03:17,357
+À gauche, ou à droite ?
+
+88
+00:03:20,023 --> 00:03:22,173
+Je te montre une journée ordinaire.
+
+89
+00:03:25,495 --> 00:03:26,645
+Voilà le coupable.
+
+90
+00:03:26,803 --> 00:03:29,030
+Tu l'as peut-être senti sur ta joue ce matin.
+
+91
+00:03:29,264 --> 00:03:30,261
+Le vent !
+
+92
+00:03:30,620 --> 00:03:32,270
+Mais il n'a pas agi seul.
+
+93
+00:03:32,312 --> 00:03:33,693
+Son complice arrive.
+
+94
+00:03:34,062 --> 00:03:38,177
+En Angleterre, le vent souffle surtout de l'ouest et du sud-ouest.
+
+95
+00:03:38,177 --> 00:03:42,369
+Donc, jour après jour, la fumée part le plus souvent du même côté.
+
+96
+00:03:42,369 --> 00:03:43,446
+Vers l'est.
+
+97
+00:03:43,446 --> 00:03:44,673
+Vers le nord-est.
+
+98
+00:03:44,893 --> 00:03:49,351
+À Manchester, en 1915, on pèse la saleté qui tombe du ciel.
+
+99
+00:03:49,432 --> 00:03:53,239
+Au sud-ouest, loin des usines : six grammes par mètre carré.
+
+100
+00:03:53,239 --> 00:03:55,278
+Près du centre : trente grammes.
+
+101
+00:03:55,278 --> 00:03:56,970
+Presque cinq fois plus !
+
+102
+00:03:56,970 --> 00:03:58,889
+Bonne chance pour faire sécher ton linge.
+
+103
+00:03:59,117 --> 00:04:02,425
+Et selon leurs calculs, pour un gaz très irritant, certains
+
+104
+00:04:02,425 --> 00:04:05,498
+quartiers de Manchester et de Liverpool dépassaient même les
+
+105
+00:04:05,502 --> 00:04:07,652
+pires pics de Pékin, de nos jours !
+
+106
+00:04:07,912 --> 00:04:10,374
+Alors, celui qui peut payer s'en va.
+
+107
+00:04:10,374 --> 00:04:13,832
+Et celui qui ne peut pas reste sous la fumée, près de l'usine.
+
+108
+00:04:14,192 --> 00:04:14,881
+Mais attends.
+
+109
+00:04:14,923 --> 00:04:17,885
+Et si on avait simplement construit les usines à côté des
+
+110
+00:04:17,885 --> 00:04:18,419
+pauvres ?
+
+111
+00:04:18,808 --> 00:04:21,154
+Alors, les chercheurs remontent le temps.
+
+112
+00:04:21,154 --> 00:04:23,192
+Ils regardent les métiers des habitants.
+
+113
+00:04:23,192 --> 00:04:27,615
+En 1817, avant la grande fumée, ces quartiers ressemblent aux autres.
+
+114
+00:04:27,615 --> 00:04:29,385
+Soixante-quatre ans plus tard…
+
+115
+00:04:29,385 --> 00:04:33,342
+on y trouve plus de petits métiers, donc plus de familles pauvres.
+
+116
+00:04:33,564 --> 00:04:35,984
+La fumée n'a pas inventé la pauvreté.
+
+117
+00:04:36,103 --> 00:04:38,714
+Mais elle a aidé à choisir où elle s'installe.
+
+118
+00:04:39,355 --> 00:04:40,663
+Affaire classée ?
+
+119
+00:04:40,663 --> 00:04:41,120
+Non.
+
+120
+00:04:41,355 --> 00:04:42,543
+Il y a un problème.
+
+121
+00:04:42,586 --> 00:04:43,543
+Un gros.
+
+122
+00:04:43,663 --> 00:04:46,043
+Regarde le ciel de ces villes, aujourd'hui.
+
+123
+00:04:46,413 --> 00:04:48,947
+La grande fumée noire a disparu !
+
+124
+00:04:51,300 --> 00:04:55,646
+En 1952, un brouillard de pollution tue environ 4 000 personnes
+
+125
+00:04:55,646 --> 00:04:56,569
+à Londres.
+
+126
+00:04:56,569 --> 00:05:00,338
+Le pays vote une loi, puis une deuxième, beaucoup plus dure.
+
+127
+00:05:00,338 --> 00:05:02,142
+Et le charbon quitte les villes.
+
+128
+00:05:02,359 --> 00:05:04,278
+Les arbres redeviennent clairs.
+
+129
+00:05:04,282 --> 00:05:06,205
+Et les papillons clairs reviennent !
+
+130
+00:05:06,205 --> 00:05:09,512
+Donc, dans les villes aussi, tout devrait se mélanger à nouveau.
+
+131
+00:05:09,512 --> 00:05:10,047
+Non ?
+
+132
+00:05:10,593 --> 00:05:13,401
+Les chercheurs regardent les chiffres de 2011.
+
+133
+00:05:13,401 --> 00:05:14,632
+Quarante ans après.
+
+134
+00:05:14,632 --> 00:05:16,436
+Et le dessin est toujours là.
+
+135
+00:05:17,258 --> 00:05:18,616
+Même dans les prix !
+
+136
+00:05:18,616 --> 00:05:21,642
+Avec l'écart de fumée qu'il y avait à Manchester, ils calculent
+
+137
+00:05:21,642 --> 00:05:25,562
+environ 40 % de différence sur le prix des logements d'aujourd'hui.
+
+138
+00:05:25,923 --> 00:05:27,496
+Le papillon a changé.
+
+139
+00:05:27,538 --> 00:05:28,535
+Pas la ville.
+
+140
+00:05:29,080 --> 00:05:30,461
+Voilà la vraie énigme.
+
+141
+00:05:30,695 --> 00:05:34,230
+Comment une fumée disparue peut-elle encore choisir ton voisin ?
+
+142
+00:05:34,677 --> 00:05:36,062
+Imagine une rue.
+
+143
+00:05:36,062 --> 00:05:38,523
+Sous la fumée, les maisons sont moins chères.
+
+144
+00:05:38,523 --> 00:05:40,869
+Donc ceux qui arrivent ont moins d'argent.
+
+145
+00:05:40,869 --> 00:05:42,331
+Puis la fumée s'en va.
+
+146
+00:05:42,331 --> 00:05:44,062
+Et ceux qui ont de l'argent…
+
+147
+00:05:44,062 --> 00:05:44,981
+ils reviennent ?
+
+148
+00:05:45,352 --> 00:05:46,194
+Pas beaucoup.
+
+149
+00:05:46,352 --> 00:05:48,967
+Ils préfèrent s'installer près de ceux qui en ont déjà.
+
+150
+00:05:48,967 --> 00:05:51,271
+Et déménager, ça coûte cher.
+
+151
+00:05:51,536 --> 00:05:52,762
+Et regarde ce détail.
+
+152
+00:05:53,074 --> 00:05:55,728
+Les quartiers qui avaient reçu un peu de fumée se sont
+
+153
+00:05:55,728 --> 00:05:57,689
+doucement rapprochés des autres.
+
+154
+00:05:57,689 --> 00:06:00,224
+Les plus enfumés, eux, sont restés bloqués.
+
+155
+00:06:00,305 --> 00:06:02,916
+Comme s'il existait un point de non-retour.
+
+156
+00:06:03,387 --> 00:06:06,153
+Voilà le complice : la mémoire de la ville.
+
+157
+00:06:06,464 --> 00:06:09,807
+Dans ces villes anglaises, le vent a aidé à choisir le côté.
+
+158
+00:06:09,849 --> 00:06:11,461
+Et la ville s'en est souvenue.
+
+159
+00:06:12,115 --> 00:06:15,692
+Alors, retiens bien ça : si un quartier est pauvre, ce n'est
+
+160
+00:06:15,692 --> 00:06:17,573
+pas la faute de ceux qui y vivent.
+
+161
+00:06:18,424 --> 00:06:20,651
+Est-ce que cette vieille fumée explique tout ?
+
+162
+00:06:20,732 --> 00:06:21,758
+Non !
+
+163
+00:06:21,758 --> 00:06:23,770
+Imagine un gâteau, coupé en cinq.
+
+164
+00:06:23,770 --> 00:06:26,309
+Elle en explique une part, au maximum.
+
+165
+00:06:26,309 --> 00:06:29,886
+Le reste, c'est le travail, les logements, les transports…
+
+166
+00:06:29,886 --> 00:06:31,651
+et l'histoire de chaque ville.
+
+167
+00:06:31,868 --> 00:06:33,048
+Et à Paris ?
+
+168
+00:06:33,048 --> 00:06:35,971
+Le vent vient aussi de l'ouest, sept fois sur dix.
+
+169
+00:06:35,971 --> 00:06:37,445
+C'est donc une piste.
+
+170
+00:06:37,445 --> 00:06:39,868
+Mais ces chercheurs-là n'ont pas testé Paris.
+
+171
+00:06:39,868 --> 00:06:43,061
+Et souviens-toi : les riches allaient déjà vers l'ouest avant
+
+172
+00:06:43,061 --> 00:06:44,249
+les grandes usines.
+
+173
+00:06:44,507 --> 00:06:46,584
+Alors, reprends ton doigt du début.
+
+174
+00:06:46,584 --> 00:06:48,071
+Il montrait quel côté ?
+
+175
+00:06:48,071 --> 00:06:52,930
+À Abidjan, à Dakar, à Bruxelles ou à Lyon, pose-toi deux questions.
+
+176
+00:06:52,930 --> 00:06:54,122
+D'où vient le vent ?
+
+177
+00:06:54,122 --> 00:06:55,811
+Et où étaient les usines ?
+
+178
+00:06:56,258 --> 00:06:58,100
+Et notre homme de 1662 ?
+
+179
+00:06:58,412 --> 00:06:59,331
+Voici son livre.
+
+180
+00:06:59,488 --> 00:07:01,331
+Il s'appelle William Petty.
+
+181
+00:07:01,642 --> 00:07:03,831
+À Londres, on brûle déjà du charbon.
+
+182
+00:07:03,873 --> 00:07:06,792
+Et il se demande de quel côté la ville va se déplacer.
+
+183
+00:07:07,015 --> 00:07:08,935
+Réponse : vers l'ouest.
+
+184
+00:07:09,246 --> 00:07:12,400
+Parce que le vent vient de l'ouest, près des trois quarts de l'année.
+
+185
+00:07:12,400 --> 00:07:15,935
+Et que là-bas, on respire beaucoup moins les fumées et les puanteurs.
+
+186
+00:07:16,212 --> 00:07:17,516
+Il fait même un pari.
+
+187
+00:07:17,751 --> 00:07:21,132
+Dans cinq cents ans, le palais du roi sera près de Chelsea.
+
+188
+00:07:21,212 --> 00:07:23,866
+À son époque, il est ici, à Whitehall.
+
+189
+00:07:23,866 --> 00:07:26,443
+Aujourd'hui, il est là : à Buckingham.
+
+190
+00:07:26,443 --> 00:07:28,802
+Plus à l'ouest, sur le chemin de Chelsea !
+
+191
+00:07:28,802 --> 00:07:31,286
+Et il lui reste cent trente-cinq ans pour gagner.
+
+192
+00:07:31,736 --> 00:07:33,466
+Il avait eu l'idée du vent.
+
+193
+00:07:33,466 --> 00:07:36,005
+Plus de trois cent cinquante ans avant que des chercheurs
+
+194
+00:07:36,005 --> 00:07:37,193
+aillent la vérifier !
+
+195
+00:07:37,756 --> 00:07:41,140
+La prochaine fois que tu traverses ta ville, lève les yeux.
+
+196
+00:07:41,140 --> 00:07:42,602
+La fumée est partie.
+
+197
+00:07:42,602 --> 00:07:44,675
+Le vent, lui, est toujours là.
+
+198
+00:07:45,233 --> 00:07:48,925
+Et chez toi, le côté cher, c'est l'ouest, l'est…
+
+199
+00:07:48,925 --> 00:07:49,844
+ou autre chose ?
+
+200
+00:07:50,079 --> 00:07:52,613
+Dis-le-moi en commentaire, avec le nom de ta ville !
