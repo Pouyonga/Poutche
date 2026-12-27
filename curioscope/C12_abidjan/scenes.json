@@ -1,0 +1,1677 @@
+{
+ "accent": [
+  255,
+  210,
+  63
+ ],
+ "fond": [
+  104,
+  46,
+  20
+ ],
+ "rendu": {
+  "sat": 1.08,
+  "con": 1.05,
+  "bri": 1.04
+ },
+ "vignette": 60,
+ "grain": 0.015,
+ "fondu": 0.2,
+ "musique": {
+  "serie": 3,
+  "plan": [
+   [
+    0,
+    "enquete"
+   ],
+   [
+    "s14",
+    "tension"
+   ],
+   [
+    "s17",
+    "enquete"
+   ],
+   [
+    "s42",
+    "tension"
+   ],
+   [
+    "s54",
+    "enquete"
+   ],
+   [
+    "s68",
+    "tension"
+   ],
+   [
+    "s86",
+    "enquete"
+   ],
+   [
+    "s114",
+    "tension"
+   ],
+   [
+    "s132",
+    "enquete"
+   ],
+   [
+    "s146",
+    "conclusion"
+   ],
+   [
+    "s157",
+    "tension"
+   ],
+   [
+    "s164",
+    "conclusion"
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "start": "s0",
+   "type": "video",
+   "src": "assets/a_lui0.mp4",
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s1+0.1",
+     "text": "= FAIRE LA FÊTE",
+     "pos": [
+      960,
+      965
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s2",
+   "type": "doc",
+   "src": "assets/d_lar.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.15,
+   "entourer": "s2/w:nouchi",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s2/w:nouchi",
+     "text": "S’enjailler : « mot nouchi »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : larousse.fr, consulté le 27 décembre 2026"
+    }
+   ]
+  },
+  {
+   "start": "s3",
+   "type": "video",
+   "src": "assets/a_carte0.mp4",
+   "elements": []
+  },
+  {
+   "start": "s5",
+   "type": "video",
+   "src": "assets/a_titre.mp4",
+   "elements": []
+  },
+  {
+   "start": "s6",
+   "type": "video",
+   "src": "assets/a_page1.mp4",
+   "elements": []
+  },
+  {
+   "start": "s12",
+   "type": "doc",
+   "src": "assets/d_lar2.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.15,
+   "entourer": "s12/w:enjoy",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s12/w:enjoy",
+     "text": "Ça ressemble à « enjoy » ?",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : larousse.fr, consulté le 27 décembre 2026"
+    }
+   ]
+  },
+  {
+   "start": "s14",
+   "type": "video",
+   "src": "assets/a_page2.mp4",
+   "elements": []
+  },
+  {
+   "start": "s17",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s17+0.05",
+     "pos": [
+      560,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s17+0.15",
+     "pos": [
+      1340,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "texte",
+     "at": "s17+0.1",
+     "text": "PETIT TEST !",
+     "pos": [
+      960,
+      130
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s18",
+   "type": "video",
+   "src": "assets/a_quiz.mp4",
+   "elements": []
+  },
+  {
+   "start": "s27",
+   "type": "doc",
+   "src": "assets/d_cad.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.15,
+   "entourer": "s27/w:offrir",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s27/w:offrir",
+     "text": "Cadeauter : il y est",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : larousse.fr, consulté le 27 décembre 2026"
+    }
+   ]
+  },
+  {
+   "start": "s28",
+   "type": "doc",
+   "src": "assets/d_sie.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.15,
+   "entourer": "s28/w:faire",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s28/w:faire",
+     "text": "Siester : il y est",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : larousse.fr, consulté le 27 décembre 2026"
+    }
+   ]
+  },
+  {
+   "start": "s29",
+   "type": "doc",
+   "src": "assets/d_zou.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s29/w:musique",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s29/w:musique",
+     "text": "Zouglou : il y est",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : larousse.fr, consulté le 27 décembre 2026"
+    }
+   ]
+  },
+  {
+   "start": "s30",
+   "type": "video",
+   "src": "assets/a_quiz2.mp4",
+   "impact": true,
+   "elements": []
+  },
+  {
+   "start": "s32",
+   "type": "video",
+   "src": "assets/a_lui1.mp4",
+   "elements": []
+  },
+  {
+   "start": "s34",
+   "type": "photo",
+   "src": "assets/p_marcory_82.jpg",
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.4,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s34/w:premier",
+     "text": "« PREMIER GAOU »",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 140,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s35/w:énorme",
+     "text": "UN TUBE EN 2002",
+     "pos": [
+      960,
+      640
+     ],
+     "size": 130,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Photo osm-operon / Panoramax, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s36",
+   "type": "doc",
+   "src": "assets/d_gaou.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s36/w:mot",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s36/w:mot",
+     "text": "Gaou : introuvable !",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : larousse.fr, consulté le 27 décembre 2026"
+    }
+   ]
+  },
+  {
+   "start": "s37",
+   "type": "photo",
+   "src": "assets/p_plateau_11.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.25,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s38",
+     "text": "ABIDJAN",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 260,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Photo osm-operon / Panoramax, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s39",
+   "type": "photo",
+   "src": "assets/p_plateau_9.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.3,
+     0.4
+    ],
+    [
+     0.6,
+     0.4
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Photo osm-operon / Panoramax, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s40",
+   "type": "photo",
+   "src": "assets/p_adjame_29.jpg",
+   "zoom": [
+    1.6,
+    1.9
+   ],
+   "centre": [
+    [
+     0.68,
+     0.75
+    ],
+    [
+     0.68,
+     0.78
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Photo osm-operon / Panoramax, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s41",
+   "type": "photo",
+   "src": "assets/p_adjame_41.jpg",
+   "zoom": [
+    1.8,
+    2.3
+   ],
+   "centre": [
+    [
+     0.25,
+     0.6
+    ],
+    [
+     0.25,
+     0.6
+    ]
+   ],
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s41/w:pardon",
+     "text": "« LE PARDON »",
+     "pos": [
+      960,
+      150
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Photo osm-operon / Panoramax, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s42",
+   "type": "video",
+   "src": "assets/a_carte1.mp4",
+   "elements": []
+  },
+  {
+   "start": "s45",
+   "type": "photo",
+   "src": "assets/p_yopougon_60.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.4,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s45/w:soixante",
+     "text": "ANNÉES 1970-1980",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 150,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Photo osm-operon / Panoramax, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s46",
+   "type": "video",
+   "src": "assets/a_assemble.mp4",
+   "elements": []
+  },
+  {
+   "start": "s48",
+   "type": "video",
+   "src": "assets/a_lui2.mp4",
+   "elements": []
+  },
+  {
+   "start": "s49",
+   "type": "video",
+   "src": "assets/a_bras.mp4",
+   "elements": []
+  },
+  {
+   "start": "s54",
+   "type": "photo",
+   "src": "assets/p_treichville_27.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.4,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s54/w:changent",
+     "text": "ILS CHANGENT DE VIE",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Photo osm-operon / Panoramax, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s55",
+   "type": "video",
+   "src": "assets/a_maquis.mp4",
+   "elements": []
+  },
+  {
+   "start": "s58",
+   "type": "doc",
+   "src": "assets/d_maq.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s58/w:afrique",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s58/w:afrique",
+     "text": "Le 4e sens de « maquis »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : larousse.fr, consulté le 27 décembre 2026"
+    }
+   ]
+  },
+  {
+   "start": "s59",
+   "type": "video",
+   "src": "assets/a_resto.mp4",
+   "elements": []
+  },
+  {
+   "start": "s61",
+   "type": "photo",
+   "src": "assets/p_treichville_18.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.45,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s62",
+     "text": "QUI A COMMENCÉ ?",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 140,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s62/w:chercheurs",
+     "text": "ON EN DISCUTE ENCORE",
+     "pos": [
+      960,
+      620
+     ],
+     "size": 100,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Photo osm-operon / Panoramax, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s63",
+   "type": "photo",
+   "src": "assets/p_abobo_96.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.45,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s63/w:finir",
+     "text": "PAS POUR LE DICTIONNAIRE",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Photo osm-operon / Panoramax, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s64",
+   "type": "video",
+   "src": "assets/a_serrure.mp4",
+   "elements": []
+  },
+  {
+   "start": "s68",
+   "type": "doc",
+   "src": "assets/e_etude.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s68/w:étude",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s68/w:étude",
+     "text": "Une étude ivoirienne sur le nouchi",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Dodo et N’Zi, université Félix Houphouët-Boigny, 2020"
+    }
+   ]
+  },
+  {
+   "start": "s69",
+   "type": "video",
+   "src": "assets/a_djor.mp4",
+   "elements": []
+  },
+  {
+   "start": "s70",
+   "type": "video",
+   "src": "assets/a_lui3.mp4",
+   "elements": []
+  },
+  {
+   "start": "s72",
+   "type": "video",
+   "src": "assets/a_djor2.mp4",
+   "impact": true,
+   "elements": []
+  },
+  {
+   "start": "s78",
+   "type": "doc",
+   "src": "assets/e_djorka.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "entourer": "s78+0.4",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s78+0.4",
+     "text": "« Djorkaef pour djor : rentrer »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : Dodo et N’Zi, université Félix Houphouët-Boigny, 2020"
+    }
+   ]
+  },
+  {
+   "start": "s79",
+   "type": "video",
+   "src": "assets/a_tomb.mp4",
+   "elements": []
+  },
+  {
+   "start": "s85",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s85+0.05",
+     "kicker": "Le code secret",
+     "title": "Un nom célèbre à la place du mot",
+     "hauteur": 210,
+     "y": 460,
+     "taille": 66,
+     "premiere": 0.36,
+     "colonnes": [
+      "",
+      "Le mot",
+      "Le code"
+     ],
+     "lignes": [
+      {
+       "at": "s85+0.2",
+       "cells": [
+        "Rentrer",
+        "djor",
+        "Djorkaeff"
+       ]
+      },
+      {
+       "at": "s85/w:ville",
+       "cells": [
+        "Tomber",
+        "tomber",
+        "Tombouctou"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "D’après : Dodo et N’Zi, université Félix Houphouët-Boigny, 2020"
+    }
+   ]
+  },
+  {
+   "start": "s86",
+   "type": "photo",
+   "src": "assets/p_abobo_91.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.4,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s86/w:quartier",
+     "text": "UN SECRET DE QUARTIER",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Photo osm-operon / Panoramax, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s87",
+   "type": "video",
+   "src": "assets/a_traverse.mp4",
+   "elements": []
+  },
+  {
+   "start": "s89",
+   "type": "doc",
+   "src": "assets/e_robtitre.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.05,
+   "entourer": "s90/w:dixsept",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s90/w:dixsept",
+     "text": "Petit Robert 2017",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : dossier de presse, Le Robert, 2016"
+    }
+   ]
+  },
+  {
+   "start": "s91",
+   "type": "doc",
+   "src": "assets/e_chouille.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s91/w:enjaillez",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s91/w:enjaillez",
+     "text": "« Si vous vous enjaillez en faisant la chouille… »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : dossier de presse, Le Robert, 2016"
+    }
+   ]
+  },
+  {
+   "start": "s92",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s92+0.05",
+     "pos": [
+      560,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "texte",
+     "at": "s92+0.3",
+     "text": "TROP DE FÊTE",
+     "pos": [
+      1330,
+      400
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s92/w:manque",
+     "text": "= EN MANQUE",
+     "pos": [
+      1330,
+      560
+     ],
+     "size": 110,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  },
+  {
+   "start": "s94",
+   "type": "photo",
+   "src": "assets/p_plateau_4.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.4,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s94/w:pas",
+     "text": "ILS N’ONT PAS ATTENDU",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 130,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Photo osm-operon / Panoramax, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s95",
+   "type": "doc",
+   "src": "assets/d_zone.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s97",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s97",
+     "text": "Neg’Marrons, « Le Bilan »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : dictionnairedelazone.fr"
+    }
+   ]
+  },
+  {
+   "start": "s98",
+   "type": "video",
+   "src": "assets/a_annee.mp4",
+   "elements": []
+  },
+  {
+   "start": "s102",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s102+0.05",
+     "kicker": "Dans l’ordre",
+     "title": "S’enjailler arrive en France",
+     "hauteur": 170,
+     "y": 400,
+     "taille": 62,
+     "premiere": 0.24,
+     "colonnes": [
+      "",
+      "Ce qui se passe"
+     ],
+     "lignes": [
+      {
+       "at": "s102+0.15",
+       "cells": [
+        "2000",
+        "« on s’enjaillait », dans un rap français"
+       ],
+       "fort": true
+      },
+      {
+       "at": "s102/w:Premier",
+       "cells": [
+        "2002",
+        "« Premier Gaou » cartonne en France"
+       ]
+      },
+      {
+       "at": "s102/w:tube",
+       "cells": [
+        "2017",
+        "dans le Petit Robert"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s103",
+   "type": "video",
+   "src": "assets/a_palier.mp4",
+   "elements": []
+  },
+  {
+   "start": "s108",
+   "type": "doc",
+   "src": "assets/d_csm_titre.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s108",
+     "text": "Un journal américain",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : The Christian Science Monitor, juillet 2026"
+    }
+   ]
+  },
+  {
+   "start": "s109",
+   "type": "video",
+   "src": "assets/a_bulle.mp4",
+   "elements": []
+  },
+  {
+   "start": "s111/w:compatriote-0.6",
+   "type": "doc",
+   "src": "assets/d_csm.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s112",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s112",
+     "text": "« il a vu un jeune Français »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : The Christian Science Monitor, juillet 2026"
+    }
+   ]
+  },
+  {
+   "start": "s114",
+   "type": "video",
+   "src": "assets/a_porte.mp4",
+   "elements": []
+  },
+  {
+   "start": "s118",
+   "type": "doc",
+   "src": "assets/d_cidj.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s118/w:beaucoup",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s118/w:beaucoup",
+     "text": "« 3 critères »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : cidj.com, octobre 2022"
+    }
+   ]
+  },
+  {
+   "start": "s119",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "etapes",
+     "at": "s119",
+     "y": 330,
+     "items": [
+      {
+       "text": "Très utilisé",
+       "at": "s119+0.05",
+       "n": "1"
+      },
+      {
+       "text": "Un peu partout",
+       "at": "s119+0.35",
+       "n": "2"
+      },
+      {
+       "text": "Et il dure !",
+       "at": "s119/w:dure",
+       "n": "3"
+      }
+     ]
+    },
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s119+0.05",
+     "pos": [
+      1560,
+      1090
+     ],
+     "hauteur": 820,
+     "parle": true
+    }
+   ]
+  },
+  {
+   "start": "s122",
+   "type": "video",
+   "src": "assets/a_deux.mp4",
+   "elements": []
+  },
+  {
+   "start": "s127",
+   "type": "video",
+   "src": "assets/a_page3.mp4",
+   "elements": []
+  },
+  {
+   "start": "s132",
+   "type": "doc",
+   "src": "assets/d_mw.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.15,
+   "entourer": "s135/w:enjoir",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s135/w:enjoir",
+     "text": "enjoy vient de « enjoir »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : merriam-webster.com"
+    }
+   ]
+  },
+  {
+   "start": "s136",
+   "type": "video",
+   "src": "assets/a_joie.mp4",
+   "impact": true,
+   "elements": []
+  },
+  {
+   "start": "s138",
+   "type": "video",
+   "src": "assets/a_page4.mp4",
+   "impact": true,
+   "elements": []
+  },
+  {
+   "start": "s146",
+   "type": "video",
+   "src": "assets/a_angl.mp4",
+   "elements": []
+  },
+  {
+   "start": "s147",
+   "type": "doc",
+   "src": "assets/d_an.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.15,
+   "entourer": "s148",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s148",
+     "text": "« Merveille sey le roy e forment s’enjoi »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 46
+    },
+    {
+     "type": "source",
+     "text": "Source : Anglo-Norman Dictionary (2e moitié du XIIe siècle)"
+    }
+   ]
+  },
+  {
+   "start": "s150",
+   "type": "video",
+   "src": "assets/a_roi.mp4",
+   "impact": true,
+   "elements": []
+  },
+  {
+   "start": "s152",
+   "type": "video",
+   "src": "assets/a_chaine.mp4",
+   "elements": []
+  },
+  {
+   "start": "s157",
+   "type": "photo",
+   "src": "assets/p_treichville_27.jpg",
+   "zoom": [
+    1.3,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.5,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s157/w:pas",
+     "text": "ATTENTION !",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 170,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s158",
+     "text": "« ENJOIR » AVAIT DISPARU",
+     "pos": [
+      960,
+      640
+     ],
+     "size": 110,
+     "color": "blanc",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Photo osm-operon / Panoramax, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s159",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s159+0.05",
+     "kicker": "Fabriqué à Abidjan",
+     "title": "Un mot anglais… conjugué",
+     "hauteur": 210,
+     "y": 460,
+     "taille": 66,
+     "premiere": 0.36,
+     "colonnes": [
+      "",
+      "Présent"
+     ],
+     "lignes": [
+      {
+       "at": "s159/w:menjaille",
+       "cells": [
+        "je",
+        "m’enjaille"
+       ]
+      },
+      {
+       "at": "s159/w:tenjailles",
+       "cells": [
+        "tu",
+        "t’enjailles"
+       ],
+       "fort": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s160",
+   "type": "doc",
+   "src": "assets/d_temps.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.12,
+   "entourer": "s161/w:peutêtre",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s161/w:peutêtre",
+     "text": "« peut-être »",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : letemps.ch"
+    }
+   ]
+  },
+  {
+   "start": "s162",
+   "type": "video",
+   "src": "assets/a_jaille.mp4",
+   "elements": []
+  },
+  {
+   "start": "s163",
+   "type": "photo",
+   "src": "assets/p_marcory_83.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.45,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s163/w:pas",
+     "text": "PAS D’ACTE DE NAISSANCE",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 120,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Photo osm-operon / Panoramax, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s164",
+   "type": "video",
+   "src": "assets/a_onde1.mp4",
+   "elements": []
+  },
+  {
+   "start": "s167",
+   "type": "video",
+   "src": "assets/a_lui4.mp4",
+   "elements": []
+  },
+  {
+   "start": "s169",
+   "type": "video",
+   "src": "assets/a_page5.mp4",
+   "impact": true,
+   "elements": []
+  },
+  {
+   "start": "s174",
+   "type": "photo",
+   "src": "assets/p_adjame_40.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "assombrir": 0.4,
+   "elements": [
+    {
+     "type": "texte",
+     "at": "s174/w:au",
+     "text": "SON AU REVOIR…",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 150,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "source",
+     "text": "Photo osm-operon / Panoramax, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s175",
+   "type": "video",
+   "src": "assets/a_lui5.mp4",
+   "elements": []
+  },
+  {
+   "start": "s178",
+   "type": "doc",
+   "src": "assets/d_fohi.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s180",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "cartouche",
+     "at": "s180",
+     "text": "« Y a fohi » : pas d’article… pour l’instant",
+     "pos": [
+      960,
+      935
+     ],
+     "size": 50
+    },
+    {
+     "type": "source",
+     "text": "Source : larousse.fr, consulté le 27 décembre 2026"
+    }
+   ]
+  },
+  {
+   "start": "s182",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s182+0.02",
+     "pos": [
+      560,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s182+0.1",
+     "pos": [
+      1340,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "texte",
+     "at": "s182/w:mot",
+     "text": "Quel mot de chez toi ?",
+     "pos": [
+      960,
+      130
+     ],
+     "size": 110,
+     "color": "ambre",
+     "weight": "black"
+    },
+    {
+     "type": "texte",
+     "at": "s183",
+     "text": "Écris-le en commentaire !",
+     "pos": [
+      1290,
+      985
+     ],
+     "size": 76,
+     "color": "blanc",
+     "weight": "black"
+    }
+   ]
+  }
+ ]
+}

@@ -9,16 +9,17 @@ const {chromium}=require('playwright'); const fs=require('fs');
 const [url,out,phrase]=process.argv.slice(2);
 if(!phrase||!/\.png$/.test(out)){ console.error('usage : node capture_web.js <url> <sortie.png> "phrase exacte"'); process.exit(1); }
 const L=+process.env.LARGEUR||1120,H=1000,MIN=Math.min(720,L);   // fenêtre étroite : texte lisible une fois à l'écran
-const REFUS=/^(continuer sans accepter|tout refuser|refuser( tout| et continuer| et fermer)?|je refuse|reject( all)?( cookies)?|decline( all)?( cookies)?|only necessary|necessary only|deny( all)?)\b/i;
+// COOKIES=oui : accepte les cookies, pour un site qui propose « accepter ou s'abonner » (Larousse). Navigateur jetable, sans donnée personnelle.
+const REFUS=process.env.COOKIES==='oui'?/^(j'accepte|tout accepter|accepter)\b/i:/^(continuer sans accepter|tout refuser|refuser( tout| et continuer| et fermer)?|je refuse|reject( all)?( cookies)?|decline( all)?( cookies)?|only necessary|necessary only|deny( all)?)\b/i;
 (async()=>{
  const br=await chromium.launch(); let code=0;
  try{
   const p=await br.newPage({viewport:{width:L,height:H},deviceScaleFactor:L<900?3:2,locale:/\.fr\//.test(url)?'fr-FR':'en-US'});
   const rep=await p.goto(url,{waitUntil:'domcontentloaded',timeout:45000});
   if(rep&&rep.status()>=400) throw new Error('le site refuse la page ('+rep.status()+')');
-  await p.waitForTimeout(3500);
+  await p.waitForTimeout(process.env.COOKIES==='oui'?7000:3500);
   for(const f of p.frames()) for(const b of await f.locator('button,a,[role=button],span').filter({hasText:REFUS}).all().catch(()=>[]))
-   if(await b.isVisible().catch(()=>false)){ await b.click({timeout:2000}).catch(()=>{}); await p.waitForTimeout(1200); break; }
+   if(await b.isVisible().catch(()=>false)){ await b.click({timeout:2000}).catch(()=>{}); await p.waitForTimeout(process.env.COOKIES==='oui'?6000:1200); break; }
   // chargement des images différées, puis retour en haut
   for(let y=0;y<6000;y+=900){ await p.evaluate(y=>scrollTo(0,y),y); await p.waitForTimeout(120); }
   await p.evaluate(()=>scrollTo(0,0)); await p.waitForTimeout(500);
