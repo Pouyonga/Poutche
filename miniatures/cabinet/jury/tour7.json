@@ -1,0 +1,2267 @@
+{
+  "summary": "Jury aveugle : chaque expert note les miniatures, sans connaître les versions",
+  "agentCount": 24,
+  "logs": [],
+  "result": {
+    "manquants": 0,
+    "par": {
+      "parfums": [
+        {
+          "jure": "miniaturiste",
+          "video": "parfums",
+          "note_A": 8.6,
+          "note_B": 6.9,
+          "choix": "A",
+          "defaut_principal": "Trois blocs de texte empilés et aucun visage : l'image est claire mais ressemble un peu à une fiche produit, et le Lacoste passe pour la marque précise du calcul.",
+          "correction": "Agrandir le flacon Lacoste et le « ≈1 € » en réduisant le Jimmy Choo, pour un seul choc visuel entre le flacon et le prix."
+        },
+        {
+          "jure": "ctr",
+          "video": "parfums",
+          "note_A": 8.4,
+          "note_B": 6.6,
+          "choix": "A",
+          "defaut_principal": "Le lien entre 100 € et 1 € repose sur trois blocs de texte, et le 1 € semble propre à Lacoste et Jimmy Choo alors que c'est une moyenne.",
+          "correction": "Agrandir le flacon Lacoste et reculer ou retirer le Jimmy Choo, pour un seul objet énorme relié à l'étiquette 100 € face au ≈1 €."
+        },
+        {
+          "jure": "graphiste",
+          "video": "parfums",
+          "note_A": 8.4,
+          "note_B": 6.6,
+          "choix": "A",
+          "defaut_principal": "Le « ≈ » jaune, collé au flacon, et le bandeau « DE PARFUM » collé au bord bas serrent la composition alors que la bande droite reste vide.",
+          "correction": "Décaler le bloc de prix d'environ 5 % vers la droite et le remonter légèrement, pour décoller le « ≈ » du flacon et le bandeau du bord bas."
+        },
+        {
+          "jure": "psychologue",
+          "video": "parfums",
+          "note_A": 8.6,
+          "note_B": 6.9,
+          "choix": "A",
+          "defaut_principal": "Aucune émotion humaine, et le calcul moyen se retrouve attaché visuellement au flacon Lacoste précis.",
+          "correction": "Rendre le contraste physique en montrant une seule goutte ou un fond de liquide dans le flacon à côté du « ≈1 € »."
+        },
+        {
+          "jure": "spectateur",
+          "video": "parfums",
+          "note_A": 8.3,
+          "note_B": 6.4,
+          "choix": "A",
+          "defaut_principal": "Le flacon Lacoste relié à l'étiquette laisse croire que 100 € et 1 € sont les chiffres précis de ce parfum, alors que c'est une moyenne.",
+          "correction": "Détacher l'étiquette du seul flacon Lacoste et ajouter un troisième flacon (Montblanc) pour montrer que le calcul vaut pour l'ensemble des marques."
+        },
+        {
+          "jure": "mefiant",
+          "video": "parfums",
+          "note_A": 8.4,
+          "note_B": 6.3,
+          "choix": "A",
+          "defaut_principal": "Le lien entre 100 € et ≈1 € repose sur la lecture, et accrocher l'étiquette au flacon Lacoste laisse croire à un calcul propre à cette marque.",
+          "correction": "Ajouter « en moyenne » en petit près du ≈1 €, ou détacher l'étiquette du seul flacon Lacoste pour qu'elle couvre les deux flacons."
+        },
+        {
+          "jure": "concurrent",
+          "video": "parfums",
+          "note_A": 8.4,
+          "note_B": 6.3,
+          "choix": "A",
+          "defaut_principal": "Le flacon Lacoste associé à 1 € laisse croire à un chiffre propre à la marque, et la composition reste un catalogue produit sans émotion.",
+          "correction": "Montrer le 1 € physiquement, avec un flacon presque vide où il ne reste qu'un fond de parfum relié au « ≈ 1 € »."
+        },
+        {
+          "jure": "droit",
+          "video": "parfums",
+          "note_A": 8.3,
+          "note_B": 5.9,
+          "choix": "A",
+          "defaut_principal": "Le « ≈ 1 € » est une moyenne de calcul, mais il est accolé à deux flacons identifiables (Lacoste, Jimmy Choo) et peut se lire comme le coût propre à ces marques.",
+          "correction": "Ajouter un troisième flacon (Montblanc) pour montrer un groupe de marques et non un produit visé, et écrire « EN MOYENNE » en petit près du « ≈ 1 € »."
+        },
+        {
+          "jure": "marque",
+          "video": "parfums",
+          "note_A": 8.7,
+          "note_B": 6.6,
+          "choix": "A",
+          "defaut_principal": "L'étiquette « 100 € » accrochée au flacon Lacoste laisse croire que le calcul moyen vaut pour cette marque précise.",
+          "correction": "Ajouter un troisième flacon Montblanc derrière les deux autres et détacher l'étiquette du seul Lacoste, pour montrer un calcul valable pour le groupe."
+        },
+        {
+          "jure": "photo",
+          "video": "parfums",
+          "note_A": 8.3,
+          "note_B": 6.2,
+          "choix": "A",
+          "defaut_principal": "Le flacon Jimmy Choo, coupé à gauche et éclairé plus chaud et plus plat que le Lacoste, semble collé, et la mention « original » du flacon est presque effacée.",
+          "correction": "Unifier la lumière des deux flacons (même direction, reflet vert sur le verre rosé, ombre de contact commune au sol) et décoller le Jimmy Choo du bord gauche."
+        },
+        {
+          "jure": "titre",
+          "video": "parfums",
+          "note_A": 8.3,
+          "note_B": 6.4,
+          "choix": "A",
+          "defaut_principal": "Le lien entre 100 € et 1 € n'est pas dit, et le flacon Lacoste au premier plan peut faire croire que le calcul vaut pour cette marque précise.",
+          "correction": "Équilibrer les deux flacons (Jimmy Choo aussi grand et lisible que Lacoste) et agrandir l'étiquette 100 € pour que l'écart 100 € / ≈1 € se lise d'un seul regard comme une moyenne."
+        },
+        {
+          "jure": "accessibilite",
+          "video": "parfums",
+          "note_A": 8.8,
+          "note_B": 7.3,
+          "choix": "A",
+          "defaut_principal": "Le signe « ≈ » se tasse contre le flacon en petit et les deux prix ne sont pas explicitement reliés.",
+          "correction": "Agrandir « 1 € » d'environ 15 % vers la droite, où il reste une bande vide, en écartant le « ≈ » du flacon."
+        },
+        {
+          "jure": "strategie",
+          "video": "parfums",
+          "note_A": 8.4,
+          "note_B": 6.2,
+          "choix": "A",
+          "defaut_principal": "Aucune présence humaine et beaucoup d'éléments (deux flacons, étiquette, chiffre, bandeau) ; le lien entre 100 € et 1 € demande une demi-seconde de lecture.",
+          "correction": "Agrandir le flacon Lacoste et n'y laisser qu'un fond de liquide visible, pour que l'image raconte seule le 1 € de parfum."
+        },
+        {
+          "jure": "algorithme",
+          "video": "parfums",
+          "note_A": 8.5,
+          "note_B": 6.7,
+          "choix": "A",
+          "defaut_principal": "Le bloc est un peu chargé (deux flacons, étiquette, signe ≈, bandeau) et le ≈ se lit mal sur téléphone.",
+          "correction": "Agrandir encore le « 1 € » et réduire le flacon Jimmy Choo en arrière-plan pour que le contraste 100 € / 1 € saute aux yeux en premier."
+        },
+        {
+          "jure": "donnees",
+          "video": "parfums",
+          "note_A": 8.6,
+          "note_B": 6.3,
+          "choix": "A",
+          "defaut_principal": "Le 1 € est une moyenne de toutes les marques d'Interparfums, mais il est posé à côté de deux flacons précis ; seul le signe ≈ le nuance.",
+          "correction": "Ajouter un troisième flacon du groupe (Montblanc ou Coach) et agrandir un peu le ≈, pour que le chiffre se lise comme une moyenne du groupe et non celle de Lacoste."
+        },
+        {
+          "jure": "economiste",
+          "video": "parfums",
+          "note_A": 8.5,
+          "note_B": 6.3,
+          "choix": "A",
+          "defaut_principal": "L'étiquette à 100 € est accrochée au flacon Lacoste, ce qui laisse croire que le 1 € moyen est propre à cette marque.",
+          "correction": "Ajouter un troisième flacon connu (Montblanc) derrière les deux autres pour montrer qu'il s'agit d'un calcul commun à plusieurs marques."
+        },
+        {
+          "jure": "journaliste",
+          "video": "parfums",
+          "note_A": 8.5,
+          "note_B": 6.3,
+          "choix": "A",
+          "defaut_principal": "Le ratio de 1 € est une moyenne, mais il est accolé à deux flacons précis, ce qui peut faire croire à un chiffre propre à Lacoste et Jimmy Choo.",
+          "correction": "Agrandir l'étiquette 100 € et la relier visuellement au « ≈ 1 € » (flèche ou niveau de liquide réduit dans le flacon) pour que l'écart se lise d'un seul regard."
+        },
+        {
+          "jure": "consommateur",
+          "video": "parfums",
+          "note_A": 8.6,
+          "note_B": 6.7,
+          "choix": "A",
+          "defaut_principal": "Sans qualificatif, le « ≈ 1 € » placé à côté de Lacoste et Jimmy Choo peut passer pour le chiffre propre à ces flacons, alors que c'est une moyenne du fabricant.",
+          "correction": "Ajouter un court « en moyenne » lisible près du 1 € et agrandir légèrement l'étiquette 100 € pour renforcer le contraste."
+        },
+        {
+          "jure": "scenariste",
+          "video": "parfums",
+          "note_A": 8.6,
+          "note_B": 6.4,
+          "choix": "A",
+          "defaut_principal": "Les deux flacons sont serrés à gauche et le Jimmy Choo, coupé au bord, dilue le sujet, tandis que le « ≈ » alourdit un peu le chiffre choc.",
+          "correction": "Garder le seul flacon Lacoste, plus grand et entier, avec l'étiquette 100 € bien accrochée à son col, pour que l'opposition 100 € / 1 € se lise en un instant."
+        },
+        {
+          "jure": "commentaires",
+          "video": "parfums",
+          "note_A": 8.5,
+          "note_B": 6.6,
+          "choix": "A",
+          "defaut_principal": "Le « ≈ 1 € » collé au flacon Lacoste laisse croire à un chiffre propre à Lacoste, alors que c'est une moyenne : des commentaires le relèveront.",
+          "correction": "Ajouter un petit « en moyenne » lisible près du 1 € et dégager un peu le bas du cadre, où « DE PARFUM » touche presque le bord."
+        },
+        {
+          "jure": "parent",
+          "video": "parfums",
+          "note_A": 8.5,
+          "note_B": 6.6,
+          "choix": "A",
+          "defaut_principal": "Le « ≈ » et trois blocs de texte chargent un peu la droite, et le 1 € moyen semble propre au flacon Lacoste montré.",
+          "correction": "Agrandir le flacon Lacoste et réduire l'étiquette 100 €, pour que l'œil aille directement du flacon au 1 €."
+        },
+        {
+          "jure": "jeune",
+          "video": "parfums",
+          "note_A": 8.4,
+          "note_B": 6.6,
+          "choix": "A",
+          "defaut_principal": "Le lien entre 100 € et 1 € demande une demi-seconde, et l'image reste une photo de produit sans émotion.",
+          "correction": "Agrandir le flacon Lacoste seul, avec un fond de liquide presque vide, pour que l'idée de 1 € de parfum se voie sans lire."
+        },
+        {
+          "jure": "publicitaire",
+          "video": "parfums",
+          "note_A": 8.4,
+          "note_B": 6.6,
+          "choix": "A",
+          "defaut_principal": "Le lien entre 100 € et 1 € demande une demi-seconde, et le chiffre posé à côté du flacon Lacoste peut passer pour un calcul propre à cette marque.",
+          "correction": "Agrandir nettement « ≈ 1 € » et réduire l'étiquette 100 € pour que le contraste saute aux yeux, en gardant les deux flacons à égalité."
+        },
+        {
+          "jure": "couleur",
+          "video": "parfums",
+          "note_A": 8.5,
+          "note_B": 6.9,
+          "choix": "A",
+          "defaut_principal": "Le vert sombre du flacon Lacoste se fond un peu dans le fond vert, et le flacon Jimmy Choo est collé au bord gauche.",
+          "correction": "Éclaircir le halo vert derrière le flacon Lacoste et assombrir les bords pour détacher nettement sa silhouette."
+        }
+      ],
+      "ikea": [
+        {
+          "jure": "miniaturiste",
+          "video": "ikea",
+          "note_A": 7.7,
+          "note_B": 8.5,
+          "choix": "B",
+          "defaut_principal": "Le visage est un montage de banque d'images au jeu très appuyé, et les cartons bruns sont peu lisibles comme achats IKEA en petit.",
+          "correction": "Mieux intégrer l'homme derrière le chariot (même lumière, ombre portée) et faire dépasser un sac bleu IKEA bien visible sur les cartons."
+        },
+        {
+          "jure": "ctr",
+          "video": "ikea",
+          "note_A": 7.4,
+          "note_B": 8.5,
+          "choix": "B",
+          "defaut_principal": "La pile de cartons, coupée et brune, se lit mal en petit et se confond avec un simple chariot de livraison.",
+          "correction": "Montrer une pile de cartons plus haute et plus nette, qui déborde clairement du chariot devant l'homme."
+        },
+        {
+          "jure": "graphiste",
+          "video": "ikea",
+          "note_A": 7.6,
+          "note_B": 8.3,
+          "choix": "B",
+          "defaut_principal": "Le montage homme, cartons et fond bleu se voit : lumières différentes, cartons coupés net au premier plan et chemise bleue qui se fond dans le fond.",
+          "correction": "Unifier la lumière et ajouter une ombre portée des cartons sur l'homme, avec un léger halo clair derrière lui pour détacher la chemise du fond bleu."
+        },
+        {
+          "jure": "psychologue",
+          "video": "ikea",
+          "note_A": 7.4,
+          "note_B": 8.6,
+          "choix": "B",
+          "defaut_principal": "Le visage paniqué fait un peu banque d'images et le texte se partage entre le logo et deux lignes décalées.",
+          "correction": "Aligner « JUSTE UN TRUC ? » en un seul bloc plus gros et orienter le regard de l'homme vers la pile de cartons."
+        },
+        {
+          "jure": "spectateur",
+          "video": "ikea",
+          "note_A": 7.4,
+          "note_B": 8.3,
+          "choix": "B",
+          "defaut_principal": "La composition est chargée et les cartons bruns, coupés par le bord, se lisent mal en petit.",
+          "correction": "Montrer un chariot entier qui déborde, un peu plus clair et mieux détaché du fond, pour que l'excès d'achats saute aux yeux sur téléphone."
+        },
+        {
+          "jure": "mefiant",
+          "video": "ikea",
+          "note_A": 7.7,
+          "note_B": 7.8,
+          "choix": "B",
+          "defaut_principal": "Le visage choqué, mains sur la tête, est une photo de banque d'images usée qui sent le putaclic et paraît collée derrière les cartons.",
+          "correction": "Remplacer l'expression par un regard dépité plus naturel, avec la personne qui pousse réellement le chariot débordant."
+        },
+        {
+          "jure": "concurrent",
+          "video": "ikea",
+          "note_A": 7,
+          "note_B": 8.3,
+          "choix": "B",
+          "defaut_principal": "Le visage détouré paraît collé à côté des cartons, avec une expression de banque d'images un peu forcée.",
+          "correction": "Agrandir et faire déborder la pile de cartons devant l'homme, avec une ombre commune, pour qu'il semble vraiment écrasé par ses achats."
+        },
+        {
+          "jure": "droit",
+          "video": "ikea",
+          "note_A": 7.4,
+          "note_B": 8.4,
+          "choix": "B",
+          "defaut_principal": "Le bas gauche est chargé : la pile de cartons plats se lit mal en petit et le logo serré contre « JUSTE » alourdit le texte.",
+          "correction": "Détacher le logo du texte et agrandir ou éclaircir la pile de cartons pour que l'excès d'achats se comprenne d'un coup sur téléphone."
+        },
+        {
+          "jure": "marque",
+          "video": "ikea",
+          "note_A": 7.6,
+          "note_B": 8.5,
+          "choix": "B",
+          "defaut_principal": "Le visage choqué avec les mains sur la tête est une photo d'illustration très vue, et les cartons sont coupés et peu lisibles en petit.",
+          "correction": "Montrer un chariot entier qui déborde, avec les cartons plus hauts, pour que l'excès d'achats se lise d'un coup sur téléphone."
+        },
+        {
+          "jure": "photo",
+          "video": "ikea",
+          "note_A": 7.6,
+          "note_B": 8.1,
+          "choix": "B",
+          "defaut_principal": "L'homme et les cartons viennent de deux photos visibles : lumière différente, pas d'ombre des cartons sur sa chemise, et pile de cartons un peu confuse en petit.",
+          "correction": "Ajouter une ombre portée des cartons sur la chemise et réchauffer légèrement les cartons et le visage avec la même lumière pour souder la scène."
+        },
+        {
+          "jure": "titre",
+          "video": "ikea",
+          "note_A": 7.2,
+          "note_B": 8.1,
+          "choix": "B",
+          "defaut_principal": "Les cartons sont coupés et forment une masse brune peu parlante en petit, avec un visage d'effroi un peu appuyé pour un simple achat en trop.",
+          "correction": "Faire monter la pile de cartons nettement plus haut, ou y ajouter un sac bleu qui déborde, pour que le contraste avec « Juste un truc ? » saute aux yeux en petit."
+        },
+        {
+          "jure": "accessibilite",
+          "video": "ikea",
+          "note_A": 8.3,
+          "note_B": 8.7,
+          "choix": "B",
+          "defaut_principal": "Le texte et le logo se serrent en haut à gauche et les cartons bruns, peu contrastés, se lisent moins vite que le visage en petit.",
+          "correction": "Mettre « JUSTE UN TRUC ? » en lettres 15 % plus grandes en réduisant un peu la pile de cartons, et éclaircir ceux-ci."
+        },
+        {
+          "jure": "strategie",
+          "video": "ikea",
+          "note_A": 7.3,
+          "note_B": 8.3,
+          "choix": "B",
+          "defaut_principal": "Le visage choqué découpé fait banque d'images et semble posé à côté des cartons plutôt que dans la scène.",
+          "correction": "Faire déborder la pile de cartons devant l'homme et harmoniser lumière et ombres, pour qu'il paraisse submergé par ses achats."
+        },
+        {
+          "jure": "algorithme",
+          "video": "ikea",
+          "note_A": 7.4,
+          "note_B": 8.5,
+          "choix": "B",
+          "defaut_principal": "Le texte est coupé de façon irrégulière autour du logo, et l'air catastrophé de l'homme semble un peu collé sur les cartons.",
+          "correction": "Aligner « JUSTE UN TRUC ? » en un seul bloc sous le logo et faire monter la pile de cartons plus haut pour accentuer l'excès."
+        },
+        {
+          "jure": "donnees",
+          "video": "ikea",
+          "note_A": 8.3,
+          "note_B": 8.2,
+          "choix": "A",
+          "defaut_principal": "La femme sourit et regarde ailleurs, et le sac semble rempli de papier et d'emballages plutôt que d'achats IKEA : l'idée d'avoir trop acheté est affaiblie.",
+          "correction": "Remplacer le contenu du sac par de vrais achats reconnaissables (bougies, plante, cadre, coussin) qui débordent."
+        },
+        {
+          "jure": "economiste",
+          "video": "ikea",
+          "note_A": 7.5,
+          "note_B": 8.4,
+          "choix": "B",
+          "defaut_principal": "Le visage paniqué et les cartons sont collés l'un à côté de l'autre, sans caddie clairement visible, et le montage se sent un peu.",
+          "correction": "Montrer nettement le chariot débordant devant l'homme, avec un ou deux petits objets IKEA reconnaissables en plus des cartons."
+        },
+        {
+          "jure": "journaliste",
+          "video": "ikea",
+          "note_A": 7.4,
+          "note_B": 8.3,
+          "choix": "B",
+          "defaut_principal": "La pile de cartons, coupée par le bas et de couleur terne, se lit mal en petit et le montage avec l'homme paraît collé.",
+          "correction": "Montrer un chariot entier débordant d'achats plus reconnaissables (lampe, plante, sac bleu) devant l'homme, pour que l'excès saute aux yeux en petit."
+        },
+        {
+          "jure": "consommateur",
+          "video": "ikea",
+          "note_A": 7.3,
+          "note_B": 8.5,
+          "choix": "B",
+          "defaut_principal": "Le visage choqué est un peu surjoué, et les cartons coupés en bas se lisent mal en petit.",
+          "correction": "Montrer un chariot IKEA entier qui déborde, plus lumineux et plus détaché du fond, pour que l'excès d'achats se comprenne d'un coup."
+        },
+        {
+          "jure": "scenariste",
+          "video": "ikea",
+          "note_A": 7.2,
+          "note_B": 8.5,
+          "choix": "B",
+          "defaut_principal": "L'homme et le chariot de cartons restent deux images collées : on ne sent pas tout à fait que ces achats sont les siens.",
+          "correction": "Poser ses mains ou son buste derrière la barre du chariot, avec une pile de cartons plus haute, pour que la scène raconte d'un coup « j'étais venu pour un truc »."
+        },
+        {
+          "jure": "commentaires",
+          "video": "ikea",
+          "note_A": 7.7,
+          "note_B": 8.3,
+          "choix": "B",
+          "defaut_principal": "Les cartons bruns du premier plan se lisent mal en petit et l'homme semble collé derrière, sans lien évident avec eux.",
+          "correction": "Remplacer ou compléter les cartons par un chariot débordant avec le grand sac bleu IKEA, reconnaissable même à la taille du téléphone."
+        },
+        {
+          "jure": "parent",
+          "video": "ikea",
+          "note_A": 7.4,
+          "note_B": 8.3,
+          "choix": "B",
+          "defaut_principal": "Le visage effaré fait photo de banque d'images collée à côté des cartons, sans vrai lien avec eux.",
+          "correction": "Faire dépasser une pile de cartons bien plus haute devant l'homme, pour qu'il paraisse vraiment débordé par ses achats."
+        },
+        {
+          "jure": "jeune",
+          "video": "ikea",
+          "note_A": 7.4,
+          "note_B": 8.3,
+          "choix": "B",
+          "defaut_principal": "L'homme et les cartons semblent collés l'un sur l'autre, et le logo est petit à côté du texte.",
+          "correction": "Faire déborder un vrai chariot IKEA plus haut et mieux éclairé, avec l'homme clairement derrière, pour que l'excès d'achats saute aux yeux."
+        },
+        {
+          "jure": "publicitaire",
+          "video": "ikea",
+          "note_A": 7.7,
+          "note_B": 8.4,
+          "choix": "B",
+          "defaut_principal": "Le visage paniqué est un peu cliché et le détourage devant les cartons fait montage.",
+          "correction": "Mettre « UN TRUC ? » en plus gros sur une seule ligne forte et harmoniser la lumière de l'homme avec celle du chariot de cartons."
+        },
+        {
+          "jure": "couleur",
+          "video": "ikea",
+          "note_A": 8.2,
+          "note_B": 8.5,
+          "choix": "B",
+          "defaut_principal": "Le bas gauche est chargé de cartons bruns ternes et le logo, petit, se fond dans le fond du même bleu.",
+          "correction": "Agrandir le logo IKEA et réchauffer et éclaircir les cartons pour qu'ils ressortent sur le bleu."
+        }
+      ],
+      "ecoles": [
+        {
+          "jure": "miniaturiste",
+          "video": "ecoles",
+          "note_A": 8.1,
+          "note_B": 7.3,
+          "choix": "A",
+          "defaut_principal": "Le visage est caché et coupé en bas, donc l'émotion reste générique, et « pour quoi ? » répète presque le titre.",
+          "correction": "Remonter l'étudiant pour le montrer en entier et remplacer « POUR QUOI ? » par le chiffre prouvé, par exemple « 25 % en salaires »."
+        },
+        {
+          "jure": "ctr",
+          "video": "ecoles",
+          "note_A": 8.1,
+          "note_B": 7.4,
+          "choix": "A",
+          "defaut_principal": "Le visage est caché et l'étudiant évoque un examen raté plus qu'une arnaque financière.",
+          "correction": "Remplacer la pose tête baissée par un étudiant au visage visible, choqué, tenant une facture de 10 000 €."
+        },
+        {
+          "jure": "graphiste",
+          "video": "ecoles",
+          "note_A": 8.1,
+          "note_B": 7.3,
+          "choix": "A",
+          "defaut_principal": "Le visage est caché et coupé en bas, et trois lignes de texte de poids voisin occupent toute la gauche, ce qui dilue l'impact.",
+          "correction": "Réduire le bandeau « ÉCOLE PRIVÉE » et agrandir nettement « 10 000 € » pour créer une vraie hiérarchie, en remontant un peu l'étudiant dans le cadre."
+        },
+        {
+          "jure": "psychologue",
+          "video": "ecoles",
+          "note_A": 8.3,
+          "note_B": 7.7,
+          "choix": "A",
+          "defaut_principal": "Le visage est caché et la question « pour quoi ? » reste générique, proche de celle du titre.",
+          "correction": "Remplacer « POUR QUOI ? » par le fait surprenant, par exemple « 25 % pour les salaires », afin d'ouvrir une vraie énigme chiffrée."
+        },
+        {
+          "jure": "spectateur",
+          "video": "ecoles",
+          "note_A": 7.9,
+          "note_B": 7,
+          "choix": "A",
+          "defaut_principal": "La photo d'étudiant la tête dans les mains est un cliché de banque d'images qui évoque plus l'échec à un examen que l'argent mal dépensé.",
+          "correction": "Remplacer « POUR QUOI ? » par le fait fort et prouvé, par exemple « 25 % pour les salaires », afin de donner une vraie révélation."
+        },
+        {
+          "jure": "mefiant",
+          "video": "ecoles",
+          "note_A": 8,
+          "note_B": 7.2,
+          "choix": "A",
+          "defaut_principal": "L'étudiant accablé est une image générique qui évoque un examen raté plutôt qu'une question d'argent, et « pour quoi ? » redit presque le titre.",
+          "correction": "Remplacer « POUR QUOI ? » par le fait prouvé, par exemple « 25 % pour les salaires », afin de donner une vraie information."
+        },
+        {
+          "jure": "concurrent",
+          "video": "ecoles",
+          "note_A": 7.7,
+          "note_B": 7.1,
+          "choix": "A",
+          "defaut_principal": "« Pour quoi ? » reste générique et répète la question du titre, sans la révélation forte des 25 %.",
+          "correction": "Remplacer « POUR QUOI ? » par le fait prouvé, par exemple « 25 % EN SALAIRES », sous les 10 000 €."
+        },
+        {
+          "jure": "droit",
+          "video": "ecoles",
+          "note_A": 8.1,
+          "note_B": 7.2,
+          "choix": "A",
+          "defaut_principal": "« École privée » est trop large : cela peut viser les écoles sous contrat ou associatives, alors que la preuve porte sur les groupes à but lucratif et que 10 000 € est un plafond.",
+          "correction": "Remplacer le bandeau par « ÉCOLE SUP PRIVÉE » et écrire « JUSQU'À 10 000 € » pour coller exactement à ce qui est prouvé."
+        },
+        {
+          "jure": "marque",
+          "video": "ecoles",
+          "note_A": 8.4,
+          "note_B": 7.6,
+          "choix": "A",
+          "defaut_principal": "Le visage de l'étudiant est caché et la photo se fond dans un arrière-plan blanc, ce qui donne une scène de stress d'examen plutôt que d'argent perdu.",
+          "correction": "Remplacer la pose d'examen par un étudiant au visage visible qui regarde une facture de scolarité de 10 000 €."
+        },
+        {
+          "jure": "photo",
+          "video": "ecoles",
+          "note_A": 7.7,
+          "note_B": 7.3,
+          "choix": "A",
+          "defaut_principal": "Le visage est caché et le menton coupé en bas, avec un fond blanc surexposé qui attire l'œil à droite et un dégradé bleu qui coupe la silhouette violette derrière.",
+          "correction": "Baisser les hautes lumières du fond à droite et effacer la silhouette violette pour que l'étudiant se détache nettement."
+        },
+        {
+          "jure": "titre",
+          "video": "ecoles",
+          "note_A": 7.8,
+          "note_B": 6.7,
+          "choix": "A",
+          "defaut_principal": "« École privée » et « Pour quoi ? » redisent en partie le titre, et le visage caché de l'étudiant fait penser à un examen raté plus qu'à de l'argent perdu.",
+          "correction": "Remplacer « Pour quoi ? » par le fait que le titre ne donne pas, par exemple « 25 % en salaires », en gardant 10 000 € en très grand."
+        },
+        {
+          "jure": "accessibilite",
+          "video": "ecoles",
+          "note_A": 8.6,
+          "note_B": 7.4,
+          "choix": "A",
+          "defaut_principal": "Le visage de l'étudiant est caché et coupé en bas, donc l'émotion se lit moins vite que le texte en petit.",
+          "correction": "Remonter et agrandir l'étudiant pour que son front et ses mains occupent toute la hauteur droite, sans toucher au « € »."
+        },
+        {
+          "jure": "strategie",
+          "video": "ecoles",
+          "note_A": 7.8,
+          "note_B": 7,
+          "choix": "A",
+          "defaut_principal": "L'étudiant tête baissée évoque un examen raté plus que de l'argent perdu, et « POUR QUOI ? » répète la question du titre.",
+          "correction": "Remplacer « POUR QUOI ? » par le fait prouvé, par exemple « 25 % EN SALAIRES », pour apporter une révélation que le titre ne donne pas."
+        },
+        {
+          "jure": "algorithme",
+          "video": "ecoles",
+          "note_A": 8.2,
+          "note_B": 7.5,
+          "choix": "A",
+          "defaut_principal": "Le visage est caché et coupé en bas, et la question « pour quoi ? » reste assez générique, sans rien de la révélation des 25 %.",
+          "correction": "Remonter l'étudiant pour montrer son visage ou son regard dépité, et donner encore plus de taille au « 10 000 € »."
+        },
+        {
+          "jure": "donnees",
+          "video": "ecoles",
+          "note_A": 8.4,
+          "note_B": 7.3,
+          "choix": "A",
+          "defaut_principal": "10 000 € est un maximum annuel, affiché ici comme un prix unique, sans « jusqu'à » ni « par an ».",
+          "correction": "Ajouter un petit « jusqu'à » au-dessus du montant ou « / an » à sa suite, pour rendre le chiffre exact sans alourdir."
+        },
+        {
+          "jure": "economiste",
+          "video": "ecoles",
+          "note_A": 8.1,
+          "note_B": 7.3,
+          "choix": "A",
+          "defaut_principal": "L'étudiant tête baissée est une image générique d'examen raté, et « pour quoi ? » répète presque le titre sans apporter le chiffre fort de la vidéo.",
+          "correction": "Remplacer « POUR QUOI ? » par la preuve chiffrée, par exemple « 25 % en salaires », en gardant 10 000 € en jaune."
+        },
+        {
+          "jure": "journaliste",
+          "video": "ecoles",
+          "note_A": 8.2,
+          "note_B": 7.2,
+          "choix": "A",
+          "defaut_principal": "L'étudiant la tête dans les mains est une image de banque générique qui évoque l'examen raté plus que l'argent perdu.",
+          "correction": "Remplacer « POUR QUOI ? » par le fait prouvé, par exemple « 25 % pour les profs » formulé exactement comme dans la vidéo, afin de donner une révélation plutôt qu'une question vague."
+        },
+        {
+          "jure": "consommateur",
+          "video": "ecoles",
+          "note_A": 8.2,
+          "note_B": 7.5,
+          "choix": "A",
+          "defaut_principal": "« 10 000 € » est un maximum annuel, présenté ici sans « jusqu'à » ni « par an », et la photo d'étudiant accablé reste générique.",
+          "correction": "Écrire « 10 000 €/an » et garder « POUR QUOI ? » juste dessous, pour être exact et plus parlant pour les parents."
+        },
+        {
+          "jure": "scenariste",
+          "video": "ecoles",
+          "note_A": 8.1,
+          "note_B": 7.5,
+          "choix": "A",
+          "defaut_principal": "L'étudiant accablé est une image de stock attendue, qui évoque un examen raté plus qu'un argent mal dépensé, et la question répète en partie le titre.",
+          "correction": "Remplacer « POUR QUOI ? » par le fait révélateur et exact, « 25 % EN SALAIRES », pour ouvrir une vraie énigme au lieu de redire le titre."
+        },
+        {
+          "jure": "commentaires",
+          "video": "ecoles",
+          "note_A": 8.1,
+          "note_B": 7.2,
+          "choix": "A",
+          "defaut_principal": "Le visage est caché et la photo d'étudiant abattu évoque plutôt un examen raté qu'une arnaque sur les frais.",
+          "correction": "Écrire « 10 000 € / AN » pour être exact et remplacer la photo par un étudiant dont on voit le visage, facture en main."
+        },
+        {
+          "jure": "parent",
+          "video": "ecoles",
+          "note_A": 8.1,
+          "note_B": 7.2,
+          "choix": "A",
+          "defaut_principal": "L'étudiant tête baissée évoque un examen raté plutôt que l'argent des parents, et on ne voit pas son visage.",
+          "correction": "Ajouter un signe d'argent visible, comme une facture de scolarité à 10 000 € posée sur la table devant l'étudiant."
+        },
+        {
+          "jure": "jeune",
+          "video": "ecoles",
+          "note_A": 8.1,
+          "note_B": 7.3,
+          "choix": "A",
+          "defaut_principal": "L'étudiant tête baissée est une image de banque vue souvent, et « pour quoi ? » répète presque le titre.",
+          "correction": "Remplacer « POUR QUOI ? » par le chiffre prouvé, par exemple « 25 % POUR LES SALAIRES », pour donner une vraie révélation."
+        },
+        {
+          "jure": "publicitaire",
+          "video": "ecoles",
+          "note_A": 8,
+          "note_B": 7.2,
+          "choix": "A",
+          "defaut_principal": "« Pour quoi ? » reste une question générale qui redit le titre sans apporter de fait nouveau, et le visage est caché.",
+          "correction": "Remplacer « POUR QUOI ? » par le fait prouvé, par exemple « 25 % POUR LES PROFS » reformulé exactement en « 25 % EN SALAIRES »."
+        },
+        {
+          "jure": "couleur",
+          "video": "ecoles",
+          "note_A": 8.2,
+          "note_B": 7.1,
+          "choix": "A",
+          "defaut_principal": "Le haut droit blanc et vide se confond avec le fond clair de YouTube et tire l'œil hors du sujet.",
+          "correction": "Assombrir et bleuter l'arrière-plan blanc en haut à droite pour que l'étudiant et le 10 000 € jaune dominent."
+        }
+      ],
+      "tesla": [
+        {
+          "jure": "miniaturiste",
+          "video": "tesla",
+          "note_A": 8.5,
+          "note_B": 7.9,
+          "choix": "A",
+          "defaut_principal": "La plaque vide et la voiture assombrie affaiblissent la reconnaissance de Tesla en petit, et le cri est un peu caricatural.",
+          "correction": "Reprendre de B la plaque « TESLA », la voiture plus lumineuse et le chiffre en jaune, en gardant le visage de A."
+        },
+        {
+          "jure": "ctr",
+          "video": "tesla",
+          "note_A": 8.5,
+          "note_B": 7.6,
+          "choix": "A",
+          "defaut_principal": "La marque n'est pas écrite et la plaque vide fait retouche inachevée ; l'expression est un peu forcée.",
+          "correction": "Écrire TESLA sur la plaque blanche comme dans l'option B et passer le −8 500 € en jaune."
+        },
+        {
+          "jure": "graphiste",
+          "video": "tesla",
+          "note_A": 8.3,
+          "note_B": 7.7,
+          "choix": "A",
+          "defaut_principal": "La marque ne tient qu'au petit logo du capot et la plaque blanche vide ressemble à un oubli de retouche.",
+          "correction": "Écrire « TESLA » sur la plaque comme dans l'option B, et passer le montant en jaune pour le détacher de la voiture blanche."
+        },
+        {
+          "jure": "psychologue",
+          "video": "tesla",
+          "note_A": 8.3,
+          "note_B": 8,
+          "choix": "A",
+          "defaut_principal": "L'expression hurlante est exagérée et la marque ne tient qu'à un petit logo, la plaque étant vide.",
+          "correction": "Écrire TESLA sur la plaque comme dans l'option B et passer le « -8 500 € » en jaune."
+        },
+        {
+          "jure": "spectateur",
+          "video": "tesla",
+          "note_A": 8,
+          "note_B": 7.9,
+          "choix": "A",
+          "defaut_principal": "La plaque vide et le petit logo font que la marque Tesla n'est pas écrite, et le visage hurlant fait un peu piège à clics.",
+          "correction": "Écrire TESLA sur la plaque et passer le « −8 500 € » en jaune comme dans l'option B, en gardant ce visage."
+        },
+        {
+          "jure": "mefiant",
+          "video": "tesla",
+          "note_A": 6.7,
+          "note_B": 8,
+          "choix": "B",
+          "defaut_principal": "Le visage pensif est un peu plat et sans lien visible avec la voiture, et la fausse plaque TESLA fait bricolage.",
+          "correction": "Montrer l'ancien prix barré « 53 490 € » près de la voiture pour qu'on comprenne tout de suite que c'est le prix du neuf qui a chuté."
+        },
+        {
+          "jure": "concurrent",
+          "video": "tesla",
+          "note_A": 7.7,
+          "note_B": 7.2,
+          "choix": "A",
+          "defaut_principal": "La plaque blanche vide fait inachevé et la marque ne se lit pas en petit, à côté d'un visage de banque d'images très surjoué.",
+          "correction": "Reprendre la plaque « TESLA » et le chiffre jaune de l'option B en gardant le visage choqué de A."
+        },
+        {
+          "jure": "droit",
+          "video": "tesla",
+          "note_A": 8,
+          "note_B": 7.9,
+          "choix": "A",
+          "defaut_principal": "La marque n'est écrite nulle part (plaque vide, petit logo du capot) et le visage hurlant est outré par rapport à une baisse de tarif.",
+          "correction": "Écrire « TESLA » sur la plaque blanche comme dans l'option B, en gardant le visage de l'option A."
+        },
+        {
+          "jure": "marque",
+          "video": "tesla",
+          "note_A": 7.7,
+          "note_B": 8.3,
+          "choix": "B",
+          "defaut_principal": "L'expression pensive de la femme est trop molle face à une perte de 8 500 € en une nuit.",
+          "correction": "Garder la composition et la plaque TESLA, mais prendre un visage crédible nettement plus inquiet, tourné vers le prix."
+        },
+        {
+          "jure": "photo",
+          "video": "tesla",
+          "note_A": 7.9,
+          "note_B": 7.7,
+          "choix": "A",
+          "defaut_principal": "La plaque blanche vide fait retouche inachevée et la marque Tesla n'est écrite nulle part, alors que le visage hurlant est un peu exagéré.",
+          "correction": "Poser sur la plaque le mot TESLA de l'option B, en perspective et avec le grain et l'ombre de la carrosserie."
+        },
+        {
+          "jure": "titre",
+          "video": "tesla",
+          "note_A": 7.5,
+          "note_B": 7.9,
+          "choix": "B",
+          "defaut_principal": "L'expression de la femme est pensive plutôt que touchée, donc l'émotion est faible face à un chiffre aussi violent.",
+          "correction": "Garder cette composition avec la plaque TESLA, mais prendre un visage franchement consterné, les yeux tournés vers la voiture ou le chiffre."
+        },
+        {
+          "jure": "accessibilite",
+          "video": "tesla",
+          "note_A": 8.5,
+          "note_B": 8.4,
+          "choix": "A",
+          "defaut_principal": "La marque n'est écrite nulle part : la plaque est vide et le logo du capot disparaît en petit.",
+          "correction": "Écrire « TESLA » en noir sur la plaque blanche, comme dans B, et l'agrandir légèrement."
+        },
+        {
+          "jure": "strategie",
+          "video": "tesla",
+          "note_A": 8,
+          "note_B": 7.9,
+          "choix": "A",
+          "defaut_principal": "La plaque vide fait inachevée et la marque ne tient qu'à un minuscule logo, tandis que l'expression très exagérée fait un peu piège à clics.",
+          "correction": "Écrire TESLA sur la plaque et passer le chiffre en jaune comme dans l'option B, en gardant le visage de A."
+        },
+        {
+          "jure": "algorithme",
+          "video": "tesla",
+          "note_A": 8.3,
+          "note_B": 7.8,
+          "choix": "A",
+          "defaut_principal": "La marque n'est pas nommée (plaque vide, petit logo) et l'expression très exagérée fait photo de banque d'images.",
+          "correction": "Écrire « TESLA » sur la plaque comme dans l'option B et passer le « −8 500 € » en jaune."
+        },
+        {
+          "jure": "donnees",
+          "video": "tesla",
+          "note_A": 8.2,
+          "note_B": 8.3,
+          "choix": "B",
+          "defaut_principal": "Le visage est pensif, presque neutre, trop faible pour une baisse de 8 500 € en une nuit ; le chiffre, lui, est exact pour le prix du neuf.",
+          "correction": "Garder le montant jaune et la plaque TESLA, mais prendre un visage nettement plus choqué, tourné vers le montant ou la voiture."
+        },
+        {
+          "jure": "economiste",
+          "video": "tesla",
+          "note_A": 8.3,
+          "note_B": 7.9,
+          "choix": "A",
+          "defaut_principal": "La marque se lit mal en petit, car la plaque est vide et le logo du capot minuscule, et le cri est un peu exagéré.",
+          "correction": "Écrire TESLA sur la plaque comme dans l'option B et passer le −8 500 € en jaune."
+        },
+        {
+          "jure": "journaliste",
+          "video": "tesla",
+          "note_A": 7.7,
+          "note_B": 8.1,
+          "choix": "B",
+          "defaut_principal": "L'expression de la femme est trop calme pour une perte de 8 500 € en une nuit, ce qui affaiblit l'émotion.",
+          "correction": "Garder la plaque TESLA et le chiffre jaune, mais prendre un visage nettement plus choqué ou dépité, tourné vers le chiffre."
+        },
+        {
+          "jure": "consommateur",
+          "video": "tesla",
+          "note_A": 7.7,
+          "note_B": 7.9,
+          "choix": "B",
+          "defaut_principal": "L'expression de la femme est trop calme et son regard fuit hors de l'image, ce qui affaiblit le choc du −8 500 €.",
+          "correction": "Remplacer le visage par un propriétaire nettement dépité qui regarde la voiture ou le chiffre, en gardant la plaque TESLA et le chiffre jaune."
+        },
+        {
+          "jure": "scenariste",
+          "video": "tesla",
+          "note_A": 7.9,
+          "note_B": 7.8,
+          "choix": "A",
+          "defaut_principal": "Le cri outré du visage sonne faux pour une enquête et la plaque vide laisse la marque reposer sur le seul titre.",
+          "correction": "Écrire TESLA sur la plaque comme dans l'option B et passer le « -8 500 € » en jaune, avec une expression de choc moins caricaturale."
+        },
+        {
+          "jure": "commentaires",
+          "video": "tesla",
+          "note_A": 7.8,
+          "note_B": 8,
+          "choix": "B",
+          "defaut_principal": "L'expression de la femme est trop molle pour une perte de 8 500 €, l'émotion ne suit pas le chiffre.",
+          "correction": "Garder la voiture et la plaque TESLA de B, mais mettre un visage franchement choqué ou dépité, sans aller jusqu'au cri caricatural de A."
+        },
+        {
+          "jure": "parent",
+          "video": "tesla",
+          "note_A": 7.5,
+          "note_B": 8.1,
+          "choix": "B",
+          "defaut_principal": "L'expression de la femme est trop molle face à une perte de 8 500 € et le visage est terne.",
+          "correction": "Remplacer ce visage par un propriétaire franchement dépité, mieux éclairé, qui regarde la voiture."
+        },
+        {
+          "jure": "jeune",
+          "video": "tesla",
+          "note_A": 7.9,
+          "note_B": 7.8,
+          "choix": "A",
+          "defaut_principal": "Le visage hurlant fait exagéré et banque d'images, et la plaque vide n'aide pas à reconnaître Tesla.",
+          "correction": "Mettre « TESLA » sur la plaque et le chiffre en jaune comme dans l'option B, en gardant le visage choqué."
+        },
+        {
+          "jure": "publicitaire",
+          "video": "tesla",
+          "note_A": 8.1,
+          "note_B": 7.9,
+          "choix": "A",
+          "defaut_principal": "La plaque vide laisse la marque peu identifiable en petit et le visage hurlant est excessif.",
+          "correction": "Écrire TESLA sur la plaque comme dans l'option B et passer le « −8 500 € » en jaune."
+        },
+        {
+          "jure": "couleur",
+          "video": "tesla",
+          "note_A": 8.1,
+          "note_B": 7.9,
+          "choix": "A",
+          "defaut_principal": "La marque n'est pas écrite : la plaque est vide et la voiture reste assombrie, donc Tesla se devine seulement en petit.",
+          "correction": "Reprendre de B la plaque TESLA, le chiffre jaune et la voiture éclaircie, en gardant le visage choqué de A."
+        }
+      ],
+      "ubereats": [
+        {
+          "jure": "miniaturiste",
+          "video": "ubereats",
+          "note_A": 8.4,
+          "note_B": 5.4,
+          "choix": "A",
+          "defaut_principal": "Les étiquettes « comptoir » et « livré » sont petites au format téléphone et le visage, sous le burger, exprime peu de chose.",
+          "correction": "Agrandir « 22 € LIVRÉ » et réduire la ligne « 15 € COMPTOIR », avec un visage franchement choqué par le prix."
+        },
+        {
+          "jure": "ctr",
+          "video": "ubereats",
+          "note_A": 8.3,
+          "note_B": 6.2,
+          "choix": "A",
+          "defaut_principal": "Quatre éléments de texte à lire, avec les étiquettes COMPTOIR et LIVRÉ petites sur téléphone, et un visage peu expressif.",
+          "correction": "Réduire le 15 € COMPTOIR et agrandir nettement le 22 € LIVRÉ pour que l'écart de prix saute aux yeux."
+        },
+        {
+          "jure": "graphiste",
+          "video": "ubereats",
+          "note_A": 8.3,
+          "note_B": 5.4,
+          "choix": "A",
+          "defaut_principal": "Les étiquettes « COMPTOIR » et « LIVRÉ » sont petites, inégalement espacées des prix et peu lisibles à la taille du téléphone.",
+          "correction": "Agrandir les deux étiquettes et les aligner sur une même colonne, avec le même écart par rapport aux prix, en réduisant un peu le « 15 € »."
+        },
+        {
+          "jure": "psychologue",
+          "video": "ubereats",
+          "note_A": 8.7,
+          "note_B": 5.2,
+          "choix": "A",
+          "defaut_principal": "Les étiquettes « comptoir » et « livré » sont petites sur téléphone et l'écart de 7 € doit être calculé par le spectateur.",
+          "correction": "Agrandir « LIVRÉ » et « COMPTOIR » en réduisant l'espace vide, et barrer ou diminuer le 15 € pour que le 22 € domine nettement."
+        },
+        {
+          "jure": "spectateur",
+          "video": "ubereats",
+          "note_A": 8.3,
+          "note_B": 5,
+          "choix": "A",
+          "defaut_principal": "Les étiquettes « comptoir » et « livré » sont petites à la taille du téléphone et l'ensemble compte beaucoup d'éléments.",
+          "correction": "Agrandir nettement « COMPTOIR » et « LIVRÉ » en réduisant un peu le fondu vert, pour que la comparaison se lise d'un coup sur téléphone."
+        },
+        {
+          "jure": "mefiant",
+          "video": "ubereats",
+          "note_A": 8.5,
+          "note_B": 4.6,
+          "choix": "A",
+          "defaut_principal": "Les étiquettes COMPTOIR et LIVRÉ sont petites sur téléphone et l'homme qui regarde le burger n'exprime pas vraiment la surprise du prix.",
+          "correction": "Agrandir 22 € et LIVRÉ en réduisant le logo, pour que l'écart de prix saute aux yeux en petit."
+        },
+        {
+          "jure": "concurrent",
+          "video": "ubereats",
+          "note_A": 8.3,
+          "note_B": 5.3,
+          "choix": "A",
+          "defaut_principal": "Les étiquettes « comptoir » et « livré » sont petites sur téléphone et l'homme regarde son burger sans réaction nette au prix.",
+          "correction": "Agrandir nettement « 22 € LIVRÉ », réduire le 15 € et prendre un visage franchement choqué par le prix."
+        },
+        {
+          "jure": "droit",
+          "video": "ubereats",
+          "note_A": 8.5,
+          "note_B": 4.3,
+          "choix": "A",
+          "defaut_principal": "Les deux prix sont un exemple calculé, présenté comme un tarif constaté, et les étiquettes « COMPTOIR » et « LIVRÉ » sont petites sur téléphone.",
+          "correction": "Agrandir « COMPTOIR » et « LIVRÉ » en les plaçant sous chaque prix, avec une petite mention « exemple »."
+        },
+        {
+          "jure": "marque",
+          "video": "ubereats",
+          "note_A": 8.8,
+          "note_B": 4.8,
+          "choix": "A",
+          "defaut_principal": "Les étiquettes « COMPTOIR » et « LIVRÉ » sont petites et serrées, et la première se lit difficilement sur téléphone.",
+          "correction": "Agrandir « COMPTOIR » et « LIVRÉ » à la même taille et les aligner sur la même colonne, en réduisant un peu le logo."
+        },
+        {
+          "jure": "photo",
+          "video": "ubereats",
+          "note_A": 8.2,
+          "note_B": 5.4,
+          "choix": "A",
+          "defaut_principal": "Le logo Uber Eats, découpé dans un sac froissé, paraît flou et collé, et les étiquettes COMPTOIR et LIVRÉ sont petites sur téléphone.",
+          "correction": "Remplacer le morceau de sac par un logo net et agrandir les étiquettes COMPTOIR et LIVRÉ en les alignant sur la même colonne."
+        },
+        {
+          "jure": "titre",
+          "video": "ubereats",
+          "note_A": 8.2,
+          "note_B": 4.8,
+          "choix": "A",
+          "defaut_principal": "Les deux prix illustrent le titre avec précision mais répètent son idée, et les étiquettes « comptoir » et « livré » deviennent petites sur téléphone.",
+          "correction": "Supprimer l'étiquette « comptoir », déjà dans le titre, et agrandir 15 € puis 22 € avec une simple flèche entre les deux."
+        },
+        {
+          "jure": "accessibilite",
+          "video": "ubereats",
+          "note_A": 8.7,
+          "note_B": 6,
+          "choix": "A",
+          "defaut_principal": "Les étiquettes « COMPTOIR » et « LIVRÉ » sont petites à la taille du téléphone, surtout « COMPTOIR ».",
+          "correction": "Agrandir les deux étiquettes d'environ 25 % et les aligner à la même hauteur que les chiffres, en réduisant l'espace vide entre « 15 € » et « COMPTOIR »."
+        },
+        {
+          "jure": "strategie",
+          "video": "ubereats",
+          "note_A": 8.3,
+          "note_B": 5,
+          "choix": "A",
+          "defaut_principal": "Quatre blocs de texte de tailles différentes chargent la gauche, et les étiquettes COMPTOIR et LIVRÉ deviennent petites sur téléphone.",
+          "correction": "Réduire la ligne 15 € et agrandir nettement « 22 € LIVRÉ » pour que l'écart de prix saute aux yeux en petit."
+        },
+        {
+          "jure": "algorithme",
+          "video": "ubereats",
+          "note_A": 8.6,
+          "note_B": 6,
+          "choix": "A",
+          "defaut_principal": "Les étiquettes « COMPTOIR » et « LIVRÉ » sont petites sur téléphone et l'expression de l'homme est plus perplexe que choquée.",
+          "correction": "Agrandir « LIVRÉ » et « 22 € » en réduisant la ligne du comptoir, pour que l'écart de prix se lise en premier."
+        },
+        {
+          "jure": "donnees",
+          "video": "ubereats",
+          "note_A": 8.7,
+          "note_B": 4.5,
+          "choix": "A",
+          "defaut_principal": "Les prix 15 € et 22 € sont exacts selon le calcul de la vidéo, mais rien n'indique qu'il s'agit d'un exemple, et les étiquettes COMPTOIR et LIVRÉ sont petites sur téléphone.",
+          "correction": "Agrandir COMPTOIR et LIVRÉ, à la même taille et alignés, pour que la comparaison se lise d'un coup sur téléphone."
+        },
+        {
+          "jure": "economiste",
+          "video": "ubereats",
+          "note_A": 8.5,
+          "note_B": 4.8,
+          "choix": "A",
+          "defaut_principal": "Les étiquettes COMPTOIR et LIVRÉ sont petites sur téléphone et l'homme regarde le burger sans réelle émotion face au prix.",
+          "correction": "Agrandir 22 € LIVRÉ et réduire la ligne du comptoir pour que l'écart de prix saute aux yeux sur téléphone."
+        },
+        {
+          "jure": "journaliste",
+          "video": "ubereats",
+          "note_A": 8.7,
+          "note_B": 5,
+          "choix": "A",
+          "defaut_principal": "Les étiquettes « COMPTOIR » et « LIVRÉ » sont petites et l'ensemble compte beaucoup d'éléments pour un écran de téléphone.",
+          "correction": "Agrandir « LIVRÉ » et « COMPTOIR » en réduisant un peu le 15 €, pour que la comparaison se lise immédiatement en petit."
+        },
+        {
+          "jure": "consommateur",
+          "video": "ubereats",
+          "note_A": 8.7,
+          "note_B": 4.8,
+          "choix": "A",
+          "defaut_principal": "Les étiquettes « COMPTOIR » et « LIVRÉ » deviennent petites sur téléphone et le bloc de texte est un peu chargé.",
+          "correction": "Agrandir « COMPTOIR » et « LIVRÉ » et réduire un peu le logo pour que la comparaison 15 € / 22 € se lise d'un seul regard."
+        },
+        {
+          "jure": "scenariste",
+          "video": "ubereats",
+          "note_A": 8.7,
+          "note_B": 5.2,
+          "choix": "A",
+          "defaut_principal": "Les étiquettes « COMPTOIR » et « LIVRÉ » sont petites sur téléphone et le regard de l'homme est rêveur plutôt qu'indigné.",
+          "correction": "Agrandir « LIVRÉ » et le 22 €, en réduisant le 15 €, pour que l'écart de prix saute aux yeux même en tout petit."
+        },
+        {
+          "jure": "commentaires",
+          "video": "ubereats",
+          "note_A": 8.6,
+          "note_B": 5.2,
+          "choix": "A",
+          "defaut_principal": "Les étiquettes « COMPTOIR » et « LIVRÉ » sont petites sur téléphone et l'homme regarde son burger sans vraie indignation.",
+          "correction": "Agrandir « LIVRÉ » et le 22 €, et réduire la ligne du comptoir pour que l'écart de prix saute aux yeux en premier."
+        },
+        {
+          "jure": "parent",
+          "video": "ubereats",
+          "note_A": 8.4,
+          "note_B": 5.2,
+          "choix": "A",
+          "defaut_principal": "Les étiquettes « comptoir » et « livré » deviennent petites sur téléphone, et l'homme semble admirer son burger plutôt que s'étonner du prix.",
+          "correction": "Agrandir « 22 € livré » et réduire la ligne du comptoir, pour que l'écart de prix saute aux yeux."
+        },
+        {
+          "jure": "jeune",
+          "video": "ubereats",
+          "note_A": 8.5,
+          "note_B": 6,
+          "choix": "A",
+          "defaut_principal": "Les étiquettes « comptoir » et « livré » sont petites sur téléphone et le visage est peu expressif.",
+          "correction": "Agrandir « LIVRÉ » et le 22 €, et réduire le bloc du 15 € pour que l'écart de prix se lise d'un coup."
+        },
+        {
+          "jure": "publicitaire",
+          "video": "ubereats",
+          "note_A": 8.6,
+          "note_B": 5.6,
+          "choix": "A",
+          "defaut_principal": "Quatre éléments de texte plus le logo chargent la moitié gauche, et les étiquettes « comptoir » et « livré » deviennent petites sur téléphone.",
+          "correction": "Réduire la ligne « 15 € comptoir » et grossir fortement « 22 € LIVRÉ » pour créer une vraie hiérarchie."
+        },
+        {
+          "jure": "couleur",
+          "video": "ubereats",
+          "note_A": 8.4,
+          "note_B": 5.6,
+          "choix": "A",
+          "defaut_principal": "Les étiquettes COMPTOIR et LIVRÉ sont petites et serrées contre la photo, et le fond vert foncé est un peu éteint.",
+          "correction": "Agrandir les étiquettes COMPTOIR et LIVRÉ et éclaircir le vert du fond pour plus d'éclat en petit."
+        }
+      ],
+      "assurance": [
+        {
+          "jure": "miniaturiste",
+          "video": "assurance",
+          "note_A": 7.2,
+          "note_B": 8.3,
+          "choix": "B",
+          "defaut_principal": "« Rendus » peut se lire comme un remboursement personnel, et le téléphone cassé collé sur la femme fait montage, avec une coupe nette de la veste à droite.",
+          "correction": "Corriger le détourage de la veste et montrer le téléphone cassé réellement tenu en main, bien séparé du texte."
+        },
+        {
+          "jure": "ctr",
+          "video": "assurance",
+          "note_A": 7.3,
+          "note_B": 7.9,
+          "choix": "B",
+          "defaut_principal": "Rien ne dit qu'il s'agit d'une assurance sans lire le titre, et le téléphone brisé collé sur la femme fait montage.",
+          "correction": "Remplacer « 10 € PAYÉS » par « ASSURANCE : 10 € » et détacher le téléphone cassé, plus grand, du corps de la femme."
+        },
+        {
+          "jure": "graphiste",
+          "video": "assurance",
+          "note_A": 7,
+          "note_B": 7.9,
+          "choix": "B",
+          "defaut_principal": "Le détourage est faible : la veste est coupée droit à droite sous le texte et le téléphone cassé flotte devant la femme comme un autocollant.",
+          "correction": "Corriger la coupe verticale nette de la manche en la fondant dans le fond ou en prolongeant le bras, et donner une ombre réaliste au téléphone."
+        },
+        {
+          "jure": "psychologue",
+          "video": "assurance",
+          "note_A": 7.3,
+          "note_B": 8.5,
+          "choix": "B",
+          "defaut_principal": "Le mot assurance n'apparaît pas et « rendus » simplifie la part de la cotisation qui sert aux sinistres.",
+          "correction": "Remplacer « 10 € PAYÉS » par « 10 € D'ASSURANCE » pour que le sujet soit compris sans lire le titre."
+        },
+        {
+          "jure": "spectateur",
+          "video": "assurance",
+          "note_A": 7,
+          "note_B": 8,
+          "choix": "B",
+          "defaut_principal": "Le mot « assurance » n'apparaît pas et « rendus » peut faire croire à un remboursement de 2 € à chaque client.",
+          "correction": "Remplacer « 10 € PAYÉS » par « 10 € D'ASSURANCE » pour que le sujet se comprenne sans lire le titre."
+        },
+        {
+          "jure": "mefiant",
+          "video": "assurance",
+          "note_A": 6.6,
+          "note_B": 8.1,
+          "choix": "B",
+          "defaut_principal": "Rien n'écrit qu'il s'agit d'une assurance, et « rendus » simplifie un peu la part qui sert aux sinistres.",
+          "correction": "Ajouter le mot « ASSURANCE » au-dessus de « 10 € PAYÉS » pour que le sujet se comprenne sans le titre."
+        },
+        {
+          "jure": "concurrent",
+          "video": "assurance",
+          "note_A": 6.6,
+          "note_B": 8,
+          "choix": "B",
+          "defaut_principal": "Rien n'écrit qu'il s'agit d'une assurance, et « rendus » peut se lire comme un remboursement individuel alors que c'est une moyenne de cotisations.",
+          "correction": "Écrire « 10 € D'ASSURANCE » à la place de « 10 € PAYÉS » pour que le sujet se comprenne sans le titre."
+        },
+        {
+          "jure": "droit",
+          "video": "assurance",
+          "note_A": 6.7,
+          "note_B": 8.2,
+          "choix": "B",
+          "defaut_principal": "« Rendus » est approximatif : les 2 € servent aux sinistres de l'ensemble des clients, ils ne sont pas remboursés à chacun, et le mot assurance n'apparaît pas.",
+          "correction": "Remplacer « RENDUS » par « POUR LES SINISTRES » ou « REMBOURSÉS », et ajouter un petit bandeau « ASSURANCE » au-dessus de « 10 € PAYÉS »."
+        },
+        {
+          "jure": "marque",
+          "video": "assurance",
+          "note_A": 6.9,
+          "note_B": 8.3,
+          "choix": "B",
+          "defaut_principal": "Le mot « assurance » n'apparaît pas et le téléphone brisé, collé sur la femme, fait montage.",
+          "correction": "Remplacer « 10 € PAYÉS » par « 10 € D'ASSURANCE » et détacher nettement le téléphone cassé du corps de la femme."
+        },
+        {
+          "jure": "photo",
+          "video": "assurance",
+          "note_A": 6.9,
+          "note_B": 7.4,
+          "choix": "B",
+          "defaut_principal": "Le téléphone cassé flotte devant la femme sans main ni ombre crédible, et sa manche est coupée net par une ligne verticale à droite, sous le « ≈2 € » ; « rendus » simplifie aussi un peu la part des sinistres.",
+          "correction": "Prolonger ou fondre la manche coupée net à droite et donner au téléphone une vraie ombre portée sur la veste, sans liseré blanc."
+        },
+        {
+          "jure": "titre",
+          "video": "assurance",
+          "note_A": 6.3,
+          "note_B": 8.2,
+          "choix": "B",
+          "defaut_principal": "Sans le titre, rien ne dit qu'il s'agit d'une assurance, et le téléphone cassé est posé sur la femme comme un collage, avec un bord de découpe visible à droite.",
+          "correction": "Remplacer « payés » par « cotisés » pour faire comprendre l'assurance et nettoyer le montage du téléphone cassé, idéalement tenu dans la main."
+        },
+        {
+          "jure": "accessibilite",
+          "video": "assurance",
+          "note_A": 7.8,
+          "note_B": 8.5,
+          "choix": "B",
+          "defaut_principal": "« RENDUS » est le mot le plus petit alors qu'il porte le sens, et le téléphone cassé, sombre, se lit mal en petit.",
+          "correction": "Agrandir « RENDUS » à la largeur de « 10 € PAYÉS » et éclaircir les fissures du téléphone."
+        },
+        {
+          "jure": "strategie",
+          "video": "assurance",
+          "note_A": 6.7,
+          "note_B": 7.9,
+          "choix": "B",
+          "defaut_principal": "Rien ne dit qu'il s'agit d'une assurance sans lire le titre, et le bras de la femme est coupé net contre le fond orange.",
+          "correction": "Remplacer « 10 € PAYÉS » par « 10 € D'ASSURANCE » et corriger la découpe du bras à droite."
+        },
+        {
+          "jure": "algorithme",
+          "video": "assurance",
+          "note_A": 7.3,
+          "note_B": 8,
+          "choix": "B",
+          "defaut_principal": "Le sujet assurance n'est pas écrit et le téléphone cassé, sombre et posé sur la femme, se lit mal en petit ; « rendus » simplifie une moyenne collective.",
+          "correction": "Agrandir et éclaircir le téléphone fissuré en le détachant de la femme, avec le mot « ASSURANCE » bien visible à la place de « PAYÉS »."
+        },
+        {
+          "jure": "donnees",
+          "video": "assurance",
+          "note_A": 6.8,
+          "note_B": 8.5,
+          "choix": "B",
+          "defaut_principal": "« Rendus » laisse croire que chaque client récupère 2 €, alors que c'est la part moyenne des cotisations qui sert aux sinistres ; le mot assurance n'apparaît pas non plus.",
+          "correction": "Remplacer « 10 € PAYÉS » par « 10 € D'ASSURANCE », pour que le sujet et le périmètre du chiffre soient clairs sans le titre."
+        },
+        {
+          "jure": "economiste",
+          "video": "assurance",
+          "note_A": 7,
+          "note_B": 8.3,
+          "choix": "B",
+          "defaut_principal": "Rien n'indique qu'il s'agit d'une assurance sans lire le titre, et « rendus » simplifie une part moyenne des cotisations consacrée aux sinistres.",
+          "correction": "Remplacer « 10 € PAYÉS » par « 10 € D'ASSURANCE » pour que le sujet soit compris sans le titre."
+        },
+        {
+          "jure": "journaliste",
+          "video": "assurance",
+          "note_A": 7,
+          "note_B": 8.4,
+          "choix": "B",
+          "defaut_principal": "Rien n'indique qu'il s'agit d'une assurance sans lire le titre, et « rendus » simplifie la part des cotisations consacrée aux sinistres.",
+          "correction": "Ajouter le mot « ASSURANCE » en bandeau au-dessus de « 10 € PAYÉS » pour que le sujet se comprenne sans le titre."
+        },
+        {
+          "jure": "consommateur",
+          "video": "assurance",
+          "note_A": 6.9,
+          "note_B": 8.4,
+          "choix": "B",
+          "defaut_principal": "Rien n'écrit le mot assurance : sans le titre, « 10 € payés, ≈ 2 € rendus » peut évoquer une reprise ou une réparation de téléphone.",
+          "correction": "Ajouter le mot « ASSURANCE » en petit bandeau au-dessus de « 10 € PAYÉS » pour que le sujet se comprenne sans le titre."
+        },
+        {
+          "jure": "scenariste",
+          "video": "assurance",
+          "note_A": 7.3,
+          "note_B": 8.4,
+          "choix": "B",
+          "defaut_principal": "Le téléphone brisé flotte devant la femme sans qu'elle le tienne, et rien ne dit « assurance » sans lire le titre.",
+          "correction": "Remplacer « 10 € PAYÉS » par « 10 € D'ASSURANCE » et mettre le téléphone cassé dans sa main, pour que le sujet se comprenne sans le titre."
+        },
+        {
+          "jure": "commentaires",
+          "video": "assurance",
+          "note_A": 7,
+          "note_B": 8.2,
+          "choix": "B",
+          "defaut_principal": "Rien n'indique qu'il s'agit d'assurance sans lire le titre, et « rendus » peut se comprendre comme un remboursement à chaque client.",
+          "correction": "Remplacer « 10 € PAYÉS » par « 10 € D'ASSURANCE » pour que le sujet se comprenne sans le titre."
+        },
+        {
+          "jure": "parent",
+          "video": "assurance",
+          "note_A": 7.1,
+          "note_B": 8.2,
+          "choix": "B",
+          "defaut_principal": "Rien ne dit « assurance » dans l'image : sans le titre, « 10 € payés, 2 € rendus » reste flou.",
+          "correction": "Remplacer « 10 € payés » par « 10 € d'assurance », pour que le sujet soit compris sans lire le titre."
+        },
+        {
+          "jure": "jeune",
+          "video": "assurance",
+          "note_A": 7.2,
+          "note_B": 8,
+          "choix": "B",
+          "defaut_principal": "Rien ne dit « assurance » sur l'image, donc 10 € payés et 2 € rendus restent flous sans le titre.",
+          "correction": "Remplacer « 10 € PAYÉS » par « 10 € D'ASSURANCE » pour que le sujet soit compris sans le titre."
+        },
+        {
+          "jure": "publicitaire",
+          "video": "assurance",
+          "note_A": 7.3,
+          "note_B": 8,
+          "choix": "B",
+          "defaut_principal": "Rien n'indique qu'il s'agit d'une assurance sans lire le titre, et « rendus » simplifie une moyenne sur l'ensemble des clients.",
+          "correction": "Remplacer « 10 € PAYÉS » par « 10 € D'ASSURANCE » pour que le sujet se comprenne sans le titre."
+        },
+        {
+          "jure": "couleur",
+          "video": "assurance",
+          "note_A": 7.6,
+          "note_B": 8,
+          "choix": "B",
+          "defaut_principal": "Le fond orange brûlé est proche des tons de peau et de cheveux, ce qui ternit le visage, et « rendus » simplifie la part versée aux sinistres.",
+          "correction": "Remplacer l'orange par le bleu cyan de A, qui détache le visage et fait éclater le 2 € jaune."
+        }
+      ],
+      "lunettes": [
+        {
+          "jure": "miniaturiste",
+          "video": "lunettes",
+          "note_A": 8.7,
+          "note_B": 6.6,
+          "choix": "A",
+          "defaut_principal": "Les logos sont petits et le « + » mal calé entre eux, donc les marques se perdent un peu au format téléphone.",
+          "correction": "Agrandir les deux logos, les aligner avec un « = » vers « MÊME FABRICANT » et raccourcir légèrement le bloc de texte."
+        },
+        {
+          "jure": "ctr",
+          "video": "lunettes",
+          "note_A": 8.6,
+          "note_B": 7.3,
+          "choix": "A",
+          "defaut_principal": "Les logos, surtout Prada, deviennent petits sur téléphone et leurs cartons blancs sont posés sans finition.",
+          "correction": "Agrandir les deux logos en les rapprochant du signe + et réduire un peu « FABRICANT » pour leur laisser la place."
+        },
+        {
+          "jure": "graphiste",
+          "video": "lunettes",
+          "note_A": 8.5,
+          "note_B": 6.7,
+          "choix": "A",
+          "defaut_principal": "Les deux cartons de logos sont petits, serrés dans leur cadre et inégalement espacés autour du « + », et celui de Prada touche la main.",
+          "correction": "Refaire les deux cartons au même format avec des marges internes, un « + » centré et un écart net avec la main et les lunettes."
+        },
+        {
+          "jure": "psychologue",
+          "video": "lunettes",
+          "note_A": 8.8,
+          "note_B": 6.6,
+          "choix": "A",
+          "defaut_principal": "La révélation « même fabricant » donne déjà une bonne partie de la réponse à la question du titre.",
+          "correction": "Agrandir les deux logos et les relier clairement au bloc « MÊME FABRICANT » pour que Prada se lise sur téléphone."
+        },
+        {
+          "jure": "spectateur",
+          "video": "lunettes",
+          "note_A": 8.4,
+          "note_B": 7,
+          "choix": "A",
+          "defaut_principal": "Les logos sont petits sur téléphone et leurs cartons blancs sont mal cadrés, le texte touchant presque les bords.",
+          "correction": "Agrandir les deux logos avec une marge propre et remplacer le « + » par un « = » bien visible pour renforcer l'idée du même fabricant."
+        },
+        {
+          "jure": "mefiant",
+          "video": "lunettes",
+          "note_A": 8.3,
+          "note_B": 6.4,
+          "choix": "A",
+          "defaut_principal": "Les logos sont en cartons blancs inégaux, collés au bord et contre le visage, ce qui donne une finition approximative.",
+          "correction": "Agrandir et aligner les deux logos dans des cartons identiques, avec une vraie marge avant le visage."
+        },
+        {
+          "jure": "concurrent",
+          "video": "lunettes",
+          "note_A": 8.2,
+          "note_B": 6.4,
+          "choix": "A",
+          "defaut_principal": "Les logos sont petits sur téléphone et « même fabricant » donne déjà une bonne partie de la réponse du titre.",
+          "correction": "Agrandir les deux logos et remplacer le « + » par un gros « = » pour que l'égalité entre les marques saute aux yeux en petit."
+        },
+        {
+          "jure": "droit",
+          "video": "lunettes",
+          "note_A": 8.6,
+          "note_B": 5.6,
+          "choix": "A",
+          "defaut_principal": "Les deux logos officiels occupent des cartes blanches brutes, mal alignées et petites sur téléphone, dont celle de Prada qui touche la photo.",
+          "correction": "Agrandir et aligner les deux cartes de logos sans toucher la main ni les lunettes, pour que les deux marques se lisent d'un coup en petit."
+        },
+        {
+          "jure": "marque",
+          "video": "lunettes",
+          "note_A": 8.8,
+          "note_B": 6.5,
+          "choix": "A",
+          "defaut_principal": "Les deux cartouches de logos sont rognés au ras des lettres et mal espacés, ce qui fait moins soigné que le reste.",
+          "correction": "Donner aux deux logos des cartouches identiques avec de vraies marges, un peu plus grands et avec un « + » centré entre eux."
+        },
+        {
+          "jure": "photo",
+          "video": "lunettes",
+          "note_A": 8.4,
+          "note_B": 6.6,
+          "choix": "A",
+          "defaut_principal": "Les deux cartons de logos sont serrés et petits, le mot Ray-Ban touche le bord de son carton et celui de Prada mord sur la main.",
+          "correction": "Donner aux deux logos des cartons de même largeur avec de vraies marges, et les écarter des doigts qui tiennent les lunettes."
+        },
+        {
+          "jure": "titre",
+          "video": "lunettes",
+          "note_A": 8,
+          "note_B": 6.3,
+          "choix": "A",
+          "defaut_principal": "« Même fabricant » donne déjà une moitié de la réponse à la question du titre et répète les deux marques qu'il cite.",
+          "correction": "Remplacer un des logos par les vraies paires Ray-Ban et Prada côte à côte, prix visibles, pour montrer la révélation au lieu de recopier les noms du titre."
+        },
+        {
+          "jure": "accessibilite",
+          "video": "lunettes",
+          "note_A": 8.9,
+          "note_B": 7.4,
+          "choix": "A",
+          "defaut_principal": "Les logos Ray-Ban et Prada ont des traits fins qui faiblissent à la taille du téléphone, et le « + » y devient minuscule.",
+          "correction": "Élargir les deux cartouches de logo d'environ 20 % avec des traits épaissis par l'agrandissement, et grossir le « + »."
+        },
+        {
+          "jure": "strategie",
+          "video": "lunettes",
+          "note_A": 8.4,
+          "note_B": 7.3,
+          "choix": "A",
+          "defaut_principal": "Les deux cartons de logo blancs sont petits et collés aux bords (Prada touche la photo), donc peu lisibles sur téléphone.",
+          "correction": "Agrandir et incliner légèrement les deux logos avec une marge nette, en resserrant le « + » entre eux."
+        },
+        {
+          "jure": "algorithme",
+          "video": "lunettes",
+          "note_A": 8.5,
+          "note_B": 7,
+          "choix": "A",
+          "defaut_principal": "Le texte livre une bonne partie de la réponse et les logos blancs collés en haut font un peu montage, le second touchant la main.",
+          "correction": "Agrandir les deux logos en les inclinant légèrement comme des étiquettes, sans toucher les lunettes, et garder le nom du fabricant comme mystère."
+        },
+        {
+          "jure": "donnees",
+          "video": "lunettes",
+          "note_A": 8.7,
+          "note_B": 5.8,
+          "choix": "A",
+          "defaut_principal": "L'affirmation est exacte, mais les logos sont petits sur téléphone et l'étiquette Prada touche la main et le fondu de la photo.",
+          "correction": "Agrandir les deux logos, inclinés comme de vraies étiquettes, et les dégager nettement du visage et de la main."
+        },
+        {
+          "jure": "economiste",
+          "video": "lunettes",
+          "note_A": 8.6,
+          "note_B": 6.6,
+          "choix": "A",
+          "defaut_principal": "Les logos sont petits sur téléphone, avec un Ray-Ban et un Prada serrés jusqu'au bord de leur carton.",
+          "correction": "Agrandir les deux logos avec une marge blanche propre et un signe « = » ou « + » plus gros entre eux."
+        },
+        {
+          "jure": "journaliste",
+          "video": "lunettes",
+          "note_A": 8.6,
+          "note_B": 6.2,
+          "choix": "A",
+          "defaut_principal": "Les logos sont petits et leurs cartons blancs sont posés sans soin, avec Prada collé à la main du personnage.",
+          "correction": "Agrandir et espacer les deux logos en légère inclinaison, avec un « = » ou un « + » plus gros, pour que les marques se lisent d'emblée au format téléphone."
+        },
+        {
+          "jure": "consommateur",
+          "video": "lunettes",
+          "note_A": 8.6,
+          "note_B": 6.6,
+          "choix": "A",
+          "defaut_principal": "Les deux logos sont petits sur téléphone et leurs cadres collés au texte et à la photo font un peu brouillon.",
+          "correction": "Agrandir les logos Ray-Ban et Prada avec des marges régulières, sans que le cadre Prada touche la main et les lunettes."
+        },
+        {
+          "jure": "scenariste",
+          "video": "lunettes",
+          "note_A": 8.6,
+          "note_B": 7.2,
+          "choix": "A",
+          "defaut_principal": "La révélation est presque entièrement donnée, ce qui réduit l'énigme posée par le titre, et les logos blancs sont un peu plaqués.",
+          "correction": "Remplacer le « + » par un « = » bien plus gros entre les deux logos, à la même hauteur, pour que la surprise se voie avant même de lire « MÊME FABRICANT »."
+        },
+        {
+          "jure": "commentaires",
+          "video": "lunettes",
+          "note_A": 8.5,
+          "note_B": 6.7,
+          "choix": "A",
+          "defaut_principal": "Les logos sont posés en rectangles blancs inégaux, un peu bricolés, et celui de Prada touche la main de l'homme.",
+          "correction": "Mettre les deux logos en étiquettes de même taille, un peu plus petites et bien alignées, avec un « + » plus gros et sans toucher la photo."
+        },
+        {
+          "jure": "parent",
+          "video": "lunettes",
+          "note_A": 8.4,
+          "note_B": 6.8,
+          "choix": "A",
+          "defaut_principal": "Les deux logos sont petits sur téléphone et leurs cartons blancs manquent de soin.",
+          "correction": "Agrandir les logos Ray-Ban et Prada et resserrer leurs marges, pour qu'ils se lisent d'un coup en petit."
+        },
+        {
+          "jure": "jeune",
+          "video": "lunettes",
+          "note_A": 8.4,
+          "note_B": 6.7,
+          "choix": "A",
+          "defaut_principal": "Les logos sont petits sur téléphone, collés au bord des cartes et aux lunettes de l'homme.",
+          "correction": "Agrandir les deux logos avec un vrai espace autour et réduire un peu le visage pour qu'ils se lisent sur téléphone."
+        },
+        {
+          "jure": "publicitaire",
+          "video": "lunettes",
+          "note_A": 8.5,
+          "note_B": 6.9,
+          "choix": "A",
+          "defaut_principal": "Les logos sont petits et mal calés, Ray-Ban débordant presque de son cartouche, ce qui affaiblit la révélation sur téléphone.",
+          "correction": "Agrandir les deux logos dans des cartouches identiques avec des marges propres et remplacer le « + » par un « = » bien visible."
+        },
+        {
+          "jure": "couleur",
+          "video": "lunettes",
+          "note_A": 8.5,
+          "note_B": 7.3,
+          "choix": "A",
+          "defaut_principal": "Les cartons blancs des logos sont mal cadrés, avec Ray-Ban et Prada qui touchent les bords, et le rouge sombre est un peu lourd.",
+          "correction": "Donner de la marge aux deux logos dans des étiquettes égales et éclaircir légèrement le rouge du fond."
+        }
+      ],
+      "temu": [
+        {
+          "jure": "miniaturiste",
+          "video": "temu",
+          "note_A": 6.3,
+          "note_B": 8.5,
+          "choix": "B",
+          "defaut_principal": "La composition est chargée (tampon, trois blocs et deux fois le nom Temu) et sans présence humaine ni tension.",
+          "correction": "Supprimer la petite icône Temu en double et agrandir « 26 SUR 27 » pour que le chiffre domine avec le tampon « RECALÉS »."
+        },
+        {
+          "jure": "ctr",
+          "video": "temu",
+          "note_A": 6.3,
+          "note_B": 8.4,
+          "choix": "B",
+          "defaut_principal": "Image sans humain ni émotion, chargée de quatre blocs de texte, avec un fond orange proche de l'orange du logo.",
+          "correction": "Supprimer le petit logo répété à côté de TEMU et agrandir « 26 SUR 27 » pour que le chiffre domine d'un coup d'œil."
+        },
+        {
+          "jure": "graphiste",
+          "video": "temu",
+          "note_A": 5.6,
+          "note_B": 8.3,
+          "choix": "B",
+          "defaut_principal": "Quatre blocs de texte (tampon, chiffre, « CHARGEURS », carton Temu) se disputent l'attention, avec un nom Temu écrit deux fois.",
+          "correction": "Agrandir « 26 SUR 27 » comme élément dominant et réduire le carton Temu au seul logo, sans répéter le nom."
+        },
+        {
+          "jure": "psychologue",
+          "video": "temu",
+          "note_A": 5.6,
+          "note_B": 8.6,
+          "choix": "B",
+          "defaut_principal": "Quatre blocs de texte se disputent l'attention et l'image reste un produit statique, sans tension humaine.",
+          "correction": "Supprimer le mot TEMU en double à côté du logo et agrandir « 26 SUR 27 » pour en faire le point d'entrée unique."
+        },
+        {
+          "jure": "spectateur",
+          "video": "temu",
+          "note_A": 5.6,
+          "note_B": 8.4,
+          "choix": "B",
+          "defaut_principal": "Aucune émotion ni présence humaine, et le tampon, le chiffre et le logo se disputent l'attention.",
+          "correction": "Grossir « 26 SUR 27 » en jaune ou en blanc plus massif et supprimer le doublon logo plus mot TEMU pour que le chiffre domine."
+        },
+        {
+          "jure": "mefiant",
+          "video": "temu",
+          "note_A": 4.8,
+          "note_B": 8.6,
+          "choix": "B",
+          "defaut_principal": "La composition est chargée, avec quatre blocs de texte et la marque Temu écrite deux fois, sans émotion humaine.",
+          "correction": "Supprimer l'icône Temu en double et agrandir « 26 SUR 27 » pour en faire l'élément dominant."
+        },
+        {
+          "jure": "concurrent",
+          "video": "temu",
+          "note_A": 5.8,
+          "note_B": 8.2,
+          "choix": "B",
+          "defaut_principal": "Trois blocs de texte plus un tampon chargent l'image, et le chargeur blanc intact ne montre aucun danger.",
+          "correction": "Supprimer le doublon logo plus mot TEMU et agrandir « 26 SUR 27 » pour qu'il domine sur téléphone."
+        },
+        {
+          "jure": "droit",
+          "video": "temu",
+          "note_A": 3.8,
+          "note_B": 8.6,
+          "choix": "B",
+          "defaut_principal": "« 26 sur 27 chargeurs Temu recalés » est exact, mais sans l'auteur du test cela peut se lire comme une statistique générale ; il manque aussi une émotion humaine.",
+          "correction": "Ajouter une petite mention « test Que Choisir » (texte simple, sans logo) sous le tampon « RECALÉS » pour cadrer l'affirmation et la rendre plus crédible."
+        },
+        {
+          "jure": "marque",
+          "video": "temu",
+          "note_A": 4.9,
+          "note_B": 8.7,
+          "choix": "B",
+          "defaut_principal": "Quatre blocs de texte se partagent l'image et le logo Temu y figure deux fois, ce qui l'alourdit en petit.",
+          "correction": "Supprimer la petite icône Temu en double et agrandir « 26 SUR 27 » pour en faire le seul élément dominant."
+        },
+        {
+          "jure": "photo",
+          "video": "temu",
+          "note_A": 5.3,
+          "note_B": 8.2,
+          "choix": "B",
+          "defaut_principal": "Le chargeur blanc est surexposé et semble flotter, avec une ombre décalée sous les broches, et le tampon à plat ne suit pas sa surface.",
+          "correction": "Redonner du modelé au plastique blanc surexposé et caler une ombre de contact juste sous le chargeur, avec un tampon légèrement encré et incrusté dans la matière."
+        },
+        {
+          "jure": "titre",
+          "video": "temu",
+          "note_A": 5.2,
+          "note_B": 8.5,
+          "choix": "B",
+          "defaut_principal": "Trois blocs de texte plus un tampon et deux fois le nom Temu, déjà dans le titre, chargent l'image sans aucune émotion humaine.",
+          "correction": "Réduire le bloc Temu au seul logo et agrandir « 26 sur 27 » pour que le chiffre et le tampon « Recalés » portent seuls le message."
+        },
+        {
+          "jure": "accessibilite",
+          "video": "temu",
+          "note_A": 6.2,
+          "note_B": 8.8,
+          "choix": "B",
+          "defaut_principal": "Quatre blocs de texte se disputent l'attention, et le rouge du tampon ressort peu de l'orange pour un daltonien.",
+          "correction": "Retirer la petite icône en double du cartouche Temu et agrandir « 26 SUR 27 » pour en faire le seul point d'entrée."
+        },
+        {
+          "jure": "strategie",
+          "video": "temu",
+          "note_A": 5.6,
+          "note_B": 8.2,
+          "choix": "B",
+          "defaut_principal": "L'image est statique, sans émotion, avec quatre blocs à lire et la marque écrite deux fois dans la même étiquette.",
+          "correction": "Garder un seul « TEMU » et agrandir fortement « 26 SUR 27 » pour en faire le choc principal à côté du tampon RECALÉS."
+        },
+        {
+          "jure": "algorithme",
+          "video": "temu",
+          "note_A": 5.8,
+          "note_B": 8.5,
+          "choix": "B",
+          "defaut_principal": "Quatre blocs de texte se partagent l'attention et aucun visage ni danger n'apporte d'émotion.",
+          "correction": "Supprimer le petit logo en double à côté de « TEMU » et agrandir nettement « 26 SUR 27 » pour en faire le seul point d'entrée."
+        },
+        {
+          "jure": "donnees",
+          "video": "temu",
+          "note_A": 4.8,
+          "note_B": 8.7,
+          "choix": "B",
+          "defaut_principal": "Le 26 sur 27 est exact, mais il porte sur les seuls chargeurs testés par Que Choisir, ce que l'image ne dit pas, et l'ensemble compte beaucoup de blocs de texte.",
+          "correction": "Remplacer « CHARGEURS », déjà montré par la photo, par « TESTÉS », et agrandir « 26 SUR 27 » pour préciser le périmètre et mieux lire en petit."
+        },
+        {
+          "jure": "economiste",
+          "video": "temu",
+          "note_A": 5.2,
+          "note_B": 8.6,
+          "choix": "B",
+          "defaut_principal": "L'image compte beaucoup de blocs de texte et le chargeur blanc reste un produit neutre, sans danger visible ni émotion.",
+          "correction": "Supprimer le petit logo répété à côté du mot TEMU et agrandir « 26 SUR 27 » pour en faire l'élément dominant."
+        },
+        {
+          "jure": "journaliste",
+          "video": "temu",
+          "note_A": 4.8,
+          "note_B": 8.8,
+          "choix": "B",
+          "defaut_principal": "La composition est chargée, avec quatre blocs de texte et la marque Temu écrite deux fois, sur un fond orange proche du logo.",
+          "correction": "Supprimer la petite icône Temu en doublon et agrandir « 26 SUR 27 », qui est la preuve la plus forte."
+        },
+        {
+          "jure": "consommateur",
+          "video": "temu",
+          "note_A": 4.9,
+          "note_B": 8.7,
+          "choix": "B",
+          "defaut_principal": "L'image compte beaucoup d'éléments (tampon, chiffre, bandeau, logo) et aucun signe d'émotion ou de danger concret.",
+          "correction": "Agrandir nettement « 26 SUR 27 » et ne garder qu'un seul logo Temu, sans répéter le nom, pour alléger la lecture en petit."
+        },
+        {
+          "jure": "scenariste",
+          "video": "temu",
+          "note_A": 5.6,
+          "note_B": 8.5,
+          "choix": "B",
+          "defaut_principal": "Trois blocs de texte plus un tampon et un logo doublé : l'œil hésite, et l'image reste un constat sans tension humaine.",
+          "correction": "Supprimer la petite icône Temu en doublon et agrandir « 26 SUR 27 » pour en faire le seul point d'entrée du regard à côté du chargeur tamponné."
+        },
+        {
+          "jure": "commentaires",
+          "video": "temu",
+          "note_A": 5.8,
+          "note_B": 8.5,
+          "choix": "B",
+          "defaut_principal": "L'image compte beaucoup de blocs de texte (tampon, chiffre, chargeurs, Temu deux fois) et manque d'émotion ou de danger.",
+          "correction": "Supprimer le doublon logo plus mot TEMU pour ne garder qu'un seul repère de marque et agrandir fortement « 26 SUR 27 »."
+        },
+        {
+          "jure": "parent",
+          "video": "temu",
+          "note_A": 5.6,
+          "note_B": 8.5,
+          "choix": "B",
+          "defaut_principal": "Il y a beaucoup d'éléments à lire (tampon, chiffre, mot, logo) et aucune émotion humaine.",
+          "correction": "Agrandir nettement « 26 sur 27 » et ne garder que le logo Temu, sans répéter le nom à côté."
+        },
+        {
+          "jure": "jeune",
+          "video": "temu",
+          "note_A": 6.3,
+          "note_B": 8.2,
+          "choix": "B",
+          "defaut_principal": "Trois blocs de texte plus un tampon, c'est chargé, et il n'y a ni danger ni émotion visible.",
+          "correction": "Supprimer le bloc « CHARGEURS », que la photo montre déjà, et agrandir « 26 SUR 27 » et le tampon « RECALÉS »."
+        },
+        {
+          "jure": "publicitaire",
+          "video": "temu",
+          "note_A": 5.8,
+          "note_B": 8.5,
+          "choix": "B",
+          "defaut_principal": "Beaucoup de blocs de texte et la marque écrite deux fois, sans visage ni émotion.",
+          "correction": "Supprimer la petite icône redondante et agrandir « 26 SUR 27 » pour en faire le seul choc visuel avec le tampon."
+        },
+        {
+          "jure": "couleur",
+          "video": "temu",
+          "note_A": 6,
+          "note_B": 8.5,
+          "choix": "B",
+          "defaut_principal": "Trop de blocs de texte se partagent la droite, et le tampon rouge vibre un peu avec le fond orange.",
+          "correction": "Agrandir nettement « 26 SUR 27 » et réduire le bloc Temu à un seul logo pour une lecture plus directe."
+        }
+      ]
+    }
+  },
+  "workflowProgress": [
+    {
+      "type": "workflow_phase",
+      "index": 1,
+      "title": "Jury"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 1,
+      "label": "miniaturiste",
+      "phaseIndex": 1,
+      "phaseTitle": "Jury",
+      "agentId": "ab1c59b12cbd9ced8",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798374988697,
+      "queuedAt": 1798374988671,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Tu es : miniaturiste professionnel pour de grandes chaînes YouTube françaises. Tu fais partie d'un jury indépendant. Chaîne YouTube française d'enquêtes sur les marques.\nOuvre avec Read chacune de ces images dans /tmp/claude-0/s/122503316524/scratchpad/mini/v3/jury_tour7/ : parfums.png, ikea.png, ecoles.png, tesla.png, ubereats.png, assurance.png, lunettes.png, temu.png. N'ouvre aucun autre fichie…",
+      "promptFramed": true,
+      "lastProgressAt": 1798375004794,
+      "tokens": 91840,
+      "toolCalls": 9,
+      "durationMs": 16095,
+      "resultPreview": "{\"avis\":[{\"video\":\"parfums\",\"note_A\":8.6,\"note_B\":6.9,\"choix\":\"A\",\"defaut_principal\":\"Trois blocs de texte empilés et aucun visage : l'image est claire mais ressemble un peu à une fiche produit, et le Lacoste passe pour la marque précise du calcul.\",\"correction\":\"Agrandir le flacon Lacoste et le « ≈1 € » en réduisant le Jimmy Choo, pour un seul choc visuel entre le flacon et le prix.\"},{\"video\":\"i…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 2,
+      "label": "ctr",
+      "phaseIndex": 1,
+      "phaseTitle": "Jury",
+      "agentId": "abf8ff08ac74487d4",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798374988698,
+      "queuedAt": 1798374988672,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Tu es : spécialiste du taux de clic YouTube, qui raisonne en balayage d'une seconde sur téléphone. Tu fais partie d'un jury indépendant. Chaîne YouTube française d'enquêtes sur les marques.\nOuvre avec Read chacune de ces images dans /tmp/claude-0/s/122503316524/scratchpad/mini/v3/jury_tour7/ : parfums.png, ikea.png, ecoles.png, tesla.png, ubereats.png, assurance.png, lunettes.png, temu.png. N'ouvr…",
+      "promptFramed": true,
+      "lastProgressAt": 1798375004250,
+      "tokens": 91872,
+      "toolCalls": 9,
+      "durationMs": 15550,
+      "resultPreview": "{\"avis\":[{\"video\":\"parfums\",\"note_A\":8.4,\"note_B\":6.6,\"choix\":\"A\",\"defaut_principal\":\"Le lien entre 100 € et 1 € repose sur trois blocs de texte, et le 1 € semble propre à Lacoste et Jimmy Choo alors que c'est une moyenne.\",\"correction\":\"Agrandir le flacon Lacoste et reculer ou retirer le Jimmy Choo, pour un seul objet énorme relié à l'étiquette 100 € face au ≈1 €.\"},{\"video\":\"ikea\",\"note_A\":7.4,\"…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 3,
+      "label": "graphiste",
+      "phaseIndex": 1,
+      "phaseTitle": "Jury",
+      "agentId": "a73fcb38a4ca1b1b9",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798374988698,
+      "queuedAt": 1798374988672,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Tu es : directeur artistique : composition, contraste, typographie, qualité des détourages. Tu fais partie d'un jury indépendant. Chaîne YouTube française d'enquêtes sur les marques.\nOuvre avec Read chacune de ces images dans /tmp/claude-0/s/122503316524/scratchpad/mini/v3/jury_tour7/ : parfums.png, ikea.png, ecoles.png, tesla.png, ubereats.png, assurance.png, lunettes.png, temu.png. N'ouvre aucun…",
+      "promptFramed": true,
+      "lastProgressAt": 1798375004421,
+      "tokens": 91859,
+      "toolCalls": 9,
+      "durationMs": 15721,
+      "resultPreview": "{\"avis\":[{\"video\":\"parfums\",\"note_A\":8.4,\"note_B\":6.6,\"choix\":\"A\",\"defaut_principal\":\"Le « ≈ » jaune, collé au flacon, et le bandeau « DE PARFUM » collé au bord bas serrent la composition alors que la bande droite reste vide.\",\"correction\":\"Décaler le bloc de prix d'environ 5 % vers la droite et le remonter légèrement, pour décoller le « ≈ » du flacon et le bandeau du bord bas.\"},{\"video\":\"ikea\",\"…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 4,
+      "label": "psychologue",
+      "phaseIndex": 1,
+      "phaseTitle": "Jury",
+      "agentId": "a521dfb40d55b0d12",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798374988698,
+      "queuedAt": 1798374988672,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Tu es : psychologue de l'attention et de la curiosité. Tu fais partie d'un jury indépendant. Chaîne YouTube française d'enquêtes sur les marques.\nOuvre avec Read chacune de ces images dans /tmp/claude-0/s/122503316524/scratchpad/mini/v3/jury_tour7/ : parfums.png, ikea.png, ecoles.png, tesla.png, ubereats.png, assurance.png, lunettes.png, temu.png. N'ouvre aucun autre fichier.\nChaque image montre d…",
+      "promptFramed": true,
+      "lastProgressAt": 1798375003913,
+      "tokens": 91850,
+      "toolCalls": 9,
+      "durationMs": 15212,
+      "resultPreview": "{\"avis\":[{\"video\":\"parfums\",\"note_A\":8.6,\"note_B\":6.9,\"choix\":\"A\",\"defaut_principal\":\"Aucune émotion humaine, et le calcul moyen se retrouve attaché visuellement au flacon Lacoste précis.\",\"correction\":\"Rendre le contraste physique en montrant une seule goutte ou un fond de liquide dans le flacon à côté du « ≈1 € ».\"},{\"video\":\"ikea\",\"note_A\":7.4,\"note_B\":8.6,\"choix\":\"B\",\"defaut_principal\":\"Le vis…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 5,
+      "label": "spectateur",
+      "phaseIndex": 1,
+      "phaseTitle": "Jury",
+      "agentId": "a4fada09f52577449",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798374988698,
+      "queuedAt": 1798374988672,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Tu es : spectateur français de 35 ans, pressé, qui ne connaît pas la chaîne. Tu fais partie d'un jury indépendant. Chaîne YouTube française d'enquêtes sur les marques.\nOuvre avec Read chacune de ces images dans /tmp/claude-0/s/122503316524/scratchpad/mini/v3/jury_tour7/ : parfums.png, ikea.png, ecoles.png, tesla.png, ubereats.png, assurance.png, lunettes.png, temu.png. N'ouvre aucun autre fichier.…",
+      "promptFramed": true,
+      "lastProgressAt": 1798375005293,
+      "tokens": 91843,
+      "toolCalls": 9,
+      "durationMs": 16591,
+      "resultPreview": "{\"avis\":[{\"video\":\"parfums\",\"note_A\":8.3,\"note_B\":6.4,\"choix\":\"A\",\"defaut_principal\":\"Le flacon Lacoste relié à l'étiquette laisse croire que 100 € et 1 € sont les chiffres précis de ce parfum, alors que c'est une moyenne.\",\"correction\":\"Détacher l'étiquette du seul flacon Lacoste et ajouter un troisième flacon (Montblanc) pour montrer que le calcul vaut pour l'ensemble des marques.\"},{\"video\":\"ik…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 6,
+      "label": "mefiant",
+      "phaseIndex": 1,
+      "phaseTitle": "Jury",
+      "agentId": "a0ac62bda4a0ea3b5",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798374988698,
+      "queuedAt": 1798374988672,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Tu es : spectateur méfiant, lassé du putaclic, amateur d'enquêtes sérieuses. Tu fais partie d'un jury indépendant. Chaîne YouTube française d'enquêtes sur les marques.\nOuvre avec Read chacune de ces images dans /tmp/claude-0/s/122503316524/scratchpad/mini/v3/jury_tour7/ : parfums.png, ikea.png, ecoles.png, tesla.png, ubereats.png, assurance.png, lunettes.png, temu.png. N'ouvre aucun autre fichier.…",
+      "promptFramed": true,
+      "lastProgressAt": 1798375003858,
+      "tokens": 91867,
+      "toolCalls": 9,
+      "durationMs": 15157,
+      "resultPreview": "{\"avis\":[{\"video\":\"parfums\",\"note_A\":8.4,\"note_B\":6.3,\"choix\":\"A\",\"defaut_principal\":\"Le lien entre 100 € et ≈1 € repose sur la lecture, et accrocher l'étiquette au flacon Lacoste laisse croire à un calcul propre à cette marque.\",\"correction\":\"Ajouter « en moyenne » en petit près du ≈1 €, ou détacher l'étiquette du seul flacon Lacoste pour qu'elle couvre les deux flacons.\"},{\"video\":\"ikea\",\"note_A…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 7,
+      "label": "concurrent",
+      "phaseIndex": 1,
+      "phaseTitle": "Jury",
+      "agentId": "a62d80d30bf36d76e",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798374988699,
+      "queuedAt": 1798374988672,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Tu es : patron d'une chaîne concurrente d'enquêtes sur les marques, sans pitié. Tu fais partie d'un jury indépendant. Chaîne YouTube française d'enquêtes sur les marques.\nOuvre avec Read chacune de ces images dans /tmp/claude-0/s/122503316524/scratchpad/mini/v3/jury_tour7/ : parfums.png, ikea.png, ecoles.png, tesla.png, ubereats.png, assurance.png, lunettes.png, temu.png. N'ouvre aucun autre fichi…",
+      "promptFramed": true,
+      "lastProgressAt": 1798375005540,
+      "tokens": 91844,
+      "toolCalls": 9,
+      "durationMs": 16838,
+      "resultPreview": "{\"avis\":[{\"video\":\"parfums\",\"note_A\":8.4,\"note_B\":6.3,\"choix\":\"A\",\"defaut_principal\":\"Le flacon Lacoste associé à 1 € laisse croire à un chiffre propre à la marque, et la composition reste un catalogue produit sans émotion.\",\"correction\":\"Montrer le 1 € physiquement, avec un flacon presque vide où il ne reste qu'un fond de parfum relié au « ≈ 1 € ».\"},{\"video\":\"ikea\",\"note_A\":7,\"note_B\":8.3,\"choix…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 8,
+      "label": "droit",
+      "phaseIndex": 1,
+      "phaseTitle": "Jury",
+      "agentId": "a61ec1bd2b8ab6b12",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798374988699,
+      "queuedAt": 1798374988672,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Tu es : juriste en droit des médias et de la consommation, attentif aux affirmations trompeuses et à l'usage des marques. Tu fais partie d'un jury indépendant. Chaîne YouTube française d'enquêtes sur les marques.\nOuvre avec Read chacune de ces images dans /tmp/claude-0/s/122503316524/scratchpad/mini/v3/jury_tour7/ : parfums.png, ikea.png, ecoles.png, tesla.png, ubereats.png, assurance.png, lunette…",
+      "promptFramed": true,
+      "lastProgressAt": 1798375007061,
+      "tokens": 91852,
+      "toolCalls": 9,
+      "durationMs": 18359,
+      "resultPreview": "{\"avis\":[{\"video\":\"parfums\",\"note_A\":8.3,\"note_B\":5.9,\"choix\":\"A\",\"defaut_principal\":\"Le « ≈ 1 € » est une moyenne de calcul, mais il est accolé à deux flacons identifiables (Lacoste, Jimmy Choo) et peut se lire comme le coût propre à ces marques.\",\"correction\":\"Ajouter un troisième flacon (Montblanc) pour montrer un groupe de marques et non un produit visé, et écrire « EN MOYENNE » en petit près …"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 9,
+      "label": "marque",
+      "phaseIndex": 1,
+      "phaseTitle": "Jury",
+      "agentId": "afe95c5a14e56d3ff",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798375003862,
+      "queuedAt": 1798374988672,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Tu es : responsable d'identité de chaîne : cohérence, sérieux, reconnaissance d'une vidéo à l'autre. Tu fais partie d'un jury indépendant. Chaîne YouTube française d'enquêtes sur les marques.\nOuvre avec Read chacune de ces images dans /tmp/claude-0/s/122503316524/scratchpad/mini/v3/jury_tour7/ : parfums.png, ikea.png, ecoles.png, tesla.png, ubereats.png, assurance.png, lunettes.png, temu.png. N'ou…",
+      "promptFramed": true,
+      "lastProgressAt": 1798375018813,
+      "tokens": 91875,
+      "toolCalls": 9,
+      "durationMs": 14951,
+      "resultPreview": "{\"avis\":[{\"video\":\"parfums\",\"note_A\":8.7,\"note_B\":6.6,\"choix\":\"A\",\"defaut_principal\":\"L'étiquette « 100 € » accrochée au flacon Lacoste laisse croire que le calcul moyen vaut pour cette marque précise.\",\"correction\":\"Ajouter un troisième flacon Montblanc derrière les deux autres et détacher l'étiquette du seul Lacoste, pour montrer un calcul valable pour le groupe.\"},{\"video\":\"ikea\",\"note_A\":7.6,\"…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 10,
+      "label": "photo",
+      "phaseIndex": 1,
+      "phaseTitle": "Jury",
+      "agentId": "ac0a50d3874fb2a7f",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798375003917,
+      "queuedAt": 1798374988672,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Tu es : retoucheur photo professionnel : lumière, ombres, détourage, crédibilité du montage. Tu fais partie d'un jury indépendant. Chaîne YouTube française d'enquêtes sur les marques.\nOuvre avec Read chacune de ces images dans /tmp/claude-0/s/122503316524/scratchpad/mini/v3/jury_tour7/ : parfums.png, ikea.png, ecoles.png, tesla.png, ubereats.png, assurance.png, lunettes.png, temu.png. N'ouvre aucu…",
+      "promptFramed": true,
+      "lastProgressAt": 1798375020299,
+      "tokens": 91866,
+      "toolCalls": 9,
+      "durationMs": 16380,
+      "resultPreview": "{\"avis\":[{\"video\":\"parfums\",\"note_A\":8.3,\"note_B\":6.2,\"choix\":\"A\",\"defaut_principal\":\"Le flacon Jimmy Choo, coupé à gauche et éclairé plus chaud et plus plat que le Lacoste, semble collé, et la mention « original » du flacon est presque effacée.\",\"correction\":\"Unifier la lumière des deux flacons (même direction, reflet vert sur le verre rosé, ombre de contact commune au sol) et décoller le Jimmy C…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 11,
+      "label": "titre",
+      "phaseIndex": 1,
+      "phaseTitle": "Jury",
+      "agentId": "a3a364c7c7e8bf366",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798375004253,
+      "queuedAt": 1798374988673,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Tu es : spécialiste du couple titre + miniature : ce que l'un dit et que l'autre ne doit pas répéter. Tu fais partie d'un jury indépendant. Chaîne YouTube française d'enquêtes sur les marques.\nOuvre avec Read chacune de ces images dans /tmp/claude-0/s/122503316524/scratchpad/mini/v3/jury_tour7/ : parfums.png, ikea.png, ecoles.png, tesla.png, ubereats.png, assurance.png, lunettes.png, temu.png. N'o…",
+      "promptFramed": true,
+      "lastProgressAt": 1798375025103,
+      "tokens": 91851,
+      "toolCalls": 9,
+      "durationMs": 20850,
+      "resultPreview": "{\"avis\":[{\"video\":\"parfums\",\"note_A\":8.3,\"note_B\":6.4,\"choix\":\"A\",\"defaut_principal\":\"Le lien entre 100 € et 1 € n'est pas dit, et le flacon Lacoste au premier plan peut faire croire que le calcul vaut pour cette marque précise.\",\"correction\":\"Équilibrer les deux flacons (Jimmy Choo aussi grand et lisible que Lacoste) et agrandir l'étiquette 100 € pour que l'écart 100 € / ≈1 € se lise d'un seul re…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 12,
+      "label": "accessibilite",
+      "phaseIndex": 1,
+      "phaseTitle": "Jury",
+      "agentId": "a3184961af7e0934c",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798375004425,
+      "queuedAt": 1798374988673,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Tu es : spécialiste de la lisibilité sur petit écran : taille des lettres, contraste, daltonisme. Tu fais partie d'un jury indépendant. Chaîne YouTube française d'enquêtes sur les marques.\nOuvre avec Read chacune de ces images dans /tmp/claude-0/s/122503316524/scratchpad/mini/v3/jury_tour7/ : parfums.png, ikea.png, ecoles.png, tesla.png, ubereats.png, assurance.png, lunettes.png, temu.png. N'ouvre…",
+      "promptFramed": true,
+      "lastProgressAt": 1798375019273,
+      "tokens": 91869,
+      "toolCalls": 9,
+      "durationMs": 14848,
+      "resultPreview": "{\"avis\":[{\"video\":\"parfums\",\"note_A\":8.8,\"note_B\":7.3,\"choix\":\"A\",\"defaut_principal\":\"Le signe « ≈ » se tasse contre le flacon en petit et les deux prix ne sont pas explicitement reliés.\",\"correction\":\"Agrandir « 1 € » d'environ 15 % vers la droite, où il reste une bande vide, en écartant le « ≈ » du flacon.\"},{\"video\":\"ikea\",\"note_A\":8.3,\"note_B\":8.7,\"choix\":\"B\",\"defaut_principal\":\"Le texte et le…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 13,
+      "label": "strategie",
+      "phaseIndex": 1,
+      "phaseTitle": "Jury",
+      "agentId": "a4b03137a04d98000",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798375004799,
+      "queuedAt": 1798374988673,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Tu es : stratège de chaînes YouTube, responsable de la croissance d'une petite chaîne. Tu fais partie d'un jury indépendant. Chaîne YouTube française d'enquêtes sur les marques.\nOuvre avec Read chacune de ces images dans /tmp/claude-0/s/122503316524/scratchpad/mini/v3/jury_tour7/ : parfums.png, ikea.png, ecoles.png, tesla.png, ubereats.png, assurance.png, lunettes.png, temu.png. N'ouvre aucun autr…",
+      "promptFramed": true,
+      "lastProgressAt": 1798375022031,
+      "tokens": 91845,
+      "toolCalls": 9,
+      "durationMs": 17232,
+      "resultPreview": "{\"avis\":[{\"video\":\"parfums\",\"note_A\":8.4,\"note_B\":6.2,\"choix\":\"A\",\"defaut_principal\":\"Aucune présence humaine et beaucoup d'éléments (deux flacons, étiquette, chiffre, bandeau) ; le lien entre 100 € et 1 € demande une demi-seconde de lecture.\",\"correction\":\"Agrandir le flacon Lacoste et n'y laisser qu'un fond de liquide visible, pour que l'image raconte seule le 1 € de parfum.\"},{\"video\":\"ikea\",\"n…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 14,
+      "label": "algorithme",
+      "phaseIndex": 1,
+      "phaseTitle": "Jury",
+      "agentId": "a8dcbedef2b3ced7e",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798375005296,
+      "queuedAt": 1798374988673,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Tu es : analyste des recommandations YouTube : affichages, clics, satisfaction après le clic. Tu fais partie d'un jury indépendant. Chaîne YouTube française d'enquêtes sur les marques.\nOuvre avec Read chacune de ces images dans /tmp/claude-0/s/122503316524/scratchpad/mini/v3/jury_tour7/ : parfums.png, ikea.png, ecoles.png, tesla.png, ubereats.png, assurance.png, lunettes.png, temu.png. N'ouvre auc…",
+      "promptFramed": true,
+      "lastProgressAt": 1798375021410,
+      "tokens": 91863,
+      "toolCalls": 9,
+      "durationMs": 16114,
+      "resultPreview": "{\"avis\":[{\"video\":\"parfums\",\"note_A\":8.5,\"note_B\":6.7,\"choix\":\"A\",\"defaut_principal\":\"Le bloc est un peu chargé (deux flacons, étiquette, signe ≈, bandeau) et le ≈ se lit mal sur téléphone.\",\"correction\":\"Agrandir encore le « 1 € » et réduire le flacon Jimmy Choo en arrière-plan pour que le contraste 100 € / 1 € saute aux yeux en premier.\"},{\"video\":\"ikea\",\"note_A\":7.4,\"note_B\":8.5,\"choix\":\"B\",\"de…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 15,
+      "label": "donnees",
+      "phaseIndex": 1,
+      "phaseTitle": "Jury",
+      "agentId": "a880b2cad51253bce",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798375005543,
+      "queuedAt": 1798374988673,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Tu es : vérificateur de chiffres : exactitude, moyennes, périmètre, dates. Tu fais partie d'un jury indépendant. Chaîne YouTube française d'enquêtes sur les marques.\nOuvre avec Read chacune de ces images dans /tmp/claude-0/s/122503316524/scratchpad/mini/v3/jury_tour7/ : parfums.png, ikea.png, ecoles.png, tesla.png, ubereats.png, assurance.png, lunettes.png, temu.png. N'ouvre aucun autre fichier.\nC…",
+      "promptFramed": true,
+      "lastProgressAt": 1798375023857,
+      "tokens": 91847,
+      "toolCalls": 9,
+      "durationMs": 18313,
+      "resultPreview": "{\"avis\":[{\"video\":\"parfums\",\"note_A\":8.6,\"note_B\":6.3,\"choix\":\"A\",\"defaut_principal\":\"Le 1 € est une moyenne de toutes les marques d'Interparfums, mais il est posé à côté de deux flacons précis ; seul le signe ≈ le nuance.\",\"correction\":\"Ajouter un troisième flacon du groupe (Montblanc ou Coach) et agrandir un peu le ≈, pour que le chiffre se lise comme une moyenne du groupe et non celle de Lacost…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 16,
+      "label": "economiste",
+      "phaseIndex": 1,
+      "phaseTitle": "Jury",
+      "agentId": "af638a327bedf34c4",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798375007064,
+      "queuedAt": 1798374988673,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Tu es : économiste d'entreprise qui lit les rapports annuels. Tu fais partie d'un jury indépendant. Chaîne YouTube française d'enquêtes sur les marques.\nOuvre avec Read chacune de ces images dans /tmp/claude-0/s/122503316524/scratchpad/mini/v3/jury_tour7/ : parfums.png, ikea.png, ecoles.png, tesla.png, ubereats.png, assurance.png, lunettes.png, temu.png. N'ouvre aucun autre fichier.\nChaque image m…",
+      "promptFramed": true,
+      "lastProgressAt": 1798375022199,
+      "tokens": 91854,
+      "toolCalls": 9,
+      "durationMs": 15135,
+      "resultPreview": "{\"avis\":[{\"video\":\"parfums\",\"note_A\":8.5,\"note_B\":6.3,\"choix\":\"A\",\"defaut_principal\":\"L'étiquette à 100 € est accrochée au flacon Lacoste, ce qui laisse croire que le 1 € moyen est propre à cette marque.\",\"correction\":\"Ajouter un troisième flacon connu (Montblanc) derrière les deux autres pour montrer qu'il s'agit d'un calcul commun à plusieurs marques.\"},{\"video\":\"ikea\",\"note_A\":7.5,\"note_B\":8.4,…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 17,
+      "label": "journaliste",
+      "phaseIndex": 1,
+      "phaseTitle": "Jury",
+      "agentId": "a41848c657d0c1b32",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798375018818,
+      "queuedAt": 1798374988673,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Tu es : journaliste d'enquête en presse consommation. Tu fais partie d'un jury indépendant. Chaîne YouTube française d'enquêtes sur les marques.\nOuvre avec Read chacune de ces images dans /tmp/claude-0/s/122503316524/scratchpad/mini/v3/jury_tour7/ : parfums.png, ikea.png, ecoles.png, tesla.png, ubereats.png, assurance.png, lunettes.png, temu.png. N'ouvre aucun autre fichier.\nChaque image montre de…",
+      "promptFramed": true,
+      "lastProgressAt": 1798375035616,
+      "tokens": 91834,
+      "toolCalls": 9,
+      "durationMs": 16798,
+      "resultPreview": "{\"avis\":[{\"video\":\"parfums\",\"note_A\":8.5,\"note_B\":6.3,\"choix\":\"A\",\"defaut_principal\":\"Le ratio de 1 € est une moyenne, mais il est accolé à deux flacons précis, ce qui peut faire croire à un chiffre propre à Lacoste et Jimmy Choo.\",\"correction\":\"Agrandir l'étiquette 100 € et la relier visuellement au « ≈ 1 € » (flèche ou niveau de liquide réduit dans le flacon) pour que l'écart se lise d'un seul r…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 18,
+      "label": "consommateur",
+      "phaseIndex": 1,
+      "phaseTitle": "Jury",
+      "agentId": "ab3ad58921acf2152",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798375019278,
+      "queuedAt": 1798374988673,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Tu es : représentant d'une association de consommateurs. Tu fais partie d'un jury indépendant. Chaîne YouTube française d'enquêtes sur les marques.\nOuvre avec Read chacune de ces images dans /tmp/claude-0/s/122503316524/scratchpad/mini/v3/jury_tour7/ : parfums.png, ikea.png, ecoles.png, tesla.png, ubereats.png, assurance.png, lunettes.png, temu.png. N'ouvre aucun autre fichier.\nChaque image montre…",
+      "promptFramed": true,
+      "lastProgressAt": 1798375035669,
+      "tokens": 91825,
+      "toolCalls": 9,
+      "durationMs": 16391,
+      "resultPreview": "{\"avis\":[{\"video\":\"parfums\",\"note_A\":8.6,\"note_B\":6.7,\"choix\":\"A\",\"defaut_principal\":\"Sans qualificatif, le « ≈ 1 € » placé à côté de Lacoste et Jimmy Choo peut passer pour le chiffre propre à ces flacons, alors que c'est une moyenne du fabricant.\",\"correction\":\"Ajouter un court « en moyenne » lisible près du 1 € et agrandir légèrement l'étiquette 100 € pour renforcer le contraste.\"},{\"video\":\"ike…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 19,
+      "label": "scenariste",
+      "phaseIndex": 1,
+      "phaseTitle": "Jury",
+      "agentId": "a9ac6f7eb2a11a01e",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798375020302,
+      "queuedAt": 1798374988673,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Tu es : scénariste de documentaires : promesse, tension, énigme. Tu fais partie d'un jury indépendant. Chaîne YouTube française d'enquêtes sur les marques.\nOuvre avec Read chacune de ces images dans /tmp/claude-0/s/122503316524/scratchpad/mini/v3/jury_tour7/ : parfums.png, ikea.png, ecoles.png, tesla.png, ubereats.png, assurance.png, lunettes.png, temu.png. N'ouvre aucun autre fichier.\nChaque imag…",
+      "promptFramed": true,
+      "lastProgressAt": 1798375037445,
+      "tokens": 91835,
+      "toolCalls": 9,
+      "durationMs": 17142,
+      "resultPreview": "{\"avis\":[{\"video\":\"parfums\",\"note_A\":8.6,\"note_B\":6.4,\"choix\":\"A\",\"defaut_principal\":\"Les deux flacons sont serrés à gauche et le Jimmy Choo, coupé au bord, dilue le sujet, tandis que le « ≈ » alourdit un peu le chiffre choc.\",\"correction\":\"Garder le seul flacon Lacoste, plus grand et entier, avec l'étiquette 100 € bien accrochée à son col, pour que l'opposition 100 € / 1 € se lise en un instant.\"…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 20,
+      "label": "commentaires",
+      "phaseIndex": 1,
+      "phaseTitle": "Jury",
+      "agentId": "aad2f917654595f41",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798375021415,
+      "queuedAt": 1798374988673,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Tu es : modérateur qui lit chaque jour les commentaires YouTube et sait ce qui énerve ou fait réagir. Tu fais partie d'un jury indépendant. Chaîne YouTube française d'enquêtes sur les marques.\nOuvre avec Read chacune de ces images dans /tmp/claude-0/s/122503316524/scratchpad/mini/v3/jury_tour7/ : parfums.png, ikea.png, ecoles.png, tesla.png, ubereats.png, assurance.png, lunettes.png, temu.png. N'o…",
+      "promptFramed": true,
+      "lastProgressAt": 1798375038547,
+      "tokens": 91852,
+      "toolCalls": 9,
+      "durationMs": 17132,
+      "resultPreview": "{\"avis\":[{\"video\":\"parfums\",\"note_A\":8.5,\"note_B\":6.6,\"choix\":\"A\",\"defaut_principal\":\"Le « ≈ 1 € » collé au flacon Lacoste laisse croire à un chiffre propre à Lacoste, alors que c'est une moyenne : des commentaires le relèveront.\",\"correction\":\"Ajouter un petit « en moyenne » lisible près du 1 € et dégager un peu le bas du cadre, où « DE PARFUM » touche presque le bord.\"},{\"video\":\"ikea\",\"note_A\":…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 21,
+      "label": "parent",
+      "phaseIndex": 1,
+      "phaseTitle": "Jury",
+      "agentId": "a54fc3fed61536981",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798375022035,
+      "queuedAt": 1798374988673,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Tu es : parent de 50 ans, regarde YouTube sur sa télévision. Tu fais partie d'un jury indépendant. Chaîne YouTube française d'enquêtes sur les marques.\nOuvre avec Read chacune de ces images dans /tmp/claude-0/s/122503316524/scratchpad/mini/v3/jury_tour7/ : parfums.png, ikea.png, ecoles.png, tesla.png, ubereats.png, assurance.png, lunettes.png, temu.png. N'ouvre aucun autre fichier.\nChaque image mo…",
+      "promptFramed": true,
+      "lastProgressAt": 1798375037383,
+      "tokens": 91836,
+      "toolCalls": 9,
+      "durationMs": 15348,
+      "resultPreview": "{\"avis\":[{\"video\":\"parfums\",\"note_A\":8.5,\"note_B\":6.6,\"choix\":\"A\",\"defaut_principal\":\"Le « ≈ » et trois blocs de texte chargent un peu la droite, et le 1 € moyen semble propre au flacon Lacoste montré.\",\"correction\":\"Agrandir le flacon Lacoste et réduire l'étiquette 100 €, pour que l'œil aille directement du flacon au 1 €.\"},{\"video\":\"ikea\",\"note_A\":7.4,\"note_B\":8.3,\"choix\":\"B\",\"defaut_principal\":…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 22,
+      "label": "jeune",
+      "phaseIndex": 1,
+      "phaseTitle": "Jury",
+      "agentId": "aa3164cfbe4d3737f",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798375022205,
+      "queuedAt": 1798374988673,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Tu es : étudiant de 21 ans, regarde YouTube sur téléphone. Tu fais partie d'un jury indépendant. Chaîne YouTube française d'enquêtes sur les marques.\nOuvre avec Read chacune de ces images dans /tmp/claude-0/s/122503316524/scratchpad/mini/v3/jury_tour7/ : parfums.png, ikea.png, ecoles.png, tesla.png, ubereats.png, assurance.png, lunettes.png, temu.png. N'ouvre aucun autre fichier.\nChaque image mont…",
+      "promptFramed": true,
+      "lastProgressAt": 1798375037124,
+      "tokens": 91858,
+      "toolCalls": 9,
+      "durationMs": 14919,
+      "resultPreview": "{\"avis\":[{\"video\":\"parfums\",\"note_A\":8.4,\"note_B\":6.6,\"choix\":\"A\",\"defaut_principal\":\"Le lien entre 100 € et 1 € demande une demi-seconde, et l'image reste une photo de produit sans émotion.\",\"correction\":\"Agrandir le flacon Lacoste seul, avec un fond de liquide presque vide, pour que l'idée de 1 € de parfum se voie sans lire.\"},{\"video\":\"ikea\",\"note_A\":7.4,\"note_B\":8.3,\"choix\":\"B\",\"defaut_princip…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 23,
+      "label": "publicitaire",
+      "phaseIndex": 1,
+      "phaseTitle": "Jury",
+      "agentId": "a11d8420c98399f65",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798375023866,
+      "queuedAt": 1798374988673,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Tu es : concepteur-rédacteur en publicité, expert des accroches en trois mots. Tu fais partie d'un jury indépendant. Chaîne YouTube française d'enquêtes sur les marques.\nOuvre avec Read chacune de ces images dans /tmp/claude-0/s/122503316524/scratchpad/mini/v3/jury_tour7/ : parfums.png, ikea.png, ecoles.png, tesla.png, ubereats.png, assurance.png, lunettes.png, temu.png. N'ouvre aucun autre fichie…",
+      "promptFramed": true,
+      "lastProgressAt": 1798375038474,
+      "tokens": 91860,
+      "toolCalls": 9,
+      "durationMs": 14608,
+      "resultPreview": "{\"avis\":[{\"video\":\"parfums\",\"note_A\":8.4,\"note_B\":6.6,\"choix\":\"A\",\"defaut_principal\":\"Le lien entre 100 € et 1 € demande une demi-seconde, et le chiffre posé à côté du flacon Lacoste peut passer pour un calcul propre à cette marque.\",\"correction\":\"Agrandir nettement « ≈ 1 € » et réduire l'étiquette 100 € pour que le contraste saute aux yeux, en gardant les deux flacons à égalité.\"},{\"video\":\"ikea\"…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 24,
+      "label": "couleur",
+      "phaseIndex": 1,
+      "phaseTitle": "Jury",
+      "agentId": "a4a1e873111a9070f",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798375025111,
+      "queuedAt": 1798374988674,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Tu es : coloriste : harmonie, contraste sur fond clair et sombre de YouTube. Tu fais partie d'un jury indépendant. Chaîne YouTube française d'enquêtes sur les marques.\nOuvre avec Read chacune de ces images dans /tmp/claude-0/s/122503316524/scratchpad/mini/v3/jury_tour7/ : parfums.png, ikea.png, ecoles.png, tesla.png, ubereats.png, assurance.png, lunettes.png, temu.png. N'ouvre aucun autre fichier.…",
+      "promptFramed": true,
+      "lastProgressAt": 1798375039999,
+      "tokens": 91862,
+      "toolCalls": 9,
+      "durationMs": 14888,
+      "resultPreview": "{\"avis\":[{\"video\":\"parfums\",\"note_A\":8.5,\"note_B\":6.9,\"choix\":\"A\",\"defaut_principal\":\"Le vert sombre du flacon Lacoste se fond un peu dans le fond vert, et le flacon Jimmy Choo est collé au bord gauche.\",\"correction\":\"Éclaircir le halo vert derrière le flacon Lacoste et assombrir les bords pour détacher nettement sa silhouette.\"},{\"video\":\"ikea\",\"note_A\":8.2,\"note_B\":8.5,\"choix\":\"B\",\"defaut_princi…"
+    }
+  ],
+  "totalTokens": 2204459,
+  "totalToolCalls": 216
+}
