@@ -44,10 +44,10 @@ def txt(a,lignes,W=1920,H=1080):
         b=f.getbbox(t);k=Image.new('L',(b[2]-b[0]+60,b[3]-b[1]+60),0);ImageDraw.Draw(k).text((30-b[0],30-b[1]),t,font=f,fill=255);k=k.rotate(r,expand=True,resample=Image.BICUBIC);s=Image.new('L',(W,H),0);s.paste(k,(int(x-k.width/2)+6,int(y-k.height/2)+12));p=Image.composite(Image.new('RGB',(W,H),(0,0,0)),p,s.filter(ImageFilter.GaussianBlur(16)).point(lambda v:int(v*.8)));p.paste(c,(int(x-k.width/2),int(y-k.height/2)),k)
     return p
 def papier(p,lignes,x,y,r,S,W=1920,H=1080):
-    fs=[ImageFont.truetype(f'{T}/marker.ttf',q) for _,q in lignes];bb=[f.getbbox(t) for f,(t,_) in zip(fs,lignes)];w=max(b[2]-b[0] for b in bb)+90;h=sum(b[3]-b[1] for b in bb)+46*(len(bb)-1)+100
+    fs=[ImageFont.truetype(f'{T}/brico.ttf',q) for _,q in lignes];[f.set_variation_by_axes([800 if a['name'] in(b'Weight',) or a['maximum']>=700 and a['minimum']>=100 else (75 if a['maximum']==100 else a['maximum']) for a in f.get_variation_axes()]) for f in fs];bb=[f.getbbox(t) for f,(t,_) in zip(fs,lignes)];w=max(b[2]-b[0] for b in bb)+90;h=sum(b[3]-b[1] for b in bb)+46*(len(bb)-1)+100
     k=np.ones((h,w,3),np.float32)*np.array([.97,.95,.90]);yy,xx=np.mgrid[0:h,0:w];pli=.05*np.exp(-((xx-w*.52+yy*.03)/9)**2)-.05*np.exp(-((xx-w*.545+yy*.03)/14)**2);k=k*(1+.05*(xx/w)-.05*(yy/h)+pli)[...,None]+rng.normal(0,.010,(h,w,1))
     i=Image.fromarray((np.clip(k,0,1)*255).astype(np.uint8));d=ImageDraw.Draw(i);Y=50
-    for (t,_),f,b in zip(lignes,fs,bb):d.text(((w-(b[2]-b[0]))/2-b[0],Y-b[1]),t,font=f,fill=(196,30,22));Y+=b[3]-b[1]+46
+    for (t,_),f,b in zip(lignes,fs,bb):d.text(((w-(b[2]-b[0]))/2-b[0],Y-b[1]),t,font=f,fill=(214,30,22) if '?' in t else (13,27,61));Y+=b[3]-b[1]+46
     a=Image.new('L',i.size,0);a.paste(255,(3,3,i.width-3,i.height-3));i.putalpha(a.filter(ImageFilter.GaussianBlur(1.4)));i=i.rotate(r,expand=True,resample=Image.BICUBIC);px,py=int(x-i.width/2),int(y-i.height/2)
     s=Image.new('L',(W,H),0);s.paste(i.split()[3],(px+8,py+16));p=Image.composite(Image.new('RGB',(W,H),(5,6,10)),p,s.filter(ImageFilter.GaussianBlur(14)).point(lambda v:int(v*.75)));p.paste(i,(px,py),i)
     for sx in(-1,1):
@@ -55,8 +55,8 @@ def papier(p,lignes,x,y,r,S,W=1920,H=1080):
     return p
 if __name__=='__main__':
     if VAR=='dupont':a=rend(378,366,560,[dict(t='',f='elite'),dict(t='DUPONT',f='elite',h=.62),dict(t='',f='elite'),dict(t='',f='elite')]);p=txt(a,[])
-    if VAR=='A':a=rend(309,341,458,A,nuit=.42,lum=1.1);p=papier(txt(a,[]),[('TOUS',225),('COUSINS ?',132)],366,530,4,0)
-    if VAR=='E':TE=(.45,.62,1.75);a=rend(309,341,458,A,nuit=.42,lum=1.1);p=papier(txt(a,[]),[('TOUS',225),('COUSINS ?',132)],366,530,4,0)
+    if VAR=='A':a=rend(309,341,458,A,nuit=.42,lum=1.1);p=papier(txt(a,[]),[('TOUS',285),('COUSINS ?',164)],352,535,4,0)
+    if VAR=='E':TE=(.45,.62,1.75);a=rend(309,341,458,A,nuit=.42,lum=1.1);p=papier(txt(a,[]),[('TOUS',285),('COUSINS ?',164)],352,535,4,0)
     if VAR=='B':a=rend(378,344,392,A,nuit=.5,lum=1.05);p=txt(a,[])
     if VAR=='C':a=rend(322,342,470,A,nuit=.5,lum=1.05);p=papier(txt(a,[]),[('LE MÊME',150),('NOM ?!',190)],370,520,4,0)
     (p if VAR=='dupont' else p.resize((1280,720),Image.LANCZOS)).save(OUT,quality=94)
