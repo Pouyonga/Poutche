@@ -1,32 +1,34 @@
 import json
 # (qui, texte, pause). V = Victoire ; LUI = vraie voix enregistrée au téléphone (texte espéré : on garde SES mots).
-# {PRENOM} : son prénom seulement s'il est d'accord, sinon « un habitant d'Abidjan ».
-PRENOM=None
+# Le texte de LUI est « nom_du_clip|ce qu'il dit ». Il ne veut pas que son prénom soit cité.
 P=[
-("LUI","Ce soir, on va s'enjailler !",.3),
+("LUI","ce_soir|Ce soir, on va s'enjailler.",.3),
 ("V","S'enjailler, c'est faire la fête. Regarde ce que le Larousse écrit à côté : « mot nouchi ». Le nouchi, c'est l'argot d'Abidjan, en Côte d'Ivoire.",.3),
 ("V","Alors, comment un mot de la rue, à Abidjan, a-t-il fini dans ton dictionnaire ?",.6),
 ("V","Voici un Larousse de mille neuf cent neuf. On cherche. Enjabler. Enjablure. Et juste après, enjaler. S'enjailler irait pile entre les deux. Il n'y a rien.",.5),
 ("V","Tu entends peut-être l'anglais « enjoy » là-dedans. Le Larousse d'aujourd'hui aussi. Mais plus bas, sur cette même page, il manque un deuxième mot. Garde-le en tête : on y reviendra… avec un roi.",.8),
 
 ("V","D'abord, un petit test. Voici quatre mots qu'on entend à Abidjan. Trois sont dans le Larousse en ligne. Un seul n'y est pas. Écoute les quatre, puis choisis.",.4),
-("LUI","Cadeauter.",1.0),("LUI","Siester.",1.0),("LUI","Zouglou.",1.0),("LUI","Gaou.",.8),
+("LUI","cadeauter|Cadeauter.",1.0),("LUI","siester|Siester.",1.0),("LUI","zouglou|Zouglou.",1.0),("LUI","gaou|Gaou.",.8),
 ("V","Alors, lequel ?",2.8),
 ("V","Cadeauter, offrir un cadeau : il y est. Siester, faire la sieste : il y est aussi. Le zouglou, une musique née à Abidjan : oui, avec une belle définition.",.35),
-("V","L'intrus, c'est gaou. Un gaou, c'est quelqu'un de naïf, qui se fait avoir. Tu connais peut-être Premier Gaou, de Magic System, un groupe d'Abidjan. En deux mille deux, c'était un énorme tube en France. Et pourtant, le jour où j'ai cherché, le mot n'y était pas !",.6),
+("V","L'intrus, c'est gaou. Un gaou, c'est quelqu'un de naïf, qui se fait avoir.",.3),
+("LUI","gaou_meme|Là, c'est un gaou, hein. C'est un gaou, même.",.4),
+("V","Tu connais peut-être Premier Gaou, de Magic System, un groupe d'Abidjan. En deux mille deux, c'était un énorme tube en France. Et pourtant, le jour où j'ai cherché, le mot n'y était pas !",.6),
 
-("V","S'enjailler, lui, part d'ici. Abidjan. Plusieurs millions d'habitants, des tours au bord de l'eau, des taxis orange. Et sur les taxis, des phrases. Sur celui-ci : « Le pardon ».",.4),
-("V","Le français y est arrivé avec la colonisation. Il n'a pas été choisi. En mille neuf cent soixante, à l'indépendance, il reste la langue officielle, dans un pays qui en parle plus de soixante autres.",.4),
+("V","S'enjailler, lui, part d'ici. Abidjan. Plusieurs millions d'habitants, des tours, un grand stade, des taxis orange. Et sur les taxis, des phrases. Sur celui-ci : « Le pardon ».",.4),
+("V","Le français y est arrivé avec la colonisation. Il n'a pas été choisi. En mille neuf cent soixante, à l'indépendance, il reste la langue officielle, dans un pays qui en parle une soixantaine d'autres.",.4),
 ("V","Dans les années soixante-dix ou quatre-vingt, des jeunes d'Abidjan se mettent à inventer. Ils prennent des mots partout, et ils les assemblent. Écoute celui-ci.",.3),
-("LUI","Bramôgô.",.9),
-("V","On le démonte. Bras, c'est du français. Môgô, c'est « homme », en dioula, une langue d'Afrique de l'Ouest. Ton bramôgô, c'est ton ami. Celui qui est comme ton bras.",.5),
+("LUI","bramogo|Mon bramôgô.",.9),
+("V","On le démonte. La fin vient du dioula, une langue d'Afrique de l'Ouest. Môgô, c'est « homme ». Ton bramôgô, c'est ton ami. Presque ton frère.",.5),
 ("V","À Abidjan, même des mots que tu connais changent de vie. Maquis, par exemple. Tu penses à la forêt ? Aux résistants ? Le Larousse ajoute une ligne : « En Afrique, bar, dancing. » On y mange aussi, dehors, du poisson braisé, avec la musique à fond. Là, prendre le maquis, ça donne faim.",.5),
 ("V","Revenons au nouchi. Personne ne sait exactement qui l'a commencé, et les chercheurs discutent encore. Mais au début, ces mots n'étaient pas faits pour finir dans un dictionnaire.",.6),
 
-("V","Ils servaient aussi à ne pas être compris. Ni par les parents, ni par le professeur. Le problème, c'est que tout le monde finit par comprendre. Alors, il faut changer la serrure.",.4),
-("V","Une étude de deux mille vingt raconte comment. En nouchi, « djor », ça veut dire rentrer. Tout le monde le sait ? Très bien. Certains remplacent le mot par un nom célèbre qui commence pareil. Djor devient… Djorkaeff. Comme le footballeur !",.3),
-("LUI","Bon, moi, je vais Djorkaeff.",.5),
-("V","Traduction : je rentre. À ton tour. Si on te dit : « Attention, tu vas Tombouctou »… qu'est-ce qui va t'arriver ? Trois secondes.",3.0),
+("V","Ils servaient aussi à ne pas être compris. C'était un langage codé. Le problème, c'est que tout le monde finit par comprendre. Alors, il faut changer la serrure.",.4),
+("V","Une étude de deux mille vingt raconte comment. En nouchi, rentrer, ça se dit « djor ».",.3),
+("LUI","vais_djor|Bon, moi, je vais djor, hein. Moi, je vais djor.",.4),
+("V","Tout le monde le comprend, maintenant ? Très bien. Certains remplacent le mot par un nom célèbre qui commence pareil. Djor devient… Djorkaeff. Comme le footballeur ! « Je vais Djorkaeff » : je rentre.",.5),
+("V","À ton tour. Si on te dit : « Attention, tu vas Tombouctou »… qu'est-ce qui va t'arriver ? Trois secondes.",3.0),
 ("V","Tu vas tomber. Tombouctou, tomber. Voilà comment on brouille un message, avec une ville du Mali et un champion du monde.",.4),
 ("V","Un secret, normalement, ça reste dans son quartier. S'enjailler a traversé la mer. Avant de revenir à notre page et à son deuxième trou, j'ai cherché sa trace en France.",.7),
 
@@ -47,20 +49,20 @@ P=[
 ("V","Attention, ça ne veut pas dire que le mot était français depuis le début. Enjoir, plus personne ne le disait. À Abidjan, on a pris de l'anglais, on l'a conjugué, je m'enjaille, tu t'enjailles, et on en a fait un mot que personne n'avait.",.8),
 
 ("V","Une précaution, quand même. Pour enjoy, un journal suisse écrit « peut-être ». D'autres pensent à un mot de l'ouest de la France, la jaille. Un mot né dans la rue, ça n'a pas d'acte de naissance.",.6),
-("V",f"La voix que tu entends depuis le début, c'est {PRENOM or '[PRÉNOM]'}, d'Abidjan. Je lui ai demandé ce que ça lui fait, d'entendre des Français dire s'enjailler.",.4),
-("LUI","[sa réponse à lui, 10 à 15 secondes, telle quelle]",.8),
+("V","L'autre voix, celle qui dit « Ce soir, on va s'enjailler », c'est un vrai Ivoirien, qui vit en France. Je lui avais envoyé une liste de mots. Il en a fait des phrases, à sa façon.",.4),
+("LUI","veux|En tout cas, moi, je veux m'enjailler, hein ! Je veux m'enjailler, même.",.7),
 ("V","Regarde encore cette page. En mille neuf cent neuf, entre enjablure et enjaler, il n'y avait rien. Aujourd'hui, il y a un mot. Et il vient d'Abidjan.",.4),
-("LUI","S'enjailler.",.6),
+("LUI","enjailler|S'enjailler.",.7),
+("V","Et à la fin de son message, il m'a dit au revoir comme ça.",.3),
+("LUI","yafohi|Tchô ! Moi, je vais te laisser. Y a fohi, y a pas de problème.",.5),
+("V","Y a fohi… Celui-là, je l'ai cherché dans le Larousse en ligne. Rien. Pour l'instant.",.5),
 ("V","Et toi, quel mot de chez toi manque encore au dictionnaire ? Écris-le-moi, avec sa définition.",.8)]
 # Graphie envoyée SEULEMENT à la voix (à régler sur l'enregistrement reçu) ; l'écran et les sous-titres gardent la vraie orthographe
 DIRE=[("nouchi","noutchi"),("m'enjaille","m'enjaye"),("t'enjailles","t'enjayes"),("enjaillait","enjayait"),("enjaillez","enjayez"),("enjailler","enjayer"),("Djorkaeff","Djorkaèf"),("môgô","môgo"),("Môgô","Môgo"),("s'enjoi.","s'enjoï."),("enjoir","enjoïr"),("Enjoir","Enjoïr")]
 def dire(t):
     for a,b in DIRE:t=t.replace(a,b)
     return t
-json.dump(dict(voice_id="O31r762Gb3WFygrEOGh0",model_id="eleven_v4",voice_settings={"stability":.45},tempo=1.04,qui=[q for q,_,_ in P],paragraphs=[t for _,t,_ in P],voix=[dire(t) for _,t,_ in P],pauses=[s for *_,s in P]),open('script.json','w'),ensure_ascii=False,indent=1)
-open('texte_relecture.md','w').write("\n\n".join(f"{i+1}. [{q}] {t}" for i,(q,t,_) in enumerate(P))+"\n")
-L=[(len(t)/16.5 if q=="V" else (13 if t[0]=="[" else 1.5))+s for q,t,s in P];tot=sum(L);c=0
-for (q,t,_),l in zip(P,L):
-    if any(k in t for k in("Alors, comment","petit test","Bramôgô.","Djorkaeff. Comme","On remonte","On ouvre un","La voix que")):print(f"{int(c//60)}:{int(c%60):02d} {c/tot:.0%}",t[:45])
-    c+=l
-print("total",round(tot/60,2),"min ; signes V",sum(len(t) for q,t,_ in P if q=="V"))
+clip=[t.split('|')[0] if q=='LUI' else None for q,t,_ in P];txt=[t.split('|')[-1] for _,t,_ in P]
+json.dump(dict(voice_id="O31r762Gb3WFygrEOGh0",model_id="eleven_v4",voice_settings={"stability":.45},tempo=1.04,clip=clip,paragraphs=txt,voix=[dire(t) for t in txt],pauses=[s for *_,s in P]),open('script.json','w'),ensure_ascii=False,indent=1)
+open('texte_relecture.md','w').write("\n\n".join(f"{i+1}. [{'LUI' if c else 'V'}] {t}" for i,(c,t) in enumerate(zip(clip,txt)))+"\n")
+print(len(P),sum(len(t) for c,t in zip(clip,txt) if not c))
