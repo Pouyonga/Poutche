@@ -1,4 +1,5 @@
 # miniature C11 en vraie photo : maison double de Bedford (No Swan So Fine, CC BY 4.0), déchirée en deux
+# usage : python3 photo.py maison_bedford.jpg ../../polices/Bricolage-800-etroit.ttf sortie.jpg (police de CurioScope, jamais Anton)
 import sys,cv2,numpy as np
 from PIL import Image,ImageDraw,ImageFont,ImageFilter
 SRC,FONT,OUT=sys.argv[1:4];W,H=1920,1080;rng=np.random.default_rng(5)
@@ -33,6 +34,6 @@ def et(t,X,Y,S,r,bg,c,px=.16,py=.10,plaque=False):
     d.text((40+px*S-b[0],40+(B-h)/2-b[1]),t,font=f,fill=c)
     gr=rng.normal(0,5,(B+80,A+80,1));z=np.array(k).astype(float);z[...,:3]=np.clip(z[...,:3]+gr,0,255);k=Image.fromarray(z.astype(np.uint8)).rotate(r,expand=True,resample=Image.BICUBIC)
     x0,y0=int(X-k.width/2),int(Y-k.height/2);sh=Image.new('L',(W,H),0);sh.paste(k.split()[3],(x0+10,y0+20));sh=sh.filter(ImageFilter.GaussianBlur(18)).point(lambda v:int(v*.65));o=Image.composite(Image.new('RGB',(W,H),(0,0,0)),o,sh);o.paste(k,(x0,y0),k)
-BL=(18,58,140);et('OUEST',430,488,140,-2,BL,(255,255,255),.28,.15,True);et('EST',1480,498,140,2,BL,(255,255,255),.32,.15,True)
-et('€€€',445,195,290,4,(255,250,232),(13,27,61));et('€',1480,195,300,-4,(255,250,232),(13,27,61));et('MÊME VILLE',860,945,195,2,(214,30,22),(255,255,255))
+
+et('€€€',455,330,400,4,(255,249,234),(14,27,61));et('€',1480,330,410,-4,(255,249,234),(14,27,61));et('MÊME VILLE',800,925,240,-2,(255,210,63),(14,27,61))
 o.resize((1280,720),Image.LANCZOS).save(OUT,quality=94)
