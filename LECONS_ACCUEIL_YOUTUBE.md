@@ -46,7 +46,7 @@ Source : 14 photos de l'accueil YouTube du créateur, sur sa télévision. Vues 
 
 ## CurioScope : idées à contrôler
 
-- **YouTube paie à Dakar, mais pas à Abidjan : pourquoi ?** NON VÉRIFIÉ : ouvrir d'abord la liste officielle des pays du programme partenaire. Si c'est faux, abandonner l'angle.
+- **YouTube paie à Dakar, mais pas à Abidjan : pourquoi ?** Fait vérifié le 27 décembre 2026, voir le contrôle en bas de page.
 - **Pourquoi les Chinois se détournent des marques françaises ?** Dépend de l'actualité, déjà traité par franceinfo.
 
 ## L'Envers du Business : idées en réserve
@@ -62,3 +62,27 @@ Aucun de ces sujets n'est au calendrier : ils passent d'abord par le contrôle h
 - « LA VÉRITÉ EST DÉVOILÉE ! », flèches rouges, majuscules partout : cela contredit notre promesse de preuve.
 - Les images à l'aspect généré par IA.
 - Salomon, développement personnel, comptabilité : hors sujet pour nos deux chaînes.
+
+## Contrôle du 27 décembre 2026 : « YouTube paie à Dakar, mais pas à Abidjan »
+
+**Vrai.** Sources officielles ouvertes :
+- [Pays du Programme Partenaire](https://support.google.com/youtube/answer/7101720?hl=fr) : Sénégal présent ; Côte d'Ivoire, Cameroun, Togo, Bénin et Gabon absents. 13 pays d'Afrique sur 54 : Afrique du Sud, Algérie, Égypte, Ghana, Kenya, Libye, Maroc, Nigeria, Ouganda, Sénégal, Tanzanie, Tunisie, Zimbabwe. Donc 41 absents.
+- [Marchés publicitaires de YouTube](https://support.google.com/youtube/answer/1342206?hl=en) : même différence, Sénégal présent, Côte d'Ivoire absente.
+- [Google Afrique, 19 août 2013](https://africa.googleblog.com/2013/08/being-youtube-content-creator-just-got.html) : ouverture au Ghana, au Nigeria, au Sénégal et à l'Ouganda.
+
+**Limites :**
+- Aucune raison officielle trouvée pour l'absence de la Côte d'Ivoire. Le dire à l'écran ; séparer faits et hypothèses.
+- Ne pas dire « YouTube refuse de payer l'Afrique » ni « les Ivoiriens ne gagnent rien » : la règle porte sur le pays de la chaîne, et d'autres voies existent.
+- Des articles de 2026 disent le Sénégal exclu : la page officielle les contredit.
+- Concurrence : AJ+ français, « Pourquoi les youtubeurs ivoiriens ne sont pas monétisés ? », 99 136 vues en 2 mois, 5:50 (https://youtu.be/GBSVdHWcKGw) ; BadrKid, 51 479 vues en 5 jours, 13:36 (https://youtu.be/To56lGt7X-Q).
+
+**Note : 70/100** (jugement) : clic 22/30, demande 17/20, rétention 14/20, originalité 3/10, durée de vie 6/10, faisabilité 8/10. Non programmé.
+
+## Public de CurioScope par pays (export Studio, 29 août 2021 au 26 décembre 2026)
+
+- 3 366 125 vues engagées, dont 99,4 % avant juin 2024 : surtout les anciennes vidéos de films et séries, retirées.
+- Cameroun, Togo, Côte d'Ivoire, Bénin et Gabon : 49 % des vues de toujours. Aucun n'est dans le Programme Partenaire.
+- En 2025, sur les 8 024 vues localisées (15 003 au total) : France 60 %, Sénégal 7 %, Côte d'Ivoire 5 %, Cameroun 2 %.
+- Sur 28 jours : 97,6 % de nouveaux spectateurs, 0 % de réguliers, 0,7 % du temps regardé par les abonnés.
+- Conclusion : ne pas compter sur les anciens abonnés. Viser de nouveaux spectateurs francophones, en France et en Afrique.
+- Piste : « pourquoi le Cameroun est appelé le continent » est une suggestion de recherche YouTube. À contrôler.
