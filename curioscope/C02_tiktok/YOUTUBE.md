@@ -42,3 +42,5 @@ Images d'illustration : Mixkit.
 **Commentaire à épingler** : 40 minutes par jour avant 14 ans : bonne idée, ou trop sévère ?
 
 **Images** : les clips `mNNNNN` viennent de Mixkit (https://assets.mixkit.co/videos/NNNNN/NNNNN-1080.mp4 ou -720.mp4, licence gratuite) ; `u_*` viennent des vidéos jointes par le créateur. Voix : Victoire (eleven_v4, stabilité 0.45), la même que la vidéo sur les avions.
+
+**Miniature à utiliser depuis le 27 décembre 2026** : miniature/miniature_v2.jpg (« Même pas chez lui »).

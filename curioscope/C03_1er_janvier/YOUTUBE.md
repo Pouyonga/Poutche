@@ -38,3 +38,5 @@ Une nouvelle question chaque mercredi et chaque samedi à 17 h.
 **Tags** : pourquoi l'année commence le 1er janvier, 1er janvier, nouvel an, calendrier, histoire du calendrier, jules césar, charles ix, édit de roussillon, poisson d'avril, janus, culture générale, curioscope, pourquoi
 
 **Commentaire à épingler** : Si tu pouvais choisir, tu ferais commencer l'année quel jour ?
+
+**Miniature à utiliser** : miniature/miniature_v2.jpg (« né en mai, mort en février 1683 », la même énigme que l'ouverture de la vidéo).
