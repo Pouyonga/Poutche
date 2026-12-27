@@ -1,0 +1,400 @@
+{
+ "id": "agence",
+ "sujet": "Agence immobilière : le coût caché des maisons qui ne se vendent pas",
+ "note_enqueteur": 78,
+ "croyance": "Vous croyez que si l'agence ne vend pas, son travail ne coûte rien à personne.",
+ "document_dit": "Le document dit que le paiement au résultat entraîne « des effets de péréquation » : des mandats n'aboutissent pas, et « le professionnel va fixer ses honoraires en internalisant ce risque ». (Autorité de la concurrence, avis 23-A-07, p. 68)",
+ "titres": [
+  "Agence immobilière : moins c'est cher, plus le taux grimpe",
+  "Agence immobilière : les petits prix supportent le plus gros taux",
+  "Vendre 70 000 € ou 700 000 € : l'agence n'a pas le même taux",
+  "Frais d'agence : petit prix, gros pourcentage",
+  "Le taux de votre agence dépend du prix de votre maison",
+  "9,5 % ou 3,8 % : quel vendeur êtes-vous ?",
+  "Agence immobilière : 12 000 € en moyenne, pour payer quoi ?",
+  "Votre agence est chère, mais pas pour la raison que vous croyez",
+  "Frais d'agence : pourquoi les petits prix supportent un taux plus fort",
+  "Agence immobilière : qui paie quand la maison ne se vend pas ?",
+  "Commission d'agence : cinq fois plus d'euros pour le grand",
+  "Vendre un petit appartement coûte cher en pourcentage",
+  "Frais d'agence : la question à poser avant de signer",
+  "Votre maison vendue aide à payer celles qui ne se vendent pas",
+  "Deux maisons, deux agences, deux taux : le vrai écart"
+ ],
+ "miniatures": [
+  {
+   "nom": "Les tailles inversées",
+   "description": "Une toute petite maison au premier plan, énorme à l'image, avec un très grand 9,5 %. Derrière, une grande villa, minuscule, avec un petit 3,8 %.",
+   "mots": "9,5 % / 3,8 %"
+  },
+  {
+   "nom": "Les deux clés",
+   "description": "Deux clés sur fond noir. Une petite avec une énorme étiquette, une grande avec une petite étiquette.",
+   "mots": "PAS LE MÊME TAUX"
+  },
+  {
+   "nom": "La maison invendue",
+   "description": "Petite maison de pierre, volets fermés, herbe haute devant. Une étiquette en carton pend à la façade.",
+   "mots": "AGENCE : 0 €"
+  },
+  {
+   "nom": "La part de maison",
+   "description": "Une maquette de maison en bois dont un angle est retiré.",
+   "mots": "SA PART"
+  },
+  {
+   "nom": "La boîte aux lettres",
+   "description": "Une boîte aux lettres de maison de village qui déborde de factures.",
+   "mots": "5 190 €"
+  },
+  {
+   "nom": "Le paillasson",
+   "description": "Un paillasson devant une porte, une seule clé et une étiquette de prix.",
+   "mots": "COMBIEN POUR EUX ?"
+  }
+ ],
+ "titre": "Agence immobilière : qui paie quand la maison ne se vend pas ?",
+ "miniature": {
+  "description": "Image 1280 x 720. Une petite maison de village en pierre, vue de face, volets fermés, herbe haute devant la porte : on comprend qu'elle attend depuis longtemps. Elle occupe la moitié gauche et toute la hauteur, en pleine lumière. À droite, une étiquette en carton crème, œillet et ficelle, comme les autres miniatures de la série. Texte en Anton noir : AGENCE en petit, puis 0 € énorme. Fond bleu nuit #0B1524. Bas à droite libre. Aucune enseigne, aucun panneau de marque, aucun numéro, aucun visage. Les mots répondent à moitié au titre : l'agence ne touche rien, alors qui paie ? C'est exact pour une vente qui échoue (p. 68). Pas encore montée : à tester à 168 x 94 pixels.",
+  "mots": "AGENCE : 0 €",
+  "images_a_trouver": [
+   "Petite maison de village, volets fermés, de face : photo du créateur avec l'accord du propriétaire, sans numéro ni personne",
+   "Secours : https://commons.wikimedia.org/w/index.php?search=maison+de+village+Creuse (noter auteur et licence)"
+  ]
+ },
+ "ouverture": [
+  {
+   "temps": "0:00 à 0:04",
+   "image": "La maison aux volets fermés. L'étiquette « AGENCE : 0 € » tombe.",
+   "voix": "Votre maison ne se vend pas ? L'agence ne touche rien."
+  },
+  {
+   "temps": "0:04 à 0:08",
+   "image": "Vraie page 68 : « le professionnel va fixer ses honoraires en internalisant ce risque », surligné.",
+   "voix": "Mais ce risque, elle le compte dans ses tarifs."
+  },
+  {
+   "temps": "0:08 à 0:12",
+   "image": "La même page, en-tête et numéro visibles.",
+   "voix": "C'est l'Autorité de la concurrence qui l'écrit, en 2023."
+  },
+  {
+   "temps": "0:12 à 0:17",
+   "image": "Deux maisons voisines, une clé remise devant la première.",
+   "voix": "En clair : les ventes réussies aident à payer le travail fait pour les autres."
+  },
+  {
+   "temps": "0:17 à 0:21",
+   "image": "« 12 463 € » en grand, « moyenne 2022 » dessous.",
+   "voix": "En 2022, la commission moyenne dépassait les douze mille euros par vente."
+  },
+  {
+   "temps": "0:21 à 0:26",
+   "image": "La maison de village, « 9,5 % en moyenne ». Source en bas.",
+   "voix": "Pour les logements les moins chers, le taux moyen atteignait neuf virgule cinq pour cent."
+  },
+  {
+   "temps": "0:26 à 0:29",
+   "image": "Une grande maison, « 3,8 % en moyenne ».",
+   "voix": "Pour les plus chers, trois virgule huit."
+  },
+  {
+   "temps": "0:29 à 0:34",
+   "image": "Page de la FNAIM, la phrase « l'ensemble du processus » surlignée.",
+   "voix": "Les agences répondent que cette somme couvre tout leur travail, du début à la fin."
+  },
+  {
+   "temps": "0:34 à 0:39",
+   "image": "Une main signe, une autre reçoit une clé.",
+   "voix": "Reste à savoir qui la supporte vraiment : le vendeur, ou l'acheteur ?"
+  },
+  {
+   "temps": "0:39 à 0:45",
+   "image": "Le mandat de vente, gros plan sur la case des honoraires.",
+   "voix": "Et ce que vous pouvez demander, avant de signer, pour en payer moins."
+  }
+ ],
+ "plan": [
+  {
+   "temps": "0:00 à 0:45",
+   "titre": "La maison invendue",
+   "contenu": "La réponse est donnée tout de suite : le risque est compté dans les tarifs. La suite dit qui le supporte, et combien."
+  },
+  {
+   "temps": "0:45 à 2:00",
+   "titre": "Deux ventes, le même jour",
+   "contenu": "Écran coupé, deux clés. À gauche, une maison vendue. À droite, une maison qui attend. Même mandat, même travail de départ : « toujours le même socle de prestations » (p. 68). Une seule sera payée. Réponse de la profession en une phrase : payée seulement si la vente se fait."
+  },
+  {
+   "temps": "2:00 à 3:15",
+   "titre": "La preuve",
+   "contenu": "Page 68, trois phrases surlignées : « effets de péréquation », « ne donnant dès lors lieu à aucune rémunération », « internalisant ce risque ». Traduire aussitôt : il compte ce risque dans son prix. L'avis le dit lui-même, ce n'est pas notre déduction."
+  },
+  {
+   "temps": "3:15 à 4:30",
+   "titre": "Qui supporte le plus gros taux ?",
+   "contenu": "Page 56. Deux chiffres seulement à la voix : 9,5 % et 3,8 %, en moyenne, en 2022, taxe comprise. La courbe passe une fois à l'écran. En euros, c'est l'inverse : 5 190 € contre 26 633 € en moyenne. Dire que les groupes sont faits par prix de vente, pas par taille. Notre déduction, annoncée : un travail de base pèse plus lourd sur un petit prix."
+  },
+  {
+   "temps": "4:30 à 5:45",
+   "titre": "Et si c'était l'acheteur ?",
+   "contenu": "Pages 66 à 68. Soit la commission est cachée dans le prix, « pas visible pour l'acquéreur ». Soit elle lui est transférée. L'avis écrit que le vendeur est alors moins poussé à négocier, « puisqu'il sait qu'il ne les paiera pas ». C'est la partie qui touche aussi ceux qui cherchent un logement."
+  },
+  {
+   "temps": "5:45 à 6:45",
+   "titre": "Les agences s'enrichissent-elles ?",
+   "contenu": "Le vrai soupçon du public. « La majorité des professionnels de l'immobilier ne bénéficient pas d'une rente excessive » (p. 65). Taux de marge : 14 % en France, 35 % en Allemagne, chiffres de 2018 (p. 64). Afficher l'année."
+  },
+  {
+   "temps": "6:45 à 7:45",
+   "titre": "Un point de moins, combien pour vous ?",
+   "contenu": "Le calcul, sur deux ventes."
+  },
+  {
+   "temps": "7:45 à 8:35",
+   "titre": "L'exclusivité, la contrepartie oubliée",
+   "contenu": "Environ 75 % des mandats sont simples (p. 23, 54 et 68). Avec une exclusivité, le risque baisse. L'avis dit que le tarif devrait être moindre « en toute logique », mais que la plupart ne proposent pas de tarif différent. Dire la contrepartie : vous êtes bloqué, trois mois au plus selon l'avis (p. 23)."
+  },
+  {
+   "temps": "8:35 à 9:10",
+   "titre": "La réponse de la profession",
+   "contenu": "Communiqué de la FNAIM et des syndicats. Puis : c'est un avis, il ne condamne personne. Aucune réforme adoptée trouvée à ce jour."
+  },
+  {
+   "temps": "9:10 à 9:30",
+   "titre": "Notre avis, puis la suite",
+   "contenu": "Ce que nous ferions, puis la vidéo suivante, isolée."
+  }
+ ],
+ "suspects": [],
+ "preuve": {
+  "moment": "0:04 (phrase seule), puis 2:00 à 3:15",
+  "phrase_exacte": "tous les mandats n'aboutissant pas à une vente, et ne donnant dès lors lieu à aucune rémunération, le professionnel va fixer ses honoraires en internalisant ce risque",
+  "document": "Autorité de la concurrence, avis 23-A-07 du 2 juin 2023, paragraphe 265",
+  "lien": "https://www.autoritedelaconcurrence.fr/sites/default/files/integral_texts/2023-06/23a07.pdf",
+  "page": "68",
+  "mise_en_scene": "L'étiquette « AGENCE : 0 € » se retourne sur la vraie page 68. Le surligneur suit la voix. Seconde preuve, page 56, pour les deux taux moyens : la phrase « Celui-ci est de 9,5 % pour le premier décile de prix de vente et passe à 3,8 % pour le dernier décile. » « Décile » est traduit une fois : un groupe de 10 % des ventes."
+ },
+ "calcul": {
+  "hypotheses": "Un point de commission négocié, sur deux prix de vente choisis pour l'exemple. Écrire « Notre calcul » à l'écran. L'ancien échange des taux est retiré : il mélangeait des moyennes de groupes et donnait des sommes que personne ne paie.",
+  "profil1": "Un studio vendu 75 000 €",
+  "resultat1": "Un point de moins : 750 €.",
+  "profil2": "Une maison vendue 300 000 €",
+  "resultat2": "Un point de moins : 3 000 €.",
+  "limites": "Rien ne dit qu'une agence acceptera un point de moins. Les prix sont des exemples, pas des moyennes."
+ },
+ "wow": "L'avis emploie le mot « péréquation » : les ventes qui réussissent couvrent aussi le risque de celles qui échouent. Et quand la commission passe à l'acheteur, le vendeur a moins de raisons de la négocier.",
+ "fin": "« Nous, nous demanderions deux tarifs par écrit, un avec exclusivité et un sans, avec la liste de ce qui est compris. » Dernier paragraphe isolé : une phrase pour la vidéo suivante.",
+ "question_epinglee": "Votre maison ou votre appartement : combien de temps pour trouver un acheteur ? (Sans citer d'agence.)",
+ "sources": [
+  {
+   "nom": "Autorité de la concurrence, avis 23-A-07",
+   "lien": "https://www.autoritedelaconcurrence.fr/sites/default/files/integral_texts/2023-06/23a07.pdf",
+   "page": "23, 54, 56, 58, 64 à 68",
+   "sert_a": "Péréquation, taux et montants moyens, bornes des groupes (p. 58), marges, transfert à l'acheteur, exclusivité"
+  },
+  {
+   "nom": "Autorité de la concurrence, communiqué du 7 juin 2023",
+   "lien": "https://www.autoritedelaconcurrence.fr/fr/entityprint/pdf/node/9558",
+   "page": "1",
+   "sert_a": "5,78 % en moyenne, environ 4 % dans l'Union, gain estimé à près de 3 milliards d'euros"
+  },
+  {
+   "nom": "FNAIM et profession, communiqué de juin 2023",
+   "lien": "https://www.fnaim.fr/communiquepresse/1858/10-avis-de-l-autorite-de-la-concurrence-sur-la-situation-concurrentielle-du-marche-de-l-entremise-immobiliere-reaction-de-la-profession.htm",
+   "page": "page web",
+   "sert_a": "Réponse de la profession"
+  },
+  {
+   "nom": "Assemblée nationale, question 10225, réponse du 31 octobre 2023",
+   "lien": "https://questions.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE10225.pdf",
+   "page": "1",
+   "sert_a": "Le Gouvernement dit analyser les recommandations"
+  }
+ ],
+ "droit": {
+  "permis": "« Selon l'Autorité, en 2022, en moyenne ». Les taux et les euros page 56. Dire que l'avis ne sanctionne personne. Citer les métiers en général : agences, réseaux de mandataires, notaires.",
+  "interdit": "« Arnaque », « entente », « vole », « se gave », « les pauvres paient pour les riches ». Citer une enseigne. Dire « 9,5 % » sans « en moyenne » ni l'année dans la voix. Dire que la France est la plus chère d'Europe : l'étude citée p. 55 le dit (5,2 % hors taxe en 2018), mais les données des notaires donnent 4,71 % hors taxe la même année, et Malte est à 5 % (p. 64). Dire seulement « bien au-dessus de la moyenne européenne ». Dire « paie » pour le petit vendeur : dire « supporte » ou « sur la vente ». Parler de petite maison pour un petit prix. Dire que l'exclusivité dure trois mois au plus : c'est le blocage qui est limité.",
+  "reponse_de_la_marque": "Communiqué commun de la profession sur le site de la FNAIM : « Si elle est réglée uniquement au moment où la transaction est réalisée (qu'elle soit réglée par l'acquéreur ou le vendeur), elle vient en réalité couvrir l'ensemble du processus. » Ils rappellent aussi que leurs marges sont « parmi les plus faibles d'Europe ».",
+  "recours": "Sans objet : c'est un avis, pas une décision de sanction."
+ },
+ "images": [
+  "Créateur (5 minutes) : deux clés sur une table sombre, et une maison aux volets fermés, sans numéro, avec accord",
+  "https://www.pexels.com/search/videos/house%20keys/ (remise de clés, mains seulement)",
+  "https://www.pexels.com/search/videos/empty%20house%20room/ (pièce vide)",
+  "https://commons.wikimedia.org/w/index.php?search=maison+village+Creuse (noter auteur et licence)",
+  "Captures à faire ici : avis p. 56, 64, 65, 67, 68, page de la FNAIM"
+ ],
+ "duree": "9:30 environ. Le quartier, le notaire et la hausse des prix sont coupés.",
+ "date_conseillee": "Réserve. Pas de fabrication avant le 23 janvier : les deux spectateurs et le concurrent la placent parmi les derniers sujets. Si elle est reprise : un mardi du printemps 2027, par exemple le 13 avril, avec une recherche d'avis plus récent la veille.",
+ "pari": "Non prouvé : l'intérêt de ceux qui ne vendent pas. Nous parlons aussi aux acheteurs à 4:30 pour l'élargir. Les vidéos sur la commission seule font souvent moins de 5 000 vues ; Brut (128 058) et Tout Compte Fait (112 540) montrent qu'une demande existe chez les gros. Données de 2022, marges de 2018. Miniature non montée.",
+ "critiques": [
+  {
+   "qui": "Spectateur méfiant",
+   "critique": "Seul le titre n° 10 pose une question à laquelle je n'avais jamais pensé.",
+   "reponse": "corrigé",
+   "raison": "C'est le titre final. Il remplace « moins c'est cher, plus le taux grimpe »."
+  },
+  {
+   "qui": "Spectateur pressé",
+   "critique": "Titre n° 4, « la petite maison, le gros pourcentage ».",
+   "reponse": "refusé",
+   "raison": "L'avis classe par prix, pas par taille. Et il dit lui-même que ce titre ne le fait pas cliquer."
+  },
+  {
+   "qui": "Spectateur pressé",
+   "critique": "Mieux : « Vendre un petit logement : 5 190 € pour l'agence ».",
+   "reponse": "refusé",
+   "raison": "Encore « petit logement », et une moyenne lue comme un tarif. Le montant est donné à 3:15."
+  },
+  {
+   "qui": "Concurrent",
+   "critique": "La croyance sur le même taux pour tous n'est pas répandue : échec au test d'entrée.",
+   "reponse": "corrigé",
+   "raison": "Nouvelle croyance : « pas vendu, donc ça ne coûte rien ». Toute la vidéo est rebâtie dessus."
+  },
+  {
+   "qui": "Concurrent",
+   "critique": "La remplacer par Ouigo.",
+   "reponse": "corrigé",
+   "raison": "Mise en réserve, sans fabrication avant le 23 janvier. Le choix de Ouigo revient au stratège."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "Les bornes 75 000 € et 481 700 € viennent de la p. 58.",
+   "reponse": "corrigé",
+   "raison": "Bornes retirées de l'ouverture, source corrigée."
+  },
+  {
+   "qui": "Tribunal des faits et Tribunal du droit",
+   "critique": "« En moyenne, en 2022 » manque au début.",
+   "reponse": "corrigé",
+   "raison": "Dit et affiché avec chaque taux et chaque montant."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "« LA PETITE PAIE PLUS », « petite maison », « dépend de votre maison » : faux critère.",
+   "reponse": "corrigé",
+   "raison": "Titres et miniatures de réserve réécrits."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "« 9,5 % EN MOINS » ressemble à une promotion.",
+   "reponse": "corrigé",
+   "raison": "Supprimé."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "« 75 % de mandats simples » : p. 23, 54 et 68, pas 65.",
+   "reponse": "corrigé",
+   "raison": "Pages corrigées."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "L'exclusivité n'est pas limitée à trois mois, c'est le blocage.",
+   "reponse": "corrigé",
+   "raison": "Dit « bloqué, trois mois au plus »."
+  },
+  {
+   "qui": "Tribunal des faits et Tribunal du droit",
+   "critique": "« Paie » : la commission peut être à la charge de l'acheteur.",
+   "reponse": "corrigé",
+   "raison": "« Supporte », et un chapitre entier sur l'acheteur."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "La marge de 14 % date de 2018.",
+   "reponse": "corrigé",
+   "raison": "L'année est affichée."
+  },
+  {
+   "qui": "Tribunal du droit",
+   "critique": "La péréquation est écrite dans l'avis : le dire.",
+   "reponse": "corrigé",
+   "raison": "C'est devenu la preuve principale."
+  },
+  {
+   "qui": "Tribunal du droit",
+   "critique": "Réponse de la profession avant 2:40.",
+   "reponse": "corrigé",
+   "raison": "Dès 0:29, puis à 0:45 et 8:35."
+  },
+  {
+   "qui": "Tribunal du droit",
+   "critique": "Donner la réponse tôt, sans suspects.",
+   "reponse": "corrigé",
+   "raison": "Réponse à 0:04, liste de suspects vide."
+  },
+  {
+   "qui": "Spectateur pressé",
+   "critique": "Je pars à 0:07 : « moyennes de 2022, page 56 ».",
+   "reponse": "corrigé",
+   "raison": "La page est montrée, plus annoncée. L'Autorité est nommée une fois, car c'est elle qui parle."
+  },
+  {
+   "qui": "Spectateur méfiant",
+   "critique": "5 190 € jusqu'à 75 000 € : je calcule 7 %, pas 9,5 %.",
+   "reponse": "corrigé",
+   "raison": "La borne disparaît. Le prix moyen du groupe n'est pas dans l'avis : nous ne l'inventons pas. L'échange des taux est retiré pour la même raison."
+  },
+  {
+   "qui": "Spectateur pressé et Spectateur méfiant",
+   "critique": "0:28 : phrase bien trop rapide.",
+   "reponse": "corrigé",
+   "raison": "Supprimée. La phrase sur la rente est à 5:45."
+  },
+  {
+   "qui": "Spectateur pressé",
+   "critique": "Le montant de 12 000 € n'apparaît nulle part.",
+   "reponse": "corrigé",
+   "raison": "Il manquait dans la fiche, mais il est exact : 12 463 € en moyenne en 2022 (p. 56). Ajouté à 0:17."
+  },
+  {
+   "qui": "Spectateur pressé",
+   "critique": "« Et c'est l'acheteur qui le paie » : à vérifier, ce serait un angle.",
+   "reponse": "corrigé",
+   "raison": "Vérifié p. 66 à 68, avec la nuance : pas toujours. Chapitre à 4:30."
+  },
+  {
+   "qui": "Spectateur pressé et Spectateur méfiant",
+   "critique": "Ennui à 1:40 et 2:40 : dix marches, puis trois « non ».",
+   "reponse": "corrigé",
+   "raison": "Deux chiffres à la voix, quartier, notaire et hausse coupés."
+  },
+  {
+   "qui": "Spectateur méfiant",
+   "critique": "Miniature : la maquette, « SA PART ».",
+   "reponse": "refusé",
+   "raison": "Avec le titre final, la question porte sur une maison invendue. « AGENCE : 0 € » crée la contradiction, « SA PART » non."
+  },
+  {
+   "qui": "Spectateur pressé",
+   "critique": "Miniature : les tailles inversées.",
+   "reponse": "refusé",
+   "raison": "Elle illustrait l'ancien titre, et l'avis ne parle pas de taille."
+  }
+ ],
+ "spectateur_presse": {
+  "part_a": "0:07 dans l'ancienne ouverture",
+  "pourquoi": "« Page 56 » et des moyennes : il n'a rien à vendre. L'ouverture part maintenant d'une maison, et l'acheteur a son chapitre. Risque restant : le sujet lui-même. Note donnée : 36."
+ },
+ "spectateur_mefiant": {
+  "part_a": "0:11 dans l'ancienne ouverture",
+  "pourquoi": "Le calcul à l'écran semblait faux. Il est retiré. Note donnée : 27, puis 37 avec ce titre."
+ },
+ "concurrent": "« Je vends ma maison : combien l'agence me prend ? » Une vraie vente, un vrai chèque, un visage. Trois jours de travail.",
+ "parade": "Prendre la seule question qu'il ne traitera pas : la maison qui ne se vend pas, page 68, et le transfert à l'acheteur, page 67. Si le créateur connaît quelqu'un qui a gardé son mandat, le montrer sans nom.",
+ "note_finale": {
+  "clic": 13,
+  "demande": 10,
+  "retention": 9,
+  "preuve": 14,
+  "originalite": 7,
+  "duree": 4,
+  "faisabilite": 4,
+  "total": 61,
+  "bareme": "clic /30, demande /20, rétention /15, preuve /15, originalité /10, durée /5, faisabilité /5. Jugement, pas une mesure."
+ },
+ "feu": "vert",
+ "feu_raison": "Vert pour le droit et les faits. Mais en réserve : la demande est la plus faible de nos points."
+}

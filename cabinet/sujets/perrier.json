@@ -1,0 +1,476 @@
+{
+ "id": "perrier",
+ "sujet": "Perrier : les traitements des armoires, interdits sous un nom, permis sous l'autre",
+ "note_enqueteur": 75,
+ "croyance": "Vous croyez que l'eau minérale naturelle arrive telle quelle de la source jusqu'à la bouteille.",
+ "document_dit": "Le document dit que, le 29 novembre 2022, à l'usine Perrier, « Nestlé a montré à ses agents les traitements dissimulés dans des armoires » (Sénat, p. 77). Puis que les mêmes traitements ont été installés, légalement, pour « Maison Perrier » (p. 154).",
+ "titres": [
+  "Deux Perrier, une seule « eau minérale naturelle »",
+  "Interdit dans Perrier, permis dans Maison Perrier : pourquoi ?",
+  "Perrier : ce que les agents ont vu dans les armoires",
+  "Maison Perrier : les trois mots qui manquent sur l'étiquette",
+  "Perrier citron : retournez la bouteille avant de payer",
+  "Même usine, même vert : pourquoi un autre nom ?",
+  "Perrier : pourquoi deux puits ont changé de nom en 2023",
+  "L'eau minérale naturelle a le droit aux bulles, pas à ceci",
+  "Perrier et Maison Perrier : même usine, deux règles",
+  "Vittel, Contrex, Perrier : le filtre qui n'avait rien à faire là",
+  "« Naturelle » : le mot que deux puits Perrier ont perdu",
+  "Perrier : le paragraphe qui a disparu du rapport",
+  "Ce que 77 personnes ont répondu devant deux Perrier",
+  "29 novembre 2022 : une visite dans l'usine Perrier",
+  "Eau en bouteille : lisez la petite ligne sous Perrier"
+ ],
+ "miniatures": [
+  {
+   "nom": "Les deux vertes",
+   "description": "Deux vraies bouteilles d'un litre côte à côte, énormes, presque identiques.",
+   "mots": "LAQUELLE ?"
+  },
+  {
+   "nom": "L'armoire",
+   "description": "Une bouteille Perrier très grande, éclairée en vert dans une armoire métallique ouverte. Une étiquette en carton pend à son goulot. Image montée : cabinet/miniatures/perrier.jpg.",
+   "mots": "« DISSIMULÉS »"
+  },
+  {
+   "nom": "Le mot découpé",
+   "description": "Étiquette en très gros plan, un rectangle vide à la place d'un mot.",
+   "mots": "IL MANQUE UN MOT"
+  },
+  {
+   "nom": "Les deux verres",
+   "description": "Deux grands verres d'eau à bulles, identiques, deux étiquettes en carton différentes.",
+   "mots": "MÊME EAU ?"
+  },
+  {
+   "nom": "Les deux tickets",
+   "description": "Deux bouteilles et leurs vrais tickets, l'une plus chère.",
+   "mots": "0,65 € OU 1,05 €"
+  },
+  {
+   "nom": "Le puits",
+   "description": "Tête de forage en métal dans une garrigue, une bouteille verte géante posée dessus.",
+   "mots": "PUITS DÉCLASSÉ"
+  }
+ ],
+ "titre": "Perrier : ce que les agents ont vu dans les armoires",
+ "miniature": {
+  "description": "Image existante : /home/user/Poutche/cabinet/miniatures/perrier.jpg, 1280 x 720. À gauche, une grande bouteille verte Perrier couverte de gouttes, debout dans un casier métallique vert-gris ouvert, avec une lumière verte derrière elle. À droite, des portes de casiers fermées. Une étiquette en carton crème pend au goulot par une ficelle. Elle porte, en Anton noir, « DISSIMULÉS », avec ses guillemets. Bas à droite libre. Aucun visage, aucune croix, aucun signe de danger. ÉBAUCHE, note du directeur artistique : 7 sur 10, à ne pas publier telle quelle. À refaire avec une bouteille française actuelle (celle-ci porte une étiquette espagnole et date de 2007) et une vraie armoire d'usine plutôt que des casiers. Garder la même mise en page. Les guillemets sont obligatoires : c'est le mot du Sénat, pour des traitements, pas pour des bouteilles. Écrire « Image d'illustration » en tête de description : ce n'est pas l'usine de Vergèze. Garder aussi les crédits des deux photos.",
+  "mots": "« DISSIMULÉS »",
+  "images_a_trouver": [
+   "Photo du créateur : une bouteille Perrier française actuelle, de face, lampe derrière, fond noir",
+   "Armoire métallique ou électrique d'usine, porte ouverte : https://www.pexels.com/search/electrical%20cabinet/",
+   "Pour la vidéo : une bouteille Maison Perrier citron vert achetée le même jour, face et dos, avec le prix daté"
+  ]
+ },
+ "ouverture": [
+  {
+   "temps": "0:00 à 0:04",
+   "image": "Armoire métallique qui s'ouvre, tag « IMAGE D'ILLUSTRATION ». La date : 29 novembre 2022.",
+   "voix": "Novembre 2022, usine Perrier. Nestlé montre à des agents de santé"
+  },
+  {
+   "temps": "0:04 à 0:08",
+   "image": "Vraie page 77 du rapport : « les traitements dissimulés dans des armoires » se surligne.",
+   "voix": "des traitements « dissimulés dans des armoires », écrit le Sénat."
+  },
+  {
+   "temps": "0:08 à 0:12",
+   "image": "Synthèse du rapport, page 2 : « strictement interdites », surligné.",
+   "voix": "Charbon actif et ultraviolets : interdits pour une eau minérale naturelle."
+  },
+  {
+   "temps": "0:12 à 0:17",
+   "image": "Même page : « fait valoir, sans preuve », surligné.",
+   "voix": "Nestlé affirme que la sécurité n'était pas touchée. « Sans preuve », répond le Sénat."
+  },
+  {
+   "temps": "0:17 à 0:22",
+   "image": "Page 154 : « 9 août 2023 » entouré, puis la bouteille Perrier.",
+   "voix": "En août 2023, ces traitements quittent l'eau Perrier vendue en France."
+  },
+  {
+   "temps": "0:22 à 0:27",
+   "image": "Même page : « nouvelle filière de traitement ». La deuxième bouteille entre dans l'image.",
+   "voix": "Quatre mois plus tard, charbon et ultraviolets servent pour une autre bouteille verte."
+  },
+  {
+   "temps": "0:27 à 0:31",
+   "image": "Les deux vraies bouteilles côte à côte, puis « boisson » sur l'étiquette.",
+   "voix": "Maison Perrier. Et là, c'est permis : c'est une boisson."
+  },
+  {
+   "temps": "0:31 à 0:36",
+   "image": "Les deux étiquettes, l'une après l'autre.",
+   "voix": "Perrier garde aujourd'hui son nom, et Maison Perrier est une boisson autorisée."
+  },
+  {
+   "temps": "0:36 à 0:40",
+   "image": "Une main tourne la bouteille citron vert.",
+   "voix": "L'arôme citron change le nom. Il n'explique pas les armoires."
+  },
+  {
+   "temps": "0:40 à 0:45",
+   "image": "Tête de forage dans la garrigue, tag « IMAGE D'ILLUSTRATION ».",
+   "voix": "Alors, qu'avait donc l'eau de ces puits, pour qu'il faille la traiter ?"
+  }
+ ],
+ "plan": [
+  {
+   "temps": "0:00 à 0:45",
+   "titre": "Les armoires",
+   "contenu": "La scène, la réponse de Nestlé, puis le vrai choc : le même traitement, interdit sous un nom, permis sous l'autre. L'objection du citron est traitée avant 0:40."
+  },
+  {
+   "temps": "0:45 à 2:00",
+   "titre": "La visite du 29 novembre 2022",
+   "contenu": "Page 77. Une visite, « et non une inspection » (p. 76). L'entreprise avait elle-même signalé ces traitements au ministère le 31 août 2021. Retrait constaté dans le Gard le 9 août 2023. Dire que c'est Nestlé qui a montré les armoires. Ne nommer personne."
+  },
+  {
+   "temps": "2:00 à 3:00",
+   "titre": "Ce que vaut le mot « naturelle »",
+   "contenu": "Une eau minérale naturelle ne doit pas être désinfectée. C'est ce mot qui justifie, selon le Sénat, un prix de 100 à 400 fois celui de l'eau du robinet (synthèse, p. 1). Un seul exemple parlant : l'eau du robinet, elle, a droit au charbon et aux ultraviolets (p. 56)."
+  },
+  {
+   "temps": "3:00 à 4:30",
+   "titre": "La preuve : page 154",
+   "contenu": "Retournement de l'étiquette. L'arrêté du 22 décembre 2023, surligné dans l'ordre : « déclasse », « retirée du mélange », « Maison Perrier », « avec interdiction d'utiliser la dénomination ». Il vise l'eau de deux forages, pas la marque. Dire « en décembre 2023 », jamais « aujourd'hui »."
+  },
+  {
+   "temps": "4:30 à 5:30",
+   "titre": "Le même traitement, deux règles",
+   "contenu": "Nouvelle installation, ultraviolets et charbon actif, en service fin décembre 2023 sur les deux forages (p. 154). Permis, car c'est une boisson. Exception à dire : ces traitements étaient restés pour les bouteilles exportées aux États-Unis, selon le rapport."
+  },
+  {
+   "temps": "5:30 à 6:20",
+   "titre": "Et le citron ?",
+   "contenu": "Répondre franchement : une eau aromatisée n'est plus une eau minérale naturelle, même si elle en contient (p. 36). Le citron suffit donc pour le nom de la boisson. Mais il n'explique pas que l'eau elle-même ait été déclassée."
+  },
+  {
+   "temps": "6:20 à 7:10",
+   "titre": "Deux bouteilles, deux prix",
+   "contenu": "Le calcul, avec les prix du jour relevés par le créateur."
+  },
+  {
+   "temps": "7:10 à 8:40",
+   "titre": "L'eau des puits",
+   "contenu": "Deux forages, Romaine III et V : « des taux de non-conformité de 23 et 27 % » de janvier à fin mai 2023, selon l'agence sanitaire (p. 151). À l'écran pendant toute la scène : « eau des puits, pas des bouteilles ». Puis la phrase entière de la p. 56 : ces traitements ne sont pas un risque en eux-mêmes, mais leur usage dissimulait une eau dégradée qui, elle, « peut être source d'un risque sanitaire non maîtrisé »."
+  },
+  {
+   "temps": "8:40 à 9:10",
+   "titre": "Le tableau disparu",
+   "contenu": "Page 92 : un tableau de bactéries figure dans le projet, plus dans le rapport présenté. À la place : « conformes plus de 97 % du temps ». Ne pas opposer ce chiffre aux 23 et 27 % : autre période, contrôles internes de l'exploitant."
+  },
+  {
+   "temps": "9:10 à 10:00",
+   "titre": "Où en est-on ?",
+   "contenu": "Perrier garde son nom : le 18 novembre 2025, le juge des référés de Nanterre rejette la demande de retrait, risque « nullement établi » avec l'évidence requise. Enquête en cours à Paris pour tromperie. Aucune condamnation trouvée dans l'affaire Perrier. Dans les Vosges, une convention validée le 10 septembre 2024, avec 2 millions d'euros à payer : elle ne concerne pas Perrier et ne vaut pas reconnaissance de culpabilité."
+  },
+  {
+   "temps": "10:00 à 10:20",
+   "titre": "Notre avis, puis la suite",
+   "contenu": "Une phrase d'avis, puis la vidéo suivante, isolée."
+  }
+ ],
+ "suspects": [
+  {
+   "nom": "L'arôme citron",
+   "pourquoi_on_y_croit": "C'est la différence que l'on lit sur la bouteille. Et il compte vraiment : une boisson aromatisée n'est plus considérée comme une eau minérale naturelle.",
+   "document_qui_ecarte": "Il n'est écarté qu'à moitié. Il n'explique pas le déclassement des deux forages en « eau de boisson » par l'arrêté du 22 décembre 2023.",
+   "lien": "https://www.senat.fr/rap/r24-628-1/r24-628-11.pdf",
+   "page": "36 et 154 (pages 42 et 160 du PDF)"
+  },
+  {
+   "nom": "Une bouteille dangereuse",
+   "pourquoi_on_y_croit": "Le mot « dissimulés » fait peur.",
+   "document_qui_ecarte": "Le juge des référés de Nanterre a estimé, le 18 novembre 2025, qu'un risque sanitaire n'était « nullement » établi avec l'évidence requise. Le Sénat, lui, parle d'un risque « non maîtrisé » lié à l'eau de départ. Donner les deux, sans trancher.",
+   "lien": "https://www.publicsenat.fr/actualites/sante/scandale-des-eaux-en-bouteille-nestle-waters-peut-continuer-a-vendre-perrier-sous-lappellation-eau-minerale-naturelle",
+   "page": "article web ; rapport du Sénat, p. 56"
+  }
+ ],
+ "preuve": {
+  "moment": "0:04 (page 77), puis 3:00 à 4:30 (page 154)",
+  "phrase_exacte": "L’arrêté du 22 décembre 2023 déclasse les forages Romaine III et V en « eau de boisson », retirée du mélange « Source Perrier » et commercialisée sous la désignation commerciale « Maison Perrier », avec interdiction d’utiliser la dénomination « eau minérale naturelle ».",
+  "document": "Sénat, commission d'enquête sur les pratiques des industriels de l'eau en bouteille, rapport n° 628, mai 2025",
+  "lien": "https://www.senat.fr/rap/r24-628-1/r24-628-11.pdf",
+  "page": "154 (page 160 du PDF)",
+  "mise_en_scene": "À 0:04, la page 77 en entier, puis la plongée sur « dissimulés dans des armoires ». À 3:00, l'étiquette se retourne sur la page 154. On surligne dans l'ordre « déclasse », « retirée du mélange », « Maison Perrier », puis « avec interdiction ». La date du 22 décembre 2023 reste affichée."
+ },
+ "calcul": {
+  "hypotheses": "Prix relevés par Que Choisir le 27 mai 2025 : Perrier 0,65 € le litre, Maison Perrier citron vert 1,05 € le litre. Écart : 0,40 € par litre. À remplacer par les prix du créateur, avec la date et le magasin. Forme : deux rangées de bouteilles qui s'allongent, sans ticket de caisse, pour ne pas répéter une autre vidéo. « Notre calcul » à l'écran.",
+  "profil1": "La bouteille du dimanche : 1 litre par semaine, 52 litres par an",
+  "resultat1": "Perrier : 33,80 €. Maison Perrier citron vert : 54,60 €. Écart : 20,80 € par an.",
+  "profil2": "La bouteille de tous les jours : 1 litre par jour, 365 litres par an",
+  "resultat2": "Perrier : 237,25 €. Maison Perrier citron vert : 383,25 €. Écart : 146,00 € par an.",
+  "limites": "Les deux produits ne sont pas identiques : l'un est aromatisé, et l'arôme peut justifier une partie de l'écart. Un seul relevé, d'un seul article. Ne pas dire que la marque fait payer plus cher une eau traitée exprès."
+ },
+ "wow": "Le même traitement, dans la même usine : retiré de l'eau minérale vendue en France en août 2023, installé pour Maison Perrier fin décembre 2023 (p. 154). Interdit quand l'eau s'appelle « minérale naturelle », permis quand elle s'appelle « boisson ».",
+ "fin": "« Nous, nous aimerions que les deux bouteilles se distinguent au premier coup d'œil. La répression des fraudes avait d'ailleurs jugé « peu convaincants » les résultats d'une étude faite sur 77 personnes pour écarter la confusion. » Dernière phrase isolée : la vidéo suivante, selon le calendrier du jour. Attribution : note du 6 octobre 2023, p. 153.",
+ "question_epinglee": "Allez voir dans votre frigo : votre bouteille dit-elle « eau minérale naturelle », « eau de source » ou « boisson » ?",
+ "sources": [
+  {
+   "nom": "Sénat, rapport n° 628, tome I, mai 2025",
+   "lien": "https://www.senat.fr/rap/r24-628-1/r24-628-11.pdf",
+   "page": "36, 56, 76, 77, 92, 145, 151, 153, 154, 164 (page du PDF = page imprimée + 6)",
+   "sert_a": "Armoires, règle, dates, puits, arrêté, rapport modifié, 77 consommateurs, convention des Vosges (p. 145 et 164)"
+  },
+  {
+   "nom": "Sénat, synthèse du rapport",
+   "lien": "https://www.senat.fr/rap/r24-628-1/r24-628-1-syn.pdf",
+   "page": "1 et 2",
+   "sert_a": "« 100 à 400 fois », traitements interdits, « sans preuve »"
+  },
+  {
+   "nom": "Que Choisir, 27 mai 2025",
+   "lien": "https://www.quechoisir.org/actualite-fraude-aux-eaux-minerales-pourquoi-nestle-waters-degaine-la-marque-maison-perrier-n167256/",
+   "page": "article web",
+   "sert_a": "Les deux prix et la comparaison des étiquettes. À citer à l'écran : l'association a déjà fait cette comparaison"
+  },
+  {
+   "nom": "Open Food Facts, Maison Perrier citron vert 1 L",
+   "lien": "https://world.openfoodfacts.org/product/8445291038066",
+   "page": "fiche produit, base remplie par des bénévoles",
+   "sert_a": "Repère pour les ingrédients. À remplacer par la photo du dos de la vraie bouteille"
+  },
+  {
+   "nom": "Public Sénat, 18 novembre 2025",
+   "lien": "https://www.publicsenat.fr/actualites/sante/scandale-des-eaux-en-bouteille-nestle-waters-peut-continuer-a-vendre-perrier-sous-lappellation-eau-minerale-naturelle",
+   "page": "article web",
+   "sert_a": "Référé de Nanterre : Perrier garde l'appellation"
+  },
+  {
+   "nom": "Objectif Gard, communiqué du préfet, décembre 2025",
+   "lien": "https://www.objectifgard.com/actualites/officiel-accord-favorable-du-prefet-du-gard-pour-lexploitation-de-perrier-a-vergeze-157133.php",
+   "page": "article web",
+   "sert_a": "Autorisation des forages Romaine VI et VII, contrôle renforcé de 24 mois"
+  },
+  {
+   "nom": "CB News avec l'AFP, mai 2026",
+   "lien": "https://www.cbnews.fr/node/101042",
+   "page": "article web",
+   "sert_a": "Information judiciaire et perquisitions, réponse de l'entreprise"
+  },
+  {
+   "nom": "Swissinfo, 10 février 2026",
+   "lien": "https://www.swissinfo.ch/fre/nestl%c3%a9-waters%3a-recours-contre-l%27autorisation-de-la-microfiltration/90918640",
+   "page": "article vu en résumé, à rouvrir avant fabrication",
+   "sert_a": "Recours du concurrent Bonneval, menace de saisir le juge, assignation à Nanterre. Nestlé la dit « totalement infondée ». Non utilisé dans la vidéo"
+  },
+  {
+   "nom": "LSA, juillet 2026",
+   "lien": "https://www.lsa-conso.fr/nestle-cede-50-de-son-activite-eau-au-fonds-americain-platinium-equity.466762",
+   "page": "page bloquée, non lue",
+   "sert_a": "Vente annoncée d'une partie de l'activité eaux : NON VÉRIFIÉ, à ne pas affirmer. Chercher le propriétaire de la marque la veille de la sortie"
+  }
+ ],
+ "droit": {
+  "permis": [
+   "« Un arrêté interdit d'utiliser ce nom pour cette eau », avec la date et la page",
+   "« Le Sénat écrit que des traitements étaient dissimulés dans des armoires », toujours attribué",
+   "« Nestlé Waters a reconnu avoir utilisé ces traitements par le passé »",
+   "« Perrier garde aujourd'hui le droit au nom », à dire clairement"
+  ],
+  "interdit": [
+   "« Dangereuse », « contaminée » pour les bouteilles vendues, « condamné », « arnaque », « fausse eau »",
+   "« Perrier est encore traitée au charbon »",
+   "« Maison Perrier est de l'eau du robinet »",
+   "« Interdite » tout court pour Maison Perrier : seul le nom lui est refusé, la boisson est autorisée",
+   "Affirmer que Maison Perrier vient encore aujourd'hui de ces deux forages : le document parle de décembre 2023",
+   "Dire que toute la gamme est pareille : certaines références à jus ont une autre recette",
+   "Présenter comme coupable une personne nommée dans le rapport",
+   "Dire que l'arrêté vise Maison Perrier aujourd'hui : il vise l'eau de deux forages, le 22 décembre 2023",
+   "Dire « personne n'est condamné » sans parler de la convention des Vosges",
+   "Montrer l'armoire d'illustration comme si c'était celle de Vergèze",
+   "Opposer 97 % à 23 et 27 % : deux mesures différentes",
+   "Affirmer que Nestlé a vendu la marque"
+  ],
+  "reponse_de_la_marque": "Selon la synthèse du Sénat, Nestlé Waters « fait valoir, sans preuve, que ces traitements n’ont pas affecté la sécurité alimentaire ni la composition de l’eau ». En mai 2026, la direction a dit « coopérer pleinement avec les autorités concernées » (AFP, CB News).",
+  "recours": "Rien de définitif. Référé de Nanterre favorable à Perrier le 18 novembre 2025. Information judiciaire en cours à Paris pour tromperie, perquisitions en mai 2026. Convention judiciaire validée à Épinal le 10 septembre 2024, 2 millions d'euros, pour les Vosges seulement, sans reconnaissance de culpabilité. À revérifier la veille, avec le propriétaire de la marque."
+ },
+ "images": [
+  "Les deux vraies bouteilles, face et dos, avec le prix daté : photos et courtes vidéos du créateur (indispensable)",
+  "Bulles et verre en gros plan : https://www.pexels.com/search/videos/sparkling%20water/",
+  "Ligne d'embouteillage sans marque : https://www.pexels.com/search/videos/bottling%20plant/",
+  "Armoire électrique ou métallique d'usine : https://www.pexels.com/search/videos/electrical%20cabinet/",
+  "Rayon d'eaux en magasin : https://www.pexels.com/search/videos/bottled%20water%20supermarket/",
+  "Pages 36, 56, 77, 92, 151 et 154 du rapport, page 2 de la synthèse, vraies captures ; article de Que Choisir"
+ ],
+ "duree": "10:20 environ. Couper « Le tableau disparu » si la voix dépasse.",
+ "date_conseillee": "Mardi 1er juin 2027, 18 h, au début des chaleurs. Peut avancer si une décision de justice tombe : la date ferait alors le travail. Relire l'état des procédures et le propriétaire de la marque la veille.",
+ "pari": "Prouvé : la visite, les armoires, l'arrêté et la nouvelle installation sont dans le rapport du Sénat. Probable : une forte demande (Blast 258 410 vues, Les Echos 83 171), mais les vidéos récentes des petites chaînes restent sous 700. Le scandale est connu et les armoires ont déjà été racontées. Pari : que la suite, « permis sous l'autre nom », retienne ceux qui croient connaître l'affaire. The Water Table a déjà montré les deux bouteilles (2 532 vues, 8 mois). Nous n'avons pas regardé les vidéos rivales.",
+ "critiques": [
+  {
+   "qui": "Spectateur méfiant",
+   "critique": "Le meilleur titre est le n° 3, les armoires : une scène, un secret, une marque.",
+   "reponse": "corrigé",
+   "raison": "C'est le titre final."
+  },
+  {
+   "qui": "Spectateur pressé",
+   "critique": "Préférer « Cette bouteille verte n'est pas de l'eau minérale naturelle ».",
+   "reponse": "refusé",
+   "raison": "Le tribunal du droit l'écarte : il vise un produit autorisé. Et le citron répond trop vite."
+  },
+  {
+   "qui": "Spectateur pressé",
+   "critique": "Garder les deux bouteilles, « LAQUELLE ? ».",
+   "reponse": "refusé",
+   "raison": "Désaccord avec le méfiant. L'idée est déjà en ligne chez The Water Table, et la devinette tombe avec le mot citron. Les deux bouteilles restent dans la vidéo, à 0:27."
+  },
+  {
+   "qui": "Spectateur méfiant",
+   "critique": "Écrire « DISSIMULÉS », mot du Sénat, avec les guillemets.",
+   "reponse": "corrigé",
+   "raison": "C'est le texte de la miniature déjà montée."
+  },
+  {
+   "qui": "Concurrent",
+   "critique": "Votre arme est la page 154 : interdit sous un nom, permis sous l'autre. En faire le titre et le début.",
+   "reponse": "corrigé",
+   "raison": "Corrigé en partie : le fait est dit à 0:22 et porte le cœur du plan. Le titre reste sur les armoires, plus simple à comprendre."
+  },
+  {
+   "qui": "Concurrent",
+   "critique": "Miniature : une bouteille avec un mot de l'étiquette découpé.",
+   "reponse": "refusé",
+   "raison": "Nous ne retouchons jamais une vraie étiquette."
+  },
+  {
+   "qui": "Concurrent",
+   "critique": "Sinon, attendre une décision de justice.",
+   "reponse": "corrigé",
+   "raison": "La date de juin peut avancer si une décision tombe."
+  },
+  {
+   "qui": "Spectateur pressé et Spectateur méfiant",
+   "critique": "0:18 : « Du citron ? » fait tomber la surprise.",
+   "reponse": "corrigé",
+   "raison": "L'énigme n'est plus là. L'objection est traitée à 0:36, puis à 5:30."
+  },
+  {
+   "qui": "Spectateur méfiant",
+   "critique": "Les armoires promises à 0:25 arrivent à 5:20.",
+   "reponse": "corrigé",
+   "raison": "Elles ouvrent la vidéo."
+  },
+  {
+   "qui": "Spectateur pressé",
+   "critique": "Ennui à 1:35 : le gaz, puis l'usine.",
+   "reponse": "corrigé",
+   "raison": "Deux fausses pistes supprimées."
+  },
+  {
+   "qui": "Tribunal des faits et Tribunal du droit",
+   "critique": "0:07 : l'arrêté vise l'eau de deux forages en décembre 2023, pas la bouteille d'aujourd'hui.",
+   "reponse": "corrigé",
+   "raison": "La phrase est retirée de l'ouverture. À 3:00, dite au passé et avec sa portée."
+  },
+  {
+   "qui": "Tribunal du droit",
+   "critique": "Dire que Nestlé a montré les armoires elle-même.",
+   "reponse": "corrigé",
+   "raison": "Première phrase de la vidéo."
+  },
+  {
+   "qui": "Tribunal du droit",
+   "critique": "La réponse de Nestlé doit suivre aussitôt.",
+   "reponse": "corrigé",
+   "raison": "À 0:12."
+  },
+  {
+   "qui": "Tribunal du droit",
+   "critique": "Dire avant 0:45 que Perrier garde son nom et que Maison Perrier est autorisée.",
+   "reponse": "corrigé",
+   "raison": "À 0:31."
+  },
+  {
+   "qui": "Tribunal des faits et Tribunal du droit",
+   "critique": "« Personne n'est condamné » cache la convention des Vosges.",
+   "reponse": "corrigé",
+   "raison": "Ajoutée à 9:10 avec le lieu, la somme et « pas de reconnaissance de culpabilité »."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "Référé de Nanterre : risque « nullement établi » avec l'évidence requise.",
+   "reponse": "corrigé",
+   "raison": "Cité avec sa réserve."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "Bonneval : une menace de recours et une assignation, pas trois recours en justice.",
+   "reponse": "corrigé",
+   "raison": "Source corrigée, et point retiré de la vidéo."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "Ne pas opposer 97 % à 23 et 27 %.",
+   "reponse": "corrigé",
+   "raison": "Interdit écrit dans la fiche et dans le plan."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "« Pas de risque » est une phrase coupée.",
+   "reponse": "corrigé",
+   "raison": "La phrase entière de la p. 56 est lue à 7:10."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "Vente des eaux de Nestlé : invérifiable.",
+   "reponse": "corrigé",
+   "raison": "Marqué « non vérifié », retiré de la voix."
+  },
+  {
+   "qui": "Tribunal du droit",
+   "critique": "« Eau des puits, pas des bouteilles » pendant toute la scène.",
+   "reponse": "corrigé",
+   "raison": "Texte fixe prévu à 7:10."
+  },
+  {
+   "qui": "Tribunal du droit",
+   "critique": "Jamais un logo à côté d'un mot de jugement.",
+   "reponse": "refusé",
+   "raison": "« Dissimulés » n'est pas notre jugement : c'est le mot du Sénat, entre guillemets, expliqué dès 0:04. Risque restant : en petit, on peut le lire pour la bouteille. C'est noté dans le feu orange."
+  },
+  {
+   "qui": "Tribunal du droit et Spectateur méfiant",
+   "critique": "L'armoire filmée ailleurs ne doit pas passer pour celle de l'usine.",
+   "reponse": "corrigé",
+   "raison": "Tag dans la vidéo, mention en tête de description. Sur la miniature, le tag serait illisible."
+  },
+  {
+   "qui": "Directeur artistique",
+   "critique": "Bouteille espagnole de 2007 et casiers de vestiaire : 7 sur 10, à ne pas publier.",
+   "reponse": "corrigé",
+   "raison": "Refaire avec une photo du créateur est écrit comme condition."
+  },
+  {
+   "qui": "Tribunal du droit",
+   "critique": "Trop de tickets de caisse et de suspects dans la série.",
+   "reponse": "corrigé",
+   "raison": "Ticket remplacé, plus que deux vraies questions du public."
+  }
+ ],
+ "spectateur_presse": {
+  "part_a": "0:18 dans l'ancienne ouverture",
+  "pourquoi": "« Du citron ? » : la surprise tombait. L'objection passe après la scène forte. Risque restant : le scandale lui paraît usé. Note donnée : 60."
+ },
+ "spectateur_mefiant": {
+  "part_a": "0:18 dans l'ancienne ouverture",
+  "pourquoi": "L'énigme se lisait sur la bouteille. Les armoires sont maintenant à 0:00, comme il le demandait. Note donnée : 48, puis 70 avec ce titre."
+ },
+ "concurrent": "« J'ai fait goûter les deux Perrier » : deux verres, un visage, deux jours de travail. Une chaîne de marques parle aussi déjà des fausses armoires (626 vues en une heure).",
+ "parade": "Ne pas refaire le scandale. Aller vite à la page 154 : le même traitement, interdit puis permis, dans la même usine. Montrer nos propres bouteilles et nos prix datés. Donner la réponse de Nestlé et ce que la justice n'a pas tranché.",
+ "note_finale": {
+  "clic": 20,
+  "demande": 15,
+  "retention": 11,
+  "preuve": 14,
+  "originalite": 5,
+  "duree": 4,
+  "faisabilite": 3,
+  "total": 72,
+  "bareme": "clic /30, demande /20, rétention /15, preuve /15, originalité /10, durée /5, faisabilité /5. Jugement, pas une mesure."
+ },
+ "feu": "orange",
+ "feu_raison": "Fabrication possible après deux photos du créateur (bouteille française, Maison Perrier). Enquête pénale en cours : relire la veille. Miniature actuelle à refaire avant publication."
+}

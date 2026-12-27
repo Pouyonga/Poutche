@@ -1,0 +1,485 @@
+{
+ "id": "renault",
+ "sujet": "Renault : à qui appartient la Clio que l'on loue 200 € par mois, et ce que gagne cette banque",
+ "note_enqueteur": 80,
+ "croyance": "Vous croyez qu'en payant 200 € par mois, vous payez votre voiture.",
+ "document_dit": "L'offre dit que le loueur est Diac, la banque de Renault, et que la voiture se rend. Le total : 9 700 € en 37 mois. Au premier semestre 2026, cette banque pèse 48 % de la marge opérationnelle du groupe.",
+ "titres": [
+  "Clio à 200 € par mois : à qui appartient la voiture ?",
+  "Clio louée 200 € par mois : 9 700 € payés, rien à la fin",
+  "Renault : 48 % de sa marge ne vient pas de l'automobile",
+  "Clio à 200 € par mois : en moyenne, vous en payez 262",
+  "Votre Renault au mois : suivez le trajet de vos 200 €",
+  "Vous louez une Clio : cherchez le nom du propriétaire",
+  "Renault garde 3 € sur 100 € de voitures vendues. Et ailleurs ?",
+  "Louer ou acheter une Clio : tout se joue à 10 200 €",
+  "Clio à 19 900 € ou à 200 € par mois : le vrai écart",
+  "Renault vend des voitures. Sa marge raconte autre chose",
+  "La Clio à 200 € par mois et la phrase écrite en petit",
+  "À qui appartient la Renault garée devant chez vous ?",
+  "Renault : l'activité qui pèse presque autant que les voitures",
+  "Rendre sa Clio après 37 mois : ce que vous avez payé",
+  "Le prix d'une Renault tient en trois mots : montant total dû"
+ ],
+ "miniatures": [
+  {
+   "nom": "La Clio à l'étiquette (GAGNANT)",
+   "description": "Une vraie Clio orange vue de dos, énorme. Une étiquette en carton pend de l'essuie-glace. Image montée : cabinet/miniatures/renault.jpg.",
+   "mots": "PAS À VOUS"
+  },
+  {
+   "nom": "La clé à étiquette",
+   "description": "Une clé de voiture géante avec une étiquette en carton. Très lisible, mais on ne reconnaît pas la marque. Perd en finale.",
+   "mots": "PAS À VOUS"
+  },
+  {
+   "nom": "La Clio pièce de monnaie",
+   "description": "Une Clio posée dans la fente d'une tirelire. Drôle, mais le montage paraît vite faux. Éliminée au 2e tour.",
+   "mots": "200 € OU 9 700 € ?"
+  },
+  {
+   "nom": "Le ticket de caisse géant",
+   "description": "Une Clio miniature sur un ticket de caisse sans fin. Trop de petit texte à 160 pixels. Éliminée au 1er tour.",
+   "mots": "LE VRAI TICKET"
+  },
+  {
+   "nom": "La place vide",
+   "description": "Une place de parking vide avec l'empreinte d'une voiture au sol. Belle idée, mais sans objet connu. Éliminée au 1er tour.",
+   "mots": "37 MOIS APRÈS"
+  },
+  {
+   "nom": "Le volant à prix barré",
+   "description": "Un volant de Clio avec le prix 200 € barré. Le geste ressemble à une promotion, donc on comprend l'inverse. Éliminée au 1er tour.",
+   "mots": "EN VRAI : 262 €"
+  }
+ ],
+ "titre": "Clio à 200 € par mois : à qui appartient la voiture ?",
+ "miniature": {
+  "description": "Image déjà montée : /home/user/Poutche/cabinet/miniatures/renault.jpg. Une vraie Clio orange, trois quarts arrière gauche, remplit presque tout le cadre. Fond de rue sombre et flou. Une étiquette en carton crème pend par une ficelle à l'essuie-glace arrière, et cache la plaque. Dessus, en Anton noir : « PAS À VOUS ». Logo et nom d'origine non modifiés. Aucun visage. Coin bas droit libre. Note de la direction artistique : 8,5 sur 10. Sous le 9 demandé : à améliorer avec une photo de Clio actuelle, ou à faire accepter par le créateur. C'est l'ancienne génération : écrire « image d'illustration » et le crédit CC BY-SA 4.0 de Damian B Oh dans la description.",
+  "mots": "PAS À VOUS",
+  "images_a_trouver": [
+   "Pour dépasser 9 sur 10 : une Clio actuelle de dos, couleur vive, plaque illisible, photo prise par vous dans la rue"
+  ]
+ },
+ "ouverture": [
+  {
+   "temps": "0:00-0:04",
+   "image": "Vraie capture de renault.fr : « à partir de 200€/mois » surligné, dates de l'offre visibles.",
+   "voix": "Cette Renault Clio se loue 200 euros par mois."
+  },
+  {
+   "temps": "0:04-0:08",
+   "image": "Vraies mentions de l'offre, « bailleur Diac S.A. » surligné.",
+   "voix": "Elle n'est pas à vous. Le loueur est une banque."
+  },
+  {
+   "temps": "0:08-0:12",
+   "image": "Vraie page renault.fr, « organisme de financement de Renault Group » surligné.",
+   "voix": "Son nom, Diac, est écrit en bas de l'offre."
+  },
+  {
+   "temps": "0:12-0:16",
+   "image": "Logo du site et page entière, puis clé de voiture sur un comptoir.",
+   "voix": "Et cette banque, c'est celle de Renault."
+  },
+  {
+   "temps": "0:16-0:20",
+   "image": "Main qui rend une clé.",
+   "voix": "Rendre une voiture louée, c'est normal, bien sûr. Regardez plutôt le total."
+  },
+  {
+   "temps": "0:20-0:26",
+   "image": "Addition à l'écran : 2 500 + 36 × 200 = 9 700 €. Texte : « hors assurance, kilomètres en plus et remise en état ».",
+   "voix": "2 500 euros au départ, puis 36 loyers. Total : 9 700 euros."
+  },
+  {
+   "temps": "0:26-0:30",
+   "image": "Vraie page Clio, « 19 900 € » entouré.",
+   "voix": "La même Clio, payée comptant, s'affiche à 19 900 euros."
+  },
+  {
+   "temps": "0:30-0:35",
+   "image": "Deux colonnes : 9 700 € et une clé rendue ; 19 900 € et une clé gardée.",
+   "voix": "D'un côté, une clé rendue. De l'autre, une clé que l'on garde."
+  },
+  {
+   "temps": "0:35-0:40",
+   "image": "Le chiffre 10 200 € apparaît entre les deux colonnes.",
+   "voix": "Tout dépend d'un chiffre : ce que vaudra la voiture dans trois ans."
+  },
+  {
+   "temps": "0:40-0:45",
+   "image": "Vrai communiqué, « €753 million » surligné. Texte : « 753 sur 1 567, premier semestre 2026 ».",
+   "voix": "Et la banque ? 48 % de la marge opérationnelle du groupe, au premier semestre 2026."
+  }
+ ],
+ "plan": [
+  {
+   "temps": "0:00-0:45",
+   "titre": "À qui est cette Clio ?",
+   "contenu": "La réponse tout de suite : à la banque du groupe. Puis les deux totaux."
+  },
+  {
+   "temps": "0:45-1:35",
+   "titre": "Le vrai loyer",
+   "contenu": "9 700 € sur 37 mois : 262 € par mois en moyenne. Compris : garantie et assistance. Non compris : assurance, remise en état, kilomètres en plus. Une phrase : « Renault affiche tout cela dans son offre. »"
+  },
+  {
+   "temps": "1:35-2:50",
+   "titre": "Les deux additions",
+   "contenu": "Louer 9 700 € et rendre, ou payer 19 900 € et garder. Écart : 10 200 €. Si la voiture vaut plus dans 37 mois, acheter a coûté moins cher. Si elle vaut moins, la location a protégé le client."
+  },
+  {
+   "temps": "2:50-3:50",
+   "titre": "Ce que vous louez vraiment",
+   "contenu": "Vous payez surtout la valeur perdue. Le comparateur de Renault le dit : « devenir propriétaire : non ». Expliquer aussi qui y gagne : celui qui veut un coût connu et changer souvent."
+  },
+  {
+   "temps": "3:50-4:50",
+   "titre": "L'usine garde 3 €",
+   "contenu": "Sur 100 € de ventes automobiles : 3 € de marge opérationnelle, 814 millions au premier semestre 2026. L'atelier et Nissan en 20 secondes au plus, à l'écran. Nissan : le zéro vient d'un changement de comptabilité depuis le 30 juin 2025, pas d'une absence de titres."
+  },
+  {
+   "temps": "4:50-5:50",
+   "titre": "La preuve : 753 millions",
+   "contenu": "L'étiquette se retourne sur la vraie page 4. 753 sur 1 567 : 48 %. Dire aussitôt : 40 % sur l'année 2025. Les voitures rapportent encore un peu plus."
+  },
+  {
+   "temps": "5:50-7:00",
+   "titre": "Dans la banque",
+   "contenu": "Comptes 2025, non audités. Pour 100 € de recettes, notre calcul : 39 € d'argent emprunté, 20 € d'autres activités, 9 € de commissions et d'assurance, 11 € de fonctionnement, 3 € d'impayés, 18 € de résultat avant impôt. Dire : 222 millions viennent d'une provision au Royaume-Uni. La banque finance aussi des Nissan et des Mitsubishi. On ne sait pas ce que devient votre loyer précis."
+  },
+  {
+   "temps": "7:00-7:50",
+   "titre": "Lire une offre en 30 secondes",
+   "contenu": "Trois lignes à trouver sur la vraie page : premier loyer, total, retour. Pour chacune, le doigt suit la capture."
+  },
+  {
+   "temps": "7:50-8:20",
+   "titre": "Notre avis et la fin",
+   "contenu": "Louer n'est pas une erreur. Comparer deux voitures par leur seul loyer, si. Question, puis vidéo suivante en une phrase isolée."
+  }
+ ],
+ "suspects": [
+  {
+   "nom": "La vente des voitures",
+   "pourquoi_on_y_croit": "C'est le métier de Renault, et le groupe a vendu plus de 2,3 millions de véhicules en 2025.",
+   "document_qui_ecarte": "« Automotive operating margin stood at €814 million […] It represented 3.0% of Automotive revenue. » Les voitures rapportent encore un peu plus que la banque. Mais elles n'expliquent que 52 % de la marge. Chiffres du premier semestre 2026.",
+   "lien": "https://ml-eu.globenewswire.com/Resource/Download/f29d32dc-2b01-42c6-bb48-c5c981e0b79c",
+   "page": "4"
+  },
+  {
+   "nom": "L'atelier et les pièces",
+   "pourquoi_on_y_croit": "On pense que la marge se refait sur les réparations.",
+   "document_qui_ecarte": "« “Others” effect stood at +€44 million thanks to the strong performance of the aftersales business. » L'après-vente progresse, mais elle est déjà dans les 814 millions. Son total n'est pas isolé dans ce document.",
+   "lien": "https://ml-eu.globenewswire.com/Resource/Download/f29d32dc-2b01-42c6-bb48-c5c981e0b79c",
+   "page": "4",
+   "usage": "20 secondes au total pour l'atelier et Nissan. Pas de chapitre."
+  },
+  {
+   "nom": "Nissan, l'allié japonais",
+   "pourquoi_on_y_croit": "Renault détient depuis longtemps une part de Nissan.",
+   "document_qui_ecarte": "« The contribution of associated companies amounted to €0 million compared to -€2,322 million in 2025 H1 which included -€2,331 million of Nissan's negative contribution. » Attention : ce zéro vient surtout d'un changement de comptabilité depuis le 30 juin 2025. Renault détient toujours des titres Nissan.",
+   "lien": "https://ml-eu.globenewswire.com/Resource/Download/f29d32dc-2b01-42c6-bb48-c5c981e0b79c",
+   "page": "4",
+   "usage": "20 secondes au total pour l'atelier et Nissan. Pas de chapitre."
+  }
+ ],
+ "preuve": {
+  "moment": "4:50 à 5:50, moment « La preuve ».",
+  "phrase_exacte": "The contribution of Mobilize Financial Services (Sales Financing) to the Group's operating margin reached €753 million, up €85 million versus 2025 H1",
+  "document": "Renault Group, communiqué des résultats du premier semestre 2026, 29 juillet 2026, version anglaise",
+  "lien": "https://ml-eu.globenewswire.com/Resource/Download/f29d32dc-2b01-42c6-bb48-c5c981e0b79c",
+  "page": "4",
+  "mise_en_scene": "Étiquette « 200 € par mois » sur la Clio. La musique s'arrête 0,8 seconde, l'étiquette se retourne sur la vraie page 4. On surligne 814, puis 753, puis 1 567. Rien n'est masqué. Une vraie photo de Clio est coupée en deux tranches exactes : 52 et 48 %. Texte : « marge opérationnelle, premier semestre 2026 ; 40 % sur l'année 2025 »."
+ },
+ "calcul": {
+  "hypotheses": "Clio Evolution TCe 115, sans option. Offre renault.fr du 15/12/2026 au 04/01/2027 : 2 500 €, puis 36 loyers de 200 €, 30 000 km maximum. Prix comptant affiché le 27/12/2026 : 19 900 €. Aucun frais au retour. Présenté en deux colonnes posées sur la voiture.",
+  "profil1": "Je loue et je rends : 2 500 € + 36 × 200 €.",
+  "resultat1": "9 700 € en 37 mois, soit 262 € par mois en moyenne, hors assurance, remise en état et kilomètres en plus. Aucune voiture à la fin.",
+  "profil2": "Je paie et je garde : 19 900 € le premier jour.",
+  "resultat2": "10 200 € de plus que la location, mais une voiture de 37 mois à vendre ou à garder. Si elle vaut plus de 10 200 € ce jour-là, acheter a coûté moins cher.",
+  "limites": "Notre calcul. Nous ne savons pas combien vaudra cette Clio dans trois ans. Tout le monde n'a pas 19 900 €. La location comprend ici une garantie et une assistance de 37 mois. Le résultat change avec les kilomètres et l'état de la voiture. L'offre sera finie à la diffusion : garder la date à l'écran."
+ },
+ "wow": "Sur 100 € de voitures vendues, Renault garde 3 € de marge opérationnelle. Et sur 100 € de marge opérationnelle du groupe, 48 € viennent de sa banque, au premier semestre 2026. C'est elle qui loue la Clio.",
+ "fin": "« Louer peut être un bon choix. Mais 200 euros par mois, ce n'est pas le prix d'une Clio. C'est le prix de 37 mois. » Puis la vidéo suivante, en une phrase isolée, à vérifier dans le calendrier.",
+ "question_epinglee": "Votre voiture : achetée, à crédit, ou louée au mois ? Et combien par mois ?",
+ "sources": [
+  {
+   "nom": "Renault, offre Clio",
+   "lien": "https://www.renault.fr/vehicules-hybrides/nouvelle-clio/offre-clio.html",
+   "page": "page web, mentions (1) et (2), lue le 27/12/2026",
+   "sert_a": "200 €, 2 500 €, 37 mois, bailleur Diac, retour du véhicule"
+  },
+  {
+   "nom": "Renault, page Clio",
+   "lien": "https://www.renault.fr/vehicules-hybrides/nouvelle-clio.html",
+   "page": "page web, version Evolution, lue le 27/12/2026",
+   "sert_a": "19 900 € au comptant"
+  },
+  {
+   "nom": "Renault, comparateur de financement",
+   "lien": "https://www.renault.fr/financement-vehicule-neuf/comparateur.html",
+   "page": "page web, lue le 27/12/2026",
+   "sert_a": "« devenir propriétaire : non »"
+  },
+  {
+   "nom": "Renault, page Mobilize Financial Services",
+   "lien": "https://www.renault.fr/mobilize-financial-services.html",
+   "page": "page web, lue le 27/12/2026",
+   "sert_a": "« organisme de financement de Renault Group », ex-DIAC"
+  },
+  {
+   "nom": "Renault Group, résultats du premier semestre 2026",
+   "lien": "https://ml-eu.globenewswire.com/Resource/Download/f29d32dc-2b01-42c6-bb48-c5c981e0b79c",
+   "page": "1 à 4",
+   "sert_a": "1 567, 814 et 753 millions, 3,0 %, Nissan"
+  },
+  {
+   "nom": "Renault Group, résultats annuels 2025",
+   "lien": "https://ml-eu.globenewswire.com/Resource/Download/38c99483-14d9-4f63-92d3-a453137fd0f0",
+   "page": "1, 2, 4, 5",
+   "sert_a": "Même constat sur un an : 1 468 sur 3 632 millions, soit 40 % ; réponse de Renault ; perte nette de 10,9 milliards"
+  },
+  {
+   "nom": "Mobilize Financial Services, comptes 2025",
+   "lien": "https://echanges.dila.gouv.fr/OPENDATA/AMF/MKW/2026/02/FCMKW115808_20260220.pdf",
+   "page": "PDF p. 3, compte de résultat, marqué « unaudited »",
+   "sert_a": "Où partent 100 € de recettes de la banque. Recettes additionnées par nous : 4 177 + 862 + 18 + 458 + 1 399 = 6 914 millions. Résultat d'exploitation : 1 233 millions, soit 18 €"
+  },
+  {
+   "nom": "Mobilize Financial Services, communiqué annuel 2025",
+   "lien": "https://echanges.dila.gouv.fr/OPENDATA/AMF/MKW/2026/02/FCMKW115779_20260220.pdf",
+   "page": "1 à 5",
+   "sert_a": "41,1 % des ventes financées, 35 pays, Nissan et Mitsubishi"
+  }
+ ],
+ "droit": {
+  "permis": [
+   "« 48 % de la marge opérationnelle du groupe au premier semestre 2026, 40 % sur l'année 2025 », avec le calcul à l'écran",
+   "« Dans cette offre, la voiture se rend »",
+   "« Les voitures rapportent encore un peu plus que la banque »",
+   "« Le loueur est Diac, la banque de Renault »"
+  ],
+  "interdit": [
+   "« bénéfice » à la place de « marge opérationnelle » : le groupe a fini 2025 en perte nette, à cause de Nissan",
+   "« la banque gagne plus que les voitures »",
+   "« voici ce que Renault gagne sur votre crédit » : le chiffre est mondial, avant impôt, et comprend des assurances et d'autres marques",
+   "« piège », « arnaque », « caché » : tout est écrit dans l'offre et les comptes",
+   "Attribuer à Renault l'exemple Dacia du dossier : son bailleur est Cofica Bail, pas la banque de Renault",
+   "Masquer une ligne ou flouter un nom : rien n'est caché dans les documents",
+   "« Diac garde vos 9 700 € »"
+  ],
+  "reponse_de_la_marque": "Renault le dit ouvertement : ses offres de financement sont un « levier clé de la stratégie marketing du Groupe » (résultats 2025, p. 5). Son directeur général parle d'un avantage qui distingue le groupe (« a key competitive advantage », premier semestre 2026, p. 2).",
+  "recours": "Aucune faute reprochée, donc aucun recours à annoncer. Ne pas parler de délai de rétractation sans relire le contrat de location simple."
+ },
+ "images": [
+  "Clio actuelle, avant et arrière, parking ou rue : photo prise par vous, ou Wikimedia Commons (licence à lire)",
+  "Chaîne de montage automobile : https://www.pexels.com/search/videos/car%20factory/",
+  "Remise de clés, mains seulement : https://www.pexels.com/search/videos/car%20keys/",
+  "Pont élévateur et atelier : https://www.pexels.com/search/videos/car%20repair%20shop/",
+  "Billets passés de main en main, gros plan : https://www.pexels.com/search/videos/euro%20banknotes/"
+ ],
+ "duree": "8:20",
+ "date_conseillee": "Vendredi 12 février 2027, 18 h, à la place d'IKEA, à décaler. Avant les résultats annuels (l'an dernier : 19 février). Le 5 janvier : relever la nouvelle offre, garder les deux captures datées et refaire le total. Si le loyer change, changer le montant du titre. Vidéo prête avant le 23 janvier.",
+ "pari": "1. Le clic : la demande est forte (ElecTruc 100 939 vues en un mois), mais le terrain est très occupé et la banque de Renault seule a fait 370 vues. 2. Le mot « Clio à 200 € » reste proche d'ElecTruc : le total ne figure plus ni dans le titre ni dans la miniature. 3. Les comptes sont mondiaux : on ne sait pas ce que devient votre loyer. 4. Groupe en 2026, banque en 2025. 5. L'offre finit le 4 janvier. Relu le 27/12/2026 : 200 €, 2 500 €, 19 900 €.",
+ "critiques": [
+  {
+   "qui": "spectateur_presse",
+   "critique": "« QUI ENCAISSE ? » ne me dit rien. Mettre « PAS À VOUS ».",
+   "reponse": "corrigé",
+   "raison": "C'est le texte de la miniature montée."
+  },
+  {
+   "qui": "spectateur_presse",
+   "critique": "Garder le titre « 9 700 € payés, zéro voiture à la fin ».",
+   "reponse": "refusé",
+   "raison": "Une vidéo à 100 939 vues montre déjà une Clio, 200 € et 9 692 €. On croirait à une copie. Deux juges sur trois demandent de le quitter."
+  },
+  {
+   "qui": "spectateur_presse",
+   "critique": "Départ à 0:12 : on quitte ma Clio pour la marge du groupe.",
+   "reponse": "corrigé",
+   "raison": "La marge n'arrive qu'à 0:40."
+  },
+  {
+   "qui": "spectateur_presse et spectateur_mefiant",
+   "critique": "« Pas tout de suite », le trait noir : on joue avec moi.",
+   "reponse": "corrigé",
+   "raison": "Trait noir, flou et teasers supprimés. La réponse est donnée à 0:04."
+  },
+  {
+   "qui": "spectateur_presse",
+   "critique": "Phrase trop longue à 0:08.",
+   "reponse": "corrigé",
+   "raison": "Coupée. Seule la dernière phrase est dense : enregistrer à part et l'écouter."
+  },
+  {
+   "qui": "spectateur_presse",
+   "critique": "Monter les deux additions à 1:35.",
+   "reponse": "corrigé",
+   "raison": "C'est fait."
+  },
+  {
+   "qui": "spectateur_presse",
+   "critique": "Couper le Japon et l'atelier.",
+   "reponse": "corrigé",
+   "raison": "20 secondes en tout, à l'écran."
+  },
+  {
+   "qui": "spectateur_presse",
+   "critique": "Rendre une location n'est pas un scandale : dites-le.",
+   "reponse": "corrigé",
+   "raison": "Dit à 0:16."
+  },
+  {
+   "qui": "spectateur_mefiant",
+   "critique": "Le titre n° 1 est presque un double d'ElecTruc.",
+   "reponse": "corrigé",
+   "raison": "Total retiré du titre et absent de la miniature."
+  },
+  {
+   "qui": "spectateur_mefiant",
+   "critique": "Prendre « À qui appartient la Renault garée devant chez vous ? ».",
+   "reponse": "refusé",
+   "raison": "Refus partiel. La question est gardée, mais « garée devant chez vous » est vague : une voiture peut être payée. « Clio à 200 € par mois » dit de quoi l'on parle."
+  },
+  {
+   "qui": "spectateur_mefiant",
+   "critique": "Prendre la clé à étiquette, avec « À QUI ? ».",
+   "reponse": "refusé",
+   "raison": "Une vraie Clio montée se reconnaît plus vite qu'une clé. « À QUI ? » répéterait le titre."
+  },
+  {
+   "qui": "spectateur_mefiant",
+   "critique": "« La banque » n'est pas une réponse surprenante.",
+   "reponse": "corrigé",
+   "raison": "Elle n'est plus l'énigme. La vidéo tient sur la comparaison et les 48 %."
+  },
+  {
+   "qui": "spectateur_mefiant",
+   "critique": "22 700 € financés : la même voiture ?",
+   "reponse": "corrigé",
+   "raison": "Nous ne pouvons pas l'affirmer. Chapitre retiré."
+  },
+  {
+   "qui": "spectateur_mefiant",
+   "critique": "Fin « une seule question » vue partout.",
+   "reponse": "corrigé",
+   "raison": "Nouvelle phrase de fin."
+  },
+  {
+   "qui": "tribunal_faits",
+   "critique": "Ajouter « au premier semestre 2026 » ; 40 % sur 2025.",
+   "reponse": "corrigé",
+   "raison": "La période est dans la voix de l'ouverture, les 40 % à 4:50."
+  },
+  {
+   "qui": "tribunal_faits",
+   "critique": "Nissan à zéro vient d'un changement comptable.",
+   "reponse": "corrigé",
+   "raison": "Phrase relue dans le document et expliquée."
+  },
+  {
+   "qui": "tribunal_faits",
+   "critique": "Total : hors assurance, kilomètres et remise en état.",
+   "reponse": "corrigé",
+   "raison": "Écrit à l'écran à 0:20 et dit à 0:45."
+  },
+  {
+   "qui": "tribunal_faits",
+   "critique": "Comptes de la banque non audités, 222 millions de provision.",
+   "reponse": "corrigé",
+   "raison": "Les deux mentions sont dans le plan."
+  },
+  {
+   "qui": "tribunal_faits et tribunal_droit",
+   "critique": "L'offre finit le 4 janvier.",
+   "reponse": "corrigé",
+   "raison": "Relevé prévu le 5 janvier, deux captures gardées."
+  },
+  {
+   "qui": "tribunal_droit",
+   "critique": "Le mot « location » manque dans le titre.",
+   "reponse": "refusé",
+   "raison": "Le titre ne dit plus « zéro voiture ». La question et « par mois » suffisent, et la première phrase dit « se loue »."
+  },
+  {
+   "qui": "tribunal_droit",
+   "critique": "Première phrase : « se loue ». Marge « opérationnelle ».",
+   "reponse": "corrigé",
+   "raison": "Les deux mots sont dans la voix. Les 2 500 € sont dits à 0:20."
+  },
+  {
+   "qui": "tribunal_droit",
+   "critique": "Le trait noir laisse croire que Renault cache la ligne.",
+   "reponse": "corrigé",
+   "raison": "Plus rien n'est masqué."
+  },
+  {
+   "qui": "tribunal_droit",
+   "critique": "Dire vers 1:35 que Renault affiche tout dans son offre.",
+   "reponse": "corrigé",
+   "raison": "Dit avant 1:35."
+  },
+  {
+   "qui": "tribunal_droit",
+   "critique": "Trop de tickets, de suspects et de deux profils.",
+   "reponse": "corrigé",
+   "raison": "Le ticket et la chasse aux suspects disparaissent. Les deux colonnes restent : c'est le cœur du sujet."
+  },
+  {
+   "qui": "tribunal_concurrent",
+   "critique": "Défense 3/10 : déjà fait par morceaux.",
+   "reponse": "corrigé",
+   "raison": "Réponse immédiate et comparaison à nous. L'originalité est notée bas."
+  },
+  {
+   "qui": "tribunal_concurrent",
+   "critique": "Titre « À qui appartient la Renault que vous payez 200 € par mois ? ».",
+   "reponse": "corrigé",
+   "raison": "Même idée, plus court, avec « Clio » au début."
+  },
+  {
+   "qui": "tribunal_concurrent",
+   "critique": "Prendre la clé en miniature.",
+   "reponse": "refusé",
+   "raison": "La miniature avec la vraie voiture existe et se lit mieux. Les mots proposés sont gardés."
+  },
+  {
+   "qui": "tribunal_concurrent",
+   "critique": "Couper l'atelier et Nissan, ouvrir sur le nom écrit en bas.",
+   "reponse": "corrigé",
+   "raison": "Nom montré à 0:04."
+  },
+  {
+   "qui": "direction_artistique",
+   "critique": "Miniature à 8,5 sur 10, à ne pas publier telle quelle.",
+   "reponse": "refusé",
+   "raison": "Pas corrigeable ici : il faut une photo de Clio actuelle prise par le créateur. Demande écrite dans la fiche."
+  }
+ ],
+ "spectateur_presse": {
+  "part_a": "3:50",
+  "pourquoi": "J'ai la réponse et la comparaison. L'usine et la banque parlent moins de moi. Simulation, pas une mesure."
+ },
+ "spectateur_mefiant": {
+  "part_a": "5:50",
+  "pourquoi": "Le détail des comptes de la banque est long, et je me doutais déjà de la banque. Simulation, pas une mesure."
+ },
+ "concurrent": "Il montre son propre contrat, refait le calcul que le vendeur évite, et profite d'ElecTruc, déjà vu 100 939 fois.",
+ "parade": "Répondre à 0:04, montrer le nom du loueur dans la vraie offre, puis relier la petite ligne aux 753 millions du groupe. Les deux additions avec le point d'équilibre à 10 200 € sont à nous.",
+ "note_finale": {
+  "clic/30": 21,
+  "demande/20": 17,
+  "rétention/15": 11,
+  "preuve/15": 13,
+  "originalité/10": 4,
+  "durée/5": 4,
+  "faisabilité/5": 5,
+  "total": 75,
+  "pourquoi": "Clic et originalité baissés : terrain occupé, vidéo presque identique déjà vue 100 939 fois. Miniature réelle à 8,5 sur 10. Jugement, pas une mesure."
+ },
+ "feu": "orange",
+ "feu_raison": "Droit et faits réparés. Orange jusqu'au relevé de la nouvelle offre le 5 janvier. Ensuite vert, si la miniature atteint 9 ou si le créateur accepte 8,5."
+}

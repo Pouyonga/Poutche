@@ -1,0 +1,478 @@
+{
+ "id": "takata",
+ "sujet": "Airbags Takata : l'accord d'indemnisation Citroën, DS et Opel, ce qu'il faut préparer et ce qui vaut zéro",
+ "note_enqueteur": 82,
+ "croyance": "Vous croyez que l'argent arrivera tout seul.",
+ "document_dit": "Le site officiel de l'accord dit que « L'éligibilité et les montants ne sont pas automatiques ». Il faut demander entre le 27 janvier et le 25 juillet 2027. Et les 15 premiers jours d'immobilisation ne sont pas indemnisés.",
+ "titres": [
+  "Airbag Takata : l'argent ne viendra pas tout seul",
+  "Airbag Takata : 1 820 € pour une C3, 145 € pour l'autre",
+  "Airbag Takata : voiture bloquée 15 jours, indemnité zéro",
+  "Votre C3 est restée au garage : ce que vous pouvez réclamer",
+  "Vous avez vendu votre C3 rappelée ? Lisez cet accord",
+  "Stop Drive : la date qui change tout votre dossier",
+  "Airbag Takata : ce que l'accord Stellantis ne paie pas",
+  "DS3, C3, Astra : six mois pour réclamer votre argent",
+  "197 jours sans voiture : combien vaut l'attente d'une C3 ?",
+  "C3 rappelée : votre indemnité ne démarre qu'au 16e jour",
+  "Airbag Takata : la peur est exclue de cet accord",
+  "Stop Drive : gardez la facture de votre voiture de location",
+  "Après le 25 juillet 2027, cet accord ne prendra plus personne",
+  "Plus d'un million de voitures arrêtées : qui peut réclamer ?",
+  "L'airbag Takata a bloqué votre auto : que vaut un jour perdu ?"
+ ],
+ "miniatures": [
+  {
+   "nom": "Le volant et les billets (GAGNANT)",
+   "description": "Un volant énorme, vu de face. Trois billets sortent du centre, à la place de l'airbag. Image sobre, pas un gros lot.",
+   "mots": "QUI Y A DROIT ?"
+  },
+  {
+   "nom": "La C3 sous la bâche",
+   "description": "Une petite voiture sous une bâche poussiéreuse, sur une place de parking. On sent l'attente. Mais la voiture n'est plus reconnaissable. Perd en finale.",
+   "mots": "197 JOURS"
+  },
+  {
+   "nom": "Les deux C3",
+   "description": "Deux C3 de même couleur, face à face, une étiquette de prix chacune. Très clair, mais répète les montants du titre et fait deux sujets. Éliminée au 2e tour.",
+   "mots": "LA MÊME ?"
+  },
+  {
+   "nom": "La clé qui prend la poussière",
+   "description": "Une clé de voiture en très gros plan, sous une toile d'araignée. Beau, mais ne dit ni airbag ni argent. Éliminée au 1er tour.",
+   "mots": "6 MOIS SANS"
+  },
+  {
+   "nom": "Le calendrier du tableau de bord",
+   "description": "Un tableau de bord vu du siège conducteur, avec un calendrier punaisé sur le volant. Trop de petits détails à 160 pixels. Éliminée au 1er tour.",
+   "mots": "AVANT LE 25/07"
+  },
+  {
+   "nom": "Le ticket de garage",
+   "description": "Une facture de garage géante froissée, avec un zéro en rouge sur les 15 premiers jours. C'est du papier, donc peu attirant. Éliminée au 1er tour.",
+   "mots": "15 JOURS : 0 €"
+  }
+ ],
+ "titre": "Airbag Takata : l'argent ne viendra pas tout seul",
+ "miniature": {
+  "description": "Format 1280 x 720. Volant noir de face, très gros plan, dans les deux tiers droits, un peu coupé en haut. Au centre, à la place de l'airbag, trois billets de 20 et 50 euros en biais, coupés par le cadre. Pas de pluie de billets : il y a eu des morts. À gauche, une étiquette en carton #FFFAF0, police Anton noire, sur deux lignes : « QUI Y A » puis « DROIT ? ». Une ficelle la relie au volant. L'étiquette ne touche pas les billets. Fond gris anthracite d'habitacle. Coin bas droit libre. Aucun logo Stellantis, Citroën ou Que Choisir, aucun visage, aucune trace d'accident. Pas encore montée : à noter sur l'image finie, 9 sur 10 au minimum.",
+  "mots": "QUI Y A DROIT ?",
+  "images_a_trouver": [
+   "Un volant noir de face, moyeu nu ou sans logo visible, ou photo prise par vous, moteur coupé, à 40 cm",
+   "Trois billets de 20 et 50 euros en biais : photo prise par vous, ou licence libre"
+  ]
+ },
+ "ouverture": [
+  {
+   "temps": "0:00-0:04",
+   "image": "Tableau de bord, contact coupé, puis une C3 garée. Texte : « Airbag Takata ».",
+   "voix": "Airbag Takata : votre Citroën est restée bloquée ?"
+  },
+  {
+   "temps": "0:04-0:07",
+   "image": "Vraie capture de rappel.stellantis.com, phrase « L'éligibilité et les montants ne sont pas automatiques » surlignée.",
+   "voix": "L'argent ne viendra pas tout seul."
+  },
+  {
+   "temps": "0:07-0:11",
+   "image": "Même page, l'adresse du site officiel visible.",
+   "voix": "C'est écrit noir sur blanc, sur le site de l'accord."
+  },
+  {
+   "temps": "0:11-0:16",
+   "image": "Même page, « 27 janvier 2027 » et « 25 juillet 2027 inclus » surlignés.",
+   "voix": "Il faudra le demander en ligne, du 27 janvier au 25 juillet 2027."
+  },
+  {
+   "temps": "0:16-0:21",
+   "image": "Trois voitures garées, plaques illisibles : C3, DS3, Opel Astra.",
+   "voix": "Citroën, DS, Opel : plus d'un million de voitures ont été arrêtées."
+  },
+  {
+   "temps": "0:21-0:24",
+   "image": "Main qui envoie un message sur un téléphone, écran flou.",
+   "voix": "Pas la vôtre ? C'est peut-être celle d'un proche."
+  },
+  {
+   "temps": "0:24-0:30",
+   "image": "Deux C3 du même modèle. Texte : « exemple calculé avec le barème et l'attente médiane de l'accord ». Les montants tombent.",
+   "voix": "Prenez deux C3 du même modèle. Dans notre calcul, l'une donne 1 820 euros. L'autre, 145."
+  },
+  {
+   "temps": "0:30-0:35",
+   "image": "Deux frises de jours : sud, 197 ; nord, 30.",
+   "voix": "La première a attendu 197 jours. La seconde, 30."
+  },
+  {
+   "temps": "0:35-0:40",
+   "image": "Vraie page des questions-réponses, « Les 15 premiers jours ne sont pas indemnisés » surligné. Quinze cases passent au gris.",
+   "voix": "Et les quinze premiers jours d'immobilisation ? Zéro euro, pour les deux."
+  },
+  {
+   "temps": "0:40-0:45",
+   "image": "Pochette vide posée sur une table, première feuille : la carte grise.",
+   "voix": "Voici qui peut faire la demande, et tous les papiers à préparer ce soir."
+  }
+ ],
+ "plan": [
+  {
+   "temps": "0:00-0:45",
+   "titre": "Rien d'automatique",
+   "contenu": "Le fait du titre à 0:04, les dates, l'écart expliqué tout de suite, puis les 15 jours à zéro."
+  },
+  {
+   "temps": "0:45-1:30",
+   "titre": "Qui peut demander ?",
+   "contenu": "Modèles officiels, selon versions : C3, C4, C-Zero, DS3, DS4, DS5, Opel Astra, Cascada, Meriva, Mokka, Signum, Vectra, Zafira. Voiture immatriculée en France, arrêtée par un « Stop Drive », réparée entre le 1er juin 2023 et le 31 août 2026. Propriétaire ou locataire (LOA, LLD) le jour de la demande de rendez-vous. Même vendue depuis. Dire aussi : airbag pas encore changé, vérifiez votre voiture dès maintenant."
+  },
+  {
+   "temps": "1:30-3:00",
+   "titre": "Les papiers, un par un",
+   "contenu": "Pièce d'identité, carte grise, justificatif de domicile de moins de 3 mois, preuve de la première demande de rendez-vous. Factures de location et preuve de paiement : remboursées dès le premier jour, même catégorie ou proche. Assurance : dès le 16e jour, part au tiers. Remorquage et transports : sur justificatifs. Batterie : longue immobilisation, les deux textes diffèrent (« excède 60 jours » ou « au moins 60 »). Aucune démarche possible avant le 27 janvier : méfiance si l'on vous appelle."
+  },
+  {
+   "temps": "3:00-4:00",
+   "titre": "La preuve : les 15 jours à zéro",
+   "contenu": "Page 5 des questions-réponses, puis page 13 de l'accord. Donner la raison écrite : c'est le délai de garage jugé classique. Préciser : cela vaut pour l'immobilisation et l'assurance, pas pour la location."
+  },
+  {
+   "temps": "4:00-5:10",
+   "titre": "Les deux C3, jour par jour",
+   "contenu": "Une réparée dans le sud, l'autre dans le nord, deux campagnes, deux attentes. Le calcul en deux frises. Puis la règle : le compteur part de la première demande de rendez-vous, pas de la lettre."
+  },
+  {
+   "temps": "5:10-5:35",
+   "titre": "Ce que Stellantis répond, et l'enquête",
+   "contenu": "Phrase obligatoire : « Une enquête pénale est en cours à Paris. Stellantis coopère, estime avoir respecté la loi, et est présumé innocent. » Puis : le groupe « conteste fermement » tout retard dans ses rappels."
+  },
+  {
+   "temps": "5:35-7:15",
+   "titre": "Comment on en est arrivé là",
+   "contenu": "Quatre dates seulement. Juin 2014 : question de l'administration et réponse de PSA montrée en entier. 2017 : PSA fait des essais à la demande de l'autorité allemande. Juin 2023 : premier « stop drive » outre-mer. Mai 2024 : le sud de la France s'arrête. Bilan : 23 décès, dont 20 en outre-mer, toutes marques, selon le ministère cité par l'AFP le 26 novembre 2026. Ton sobre, aucune image d'accident."
+  },
+  {
+   "temps": "7:15-8:00",
+   "titre": "Un accord, pas un jugement",
+   "contenu": "Le 18 novembre 2026, un juge a validé l'accord, sans juger de faute. La peur : l'accord ne la paie pas. Stellantis conteste même l'existence de ce dommage. Mais on peut encore agir en justice sur ce point."
+  },
+  {
+   "temps": "8:00-8:40",
+   "titre": "Accepter ou refuser",
+   "contenu": "Réponse sous 60 jours. Acceptation au plus tard le 10 octobre 2027. Accepter empêche d'agir en justice pour les mêmes dommages. Nous lisons, nous ne conseillons pas : en cas de doute, demandez à une association ou à un avocat."
+  },
+  {
+   "temps": "8:40-9:00",
+   "titre": "Fin",
+   "contenu": "Phrase de fin, question, vidéo suivante en une phrase isolée."
+  }
+ ],
+ "suspects": [
+  {
+   "nom": "La valeur de la voiture",
+   "pourquoi_on_y_croit": "Une voiture qui vaut plus devrait donner bien plus d'argent.",
+   "document_qui_ecarte": "Annexe C de l'accord. Même C3 essence 2017 : 8,00 € par jour pour l'arrêt lancé en mai 2024, 7,64 € pour celui de février 2025. 36 centimes d'écart, cela n'explique pas douze fois moins.",
+   "lien": "https://www.recall.stellantis.com/fr/ACCORD_DE_MEDIATION.pdf",
+   "page": "41",
+   "usage": "Idée fausse corrigée en une phrase dans le chapitre concerné. Pas d'enquête à suspects dans cette vidéo."
+  },
+  {
+   "nom": "La peur d'avoir roulé avec cet airbag",
+   "pourquoi_on_y_croit": "C'est le plus grave. On pense que c'est cela qui est payé.",
+   "document_qui_ecarte": "L'accord écarte les dommages « allégués au titre d'une anxiété et/ou d'une angoisse de mort imminente ». Il ajoute que Stellantis conteste « fermement toute responsabilité à cet égard de même que l'existence de ce type de dommage ». On peut encore agir en justice sur ce point.",
+   "lien": "https://www.recall.stellantis.com/fr/ACCORD_DE_MEDIATION.pdf",
+   "page": "20",
+   "usage": "Idée fausse corrigée en une phrase dans le chapitre concerné. Pas d'enquête à suspects dans cette vidéo."
+  },
+  {
+   "nom": "Le jour où la voiture a été interdite de rouler",
+   "pourquoi_on_y_croit": "La lettre dit de ne plus conduire. On pense que le compteur part ce jour-là.",
+   "document_qui_ecarte": "Il part de « la date d'enregistrement de la première demande de rendez-vous de remplacement des airbags litigieux ». Une demande tardive raccourcit donc la période payée.",
+   "lien": "https://www.recall.stellantis.com/fr/ACCORD_DE_MEDIATION.pdf",
+   "page": "6",
+   "usage": "Idée fausse corrigée en une phrase dans le chapitre concerné. Pas d'enquête à suspects dans cette vidéo."
+  }
+ ],
+ "preuve": {
+  "moment": "3:00 à 4:00, moment « La preuve ». La phrase est déjà montrée à 0:35.",
+  "phrase_exacte": "Les 15 premiers jours ne sont pas indemnisés.",
+  "document": "Questions-réponses de l'accord entre Que Choisir Ensemble et Stellantis",
+  "lien": "https://www.recall.stellantis.com/fr/FAQ_11_decembre.pdf",
+  "page": "5",
+  "mise_en_scene": "Fond sombre, vraie page. On surligne la phrase, puis on passe à l'accord, page 13 : « Application d'une franchise calendaire de quinze (15) jours ». Les cases du calendrier passent au gris une par une, en silence. Dire juste après la raison donnée par l'accord : c'est un délai de garage jugé normal. Préciser à la voix : la location, elle, est remboursée dès le premier jour."
+ },
+ "calcul": {
+  "hypotheses": "Deux C3 essence, fabriquées en 2017 ou après. Date de demande de rendez-vous inconnue : on prend l'attente médiane de l'accord. Ni voiture prêtée, ni location. Formule : (jours d'attente moins 15) × (indemnité du barème + 2 €).",
+  "profil1": "Une C3 réparée dans le sud en janvier 2025. 197 jours d'attente médiane (accord, p. 37). Barème de mai 2024 : 8,00 € + 2 € = 10 € par jour.",
+  "resultat1": "197 - 15 = 182 jours. 182 × 10 € = 1 820 €.",
+  "profil2": "Une C3 du même modèle, réparée dans le nord en juin 2025. 30 jours d'attente médiane (accord, p. 38). Barème de février 2025 : 7,64 € + 2 € = 9,64 € par jour.",
+  "resultat2": "30 - 15 = 15 jours. 15 × 9,64 € = 144,60 €, arrondi à 145 €.",
+  "limites": "Notre calcul, pas une promesse. Pas la même région, ni la même campagne, ni la même attente : dit à 0:30. L'attente médiane sert seulement si la date de demande est inconnue et sans justificatif. Sinon, la vraie date compte. Durée plafonnée à 310 jours. Une attente plus longue est mieux payée, c'est normal : l'intérêt est la franchise de 15 jours."
+ },
+ "wow": "Voiture bloquée 15 jours ou moins : l'indemnité d'immobilisation est de zéro euro. Et la peur d'avoir roulé avec cet airbag n'est pas payée : Stellantis conteste même l'existence de ce dommage. L'accord n'interdit pas d'agir en justice sur ce point.",
+ "fin": "« L'accord existe. À vous de le demander, avant le 25 juillet. Envoyez cette vidéo à la personne de votre famille qui a une C3. » Puis la vidéo suivante, en une phrase isolée, à vérifier dans le calendrier.",
+ "question_epinglee": "Combien de jours avez-vous attendu votre airbag ? Votre voiture, votre région, et le nombre de jours.",
+ "sources": [
+  {
+   "nom": "Site officiel de l'accord",
+   "lien": "https://rappel.stellantis.com/fr/quechoisir-takata",
+   "page": "page web, partie « Conditions principales », lue le 27/12/2026",
+   "sert_a": "Phrase d'ouverture, dates, modèles, alerte au démarchage"
+  },
+  {
+   "nom": "Accord de médiation signé, 59 pages",
+   "lien": "https://www.recall.stellantis.com/fr/ACCORD_DE_MEDIATION.pdf",
+   "page": "3 et 4 (dates, réponse), 6 (compteur), 11 (date manquante), 13 à 18 (dommages), 20 et 22 (portée), 37 et 38 (attentes), 41 (barème)",
+   "sert_a": "Calcul, suspects, mode d'emploi"
+  },
+  {
+   "nom": "Questions-réponses du 11 décembre",
+   "lien": "https://www.recall.stellantis.com/fr/FAQ_11_decembre.pdf",
+   "page": "1 à 3 (qui), 5 (15 jours), 6 (assurance, batterie), 8 (dates limites), 9 et 10 (refus)",
+   "sert_a": "Preuve, mode d'emploi"
+  },
+  {
+   "nom": "Ordonnance du tribunal judiciaire de Paris, 18 novembre 2026",
+   "lien": "https://www.quechoisir.org/action-que-choisir-ensemble-airbags-takata-que-choisir-ensemble-et-stellantis-concluent-un-accord-pour-indemniser-les-consommateurs-concernes-par-les-stop-drive-en-france-n180160/?dl=166792",
+   "page": "PDF p. 2 (date) et p. 6 (décision)",
+   "sert_a": "L'accord est validé par un juge"
+  },
+  {
+   "nom": "Rapport de l'inspection du ministère (IGEDD), juillet 2025",
+   "lien": "https://www.vie-publique.fr/files/rapport/pdf/299711_0.pdf",
+   "page": "5, 87 à 89, 94 à 96",
+   "sert_a": "Chronologie 2014 à 2025"
+  },
+  {
+   "nom": "Que Choisir Ensemble, annonce de l'accord",
+   "lien": "https://www.quechoisir.org/action-que-choisir-ensemble-airbags-takata-que-choisir-ensemble-et-stellantis-concluent-un-accord-pour-indemniser-les-consommateurs-concernes-par-les-stop-drive-en-france-n180160/",
+   "page": "page web, lue le 27/12/2026",
+   "sert_a": "Un peu plus d'un million de voitures arrêtées, plus de 900 000 réparées"
+  },
+  {
+   "nom": "Ministère des Transports, communiqué du 8 décembre 2025",
+   "lien": "https://www.ecologie.gouv.fr/presse/airbags-takata-automobilistes-appeles-verifier-leur-airbag-attendre-se-rendre-controle",
+   "page": "page web",
+   "sert_a": "Ancien bilan : 20 décès, dont 18 en outre-mer. Dépassé, ne plus l'utiliser à la voix"
+  },
+  {
+   "nom": "Sud Radio et AFP, enquête et perquisitions, 26 novembre 2026",
+   "lien": "https://www.sudradio.fr/societe/airbags-takata-stellantis-et-lequipementier-joyson-safety-systems-france-perquisitionnes-3",
+   "page": "article en ligne, relu le 27/12/2026",
+   "sert_a": "Enquête pénale en cours, réponse de Stellantis"
+  },
+  {
+   "nom": "La Gazette France et AFP, même dépêche",
+   "lien": "https://www.lagazettefrance.fr/article/airbags-takata-stellantis-et-l-equipementier-joyson-safety-systems-france-perquisitionnes-D8HY4KE",
+   "page": "bilan retrouvé par recherche le 27/12/2026, à recapturer dans l'article ou chez le ministère",
+   "sert_a": "23 décès, dont 20 en outre-mer, toutes marques"
+  }
+ ],
+ "droit": {
+  "permis": [
+   "« Une enquête pénale est en cours à Paris. Stellantis coopère, estime avoir respecté la loi, et est présumé innocent. »",
+   "« Un juge a validé cet accord le 18 novembre 2026, sans juger de faute »",
+   "« L'inspection écrit que… », avec la page",
+   "« Exemple calculé avec le barème de l'accord »",
+   "Citer la réponse de PSA de 2014 en entier : « nous ne sommes pas concernés par ces rappels car la défaillance concerne les générateurs codes PSDI / PSPI / SPI que nous n'utilisons pas »"
+  ],
+  "interdit": [
+   "« condamné », « coupable », « Stellantis savait »",
+   "« tout le monde touchera », « vous toucherez 1 820 € »",
+   "« premier décès en 2008 » : le rapport se contredit (p. 5 dit 2008, p. 105 dit mai 2009)",
+   "Couper la phrase de 2014 avant sa fin",
+   "Attribuer à Citroën les 23 décès, qui concernent toutes les marques",
+   "« la peur n'est pas niée » : l'accord dit le contraire",
+   "« l'Allemagne teste » : c'est PSA qui teste, à la demande de l'autorité allemande",
+   "« nous vous conseillons » : dire « nous lisons »",
+   "Demander aux gens leur dossier ou leur situation médicale"
+  ],
+  "reponse_de_la_marque": "Stellantis « conteste fermement toute critique visant à soutenir que les rappels et les mesures de « stop drive » ou « arrêt de conduite » ont été trop tardivement engagés » (accord, p. 4). Il dit avoir consacré tous les moyens possibles et s'appuie sur le rapport de l'inspection. À propos de l'enquête, un porte-parole dit que le groupe « coopère à l'enquête et estime avoir agi en conformité avec l'ensemble des lois et réglementations applicables ».",
+  "recours": "L'accord met fin au litige par un arrangement, sans jugement de faute. Refuser l'offre laisse libre d'agir en justice. L'accepter empêche d'agir pour les mêmes dommages, pas pour ceux hors accord comme l'angoisse (p. 20).",
+  "description_youtube": "Première ligne : le lien officiel. Deuxième ligne : « Vidéo indépendante. Nous ne traitons aucun dossier et ne demandons aucune donnée. » Puis l'enquête et la réponse de Stellantis. « Voix du créateur, clonée par IA. »"
+ },
+ "images": [
+  "Citroën C3 de 2e génération, extérieur, trois quarts avant : photo à prendre dans la rue, plaque floutée, ou Wikimedia Commons (licence à lire)",
+  "Citroën DS3 et Opel Astra garées : Wikimedia Commons",
+  "Volant et tableau de bord, contact coupé : photo prise par vous ou https://www.pexels.com/search/videos/steering%20wheel/",
+  "Mécanicien qui démonte un volant ou un intérieur de voiture : https://www.pexels.com/search/videos/car%20mechanic%20interior/",
+  "Voiture sous une bâche ou couverte de feuilles : https://www.pexels.com/search/videos/covered%20car/"
+ ],
+ "duree": "9:00",
+ "date_conseillee": "Mardi 26 janvier 2027, 18 h, la veille de l'ouverture. V15 passe au 29 janvier et V16 à une autre date : couper les annonces de fin devenues fausses. Vidéo prête avant le 23 janvier. Le 26 au matin, le créateur vérifie trois choses : date d'ouverture, enquête, bilan. Si l'ouverture est repoussée, on ne publie pas. Le 27, il ajoute une capture de la vraie plateforme sous le commentaire épinglé.",
+ "pari": "1. Le clic : titre jamais testé. Relevé du 27/12/2026 : TF1 6 518 vues, M6 5 006, RTL 4 204, Auto Plus 665 en 4 heures. La demande vient surtout des propriétaires. 2. La plateforme n'est pas visible avant le 27 janvier : les papiers suivent l'accord, pas l'écran réel. 3. Les « 81 € contre 517 € » d'Auto Plus n'ont pas pu être expliqués : chercher avant montage, car on en parlera en commentaire. 4. Durée de vie courte : jusqu'au 25 juillet 2027.",
+ "critiques": [
+  {
+   "qui": "spectateur_presse",
+   "critique": "Clic 58 : j'hésite, oui seulement avec une C3.",
+   "reponse": "corrigé",
+   "raison": "L'ouverture parle aussi aux proches. La limite reste dans la note."
+  },
+  {
+   "qui": "spectateur_presse",
+   "critique": "Garder le titre « même C3, 1 820 € ou 145 € ».",
+   "reponse": "refusé",
+   "raison": "L'écart vient surtout de l'attente. Les faits, le droit et l'autre spectateur le trouvent trompeur. Auto Plus montre déjà deux sommes."
+  },
+  {
+   "qui": "spectateur_presse",
+   "critique": "Départ à 0:20 : pas ma voiture. Phrase sur la famille.",
+   "reponse": "corrigé",
+   "raison": "Phrase placée à 0:21."
+  },
+  {
+   "qui": "spectateur_presse et spectateur_mefiant",
+   "critique": "Je me sens piégé si j'apprends tard que l'attente est différente.",
+   "reponse": "corrigé",
+   "raison": "197 et 30 jours dits à 0:30, juste après les montants."
+  },
+  {
+   "qui": "spectateur_presse",
+   "critique": "Vérifier les 81 € d'Auto Plus.",
+   "reponse": "refusé",
+   "raison": "Recherche faite, chiffre non retrouvé hors de leur vidéo. Reste à vérifier avant montage, sans le citer."
+  },
+  {
+   "qui": "spectateur_presse et spectateur_mefiant",
+   "critique": "Trois minutes d'histoire à 1:30. L'utile d'abord.",
+   "reponse": "corrigé",
+   "raison": "Papiers à 1:30. Histoire à 5:35, en 1 min 40."
+  },
+  {
+   "qui": "spectateur_mefiant",
+   "critique": "Titre utile : « l'argent ne viendra pas tout seul ».",
+   "reponse": "corrigé",
+   "raison": "Retenu, avec « Airbag Takata » au lieu de « Citroën immobilisée », car DS et Opel sont aussi concernés."
+  },
+  {
+   "qui": "spectateur_mefiant",
+   "critique": "Garder « À RÉCLAMER », mais peu de billets.",
+   "reponse": "refusé",
+   "raison": "Refus pour les mots : le droit y voit une promesse, et ils répètent le titre. Accord pour les billets : trois seulement."
+  },
+  {
+   "qui": "spectateur_mefiant",
+   "critique": "Fin « une seule chose » vue partout.",
+   "reponse": "corrigé",
+   "raison": "Remplacée par l'envoi à un proche."
+  },
+  {
+   "qui": "tribunal_faits",
+   "critique": "« Deux C3 identiques » est inexact.",
+   "reponse": "corrigé",
+   "raison": "« Deux C3 du même modèle », région et attente différentes affichées."
+  },
+  {
+   "qui": "tribunal_faits",
+   "critique": "Ajouter « par exemple » : c'est notre calcul.",
+   "reponse": "corrigé",
+   "raison": "« Dans notre calcul », à la voix et à l'écran."
+  },
+  {
+   "qui": "tribunal_faits",
+   "critique": "Grave : « la peur n'est pas niée » est faux (p. 20).",
+   "reponse": "corrigé",
+   "raison": "Page relue. Le texte dit que Stellantis conteste ce dommage."
+  },
+  {
+   "qui": "tribunal_faits",
+   "critique": "Les 15 jours à zéro ne valent pas pour la location.",
+   "reponse": "corrigé",
+   "raison": "Précisé à 0:35 (« d'immobilisation ») et à 3:00."
+  },
+  {
+   "qui": "tribunal_faits",
+   "critique": "C'est PSA qui teste, pas l'Allemagne.",
+   "reponse": "corrigé",
+   "raison": "Corrigé dans le plan et interdit dans la fiche."
+  },
+  {
+   "qui": "tribunal_faits",
+   "critique": "Batterie : deux textes différents. Un million : Citroën, DS et Opel seulement.",
+   "reponse": "corrigé",
+   "raison": "Les deux précisions sont écrites."
+  },
+  {
+   "qui": "tribunal_droit",
+   "critique": "Rouge : l'enquête pénale n'est pas dite.",
+   "reponse": "corrigé",
+   "raison": "Article relu. Phrase obligatoire à 5:10, avant l'histoire, et dans la description."
+  },
+  {
+   "qui": "tribunal_droit",
+   "critique": "Bilan dépassé : 23 décès, dont 20 en outre-mer.",
+   "reponse": "corrigé",
+   "raison": "Chiffre remplacé. Capture de la source à refaire la veille."
+  },
+  {
+   "qui": "tribunal_droit",
+   "critique": "Réponse de Stellantis avant l'histoire, puis répétée.",
+   "reponse": "corrigé",
+   "raison": "Placée à 5:10, juste avant l'histoire. Répétée à 7:15."
+  },
+  {
+   "qui": "tribunal_droit",
+   "critique": "« Validé par un juge » : ajouter « sans juger de faute ».",
+   "reponse": "corrigé",
+   "raison": "Ajouté à 7:15. La phrase sur le juge quitte l'ouverture."
+  },
+  {
+   "qui": "tribunal_droit",
+   "critique": "Titre « 1 820 € pour une C3, 145 € pour l'autre ».",
+   "reponse": "refusé",
+   "raison": "Exact, mais il garde l'écart que l'on nous reproche et ressemble à Auto Plus. Le titre choisi n'annonce aucun montant."
+  },
+  {
+   "qui": "tribunal_droit",
+   "critique": "« À RÉCLAMER » promet de l'argent : « QUI Y A DROIT ? ».",
+   "reponse": "corrigé",
+   "raison": "Adopté."
+  },
+  {
+   "qui": "tribunal_droit",
+   "critique": "Pas de suspects ici, pas de logo, pas de données, « nous lisons ».",
+   "reponse": "corrigé",
+   "raison": "Tout est appliqué. Les trois idées fausses tiennent en une phrase chacune."
+  },
+  {
+   "qui": "tribunal_concurrent",
+   "critique": "Sortir la veille, le 26 janvier.",
+   "reponse": "corrigé",
+   "raison": "Date changée, avec contrôle le matin même."
+  },
+  {
+   "qui": "tribunal_concurrent",
+   "critique": "Titre « les 15 premiers jours valent zéro euro ».",
+   "reponse": "refusé",
+   "raison": "Trop large : la location est payée dès le premier jour. Le fait est dit et montré à 0:35."
+  },
+  {
+   "qui": "tribunal_concurrent",
+   "critique": "Mode d'emploi avant 2:00, capture de la plateforme le 27.",
+   "reponse": "corrigé",
+   "raison": "Papiers à 1:30. Capture prévue sous le commentaire épinglé."
+  }
+ ],
+ "spectateur_presse": {
+  "part_a": "1:30",
+  "pourquoi": "Pas de C3 dans ma famille : la liste des papiers ne me sert pas. Simulation, pas une mesure."
+ },
+ "spectateur_mefiant": {
+  "part_a": "5:35",
+  "pourquoi": "J'ai ce qu'il me faut. L'histoire m'intéresse moins. Simulation, pas une mesure."
+ },
+ "concurrent": "Le 27 janvier, il filme la vraie plateforme et remplit une demande en direct. Son écran réel vaut mieux que nos pages.",
+ "parade": "Sortir la veille avec la liste des papiers, puis ajouter la capture de la plateforme le 27. Garder les 15 jours à zéro et la clause sur la peur, que les vidéos relevées ne semblent pas montrer.",
+ "note_finale": {
+  "clic/30": 17,
+  "demande/20": 15,
+  "rétention/15": 12,
+  "preuve/15": 14,
+  "originalité/10": 8,
+  "durée/5": 5,
+  "faisabilité/5": 4,
+  "total": 75,
+  "pourquoi": "Clic baissé : le sujet parle surtout aux propriétaires. Preuve baissée : bilan et enquête viennent de la presse. Rétention meilleure avec l'utile au début. Jugement, pas une mesure."
+ },
+ "feu": "orange",
+ "feu_raison": "Le rouge est levé dans le texte. Orange jusqu'au 26 janvier au matin : vérifier l'ouverture, l'enquête et le bilan. La fabrication peut commencer."
+}

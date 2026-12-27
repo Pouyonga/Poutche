@@ -1,0 +1,39 @@
+SOURCES DES IMAGES, relevé du 27 décembre 2026. Licences lues sur la page de chaque fichier.
+
+1) renault.jpg
+Fichier : Renault Clio BF Valencia Orange (4).jpg
+Auteur : Damian B Oh. Photo du 13 juin 2023.
+Lien : https://commons.wikimedia.org/wiki/File:Renault_Clio_BF_Valencia_Orange_(4).jpg
+Licence : CC BY-SA 4.0
+Modifications : voiture détourée, décor assombri et flouté, contraste monté, étiquette posée sur la plaque.
+
+2) permis.jpg (deux sources)
+a. Disque A jeune conducteur France.jpg. Auteur : Chatsam. 12 avril 2021. C'est un dessin du disque, pas une photo.
+Lien : https://commons.wikimedia.org/wiki/File:Disque_A_jeune_conducteur_France.jpg
+Licence : CC BY-SA 3.0
+Modifications : découpé en rond, ombre et bord ajoutés.
+b. La même Clio que ci-dessus (CC BY-SA 4.0, Damian B Oh).
+Modifications : recadrée, peinture orange passée en bleu, logo et plaque hors de l'image.
+
+3) perrier.jpg (deux sources)
+a. « Perrier ». Auteur : Rodrigo Paredes (Flickr). Photo du 4 octobre 2007. Étiquette espagnole et portugaise.
+Lien : https://www.flickr.com/photos/roparedes/1562070194/
+Licence : CC BY 2.0
+Modifications : bouteille détourée, contraste monté. Étiquette non touchée.
+Doute : la photo ressemble à une photo de studio. La page dit qu'elle est de lui, sans autre preuve.
+b. « Installing metal lockers in the bathrooms in the future LIRR passenger concourse ». Auteur : MTA C&D - East Side Access (Flickr). Photo du 2 mars 2020, New York.
+Lien : https://www.flickr.com/photos/mtacc-esa/49627583096/
+Licence : CC BY 2.0
+Modifications : portes redressées et assombries, casier ouvert reconstitué avec une lumière verte. CE N'EST PAS L'USINE PERRIER.
+
+Étiquette, ficelle et grain du carton : faits par nous, en code. Police Anton : celle déjà utilisée par la chaîne.
+
+À COLLER DANS LA DESCRIPTION YOUTUBE
+Renault : Miniature d'après une photo de Damian B Oh (Wikimedia Commons), CC BY-SA 4.0, modifiée. Miniature sous la même licence.
+Permis : Miniature d'après Chatsam (CC BY-SA 3.0) et Damian B Oh (CC BY-SA 4.0), Wikimedia Commons, modifiée. Miniature sous CC BY-SA 4.0.
+Perrier : Image d'illustration. D'après Rodrigo Paredes et MTA C&D - East Side Access (Flickr), CC BY 2.0, modifiées.
+Ajouter les liens ci-dessus. Attention : la licence « SA » permet à d'autres de réutiliser nos miniatures Renault et Permis.
+La licence couvre la photo, pas la marque. Aucun lien avec Renault ou Perrier ne doit être suggéré.
+
+REFAIRE : dans miniatures/, python3 fonds.py puis NODE_PATH=$(npm root -g) node generer.js
+(textes et positions dans modeles.js)

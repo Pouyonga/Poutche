@@ -1,0 +1,486 @@
+{
+ "id": "ryanair",
+ "sujet": "Ryanair : un même numéro de vol, 16 €, 39 € ou 131 €, et 26 € de carburant par passager",
+ "note_enqueteur": 74,
+ "croyance": "Vous croyez que votre billet à 16 € paie au moins votre part du vol.",
+ "document_dit": "Le document dit que la ligne carburant coûte 26,01 € par passager, en moyenne de groupe, dégivrage et droits d'émission compris. Le site de Ryanair montre le même numéro de vol Paris Beauvais-Dublin à 15,99 €, 39,21 € ou 130,99 € selon la date.",
+ "titres": [
+  "Ryanair : 26 € de carburant pour un billet à 16 €",
+  "Ryanair : le même numéro de vol à 16 € ou à 131 €",
+  "Ryanair : un jour plus tôt, 367 € de moins à quatre",
+  "Paris-Dublin à 16 € : qui paie le reste du vol ?",
+  "Ryanair : 39 € le samedi, 131 € le dimanche",
+  "Ryanair : 26 € de carburant, qui paie votre place ?",
+  "Ryanair : ce que coûte vraiment votre place à bord",
+  "Ryanair gagne 10,80 € par passager. D'où viennent-ils ?",
+  "Le billet à 16 € existe. Le vol à 16 €, non",
+  "Chez Ryanair, le billet moyen coûte 51 € hors taxes",
+  "Billet à 16 € : 7,40 € partent d'abord en taxe",
+  "Ryanair : pourquoi votre dimanche d'août coûte 131 €",
+  "Vol pas cher : la date compte plus que la compagnie",
+  "Ryanair : trois dates, trois prix, un seul numéro de vol",
+  "Pourquoi Ryanair peut afficher un prix sous son carburant"
+ ],
+ "miniatures": [
+  {
+   "nom": "Le pistolet et la carte (GAGNANT)",
+   "description": "Un pistolet de station-service jaune, énorme, d'où pend une carte d'embarquement blanche marquée « 16 € ».",
+   "mots": "QUI PAIE ?"
+  },
+  {
+   "nom": "Le jerrican en siège",
+   "description": "Un jerrican attaché avec une ceinture sur un siège d'avion. Très étonnant, mais il faut un vrai siège : difficile sans IA.",
+   "mots": "PASSAGER N° 1"
+  },
+  {
+   "nom": "La valise pleine d'essence",
+   "description": "Une valise cabine ouverte, un tuyau de pompe dedans. Elle accuse les valises, qui sont le faux suspect.",
+   "mots": "ÇA NE SUFFIT PAS"
+  },
+  {
+   "nom": "Le ticket géant",
+   "description": "Un ticket de caisse qui sort d'un hublot. Beaucoup de papier, illisible en petit.",
+   "mots": "LE COMPTE N'Y EST PAS"
+  },
+  {
+   "nom": "Les deux sièges",
+   "description": "Deux sièges vides, deux étiquettes. Donne presque la réponse.",
+   "mots": "MÊME VOL"
+  },
+  {
+   "nom": "La pièce sous l'avion",
+   "description": "Une maquette d'avion posée sur 16 € en pièces. Jolie, mais ne dit pas le problème.",
+   "mots": "TROP LÉGER"
+  }
+ ],
+ "titre": "Ryanair : 26 € de carburant pour un billet à 16 €",
+ "miniature": {
+  "description": "Format 1280 x 720. Sujet : un pistolet de station-service au corps jaune, en diagonale, énorme, dans la moitié droite. Au bout du bec pend une carte d'embarquement blanche fabriquée pour l'exemple, sans logo, avec un petit avion dessiné au feutre et « 16 € » en gros. Fond : piste d'aéroport et silhouette d'avion floues, bleu nuit, pour que l'on ne croie pas à une vidéo sur le prix de l'essence. Texte à gauche : une étiquette en carton #FFFAF0, police Anton noire, « QUI PAIE ? ». Une ficelle relie l'étiquette au pistolet. Rien ne se chevauche. Coin bas droit libre. Aucun logo, aucun visage. Première ligne de description : « Image d'illustration : un avion se remplit autrement. » Pas encore montée : à noter sur l'image finie, 9 sur 10 au minimum.",
+  "mots": "QUI PAIE ?",
+  "images_a_trouver": [
+   "Photo du créateur : une feuille blanche découpée comme une carte d'embarquement, un avion et « 16 € » au feutre, sur fond uni",
+   "Pistolet jaune : https://pixabay.com/fr/photos/search/pistolet%20carburant/ ou https://commons.wikimedia.org/w/index.php?search=fuel+nozzle&ns6=1 (lire la licence). Pas de téléphone près d'une pompe",
+   "Piste d'aéroport floue : https://pixabay.com/fr/photos/search/piste%20a%C3%A9roport/"
+  ],
+  "duel": "Finale : pistolet contre deux sièges. Les deux sièges montrent un voisin et un prix que nous ne connaissons pas. Le pistolet montre le fait du titre."
+ },
+ "ouverture": [
+  {
+   "temps": "0:00-0:03",
+   "image": "Vraie capture ryanair.com du 27 décembre 2026 : Paris Beauvais-Dublin, FR 23, mardi 26 janvier, « 15,99 € » entouré.",
+   "voix": "Paris-Dublin, chez Ryanair : seize euros."
+  },
+  {
+   "temps": "0:03-0:07",
+   "image": "Vraie page 221 du rapport annuel, ligne « Fuel and oil 26.01 » surlignée. Texte : « moyenne du groupe ».",
+   "voix": "En moyenne, la ligne carburant pèse vingt-six euros par passager."
+  },
+  {
+   "temps": "0:07-0:10",
+   "image": "Même page, en-tête visible. Petit texte : « dégivrage et droits d'émission compris ».",
+   "voix": "Droits d'émission compris, d'après son rapport annuel."
+  },
+  {
+   "temps": "0:10-0:14",
+   "image": "Retour à la capture, « 1 sièges à ce prix » surligné, date du relevé.",
+   "voix": "Ce prix était bien réel. Mais il restait un seul siège."
+  },
+  {
+   "temps": "0:14-0:18",
+   "image": "Le calendrier passe de janvier à août. « FR 23 » reste fixe.",
+   "voix": "Gardez le même numéro de vol, mais partez un dimanche d'août."
+  },
+  {
+   "temps": "0:18-0:21",
+   "image": "Vraie capture du dimanche 8 août 2027, FR 23, « 130,99 € » entouré.",
+   "voix": "Cent trente et un euros."
+  },
+  {
+   "temps": "0:21-0:25",
+   "image": "Vraie capture du samedi 7 août 2027, FR 23, « 39,21 € » entouré.",
+   "voix": "Et la veille, le samedi soir ? Seulement trente-neuf euros."
+  },
+  {
+   "temps": "0:25-0:30",
+   "image": "Calcul à l'écran : 4 × (130,99 - 39,21) = 367,12 €.",
+   "voix": "À quatre, partir un jour plus tôt économise trois cent soixante-sept euros."
+  },
+  {
+   "temps": "0:30-0:35",
+   "image": "Valise cabine qui roule, puis passagers de dos à l'embarquement.",
+   "voix": "Alors, qui paie le siège à seize euros ? Vos valises ? Les autres passagers ?"
+  },
+  {
+   "temps": "0:35-0:39",
+   "image": "Main qui pose la carte d'embarquement « 16 € » sur une table.",
+   "voix": "Partons de ce petit billet. Première ligne : la taxe."
+  },
+  {
+   "temps": "0:39-0:45",
+   "image": "Vraie notice du ministère, « 7,40 € » surligné. Texte : « autres taxes non comptées ».",
+   "voix": "Sept euros quarante. Presque la moitié du prix, et l'avion n'a pas bougé."
+  }
+ ],
+ "plan": [
+  {
+   "temps": "0:00-0:45",
+   "titre": "16 €, 26 €, 131 €",
+   "contenu": "Deux chiffres avant 0:18, puis les trois vraies captures. Le conseil utile arrive à 0:25."
+  },
+  {
+   "temps": "0:45-1:45",
+   "titre": "Ce qui reste des 16 €",
+   "contenu": "15,99 - 7,40 = 8,59 € au plus, avant les autres taxes. En face : 26,01 € de carburant. Dire tout de suite : moyenne de groupe, environ 1 270 km par vol. Paris-Dublin est plus court, donc le vrai chiffre de ce vol n'est pas connu. Sans les 1,1 milliard de taxes environnementales, notre calcul donne environ 20,70 €."
+  },
+  {
+   "temps": "1:45-2:30",
+   "titre": "Le reste du vol, en une image",
+   "contenu": "Une seule image d'avion coupée en tranches. La voix cite deux lignes : personnel 8,91 €, aéroport et assistance 8,46 €. Les autres sont à l'écran. Total : 63,21 €."
+  },
+  {
+   "temps": "2:30-3:40",
+   "titre": "La réponse, sans attendre",
+   "contenu": "Personne ne paie votre siège en particulier. C'est une moyenne : des billets plus chers et des options. Preuve par nos trois captures. Billet moyen : 50,66 €, hors taxes."
+  },
+  {
+   "temps": "3:40-5:00",
+   "titre": "Vos valises, le suspect compliqué",
+   "contenu": "Ryanair classe 23,94 € par passager en « options » : priorité, siège, location de voiture, vente à bord, excédents de bagages. Mais la page 287 compte aussi des recettes de bagages avec les billets. Le document ne permet donc pas d'isoler ce que rapportent vos valises. Le dire clairement : elles comptent, personne ne peut dire combien avec ce rapport."
+  },
+  {
+   "temps": "5:00-6:10",
+   "titre": "La preuve : la règle du prix",
+   "contenu": "Page 193, phrase surlignée en deux temps, traduction en bas. Puis les trois captures dans l'ordre : mardi de janvier, samedi d'août, dimanche d'août."
+  },
+  {
+   "temps": "6:10-7:10",
+   "titre": "Votre calcul",
+   "contenu": "Une personne libre en janvier, ou une famille de quatre un dimanche d'août. Puis la même famille, la veille."
+  },
+  {
+   "temps": "7:10-7:50",
+   "titre": "Pourquoi vendre à 16 € malgré tout",
+   "contenu": "Remplissage : 94 %. Équilibre : 80 %. Une fois le vol décidé, un siège vide ne rapporte rien. Ryanair ne dit pas qu'il perd de l'argent, et nous non plus."
+  },
+  {
+   "temps": "7:50-8:30",
+   "titre": "Ce que l'on ne sait pas, et la réponse de Ryanair",
+   "contenu": "Bénéfice : 10,80 € par passager, hors élément exceptionnel. Montrer la phrase de la page 6. Rappeler : chiffres de tout le groupe, prix relevés un seul jour."
+  },
+  {
+   "temps": "8:30-8:50",
+   "titre": "Fin",
+   "contenu": "Avis de la chaîne, question, phrase isolée pour la suite."
+  }
+ ],
+ "suspects": [
+  {
+   "nom": "Les valises et les options",
+   "pourquoi_on_y_croit": "Tout le monde pense que Ryanair se rattrape sur les bagages.",
+   "document_qui_ecarte": "Suspect NON écarté. « Scheduled revenues relate to the sale of flight seats and associated direct flight fees, including baggage fares ». Des recettes de bagages sont donc comptées avec le billet (50,66 €), et les excédents de bagages dans les options (23,94 €). Le total des valises n'est pas isolé.",
+   "lien": "https://investor.ryanair.com/wp-content/uploads/2026/06/Ryanair-2026-Annual-Report.pdf",
+   "page": "p. 287, 319 et 170"
+  },
+  {
+   "nom": "Le carburant acheté à prix d'ami",
+   "pourquoi_on_y_croit": "On imagine que Ryanair ne paie presque rien.",
+   "document_qui_ecarte": "« The average fuel price paid by Ryanair […] decreased slightly from €3.02 per U.S. gallon in FY25 to €3.01 per U.S. gallon in FY26. » Prix taxes carbone comprises. Le carburant reste 35 % des recettes.",
+   "lien": "https://investor.ryanair.com/wp-content/uploads/2026/06/Ryanair-2026-Annual-Report.pdf",
+   "page": "p. 221 ; part des recettes p. 220"
+  },
+  {
+   "nom": "Les avions vides",
+   "pourquoi_on_y_croit": "Un prix si bas ferait penser à un avion qui ne se remplit pas.",
+   "document_qui_ecarte": "« Booked Passenger Load Factor 94% ».",
+   "lien": "https://investor.ryanair.com/wp-content/uploads/2026/06/Ryanair-2026-Annual-Report.pdf",
+   "page": "p. 170"
+  }
+ ],
+ "preuve": {
+  "moment": "5:00",
+  "phrase_exacte": "Ryanair sets fares on the basis of the demand for particular flights and by reference to the period remaining to the date of departure of the flight, with higher fares typically charged on flights with higher levels of demand and for bookings made nearer to the date of departure.",
+  "document": "Rapport annuel 2026 de Ryanair, exercice clos le 31 mars 2026",
+  "lien": "https://investor.ryanair.com/wp-content/uploads/2026/06/Ryanair-2026-Annual-Report.pdf",
+  "page": "p. 193 ; prix moyen « Average Booked Passenger Fare (€) 50.66 » p. 170",
+  "traduction": "Traduction de la chaîne : Ryanair fixe ses prix selon la demande pour chaque vol et le temps restant avant le départ. Les prix sont en général plus élevés sur les vols les plus demandés et pour les réservations proches du départ.",
+  "mise_en_scene": "La musique s'arrête 0,8 seconde. La vraie page 193 apparaît en entier, puis on plonge sur la phrase, surlignée en deux temps : la demande, puis la date. Traduction en bas. Ensuite, les trois vraies captures du FR 23 : 15,99 €, 39,21 €, 130,99 €, avec la date du vol et la date du relevé."
+ },
+ "calcul": {
+  "hypotheses": "Vrais prix relevés sur ryanair.com le 27 décembre 2026. Paris Beauvais-Dublin, aller simple, tarif Basic, vol numéroté FR 23. Un petit sac par personne, sans option. L'horaire change selon la date : 06:20 en janvier, 22:15 le 7 août, 17:00 le 8 août.",
+  "profil1": "Une personne libre de ses dates, mardi 26 janvier 2027.",
+  "resultat1": "15,99 €. Il restait un seul siège à ce prix.",
+  "profil2": "Quatre personnes, dimanche 8 août 2027, sur le même numéro de vol.",
+  "resultat2": "4 × 130,99 = 523,96 €. La veille : 4 × 39,21 = 156,84 €. Écart : 367,12 € pour un jour.",
+  "limites": "Prix d'un seul jour, qui ont pu changer depuis. Le dimanche, un autre vol, plus tard, était à 94,99 €. Deux jours choisis pour l'exemple : le 9 août était à 46,23 €. Le tarif du samedi correspond à une arrivée tardive, 22:50. Retour et bagages non comptés."
+ },
+ "wow": "Même trajet, même numéro de vol : 39,21 € le samedi, 130,99 € le dimanche. À quatre, un jour change la facture de 367,12 €.",
+ "fin": "Avis de la chaîne : le billet à 16 € est une vraie bonne affaire, si vous êtes libre de vos dates. En famille, regardez la veille et le lendemain avant de payer. Phrase isolée, à couper si besoin : « Dans la prochaine vidéo, [sujet confirmé dans le calendrier le jour du montage]. »",
+ "question_epinglee": "Votre dernier vol pas cher : quel prix affiché, et combien payé à la fin ?",
+ "sources": [
+  {
+   "nom": "Ryanair, trois prix du vol FR 23, Paris Beauvais-Dublin",
+   "lien": "https://www.ryanair.com/fr/fr/trip/flights/select?adults=1&isReturn=false&originIata=BVA&destinationIata=DUB&dateOut=2027-01-26",
+   "page": "captures du 27/12/2026 enregistrées dans cabinet/dossiers/captures_ryanair_2026-12-27/ (changer dateOut pour 2027-08-07 et 2027-08-08)",
+   "sert_a": "15,99 €, 39,21 € et 130,99 €"
+  },
+  {
+   "nom": "Ryanair, rapport annuel 2026, coûts par passager",
+   "lien": "https://investor.ryanair.com/wp-content/uploads/2026/06/Ryanair-2026-Annual-Report.pdf",
+   "page": "p. 221",
+   "sert_a": "Carburant, personnel, aéroport et total de 63,21 €"
+  },
+  {
+   "nom": "Ryanair, rapport annuel 2026, données clés",
+   "lien": "https://investor.ryanair.com/wp-content/uploads/2026/06/Ryanair-2026-Annual-Report.pdf",
+   "page": "p. 170",
+   "sert_a": "Billet moyen, options, remplissage, seuil de 80 %"
+  },
+  {
+   "nom": "Ryanair, rapport annuel 2026, lettre du directeur",
+   "lien": "https://investor.ryanair.com/wp-content/uploads/2026/06/Ryanair-2026-Annual-Report.pdf",
+   "page": "p. 6",
+   "sert_a": "Bénéfice record et 10,80 € par passager"
+  },
+  {
+   "nom": "Ryanair, rapport annuel 2026, prix",
+   "lien": "https://investor.ryanair.com/wp-content/uploads/2026/06/Ryanair-2026-Annual-Report.pdf",
+   "page": "p. 193 et 197",
+   "sert_a": "Qui paie plus, promotions"
+  },
+  {
+   "nom": "Ryanair, rapport annuel 2026, flotte et définition",
+   "lien": "https://investor.ryanair.com/wp-content/uploads/2026/06/Ryanair-2026-Annual-Report.pdf",
+   "page": "p. 198 et 335",
+   "sert_a": "189 places, sens du seuil de 80 %"
+  },
+  {
+   "nom": "Ryanair, rapport annuel 2026, règles comptables",
+   "lien": "https://investor.ryanair.com/wp-content/uploads/2026/06/Ryanair-2026-Annual-Report.pdf",
+   "page": "p. 287 et 319",
+   "sert_a": "Prix hors taxes ; bagages comptés en partie avec les billets"
+  },
+  {
+   "nom": "Ryanair, résultats annuels, 18 mai 2026",
+   "lien": "https://investor.ryanair.com/wp-content/uploads/2026/05/FY26-Ryanair-Results.pdf",
+   "page": "PDF p. 9",
+   "sert_a": "1,1 milliard de taxes environnementales dans le carburant"
+  },
+  {
+   "nom": "Ryanair, tableau des frais",
+   "lien": "https://www.ryanair.com/gb/en/useful-info/help-centre/fees",
+   "page": "page en ligne, relevée le 27/12/2026",
+   "sert_a": "Prix des bagages"
+  },
+  {
+   "nom": "Ministère, notice du tarif de solidarité, juin 2026",
+   "lien": "https://www.ecologie.gouv.fr/sites/default/files/documents/Notice%20TS%20FR%202026%20copie_0.pdf",
+   "page": "p. 3",
+   "sert_a": "7,40 € au départ de France vers l'Europe"
+  }
+ ],
+ "droit": {
+  "permis": [
+   "« La ligne carburant pèse 26,01 € par passager en moyenne, droits d'émission compris »",
+   "« Le 27 décembre 2026, ce vol était affiché à 15,99 € »",
+   "« Ce que Ryanair classe en options rapporte 23,94 € par passager »",
+   "« Le billet moyen était à 50,66 € hors taxes, pour tout le groupe »"
+  ],
+  "interdit": [
+   "« Ryanair perd de l'argent sur les billets » ou « vend à perte »",
+   "« 24 € de bénéfice sur vos valises » : c'est une recette",
+   "« votre vol a brûlé 26 € de carburant » : c'est une moyenne",
+   "« prix cachés », « piège », « arnaque »",
+   "« même les valises ne paient pas le carburant » : le rapport compte des bagages avec les billets",
+   "Tout calcul du voisin (86 €) : il mélange des prix avec et sans taxes",
+   "« il manque 48 € » : même erreur",
+   "Parler des amendes italienne et espagnole : hors sujet, et contestées"
+  ],
+  "reponse_de_la_marque": "Ryanair écrit : « We have to run fast and work hard to make a very modest profit from each guest carried. » (p. 6). La compagnie dit aussi vouloir proposer toujours le prix le plus bas sur ses lignes (p. 197). Montrer les deux.",
+  "recours": "Aucune faute n'est reprochée ici, donc aucun recours à annoncer. Les amendes italienne et espagnole ne portent pas sur ce sujet : ne pas en parler."
+ },
+ "images": [
+  "FAIT : trois vraies captures datées, dans cabinet/dossiers/captures_ryanair_2026-12-27/",
+  "Cabine et avions Ryanair : https://commons.wikimedia.org/wiki/Category:Ryanair (licence à lire image par image, aucun visage)",
+  "Avitaillement : https://commons.wikimedia.org/w/index.php?search=aircraft+refuelling&ns6=1",
+  "Photo du créateur : carte d'embarquement maison et valise cabine",
+  "Captures : pages 6, 170, 193, 221, 287 et tableau des frais"
+ ],
+ "duree": "8:50",
+ "date_conseillee": "Mardi 30 mars 2027, 18 h, avant les vacances de printemps. À garder à six semaines au moins de Permis. À refaire la veille : une vérification des deux prix d'août. Les anciennes captures restent valables avec leur date.",
+ "pari": "PROUVÉ : les trois prix, capturés, et les chiffres du rapport. PROBABLE : le vol d'un samedi soir moins demandé. Nous ne connaissons pas la raison exacte. PARI : que le même numéro de vol à trois prix suffise dans un sujet très occupé. Au moins huit petites vidéos récentes sont restées sous 710 vues. Relevé du 27/12/2026 : Effet Domino a sorti il y a deux jours « Ryanair peut-elle gagner de l'argent avec un billet à 19,99 € ? », 56 vues.",
+ "critiques": [
+  {
+   "qui": "spectateur_presse",
+   "critique": "Clic 47, je ne clique pas. Sujet vu partout.",
+   "reponse": "corrigé",
+   "raison": "Trois vrais prix du même numéro de vol remplacent le résumé du rapport. L'usure du sujet reste : la note baisse."
+  },
+  {
+   "qui": "spectateur_presse",
+   "critique": "Trop de chiffres : six en 29 secondes, départ à 0:18.",
+   "reponse": "corrigé",
+   "raison": "Deux chiffres avant 0:18. Les 63,21, 2,26 milliards et 23,94 quittent l'ouverture."
+  },
+  {
+   "qui": "spectateur_presse",
+   "critique": "Prendre le titre « combien pour votre voisin ? » et les deux sièges.",
+   "reponse": "refusé",
+   "raison": "Nous ne savons pas ce que paie un voisin réel. L'autre spectateur préfère aussi le carburant."
+  },
+  {
+   "qui": "spectateur_presse",
+   "critique": "Le pistolet sans avion fait penser au prix de l'essence.",
+   "reponse": "corrigé",
+   "raison": "Avion flou derrière, et avion dessiné sur la carte."
+  },
+  {
+   "qui": "spectateur_presse",
+   "critique": "Phrase proposée : le voisin rend votre prix possible.",
+   "reponse": "refusé",
+   "raison": "Le document parle de moyenne, pas de voisin. Fait vérifiable à la place : la veille à 39 €."
+  },
+  {
+   "qui": "spectateur_presse",
+   "critique": "Ennui à 2:30 : six lignes de dépenses. Une seule image.",
+   "reponse": "corrigé",
+   "raison": "Une image, deux lignes à la voix, 45 secondes."
+  },
+  {
+   "qui": "spectateur_presse et spectateur_mefiant",
+   "critique": "Pas de billet à 15 € retrouvé, pas de vidéo.",
+   "reponse": "corrigé",
+   "raison": "Billet trouvé et capturé : 15,99 € pour le 26 janvier 2027. Titre passé à 16 €."
+  },
+  {
+   "qui": "spectateur_mefiant",
+   "critique": "Le dégivrage et les droits d'émission doivent être dits dès 0:08.",
+   "reponse": "corrigé",
+   "raison": "Droits dits à 0:07, dégivrage écrit à l'écran au même moment."
+  },
+  {
+   "qui": "spectateur_mefiant",
+   "critique": "Départ à 0:32 : 13 secondes d'annonce de méthode.",
+   "reponse": "corrigé",
+   "raison": "Supprimées. La ligne de taxe à 7,40 € prend leur place."
+  },
+  {
+   "qui": "spectateur_mefiant",
+   "critique": "« Elle risque de vous surprendre » : langage racoleur.",
+   "reponse": "corrigé",
+   "raison": "Phrase retirée."
+  },
+  {
+   "qui": "spectateur_mefiant",
+   "critique": "BaptisteGS montre déjà un billet à 14,99 € : garder le pistolet en sujet principal.",
+   "reponse": "corrigé",
+   "raison": "Le pistolet reste énorme, la carte est secondaire."
+  },
+  {
+   "qui": "tribunal_faits",
+   "critique": "Grave : les bagages sont en partie dans le prix du billet (p. 287).",
+   "reponse": "corrigé",
+   "raison": "Page relue. Le suspect n'est plus écarté. La vidéo dit que le total n'est pas isolé."
+  },
+  {
+   "qui": "tribunal_faits",
+   "critique": "« Toutes les options n'égalent pas le carburant » est trompeur.",
+   "reponse": "corrigé",
+   "raison": "Phrase retirée de l'ouverture, règle comptable expliquée à 3:40."
+  },
+  {
+   "qui": "tribunal_faits",
+   "critique": "48,21 € et 86,32 € mélangent des prix avec et sans taxes.",
+   "reponse": "corrigé",
+   "raison": "Les deux calculs sont supprimés. Interdits dans la fiche."
+  },
+  {
+   "qui": "tribunal_faits",
+   "critique": "« Le voisin paie votre place » n'est pas dans le document.",
+   "reponse": "corrigé",
+   "raison": "Réponse nouvelle : une moyenne entre billets et options."
+  },
+  {
+   "qui": "tribunal_faits",
+   "critique": "Famille : remplacer le prix moyen par un vrai tarif.",
+   "reponse": "corrigé",
+   "raison": "Vrais tarifs du 7 et du 8 août 2027."
+  },
+  {
+   "qui": "tribunal_faits",
+   "critique": "189 ou 197 places selon l'avion ; bénéfice avant exceptionnel ; 20,70 € est notre calcul.",
+   "reponse": "corrigé",
+   "raison": "Calcul par places supprimé. Les deux autres mentions sont écrites."
+  },
+  {
+   "qui": "tribunal_droit",
+   "critique": "Orange foncé tant que le billet n'est pas capturé.",
+   "reponse": "corrigé",
+   "raison": "Trois captures datées enregistrées."
+  },
+  {
+   "qui": "tribunal_droit",
+   "critique": "« Il manque 48 euros » revient à dire « vend à perte ».",
+   "reponse": "corrigé",
+   "raison": "Phrase supprimée."
+  },
+  {
+   "qui": "tribunal_droit",
+   "critique": "Dire que « qui paie » n'est vrai qu'en moyenne, avant la fin.",
+   "reponse": "corrigé",
+   "raison": "Dit à 2:30."
+  },
+  {
+   "qui": "tribunal_droit",
+   "critique": "Ne pas parler des amendes, pas de logo sur la carte, aucun visage, réponse vers 8:20.",
+   "reponse": "corrigé",
+   "raison": "Amendes retirées. Règles d'image écrites. Réponse à 7:50."
+  },
+  {
+   "qui": "tribunal_droit",
+   "critique": "Trop de tickets dans la série.",
+   "reponse": "corrigé",
+   "raison": "Le ticket disparaît d'ici. Le plan suit trois captures."
+  },
+  {
+   "qui": "tribunal_droit",
+   "critique": "Suspects et deux profils dans les dix vidéos : trop.",
+   "reponse": "refusé",
+   "raison": "Refus partiel. Le calcul à deux profils est ici le cœur utile. Les suspects passent de quatre à un seul vraiment traité, et la réponse arrive à 2:30."
+  },
+  {
+   "qui": "tribunal_concurrent",
+   "critique": "Défense 2/10, déjà fait presque mot pour mot.",
+   "reponse": "corrigé",
+   "raison": "Le même numéro de vol à trois prix est notre relevé. La note d'originalité reste très basse."
+  },
+  {
+   "qui": "tribunal_concurrent",
+   "critique": "Même vol, deux dates, deux prix réels ; le rapport sert de preuve.",
+   "reponse": "corrigé",
+   "raison": "C'est maintenant le plan, avec trois dates."
+  }
+ ],
+ "spectateur_presse": {
+  "part_a": "0:39",
+  "pourquoi": "La taxe après cinq prix : beaucoup d'argent d'un coup. Simulation, pas une mesure."
+ },
+ "spectateur_mefiant": {
+  "part_a": "3:40",
+  "pourquoi": "« On ne peut pas isoler les valises » : honnête, mais je voulais un chiffre. Simulation, pas une mesure."
+ },
+ "concurrent": "Il se filme en train d'acheter les deux billets, puis montre le vrai prix payé avec une valise. Il va plus vite et il a un visage.",
+ "parade": "Nos trois captures datées du même numéro de vol, le gain d'un jour chiffré, et la page comptable sur les bagages que les autres ne citent pas. Si une grosse chaîne sort ce relevé avant mars, abandonner.",
+ "note_finale": {
+  "clic/30": 17,
+  "demande/20": 14,
+  "rétention/15": 11,
+  "preuve/15": 13,
+  "originalité/10": 3,
+  "durée/5": 5,
+  "faisabilité/5": 5,
+  "total": 68,
+  "pourquoi": "Le billet manquant est trouvé et les erreurs de calcul sont retirées. Mais le sujet est usé et l'originalité faible. Jugement, pas une mesure."
+ },
+ "feu": "orange",
+ "feu_raison": "Faits et droit réparés, captures faites. Orange pour le clic : sujet très occupé. À fabriquer en dernier. Vert seulement si la miniature montée atteint 9 sur 10."
+}

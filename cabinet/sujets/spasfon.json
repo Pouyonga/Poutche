@@ -1,0 +1,443 @@
+{
+ "id": "spasfon",
+ "sujet": "Spasfon et règles douloureuses : le dossier officiel, le ventre d'un côté, les règles de l'autre",
+ "note_enqueteur": 79,
+ "croyance": "Vous croyez que le Spasfon a été testé contre les règles douloureuses comme contre le mal de ventre.",
+ "document_dit": "Le document dit que, pour les douleurs en gynécologie, règles douloureuses comprises, « Aucune donnée clinique pertinente dans cette indication n'a été fournie par le laboratoire. » (HAS, 27 septembre 2017, p. 5)",
+ "titres": [
+  "Du Spasfon pour les règles : sur quelle preuve ?",
+  "Spasfon : testé pour le ventre, et pour les règles ?",
+  "Spasfon et règles douloureuses : ce qui manque au dossier",
+  "Spasfon : deux dossiers différents, la même note",
+  "Le Spasfon jugé « faible » : lisez la page 5",
+  "Pourquoi vous donne-t-on du Spasfon pour vos règles ?",
+  "Spasfon : la phrase officielle que peu de patientes ont lue",
+  "100 millions d'euros de Spasfon et consorts, une note « faible »",
+  "Spasfon : ce que la HAS n'a pas reçu pour les règles",
+  "Spasfon : le remboursement passe à 5 % en 2027",
+  "Ce comprimé rose est dans votre tiroir. Que vaut-il ?",
+  "Mal au ventre ou règles : le Spasfon n'a pas le même dossier",
+  "Spasfon : 14 pages pour comprendre une note « faible »",
+  "Le réflexe Spasfon face à son dossier officiel",
+  "Spasfon : pourquoi reste-t-il remboursé pour les règles ?"
+ ],
+ "miniatures": [
+  {
+   "nom": "Le comprimé étiqueté",
+   "description": "Un seul comprimé rose, très gros, sa plaquette floue derrière. Une étiquette en carton porte le mot officiel et dit qui parle.",
+   "mots": "« FAIBLE », DIT LA HAS"
+  },
+  {
+   "nom": "Le calendrier",
+   "description": "Un calendrier papier, quatre jours entourés en rouge, la plaquette rose posée dessus.",
+   "mots": "ET ÇA MARCHE ?"
+  },
+  {
+   "nom": "Deux tiroirs",
+   "description": "Deux tiroirs vus de dessus. Dans l'un, des feuilles. Dans l'autre, le comprimé rose seul.",
+   "mots": "UNE SEULE ÉTUDE ?"
+  },
+  {
+   "nom": "La bouillotte",
+   "description": "Une bouillotte énorme, un petit comprimé rose devant.",
+   "mots": "ET LUI ?"
+  },
+  {
+   "nom": "Le ticket",
+   "description": "La boîte sur un ticket de pharmacie, zéro euro en très gros.",
+   "mots": "REMBOURSÉ : 0 €"
+  },
+  {
+   "nom": "La case vide",
+   "description": "Une plaquette dont une seule alvéole est vide, en très gros plan.",
+   "mots": "IL MANQUE QUOI ?"
+  }
+ ],
+ "titre": "Spasfon et règles douloureuses : ce qui manque au dossier",
+ "miniature": {
+  "description": "Image 1280 x 720. Très gros plan d'un seul comprimé rose, rond et brillant, dans la moitié gauche (environ 65 % de la hauteur). La plaquette d'aluminium est floue derrière lui. À droite, une étiquette en carton crème, avec œillet et ficelle, comme les autres miniatures de la série. Texte en Anton noir, sur deux lignes : « FAIBLE » avec ses guillemets, énorme, puis DIT LA HAS, deux fois plus petit. L'étiquette ne touche pas le comprimé. Fond bordeaux très sombre (#2A0A16), lumière de côté. Le rose du comprimé est la seule couleur vive. Bas à droite libre pour la durée. Aucun visage, aucun ventre, aucune croix rouge, aucun logo. Le mot vise la note du service rendu, pas le comprimé : la voix le dit avant 0:25. Pas encore montée : à tester à 168 x 94 pixels, le rose et « FAIBLE » doivent se lire.",
+  "mots": "« FAIBLE », DIT LA HAS",
+  "images_a_trouver": [
+   "Photo prise par le créateur : un comprimé Spasfon rose sorti de sa plaquette, sur une table sombre, près d'une fenêtre, téléphone à 15 cm. Prendre aussi la boîte entière, de face.",
+   "Secours : comprimé rose sans marque sur https://www.pexels.com/search/pink%20pill/ (alors le nom ne vient que du titre)."
+  ]
+ },
+ "ouverture": [
+  {
+   "temps": "0:00 à 0:04",
+   "image": "La vraie boîte filmée par le créateur. Un comprimé rose tombe sur la table.",
+   "voix": "Du Spasfon contre les règles douloureuses ? En 2017, le laboratoire"
+  },
+  {
+   "temps": "0:04 à 0:08",
+   "image": "Page 5 de l'avis, vraie capture. La phrase du paragraphe gynécologie se surligne. En bas : HAS, 27 septembre 2017, p. 5.",
+   "voix": "n'a fourni « aucune donnée clinique pertinente », dit l'avis officiel."
+  },
+  {
+   "temps": "0:08 à 0:12",
+   "image": "Page 6, « avis favorable au maintien de l'inscription », surligné.",
+   "voix": "Pourtant, ce comprimé rose reste remboursé, même pour cet usage."
+  },
+  {
+   "temps": "0:12 à 0:17",
+   "image": "Avis de 2011, page 3 : « 300 patients » entouré. Puis la boîte.",
+   "voix": "Pour le ventre, c'est différent : une étude existe, sur trois cents patients."
+  },
+  {
+   "temps": "0:17 à 0:21",
+   "image": "Les deux vraies conclusions, l'une sous l'autre. Le mot « faible » s'allume deux fois.",
+   "voix": "Mais la note du service rendu est la même : « faible »."
+  },
+  {
+   "temps": "0:21 à 0:25",
+   "image": "Le comprimé seul, plan calme.",
+   "voix": "Ce mot ne veut pas dire que Spasfon est inutile."
+  },
+  {
+   "temps": "0:25 à 0:30",
+   "image": "Écran : « Teva, 2023 : près de 60 ans d'usage », avec la source.",
+   "voix": "Son fabricant met d'ailleurs en avant près de soixante ans d'usage."
+  },
+  {
+   "temps": "0:30 à 0:34",
+   "image": "Les deux paragraphes côte à côte, entiers et lisibles, rien de caché.",
+   "voix": "Alors, où se cache la différence entre ces deux dossiers ?"
+  },
+  {
+   "temps": "0:34 à 0:37",
+   "image": "Le regard remonte d'une ligne.",
+   "voix": "Une seule ligne plus haut, un mot change."
+  },
+  {
+   "temps": "0:37 à 0:41",
+   "image": "Une pharmacie, sans visage. Texte fixe : « Ne changez rien seul à votre traitement ».",
+   "voix": "D'abord, une règle : ne changez rien seul à votre traitement."
+  },
+  {
+   "temps": "0:41 à 0:45",
+   "image": "Le texte reste à l'écran.",
+   "voix": "Enceinte, ou douleur forte et inhabituelle ? Demandez un avis médical."
+  }
+ ],
+ "plan": [
+  {
+   "temps": "0:00 à 0:45",
+   "titre": "Le ventre contre les règles",
+   "contenu": "La phrase de 2017, l'étude sur le ventre, la même note. Le fabricant a sa phrase avant 0:30. Les deux avertissements de santé sont dits et écrits."
+  },
+  {
+   "temps": "0:45 à 2:15",
+   "titre": "Pour le ventre : la bonne surprise",
+   "contenu": "Avis de 2011, page 3 : étude contre placebo, 300 patients, 7 jours. Échelle animée de 0 à 100 : 62,0 vers 25,9 avec Spasfon ; 61,8 vers 33,8 avec placebo. Écart : 7,8 points. Dire que ces chiffres ne valent que pour le ventre. « Il n'a jamais été testé » est donc faux."
+  },
+  {
+   "temps": "2:15 à 3:15",
+   "titre": "Pourquoi la note a baissé quand même",
+   "contenu": "L'avis de 2008 disait « statistiquement et cliniquement significative » et donnait la note « modéré ». En 2011, avec la même étude rappelée, la commission écrit « impact faible » et passe à « faible » (p. 5). Elle regarde aussi la gravité du trouble et la qualité de vie. La note n'est donc pas un oui ou un non sur l'efficacité."
+  },
+  {
+   "temps": "3:15 à 4:45",
+   "titre": "Pour les règles : la preuve",
+   "contenu": "Retournement de l'étiquette, puis page 5 de l'avis de 2017, paragraphe gynécologie entier. Trois phrases : « Aucune donnée clinique pertinente… » ; « Aucune recommandation ne préconise l'utilisation d'antispasmodiques lors d'une douleur pelvienne » (tous les antispasmodiques, pas seulement Spasfon) ; « traitement d'appoint ». Dire une fois que le texte vise les douleurs en gynécologie, dysménorrhées et endométriose citées. Lire qu'il existe d'autres médicaments, sans en conseiller."
+  },
+  {
+   "temps": "4:45 à 5:05",
+   "titre": "Ce que la phrase ne dit pas",
+   "contenu": "En 20 secondes. « Aucune donnée pertinente fournie » n'est pas « aucune étude ». L'avis de 2014 (p. 4) cite un essai chez 116 femmes, pour un avortement : pas de différence, étude non retenue."
+  },
+  {
+   "temps": "5:05 à 6:20",
+   "titre": "La ligne du dessus",
+   "contenu": "La différence cherchée depuis 0:30. Avis de 2017, juste avant chaque note : rapport entre efficacité et effets indésirables « modeste » pour le ventre (p. 4), « faible » en gynécologie, « mal établi » pour les coliques néphrétiques (p. 5). Puis la même note finale : « faible ». Pour les coliques, l'avis écrit même « pas de place dans la stratégie thérapeutique ». Conclusion exacte : la HAS n'explique pas cet écart ici, et le mot « faible », seul, ne dit pas s'il existe une étude."
+  },
+  {
+   "temps": "6:20 à 7:10",
+   "titre": "Pourquoi il reste remboursé",
+   "contenu": "Page 6 : avis favorable au maintien, sauf pour les voies biliaires, taux proposé 15 %. Le remboursement n'est pas une preuve d'efficacité, et la baisse de 2027 n'est pas une sanction contre Spasfon. Une boîte prescrite, une seule ligne de calcul, 15 secondes."
+  },
+  {
+   "temps": "7:10 à 7:50",
+   "titre": "La réponse des laboratoires",
+   "contenu": "Teva, 2023 : près de soixante ans d'usage et plusieurs décennies de recherche clinique (traduit de l'anglais). Biocodex, acheteur annoncé le 17 décembre 2026 : sa réponse, ou « contacté le (date), sans réponse à ce jour »."
+  },
+  {
+   "temps": "7:50 à 8:20",
+   "titre": "Ce que nous en retenons",
+   "contenu": "Avis de la chaîne, puis la vidéo suivante, isolée."
+  }
+ ],
+ "suspects": [],
+ "preuve": {
+  "moment": "0:04 (phrase seule), puis 3:15 à 4:45 (paragraphe entier)",
+  "phrase_exacte": "Aucune donnée clinique pertinente dans cette indication n'a été fournie par le laboratoire.",
+  "document": "Haute Autorité de Santé, commission de la transparence, avis Spasfon du 27 septembre 2017, point 5.1.4",
+  "lien": "https://www.has-sante.fr/upload/docs/evamed/CT-16331_SPASFON_PIS_RI_Avis1_CT16331.pdf",
+  "page": "5",
+  "mise_en_scene": "Étiquette retournée, puis la vraie page 5 en entier, avec l'en-tête et le numéro. On plonge sur le paragraphe 5.1.4. Le surligneur suit la voix. Attention : la même phrase existe plus haut, page 5, pour la colique néphrétique. Cadrer celle qui suit le titre « gynécologie ». Aucune annonce de méthode : on lit, on ne dit pas « nous allons lire »."
+ },
+ "calcul": {
+  "hypotheses": "Une seule ligne, sans deux profils : l'enjeu en euros est trop petit pour un chapitre. Une boîte de 30 comprimés prescrite, 3,16 € honoraire compris (base publique, 27 décembre 2026). Taux de 15 %, puis 5 % à partir du 1er janvier 2027 (presse ; texte officiel non lu). Franchise de 1 € par boîte, plafond annuel non atteint, hors mutuelle.",
+  "profil1": "Une adulte soumise à la franchise",
+  "resultat1": "15 % font 0,47 €, puis 5 % font 0,16 €. Les deux sont sous la franchise de 1 €. Remboursement net : 0 € avant, 0 € après.",
+  "profil2": "Retiré",
+  "resultat2": "Retiré : la différence n'était que d'environ 30 centimes pour une mineure.",
+  "limites": "Montants minuscules : la vidéo parle de confiance. La mutuelle peut compléter ou non. Prix, taux et franchise à revérifier trois jours avant la sortie."
+ },
+ "wow": "Dans l'avis de 2017, la note finale est la même, mais la ligne juste au-dessus change : « modeste » pour le ventre, « faible » en gynécologie. Et en 2011, la note du ventre avait baissé de « modéré » à « faible », alors qu'une étude montrait un écart de 7,8 points sur 100.",
+ "fin": "« Nous aimerions que cette note dise aussi, en clair, s'il existe une étude. En attendant, votre pharmacien peut ouvrir cet avis avec vous. » Puis, dans un dernier paragraphe isolé, une phrase qui annonce la vidéo suivante du calendrier.",
+ "question_epinglee": "Chez vous, le Spasfon, c'est plutôt pour le ventre ou pour les règles ? (Merci de ne pas raconter votre dossier médical ici : pour votre cas, voyez votre pharmacien.)",
+ "sources": [
+  {
+   "nom": "HAS, avis du 27 septembre 2017",
+   "lien": "https://www.has-sante.fr/upload/docs/evamed/CT-16331_SPASFON_PIS_RI_Avis1_CT16331.pdf",
+   "page": "3, 4, 5, 6, 9",
+   "sert_a": "Preuve centrale, lignes « modeste », « faible » et « mal établi », notes par usage, maintien"
+  },
+  {
+   "nom": "HAS, avis du 17 septembre 2014",
+   "lien": "https://www.has-sante.fr/upload/docs/evamed/CT-12373_SPASFON_RI_Avis2_CT12373.pdf",
+   "page": "4, 5, 6, 8",
+   "sert_a": "Études écartées ; même phrase déjà écrite pour la gynécologie"
+  },
+  {
+   "nom": "HAS, avis du 22 juin 2011",
+   "lien": "https://www.has-sante.fr/upload/docs/application/pdf/2011-07/sfasfon_-_ct-9243.pdf",
+   "page": "3, 5",
+   "sert_a": "Étude de 300 patients pour le ventre ; note passée de « modéré » (2008) à « faible » (2011)"
+  },
+  {
+   "nom": "HAS, fiche Spasfon",
+   "lien": "https://www.has-sante.fr/jcms/c_2797530/fr/spasfon",
+   "page": "page web",
+   "sert_a": "Dernier avis affiché : 2017"
+  },
+  {
+   "nom": "Base publique des médicaments",
+   "lien": "https://base-donnees-publique.medicaments.gouv.fr/medicament/68081368/extrait",
+   "page": "page web",
+   "sert_a": "Prix de 3,16 €, taux de 15 %, usages remboursés"
+  },
+  {
+   "nom": "Le Quotidien du Pharmacien, décembre 2026",
+   "lien": "https://www.lequotidiendupharmacien.fr/gestion-de-lofficine/smr-les-taux-de-remboursement-15-et-5-enfin-publies",
+   "page": "page web, début seulement",
+   "sert_a": "Nouveaux taux publiés. Arrêté du 18 décembre 2026, publié le 19, d'après la presse : texte officiel non lu"
+  },
+  {
+   "nom": "JeChange, décembre 2026",
+   "lien": "https://www.jechange.fr/assurance/mutuelle-sante/news/remboursements-1er-janvier-2027-dentiste-50-pourcent-medicaments-5-pourcent",
+   "page": "page web",
+   "sert_a": "Spasfon de 15 à 5 %, franchise de 1 €, mineurs dispensés"
+  },
+  {
+   "nom": "Biocodex, communiqué du 17 décembre 2026",
+   "lien": "https://via.tt.se/pressmeddelande/4696742/biocodex-acquires-spasfonr-vogalener-and-vogalibr-from-teva-sante?publisherId=259167",
+   "page": "page web",
+   "sert_a": "Rachat à Teva Santé de trois marques, dont Spasfon, pour environ 100 M€"
+  },
+  {
+   "nom": "The Connexion, 28 octobre 2023",
+   "lien": "https://www.connexionfrance.com/news/efficacy-of-popular-period-pain-drug-spasfon-questioned-in-france/100940",
+   "page": "page web",
+   "sert_a": "Réponse de Teva, donnée à BFMTV"
+  }
+ ],
+ "droit": {
+  "permis": "« Selon la HAS, en 2017 », la phrase exacte, « service médical rendu faible », l'écart de l'étude de 2011 pour le ventre seulement, le prix de la boîte. Dire « nous lisons », jamais « nous conseillons ». Dire deux avertissements avant 0:45, à la voix et à l'écran.",
+  "interdit": "« Inutile », « placebo », « arnaque », « arrêtez-le », « aucune étude », « le laboratoire cache ». Pas de conseil pour prendre un autre médicament. Ne pas dire « remboursement supprimé ». Aucune personne reconnaissable montrée comme malade : les conditions de Pexels l'interdisent. Ne pas dire « pas de preuve, donc inefficace ». Ne pas expliquer la note par le mot « appoint » : la page 5 le contredit avec les coliques néphrétiques. Aucune photo de mineure.",
+  "reponse_de_la_marque": "Teva, à BFMTV, rapporté en anglais par The Connexion le 28 octobre 2023 : l'efficacité « is based on several decades of use in clinical research ». Teva cite aussi près de 60 ans d'usage et un rapport bénéfice/risque jugé positif. Traduire avec la mention « traduit de l'anglais », ou retrouver l'original. Le créateur doit écrire à Teva Santé et à Biocodex (contact presse dans le communiqué) au moins 10 jours avant la sortie.",
+  "recours": "Sans objet : un avis de la HAS n'est pas une sanction. Aucune faute n'est reprochée au laboratoire."
+ },
+ "images": [
+  "À faire par le créateur (10 minutes) : boîte de Spasfon de face, plaquette, comprimé qui tombe, main qui surligne une page imprimée",
+  "https://www.pexels.com/video/medicine-blister-packs-close-up-5406014/ (plaquettes, 11 s, vu par moteur de recherche)",
+  "https://www.pexels.com/search/videos/pharmacy%20shelf/ (rayon, sans visage)",
+  "https://www.pexels.com/search/videos/hot%20water%20bottle/ (bouillotte)",
+  "https://www.pexels.com/search/videos/calendar%20marker/ (calendrier : éviter le clip Mixkit 42629, déjà vu dans 5 vidéos)",
+  "Captures à faire ici : HAS 2011, 2014, 2017, base publique, communiqué Biocodex"
+ ],
+ "duree": "8:20 environ. Plus court qu'avant : l'explication fausse, le deuxième profil et la revue des études écartées sont partis.",
+ "date_conseillee": "Mardi 6 avril 2027, 18 h. Le 19 mars ne va plus : il était aussi visé par le supermarché. Écrire à Teva et à Biocodex au plus tard le 26 mars. Revérifier la fiche HAS, le prix et le taux le 3 avril. Prioritaire après Takata, Renault, supermarché, vétérinaires et permis : à fabriquer avant le 23 janvier seulement s'il reste du temps.",
+ "pari": "Non prouvé : que le public clique sur un médicament chez une chaîne de marques. M6 a fait 34 458 vues en trois ans, d'autres vidéos restent sous 12 000. Le sujet touche surtout les femmes. Une partie du public connaît déjà la controverse : notre apport est la comparaison ventre et règles, ligne par ligne. L'avis date de 2017 : dit dans la première phrase. Miniature non montée : la photo du comprimé manque.",
+ "critiques": [
+  {
+   "qui": "Tribunal des faits",
+   "critique": "L'explication par le mot « appoint » est contredite par la même page 5 (coliques néphrétiques).",
+   "reponse": "corrigé",
+   "raison": "Page relue. L'explication est supprimée. La vidéo montre la ligne « modeste », « faible », « mal établi », puis dit que la HAS n'explique pas la note finale."
+  },
+  {
+   "qui": "Tribunal du droit",
+   "critique": "Rouge en l'état à cause de cette réponse.",
+   "reponse": "corrigé",
+   "raison": "Même correction, dans le plan et dans la liste des phrases interdites."
+  },
+  {
+   "qui": "Concurrent",
+   "critique": "Une chaîne rivale ferait une vidéo sur cette erreur. Finir sur ce que l'on ne sait pas.",
+   "reponse": "corrigé",
+   "raison": "La limite est dite à 6:00, avec la page."
+  },
+  {
+   "qui": "Spectateur méfiant",
+   "critique": "Une énigme ne peut pas finir sur « à notre avis ».",
+   "reponse": "corrigé",
+   "raison": "L'énigme a maintenant une réponse écrite dans le document : la ligne du dessus."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "Quatre usages sont sans donnée pertinente ou sans donnée clinique, pas deux.",
+   "reponse": "corrigé",
+   "raison": "La phrase « deux dossiers sans donnée, deux notes » est supprimée."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "« Cliniquement significative » vient de l'avis de 2008. En 2011, la note est passée de « modéré » à « faible ».",
+   "reponse": "corrigé",
+   "raison": "Un chapitre entier, à 2:15."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "« Aucune donnée » n'est pas « aucune étude » : 116 femmes, avis de 2014.",
+   "reponse": "corrigé",
+   "raison": "Dit à 4:45."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "Dire une fois que le texte vise les douleurs en gynécologie.",
+   "reponse": "corrigé",
+   "raison": "À 3:15 et dans la fiche."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "Le taux de 5 % ne vaut qu'à partir du 1er janvier 2027 ; l'arrêté est du 18 décembre, publié le 19.",
+   "reponse": "corrigé",
+   "raison": "Titre de réserve, calcul et source corrigés."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "Écart en euros : dire « environ 30 centimes ».",
+   "reponse": "corrigé",
+   "raison": "Le second profil est retiré, la mention est corrigée."
+  },
+  {
+   "qui": "Tribunal du droit",
+   "critique": "« Rien de pertinent n'a été remis » dépasse le document, et la « note » doit être nommée.",
+   "reponse": "corrigé",
+   "raison": "On cite les mots exacts et on dit « la note du service rendu »."
+  },
+  {
+   "qui": "Tribunal du droit",
+   "critique": "« JUGÉ « FAIBLE » » fait croire que le comprimé ne marche pas.",
+   "reponse": "corrigé",
+   "raison": "Nouveau texte : « FAIBLE », DIT LA HAS. On perd un peu de choc, on gagne l'auteur du mot."
+  },
+  {
+   "qui": "Spectateur pressé et Spectateur méfiant",
+   "critique": "« JUGÉ « FAIBLE » » est parfait, à garder.",
+   "reponse": "refusé",
+   "raison": "Le droit passe d'abord. Le mot « FAIBLE » et le comprimé géant restent : c'est ce qui leur plaisait."
+  },
+  {
+   "qui": "Tribunal du droit",
+   "critique": "La réponse de Teva arrive trop tard.",
+   "reponse": "corrigé",
+   "raison": "Une phrase à 0:25, la réponse complète à 7:10."
+  },
+  {
+   "qui": "Tribunal du droit",
+   "critique": "Quatre obligations de santé.",
+   "reponse": "corrigé",
+   "raison": "Avertissement général et grossesse avant 0:45, pas de conseil de médicament, pas de « donc inefficace »."
+  },
+  {
+   "qui": "Tribunal du droit",
+   "critique": "Ajouter la phrase sur les antispasmodiques.",
+   "reponse": "corrigé",
+   "raison": "Lue à 3:15, avec sa portée exacte."
+  },
+  {
+   "qui": "Tribunal du droit",
+   "critique": "Retirer les suspects et les deux profils.",
+   "reponse": "corrigé",
+   "raison": "Liste de suspects vide, une seule ligne de calcul. Cela s'écarte de la règle des deux profils de la chaîne : le créateur doit le savoir."
+  },
+  {
+   "qui": "Spectateur pressé",
+   "critique": "Titre n° 6 : « Pourquoi vous donne-t-on du Spasfon pour vos règles ? ».",
+   "reponse": "refusé",
+   "raison": "Il promet un « pourquoi » que l'avis ne donne pas, et ne parle qu'à une partie du public."
+  },
+  {
+   "qui": "Spectateur méfiant",
+   "critique": "Titre n° 3 : « la preuve qui manque au Spasfon ».",
+   "reponse": "corrigé",
+   "raison": "Repris en plus exact : c'est une donnée qui manque au dossier. « La preuve qui manque » se lit comme « il ne marche pas »."
+  },
+  {
+   "qui": "Spectateur pressé et Spectateur méfiant",
+   "critique": "Départ à 0:31 : « lire ces pages, stylo en main », c'est l'école.",
+   "reponse": "corrigé",
+   "raison": "Toute annonce de méthode est supprimée, ainsi que « page 1 »."
+  },
+  {
+   "qui": "Spectateur pressé et Spectateur méfiant",
+   "critique": "0:08 : phrase trop rapide.",
+   "reponse": "corrigé",
+   "raison": "Phrase coupée. Aucune case ne dépasse 3,2 mots par seconde."
+  },
+  {
+   "qui": "Spectateur pressé",
+   "critique": "Ennui à 0:45 : passer tout de suite à l'étude sur le ventre.",
+   "reponse": "corrigé",
+   "raison": "C'est le premier chapitre."
+  },
+  {
+   "qui": "Spectateur méfiant",
+   "critique": "Ennui à 3:50 : les études écartées.",
+   "reponse": "corrigé",
+   "raison": "Réduites à 20 secondes."
+  },
+  {
+   "qui": "Spectateur pressé",
+   "critique": "En homme de 25 ans, je clique moins.",
+   "reponse": "corrigé",
+   "raison": "Rien à corriger dans le texte sans mentir sur le sujet. La note de demande est baissée."
+  },
+  {
+   "qui": "Concurrent",
+   "critique": "Une pharmacienne en blouse gagne contre une voix sans visage.",
+   "reponse": "corrigé",
+   "raison": "Nous ne jouons pas l'expert. Note de clic baissée, parade écrite."
+  },
+  {
+   "qui": "Concurrent et Tribunal du droit",
+   "critique": "Le 19 mars est pris deux fois.",
+   "reponse": "corrigé",
+   "raison": "Nouvelle date : 6 avril."
+  }
+ ],
+ "spectateur_presse": {
+  "part_a": "0:31 dans l'ancienne ouverture",
+  "pourquoi": "« Lire ces pages ensemble, stylo en main » : c'est l'école. Phrase supprimée. Risque restant : il se sent peu concerné. Note donnée : 66."
+ },
+ "spectateur_mefiant": {
+  "part_a": "0:31 dans l'ancienne ouverture",
+  "pourquoi": "Des devoirs, puis une réponse qui n'était qu'un avis. Les deux sont corrigés. Risque restant : un avis de 2017. Note donnée : 40, puis 45 après ses corrections."
+ },
+ "concurrent": "Une pharmacienne en blouse répond face caméra : « Pourquoi le Spasfon ? ». Il lui faut deux jours, et on la croit d'emblée sur la santé.",
+ "parade": "Ne pas jouer l'expert. Montrer ce qu'elle ne montrera sans doute pas : la note du ventre qui baisse entre 2008 et 2011, et les mots « modeste » et « faible » une ligne au-dessus de la même note. Ajouter notre courrier aux laboratoires et leur réponse.",
+ "note_finale": {
+  "clic": 18,
+  "demande": 13,
+  "retention": 10,
+  "preuve": 13,
+  "originalite": 6,
+  "duree": 4,
+  "faisabilite": 4,
+  "total": 68,
+  "bareme": "clic /30, demande /20, rétention /15, preuve /15, originalité /10, durée /5, faisabilité /5. Jugement, pas une mesure."
+ },
+ "feu": "orange",
+ "feu_raison": "La cause du rouge est corrigée. Reste orange : sujet de santé, photo du comprimé à faire, courriers à Teva et Biocodex à envoyer."
+}

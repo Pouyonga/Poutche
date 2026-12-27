@@ -1,0 +1,436 @@
+{
+ "id": "permis",
+ "sujet": "Permis de conduire : le forfait 20 heures, ligne par ligne",
+ "note_enqueteur": 82,
+ "croyance": "Vous croyez que le forfait 20 heures est le prix du permis.",
+ "document_dit": "Le document dit que les candidats reçus fin 2025 ont fait 34 heures de leçons et dépensé 1 967 € en moyenne pour se préparer (sondage officiel).",
+ "titres": [
+  "Permis : le forfait dit 20 heures, la moyenne dit 34",
+  "Le forfait 20 heures n'est pas la moyenne du permis",
+  "Permis : 14 heures d'écart entre le forfait et la moyenne",
+  "Pourquoi tant de forfaits permis s'arrêtent à 20 heures",
+  "Permis à 20 heures : 8 % l'ont passé, voici la suite",
+  "1 967 € en moyenne : la dépense des candidats reçus au permis",
+  "Auto-école : le chiffre à chercher avant de signer",
+  "Permis : le ticket complet, ligne par ligne",
+  "20 heures de conduite, c'est un minimum, pas une promesse",
+  "Votre enfant passe le permis ? Lisez cette ligne avant de signer",
+  "L'examen du permis est gratuit. Où part l'argent ?",
+  "Permis : le délai après un échec, de 42 à 80 jours",
+  "Au permis, les femmes dépensent 287 € de plus en moyenne",
+  "Permis : le nombre à trouver dans le contrat avant de signer",
+  "Vingt heures : la ligne du contrat que l'on oublie de lire"
+ ],
+ "miniatures": [
+  {
+   "nom": "Le disque A et l'étiquette",
+   "description": "Le disque A de jeune conducteur, rouge et blanc, énorme, collé à l'arrière d'une voiture, avec une étiquette de prix par-dessus le bord.",
+   "mots": "1 967 €"
+  },
+  {
+   "nom": "Le ticket par la vitre",
+   "description": "Un ticket de caisse très long qui sort par la vitre d'une voiture. Bonne idée, mais le papier blanc se lit mal en petit.",
+   "mots": "+14 HEURES"
+  },
+  {
+   "nom": "Le panneau de toit",
+   "description": "Le panneau « AUTO-ÉCOLE » d'une voiture, vu d'en bas, sur ciel sombre. Très clair, mais difficile à trouver libre et sans enseigne.",
+   "mots": "20 H ? NON"
+  },
+  {
+   "nom": "Le volant et les pièces",
+   "description": "Un volant dont le centre est rempli de pièces. Déjà vu ailleurs, et le montage paraît faux.",
+   "mots": "ENCORE ?"
+  },
+  {
+   "nom": "Le compteur",
+   "description": "Un compteur de voiture dont l'aiguille dépasse un repère « 20 ». Il faut réfléchir pour comprendre.",
+   "mots": "34"
+  },
+  {
+   "nom": "Le carton rose déchiré",
+   "description": "L'ancien permis rose, déchiré en deux. Fort, mais on pense au retrait de permis. Fausse promesse.",
+   "mots": "RECALÉ"
+  }
+ ],
+ "titre": "Permis : le forfait dit 20 heures, la moyenne dit 34",
+ "miniature": {
+  "description": "Image déjà montée : miniatures/permis.jpg, 1280 x 720. À gauche, le disque A rouge et blanc, énorme, environ 87 % de la hauteur. Derrière, l'arrière d'une voiture bleue, avec un feu rouge à droite. En haut à droite, une grande étiquette de carton blanc cassé, un peu penchée, attachée au disque par une ficelle. Mots exacts : « 1 967 € », en Anton noir, sur une seule ligne. Aucune plaque, aucun logo, aucun visage, coin bas droit libre. À améliorer : le disque est un dessin, pas une photo. Le remplacer par un vrai disque photographié sur une vraie voiture.",
+  "mots": "1 967 €",
+  "images_a_trouver": [
+   "Vrai disque A : à photographier par le créateur sur une voiture sombre, en plein jour, plaque hors cadre (2 minutes)",
+   "Déjà utilisées, à créditer : voir miniatures/sources_images.txt (licences CC BY-SA)",
+   "Étiquette : déjà faite, en code"
+  ],
+  "note": "7,5/10, note de la direction artistique sur l'image montée. En dessous du 9 demandé : ne pas publier telle quelle. Il manque un vrai disque A photographié. « 1 967 € » étonne peu ceux qui viennent de payer.",
+  "duel": "Disque A bat carton rose (pas de fausse promesse), bat compteur (rien à calculer), bat volant (vraie photo), bat ticket (lisible en petit), bat panneau de toit (plus facile à photographier sans enseigne)."
+ },
+ "ouverture": [
+  {
+   "temps": "0:00,0 à 0:03,4",
+   "image": "Voiture d'auto-école vue de l'arrière, puis « 20 h » s'imprime sur un ticket.",
+   "voix": "Au permis, le forfait dit souvent 20 heures."
+  },
+  {
+   "temps": "0:03,4 à 0:08,1",
+   "image": "La vraie page 42. Surligneur sur « en moyenne 34 heures de leçons ». En bas : « sondage officiel, rapport d'avril 2026 ». Deux plans, aucun au-delà de 4 secondes.",
+   "voix": "Fin 2025, les candidats reçus en avaient fait 34, en moyenne."
+  },
+  {
+   "temps": "0:08,1 à 0:12,7",
+   "image": "Page 44, « 1 967 € » surligné, puis imprimé sur le ticket. Petit texte : « +14 h, notre calcul ». Deux plans, aucun au-delà de 4 secondes.",
+   "voix": "Pour se préparer, ils ont dépensé 1 967 euros en moyenne."
+  },
+  {
+   "temps": "0:12,7 à 0:17,4",
+   "image": "Mains sur un volant et levier de vitesse, passager hors cadre. Deux plans, aucun au-delà de 4 secondes.",
+   "voix": "Vingt heures, c'est pourtant légal : c'est le minimum, en boîte manuelle."
+  },
+  {
+   "temps": "0:17,4 à 0:19,1",
+   "image": "Une clé tombe dans une main.",
+   "voix": "Et certains y arrivent."
+  },
+  {
+   "temps": "0:19,1 à 0:24,2",
+   "image": "Page 42, « 8 % » surligné. Deux plans, aucun au-delà de 4 secondes.",
+   "voix": "À l'été 2024, 8 % des candidats ont passé l'examen après 20 heures."
+  },
+  {
+   "temps": "0:24,2 à 0:26,3",
+   "image": "« 70 % » surligné, même page.",
+   "voix": "Parmi eux, 70 % ont réussi."
+  },
+  {
+   "temps": "0:26,3 à 0:28,9",
+   "image": "Le ticket, arrêté à « 20 h ».",
+   "voix": "Le forfait ne ment donc pas."
+  },
+  {
+   "temps": "0:28,9 à 0:30,6",
+   "image": "Le ticket continue de sortir et dépasse le cadre.",
+   "voix": "Il décrit une minorité."
+  },
+  {
+   "temps": "0:30,6 à 0:34,0",
+   "image": "Deux tickets côte à côte, un court et un long.",
+   "voix": "Alors, dans quel groupe êtes-vous, ou votre enfant ?"
+  },
+  {
+   "temps": "0:34,0 à 0:36,9",
+   "image": "La page 47, « avant la signature du contrat » surligné.",
+   "voix": "L'auto-école doit vous évaluer avant la signature,"
+  },
+  {
+   "temps": "0:36,9 à 0:39,9",
+   "image": "Un vrai contrat sur une table, noms cachés. Le doigt descend.",
+   "voix": "et prévoir un nombre d'heures pour vous."
+  },
+  {
+   "temps": "0:39,9 à 0:42,5",
+   "image": "La fiche officielle de l'Institut national de la consommation, « nombre prévisionnel d'heures » surligné.",
+   "voix": "Il doit figurer dans votre contrat."
+  },
+  {
+   "temps": "0:42,5 à 0:45,0",
+   "image": "Un stylo s'arrête au-dessus de la signature.",
+   "voix": "L'avez-vous lu, vous, avant de signer ?"
+  }
+ ],
+ "plan": [
+  {
+   "temps": "0:00-0:45",
+   "titre": "Le ticket s'imprime",
+   "contenu": "20 heures au forfait, 34 en moyenne, 1 967 €. Les 8 % tout de suite. La ligne du contrat est annoncée clairement."
+  },
+  {
+   "temps": "0:45-1:35",
+   "titre": "Ligne 1 : le code, 30 €",
+   "contenu": "D'abord la limite, en une phrase : les abandons ne sont pas dans le sondage, et sa taille n'est pas donnée. Puis, selon les moniteurs, les premières leçons servent à rattraper le code, facturées comme des heures de conduite (p. 42)."
+  },
+  {
+   "temps": "1:35-2:25",
+   "titre": "Ligne 2 : les 20 premières heures",
+   "contenu": "Le minimum légal en boîte manuelle, 13 heures en automatique. Attention : 54,4 % de réussite en automatique contre 61,4 % en manuelle en 2025 (p. 34)."
+  },
+  {
+   "temps": "2:25-3:50",
+   "titre": "Ligne 3 : les 14 heures suivantes",
+   "contenu": "Le calcul, avec deux tickets qui sortent côte à côte. Mention « notre calcul » à l'écran."
+  },
+  {
+   "temps": "3:50-4:50",
+   "titre": "Ligne 4 : l'attente",
+   "contenu": "Après un échec, le délai médian est passé de 42 à 80 jours en cinq ans (p. 5). Il faut continuer à conduire. 200 € par mois : estimation de 2014, jamais réévaluée, le dire à la voix (p. 46)."
+  },
+  {
+   "temps": "4:50-5:10",
+   "titre": "Ligne 5 : zéro euro",
+   "contenu": "« Le passage de l'examen est gratuit » (p. 71). L'auto-école peut facturer son accompagnement : à lire dans le contrat."
+  },
+  {
+   "temps": "5:10-6:40",
+   "titre": "La ligne que l'on ne lit pas",
+   "contenu": "Un vrai contrat, noms et enseigne cachés. L'évaluation obligatoire avant la signature (p. 47) et le nombre d'heures prévu. Si le créateur n'a pas de contrat rempli : le contrat type officiel, dit comme tel."
+  },
+  {
+   "temps": "6:40-7:40",
+   "titre": "Pourquoi 20 ?",
+   "contenu": "La preuve : « produit d'appel », écrit la mission (p. 49). Elle ajoute que ces forfaits « peuvent avoir des effets néfastes » sur la préparation (p. 45). Juste après, la réponse des auto-écoles : la pression d'élèves qui veulent passer dès 20 heures (p. 49)."
+  },
+  {
+   "temps": "7:40-8:10",
+   "titre": "Ce qui raccourcit le ticket",
+   "contenu": "Conduite accompagnée : 76,3 % de réussite contre 56,2 % en filière classique en 2025 (p. 34). Tout le monde n'a pas une voiture et un parent libre (p. 44)."
+  },
+  {
+   "temps": "8:10-8:35",
+   "titre": "La vingt-et-unième heure",
+   "contenu": "Avis du créateur, puis vidéo suivante."
+  }
+ ],
+ "suspects": [
+  {
+   "nom": "Le code",
+   "pourquoi_on_y_croit": "C'est la première dépense que l'on voit.",
+   "document_qui_ecarte": "L'épreuve coûte 30 €. Mais un code mal su se paie ensuite en leçons de conduite, selon les moniteurs (p. 42).",
+   "lien": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2828 ; https://www.vie-publique.fr/files/rapport/pdf/304214.pdf",
+   "page": "page web ; p. 42"
+  },
+  {
+   "nom": "Le prix de l'examen",
+   "pourquoi_on_y_croit": "On paie pour passer un examen, donc on pense qu'il coûte cher.",
+   "document_qui_ecarte": "« le passage de l’examen est gratuit : aucun droit de présentation n’est exigé par l’État ». L'auto-école peut facturer son accompagnement.",
+   "lien": "https://www.vie-publique.fr/files/rapport/pdf/304214.pdf",
+   "page": "71"
+  }
+ ],
+ "preuve": {
+  "moment": "6:40",
+  "phrase_exacte": "nombre d’entre elles proposent, comme produit d’appel, des forfaits calculés sur la base de 20 heures d’enseignement de la conduite",
+  "document": "Inspection générale de l'administration, rapport 25075-R, avril 2026",
+  "lien": "https://www.vie-publique.fr/files/rapport/pdf/304214.pdf",
+  "page": "49",
+  "mise_en_scene": "Le ticket se retourne : au dos, la vraie page 49. Surligneur sur « produit d'appel ». La voix dit « écrit la mission ». Puis la page 45, sur les « effets néfastes ». La réponse des auto-écoles suit sans coupure. Le contrat et son nombre d'heures ont déjà été montrés à 5:10 : on ne les cache pas pour la fin."
+ },
+ "calcul": {
+  "hypotheses": "Dépense moyenne de 1 967 € divisée par 34 heures : 57,85 € par heure, tous frais mélangés. C'est un ordre de grandeur, pas un tarif.",
+  "profil1": "L'élève prêt à 20 heures",
+  "resultat1": "20 x 57,85 € = environ 1 157 €",
+  "profil2": "L'élève dans la moyenne, 34 heures",
+  "resultat2": "1 967 €, soit environ 810 € de plus",
+  "limites": "Les frais fixes (code, dossier) ne se divisent pas par heure : l'écart réel dépend de chaque contrat. Candidats reçus au quatrième trimestre 2025, toutes filières, taille non donnée, sans ceux qui ont abandonné. Ne pas y ajouter le coût d'un échec, déjà en partie compris dans la moyenne. Dire « dépense de préparation », pas « coût du permis » : le rapport refuse cette expression (p. 44). Forme : deux tickets sortent de la même imprimante, l'un s'arrête, l'autre continue."
+ },
+ "wow": "À l'été 2024, 8 % des candidats ont passé l'examen après 20 heures, et 70 % d'entre eux ont réussi (p. 42). Le forfait n'est donc pas un mensonge : il décrit une minorité.",
+ "fin": "« Moi, je ne demanderais pas le prix du forfait. Je demanderais le prix de la vingt-et-unième heure. » Puis une seule phrase isolée pour la vidéo suivante, à écrire selon le calendrier.",
+ "question_epinglee": "Combien d'heures de conduite avez-vous faites avant d'avoir le permis ? Dites aussi l'année.",
+ "sources": [
+  {
+   "nom": "Inspection générale de l'administration, rapport 25075-R, avril 2026",
+   "lien": "https://www.vie-publique.fr/files/rapport/pdf/304214.pdf",
+   "page": "5, 34, 42, 44, 45, 46, 47, 49, 71",
+   "sert_a": "Les 34 heures, les 1 967 €, le produit d'appel, l'attente, l'examen gratuit"
+  },
+  {
+   "nom": "Service-Public, permis B",
+   "lien": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2828",
+   "page": "page web, 27 décembre 2026",
+   "sert_a": "Code à 30 €, minimum de 20 heures, 13 heures en boîte automatique"
+  },
+  {
+   "nom": "Institut national de la consommation, fiche auto-école",
+   "lien": "https://www.inc-conso.fr/node/12563",
+   "page": "page web, vérifiée le 14 janvier 2025",
+   "sert_a": "Évaluation avant signature, contenu du contrat, frais à afficher"
+  },
+  {
+   "nom": "Lepermislibre, prix du permis (auto-école en ligne)",
+   "lien": "https://www.lepermislibre.fr/permis-conduire/prix-permis",
+   "page": "page web, 27 décembre 2026",
+   "sert_a": "Recoupement : forfait code et 20 heures à 1 234 € en moyenne selon son étude interne de 2023. Il cite aussi 35 heures selon l'UFC-Que Choisir, étude non retrouvée"
+  }
+ ],
+ "droit": {
+  "permis": [
+   "« Selon un sondage officiel auprès des candidats reçus »",
+   "« Produit d'appel », en citant la mission",
+   "« 20 heures est le minimum légal en boîte manuelle »",
+   "« Le passage de l'examen est gratuit », en citant la page 71",
+   "« Le passage de l'examen est gratuit », en citant la page 71"
+  ],
+  "interdit": [
+   "« Arnaque », « piège », « les auto-écoles mentent »",
+   "« 20 heures ne suffisent jamais » : la mission dit que c'est assez pour certains (p. 7)",
+   "« 92 % ratent » : les 8 % sont ceux qui ont passé l'examen après 20 heures",
+   "« L'heure coûte 57,85 € »",
+   "Nommer ou montrer une enseigne",
+   "« Quatorze heures, écrites noir sur blanc » : le 14 est notre calcul",
+   "« Il faut 34 heures » : c'est une moyenne constatée, pas un besoin",
+   "« Quatorze heures, écrites noir sur blanc » : le 14 est notre calcul",
+   "« Il faut 34 heures » : c'est une moyenne constatée, pas un besoin"
+  ],
+  "reponse_de_la_marque": "Les auto-écoles disent subir la pression d'élèves qui veulent passer dès 20 heures, avec parfois des menaces de poursuites (p. 49). À lire dans la vidéo. La mission répond qu'elle ne voit pas cette obligation dans le contrat type.",
+  "recours": "Sans objet : rapport d'inspection, aucune sanction. À revérifier avant la sortie : le prix du code, le minimum d'heures et les suites données au rapport."
+ },
+ "images": [
+  "Leçon de conduite, mains et volant : https://www.pexels.com/search/videos/driving%20lesson/",
+  "Pédales et levier de vitesse : https://www.pexels.com/search/videos/gear%20shift/",
+  "Imprimante de caisse, ticket qui sort : https://www.pexels.com/search/videos/receipt/",
+  "À fournir par le créateur : un vrai contrat d'auto-école avec le nombre d'heures prévu, noms et enseigne cachés (le sien, celui d'un proche, avec son accord)",
+  "À photographier par le créateur : le disque A, pour la miniature"
+ ],
+ "duree": "environ 8:35",
+ "date_conseillee": "Mardi 27 avril 2027, 18 h. Darty vise la même date : c'est Darty qui doit bouger. Ne passe pas dans les cinq sujets prioritaires du concurrent : à fabriquer avant le 23 janvier seulement s'il reste du temps et si un vrai contrat est trouvé. Garder six semaines avec Ryanair, qui utilise aussi le ticket (avancer Ryanair ou reculer le permis au 11 mai).",
+ "pari": [
+  "Que l'écart 20 contre 34 surprenne. Ceux qui ont passé le permis récemment le savent déjà : viser les parents et les 18-25 ans qui n'ont pas signé.",
+  "Demande forte mais tenue par de gros comptes : 262 742 vues sur les frais en plus (4 ans), 31 687 (2 semaines). Le même fait chez deux petites chaînes : 7 vues (10 jours) et 195 (un mois).",
+  "Qu'un vrai contrat, noms cachés, suffise à nous distinguer. Il n'est pas encore trouvé.",
+  "Aucun prix moyen officiel d'un forfait de 20 heures n'a été trouvé."
+ ],
+ "critiques": [
+  {
+   "qui": "Spectateur pressé",
+   "critique": "Titre proposé : « on vous vend 20 heures, il en faut 34 en moyenne ».",
+   "reponse": "refusé",
+   "raison": "« Il en faut » est faux : 34 est ce qu'ont fait les reçus, pas un besoin. Les deux spectateurs classent aussi notre titre premier."
+  },
+  {
+   "qui": "Spectateur pressé",
+   "critique": "Le titre sur les 287 € de plus aux femmes fait plus cliquer.",
+   "reponse": "refusé",
+   "raison": "Rien dans la vidéo n'en parle, et lui-même le dit trompeur. Gardé dans la liste, avec « en moyenne »."
+  },
+  {
+   "qui": "Spectateur pressé",
+   "critique": "Départ à 0:12 sur le nom de l'inspection.",
+   "reponse": "corrigé",
+   "raison": "Le nom passe en bas de l'écran. La voix parle du spectateur."
+  },
+  {
+   "qui": "Spectateur pressé",
+   "critique": "Phrase sur le nombre d'heures à lire avant la signature.",
+   "reponse": "corrigé",
+   "raison": "Elle ferme l'ouverture."
+  },
+  {
+   "qui": "Spectateur pressé",
+   "critique": "45 secondes de prudence à 0:45.",
+   "reponse": "corrigé",
+   "raison": "Une phrase, au début de la ligne 1."
+  },
+  {
+   "qui": "Spectateur pressé, Spectateur méfiant et Concurrent",
+   "critique": "L'Allemagne, la Grèce et le salaire du moniteur ennuient.",
+   "reponse": "corrigé",
+   "raison": "Coupés."
+  },
+  {
+   "qui": "Spectateur méfiant",
+   "critique": "Miniature : essayer « +14 HEURES ».",
+   "reponse": "refusé",
+   "raison": "Le pressé préfère le prix et « +14 HEURES » répète le titre. L'image montée porte « 1 967 € » et le droit la juge verte."
+  },
+  {
+   "qui": "Spectateur méfiant",
+   "critique": "Départ à 0:23 : « Pourquoi vendre 20 ? » Tout le monde le devine.",
+   "reponse": "corrigé",
+   "raison": "Question retirée. Les 8 % et 70 % prennent sa place."
+  },
+  {
+   "qui": "Spectateur méfiant",
+   "critique": "Remonter la ligne du contrat à 5:00.",
+   "reponse": "corrigé",
+   "raison": "Elle est à 5:10 et déjà dite dans l'ouverture."
+  },
+  {
+   "qui": "Tribunal des faits et Tribunal du droit",
+   "critique": "« Quatorze heures, écrites ici, noir sur blanc » est faux.",
+   "reponse": "corrigé",
+   "raison": "Phrase supprimée. « +14 h, notre calcul » s'affiche."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "Préciser candidats reçus, fin 2025, en moyenne.",
+   "reponse": "corrigé",
+   "raison": "Dit dans la deuxième phrase."
+  },
+  {
+   "qui": "Tribunal des faits et Tribunal du droit",
+   "critique": "Minimum légal : en boîte manuelle seulement.",
+   "reponse": "corrigé",
+   "raison": "Dit dans l'ouverture."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "Titres sans « en moyenne », et « coût du permis ».",
+   "reponse": "corrigé",
+   "raison": "Titres corrigés. On dit « dépense de préparation »."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "Examen gratuit : invérifiable.",
+   "reponse": "refusé",
+   "raison": "Vérifié pendant cette relecture : page 71, « le passage de l'examen est gratuit ». Citation et page corrigées."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "8 % et 70 % : dire l'année. 200 € : dire 2014.",
+   "reponse": "corrigé",
+   "raison": "Les deux années sont dites à la voix."
+  },
+  {
+   "qui": "Tribunal du droit",
+   "critique": "« Produit d'appel » : toujours attribuer à la mission.",
+   "reponse": "corrigé",
+   "raison": "« écrit la mission », puis réponse des auto-écoles."
+  },
+  {
+   "qui": "Tribunal du droit",
+   "critique": "Trop de plans à suspects et de tickets.",
+   "reponse": "corrigé",
+   "raison": "Plus d'énigme ici, seulement des lignes. Le ticket reste : le droit l'accorde à cette vidéo."
+  },
+  {
+   "qui": "Concurrent",
+   "critique": "Le fait est déjà connu. Montrer un vrai contrat, noms cachés.",
+   "reponse": "corrigé",
+   "raison": "Placé à 5:10 et demandé au créateur. Il reste à trouver : la note en tient compte."
+  },
+  {
+   "qui": "Concurrent",
+   "critique": "Deux chiffres au plus avant 0:20.",
+   "reponse": "refusé",
+   "raison": "Il y en a trois : 20, 34 et 1 967 €. Le troisième est celui de la miniature, il doit être confirmé tôt."
+  },
+  {
+   "qui": "Concurrent et Tribunal du droit",
+   "critique": "Même date que Darty.",
+   "reponse": "corrigé",
+   "raison": "Le permis garde le 27 avril, Darty doit bouger."
+  }
+ ],
+ "spectateur_presse": {
+  "part_a": "0:12 (ancienne ouverture)",
+  "pourquoi": "Le nom de l'inspection générale. Puis ennui à 0:45 et à 6:00. Corrigé, mais non rejoué."
+ },
+ "spectateur_mefiant": {
+  "part_a": "0:23 (ancienne ouverture)",
+  "pourquoi": "« Pourquoi vendre 20 ? » : la réponse est évidente. La question est retirée. Non rejoué."
+ },
+ "concurrent": "Il appellerait dix auto-écoles et montrerait dix prix barrés. Deux jours suffisent. Le cœur du sujet est déjà en ligne. Défense estimée : 4/10.",
+ "parade": "Un vrai contrat, noms cachés, avec le nombre d'heures prévu. Sans lui, la vidéo ressemble à celles qui existent : la garder en réserve.",
+ "note_finale": {
+  "detail": {
+   "clic/30": 18,
+   "demande/20": 14,
+   "rétention/15": 10,
+   "preuve/15": 13,
+   "originalité/10": 3,
+   "durée/5": 4,
+   "faisabilité/5": 3
+  },
+  "total": 65
+ },
+ "feu": "vert",
+ "feu_raison": "Aucun problème de droit après correction. Le frein est ailleurs : sujet déjà traité, miniature à 7,5 et contrat à trouver."
+}

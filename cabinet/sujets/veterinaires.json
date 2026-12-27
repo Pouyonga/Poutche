@@ -1,0 +1,463 @@
+{
+ "id": "veterinaires",
+ "sujet": "Clinique vétérinaire : qui décide du prix de la consultation ?",
+ "note_enqueteur": 83,
+ "croyance": "Vous croyez que votre vétérinaire fixe lui-même tous ses prix.",
+ "document_dit": "Le document dit que des éléments « suggèrent que les directions de certains réseaux corporates décident des augmentations de tarifs » (avis, p. 65). 27,6 % des vétérinaires travaillaient dans ces réseaux au premier semestre 2025 (p. 36 et 37).",
+ "titres": [
+  "Votre vétérinaire ne fixe pas toujours ses prix",
+  "Vétérinaire : qui a écrit le prix de votre consultation ?",
+  "Chez le véto, certains prix se décident sans lui",
+  "Votre vétérinaire n'est peut-être plus son propre patron",
+  "Un véto sur quatre travaille dans un réseau d'investisseurs",
+  "Vétérinaire : certains prix, vous ne les comparez jamais",
+  "Réseau ou indépendant : votre vétérinaire vous l'a-t-il dit ?",
+  "Vétérinaire : la hausse de 6 % annoncée par un réseau",
+  "Le chat, le véto et l'investisseur",
+  "Votre véto a un siège social, et vous l'ignorez peut-être",
+  "M&M's, croquettes et vétérinaires : le lien inattendu",
+  "Chez le véto, le prix que vous ne comparez pas",
+  "Le document que votre clinique vétérinaire doit vous montrer",
+  "Vétérinaire : demandez ce nom avant de demander le prix",
+  "La grille de prix derrière votre vétérinaire"
+ ],
+ "miniatures": [
+  {
+   "nom": "La collerette étiquetée",
+   "description": "Un chat en collerette, plein cadre, avec une grosse étiquette de carton attachée au bord du plastique. La collerette fait un cercle clair, reconnaissable même en petit.",
+   "mots": "QUI DÉCIDE ?"
+  },
+  {
+   "nom": "La collerette entonnoir",
+   "description": "La même collerette vue de dessus, remplie de pièces. Amusant, mais il faut une vraie collerette et l'image ressemble à une moquerie de l'animal.",
+   "mots": "ÇA RENTRE"
+  },
+  {
+   "nom": "La barre chocolatée au cabinet",
+   "description": "Une vraie barre chocolatée posée sur une table de soins, à côté d'un stéthoscope. Très surprenant, mais laisse croire que Mars fait monter les prix. Le rapport britannique dit le contraire.",
+   "mots": "VOTRE VÉTO ?"
+  },
+  {
+   "nom": "La caisse de transport",
+   "description": "Une caisse de transport de chat, avec un code-barres géant à la place de la grille. Sujet moins clair en petit.",
+   "mots": "SCANNÉ"
+  },
+  {
+   "nom": "La seringue et l'étiquette",
+   "description": "Une seringue de vaccin énorme et une étiquette de prix. On pense à la santé humaine, pas à l'animal.",
+   "mots": "PRIX LIBRE ?"
+  },
+  {
+   "nom": "L'os et le ticket",
+   "description": "Un os à mâcher dont le bout devient un ticket de caisse. Joli, mais c'est un montage qui fait dessin.",
+   "mots": "DEUX FOIS"
+  }
+ ],
+ "titre": "Chez le véto, certains prix se décident sans lui",
+ "miniature": {
+  "description": "Cadrage serré, 1280 x 720. Sujet : vraie photo d'un chat en collerette transparente, de face. La collerette occupe 65 % de la hauteur, à droite du centre, sans toucher le coin bas droit. Une très grande étiquette en carton blanc cassé est accrochée par une ficelle au bord gauche. Mots exacts, en Anton noir, sur deux lignes : « QUI » puis « DÉCIDE ? ». Les deux lignes font ensemble environ 40 % de la hauteur. Aucun autre texte. Fond vert d'eau de clinique, flou, plus sombre sur les bords. Œillet et ficelle orangés. L'étiquette ne couvre ni les yeux ni la truffe. Aucun logo, aucun visage humain, aucun nom de réseau.",
+  "mots": "QUI DÉCIDE ?",
+  "images_a_trouver": [
+   "Chat en collerette, de face, lumineux : https://www.pexels.com/search/cat%20cone/ (licence à lire sur la page)",
+   "Secours : chien en collerette : https://www.pexels.com/search/dog%20cone/",
+   "Étiquette en carton avec ficelle : à photographier par le créateur, 1 minute, sur une table claire"
+  ],
+  "note": "7,5/10 estimés sur le papier. Fort : l'animal, l'objet connu, une question qui complète le titre. Faible : aucun chiffre, et la photo n'est pas encore choisie. La rivale « 117 € ou 274 € ? » reste plus concrète. En dessous de 9 : à refaire si le test à 160 pixels déçoit.",
+  "duel": "Collerette étiquetée bat seringue (animal visible), bat os (vraie photo), bat caisse (plus lisible), bat entonnoir (moins moqueur), bat barre chocolatée (elle laisse entendre une accusation contre Mars). Pour les mots : « QUI DÉCIDE ? » bat « +6 % », lu comme une hausse générale, et « QUI FIXE LE PRIX ? », trop long en petit."
+ },
+ "ouverture": [
+  {
+   "temps": "0:00,0 à 0:03,7",
+   "image": "Gros plan : un chat en collerette sur une table de consultation.",
+   "voix": "Chez le véto, certains prix se décident sans lui."
+  },
+  {
+   "temps": "0:03,7 à 0:07,8",
+   "image": "La vraie page 52 de l'avis, paragraphe 184. Surligneur sur « fixés par la direction du réseau ». En bas : « témoignage, Autorité de la concurrence, octobre 2025 ». Deux plans, aucun au-delà de 4 secondes.",
+   "voix": "Un vétérinaire raconte : la direction du réseau fixait les prix."
+  },
+  {
+   "temps": "0:07,8 à 0:12,7",
+   "image": "Même page, paragraphe 182. « (6 %) » remplit l'écran. Deux plans, aucun au-delà de 4 secondes.",
+   "voix": "En 2023 ou 2024, un réseau annonce aussi une hausse de 6 %,"
+  },
+  {
+   "temps": "0:12,7 à 0:14,7",
+   "image": "« Il y en aura 2 pour cette année » surligné.",
+   "voix": "et une deuxième dans l'année."
+  },
+  {
+   "temps": "0:14,7 à 0:18,8",
+   "image": "Même page, paragraphe 185, « aucune consigne » surligné. Deux plans, aucun au-delà de 4 secondes.",
+   "voix": "D'autres réseaux affirment, de leur côté, ne donner aucune consigne."
+  },
+  {
+   "temps": "0:18,8 à 0:23,3",
+   "image": "Dix silhouettes de colliers, sept restent en clair. En bas : « 72,4 %, premier semestre 2025 ». Deux plans, aucun au-delà de 4 secondes.",
+   "voix": "Et environ sept vétérinaires sur dix travaillent hors de ces réseaux."
+  },
+  {
+   "temps": "0:23,3 à 0:27,0",
+   "image": "Carte des régions, « 42,2 % » s'allume.",
+   "voix": "Mais en Île-de-France, quatre sur dix y sont déjà."
+  },
+  {
+   "temps": "0:27,0 à 0:32,3",
+   "image": "La vraie page 47, nette et lisible. Le surligneur avance avec la voix. Deux plans, aucun au-delà de 4 secondes.",
+   "voix": "Dans un réseau, des vétérinaires interrogés voyaient un intérêt à augmenter certains soins :"
+  },
+  {
+   "temps": "0:32,3 à 0:35,2",
+   "image": "« peu visibles » surligné, puis une radio d'animal. Tag « notre exemple ».",
+   "voix": "ceux dont vous voyez peu les prix."
+  },
+  {
+   "temps": "0:35,2 à 0:38,9",
+   "image": "Porte de clinique sans enseigne lisible.",
+   "voix": "Et votre clinique ? Si elle est dans un réseau,"
+  },
+  {
+   "temps": "0:38,9 à 0:42,1",
+   "image": "La page Service-Public, phrase sur les « réseaux professionnels » surlignée.",
+   "voix": "elle doit tenir son nom à votre disposition."
+  },
+  {
+   "temps": "0:42,1 à 0:45,0",
+   "image": "Une main tourne une feuille sur un comptoir.",
+   "voix": "Savez-vous où le lire, chez votre vétérinaire ?"
+  }
+ ],
+ "plan": [
+  {
+   "temps": "0:00-0:45",
+   "titre": "Sans lui",
+   "contenu": "Le témoignage, la hausse de 6 %, la réponse des autres réseaux et la page 47. Aucune page floutée, aucune annonce de méthode."
+  },
+  {
+   "temps": "0:45-1:25",
+   "titre": "Votre région",
+   "contenu": "La carte : 42,2 % en Île-de-France, 16,5 % en Occitanie, 27,6 % en France (p. 37). Deux phrases de contrepoids : la majorité n'est pas concernée, et un avis n'est pas une sanction."
+  },
+  {
+   "temps": "1:25-2:50",
+   "titre": "La grille qui vient d'en haut",
+   "contenu": "Le courrier demande de renvoyer « la grille tarifaire à jour » avant une date (p. 51). Puis un établissement « contraint à augmenter les tarifs de ses actes par l'investisseur du réseau » : un seul cas, le dire. Juste après, la réponse des réseaux : des prix conseillés, que le vétérinaire peut refuser (p. 52)."
+  },
+  {
+   "temps": "2:50-4:00",
+   "titre": "Les prix que l'on compare peu",
+   "contenu": "La page 47. Un réseau a interrogé ses vétérinaires, voici leur réponse. C'est un intérêt exprimé, pas une pratique constatée. Note 73 : 75 % des associés. Rappeler que des prix sont affichés en salle d'attente : c'est sur internet qu'ils manquent souvent (p. 46)."
+  },
+  {
+   "temps": "4:00-5:10",
+   "titre": "Mars, Nestlé : et si c'était la marque des croquettes ?",
+   "contenu": "Les liens au capital (p. 35). Puis le rapport britannique, en entier : pour au moins trois groupes sur cinq, les rachats ont mené à +9 % quatre ans plus tard, et aucun effet mesuré pour celui de Mars (p. 9). Drapeau et mention « Royaume-Uni ». En France : aucune mesure de ce type trouvée."
+  },
+  {
+   "temps": "5:10-5:45",
+   "titre": "Le scanner à rembourser",
+   "contenu": "Selon un syndicat, son coût est réparti sur tous les clients (p. 50 et 51). C'est une partie de la réponse, elle n'est pas écartée."
+  },
+  {
+   "temps": "5:45-6:15",
+   "titre": "Deux carnets de santé",
+   "contenu": "Trente secondes. +6 € pour un chat en bonne santé, +48 € pour un vieux chien suivi. Dire l'essentiel : le gros du risque est sur les soins lourds, pas sur le vaccin."
+  },
+  {
+   "temps": "6:15-7:20",
+   "titre": "Les prix ont-ils vraiment monté ?",
+   "contenu": "Montrer les deux côtés. Les courbes de la page 49 et, sur la même page, l'Ordre des vétérinaires qui y voit « une forte hausse des tarifs ». Page 50 : l'Ordre et des laboratoires jugent la hausse plus marquée dans les réseaux. Les réseaux répondent : examens plus poussés, salaires, énergie."
+  },
+  {
+   "temps": "7:20-8:30",
+   "titre": "Qui décide, alors ?",
+   "contenu": "La preuve, page 65 : les éléments « suggèrent » que des directions décident. Un logiciel peut rendre les prix difficiles à changer (p. 52 et 65). Aucune mesure de représailles trouvée, mais un risque de perdre des investissements ou des recrutements."
+  },
+  {
+   "temps": "8:30-9:15",
+   "titre": "Le document à lire",
+   "contenu": "Les « conditions générales de fonctionnement » de la clinique : réseau et conditions tarifaires doivent y figurer, selon l'arrêté du 30 juillet 2026. Avis du créateur, puis vidéo suivante."
+  }
+ ],
+ "suspects": [
+  {
+   "nom": "Mars et Nestlé",
+   "pourquoi_on_y_croit": "Ils vendent des croquettes et sont liés à deux groupes de cliniques. Le lien a déjà fait l'objet de reportages.",
+   "document_qui_ecarte": "Pas écarté en France : aucune mesure trouvée. Au Royaume-Uni : « we did not observe any impact of acquisitions made by Linnaeus on average prices or insurance claim values ». Linnaeus appartient à Mars Petcare. Mais le même paragraphe dit que, pour au moins trois groupes sur cinq, les rachats ont mené à +9 % de prix moyens quatre ans plus tard. Toujours lire les deux phrases ensemble. Ne pas citer le Conseil d'État ici : il a jugé le droit de détenir des parts, pas les prix.",
+   "lien": "https://www.autoritedelaconcurrence.fr/sites/default/files/integral_texts/2025-10/25a12.pdf ; https://assets.publishing.service.gov.uk/media/69c2aed8a661abbaa1cf9dde/Summary_of_final_report_24.3.26.pdf",
+   "page": "avis p. 35 ; rapport britannique p. 8 et 9"
+  },
+  {
+   "nom": "Le scanner à rembourser",
+   "pourquoi_on_y_croit": "Un appareil coûte cher, et tous les clients contribuent à le financer, selon un syndicat (p. 50 et 51).",
+   "document_qui_ecarte": "Pas écarté en France : c'est une partie de l'explication. Au Royaume-Uni, l'autorité dit ne pas avoir vu de preuve convaincante d'un lien fort entre hausses et investissements de qualité. Elle ne cite pas le scanner : ne pas lui faire dire.",
+   "lien": "https://assets.publishing.service.gov.uk/media/69c2aed8a661abbaa1cf9dde/Summary_of_final_report_24.3.26.pdf",
+   "page": "avis p. 50 et 51 ; rapport britannique p. 10"
+  }
+ ],
+ "preuve": {
+  "moment": "7:20",
+  "phrase_exacte": "« suggèrent que les directions de certains réseaux corporates décident des augmentations de tarifs »",
+  "document": "Autorité de la concurrence, avis 25-A-12 du 13 octobre 2025, paragraphe 212",
+  "lien": "https://www.autoritedelaconcurrence.fr/sites/default/files/integral_texts/2025-10/25a12.pdf",
+  "page": "65",
+  "mise_en_scene": "La musique s'arrête. La vraie page 65, plein écran. Le surligneur passe d'abord sur « suggèrent », puis sur « certains réseaux », puis sur « décident ». La voix dit : « L'Autorité ne dit pas tous. Elle dit certains. » Deux preuves plus tôt : page 51, « contraint à augmenter les tarifs de ses actes par l'investisseur du réseau » (un seul cas), et page 47, « intérêt à augmenter les prix d’actes spécialisés peu visibles » et « intérêt à baisser les prix d’actes d’appels très comparables » (avis de vétérinaires interrogés par un réseau). Le vaccin et la radio sont nos exemples, pas ceux du document."
+ },
+ "calcul": {
+  "hypotheses": "Une seule hausse de 6 %, celle du courriel, appliquée aux actes seulement, pas aux médicaments. Dépenses d'actes inventées pour l'exemple : 100 € et 800 € par an. Le taux de la seconde hausse n'est pas écrit dans le document.",
+  "profil1": "Un chat en bonne santé : 100 € d'actes par an",
+  "resultat1": "+6 € par an. Si la seconde hausse était aussi de 6 % : +12,36 €.",
+  "profil2": "Un vieux chien suivi : 800 € d'actes par an",
+  "resultat2": "+48 € par an. Si la seconde hausse était aussi de 6 % : +98,88 €.",
+  "limites": "Simulation, pas une moyenne française. Un seul réseau, non nommé, courriels de 2023 et 2024. Aucun prix moyen français par type de clinique trouvé. Exemple britannique, à part : 18,3 % de plus en moyenne dans cinq groupes que chez les indépendants, pour consultations, soins et médicaments, sans correction de la qualité ni des coûts (p. 8 et 9). Durée à l'écran : 30 secondes."
+ },
+ "wow": "Dans le document interne d'un réseau, « 75 % des associés estiment pertinent des hausses de prix sur les actes spécialisés pour lesquels les prix ne sont pas comparables et comparés entre cliniques concurrentes » (avis, p. 47, note 73). C'est leur opinion, pas la preuve d'une hausse. Le passage sur les services funéraires est retiré.",
+ "fin": "« Votre vétérinaire peut être excellent, en réseau ou pas. Moi, avant une opération, je lirais d'abord les conditions de fonctionnement de la clinique : le réseau et les tarifs doivent y être. » Puis une phrase isolée pour la vidéo suivante, selon le calendrier.",
+ "question_epinglee": "Savez-vous si votre clinique vétérinaire fait partie d'un groupe ? Dites-nous comment vous l'avez appris.",
+ "sources": [
+  {
+   "nom": "Autorité de la concurrence, avis 25-A-12, 13 octobre 2025",
+   "lien": "https://www.autoritedelaconcurrence.fr/sites/default/files/integral_texts/2025-10/25a12.pdf",
+   "page": "35, 36, 37, 46, 47, 49 à 52, 65",
+   "sert_a": "Tout le récit français, le courriel, la preuve, les réponses des réseaux"
+  },
+  {
+   "nom": "CMA, autorité britannique, résumé du rapport final, 24 mars 2026",
+   "lien": "https://assets.publishing.service.gov.uk/media/69c2aed8a661abbaa1cf9dde/Summary_of_final_report_24.3.26.pdf",
+   "page": "8, 9, 10",
+   "sert_a": "Écart de 18,3 %, +9 % après rachat pour au moins trois groupes sur cinq, aucun effet mesuré pour Linnaeus (Mars). Royaume-Uni seulement"
+  },
+  {
+   "nom": "Service-Public Entreprendre, vétérinaire",
+   "lien": "https://entreprendre.service-public.gouv.fr/vosdroits/F38214?lang=fr",
+   "page": "page web vérifiée par le site le 7 août 2026, relue le 27 décembre 2026",
+   "sert_a": "Le vétérinaire tient à disposition le nom de ses réseaux professionnels et répond sur ses honoraires"
+  },
+  {
+   "nom": "WebLex, « Cabinet des vétérinaires : des règles de fonctionnement précisées », 17 septembre 2026",
+   "lien": "https://www.weblex.fr/weblex-actualite/cabinet-des-veterinaires-des-regles-de-fonctionnement-precisees",
+   "page": "page web, 27 décembre 2026",
+   "sert_a": "Résume l'arrêté du 30 juillet 2026 : réseaux professionnels et conditions tarifaires dans un document mis à la disposition du public, en clinique et sur le site s'il existe. Source secondaire : texte du Journal officiel non lu, à ouvrir sur Légifrance avant la voix"
+  }
+ ],
+ "droit": {
+  "permis": [
+   "« Selon l'Autorité, des éléments suggèrent que des directions de certains réseaux décident des augmentations »",
+   "« En 2023 ou 2024, un réseau, non nommé, annonce… »",
+   "« Anicura appartient au groupe Mars », « Nestlé Purina est entré au capital d'IVC Evidensia en 2019 »",
+   "Les 18,3 % et les +9 %, avec « Royaume-Uni » à l'écran",
+   "« La clinique doit tenir le nom de son réseau à votre disposition »"
+  ],
+  "interdit": [
+   "« Nestlé possède votre vétérinaire »",
+   "« 18 % plus cher en France »",
+   "« Mars fait monter les prix »",
+   "« Les prix vétérinaires ont explosé », ou l'inverse « ils ont juste suivi l'inflation » : montrer les deux lectures de la page 49",
+   "« Entente » : l'avis parle d'une possibilité, sous conditions",
+   "« Rien n'oblige à l'afficher » : faux. Ne pas dire non plus que l'Autorité « demandait » cet affichage sans parler de l'arrêté du 30 juillet 2026",
+   "Coller le courriel à un nom de réseau, même par l'image",
+   "« Ils prescrivent leurs croquettes »",
+   "« Le Conseil d'État innocente Mars » : il n'a pas jugé les prix",
+   "Logo ou façade d'un réseau près du courriel non nommé ; visage d'un vétérinaire"
+  ],
+  "reponse_de_la_marque": "Dans l'avis : certains réseaux envoient des prix « conseillés » que le vétérinaire peut refuser, d'autres disent n'envoyer aucune consigne (p. 52 et 53). La hausse refléterait la demande d'examens plus poussés (p. 50). Aucune réponse publique du syndicat des groupes à l'avis n'a été trouvée : lui écrire avant la sortie. Dans la vidéo : une phrase dès l'ouverture, puis à 1:25 et à 6:15.",
+  "recours": "Sans objet : c'est un avis, il ne condamne personne. Conseil d'État, 10 juillet 2023 : actionnariat non interdit dans les cas jugés (p. 42 et 43)."
+ },
+ "images": [
+  "Chat ou chien en collerette : https://www.pexels.com/search/videos/dog%20cone/",
+  "Consultation vétérinaire, mains et animal, sans visage : https://www.pexels.com/search/videos/veterinarian/",
+  "Salle d'attente avec animal : https://www.pexels.com/search/videos/vet%20clinic/",
+  "Radio ou scanner animal : https://www.pexels.com/search/videos/x-ray%20dog/",
+  "À filmer par le créateur : une étiquette en carton, une gamelle de croquettes, un carnet de santé d'animal"
+ ],
+ "duree": "environ 9:15",
+ "date_conseillee": "Vendredi 19 février 2027, 18 h, à la place de V22 Écoles (proposition du concurrent, à trancher par le créateur). Sinon vendredi 2 avril 2027. À fabriquer avant le 23 janvier. Le vendredi suivant ne doit pas porter une autre miniature en forme de question.",
+ "pari": [
+  "Que le doute sur « qui décide » attire autant que la marque Mars ou Nestlé. Ce lien a déjà été traité (Envoyé spécial, 146 313 vues).",
+  "La demande n'est pas prouvée : 225 vues (Au Poil, 2 semaines), 4 572 (RTBF, 5 mois), 768 (RTL, 10 mois). La place est libre, ce n'est pas la même chose.",
+  "Que la page 47 vaille pour d'autres réseaux : le document n'en cite qu'un.",
+  "Que chacun cherche sa région sur la carte et reste."
+ ],
+ "critiques": [
+  {
+   "qui": "Spectateur pressé",
+   "critique": "Titre mou. Prendre « Votre vétérinaire n'est peut-être plus son propre patron ».",
+   "reponse": "refusé",
+   "raison": "Trop fort pour le document : il parle des prix, pas de la propriété de chaque cabinet, et sept vétérinaires sur dix ne sont pas dans ces réseaux. Le titre est quand même changé."
+  },
+  {
+   "qui": "Spectateur méfiant",
+   "critique": "Prendre « Chez le véto, certains prix se décident sans lui ».",
+   "reponse": "corrigé",
+   "raison": "Retenu. Le témoignage de la page 52 le dit et « certains » suit le document."
+  },
+  {
+   "qui": "Spectateur pressé et Spectateur méfiant",
+   "critique": "« +6 % » ne choque pas. Mettre « QUI DÉCIDE ? ».",
+   "reponse": "corrigé",
+   "raison": "Les deux sont d'accord, et le risque de faire croire à une hausse générale disparaît."
+  },
+  {
+   "qui": "Tribunal du droit",
+   "critique": "Mettre « QUI FIXE LE PRIX ? » sur la miniature.",
+   "reponse": "refusé",
+   "raison": "Même idée, mais 16 signes contre 12 : moins lisible sur une étiquette en petit. Le danger signalé est levé."
+  },
+  {
+   "qui": "Spectateur pressé",
+   "critique": "Départ à 0:35 : page entièrement floutée.",
+   "reponse": "corrigé",
+   "raison": "La page 47 est nette et lue dès l'ouverture."
+  },
+  {
+   "qui": "Spectateur pressé",
+   "critique": "Une minute de « ce n'est pas si grave ». Deux phrases suffisent.",
+   "reponse": "corrigé",
+   "raison": "Contrepoids réduit à deux phrases, après la carte."
+  },
+  {
+   "qui": "Spectateur pressé, Spectateur méfiant et Concurrent",
+   "critique": "Remonter la grille et la page 47.",
+   "reponse": "corrigé",
+   "raison": "Grille à 1:25, page 47 à 2:50. La réponse de l'Autorité garde la fin."
+  },
+  {
+   "qui": "Spectateur méfiant",
+   "critique": "Départ à 0:20 : réseau non nommé. Dire ce que l'on peut demander.",
+   "reponse": "corrigé",
+   "raison": "L'ouverture finit sur le droit du client. Le nom absent est dit dans le plan, sans en faire une énigme."
+  },
+  {
+   "qui": "Spectateur méfiant et Concurrent",
+   "critique": "6 € par an pour le chat : cela prouve que ce n'est pas grave.",
+   "reponse": "corrigé",
+   "raison": "Calcul réduit à 30 secondes, et la phrase dit que l'enjeu est dans les soins lourds. Pas supprimé : la règle de la chaîne demande un calcul par vidéo."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "« Rien n'oblige à l'afficher » est faux.",
+   "reponse": "corrigé",
+   "raison": "Vérifié sur Service-Public. Remplacé par l'obligation de tenir le nom à disposition."
+  },
+  {
+   "qui": "Tribunal des faits et Tribunal du droit",
+   "critique": "Dire à la place : « En octobre 2025, l'Autorité demandait cet affichage. »",
+   "reponse": "refusé",
+   "raison": "Exact mais dépassé. Un arrêté du 30 juillet 2026, trouvé pendant cette relecture, prévoit que les réseaux et les conditions tarifaires figurent dans un document mis à la disposition du public. Texte officiel à lire avant la voix."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "« La direction décide » : l'Autorité écrit « suggèrent ».",
+   "reponse": "corrigé",
+   "raison": "Le mot est repris, et surligné à l'écran."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "Le Conseil d'État n'écarte rien sur les prix.",
+   "reponse": "corrigé",
+   "raison": "Retiré de la piste Mars et Nestlé."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "Rapport britannique : ne pas taire les +9 %.",
+   "reponse": "corrigé",
+   "raison": "Les deux phrases sont toujours lues ensemble."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "Courbe des prix : montrer aussi « une forte hausse des tarifs ».",
+   "reponse": "corrigé",
+   "raison": "Un chapitre donne les deux lectures."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "Scanner « écarté » : non.",
+   "reponse": "corrigé",
+   "raison": "Présenté comme une partie de la réponse."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "« Prix que vous ne voyez pas » : inexact.",
+   "reponse": "corrigé",
+   "raison": "Remplacé par « dont vous voyez peu les prix ». Affichage en salle d'attente rappelé."
+  },
+  {
+   "qui": "Tribunal des faits et Tribunal du droit",
+   "critique": "La page 47 donne l'avis de vétérinaires, pas un ordre.",
+   "reponse": "corrigé",
+   "raison": "Dit à la voix dans l'ouverture et dans le chapitre."
+  },
+  {
+   "qui": "Tribunal du droit",
+   "critique": "Dater le courriel et donner la proportion avant 0:45.",
+   "reponse": "corrigé",
+   "raison": "« En 2023 ou 2024 » et « sept sur dix » sont dans l'ouverture."
+  },
+  {
+   "qui": "Tribunal du droit",
+   "critique": "La meilleure preuve du titre est page 51, paragraphe 180.",
+   "reponse": "corrigé",
+   "raison": "Ajoutée à 1:25, comme cas unique. La preuve finale est la page 65 : c'est la conclusion de l'Autorité, plus large qu'un seul cas."
+  },
+  {
+   "qui": "Tribunal du droit",
+   "critique": "Donner la réponse des réseaux juste après le courriel.",
+   "reponse": "corrigé",
+   "raison": "Ajoutée dans l'ouverture."
+  },
+  {
+   "qui": "Tribunal du droit",
+   "critique": "Couper les services funéraires, pas de logo ni de visage.",
+   "reponse": "corrigé",
+   "raison": "Coupé, et ajouté aux interdits."
+  },
+  {
+   "qui": "Concurrent",
+   "critique": "La carte des régions avant 1:30.",
+   "reponse": "corrigé",
+   "raison": "Carte à 0:45, un chiffre dès l'ouverture."
+  },
+  {
+   "qui": "Spectateur pressé",
+   "critique": "Fausses pistes que personne ne soupçonne : les laboratoires.",
+   "reponse": "corrigé",
+   "raison": "Chapitre supprimé."
+  },
+  {
+   "qui": "Concurrent",
+   "critique": "Mars et Nestlé tout de suite, dans le titre.",
+   "reponse": "refusé",
+   "raison": "Plus cliquable, mais le document ne prouve pas leur effet sur les prix en France. Le concurrent dit lui-même de ne pas le copier."
+  },
+  {
+   "qui": "Spectateur méfiant",
+   "critique": "Trop de fins avec « une seule question » et trop de miniatures en devinette.",
+   "reponse": "corrigé",
+   "raison": "La fin donne un document à lire. Règle ajoutée : pas deux miniatures en question à la suite."
+  }
+ ],
+ "spectateur_presse": {
+  "part_a": "0:35 (ancienne ouverture)",
+  "pourquoi": "La page « entièrement floutée ». Dans le plan, ennui à 0:45. Les deux points sont corrigés, mais la nouvelle version n'a pas été rejouée."
+ },
+ "spectateur_mefiant": {
+  "part_a": "0:20 (ancienne ouverture)",
+  "pourquoi": "Le réseau n'est pas nommé, il se sent floué. L'ouverture finit maintenant sur ce que la clinique doit lui dire. Non rejoué."
+ },
+ "concurrent": "Il titrerait « Votre véto appartient-il à la marque de vos croquettes ? », avec un chien et un os étiqueté. Sept jours lui suffiraient. Défense estimée : 8/10.",
+ "parade": "La carte des régions à 0:45, la page 47 à 2:50, et le document que la clinique doit montrer. Il n'a pas le troisième. Notre avantage : lire aussi la phrase britannique qui dérange.",
+ "note_finale": {
+  "detail": {
+   "clic/30": 18,
+   "demande/20": 10,
+   "rétention/15": 11,
+   "preuve/15": 13,
+   "originalité/10": 9,
+   "durée/5": 4,
+   "faisabilité/5": 4
+  },
+  "total": 69
+ },
+ "feu": "orange",
+ "feu_raison": "Le texte est corrigé. Reste à faire avant la voix : lire l'arrêté du 30 juillet 2026 au Journal officiel, et écrire au syndicat des groupes. Ensuite : vert."
+}

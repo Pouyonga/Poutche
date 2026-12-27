@@ -1,0 +1,467 @@
+{
+ "id": "darty_seb",
+ "sujet": "Électroménager : comment les prix en ligne remontaient, selon l'Autorité de la concurrence (2007 à 2014)",
+ "note_enqueteur": 77,
+ "croyance": "Vous croyez que « prix conseillé » veut dire conseil, et qu'en comparant trois magasins vous trouvez le vrai prix.",
+ "document_dit": "Le document dit que, de 2007 à 2014, ce prix était compris par les distributeurs « comme un prix à respecter », et que Darty et Boulanger n'hésitaient pas « à désigner auprès des fabricants ceux qui ne respectaient pas les prix conseillés ». SEB et Boulanger contestent.",
+ "titres": [
+  "Électroménager : quand « stock » voulait dire « prix »",
+  "Électroménager : qui faisait remonter les prix en ligne ?",
+  "La friteuse qui a augmenté « de 10 pièces »",
+  "Friteuse, lave-linge : le mot « stock » pour parler du prix",
+  "« Pas de réponse par écrit SVP » : les mails de l'électroménager",
+  "Darty, Boulanger : l'affaire du prix « conseillé »",
+  "Le jour où Boulanger a baissé ses prix, puis les a remontés",
+  "Friteuse : pourquoi le site moins cher a remonté son prix",
+  "Ce que « ni mini ni obligatoire » voulait dire",
+  "611 millions d'euros pour un prix « conseillé »",
+  "Électroménager : le mot « stock » dans les mails de SEB",
+  "« Une remontée de stock à 1800 » : un mail sur un frigo",
+  "Un site vend 20 % moins cher : un concurrent le signale",
+  "Électroménager : ces mails sur le prix « conseillé »",
+  "Moins cher sur Internet ? En 2010, on appelait le vendeur"
+ ],
+ "miniatures": [
+  {
+   "nom": "La friteuse muette",
+   "description": "Une friteuse familiale énorme, vue de face, ruban noir en travers comme une bouche fermée. Une étiquette en carton pend à la poignée.",
+   "mots": "« CRYPTÉE »"
+  },
+  {
+   "nom": "Le conseil barré",
+   "description": "Étiquette de rayon géante posée sur un lave-linge blanc, le mot CONSEILLÉ rayé au feutre.",
+   "mots": "PRIX CONSEILLÉ"
+  },
+  {
+   "nom": "Dix pièces",
+   "description": "Friteuse énorme et un post-it jaune écrit à la main.",
+   "mots": "+10 PIÈCES"
+  },
+  {
+   "nom": "Le hublot",
+   "description": "Hublot de lave-linge plein cadre, une feuille de papier enfermée derrière la vitre avec un seul mot.",
+   "mots": "« STOCK »"
+  },
+  {
+   "nom": "Les jumeaux",
+   "description": "Trois cafetières identiques alignées avec la même étiquette vide.",
+   "mots": "MÊME PRIX ?"
+  },
+  {
+   "nom": "Le mail froissé",
+   "description": "Un mail imprimé et froissé sur une plaque de cuisson.",
+   "mots": "« PAS DE RÉPONSE PAR ÉCRIT »"
+  }
+ ],
+ "titre": "Électroménager : qui faisait remonter les prix en ligne ?",
+ "miniature": {
+  "description": "Image 1280 x 720. Une friteuse électrique familiale, vue de face, remplit la moitié gauche. Un large ruban adhésif noir barre la façade, comme une bouche fermée. À droite, une étiquette en carton crème, œillet et ficelle, pend à la poignée. Texte en Anton noir : « CRYPTÉE », avec ses guillemets. Fond bleu nuit, lumière dure venant de la gauche, reflets nets sur le métal. Bas à droite libre. Aucun visage, aucun logo, aucun modèle reconnaissable d'une autre marque. Le mot est exact : « aucune communication écrite, ou alors cryptée » (p. 105), dans un mail qui parle bien des prix. Pas encore montée : vérifier à 168 x 94 pixels que l'on reconnaît une friteuse.",
+  "mots": "« CRYPTÉE »",
+  "images_a_trouver": [
+   "Une friteuse électrique avec un ruban adhésif noir en travers, photo prise par le créateur au téléphone, à hauteur de l'appareil, près d'une fenêtre",
+   "Solution de rechange : photo libre d'une friteuse de face, https://www.pexels.com/search/deep%20fryer/"
+  ]
+ },
+ "ouverture": [
+  {
+   "temps": "0:00 à 0:04",
+   "image": "Friteuse pleine image, un prix en ligne remonte. « Selon l'Autorité de la concurrence » écrit en bas.",
+   "voix": "Selon l'Autorité de la concurrence, des marques d'électroménager"
+  },
+  {
+   "temps": "0:04 à 0:07",
+   "image": "Communiqué du 19 décembre 2024 : « demander de remonter les prix de revente », surligné.",
+   "voix": "faisaient remonter les prix sur Internet."
+  },
+  {
+   "temps": "0:07 à 0:10",
+   "image": "« SEB et Boulanger contestent », texte fixe.",
+   "voix": "SEB et Boulanger, eux, le contestent."
+  },
+  {
+   "temps": "0:10 à 0:15",
+   "image": "Trois lave-linge identiques, la même étiquette. « 2007 à 2014 » en grand.",
+   "voix": "Vous compariez trois vendeurs, même prix ? Entre 2007 et 2014, ce n'était pas toujours un hasard."
+  },
+  {
+   "temps": "0:15 à 0:19",
+   "image": "Page 105 de la décision, la phrase se surligne.",
+   "voix": "Dans un mail interne, un salarié de SEB écrit : « aucune communication écrite,"
+  },
+  {
+   "temps": "0:19 à 0:21",
+   "image": "Le mot « cryptée » seul, silence.",
+   "voix": "ou alors cryptée »."
+  },
+  {
+   "temps": "0:21 à 0:26",
+   "image": "Tableau des sanctions, la ligne du total.",
+   "voix": "L'addition : six cent onze millions d'euros pour douze entreprises. Un recours est en cours."
+  },
+  {
+   "temps": "0:26 à 0:31",
+   "image": "Communiqué, page 5 : « désigner auprès des fabricants », surligné.",
+   "voix": "Et qui signalait les vendeurs moins chers ? Selon l'Autorité, d'autres vendeurs."
+  },
+  {
+   "temps": "0:31 à 0:36",
+   "image": "Même phrase, les noms Darty et Boulanger visibles.",
+   "voix": "Parmi eux, Darty et Boulanger, là où vous veniez peut-être comparer."
+  },
+  {
+   "temps": "0:36 à 0:41",
+   "image": "Étiquette « prix conseillé » en gros plan.",
+   "voix": "Pourtant, sur le papier, ce prix n'était que « conseillé »."
+  },
+  {
+   "temps": "0:41 à 0:45",
+   "image": "Page 48, la limite de remise.",
+   "voix": "Que risquait donc un vendeur trop généreux avec vous ?"
+  }
+ ],
+ "plan": [
+  {
+   "temps": "0:00 à 0:45",
+   "titre": "Les prix remontent",
+   "contenu": "Le fait est attribué dès les premiers mots, la contestation dite avant 0:10. Le vrai choc, les vendeurs qui signalent les autres, arrive à 0:26."
+  },
+  {
+   "temps": "0:45 à 2:15",
+   "titre": "Mars 2010 : deux friteuses, deux semaines de mails",
+   "contenu": "Pages 107 et 108. L'AH9000 : « gros problème » le 12 mars. L'AL8000 : « de 10 pièces » le 18 mars. Le 24 mars, le site ne vend plus rien « sur ce produit ». Expliquer que « Maismoinscher » est le nom d'un site. Le sens du mot « stock » est donné dans la même scène : page 46, lexique proposé par un vendeur, puis page 175, analyse de l'Autorité. « Dix pièces » lu comme dix euros : notre lecture, la décision ne convertit pas."
+  },
+  {
+   "temps": "2:15 à 3:15",
+   "titre": "Le conseil et la sanction",
+   "contenu": "La question de 0:41. Sur les tarifs : « ni mini ni obligatoire ». Dans les faits, selon des vendeurs, une remise tolérée de 10 à 15 % dans l'ensemble, selon les produits (p. 48 et 49), et des livraisons arrêtées ou menacées (communiqué, p. 4)."
+  },
+  {
+   "temps": "3:15 à 4:30",
+   "titre": "La preuve : 25 mars 2011",
+   "contenu": "Page 105. Le contexte d'abord : un vendeur est étonné par un courriel de SEB et rappelle que suggérer un prix de revente est interdit. Un salarié de SEB écrit en interne qu'il a « parfaitement raison », puis la phrase « cryptée ». Juste après, la réponse de SEB, qui réfute la conclusion de l'Autorité."
+  },
+  {
+   "temps": "4:30 à 5:40",
+   "titre": "Le vendeur qui signale les autres",
+   "contenu": "Notes du 12 novembre 2008 après un échange avec Darty (p. 108 et 109), puis communiqué, p. 5. Réponse de Fnac Darty : ni aveu ni reconnaissance de responsabilité, faits antérieurs au rachat de 2016."
+  },
+  {
+   "temps": "5:40 à 6:30",
+   "titre": "Le test de Boulanger",
+   "contenu": "16 juin 2010, un sèche-linge et un lave-linge, pas la friteuse. Boulanger s'aligne sur un site, Bosch réagit, Boulanger « accepte de remettre ses prix au bon niveau » (p. 57). Boulanger dit avoir « subi » le système. L'Autorité répond que cet argument « n'est pas fondé » (p. 274). Donner les deux."
+  },
+  {
+   "temps": "6:30 à 7:20",
+   "titre": "Octobre 2013 : les enquêteurs",
+   "contenu": "4 octobre : un robot cuiseur, « attention, pas de réponse par écrit SVP » (p. 110). Dire que ce mail parle de disponibilité, pas de prix. 17 octobre : visites et saisies. 3 décembre 2013 : le groupe de Bosch demande la clémence (p. 144)."
+  },
+  {
+   "temps": "7:20 à 8:10",
+   "titre": "La note, et ce qui n'est pas tranché",
+   "contenu": "611 millions, dont SEB 189,5, Darty 109, Boulanger 84,35. Dix sur douze n'ont pas contesté. Recours devant la cour d'appel de Paris : insérer l'arrêt s'il est tombé. La décision ne chiffre pas ce que chaque client a perdu : nous ne le faisons pas non plus."
+  },
+  {
+   "temps": "8:10 à 8:40",
+   "titre": "La note de bas de page",
+   "contenu": "Selon la note 586 de la décision, « stock » est, pour une fois, employé au sens propre. Avis, puis vidéo suivante."
+  }
+ ],
+ "suspects": [
+  {
+   "nom": "Le simple conseil",
+   "pourquoi_on_y_croit": "Les tarifs portaient la mention « ni mini ni obligatoire ». Un prix conseillé est normalement libre.",
+   "document_qui_ecarte": "Remise tolérée de 10 à 15 % dans l'ensemble, livraisons arrêtées ou menacées en cas d'écart ; prix « compris par les distributeurs comme un prix à respecter », selon l'Autorité.",
+   "lien": "https://www.autoritedelaconcurrence.fr/sites/default/files/integral_texts/2024-12/24d11.pdf",
+   "page": "48 et 49 (décision) ; 4 (communiqué, https://www.autoritedelaconcurrence.fr/fr/entityprint/pdf/node/10843)"
+  },
+  {
+   "nom": "Le fabricant tout seul",
+   "pourquoi_on_y_croit": "C'est lui qui envoie les mails et les tarifs.",
+   "document_qui_ecarte": "Darty et Boulanger « participaient pleinement à ces ententes » et désignaient aux fabricants les vendeurs moins chers, selon l'Autorité. Boulanger conteste.",
+   "lien": "https://www.autoritedelaconcurrence.fr/fr/entityprint/pdf/node/10843",
+   "page": "4 et 5"
+  }
+ ],
+ "preuve": {
+  "moment": "3:15 à 4:30, et un aperçu à 0:15",
+  "phrase_exacte": "aucune communication écrite, ou alors cryptée ne peut être autorisée sur le sujet",
+  "document": "Autorité de la concurrence, décision n° 24-D-11 du 19 décembre 2024, paragraphe 326 (repris aux paragraphes 630 et 1196)",
+  "lien": "https://www.autoritedelaconcurrence.fr/sites/default/files/integral_texts/2024-12/24d11.pdf",
+  "page": "105",
+  "mise_en_scene": "La page entière d'abord, avec son numéro. Le contexte est lu avant la phrase : le vendeur avait « parfaitement raison ». Puis le mot « cryptée » s'allume en dernier, musique coupée. Sur la même image, le communiqué de SEB avec « réfute donc catégoriquement ». À dire : « un salarié de SEB, dans un mail interne cité par l'Autorité »."
+ },
+ "calcul": {
+  "hypotheses": "Pas de calcul dans cette vidéo. La décision ne chiffre pas la perte par client. Les prix de 399 € et 1 800 € étaient des prix demandés par Whirlpool et LG, pas des prix conseillés : s'en servir comme prix de départ était faux.",
+  "profil1": "Retiré",
+  "resultat1": "Retiré",
+  "profil2": "Retiré",
+  "resultat2": "Retiré",
+  "limites": "Cela s'écarte de la règle des deux profils de la chaîne : le créateur doit le savoir. Inventer une perte serait plus grave."
+ },
+ "wow": "Page 108, un vendeur se plaint : « j'ai du stock sur mes étagères qui dort ! ». L'Autorité ajoute la note 586 : « « Stock » semble ici et pour une fois employé au sens propre. »",
+ "fin": "« Selon la note de l'Autorité, pour une fois, « stock » voulait dire « stock ». Nous, devant plusieurs prix identiques, nous nous demandons maintenant depuis quand ils le sont. » Dernière phrase isolée : la vidéo suivante, d'après le calendrier du jour.",
+ "question_epinglee": "Votre dernier gros appareil : magasin ou Internet, et le prix était-il vraiment différent ?",
+ "sources": [
+  {
+   "nom": "Autorité de la concurrence, décision 24-D-11, texte intégral (300 pages, document scanné)",
+   "lien": "https://www.autoritedelaconcurrence.fr/sites/default/files/integral_texts/2024-12/24d11.pdf",
+   "page": "6, 46, 48, 49, 57, 104 à 110, 129, 144, 175, 298 à 300",
+   "sert_a": "Tous les mails, le lexique, la limite de 15 %, les dates, les sanctions"
+  },
+  {
+   "nom": "Autorité de la concurrence, communiqué du 19 décembre 2024",
+   "lien": "https://www.autoritedelaconcurrence.fr/fr/entityprint/pdf/node/10843",
+   "page": "1, 4, 5, 7, 8 (fichier généré par le site : la numérotation peut bouger, vérifier au moment de la capture)",
+   "sert_a": "Résumé officiel, rôle de Darty et Boulanger, tableau des montants, qui a contesté"
+  },
+  {
+   "nom": "Autorité de la concurrence, décisions de 2024 ayant fait l'objet d'un recours",
+   "lien": "https://www.autoritedelaconcurrence.fr/fr/decisions-2024-ayant-fait-lobjet-dun-recours",
+   "page": "page web, ligne 24-D-11, lue le 27 décembre 2026",
+   "sert_a": "« recours pendant » devant la cour d'appel de Paris"
+  },
+  {
+   "nom": "Fnac Darty, communiqué du 19 décembre 2024",
+   "lien": "https://fnacdarty.com/wp-content/uploads/2024/12/20241219-adlc-v2-fr.pdf",
+   "page": "1",
+   "sert_a": "Réponse de la marque"
+  },
+  {
+   "nom": "Groupe SEB, communiqué du 19 décembre 2024",
+   "lien": "https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/12/FCBWR160666_20241219.pdf",
+   "page": "1",
+   "sert_a": "Réponse de la marque et annonce du recours"
+  }
+ ],
+ "droit": {
+  "permis": [
+   "« L'Autorité de la concurrence écrit que SEB utilisait un langage codé. SEB conteste. » dans la même phrase ou juste après",
+   "« Entre 2007 et 2014 », toujours au passé. SEB : 12 novembre 2008 au 15 octobre 2013. Darty : 12 novembre 2008 au 31 décembre 2014. Boulanger : 3 juillet 2008 au 15 octobre 2013, d'après l'article 3 (p. 299) ; la page 6 donne le 16 juin 2010, citer l'article 3",
+   "« Sanctionné », « selon la décision », « un salarié écrit »"
+  ],
+  "interdit": [
+   "Le présent : « Darty impose », « le prix conseillé est faux »",
+   "« Condamné définitivement », « arnaque », « voleurs », « toutes les marques », « tous les produits »",
+   "Dire combien chaque foyer a perdu",
+   "Nommer un salarié",
+   "Dire que Fnac Darty a avoué : le groupe précise le contraire",
+   "Écrire que « 10 pièces » vaut 10 euros comme un fait établi",
+   "Dire « un salarié rappelle la règle » : dire « un salarié de SEB écrit, en interne »",
+   "Coller la phrase « pas de réponse par écrit SVP » aux prix ou à une friteuse : elle parle d'un robot cuiseur disponible chez Darty",
+   "Dire « MAIS MOINS CHER » comme une plainte : c'est le nom du site",
+   "Un titre qui réunit Darty et SEB sans « contesté »"
+  ],
+  "reponse_de_la_marque": "Fnac Darty : ce choix « ne constituait ni un aveu ni une reconnaissance de responsabilité » ; grief limité à « un nombre limité de catégories de produits » et antérieur au rachat de 2016. SEB : « Il réfute donc catégoriquement la conclusion de l'Autorité de la concurrence ». Boulanger dit avoir « subi le système de prix imposés » (décision, p. 274). L'Autorité répond, même page, que cet argument « n'est pas fondé ».",
+  "recours": "Recours pendant devant la cour d'appel de Paris, page officielle lue le 27 décembre 2026. Aucun arrêt trouvé. À revérifier la veille de la mise en ligne : si un arrêt tombe, il change la vidéo et sa fin."
+ },
+ "images": [
+  "Friteuse, cafetière, lave-linge en gros plan : photos du créateur chez lui, sans marque visible",
+  "Rayon d'électroménager et étiquettes de prix : https://www.pexels.com/search/videos/appliance%20store/",
+  "Hublot de lave-linge qui tourne : https://www.pexels.com/search/videos/washing%20machine/",
+  "Boîte mail et clavier de bureau, plan serré : https://www.pexels.com/search/videos/office%20email/",
+  "Pages 46, 48, 49, 57, 105, 107 à 110, 175, 274 et 299 de la décision, vraies captures",
+  "Pages des communiqués de SEB et de Fnac Darty, vraies captures"
+ ],
+ "duree": "8:40 environ",
+ "date_conseillee": "Réserve. Pas de fabrication avant le 23 janvier. À sortir dans les jours qui suivent l'arrêt de la cour d'appel de Paris, dont la date est inconnue. Le 27 avril est rendu au permis.",
+ "pari": "Prouvé : les mails, le rôle décrit pour Darty et Boulanger et les sanctions sont dans la décision, mais SEB et Boulanger la contestent. Non prouvé : l'envie de cliquer. Les vidéos trouvées sur l'affaire font 971 et 1 759 vues en deux ans, et les deux spectateurs simulés mettent ce sujet dernier. Le « et alors ? » reste le risque principal : les faits ont plus de 12 ans. Un arrêt d'appel donnerait une raison d'en parler.",
+ "critiques": [
+  {
+   "qui": "Spectateur pressé et Spectateur méfiant",
+   "critique": "« Stock voulait dire prix » : je ne comprends pas, je balaie.",
+   "reponse": "corrigé",
+   "raison": "Titre changé. « Stock » devient une découverte à 0:45."
+  },
+  {
+   "qui": "Spectateur pressé",
+   "critique": "Titre avec « Pas de réponse par écrit SVP ».",
+   "reponse": "refusé",
+   "raison": "Cette phrase parle de la disponibilité d'un robot cuiseur, pas des prix. En titre, elle tromperait."
+  },
+  {
+   "qui": "Spectateur méfiant",
+   "critique": "Titre « « Prix conseillé » : ce n'était pas un conseil ».",
+   "reponse": "refusé",
+   "raison": "Le tribunal du droit l'écarte : affaire en appel, affirmation trop nette."
+  },
+  {
+   "qui": "Tribunal du droit",
+   "critique": "Version plus sûre : « le mot « stock » dans les mails de SEB ».",
+   "reponse": "refusé",
+   "raison": "Sûre, mais incomprise des deux spectateurs. Le titre final pose une question, au passé, sans nommer de marque : le risque est plus bas encore."
+  },
+  {
+   "qui": "Spectateur pressé",
+   "critique": "La réponse de 8:10 est le seul vrai choc : elle devrait ouvrir la vidéo.",
+   "reponse": "corrigé",
+   "raison": "Dite à 0:26, avec l'attribution."
+  },
+  {
+   "qui": "Spectateur pressé et Spectateur méfiant",
+   "critique": "0:10 : « dix pièces », je suis perdu.",
+   "reponse": "corrigé",
+   "raison": "Déplacé à 0:45, avec l'explication."
+  },
+  {
+   "qui": "Spectateur méfiant",
+   "critique": "« Vous comparez trois magasins : même prix » me retiendrait.",
+   "reponse": "corrigé",
+   "raison": "Repris à 0:10, au passé et daté."
+  },
+  {
+   "qui": "Spectateur pressé et Spectateur méfiant",
+   "critique": "Ennui à 2:10 : le tableau de traduction.",
+   "reponse": "corrigé",
+   "raison": "Fusionné avec les mails de mars 2010."
+  },
+  {
+   "qui": "Spectateur méfiant",
+   "critique": "Des mails de 2010, et alors ?",
+   "reponse": "corrigé",
+   "raison": "Pas de remède complet. Mise en réserve jusqu'à l'arrêt d'appel et note baissée."
+  },
+  {
+   "qui": "Concurrent",
+   "critique": "Ne pas fabriquer avant le 23 janvier, attendre la cour d'appel.",
+   "reponse": "corrigé",
+   "raison": "C'est la date conseillée."
+  },
+  {
+   "qui": "Tribunal du droit",
+   "critique": "L'Autorité et « SEB conteste » avant 0:10.",
+   "reponse": "corrigé",
+   "raison": "Premiers mots, puis 0:07."
+  },
+  {
+   "qui": "Tribunal du droit",
+   "critique": "Ajouter que Boulanger conteste.",
+   "reponse": "corrigé",
+   "raison": "À 0:07 et à 5:40, avec la réponse de l'Autorité."
+  },
+  {
+   "qui": "Tribunal des faits et Tribunal du droit",
+   "critique": "« Un salarié rappelle la règle » est mal résumé.",
+   "reponse": "corrigé",
+   "raison": "« Un salarié de SEB écrit », avec le contexte à 3:15."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "4:50 : contresens sur le vendeur étonné.",
+   "reponse": "corrigé",
+   "raison": "Page 105 relue. Il s'étonne du courriel de SEB et rappelle l'interdiction."
+  },
+  {
+   "qui": "Tribunal des faits et Tribunal du droit",
+   "critique": "Deux friteuses, pas une.",
+   "reponse": "corrigé",
+   "raison": "AH9000 et AL8000 distinguées."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "24 mars : plus de ventes « sur ce produit ».",
+   "reponse": "corrigé",
+   "raison": "Précision ajoutée."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "Demande de clémence de Bosch : 3 décembre 2013.",
+   "reponse": "corrigé",
+   "raison": "Date gardée, page 144 citée."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "Période de Boulanger contradictoire dans la décision.",
+   "reponse": "corrigé",
+   "raison": "On cite l'article 3 et la fiche signale l'écart."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "399 € et 1 800 € ne sont pas des prix conseillés.",
+   "reponse": "corrigé",
+   "raison": "Calcul supprimé."
+  },
+  {
+   "qui": "Tribunal du droit",
+   "critique": "Retirer les deux profils : aucune perte chiffrée.",
+   "reponse": "corrigé",
+   "raison": "Même correction. Écart avec la règle de la chaîne signalé."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "Le test de Boulanger porte sur un sèche-linge et un lave-linge.",
+   "reponse": "corrigé",
+   "raison": "Écrit à 5:40."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "15 % « dans l'ensemble », de 10 à 15 % selon les produits.",
+   "reponse": "corrigé",
+   "raison": "Repris à 2:15."
+  },
+  {
+   "qui": "Tribunal du droit",
+   "critique": "« PAS PAR ÉCRIT » n'est pas une citation exacte.",
+   "reponse": "corrigé",
+   "raison": "Remplacé par « CRYPTÉE », mot exact d'un mail sur les prix."
+  },
+  {
+   "qui": "Tribunal du droit",
+   "critique": "Mettre « « STOCK » = PRIX ? » sur la friteuse.",
+   "reponse": "refusé",
+   "raison": "Les deux spectateurs ne comprennent pas ce mot. « CRYPTÉE » est aussi exact et se lit plus vite."
+  },
+  {
+   "qui": "Spectateur pressé",
+   "critique": "Mettre « 611 MILLIONS ».",
+   "reponse": "refusé",
+   "raison": "Ce chiffre a déjà donné peu de vues (971 et 1 759), et il accuse avant l'arrêt d'appel."
+  },
+  {
+   "qui": "Spectateur pressé",
+   "critique": "Miniature : le conseil barré.",
+   "reponse": "refusé",
+   "raison": "Rayer le mot revient à affirmer ce que SEB et Boulanger contestent. Le méfiant préfère la friteuse."
+  },
+  {
+   "qui": "Tribunal du droit",
+   "critique": "Fin : dire « selon la note de l'Autorité ».",
+   "reponse": "corrigé",
+   "raison": "Ajouté."
+  },
+  {
+   "qui": "Tribunal du droit et Concurrent",
+   "critique": "Le 27 avril est pris deux fois.",
+   "reponse": "corrigé",
+   "raison": "Rendu au permis."
+  },
+  {
+   "qui": "Concurrent",
+   "critique": "« Les mails que Darty n'aurait pas dû recevoir ».",
+   "reponse": "refusé",
+   "raison": "Il le dit lui-même : trop fort. Aucun mail à Darty n'est la preuve centrale."
+  }
+ ],
+ "spectateur_presse": {
+  "part_a": "0:10 dans l'ancienne ouverture",
+  "pourquoi": "« Dix pièces », et 2010 : il avait 8 ans. Le choc sur Darty et Boulanger passe à 0:26. Risque restant : une affaire ancienne. Note donnée : 30."
+ },
+ "spectateur_mefiant": {
+  "part_a": "0:10 dans l'ancienne ouverture",
+  "pourquoi": "Il n'avait rien compris. Sa propre phrase sur les trois magasins est reprise. Note donnée : 22, puis 30."
+ },
+ "concurrent": "« Les mails que Darty n'aurait pas dû recevoir », un vrai mail plein écran. Six jours de travail, mais il dit lui-même que personne n'en a très envie.",
+ "parade": "Attendre la date qui rend le sujet utile : l'arrêt de la cour d'appel. Être prêt avec les pages déjà repérées, et donner la réponse de chaque entreprise, ce qu'une vidéo rapide ne fera pas.",
+ "note_finale": {
+  "clic": 10,
+  "demande": 8,
+  "retention": 9,
+  "preuve": 12,
+  "originalite": 8,
+  "duree": 4,
+  "faisabilite": 4,
+  "total": 55,
+  "bareme": "clic /30, demande /20, rétention /15, preuve /15, originalité /10, durée /5, faisabilité /5. Jugement, pas une mesure."
+ },
+ "feu": "orange",
+ "feu_raison": "Affaire en appel : ce n'est pas une vérité définitive. Texte corrigé, mais ne pas fabriquer avant l'arrêt, sauf décision contraire du créateur."
+}

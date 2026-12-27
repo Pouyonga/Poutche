@@ -1,0 +1,501 @@
+{
+ "id": "supermarche",
+ "sujet": "Supermarché : le rayon du steak est en perte. Lequel gagne ?",
+ "note_enqueteur": 82,
+ "croyance": "Vous croyez que le supermarché gagne sa vie sur la viande, parce que le steak coûte cher.",
+ "document_dit": "Le document dit que le rayon boucherie a une marge nette de -4,40 € pour 100 € de ventes hors taxe. C'est la moyenne de six enseignes en 2024. En euros, le premier des sept rayons étudiés est la charcuterie.",
+ "titres": [
+  "Au supermarché, le rayon du steak perd de l'argent",
+  "Steak ou poulet : lequel rapporte à votre supermarché ?",
+  "54 % de marge sur le pain, et le rayon perd de l'argent",
+  "Sept rayons frais, trois en perte : où gagne le magasin ?",
+  "Le compte officiel de sept rayons de votre supermarché",
+  "100 € de viande : ce qui reste au rayon, en moyenne",
+  "La boucherie du supermarché, au plus bas depuis 2012",
+  "Votre steak est cher. Le rayon, lui, perd de l'argent",
+  "Poisson, steak, pain : les rayons qui perdent de l'argent",
+  "Votre supermarché préfère-t-il vous vendre du poulet ?",
+  "Poulet : le meilleur taux du frais, mais pas le gagnant",
+  "Steak : pourquoi un prix élevé ne fait pas un rayon gagnant",
+  "Pourquoi la viande chère ne rend pas le magasin riche",
+  "Au supermarché, le steak perd. Regardez votre jambon",
+  "Supermarché : le rayon qui rapporte est peut-être dans votre frigo"
+ ],
+ "miniatures": [
+  {
+   "nom": "Le poulet géant",
+   "description": "Un poulet cru entier, filmé dans sa barquette, occupe la moitié gauche. Fond de rayon froid clair, flou. Aucune étiquette de marque.",
+   "mots": "ET LE POULET ?"
+  },
+  {
+   "nom": "Le steak étiqueté",
+   "description": "Une seule barquette de steak énorme, avec une étiquette de carton accrochée au film. Pas de prix : un signe moins serait lu comme une promotion.",
+   "mots": "TROP CHER ?"
+  },
+  {
+   "nom": "Sept interrupteurs",
+   "description": "Plan de magasin vu du dessus, six rayons éteints, un seul allumé. Trop petit à 160 pixels.",
+   "mots": "LEQUEL RESTE ?"
+  },
+  {
+   "nom": "Le pain et la calculatrice",
+   "description": "Une baguette énorme cassée en deux sur un ticket de caisse. Belle image, mais elle raconte un suspect, pas le titre.",
+   "mots": "IL PERD AUSSI"
+  },
+  {
+   "nom": "Le duel",
+   "description": "Steak à gauche, poulet à droite, une fourchette plantée entre les deux. Deux sujets : moins lisible en petit.",
+   "mots": "LEQUEL RAPPORTE ?"
+  },
+  {
+   "nom": "Le caddie presque vide",
+   "description": "Un caddie avec un seul steak au fond. Objet connu, mais déjà vu partout.",
+   "mots": "MAUVAISE AFFAIRE ?"
+  }
+ ],
+ "titre": "Au supermarché, le rayon du steak perd de l'argent",
+ "miniature": {
+  "description": "Cadrage serré, 1280 x 720. Sujet unique : une vraie barquette de steak, vue de trois quarts dessus, sous une lumière blanche. Elle remplit les deux tiers gauches et déborde un peu du cadre. La viande est rouge vif, le film brille. Une grande étiquette en carton blanc cassé, un peu penchée, est attachée par une ficelle au coin haut droit de la barquette. Mots exacts, en Anton noir, sur deux lignes : « TROP » puis « CHER ? ». Fond sombre et flou. Coin bas droit libre. Aucun prix, aucun logo, aucune enseigne, aucun visage. L'image dit ce que tout le monde pense, le titre le contredit.",
+  "mots": "TROP CHER ?",
+  "images_a_trouver": [
+   "Le plus simple : photo du créateur, une barquette de steak posée sur une table, étiquette de prix et marque cachées, téléphone à 50 cm, lumière du jour",
+   "Secours : https://www.pexels.com/search/raw%20steak/ (licence à lire sur la page)"
+  ],
+  "note": "7,5/10 estimés sur le papier. Fort : objet connu, croyance et titre se répondent. Faible : beaucoup de miniatures montrent déjà de la viande. À tester à 160 pixels, puis à côté de trois rivales. En dessous de 9, on recommence.",
+  "duel": "Steak bat poulet (deux spectateurs croient à une erreur sous un titre qui parle de steak), bat duel (un seul sujet, plus lisible), bat plan éteint, pain et caddie. Pour les mots : « TROP CHER ? » bat « IL NE GAGNE RIEN », faux, et « -4,40 € », lu comme une promotion."
+ },
+ "ouverture": [
+  {
+   "temps": "0:00,0 à 0:05,1",
+   "image": "Gros plan : une main prend une barquette de steak. Deux plans, aucun au-delà de 4 secondes.",
+   "voix": "En moyenne, en 2024, le rayon de ce steak perd de l'argent :"
+  },
+  {
+   "temps": "0:05,1 à 0:08,1",
+   "image": "La vraie page 497, tableau 32. « - 4,4 » entouré, colonne Boucherie.",
+   "voix": "4 euros 40 pour 100 euros vendus."
+  },
+  {
+   "temps": "0:08,1 à 0:13,2",
+   "image": "Bas de la même page : « Source : OFPM, enquête auprès des enseignes » surligné. Deux plans, aucun au-delà de 4 secondes.",
+   "voix": "Six grandes enseignes ont donné ces chiffres. Un organisme public les publie."
+  },
+  {
+   "temps": "0:13,2 à 0:17,0",
+   "image": "Tapis de caisse, la barquette avance.",
+   "voix": "Pourtant, à la caisse, ce steak vous paraît cher."
+  },
+  {
+   "temps": "0:17,0 à 0:19,5",
+   "image": "Allée d'un magasin, sans enseigne.",
+   "voix": "Alors, quel rayon frais rapporte vraiment ?"
+  },
+  {
+   "temps": "0:19,5 à 0:23,3",
+   "image": "Pains qui sortent du four, puis « - 2,6 » entouré, colonne Boulangerie Pâtisserie.",
+   "voix": "Le pain ? Son rayon est en perte, lui aussi."
+  },
+  {
+   "temps": "0:23,3 à 0:26,3",
+   "image": "Poulet en barquette, « 10,1 » entouré.",
+   "voix": "Le poulet ? Il a le meilleur taux."
+  },
+  {
+   "temps": "0:26,3 à 0:29,7",
+   "image": "Page 508, « le plus petit des rayons étudiés » surligné.",
+   "voix": "Mais en euros, ce n'est pas le premier."
+  },
+  {
+   "temps": "0:29,7 à 0:33,5",
+   "image": "Main sur la poignée d'un réfrigérateur.",
+   "voix": "Celui qui gagne est peut-être déjà dans votre frigo."
+  },
+  {
+   "temps": "0:33,5 à 0:37,8",
+   "image": "Porte qui s'ouvre, contenu flou, vu de côté. Deux plans, aucun au-delà de 4 secondes.",
+   "voix": "Vous le prenez parfois sans regarder le prix au kilo."
+  },
+  {
+   "temps": "0:37,8 à 0:42,9",
+   "image": "Étiquette de carton : « 2,18 € ». En bas : « marge brute moyenne, 2025, OFPM ». Le produit reste caché. Deux plans, aucun au-delà de 4 secondes.",
+   "voix": "Sur un kilo, le magasin garde 2 euros 18, avant ses frais."
+  },
+  {
+   "temps": "0:42,9 à 0:45,0",
+   "image": "Retour sur la barquette de steak, seule.",
+   "voix": "Alors, pourquoi garder ce steak ?"
+  }
+ ],
+ "plan": [
+  {
+   "temps": "0:00-0:45",
+   "titre": "Le steak qui perd",
+   "contenu": "La perte moyenne, l'origine des chiffres, deux fausses évidences écartées. Le gagnant n'est pas encore nommé."
+  },
+  {
+   "temps": "0:45-1:25",
+   "titre": "Ce que ces chiffres disent, et ne disent pas",
+   "contenu": "Ils viennent des enseignes, relevés par l'Observatoire. Puis l'avertissement de la page 500, lu tout de suite : cette marge « ne devrait pas être interprétée en termes de rentabilité absolue du rayon ». Hors taxe, avant impôt, année 2024."
+  },
+  {
+   "temps": "1:25-2:20",
+   "titre": "Où part un billet de 100 €",
+   "contenu": "On retire l'achat (72,50 €), le personnel du rayon (13,60 €), les autres frais directs (2,90 €), puis les frais communs (15,40 €). Il manque 4,40 €."
+  },
+  {
+   "temps": "2:20-3:20",
+   "titre": "Pourquoi la boucherie coûte si cher",
+   "contenu": "Découpe, mise en barquette, pertes (p. 502). Le personnel pèse 13,60 €, contre 8,90 € en moyenne. La courbe : -1,30 € en 2012, -0,40 € en 2020, -4,40 € en 2024 (p. 504)."
+  },
+  {
+   "temps": "3:20-4:10",
+   "titre": "Le pain",
+   "contenu": "54,40 € de marge brute, le record. Puis 29,20 € de personnel. Le rayon boulangerie, pâtisserie et viennoiserie finit à -2,60 €."
+  },
+  {
+   "temps": "4:10-4:30",
+   "titre": "Laitages et légumes",
+   "contenu": "Vingt secondes pour les deux : 2 € et 2,50 €."
+  },
+  {
+   "temps": "4:30-5:15",
+   "titre": "Le poulet",
+   "contenu": "10,10 € pour 100 €, le meilleur taux : il arrive surtout déjà emballé. Mais c'est le plus petit rayon des sept (p. 508)."
+  },
+  {
+   "temps": "5:15-6:00",
+   "titre": "Un taux n'est pas un gain",
+   "contenu": "Beaucoup sur peu de ventes, ou un peu moins sur beaucoup de ventes ? On passe des pourcentages aux euros."
+  },
+  {
+   "temps": "6:00-6:50",
+   "titre": "Le gagnant",
+   "contenu": "Page 499, phrase surlignée, puis le graphique de la page 500. La charcuterie est première des sept rayons. Le rayon comprend aussi des produits de volaille : le dire."
+  },
+  {
+   "temps": "6:50-7:50",
+   "titre": "Votre paquet de jambon, au kilo",
+   "contenu": "13,60 € en 2025, en cinq parts : le porc 4,40 €, l'abattage et la découpe 1,42 €, le charcutier industriel 4,89 €, le magasin 2,18 €, la taxe 0,71 €. Ce sont des marges brutes, pas des bénéfices, et une autre année que le tableau. La part du magasin baisse de 50 centimes en un an."
+  },
+  {
+   "temps": "7:50-8:15",
+   "titre": "Le steak contre le jambon",
+   "contenu": "Le calcul : 20 € de chaque, posés sur une table. -0,88 € d'un côté, +1,52 € de l'autre."
+  },
+  {
+   "temps": "8:15-8:45",
+   "titre": "Pourquoi garder un rayon en perte ?",
+   "contenu": "Page 500 : il « peut contribuer à l'attractivité du magasin et à la fréquentation des autres rayons ». Rien ne prouve un calcul voulu. Les résultats varient beaucoup d'une enseigne à l'autre."
+  },
+  {
+   "temps": "8:45-9:05",
+   "titre": "Fin",
+   "contenu": "Avis du créateur, puis une phrase isolée pour la vidéo suivante."
+  }
+ ],
+ "suspects": [
+  {
+   "nom": "Le rayon boulangerie, pâtisserie et viennoiserie",
+   "pourquoi_on_y_croit": "Une marge brute de 54,40 € pour 100 €, la plus forte des sept rayons.",
+   "document_qui_ecarte": "« La répartition des charges communes conduit donc à une marge nette négative, de - 2,6 € avant réaffectation de l’impôt sur les sociétés »",
+   "lien": "https://www.franceagrimer.fr/sites/default/files/2026-12/16_2026_Section_11_Commerce%20et%20GMS_v2.pdf",
+   "page": "PDF p. 30, imprimée 520 ; tableau 32 p. 7, imprimée 497"
+  },
+  {
+   "nom": "Le rayon laitier entier, fromages compris",
+   "pourquoi_on_y_croit": "C'est le rayon frais qui vend le plus : 31 % des ventes étudiées.",
+   "document_qui_ecarte": "« Ce qui conduit donc à une marge nette de 2,0 € avant impôt sur les sociétés. »",
+   "lien": "https://www.franceagrimer.fr/sites/default/files/2026-12/16_2026_Section_11_Commerce%20et%20GMS_v2.pdf",
+   "page": "PDF p. 21, imprimée 511 ; part des ventes p. 24, imprimée 514"
+  },
+  {
+   "nom": "Les fruits et légumes",
+   "pourquoi_on_y_croit": "Deuxième rayon en ventes, et des prix que l'on juge élevés.",
+   "document_qui_ecarte": "« La répartition des charges communes conduit donc à une marge nette positive de 2,5 € avant réaffectation de l’impôt sur les sociétés. »",
+   "lien": "https://www.franceagrimer.fr/sites/default/files/2026-12/16_2026_Section_11_Commerce%20et%20GMS_v2.pdf",
+   "page": "PDF p. 24, imprimée 514"
+  },
+  {
+   "nom": "La volaille, le faux gagnant",
+   "pourquoi_on_y_croit": "Le meilleur taux : 10,10 € pour 100 €, avec très peu de personnel au rayon.",
+   "document_qui_ecarte": "« C’est le plus « petit » des rayons étudiés en termes de chiffre d’affaires. Ce rayon contribue à 15 % de la marge nette des 7 rayons avant IS. »",
+   "lien": "https://www.franceagrimer.fr/sites/default/files/2026-12/16_2026_Section_11_Commerce%20et%20GMS_v2.pdf",
+   "page": "PDF p. 18, imprimée 508"
+  }
+ ],
+ "preuve": {
+  "moment": "6:00",
+  "phrase_exacte": "Quant à lui, le rayon charcuterie, qui comprend également des produits élaborés de volaille, est le premier contributeur à la marge nette, suivi par les produits laitiers.",
+  "document": "Rapport 2026 de l'Observatoire de la formation des prix et des marges au Parlement, section 11",
+  "lien": "https://www.franceagrimer.fr/sites/default/files/2026-12/16_2026_Section_11_Commerce%20et%20GMS_v2.pdf",
+  "page": "PDF p. 9, imprimée 499 ; graphique 272 p. 10, imprimée 500",
+  "mise_en_scene": "La musique s'arrête 0,8 seconde. L'étiquette se retourne : derrière, la vraie page 499. La phrase se surligne au rythme de la voix. Puis la page 500 : on isole « Marge nette avant IS », et la barre rose de la charcuterie reste seule éclairée. Une main sort un paquet de jambon du réfrigérateur. Pas de plan de magasin avec des lumières qui s'éteignent. Ne pas utiliser l'ancien carton « La preuve »."
+ },
+ "calcul": {
+  "hypotheses": "20 € hors taxe de chaque rayon, posés sur la même table. Taux moyens 2024 du tableau 32, avant impôt. Mention « Notre calcul » à l'écran.",
+  "profil1": "20 € au rayon boucherie",
+  "resultat1": "20 x -4,4 % = -0,88 € pour le rayon, en moyenne",
+  "profil2": "20 € au rayon charcuterie",
+  "resultat2": "20 x 7,6 % = +1,52 € pour le rayon, en moyenne. Écart : 2,40 €.",
+  "limites": "Ce n'est ni un surcoût pour vous, ni le gain d'un magasin précis, ni le gain sur un produit. Un rayon mélange beaucoup d'articles. Les résultats varient fortement d'une enseigne à l'autre."
+ },
+ "wow": "Le rayon boulangerie a la plus grosse marge brute, 54,40 €, et il finit en perte. Le poulet a le meilleur taux, et il n'est pas le premier en euros. Deux fois, l'évidence tombe.",
+ "fin": "Avis du créateur : « Moi, je ne jugerais plus un rayon à son étiquette. Le steak paraît cher, et c'est sur le jambon que je regarderais le prix au kilo. » Phrase isolée, à couper si besoin : « Dans la prochaine vidéo, [sujet confirmé dans le calendrier le jour du montage]. »",
+ "question_epinglee": "Dans votre caddie, vous mettez plus souvent du steak, du poulet ou du jambon ?",
+ "sources": [
+  {
+   "nom": "OFPM, rapport 2026, section 11, tableau 32",
+   "lien": "https://www.franceagrimer.fr/sites/default/files/2026-12/16_2026_Section_11_Commerce%20et%20GMS_v2.pdf",
+   "page": "PDF p. 7, imprimée 497",
+   "sert_a": "Toutes les marges par rayon"
+  },
+  {
+   "nom": "OFPM, rapport 2026, section 11, méthode",
+   "lien": "https://www.franceagrimer.fr/sites/default/files/2026-12/16_2026_Section_11_Commerce%20et%20GMS_v2.pdf",
+   "page": "PDF p. 5, imprimée 495",
+   "sert_a": "Les six enseignes : Auchan, Carrefour, Cora, E. Leclerc, Intermarché, Coopérative U"
+  },
+  {
+   "nom": "OFPM, rapport 2026, section 11, réponse",
+   "lien": "https://www.franceagrimer.fr/sites/default/files/2026-12/16_2026_Section_11_Commerce%20et%20GMS_v2.pdf",
+   "page": "PDF p. 9 et 10, imprimées 499 et 500",
+   "sert_a": "Charcuterie première en euros, et avertissement"
+  },
+  {
+   "nom": "OFPM, rapport 2026, section 11, boucherie",
+   "lien": "https://www.franceagrimer.fr/sites/default/files/2026-12/16_2026_Section_11_Commerce%20et%20GMS_v2.pdf",
+   "page": "PDF p. 12 et 14, imprimées 502 et 504",
+   "sert_a": "Taux le plus bas depuis 2012, frais de découpe, courbe 2012-2024"
+  },
+  {
+   "nom": "OFPM, rapport 2026, section 11, volaille",
+   "lien": "https://www.franceagrimer.fr/sites/default/files/2026-12/16_2026_Section_11_Commerce%20et%20GMS_v2.pdf",
+   "page": "PDF p. 18, imprimée 508",
+   "sert_a": "Barquettes, 15 % de la marge, plus petit rayon"
+  },
+  {
+   "nom": "OFPM, rapport 2026, section 1, jambon",
+   "lien": "https://www.franceagrimer.fr/sites/default/files/2026-12/06_2026_Section_1_Viande_porcine_et_charcuterie_v3_0.pdf",
+   "page": "PDF p. 16, imprimée 156",
+   "sert_a": "Décomposition complète des 13,60 € le kilo en 2025, en cinq parts"
+  },
+  {
+   "nom": "FranceAgriMer, communiqué du 9 juillet 2026",
+   "lien": "https://www.franceagrimer.fr/sites/default/files/2026-07/20260709%20CP%20FranceAgriMer%20-%20Rapport%20OFPM%202026.pdf",
+   "page": "p. 2",
+   "sert_a": "Confirme le repli de la boucherie"
+  },
+  {
+   "nom": "Public Sénat, 28 mai 2026",
+   "lien": "https://www.publicsenat.fr/actualites/parlementaire/leclerc-carrefour-le-torchon-brule-entre-la-grande-distribution-et-la-commission-denquete-du-senat",
+   "page": "article en ligne",
+   "sert_a": "Non utilisée dans la vidéo : la réponse porte sur un autre rapport"
+  }
+ ],
+ "droit": {
+  "permis": [
+   "« En moyenne, dans six enseignes, en 2024, le rayon boucherie perd 4,40 € pour 100 € de ventes »",
+   "« La charcuterie est le premier contributeur à la marge nette des sept rayons étudiés »",
+   "« Le magasin garde une marge brute de 2,18 € sur un kilo de jambon à 13,60 €, en 2025 »",
+   "« Ces chiffres viennent des enseignes, relevés par un organisme public »",
+   "« Ces chiffres viennent des enseignes, relevés par un organisme public »"
+  ],
+  "interdit": [
+   "« vente à perte » ou « revente à perte » : c'est une pratique encadrée par la loi, le rapport n'en parle pas",
+   "« ils se rattrapent exprès sur le jambon » : intention non prouvée",
+   "« tous les supermarchés perdent sur votre steak »",
+   "« Leclerc perd… » : aucun chiffre par enseigne",
+   "« le rayon le plus rentable du magasin » : seulement sept rayons frais étudiés",
+   "Étiquette « EN PERTE » sur le steak : lue comme une vente à perte",
+   "« Le magasin ne gagne rien » : c'est un rayon, en moyenne, après partage des frais communs",
+   "Montrer les tableaux des pages 508 à 520, qui écrivent « 7 enseignes », sans l'expliquer",
+   "Une enseigne reconnaissable à l'image",
+   "Étiquette « EN PERTE » sur le steak : lue comme une vente à perte",
+   "« Le magasin ne gagne rien » : c'est un rayon, en moyenne, après partage des frais communs",
+   "Montrer les tableaux des pages 508 à 520, qui écrivent « 7 enseignes », sans l'expliquer",
+   "Une enseigne reconnaissable à l'image"
+  ],
+  "reponse_de_la_marque": "Aucune réponse des enseignes à ce tableau trouvée, et aucune n'est accusée. L'avertissement de l'Observatoire est lu avant 1:30, puis repris à 8:15. La phrase de M. Bompard (Public Sénat, 28 mai 2026) répond à un autre rapport : elle est retirée.",
+  "recours": "Aucune procédure : c'est un rapport public, pas une sanction."
+ },
+ "images": [
+  "Photos ou plans du créateur chez lui : barquette de steak, paquet de jambon, poulet en barquette, réfrigérateur qui s'ouvre, marques cachées",
+  "Passage en caisse et allée, sans enseigne : https://www.pexels.com/search/videos/supermarket%20checkout/ (licence à lire)",
+  "Boucher qui découpe : https://mixkit.co/free-stock-video/butcher/ (vérifier « Free License », beaucoup sont restreintes)",
+  "Fournil : https://mixkit.co/free-stock-video/bakery/",
+  "Captures, faites par nous : tableau 32, page 499, page 500, phrase de la page 508, graphique 42 du jambon"
+ ],
+ "duree": "environ 9:05",
+ "date_conseillee": "Vendredi 26 février 2027, 18 h, à la place de V24 Tesla, à décaler (proposition du concurrent, à trancher par le créateur). Sinon vendredi 19 mars, si Spasfon ne prend pas cette date. À fabriquer avant le 23 janvier.",
+ "pari": "PROUVÉ : les chiffres et la réponse, relus dans le PDF. PARI : que la perte d'un rayon intéresse assez pour cliquer. Aucun surcoût pour le foyer n'est démontré : la vidéo renverse une croyance, elle ne révèle pas une perte. En face, la peur dans l'assiette marche (366 743 vues en 11 mois), la marge des magasins beaucoup moins (647 en 2 semaines, 37 004 en 3 mois). La photo du steak n'est pas encore faite. Le montant de la charcuterie en milliards se lit seulement sur un graphique : ne pas le chiffrer.",
+ "critiques": [
+  {
+   "qui": "Spectateur pressé",
+   "critique": "Titre : « Votre steak est cher. Le rayon, lui, perd de l'argent ».",
+   "reponse": "refusé",
+   "raison": "Exact, mais il répéterait la miniature « TROP CHER ? » et perdrait le mot « supermarché ». Son idée est gardée : l'image parle du portefeuille, le titre le contredit."
+  },
+  {
+   "qui": "Spectateur méfiant",
+   "critique": "Garder « Au supermarché, le rayon du steak perd de l'argent ».",
+   "reponse": "corrigé",
+   "raison": "Gardé. Les faits et le droit l'acceptent avec la moyenne dite aussitôt."
+  },
+  {
+   "qui": "Tribunal du droit",
+   "critique": "Titre : « est dans le rouge », ou « moyenne 2024 » dite avant 0:08.",
+   "reponse": "corrigé",
+   "raison": "Seconde solution retenue : « En moyenne, en 2024 » ouvre la première phrase."
+  },
+  {
+   "qui": "Spectateur pressé, Spectateur méfiant et Concurrent",
+   "critique": "Le poulet seul sous un titre sur le steak : on croit à une erreur.",
+   "reponse": "corrigé",
+   "raison": "Le steak prend sa place, avec « TROP CHER ? »."
+  },
+  {
+   "qui": "Spectateur pressé",
+   "critique": "Miniature : duel steak contre poulet, « LEQUEL RAPPORTE ? ».",
+   "reponse": "refusé",
+   "raison": "Deux sujets, moins lisibles en petit. Les deux autres juges demandent le steak seul."
+  },
+  {
+   "qui": "Concurrent",
+   "critique": "Miniature du rival : « -4,40 € » sur le steak.",
+   "reponse": "refusé",
+   "raison": "Lu comme une promotion. Et le chiffre seul fait croire à une vente à perte."
+  },
+  {
+   "qui": "Spectateur pressé",
+   "critique": "Départ à 0:19 : « le magasin reste gagnant ». Et alors ?",
+   "reponse": "corrigé",
+   "raison": "Phrase supprimée."
+  },
+  {
+   "qui": "Spectateur méfiant et Concurrent",
+   "critique": "Dire tôt que les chiffres viennent des enseignes.",
+   "reponse": "corrigé",
+   "raison": "Dit avant 0:15, avec la source surlignée, puis expliqué à 0:45."
+  },
+  {
+   "qui": "Tribunal du droit",
+   "critique": "Lire l'avertissement de la page 500 avant 1:30.",
+   "reponse": "corrigé",
+   "raison": "Lu à 0:45, repris à 8:15."
+  },
+  {
+   "qui": "Tribunal du droit et Tribunal des faits",
+   "critique": "« En moyenne, en 2024 » dès la première phrase.",
+   "reponse": "corrigé",
+   "raison": "Fait."
+  },
+  {
+   "qui": "Tribunal du droit",
+   "critique": "« Le magasin reste gagnant » : dire les sept rayons.",
+   "reponse": "corrigé",
+   "raison": "La phrase a disparu. Le texte dit toujours « des sept rayons étudiés »."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "« Les yaourts se vendent le plus » : c'est tout le rayon laitier.",
+   "reponse": "corrigé",
+   "raison": "Corrigé dans les suspects et le plan."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "Jambon : il manque l'abattage-découpe et la taxe.",
+   "reponse": "corrigé",
+   "raison": "Les cinq parts sont données : 4,40 + 1,42 + 4,89 + 2,18 + 0,71 = 13,60 €."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "Titres « le magasin n'y gagne rien » : inexacts.",
+   "reponse": "corrigé",
+   "raison": "Remplacés."
+  },
+  {
+   "qui": "Tribunal des faits",
+   "critique": "Tableaux qui écrivent « 7 enseignes ».",
+   "reponse": "corrigé",
+   "raison": "Ajoutés aux interdits d'image."
+  },
+  {
+   "qui": "Spectateur pressé et Spectateur méfiant",
+   "critique": "Ennui à 3:45 : yaourts et légumes.",
+   "reponse": "corrigé",
+   "raison": "Vingt secondes pour les deux."
+  },
+  {
+   "qui": "Spectateur pressé",
+   "critique": "Le jambon arrive trop tard, à 7:45.",
+   "reponse": "corrigé",
+   "raison": "Il arrive à 6:00, et le détail du kilo juste après. Pas plus tôt : la règle de la chaîne garde la réponse pour la fin."
+  },
+  {
+   "qui": "Spectateur pressé et Concurrent",
+   "critique": "« On va éteindre les rayons » : on retient le jeu, pas la réponse.",
+   "reponse": "corrigé",
+   "raison": "Le jeu des lumières est supprimé."
+  },
+  {
+   "qui": "Concurrent",
+   "critique": "Poulet, pain et yaourts : deux minutes en tout.",
+   "reponse": "corrigé",
+   "raison": "Une minute cinquante-cinq."
+  },
+  {
+   "qui": "Concurrent",
+   "critique": "Un seul duel, steak contre jambon, sur votre propre ticket.",
+   "reponse": "corrigé",
+   "raison": "Le duel est à 7:50, avec les vrais paquets du créateur."
+  },
+  {
+   "qui": "Concurrent",
+   "critique": "Le poser sur un ticket de caisse.",
+   "reponse": "refusé",
+   "raison": "Le tribunal du droit réserve le ticket à deux vidéos, permis et Ryanair. Une table et deux paquets suffisent."
+  },
+  {
+   "qui": "Tribunal du droit",
+   "critique": "Enlever le calcul à deux profils.",
+   "reponse": "corrigé",
+   "raison": "Les deux tapis sont remplacés par deux paquets : ce sont deux rayons, plus deux clients."
+  },
+  {
+   "qui": "Tribunal du droit",
+   "critique": "Citation de M. Bompard hors sujet.",
+   "reponse": "corrigé",
+   "raison": "Retirée."
+  },
+  {
+   "qui": "Concurrent et Tribunal du droit",
+   "critique": "Même date que Spasfon, le 19 mars.",
+   "reponse": "corrigé",
+   "raison": "Proposé au 26 février."
+  }
+ ],
+ "spectateur_presse": {
+  "part_a": "0:19 (ancienne ouverture)",
+  "pourquoi": "« Le magasin reste gagnant » : il ne se sent pas concerné. La phrase est retirée et son frigo arrive plus tôt. Non rejoué."
+ },
+ "spectateur_mefiant": {
+  "part_a": "0:08 (ancienne ouverture)",
+  "pourquoi": "« Moyenne officielle » : donnée par qui ? L'origine des chiffres est maintenant dite et montrée. Non rejoué."
+ },
+ "concurrent": "Il interrogerait un boucher de supermarché, en tablier, un steak à la main. Un témoin contre notre tableau. Cinq jours suffisent. Défense estimée : 8/10.",
+ "parade": "Le duel steak contre jambon avec de vrais paquets, et les cinq parts du kilo de jambon. Dire l'origine des chiffres avant lui. Sortir en février.",
+ "note_finale": {
+  "detail": {
+   "clic/30": 18,
+   "demande/20": 10,
+   "rétention/15": 11,
+   "preuve/15": 14,
+   "originalité/10": 8,
+   "durée/5": 4,
+   "faisabilité/5": 4
+  },
+  "total": 69
+ },
+ "feu": "vert",
+ "feu_raison": "Vert avec les corrections de ce fichier : moyenne 2024 dite aussitôt, avertissement avant 1:30, aucune enseigne à l'image."
+}
