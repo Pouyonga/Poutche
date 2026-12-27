@@ -11,10 +11,10 @@ Notes : contrôle des faits / envie de cliquer, sur 100. Ce sont des avis de rel
 | 13 | Sam 30 janvier | Plus grand que la France et sans rats : pourquoi ? | rats | 74 / 72 | **programmée dans YouTube** |
 | 14 | Mer 3 février | Ndiaye, Diarra, Traoré : pourquoi ces noms sont partout ? | noms | contrôlé au 1er cabinet / 73 | **programmée dans YouTube** |
 | 15 | Sam 6 février | En 1912, on a voulu faire rouler la France à gauche : pourquoi ? | gauche | 76 / 73 | **programmée dans YouTube** |
-| 16 | Mer 10 février | Pourquoi Paris est si petite ? Regarde ta carte | paris | 82 au premier contrôle | à faire |
-| 17 | Sam 13 février | Bretagne, Grande-Bretagne : laquelle a donné son nom à l'autre ? | bretagne | 78 au premier contrôle | à faire |
+| 16 | Mer 10 février | Tu crois Paris immense ? Pourquoi Toulouse est plus grande | paris | 72 / 72 | à faire |
+| 17 | Sam 13 février | Bretagne, Grande-Bretagne : laquelle a donné son nom à l'autre ? | bretagne | 77 / 65 | à faire |
 | 18 | Mer 17 février | Groenland oui, Monaco non : où peut-on monétiser sa chaîne YouTube ? | youtube_pays | 73 au premier contrôle | à faire ; liste à recompter la veille |
-| 19 | Sam 20 février | Tu dis soixante-dix. Pourquoi les Belges disent septante ? | septante | 77 au premier contrôle | à faire |
+| 19 | Sam 20 février | Pourquoi tu dis soixante-dix, et pas septante ? | septante | 80 / 70 | à faire |
 | 20 | Mer 24 février | Pourquoi le Japon a deux électricités ? | japon | contrôlé au 1er cabinet / 72 | à faire |
 | 21 | Sam 27 février | Madagascar est en Afrique. Sa langue, d'Asie. Pourquoi ? | madagascar | 71 / 71 | à faire |
 | 22 | Mer 3 mars | **LIBRE** : suite de la vidéo qui marche le mieux (secours : La France a un jumeau à l'autre bout du monde) | jumeau | secours : 66 | à choisir vers le 20 février avec les chiffres de Studio (accord du créateur, 27 décembre) |
@@ -49,6 +49,7 @@ Détail complet : `cabinet/rapports/labo_faits.md` et `labo_clic.md`. Ces correc
 - **turc** : le mot est attesté en 1929, la chasse aux mots commence en 1932. « Kuaför nommait autre chose que berber » est contredit par le dictionnaire officiel.
 - **midway** : 114 dollars par vol (notre calcul) contre 0,63 dollar dans un article : à résoudre.
 - **youtube_pays** : aucune raison officielle, le dire tôt ; « pas dans la liste », jamais « personne n'est payé » ; recompter la veille.
+- **paris, septante, bretagne** : second contrôle fait, lire `cabinet/rapports/controle_paris_septante_bretagne.md`.
 - **nice, paris, bretagne, septante, guinee** : voir « a_verifier » dans chaque dossier.
 - **Fonds** : rats, gauche et Madagascar prévus en jaune : en changer un.
 - **indicatif** (en réserve) : aucun document ne dit pourquoi 33. Titre à changer ; dire seulement « on a proposé » 22.

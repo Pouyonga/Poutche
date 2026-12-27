@@ -1,9 +1,10 @@
 # Un prompt ciblé par vidéo (fabriqué par prompts.py)
 
-## 16 · Mer 10 février · Pourquoi Paris est si petite ? Regarde ta carte (à lancer)
+## 16 · Mer 10 février · Tu crois Paris immense ? Pourquoi Toulouse est plus grande (à lancer)
 
 ```
-Fais la vidéo CurioScope numéro 16 : « Pourquoi Paris est si petite ? Regarde ta carte », pour le Mer 10 février 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
+Fais la vidéo CurioScope numéro 16 : « Tu crois Paris immense ? Pourquoi Toulouse est plus grande », pour le Mer 10 février 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
+Lis d'abord curioscope/cabinet/rapports/controle_paris_septante_bretagne.md : ce second contrôle passe avant le dossier.
 
 Commence par récupérer le travail déjà fait :
 git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD
@@ -12,11 +13,11 @@ git fetch origin claude/sharp-pascal-m6r348 && git merge --no-edit FETCH_HEAD
 Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/paris.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
 
 CE QUI EST PROPRE À CETTE VIDÉO (des pistes à améliorer, pas des ordres, sauf les pièges)
-- Ouverture : Deux vraies formes à la même échelle : Arles, 757 km², et Paris, 105 km², posée dedans.
-- Jeu : Paris ou Toulouse : laquelle est la plus grande ? Le spectateur parie avant de voir les deux formes (Toulouse gagne).
+- Ouverture : Les vraies formes de Paris et de Toulouse, découpées à la même échelle : Paris se pose dans Toulouse, et il reste de la place. Dire « en surface » tout de suite. Ne pas ouvrir sur Arles : une autre vidéo le fait déjà.
+- Jeu : Combien de fois Paris tient-elle dans Marseille ? Le spectateur parie avant de voir les formes se poser (surfaces officielles à vérifier).
 - Moment fort : L'ancien mur de Thiers se pose sur la limite d'aujourd'hui, et les deux tracés se répondent.
-- Miniature : Paris découpée en papier, posée dans la forme d'Arles. Piste : SI PETITE ? Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
-- Pièges à corriger avant la voix : Dire « presque plus bougé », jamais « jamais ». Le périphérique n'est pas la cause : le mur vient avant. Trouver une source ouverte sur « pourquoi plus depuis ». 185 communes de métropole plus grandes que Paris : c'est notre compte, à refaire.
+- Miniature : Paris découpée en papier, posée à côté de Toulouse, à la même échelle, reconnaissable en une seconde. Piste : SI PETITE ? Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
+- Pièges à corriger avant la voix : Ne dis ni « jamais bougé » ni « petites retouches » : environ un quart du Paris actuel a été ajouté après 1860 (bois de Boulogne et de Vincennes, zone autour du mur). La vraie question : pourquoi Paris n'a plus avalé de villes voisines. Le périphérique n'est pas la cause : le mur vient avant. Pour le pourquoi, lire en entier l'historien Bellanger et dire « une explication d'historien », pas « la cause prouvée ». Ne pas aligner les dates du mur vers 1:30. 185 communes de métropole plus grandes que Paris : c'est notre compte, à refaire.
 - Touche humaine : Un habitant dont la rue sépare Paris de la banlieue : une photo ou sa voix, avec son accord.
 
 MINIATURE, règles de la chaîne : police curioscope/polices/Bricolage-800-etroit.ttf (jamais Anton), étiquette jaune ou crème penchée, 0 à 3 mots, 3 éléments au plus, coin bas droit libre pour la durée. Montre la vraie chose dont parle le titre, reconnaissable en une seconde. Avant de me la donner, fais-la juger par l'expert miniatures du cabinet (un agent qui ne l'a pas fabriquée), en tout petit, à côté des trois dernières : donne-moi SA note, pas la tienne.
@@ -31,6 +32,7 @@ J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. U
 
 ```
 Fais la vidéo CurioScope numéro 17 : « Bretagne, Grande-Bretagne : laquelle a donné son nom à l'autre ? », pour le Sam 13 février 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
+Lis d'abord curioscope/cabinet/rapports/controle_paris_septante_bretagne.md : ce second contrôle passe avant le dossier.
 
 Commence par récupérer le travail déjà fait :
 git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD
@@ -43,7 +45,7 @@ CE QUI EST PROPRE À CETTE VIDÉO (des pistes à améliorer, pas des ordres, sau
 - Jeu : Placer trois noms, Armorique, Britannia et Petite Bretagne, sur une carte sans aucun mot.
 - Moment fort : Le nom traverse la Manche avec des bateaux, puis la carte se renomme toute seule.
 - Miniature : Une étiquette BRETAGNE attachée par une ficelle aux deux terres. Elle ne donne pas la réponse. Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
-- Pièges à corriger avant la voix : La fuite devant les Saxons est l'explication classique, mais une étude la conteste : donner les deux avis. « Grande » ne veut pas dire « glorieuse ». Éviter l'ADN et la Loire-Atlantique. D'autres vidéos sur des noms de pays suivent (Ghana et Bénin, puis Guinée) : garder une construction bien à elle.
+- Pièges à corriger avant la voix : La fuite devant les Saxons est l'explication classique, mais une historienne doute d'une migration de masse : donner les deux avis, sans nier les arrivées. Trouver une source solide sur « Grande ». « Grande » ne veut pas dire « glorieuse ». Éviter l'ADN et la Loire-Atlantique. D'autres vidéos sur des noms de pays suivent (Ghana et Bénin, puis Guinée) : garder une construction bien à elle.
 - Touche humaine : Un Breton qui lit un nom de lieu. Prépare-moi un message court, avec demande d'accord, AVANT la voix.
 
 MINIATURE, règles de la chaîne : police curioscope/polices/Bricolage-800-etroit.ttf (jamais Anton), étiquette jaune ou crème penchée, 0 à 3 mots, 3 éléments au plus, coin bas droit libre pour la durée. Montre la vraie chose dont parle le titre, reconnaissable en une seconde. Avant de me la donner, fais-la juger par l'expert miniatures du cabinet (un agent qui ne l'a pas fabriquée), en tout petit, à côté des trois dernières : donne-moi SA note, pas la tienne.
@@ -82,10 +84,11 @@ J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. U
 À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour et sauvegarde (commit et push).
 ```
 
-## 19 · Sam 20 février · Tu dis soixante-dix. Pourquoi les Belges disent septante ? (à lancer)
+## 19 · Sam 20 février · Pourquoi tu dis soixante-dix, et pas septante ? (à lancer)
 
 ```
-Fais la vidéo CurioScope numéro 19 : « Tu dis soixante-dix. Pourquoi les Belges disent septante ? », pour le Sam 20 février 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
+Fais la vidéo CurioScope numéro 19 : « Pourquoi tu dis soixante-dix, et pas septante ? », pour le Sam 20 février 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
+Lis d'abord curioscope/cabinet/rapports/controle_paris_septante_bretagne.md : ce second contrôle passe avant le dossier.
 
 Commence par récupérer le travail déjà fait :
 git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD
@@ -98,7 +101,7 @@ CE QUI EST PROPRE À CETTE VIDÉO (des pistes à améliorer, pas des ordres, sau
 - Jeu : 80 en Belgique : huitante ou quatre-vingts ? Le spectateur parie (quatre-vingts).
 - Moment fort : La carte du début du XXe siècle s'allume : on disait « septante » dans tout l'est de la France.
 - Miniature : Une vraie ardoise d'écolier avec 70 = ? Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
-- Pièges à corriger avant la voix : Retrouver le texte de 1945 (cité par le linguiste Mathieu Avanzi). Ne pas dire « les Français ont changé » ni « ça vient des Gaulois ». Ouvrir par la France, pas par la Belgique : une autre chaîne a presque le même titre.
+- Pièges à corriger avant la voix : Texte de 1945 introuvable : le citer d'après le linguiste Mathieu Avanzi et l'Académie, ne pas le montrer comme lu. Au Moyen Âge, « septante » était minoritaire (environ 10 %) : ne pas dire que les deux vivaient à égalité, ni que la France l'a « abandonné ». Vaugelas ne décide pas seul. Ajouter le rôle des patois, puis de l'école. Ne pas dire « les Français ont changé » ni « ça vient des Gaulois ». Ouvrir par la France, pas par la Belgique : une autre chaîne a presque le même titre.
 - Touche humaine : Un Belge, un Suisse et un Français lisent le nombre 97. Prépare-moi un message court, avec demande d'accord, AVANT la voix.
 
 MINIATURE, règles de la chaîne : police curioscope/polices/Bricolage-800-etroit.ttf (jamais Anton), étiquette jaune ou crème penchée, 0 à 3 mots, 3 éléments au plus, coin bas droit libre pour la durée. Montre la vraie chose dont parle le titre, reconnaissable en une seconde. Avant de me la donner, fais-la juger par l'expert miniatures du cabinet (un agent qui ne l'a pas fabriquée), en tout petit, à côté des trois dernières : donne-moi SA note, pas la tienne.
