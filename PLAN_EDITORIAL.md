@@ -97,7 +97,7 @@ Un sujet de saison sort quelques jours avant sa date, avec un titre qui reste va
 | V38 | 2027-04-02 | Ouigo : le train pas cher a pris 30 % depuis 2019 | Vacances de printemps, dès le 3 avril | À faire |
 | V39 | 2027-04-06 | Spasfon et règles douloureuses : ce qui manque au dossier |  | À faire |
 | V16 | 2027-04-13 | Deux marques, un prix différent, la même usine |  | Programmée |
-| V22 | 2027-04-20 | Écoles privées à but lucratif : où part vraiment votre argent ? |  | Programmée |
+| V22 | 2027-04-20 | Écoles privées après le bac : où part vraiment votre argent ? |  | Programmée |
 | V40 | 2027-04-27 | Permis : le forfait dit 20 heures, la moyenne dit 34 |  | À faire |
 |  | 2027-05-04 | Airbnb : qui gagne vraiment ? |  | À faire |
 |  | 2027-05-07 | Pourquoi Amazon perd de l'argent sur Prime |  | À faire |
