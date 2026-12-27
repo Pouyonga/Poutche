@@ -49,4 +49,4 @@ Une nouvelle question chaque mercredi et chaque samedi à 17 h.
 
 **Miniature** : miniature/C09_anglais_francais.jpg, 9/10.
 
-**Voix** : voix.mp3 est la sauvegarde de voice.wav (crédits ElevenLabs presque épuisés jusqu'au 4 janvier 2027) ; si le conteneur est neuf : `ffmpeg -i voix.mp3 -ar 48000 voice.wav`, puis anim/anims.py, anim/rendu.js, monter.py, musique.py, montage.py.
+**Voix** : voix.mp3 est la sauvegarde de voice.wav (crédits ElevenLabs presque épuisés jusqu'au 4 janvier 2027) ; si le conteneur est neuf : `ffmpeg -i voix.mp3 -ar 44100 -ac 1 voice.wav`, puis anim/anims.py, anim/rendu.js, monter.py, musique.py, montage.py.
