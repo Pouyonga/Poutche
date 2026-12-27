@@ -152,25 +152,25 @@ J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. U
 À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour et sauvegarde (commit et push).
 ```
 
-## 19 · Sam 20 février · Pourquoi les phares t'éblouissent ? (sous condition)
+## 19 · Sam 20 février · Pourquoi Nice est devenue française ? (à lancer)
 
 ```
-Fais la vidéo CurioScope numéro 19 : « Pourquoi les phares t'éblouissent ? », pour le Sam 20 février 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
-À faire seulement si la cause est réécrite avec le règlement en vigueur. Sinon, propose-moi le sujet suivant.
+Fais la vidéo CurioScope numéro 19 : « Pourquoi Nice est devenue française ? », pour le Sam 20 février 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
+Deux vidéos de chaînes moyennes ont marché, mais les petites chaînes ont échoué sur ce sujet : l'ouverture et la miniature décident de tout.
 
 Commence par récupérer le travail déjà fait :
 git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD
 git fetch origin claude/sharp-pascal-m6r348 && git merge --no-edit FETCH_HEAD
 
-Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/phares.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
+Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/nice.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
 
 CE QUI EST PROPRE À CETTE VIDÉO (des pistes à améliorer, pas des ordres, sauf les pièges)
-- Ouverture : Un phare énorme en pleine image, avec un tampon AUX NORMES.
-- Jeu : Le spectateur doit dire laquelle de deux voitures va l'éblouir quand la route penche.
-- Moment fort : La même maquette, le même œil : on penche la route d'un seul degré.
-- Miniature : Un vrai phare allumé photographié de près, avec de vraies traces de pluie ou d'insectes. Aucun logo de marque. Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
-- Pièges à corriger avant la voix : La phrase « ton œil est absent du banc d'essai » est fausse (point de mesure B50L). Cause plus modeste : quelques points mesurés, voiture immobile et à plat. Relire la version en vigueur du règlement ONU 48.
-- Touche humaine : Demande-moi une photo d'un phare allumé, le soir, voiture à l'arrêt et plaque cachée.
+- Ouverture : Garibaldi, le héros qui a fait l'Italie, est né… à Nice. Et c'est en faisant l'Italie que sa ville devient française.
+- Jeu : Italienne ou française ? Des noms de rues et de plats de Nice : le spectateur parie.
+- Moment fort : Le marché sur une vraie carte : l'armée française part vers l'Italie, et Nice et la Savoie glissent vers la France.
+- Miniature : Une vraie plaque de rue de Nice en deux langues, ou une vraie photo de Nice avec l'étiquette ITALIE ? en papier. Une seule idée, 0 à 3 mots. Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
+- Pièges à corriger avant la voix : Dire « royaume de Piémont-Sardaigne » : l'Italie n'existe pas encore en mars 1860. Traité signé avant le vote : le montrer. 99 % des votants, mais environ 84 % des inscrits. La fraude est une accusation : donner les deux avis. Relire les chiffres chez un historien. 1860 revient dans la vidéo de Paris la semaine suivante : ne pas refaire la même ouverture.
+- Touche humaine : Une personne de Nice qui lit une plaque de rue en niçois. Prépare-moi un message court, avec demande d'accord, AVANT la voix.
 
 Vérifie que l'ouverture, le jeu et les couleurs sont différents des deux vidéos précédentes.
 

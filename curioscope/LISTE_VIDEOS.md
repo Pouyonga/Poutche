@@ -14,7 +14,7 @@ Notes : contrôle des faits / envie de cliquer, sur 100. Ce sont des avis de rel
 | 16 | Mer 10 février | Pourquoi le Japon a deux électricités ? | japon | contrôlé au 1er cabinet / 72 | à faire |
 | 17 | Sam 13 février | Madagascar est en Afrique. Sa langue, d'Asie. Pourquoi ? | madagascar | 71 / 71 | à faire |
 | 18 | Mer 17 février | Groenland oui, Monaco non : où peut-on monétiser sa chaîne YouTube ? | youtube_pays | 73 au premier contrôle | à faire ; liste à recompter la veille |
-| 19 | Sam 20 février | Pourquoi les phares t'éblouissent ? | phares | 57 / 74 | seulement si la cause est réécrite |
+| 19 | Sam 20 février | Pourquoi Nice est devenue française ? | nice | 68 après contrôle | à faire ; remplace les phares (accord du créateur, 27 décembre) |
 | 20 | Mer 24 février | Kuaför : pourquoi la Turquie a gardé ce mot français ? | turc | 61 / 67 | provisoire |
 | 21 | Sam 27 février | Pourquoi Paris est si petite ? Regarde ta carte | paris | 82 au premier contrôle | à faire ; remplace Midway |
 | 22 | Mer 3 mars | La France a un jumeau à l'autre bout du monde | jumeau | contrôlé au 1er cabinet / 66 | à faire ; photo à trouver avant le 20 février, sinon un autre sujet français |
@@ -31,7 +31,7 @@ Notes : contrôle des faits / envie de cliquer, sur 100. Ce sont des avis de rel
 
 Mis en réserve le 27 décembre : les indicatifs +33 et +221 (62).
 
-En réserve aussi : Midway (64, trop proche du Pacifique), Nguyen (61, double les Ndiaye), les villes en -ac et -y (70), les villes en « Saint- » (69), Nice devenue française (68), la Bretagne sans péage (67), les numéros des départements (66).
+En réserve aussi : les phares (cause à réécrire, ni pays ni carte), Midway (64, trop proche du Pacifique), Nguyen (61, double les Ndiaye), les villes en -ac et -y (70), les villes en « Saint- » (69), la Bretagne sans péage (67), les numéros des départements (66).
 Écarté seul : « Pourquoi le Cameroun est appelé le continent ? » (54 ; origine du surnom inconnue).
 
 **Dosage (accord du créateur, 27 décembre) :** sur 8 vidéos, au moins 3 proches des Français, 2 au plus qui parlent d'abord à un autre public, jamais deux de suite. Bilan : `cabinet/rapports/bilan_da_public_fr.md`.
@@ -49,7 +49,7 @@ Détail complet : `cabinet/rapports/labo_faits.md` et `labo_clic.md`. Ces correc
 - **turc** : le mot est attesté en 1929, la chasse aux mots commence en 1932. « Kuaför nommait autre chose que berber » est contredit par le dictionnaire officiel.
 - **midway** : 114 dollars par vol (notre calcul) contre 0,63 dollar dans un article : à résoudre.
 - **youtube_pays** : aucune raison officielle, le dire tôt ; « pas dans la liste », jamais « personne n'est payé » ; recompter la veille.
-- **paris, bretagne, septante, guinee** : voir « a_verifier » dans chaque dossier.
+- **nice, paris, bretagne, septante, guinee** : voir « a_verifier » dans chaque dossier.
 - **Fonds** : rats, gauche et Madagascar prévus en jaune : en changer un.
 - **indicatif** (en réserve) : aucun document ne dit pourquoi 33. Titre à changer ; dire seulement « on a proposé » 22.
 - **nguyen** : la stèle de 1442 est postérieure à 1232 ; elle prouve « déjà là », jamais « d'où ».

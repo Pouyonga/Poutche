@@ -43,13 +43,13 @@ V=[
 "Une carte en papier avec deux étiquettes, OUI et NON. Pas de billets, pas de bouton YouTube. Ne pas copier « 41 PAYS EXCLUS ».",
 "Aucune raison officielle : le dire tôt, séparer faits et hypothèses. Dire « pas dans la liste », jamais « personne n'est payé » : Google affiche des moyens de paiement YouTube pour des pays absents. Recompter la liste la veille. Revérifier le seuil de 8 000 heures du 1er février. Russie, Chine et Iran : autres histoires. Ne pas expliquer comment tricher sur son pays.",
 "La vraie voix d'une personne qui crée des vidéos à Abidjan, Douala, Cotonou, Lomé ou Port-au-Prince. Prépare-moi un message court, avec demande d'accord, AVANT la voix."),
-(19,"Sam 20 février","phares","Pourquoi les phares t'éblouissent ?","À faire seulement si la cause est réécrite avec le règlement en vigueur. Sinon, propose-moi le sujet suivant.",
-"Un phare énorme en pleine image, avec un tampon AUX NORMES.",
-"Le spectateur doit dire laquelle de deux voitures va l'éblouir quand la route penche.",
-"La même maquette, le même œil : on penche la route d'un seul degré.",
-"Un vrai phare allumé photographié de près, avec de vraies traces de pluie ou d'insectes. Aucun logo de marque.",
-"La phrase « ton œil est absent du banc d'essai » est fausse (point de mesure B50L). Cause plus modeste : quelques points mesurés, voiture immobile et à plat. Relire la version en vigueur du règlement ONU 48.",
-"Demande-moi une photo d'un phare allumé, le soir, voiture à l'arrêt et plaque cachée."),
+(19,"Sam 20 février","nice","Pourquoi Nice est devenue française ?","Deux vidéos de chaînes moyennes ont marché, mais les petites chaînes ont échoué sur ce sujet : l'ouverture et la miniature décident de tout.",
+"Garibaldi, le héros qui a fait l'Italie, est né… à Nice. Et c'est en faisant l'Italie que sa ville devient française.",
+"Italienne ou française ? Des noms de rues et de plats de Nice : le spectateur parie.",
+"Le marché sur une vraie carte : l'armée française part vers l'Italie, et Nice et la Savoie glissent vers la France.",
+"Une vraie plaque de rue de Nice en deux langues, ou une vraie photo de Nice avec l'étiquette ITALIE ? en papier. Une seule idée, 0 à 3 mots.",
+"Dire « royaume de Piémont-Sardaigne » : l'Italie n'existe pas encore en mars 1860. Traité signé avant le vote : le montrer. 99 % des votants, mais environ 84 % des inscrits. La fraude est une accusation : donner les deux avis. Relire les chiffres chez un historien. 1860 revient dans la vidéo de Paris la semaine suivante : ne pas refaire la même ouverture.",
+"Une personne de Nice qui lit une plaque de rue en niçois. Prépare-moi un message court, avec demande d'accord, AVANT la voix."),
 (20,"Mer 24 février","turc","Kuaför : pourquoi la Turquie a gardé ce mot français ?","Sujet provisoire : si une vidéo récente a bien marché, propose-moi d'abord sa suite.",
 "Le spectateur lit une vraie enseigne à voix haute et entend un mot français.",
 "Cinq enseignes turques à deviner à l'oreille.",
@@ -132,7 +132,7 @@ out=[]
 for n,d,cle,t,note,*r in V:
     p=f"Fais la vidéo CurioScope numéro {n} : « {t} », pour le {d} 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.\n"+(note+"\n" if note else "")+"\n"
     p+=corps(n,f"Le dossier du sujet est curioscope/cabinet/sujets/{cle}.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier.",*r)
-    out.append(dict(n=n,date=d,titre=t,etat=FAIT[n] if n in FAIT else "provisoire" if "rovisoire" in note else ("sous condition" if n==19 else "à lancer"),prompt=p))
+    out.append(dict(n=n,date=d,titre=t,etat=FAIT[n] if n in FAIT else "provisoire" if "rovisoire" in note else "à lancer",prompt=p))
 p=f"""Choisis puis fais la prochaine vidéo CurioScope libre (numéros 28 à 30, du 24 au 31 mars 2027, 17 h). Je te joins les captures ou les fichiers de YouTube Studio.
 
 D'abord, sans rien fabriquer : regarde ce qui a marché (vues engagées, durée regardée, clics), cherche ce que les gens tapent et ce qui réussit sur de petites chaînes, puis donne-moi 3 sujets notés sur 100, dont une suite de notre meilleure vidéo. Sous 65, on ne fait pas. Règle de dosage : sur 8 vidéos, au moins 3 proches des Français, 2 au plus qui parlent d'abord à un autre public, jamais deux de suite. Attends mon choix.

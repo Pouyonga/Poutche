@@ -1,0 +1,61 @@
+{
+ "cle": "nice",
+ "titre": "Pourquoi Nice est devenue française ?",
+ "date": "sam. 20 février",
+ "total": 68,
+ "certitude": "contrôle rapide du 27 décembre 2026 ; notes = jugement ; à approfondir à l'étape 1",
+ "notes": {
+  "clic": 18,
+  "demande": 13,
+  "retention": 14,
+  "originalite": 5,
+  "vie": 10,
+  "faisabilite": 8
+ },
+ "reponse": "Un échange. En 1858, à Plombières, Napoléon III promet son armée au royaume de Piémont-Sardaigne contre l'Autriche ; en retour, la France reçoit la Savoie et le comté de Nice. Traité de Turin le 24 mars 1860, puis vote des habitants les 15 et 16 avril.",
+ "faits": [
+  "Vote, comté de Nice : 30 712 inscrits, 25 743 oui, 160 non, 30 nuls, 4 779 abstentions (tableau de Paul Guichonnet ; mêmes oui et non chez Herodote). Soit 99 % des votants, mais environ 84 % des inscrits.",
+  "Le traité est signé AVANT le vote.",
+  "Garibaldi, héros de l'unité italienne, est né à Nice et s'oppose à la cession.",
+  "Nice avait déjà été française de 1793 à 1814.",
+  "Tende et La Brigue ne deviennent françaises qu'en 1947."
+ ],
+ "sources": [
+  {
+   "nom": "Traité de Turin (Wikipédia anglais)",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Turin_(1860)"
+  },
+  {
+   "nom": "Exode niçois (Wikipédia anglais)",
+   "url": "https://en.wikipedia.org/wiki/Ni%C3%A7ard_exodus"
+  },
+  {
+   "nom": "Henri Courrière, Cahiers de la Méditerranée",
+   "url": "https://journals.openedition.org/cdlm/4367"
+  },
+  {
+   "nom": "Comté de Nice (Wikipédia)",
+   "url": "https://fr.wikipedia.org/wiki/Comt%C3%A9_de_Nice"
+  },
+  {
+   "nom": "Herodote, 24 mars 1860",
+   "url": "https://www.herodote.net/histoire/evenement.php?jour=18600324"
+  },
+  {
+   "nom": "Académie de Nice, dossier (fermé jusqu'au 4 janvier 2027)",
+   "url": "https://www.pedagogie.ac-nice.fr/histgeo/images/attachments/PPO-Rattachement_Nice.pdf"
+  }
+ ],
+ "concurrence": [
+  "83 249 vues en 3 mois : https://youtu.be/DOTj9H74TE0",
+  "26 798 vues en 2 semaines : https://youtu.be/qnNFS3DFYCM",
+  "échecs : 22 vues https://youtu.be/SHxp-JQryDk, 68 vues https://youtu.be/1vrajkXB5rM, 200 vues https://youtu.be/Y6W0YXNgPaE",
+  "aucune suggestion de recherche pour « pourquoi nice »"
+ ],
+ "a_verifier": [
+  "Chiffres du vote à relire dans une source d'historien (Guichonnet, archives des Alpes-Maritimes).",
+  "La fraude est une accusation (Garibaldi, auteurs italiens) : donner les deux avis, sans trancher.",
+  "« Bulletins non absents » : non vérifié, ne pas le dire.",
+  "Prise de possession : 12 ou 14 juin 1860 selon les sources."
+ ]
+}
