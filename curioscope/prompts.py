@@ -129,8 +129,8 @@ Vérifie que l'ouverture, le jeu et les couleurs sont différents des deux vidé
 
 J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. Un seul titre. Ne me pose une question que si tu es bloqué.
 À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour et sauvegarde (commit et push)."""
-# programmées dans YouTube : leur prompt n'est plus montré (relevé du créateur, 27 décembre 2026)
-FAIT={13,14,15}
+# programmées ou déjà lancées (16 à 20, le 27 décembre) : leur prompt n'est plus montré (relevé du créateur, 27 décembre 2026)
+FAIT={13,14,15,16,17,18,19,20}
 out=[]
 for n,d,cle,t,note,*r in V:
     if n in FAIT: continue
