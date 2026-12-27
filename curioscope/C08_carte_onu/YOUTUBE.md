@@ -1,4 +1,4 @@
-# CurioScope C08 : samedi 16 janvier 2027, 17 h
+# CurioScope C08 : lundi 28 décembre 2026, 17 h
 
 **Titre** : Pourquoi l'ONU veut changer la carte de ton école ?
 
