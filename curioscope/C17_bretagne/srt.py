@@ -11,11 +11,18 @@ for s in json.load(open('timings.json')):
             n=len(a.split());x=' '.join(w[2] for w in W[k:k+n])
             if x.startswith(a) and len(W[k:k+n])==n: W[k:k+n]=[[W[k][0],W[k+n-1][1],b+x[len(a):]]];break
         k+=1
+    # coupe équilibrée ; jamais après « , jamais avant » : ? !, jamais un mot seul
+    G=[]
     for w in W:
-        if c and len(' '.join(x[2] for x in c)+w[2])>62: o.append(c);c=[]
-        c.append(w)
-    if len(c)==1 and len(s['words'])>1 and o: o[-1]=o[-1]+c
-    elif c:o.append(c)
+        if G and (G[-1][2].endswith('«') or G[-1][2].endswith('« ut') or w[2][0] in '»:?!♪'): G[-1]=[G[-1][0],w[1],G[-1][2]+' '+w[2]]
+        else: G.append(list(w))
+    tot=len(' '.join(w[2] for w in G));n=-(-tot//62);cib=tot/n
+    c=[];fait=0
+    for k,w in enumerate(G):
+        c.append(w);l=len(' '.join(x[2] for x in c))
+        suiv=len(G[k+1][2])+1 if k+1<len(G) else 0
+        if k+1<len(G) and k+2<len(G)+(n==1) and fait<n-1 and (l+suiv/2>=cib or (l>cib*.7 and w[2][-1] in ',:;')): o.append(c);c=[];fait+=1
+    if c:o.append(c)
 L=[]
 for i,c in enumerate(o):
     t=' '.join(x[2] for x in c)

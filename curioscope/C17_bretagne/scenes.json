@@ -90,6 +90,17 @@
    "fixe_x": true,
    "elements": [
     {
+     "type": "papier",
+     "at": "s1+0.7",
+     "text": "« … venus d’Armorique »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
      "type": "source",
      "text": "Source : Bède, « Histoire ecclésiastique », I, 1 (trad. anglaise, Project Gutenberg)"
     }
@@ -117,13 +128,13 @@
     {
      "type": "papier",
      "at": "s1/w:venaient",
-     "text": "« VENUS D’EN FACE »",
+     "text": "VENUS D’EN FACE",
      "pos": [
       960,
       860
      ],
      "size": 120,
-     "r": 1.4,
+     "r": -1.4,
      "bg": [
       246,
       198,
@@ -326,6 +337,7 @@
    "start": "s25",
    "type": "video",
    "src": "assets/a_regle.mp4",
+   "graphique": true,
    "elements": []
   },
   {
@@ -340,7 +352,7 @@
    "src": "assets/p_titre.jpg",
    "zoom": [
     1.0,
-    1.45
+    1.2
    ],
    "centre": [
     [
@@ -361,7 +373,7 @@
       960,
       930
      ],
-     "size": 104,
+     "size": 92,
      "r": -1,
      "bg": [
       246,
@@ -420,7 +432,7 @@
   {
    "start": "s33",
    "type": "doc",
-   "src": "assets/g_deux.png",
+   "src": "assets/g_sach.png",
    "largeur": 1640,
    "hauteur": 760,
    "dy": -85,
@@ -527,13 +539,13 @@
     {
      "type": "papier",
      "at": "s42/w:titre",
-     "text": "« MA. BRI. »",
+     "text": "« MA. BRI. » = GRANDE-BRETAGNE",
      "pos": [
-      1420,
-      860
+      1130,
+      110
      ],
-     "size": 130,
-     "r": -1,
+     "size": 84,
+     "r": -1.4,
      "bg": [
       246,
       198,
@@ -694,25 +706,9 @@
   },
   {
    "start": "s57",
-   "type": "fond",
+   "type": "video",
+   "src": "assets/a_deuxhymnes2.mp4",
    "elements": [
-    {
-     "type": "etapes",
-     "at": "s57+0.05",
-     "y": 430,
-     "items": [
-      {
-       "text": "1856, pays de Galles : l’air est composé",
-       "at": "s57+0.1",
-       "n": "1"
-      },
-      {
-       "text": "Vers 1897, Bretagne : d’autres paroles",
-       "at": "s58+0.1",
-       "n": "2"
-      }
-     ]
-    },
     {
      "type": "source",
      "text": "Air : James James ; paroles bretonnes : Taldir (sources en description)"
@@ -721,7 +717,10 @@
   },
   {
    "start": "s59",
-   "type": "fond",
+   "type": "video",
+   "src": "assets/a_sansfleche.mp4",
+   "debut": 0,
+   "assombrir": 0.6,
    "elements": [
     {
      "type": "tableau",
@@ -762,25 +761,25 @@
    "elements": [
     {
      "type": "perso",
-     "nom": "lou",
+     "nom": "globi",
      "at": "s61+0.03",
      "pos": [
-      430,
-      1090
+      520,
+      960
      ],
-     "hauteur": 800,
-     "parle": true
+     "hauteur": 640,
+     "phase": 1.3
     },
     {
      "type": "perso",
-     "nom": "globi",
+     "nom": "lou",
      "at": "s61+0.1",
      "pos": [
-      1500,
-      900
+      1480,
+      1090
      ],
-     "hauteur": 460,
-     "phase": 1.3
+     "hauteur": 900,
+     "parle": true
     },
     {
      "type": "papier",
@@ -788,7 +787,7 @@
      "text": "UN INDICE ?",
      "pos": [
       960,
-      430
+      190
      ],
      "size": 170,
      "r": -0.7,
@@ -891,6 +890,13 @@
   },
   {
    "start": "s72",
+   "type": "video",
+   "src": "assets/a_duel.mp4",
+   "debut": 5.9,
+   "elements": []
+  },
+  {
+   "start": "s73",
    "type": "doc",
    "src": "assets/c_bede.png",
    "largeur": 1640,
@@ -898,12 +904,12 @@
    "dy": -85,
    "dy_hl": -85,
    "zoom_hl": 1.06,
-   "entourer": "s73",
+   "entourer": "s73+0.2",
    "fixe_x": true,
    "elements": [
     {
      "type": "papier",
-     "at": "s73",
+     "at": "s73+0.2",
      "text": "Le moine : Bède, en 731",
      "pos": [
       960,
@@ -950,13 +956,13 @@
   {
    "start": "s75",
    "type": "doc",
-   "src": "assets/c_arrange.png",
+   "src": "assets/c_bede.png",
    "largeur": 1640,
    "hauteur": 760,
    "dy": -85,
    "dy_hl": -85,
-   "zoom_hl": 1.08,
-   "entourer": "s76",
+   "zoom_hl": 1.1,
+   "entourer": "s75+0.1",
    "fixe_x": true,
    "elements": [
     {
@@ -1072,7 +1078,13 @@
    "start": "s80",
    "type": "video",
    "src": "assets/a_frise.mp4",
-   "elements": []
+   "graphique": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Annales : version remaniée, début du IXe siècle"
+    }
+   ]
   },
   {
    "start": "s82",
@@ -1188,7 +1200,10 @@
   },
   {
    "start": "s95",
-   "type": "fond",
+   "type": "video",
+   "src": "assets/a_bourges.mp4",
+   "debut": 0,
+   "assombrir": 0.6,
    "elements": [
     {
      "type": "etapes",
@@ -1252,7 +1267,7 @@
   {
    "start": "s100",
    "type": "doc",
-   "src": "assets/c_titre.png",
+   "src": "assets/c_greg.png",
    "largeur": 1640,
    "hauteur": 760,
    "dy": -85,
@@ -1411,7 +1426,10 @@
   },
   {
    "start": "s115",
-   "type": "fond",
+   "type": "video",
+   "src": "assets/a_sansfleche.mp4",
+   "debut": 3,
+   "assombrir": 0.6,
    "elements": [
     {
      "type": "tableau",
@@ -1453,30 +1471,19 @@
      "nom": "lou",
      "at": "s119+0.03",
      "pos": [
-      430,
+      470,
       1090
      ],
-     "hauteur": 800,
+     "hauteur": 1010,
      "parle": true
-    },
-    {
-     "type": "perso",
-     "nom": "globi",
-     "at": "s119+0.1",
-     "pos": [
-      1500,
-      900
-     ],
-     "hauteur": 460,
-     "phase": 1.3
     },
     {
      "type": "papier",
      "at": "s119/w:nom",
      "text": "« BRETON » = ?",
      "pos": [
-      960,
-      430
+      1330,
+      470
      ],
      "size": 160,
      "r": 1.4,
@@ -1542,7 +1549,7 @@
      "text": "« LES GENS PEINTS » ?",
      "pos": [
       960,
-      860
+      800
      ],
      "size": 130,
      "r": -0.7,

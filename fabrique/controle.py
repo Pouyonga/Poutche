@@ -12,7 +12,8 @@ for s, a, b in zip(S, st, st[1:]):
     if typ == 'doc': preuves += b - a
     if typ in ('photo', 'video'):   # les fonds floutés derrière un document ou un graphique ne comptent pas : on ne les reconnaît pas
         k = s.get('sujet') or s['src']; duree[k] += b - a; passages[k] += 1; limite[k] = 3 if typ == 'video' else 2   # une vidéo peut revenir une fois de plus, à un autre moment du clip
-    analyses += any(e['type'] in ('tableau', 'courbe', 'repartition', 'barres', 'stats', 'etapes') for e in s.get('elements', []))
+    analyses += bool(s.get('graphique')) or any(   # "graphique": true = graphique animé fait à part (frise, règle, comparaison de tailles)
+        e['type'] in ('tableau', 'courbe', 'repartition', 'barres', 'stats', 'etapes') for e in s.get('elements', []))
 ko = []
 # repères de temps : chaque élément doit tomber dans son plan, et « sN/w:mot » dans la phrase N
 def refs(o):

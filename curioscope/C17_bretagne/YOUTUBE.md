@@ -24,7 +24,10 @@ Chapitres
 Sources
 Magali Coumert, « Les relations entre Petite et Grande Bretagne au premier Moyen Âge », Mémoires de la SHAB, 2013 : https://shabretagne.com/scripts/files/669a5a646b7912.68066547/2013_08.pdf
 Bède, Histoire ecclésiastique, I, 1 (latin) : https://www.thelatinlibrary.com/bede/bede1.shtml
-César, Guerre des Gaules, VII, 75 et V, 14 : https://www.thelatinlibrary.com/caesar/gall7.shtml
+Le même en anglais : https://www.gutenberg.org/cache/epub/38326/pg38326-images.html
+Larousse, article « Bretagne » : https://www.larousse.fr/encyclopedie/autre-region/Bretagne/110137
+César, Guerre des Gaules, VII, 75 : https://www.thelatinlibrary.com/caesar/gall7.shtml
+César, Guerre des Gaules, V, 14 : https://www.thelatinlibrary.com/caesar/gall5.shtml
 Grégoire de Tours, Histoires, IV, 20 : https://www.thelatinlibrary.com/gregorytours/gregorytours4.shtml
 Jordanès, Histoire des Goths : https://www.thelatinlibrary.com/iordanes1.html
 Ptolémée, traduction Halma, 1813 : https://archive.org/details/india.history.resource.111794
@@ -47,6 +50,8 @@ Une nouvelle question chaque mercredi et chaque samedi à 17 h.
 **Tags** : bretagne, grande bretagne, origine du nom bretagne, pourquoi grande bretagne, petite bretagne, armorique, histoire de la bretagne, bretons, pays de galles, langue bretonne, gallois, hymne breton, bede le venerable, origine des noms de pays, culture générale, curioscope
 
 **Commentaire épinglé** : Près de chez toi, quel nom de lieu est venu d'ailleurs ?
+
+**Miniature** : `miniature/C17_bretagne.jpg` (« QUI A COPIÉ ? »). Note de l'expert miniatures : 8,7/10, sous le seuil de 9 ; le relecteur final met 8/10. Cinq versions essayées ; il manque de vraies photos libres de drapeaux en tissu.
 
 **Écran de fin** : les 7 dernières secondes sont libres. Choisir une vidéo déjà en ligne (la carte de l'ONU) et le bouton d'abonnement.
 

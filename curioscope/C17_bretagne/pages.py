@@ -15,7 +15,9 @@ Q=dict(
  c_bede=(CO,None,"à ce qu'on rapporte",0,None),
  h_petite=(HA,170,"le milieu de la petite Bretagne",0,None),
  c_arrange=(CO,None,"choisit le sens qui l'arrange",0,None),
- l_remarq=(LO,12,"les trois communes d'Elliant",0,None),
+ l_remarq=(LO,12,"il est remarquable",0,None),
+ c_greg=(CO,1,"Grégoire de Tours comme",0,None),
+ g_sach=(GA,60,"Bretagnes sont",0,None),
  g_deux=(GA,None,"En la menor sont li Breton",0,None),
  y_hay=(HY,None,"Britain had acquired its name from the Britons in Brittany",0,None),
 )
@@ -28,6 +30,7 @@ for n,((pdf,url),pg,q,occ,col) in Q.items():
     for i,p in enumerate(pages):
         w=[(float(a),float(b),float(c),float(d),N(e)) for a,b,c,d,e in re.findall(r'<word xMin="([\d.]+)" yMin="([\d.]+)" xMax="([\d.]+)" yMax="([\d.]+)">(.*?)</word>',p)]
         w=[a for a in w if a[4]];seen=0
+        if n=='g_sach':w.append((136.5,352,237,360.8,'bretagnessont'))   # vers absent du texte caché du PDF : position relevée à la main
         for k in range(len(w)):
             s='';j=k
             while j<len(w) and len(s)<len(cible):s+=w[j][4];j+=1

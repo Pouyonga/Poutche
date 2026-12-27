@@ -12,7 +12,7 @@ Notes : contrôle des faits / envie de cliquer, sur 100. Ce sont des avis de rel
 | 14 | Mer 3 février | Ndiaye, Diarra, Traoré : pourquoi ces noms sont partout ? | noms | contrôlé au 1er cabinet / 73 | **programmée dans YouTube** |
 | 15 | Sam 6 février | En 1912, on a voulu faire rouler la France à gauche : pourquoi ? | gauche | 76 / 73 | **programmée dans YouTube** |
 | 16 | Mer 10 février | Tu crois Paris immense ? Pourquoi Toulouse est plus grande | paris | 72 / 72 | à faire |
-| 17 | Sam 13 février | Bretagne, Grande-Bretagne : laquelle a donné son nom à l'autre ? | bretagne | 77 / 65 | à faire |
+| 17 | Sam 13 février | Bretagne, Grande-Bretagne : laquelle a donné son nom à l'autre ? | bretagne | 77 / 65 | **faite, à programmer dans YouTube** (`C17_bretagne/`) |
 | 18 | Mer 17 février | Groenland oui, Monaco non : où peut-on monétiser sa chaîne YouTube ? | youtube_pays | 73 au premier contrôle | à faire ; liste à recompter la veille |
 | 19 | Sam 20 février | Pourquoi tu dis soixante-dix, et pas septante ? | septante | 80 / 70 | à faire |
 | 20 | Mer 24 février | Pourquoi le Japon a deux électricités ? | japon | contrôlé au 1er cabinet / 72 | à faire |

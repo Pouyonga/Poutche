@@ -20,6 +20,7 @@ A=dict(
  jacques=('s43','s44/w:proclame',dict(r='s43/w:Jacques',s='s43/w:lÉcosse',g='s43/w:lAngleterre',u='s44/w:seul')),
  disque=('s49','s54',dict(q='s51',h='s52',r='s53')),
  deuxhymnes=('s54','s57',dict(g='s54',b='s54/w:breton',m='s56')),
+ deuxhymnes2=('s57','s59',dict(g='s54',b='s54',m='s54',x='s57/w:mille',y='s58/w:Une')),
  jumeaux=('s64','s67',dict(e='s62',g='s64/w:deux',c='s66')),
  sansfleche=('s69','s72',dict(f='s71')),
  frise=('s80','s82',dict(a='s80',v='s80/w:rien',g='s80/w:trois',z='s81/w:avant')),
