@@ -1,0 +1,46 @@
+{
+ "cle": "paris",
+ "certitude": "dossier de départ du cabinet, 27 décembre 2026 ; notes = jugement ; à approfondir à l'étape 1",
+ "titre": "Pourquoi Paris est si petite ? Regarde ta carte",
+ "date": "sam. 27 février",
+ "total": 82,
+ "notes": {
+  "clic": 25,
+  "demande": 17,
+  "retention": 16,
+  "originalite": 6,
+  "vie": 10,
+  "faisabilite": 8
+ },
+ "reponse": "La limite de Paris suit l'ancienne enceinte de Thiers. La loi du 16 juin 1859 étend la ville jusque-là au 1er janvier 1860 ; ensuite, presque plus rien ne bouge, sauf de petites retouches comme les bois de Boulogne et de Vincennes (1929).",
+ "faits": [
+  "Paris : 105 km² ; Toulouse 118 ; Marseille 238 ; Arles 757 (geo.api.gouv.fr, relevé le 27 décembre 2026).",
+  "185 communes de métropole ont une surface plus grande que Paris (notre compte sur ce fichier, refait deux fois ; un premier compte de 226 était faux)."
+ ],
+ "sources": [
+  {
+   "nom": "geo.api.gouv.fr, surfaces des communes",
+   "url": "https://geo.api.gouv.fr/communes?fields=nom,surface,population,code&format=json"
+  },
+  {
+   "nom": "Agrandir Paris 1860-1970, avant-propos",
+   "url": "https://crhec.u-pec.fr/medias/fichier/description-avant-propos-et-bon-de-commande-agrandir-paris-1860-1970_1336134983675.pdf"
+  },
+  {
+   "nom": "Métropolitiques",
+   "url": "https://metropolitiques.eu/IMG/pdf/MET-Frondizi.pdf"
+  },
+  {
+   "nom": "Wikipédia, Paris (retouches de 1929)",
+   "url": "https://fr.wikipedia.org/wiki/Paris"
+  }
+ ],
+ "concurrence": [
+  "59 051 vues en 2 mois, chaîne de 4 660 abonnés : https://youtu.be/EqiJaZgMWW4",
+  "échecs : 25 vues https://youtu.be/TdEUPkx9D30, 11 vues https://youtu.be/IEet7wFbYZQ"
+ ],
+ "a_verifier": [
+  "Une source ouverte sur « pourquoi elle n'a plus grandi depuis » : c'est la moitié de la réponse.",
+  "Surface après 1860 : 7 088 ou 7 802 hectares selon les sources."
+ ]
+}

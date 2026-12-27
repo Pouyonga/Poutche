@@ -1,0 +1,37 @@
+{
+ "cle": "bretagne",
+ "certitude": "dossier de départ du cabinet, 27 décembre 2026 ; notes = jugement ; à approfondir à l'étape 1",
+ "titre": "Bretagne, Grande-Bretagne : laquelle a donné son nom à l'autre ?",
+ "date": "sam. 13 mars",
+ "total": 78,
+ "notes": {
+  "clic": 22,
+  "demande": 16,
+  "retention": 16,
+  "originalite": 7,
+  "vie": 10,
+  "faisabilite": 7
+ },
+ "reponse": "C'est l'île. Britannia désigne d'abord l'île ; au VIe siècle, des auteurs dont Grégoire de Tours l'appliquent aussi à l'Armorique, avec l'arrivée de Britanni. « Grande » sert ensuite à distinguer les deux.",
+ "sources": [
+  {
+   "nom": "Société d'histoire et d'archéologie de Bretagne",
+   "url": "https://shabretagne.com/scripts/files/669a5a646b7912.68066547/2013_08.pdf"
+  },
+  {
+   "nom": "Larousse, Bretagne",
+   "url": "https://www.larousse.fr/encyclopedie/autre-region/Bretagne/110137"
+  },
+  {
+   "nom": "Wikipédia, Grande-Bretagne",
+   "url": "https://fr.wikipedia.org/wiki/Grande-Bretagne"
+  }
+ ],
+ "concurrence": [
+  "476 375 vues en 1 mois, chaîne d'environ 5 000 abonnés : https://youtu.be/HKcTVUKwJO0",
+  "échec sur la question exacte, 103 vues : https://youtu.be/kemcsKbVFrs"
+ ],
+ "a_verifier": [
+  "La fuite devant les Saxons est l'explication classique, mais l'étude la conteste : donner les deux avis."
+ ]
+}

@@ -1,5 +1,5 @@
 # Restons-nous dans CurioScope ? Le public français s'y retrouve-t-il ? (27 décembre 2026)
-Trois avis séparés : public français, direction artistique, quatre spectateurs joués. Ce sont des jugements, pas des mesures. **Les changements de calendrier attendent l'accord du créateur.**
+Trois avis séparés : public français, direction artistique, quatre spectateurs joués. Ce sont des jugements, pas des mesures. **Changements acceptés par le créateur le 27 décembre, puis repris par le cabinet : voir la fin.**
 
 ## Conclusions
 1. **Sujets : oui, on reste dans CurioScope.** À la limite : YouTube, Jumeau, Gares, Nguyen. Dehors : Phares (ni pays, ni carte).
@@ -27,3 +27,10 @@ Trois avis séparés : public français, direction artistique, quatre spectateur
 - **Miniature** : Bricolage Grotesque, étiquette penchée crème ou jaune, bord de papier blanc, un seul rouge, un objet, 3 mots au plus. Jamais Anton ni « ?! ».
 - **Test de famille** : la poser en petit à côté des trois dernières.
 - **À mesurer** : part de la France 28 jours après Abidjan et Ndiaye. Bien plus basse que pour les autres : une seule par mois.
+
+## Deuxième passage : le cabinet CurioScope d'origine (même jour)
+- **Équipe adverse** : garde les changements. « YouTube ne paie pas dans 87 pays » est trop fort : Google affiche des [moyens de paiement YouTube](https://support.google.com/adsense/answer/1714397?hl=en) pour des pays absents de la liste. Titre changé.
+- **« Saint- » écarté** : les 171 157 vues viennent d'une chaîne de 459 000 abonnés ; les petites chaînes y échouent.
+- **Retenus** : Paris si petite (82, 27 février), Bretagne et Grande-Bretagne (78, 13 mars), septante (77, 17 mars).
+- **Garder l'air de famille** (police, étiquette), pas la carte trouée partout.
+- **Mesure** : le 24 février pour Abidjan et le 3 mars pour Ndiaye, part de la France à 28 jours, jamais sous 100 vues localisées. Deux vidéos orientent, elles ne prouvent pas.

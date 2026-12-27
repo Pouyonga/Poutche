@@ -13,15 +13,17 @@ Notes : contrôle des faits / envie de cliquer, sur 100. Ce sont des avis de rel
 | 15 | Sam 6 février | En 1912, on a voulu faire rouler la France à gauche : pourquoi ? | gauche | 76 / 73 | à faire |
 | 16 | Mer 10 février | Pourquoi le Japon a deux électricités ? | japon | contrôlé au 1er cabinet / 72 | à faire |
 | 17 | Sam 13 février | Madagascar est en Afrique. Sa langue, d'Asie. Pourquoi ? | madagascar | 71 / 71 | à faire |
-| 18 | Mer 17 février | La France a un jumeau à l'autre bout du monde | jumeau | contrôlé au 1er cabinet / 66 | à faire ; photo de miniature à trouver |
+| 18 | Mer 17 février | Groenland oui, Monaco non : où peut-on monétiser sa chaîne YouTube ? | youtube_pays | 73 au premier contrôle | à faire ; liste à recompter la veille |
 | 19 | Sam 20 février | Pourquoi les phares t'éblouissent ? | phares | 57 / 74 | seulement si la cause est réécrite |
 | 20 | Mer 24 février | Kuaför : pourquoi la Turquie a gardé ce mot français ? | turc | 61 / 67 | provisoire |
-| 21 | Sam 27 février | Pourquoi cette île de 40 habitants est le plan B de 44 000 vols ? | midway | contrôlé au 1er cabinet / 64 | provisoire |
-| 22 | Mer 3 mars | Pourquoi YouTube ne paie pas dans 87 pays ? | youtube_pays | 73 au premier contrôle | à faire ; remplace les indicatifs +33 et +221 (accord du créateur, 27 décembre) |
+| 21 | Sam 27 février | Pourquoi Paris est si petite ? Regarde ta carte | paris | 82 au premier contrôle | à faire ; remplace Midway |
+| 22 | Mer 3 mars | La France a un jumeau à l'autre bout du monde | jumeau | contrôlé au 1er cabinet / 66 | à faire ; photo à trouver avant le 20 février, sinon un autre sujet français |
 | 23 | Sam 6 mars | Pourquoi le Ghana et le Bénin portent le nom d'un royaume étranger ? | ghana | contrôlé au 1er cabinet / 68 | à faire ; 70 ans de l'indépendance du Ghana ce jour-là |
 | 24 | Mer 10 mars | Pourquoi les gares françaises mentaient sur l'heure ? | gares | contrôlé au 1er cabinet / 65 | à faire ; anniversaire de la nuit du 10 au 11 mars 1911 |
-| 25 | Sam 13 mars | Nguyen : pourquoi autant de monde porte ce nom ? | nguyen | 65 / 61 | provisoire |
-| 26 à 30 | 17, 20, 24, 27, 31 mars | choisies selon les résultats de l'ONU et des Japonais | à créer entre le 17 et le 21 janvier | | ouvertes |
+| 25 | Sam 13 mars | Bretagne, Grande-Bretagne : laquelle a donné son nom à l'autre ? | bretagne | 78 au premier contrôle | à faire ; remplace Nguyen |
+| 26 | Mer 17 mars | Tu dis soixante-dix. Pourquoi les Belges disent septante ? | septante | 77 au premier contrôle | à faire |
+| 27 | Sam 20 mars | Guinée, Cameroun, Gabon : d'où viennent vraiment ces noms ? | guinee | 70 au premier contrôle | à faire ; version longue de la vidéo de 2025 |
+| 28 à 30 | 24, 27, 31 mars | choisies selon les résultats de l'ONU et des Japonais | à créer entre le 17 et le 21 janvier | | ouvertes |
 
 « Provisoire » : note trop basse pour s'engager. Un meilleur sujet, ou la suite d'une vidéo qui marche, prend la place.
 
@@ -29,9 +31,10 @@ Notes : contrôle des faits / envie de cliquer, sur 100. Ce sont des avis de rel
 
 Mis en réserve le 27 décembre : les indicatifs +33 et +221 (62).
 
-Proposé au créateur le 27 décembre, pas encore validé :
-- **Refaire « Guinée »** en vidéo longue sur les noms de pays (Guinée, Cameroun et ses crevettes, Gabon et son manteau, Sierra Leone et ses lions), 70 / 100, le 20 mars : loin de Ghana et Bénin (6 mars).
-- **« Pourquoi le Cameroun est appelé le continent ? »** seul : 54 / 100, écarté. Personne ne sait qui a lancé le surnom ; 5 vidéos sur 6 sous 3 500 vues, la meilleure à 21 154.
+En réserve aussi : Midway (64, trop proche du Pacifique), Nguyen (61, double les Ndiaye), les villes en -ac et -y (70), les villes en « Saint- » (69), Nice devenue française (68), la Bretagne sans péage (67), les numéros des départements (66).
+Écarté seul : « Pourquoi le Cameroun est appelé le continent ? » (54 ; origine du surnom inconnue).
+
+**Dosage (accord du créateur, 27 décembre) :** sur 8 vidéos, au moins 3 proches des Français, 2 au plus qui parlent d'abord à un autre public, jamais deux de suite. Bilan : `cabinet/rapports/bilan_da_public_fr.md`.
 
 ## À corriger dans les dossiers avant la voix
 Détail complet : `cabinet/rapports/labo_faits.md` et `labo_clic.md`. Ces corrections passent avant ce que dit le dossier.
@@ -45,6 +48,8 @@ Détail complet : `cabinet/rapports/labo_faits.md` et `labo_clic.md`. Ces correc
 - **phares** : la phrase « ton œil est absent du banc d'essai » est fausse (point de mesure B50L). Cause plus modeste : quelques points mesurés, voiture immobile et à plat. Relire la version en vigueur du règlement ONU 48. Sans cela, ne pas faire.
 - **turc** : le mot est attesté en 1929, la chasse aux mots commence en 1932. « Kuaför nommait autre chose que berber » est contredit par le dictionnaire officiel.
 - **midway** : 114 dollars par vol (notre calcul) contre 0,63 dollar dans un article : à résoudre.
-- **youtube_pays** : aucune raison officielle trouvée, le dire ; recompter les 87 pays la veille.
+- **youtube_pays** : aucune raison officielle, le dire tôt ; « pas dans la liste », jamais « personne n'est payé » ; recompter la veille.
+- **paris, bretagne, septante, guinee** : voir « a_verifier » dans chaque dossier.
+- **Fonds** : rats, gauche et Madagascar prévus en jaune : en changer un.
 - **indicatif** (en réserve) : aucun document ne dit pourquoi 33. Titre à changer ; dire seulement « on a proposé » 22.
 - **nguyen** : la stèle de 1442 est postérieure à 1232 ; elle prouve « déjà là », jamais « d'où ».

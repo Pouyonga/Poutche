@@ -36,13 +36,13 @@ V=[
 "Une vraie photo qui étonne (pirogue à balancier, rizière de Madagascar que l'on croit en Asie), avec 1 à 3 mots.",
 "« 30 femmes » est le milieu d'une fourchette de 3 à 746 : montrer la fourchette. Donner les deux avis sur l'arrivée. Recouper les nombres en maanyan de l'ouverture. Ne jamais dire que les Malgaches « ne sont pas africains ».",
 "Une vraie voix malgache qui compte jusqu'à cinq et dit 6 mots. Prépare-moi un message court, avec demande d'accord, AVANT la voix. Si je ne trouve personne, cherche un enregistrement libre."),
-(18,"Mer 17 février","jumeau","La France a un jumeau à l'autre bout du monde","",
-"Une côte que l'on croit bretonne, puis le nom du vrai pays.",
-"Trois paires de photos : France, ou l'autre bout du monde ?",
-"Deux cartes de France avec le même calcul, à trente ans d'écart : le jumeau a bougé.",
-"Une vraie photo d'un paysage que tout le monde prendrait pour la France. Piste : PAS EN FRANCE.",
-"Le gagnant change selon les seuils choisis : le dire clairement, ou changer la question du titre. Refaire tourner les calculs du dossier avant d'écrire.",
-"Rien à demander, sauf une photo de côte française si elle manque pour le jeu."),
+(18,"Mer 17 février","youtube_pays","Groenland oui, Monaco non : où peut-on monétiser sa chaîne YouTube ?","Une seule vidéo de ce genre : on parle de la carte du monde, pas de gagner de l'argent sur YouTube.",
+"La vraie liste officielle de YouTube, posée sur une carte : le Groenland y est, Monaco n'y est pas.",
+"Oui ou non ? Le spectateur devine, pays par pays, si une chaîne basée là-bas peut s'inscrire.",
+"Les pays absents s'éteignent un par un sur la carte, avec un compteur jusqu'à 87.",
+"Une carte en papier avec deux étiquettes, OUI et NON. Pas de billets, pas de bouton YouTube. Ne pas copier « 41 PAYS EXCLUS ».",
+"Aucune raison officielle : le dire tôt, séparer faits et hypothèses. Dire « pas dans la liste », jamais « personne n'est payé » : Google affiche des moyens de paiement YouTube pour des pays absents. Recompter la liste la veille. Revérifier le seuil de 8 000 heures du 1er février. Russie, Chine et Iran : autres histoires. Ne pas expliquer comment tricher sur son pays.",
+"La vraie voix d'une personne qui crée des vidéos à Abidjan, Douala, Cotonou, Lomé ou Port-au-Prince. Prépare-moi un message court, avec demande d'accord, AVANT la voix."),
 (19,"Sam 20 février","phares","Pourquoi les phares t'éblouissent ?","À faire seulement si la cause est réécrite avec le règlement en vigueur. Sinon, propose-moi le sujet suivant.",
 "Un phare énorme en pleine image, avec un tampon AUX NORMES.",
 "Le spectateur doit dire laquelle de deux voitures va l'éblouir quand la route penche.",
@@ -57,20 +57,20 @@ V=[
 "Une vraie enseigne KUAFÖR photographiée dans la rue, un peu usée.",
 "Le mot est attesté en 1929, la chasse aux mots commence en 1932 : ne pas dire qu'il a « survécu ». « Kuaför nommait autre chose que berber » est contredit par le dictionnaire officiel.",
 "Une vraie voix turque pour cinq mots. Prépare-moi un message court, avec demande d'accord, AVANT la voix."),
-(21,"Sam 27 février","midway","Pourquoi cette île de 40 habitants est le plan B de 44 000 vols ?","Sujet provisoire, et proche de la vidéo sur le Pacifique : si une vidéo récente a bien marché, propose-moi d'abord sa suite.",
-"Un pare-brise se fissure en plein océan, et il n'y a qu'une seule piste.",
-"Le spectateur est aux commandes : où atterrir ?",
-"On éteint les pistes une par une et le grand vide apparaît sur la carte.",
-"La vraie piste avec un vrai albatros au premier plan, plus gros que l'avion.",
-"114 dollars par vol (notre calcul) contre 0,63 dollar dans un article : à résoudre ou à couper. Revérifier la décision américaine la veille. Ne pas répéter la vidéo 7 sur le Pacifique.",
-"Rien à demander."),
-(22,"Mer 3 mars","youtube_pays","Pourquoi YouTube ne paie pas dans 87 pays ?","Elle remplace les indicatifs +33 et +221 (accord du créateur, 27 décembre 2026). Le dossier du sujet est sur une autre branche : fais aussi git fetch origin claude/sharp-pascal-m6r348 && git merge --no-edit FETCH_HEAD",
-"La vraie liste officielle de YouTube : le Groenland y est. Monaco, non. La Côte d'Ivoire et Haïti, non plus.",
-"Oui ou non ? Le spectateur devine, pays par pays, si une chaîne de ce pays peut s'inscrire. Il cherche aussi le sien.",
-"La carte du monde s'éteint : les 87 pays absents passent au noir un par un, avec un compteur.",
-"Un vrai objet qui dit l'argent (bouton de lecture, pièce, portefeuille vide) et 1 à 3 mots. Piste : 87 PAYS À ZÉRO, seulement si la vidéo le nuance. Ne pas copier « 41 PAYS EXCLUS » ni la carte d'Afrique de BadrKid.",
-"Aucune raison officielle trouvée : le dire à l'écran, séparer faits et hypothèses ; sans piste solide, changer le titre. Recompter la liste la veille. Dire « une chaîne basée dans ce pays », jamais « personne n'y gagne rien ». Russie suspendue, Chine et Iran : autres histoires, ne pas mélanger. Vérifier Monaco avant l'ouverture. Ne pas expliquer comment tricher sur son pays.",
-"La vraie voix d'une personne qui crée des vidéos à Abidjan, Douala, Cotonou, Lomé ou Port-au-Prince. Prépare-moi un message court, avec demande d'accord, AVANT la voix."),
+(21,"Sam 27 février","paris","Pourquoi Paris est si petite ? Regarde ta carte","",
+"Deux vraies formes à la même échelle : Arles, 757 km², et Paris, 105 km², posée dedans.",
+"Paris ou Toulouse : laquelle est la plus grande ? Le spectateur parie avant de voir les deux formes (Toulouse gagne).",
+"L'ancien mur de Thiers se pose sur la limite d'aujourd'hui, et les deux tracés se répondent.",
+"Paris découpée en papier, posée dans la forme d'Arles. Piste : SI PETITE ?",
+"Dire « presque plus bougé », jamais « jamais ». Le périphérique n'est pas la cause : le mur vient avant. Trouver une source ouverte sur « pourquoi plus depuis ». 185 communes de métropole plus grandes que Paris : c'est notre compte, à refaire.",
+"Un habitant dont la rue sépare Paris de la banlieue : une photo ou sa voix, avec son accord."),
+(22,"Mer 3 mars","jumeau","La France a un jumeau à l'autre bout du monde","Si aucune vraie photo ne convient pour la miniature le 20 février, propose-moi un autre sujet français.",
+"Une côte que l'on croit bretonne, puis le nom du vrai pays.",
+"Trois paires de photos : France, ou l'autre bout du monde ?",
+"Deux cartes de France avec le même calcul, à trente ans d'écart : le jumeau a bougé.",
+"Une vraie photo d'un paysage que tout le monde prendrait pour la France. Piste : PAS EN FRANCE.",
+"Le gagnant change selon les seuils choisis : le dire clairement, ou changer la question du titre. Refaire tourner les calculs du dossier avant d'écrire.",
+"Rien à demander, sauf une photo de côte française si elle manque pour le jeu."),
 (23,"Sam 6 mars","ghana","Pourquoi le Ghana et le Bénin portent le nom d'un royaume étranger ?","Ce jour-là, le Ghana fête les 70 ans de son indépendance : la date ne bouge pas.",
 "Le nom GHANA se décolle du pays et part vers le nord-ouest, là où était le vrai empire.",
 "Le spectateur pose lui-même le nom au bon endroit sur la carte.",
@@ -85,15 +85,29 @@ V=[
 "Une vraie horloge de gare ancienne, énorme, un peu usée, avec un détail impossible.",
 "Vérifier dans les textes officiels les minutes exactes de chaque heure avant l'animation. Aucune horloge à l'écran ne doit contredire la voix.",
 "Demande-moi une photo d'une horloge de gare près de chez moi, sans visage."),
-(25,"Sam 13 mars","nguyen","Nguyen : pourquoi autant de monde porte ce nom ?","Sujet provisoire, le moins bien noté : si une vidéo récente a bien marché, propose-moi d'abord sa suite.",
-"Le même nom partout sur un interphone.",
-"Le spectateur compte un signe qu'il ne sait pas lire sur une vraie pierre gravée.",
-"La vraie stèle, un caractère qui s'allume à chaque nom, et un compteur.",
-"De vraies étiquettes de sonnette ou de boîte aux lettres, le même nom sur chacune. Aucun vrai locataire : étiquettes faites par nous.",
-"La stèle de 1442 est postérieure à 1232 : elle prouve « déjà là », jamais « d'où ». La réponse du titre reste en partie ouverte : le dire. Ne pas la confondre avec la vidéo 14 sur les noms : autre ouverture, autre jeu.",
-"La vraie voix d'une personne vietnamienne qui prononce le nom. Prépare-moi un message court, avec demande d'accord, AVANT la voix."),
+(25,"Sam 13 mars","bretagne","Bretagne, Grande-Bretagne : laquelle a donné son nom à l'autre ?","",
+"« La première Bretagne n'était pas en France » : l'étiquette quitte la France et se pose sur l'île.",
+"Placer trois noms, Armorique, Britannia et Petite Bretagne, sur une carte sans aucun mot.",
+"Le nom traverse la Manche avec des bateaux, puis la carte se renomme toute seule.",
+"Une étiquette BRETAGNE attachée par une ficelle aux deux terres. Elle ne donne pas la réponse.",
+"La fuite devant les Saxons est l'explication classique, mais une étude la conteste : donner les deux avis. « Grande » ne veut pas dire « glorieuse ». Éviter l'ADN et la Loire-Atlantique. Sept jours après Ghana et Bénin : ne pas refaire la même construction.",
+"Un Breton qui lit un nom de lieu. Prépare-moi un message court, avec demande d'accord, AVANT la voix."),
+(26,"Mer 17 mars","septante","Tu dis soixante-dix. Pourquoi les Belges disent septante ?","",
+"Une surprise française : en 1945, l'école conseillait encore « septante » pour apprendre à calculer.",
+"80 en Belgique : huitante ou quatre-vingts ? Le spectateur parie (quatre-vingts).",
+"La carte du début du XXe siècle s'allume : on disait « septante » dans tout l'est de la France.",
+"Une vraie ardoise d'écolier avec 70 = ?",
+"Retrouver le texte de 1945 (cité par le linguiste Mathieu Avanzi). Ne pas dire « les Français ont changé » ni « ça vient des Gaulois ». Ouvrir par la France, pas par la Belgique : une autre chaîne a presque le même titre.",
+"Un Belge, un Suisse et un Français lisent le nombre 97. Prépare-moi un message court, avec demande d'accord, AVANT la voix."),
+(27,"Sam 20 mars","guinee","Guinée, Cameroun, Gabon : d'où viennent vraiment ces noms ?","C'est la version longue de notre vidéo Guinée de 2025, qui reste en ligne : nouvelle question, nouvelles images. Si la vidéo Ghana et Bénin n'a pas marché au bout de 7 jours, dis-le moi et propose de la reculer.",
+"Trois objets sans aucun mot : des crevettes, un manteau, un lion. Trois pays se cachent derrière.",
+"Associer chaque objet au bon pays avant la réponse.",
+"Les objets glissent sur la côte et deviennent les noms, sur une vraie carte ancienne libre de droits.",
+"Une vraie crevette énorme posée sur une carte du Cameroun, avec 1 à 3 mots.",
+"L'origine de « Guinée » est discutée (mot berbère ou ville de Djenné) : la garder pour la fin et montrer les deux pistes. Ne jamais dire « les marins ont inventé tous ces noms ». Trouver une source d'historien pour chaque nom. Ne raconter ni le Ghana ni le Bénin.",
+"La vraie voix d'une personne du Cameroun, du Gabon ou de Guinée qui dit le nom de son pays. Prépare-moi un message court, avec demande d'accord, AVANT la voix."),
 ]
-DEB="git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD"
+DEB="git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD\ngit fetch origin claude/sharp-pascal-m6r348 && git merge --no-edit FETCH_HEAD"
 def corps(n,avant,ouv,jeu,fort,mini,pieges,hum):
     return f"""Commence par récupérer le travail déjà fait :
 {DEB}
@@ -112,14 +126,16 @@ Vérifie que l'ouverture, le jeu et les couleurs sont différents des deux vidé
 
 J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. Un seul titre. Ne me pose une question que si tu es bloqué.
 À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour et sauvegarde (commit et push)."""
+# déjà faites par d'autres sessions (relevé du Kit, 27 décembre 2026)
+FAIT={13:'prête',14:'prête, à programmer : ne pas relancer',15:'prête'}
 out=[]
 for n,d,cle,t,note,*r in V:
     p=f"Fais la vidéo CurioScope numéro {n} : « {t} », pour le {d} 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.\n"+(note+"\n" if note else "")+"\n"
     p+=corps(n,f"Le dossier du sujet est curioscope/cabinet/sujets/{cle}.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier.",*r)
-    out.append(dict(n=n,date=d,titre=t,etat="provisoire" if "rovisoire" in note else ("sous condition" if n==19 else "à lancer"),prompt=p))
-p=f"""Choisis puis fais la prochaine vidéo CurioScope libre (numéros 26 à 30, du 17 au 31 mars 2027, 17 h). Je te joins les captures ou les fichiers de YouTube Studio.
+    out.append(dict(n=n,date=d,titre=t,etat=FAIT[n] if n in FAIT else "provisoire" if "rovisoire" in note else ("sous condition" if n==19 else "à lancer"),prompt=p))
+p=f"""Choisis puis fais la prochaine vidéo CurioScope libre (numéros 28 à 30, du 24 au 31 mars 2027, 17 h). Je te joins les captures ou les fichiers de YouTube Studio.
 
-D'abord, sans rien fabriquer : regarde ce qui a marché (vues engagées, durée regardée, clics), cherche ce que les gens tapent et ce qui réussit sur de petites chaînes, puis donne-moi 3 sujets notés sur 100, dont une suite de notre meilleure vidéo. Sous 65, on ne fait pas. Attends mon choix.
+D'abord, sans rien fabriquer : regarde ce qui a marché (vues engagées, durée regardée, clics), cherche ce que les gens tapent et ce qui réussit sur de petites chaînes, puis donne-moi 3 sujets notés sur 100, dont une suite de notre meilleure vidéo. Sous 65, on ne fait pas. Règle de dosage : sur 8 vidéos, au moins 3 proches des Français, 2 au plus qui parlent d'abord à un autre public, jamais deux de suite. Attends mon choix.
 
 Ensuite :
 {DEB}
@@ -129,7 +145,7 @@ La miniature ne doit pas faire IA : vraie photo de préférence, dessin permis s
 
 J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. Un seul titre.
 À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour, ajoute le prompt ciblé de cette vidéo dans curioscope/prompts.py et sauvegarde (commit et push)."""
-out.append(dict(n="26 à 30",date="17 au 31 mars",titre="Vidéo libre, choisie avec tes résultats",etat="à partir du 17 janvier",prompt=p))
+out.append(dict(n="28 à 30",date="24 au 31 mars",titre="Vidéo libre, choisie avec tes résultats",etat="à partir du 17 janvier",prompt=p))
 json.dump(out,open('prompts.json','w'),ensure_ascii=False,indent=1)
 open('PROMPTS.md','w').write("# Un prompt ciblé par vidéo (fabriqué par prompts.py)\n\n"+"\n\n".join(f"## {o['n']} · {o['date']} · {o['titre']} ({o['etat']})\n\n```\n{o['prompt']}\n```" for o in out)+"\n")
 print(len(out),[len(o['prompt']) for o in out])

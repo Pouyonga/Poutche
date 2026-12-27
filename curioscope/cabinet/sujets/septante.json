@@ -1,0 +1,38 @@
+{
+ "cle": "septante",
+ "certitude": "dossier de départ du cabinet, 27 décembre 2026 ; notes = jugement ; à approfondir à l'étape 1",
+ "titre": "Tu dis soixante-dix. Pourquoi les Belges disent septante ?",
+ "date": "mer. 17 mars",
+ "total": 77,
+ "notes": {
+  "clic": 22,
+  "demande": 16,
+  "retention": 16,
+  "originalite": 4,
+  "vie": 10,
+  "faisabilite": 9
+ },
+ "reponse": "Deux façons de compter, par dix ou par vingt, ont vécu ensemble. Le français standard a choisi « soixante-dix » en France ; en Belgique et en Suisse, des écoles à part ont gardé « septante ».",
+ "sources": [
+  {
+   "nom": "Mathieu Avanzi, 2024",
+   "url": "https://francaisdenosregions.com/2024/11/16/septante-et-nonante/"
+  },
+  {
+   "nom": "Mathieu Avanzi, 2016, avec cartes",
+   "url": "https://francaisdenosregions.com/2016/10/08/septante_nonante/"
+  },
+  {
+   "nom": "CNRTL, septante",
+   "url": "https://www.cnrtl.fr/etymologie/septante"
+  }
+ ],
+ "concurrence": [
+  "83 394 vues en 3 semaines, chaîne de 1 860 abonnés : https://youtu.be/1T7FWqd3r10",
+  "échecs : 44 vues https://youtu.be/PLptjOfzvNs, 14 vues https://youtu.be/NRZv6s4OpF4"
+ ],
+ "a_verifier": [
+  "Retrouver les Instructions officielles de 1945 (citées par Avanzi, texte d'origine non lu).",
+  "La Carte des Mots a presque le même titre : le différencier avant de publier."
+ ]
+}

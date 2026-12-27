@@ -1,12 +1,13 @@
 # Un prompt ciblé par vidéo (fabriqué par prompts.py)
 
-## 13 · Sam 30 janvier · Plus grand que la France et sans rats : pourquoi ? (à lancer)
+## 13 · Sam 30 janvier · Plus grand que la France et sans rats : pourquoi ? (prête)
 
 ```
 Fais la vidéo CurioScope numéro 13 : « Plus grand que la France et sans rats : pourquoi ? », pour le Sam 30 janvier 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
 
 Commence par récupérer le travail déjà fait :
 git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD
+git fetch origin claude/sharp-pascal-m6r348 && git merge --no-edit FETCH_HEAD
 
 Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/rats.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
 
@@ -24,7 +25,7 @@ J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. U
 À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour et sauvegarde (commit et push).
 ```
 
-## 14 · Mer 3 février · Ndiaye, Diarra, Traoré : pourquoi ces noms sont partout ? (à lancer)
+## 14 · Mer 3 février · Ndiaye, Diarra, Traoré : pourquoi ces noms sont partout ? (prête, à programmer : ne pas relancer)
 
 ```
 Fais la vidéo CurioScope numéro 14 : « Ndiaye, Diarra, Traoré : pourquoi ces noms sont partout ? », pour le Mer 3 février 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
@@ -32,6 +33,7 @@ Elle doit sortir avant le Ramadan (vers le 8 février).
 
 Commence par récupérer le travail déjà fait :
 git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD
+git fetch origin claude/sharp-pascal-m6r348 && git merge --no-edit FETCH_HEAD
 
 Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/noms.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
 
@@ -49,13 +51,14 @@ J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. U
 À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour et sauvegarde (commit et push).
 ```
 
-## 15 · Sam 6 février · En 1912, on a voulu faire rouler la France à gauche : pourquoi ? (à lancer)
+## 15 · Sam 6 février · En 1912, on a voulu faire rouler la France à gauche : pourquoi ? (prête)
 
 ```
 Fais la vidéo CurioScope numéro 15 : « En 1912, on a voulu faire rouler la France à gauche : pourquoi ? », pour le Sam 6 février 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
 
 Commence par récupérer le travail déjà fait :
 git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD
+git fetch origin claude/sharp-pascal-m6r348 && git merge --no-edit FETCH_HEAD
 
 Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/gauche.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
 
@@ -80,6 +83,7 @@ Fais la vidéo CurioScope numéro 16 : « Pourquoi le Japon a deux électricité
 
 Commence par récupérer le travail déjà fait :
 git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD
+git fetch origin claude/sharp-pascal-m6r348 && git merge --no-edit FETCH_HEAD
 
 Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/japon.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
 
@@ -104,6 +108,7 @@ Fais la vidéo CurioScope numéro 17 : « Madagascar est en Afrique. Sa langue, 
 
 Commence par récupérer le travail déjà fait :
 git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD
+git fetch origin claude/sharp-pascal-m6r348 && git merge --no-edit FETCH_HEAD
 
 Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/madagascar.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
 
@@ -121,23 +126,25 @@ J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. U
 À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour et sauvegarde (commit et push).
 ```
 
-## 18 · Mer 17 février · La France a un jumeau à l'autre bout du monde (à lancer)
+## 18 · Mer 17 février · Groenland oui, Monaco non : où peut-on monétiser sa chaîne YouTube ? (à lancer)
 
 ```
-Fais la vidéo CurioScope numéro 18 : « La France a un jumeau à l'autre bout du monde », pour le Mer 17 février 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
+Fais la vidéo CurioScope numéro 18 : « Groenland oui, Monaco non : où peut-on monétiser sa chaîne YouTube ? », pour le Mer 17 février 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
+Une seule vidéo de ce genre : on parle de la carte du monde, pas de gagner de l'argent sur YouTube.
 
 Commence par récupérer le travail déjà fait :
 git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD
+git fetch origin claude/sharp-pascal-m6r348 && git merge --no-edit FETCH_HEAD
 
-Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/jumeau.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
+Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/youtube_pays.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
 
 CE QUI EST PROPRE À CETTE VIDÉO (des pistes à améliorer, pas des ordres, sauf les pièges)
-- Ouverture : Une côte que l'on croit bretonne, puis le nom du vrai pays.
-- Jeu : Trois paires de photos : France, ou l'autre bout du monde ?
-- Moment fort : Deux cartes de France avec le même calcul, à trente ans d'écart : le jumeau a bougé.
-- Miniature : Une vraie photo d'un paysage que tout le monde prendrait pour la France. Piste : PAS EN FRANCE. Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
-- Pièges à corriger avant la voix : Le gagnant change selon les seuils choisis : le dire clairement, ou changer la question du titre. Refaire tourner les calculs du dossier avant d'écrire.
-- Touche humaine : Rien à demander, sauf une photo de côte française si elle manque pour le jeu.
+- Ouverture : La vraie liste officielle de YouTube, posée sur une carte : le Groenland y est, Monaco n'y est pas.
+- Jeu : Oui ou non ? Le spectateur devine, pays par pays, si une chaîne basée là-bas peut s'inscrire.
+- Moment fort : Les pays absents s'éteignent un par un sur la carte, avec un compteur jusqu'à 87.
+- Miniature : Une carte en papier avec deux étiquettes, OUI et NON. Pas de billets, pas de bouton YouTube. Ne pas copier « 41 PAYS EXCLUS ». Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
+- Pièges à corriger avant la voix : Aucune raison officielle : le dire tôt, séparer faits et hypothèses. Dire « pas dans la liste », jamais « personne n'est payé » : Google affiche des moyens de paiement YouTube pour des pays absents. Recompter la liste la veille. Revérifier le seuil de 8 000 heures du 1er février. Russie, Chine et Iran : autres histoires. Ne pas expliquer comment tricher sur son pays.
+- Touche humaine : La vraie voix d'une personne qui crée des vidéos à Abidjan, Douala, Cotonou, Lomé ou Port-au-Prince. Prépare-moi un message court, avec demande d'accord, AVANT la voix.
 
 Vérifie que l'ouverture, le jeu et les couleurs sont différents des deux vidéos précédentes.
 
@@ -153,6 +160,7 @@ Fais la vidéo CurioScope numéro 19 : « Pourquoi les phares t'éblouissent ? �
 
 Commence par récupérer le travail déjà fait :
 git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD
+git fetch origin claude/sharp-pascal-m6r348 && git merge --no-edit FETCH_HEAD
 
 Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/phares.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
 
@@ -178,6 +186,7 @@ Sujet provisoire : si une vidéo récente a bien marché, propose-moi d'abord sa
 
 Commence par récupérer le travail déjà fait :
 git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD
+git fetch origin claude/sharp-pascal-m6r348 && git merge --no-edit FETCH_HEAD
 
 Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/turc.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
 
@@ -195,24 +204,24 @@ J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. U
 À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour et sauvegarde (commit et push).
 ```
 
-## 21 · Sam 27 février · Pourquoi cette île de 40 habitants est le plan B de 44 000 vols ? (provisoire)
+## 21 · Sam 27 février · Pourquoi Paris est si petite ? Regarde ta carte (à lancer)
 
 ```
-Fais la vidéo CurioScope numéro 21 : « Pourquoi cette île de 40 habitants est le plan B de 44 000 vols ? », pour le Sam 27 février 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
-Sujet provisoire, et proche de la vidéo sur le Pacifique : si une vidéo récente a bien marché, propose-moi d'abord sa suite.
+Fais la vidéo CurioScope numéro 21 : « Pourquoi Paris est si petite ? Regarde ta carte », pour le Sam 27 février 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
 
 Commence par récupérer le travail déjà fait :
 git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD
+git fetch origin claude/sharp-pascal-m6r348 && git merge --no-edit FETCH_HEAD
 
-Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/midway.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
+Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/paris.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
 
 CE QUI EST PROPRE À CETTE VIDÉO (des pistes à améliorer, pas des ordres, sauf les pièges)
-- Ouverture : Un pare-brise se fissure en plein océan, et il n'y a qu'une seule piste.
-- Jeu : Le spectateur est aux commandes : où atterrir ?
-- Moment fort : On éteint les pistes une par une et le grand vide apparaît sur la carte.
-- Miniature : La vraie piste avec un vrai albatros au premier plan, plus gros que l'avion. Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
-- Pièges à corriger avant la voix : 114 dollars par vol (notre calcul) contre 0,63 dollar dans un article : à résoudre ou à couper. Revérifier la décision américaine la veille. Ne pas répéter la vidéo 7 sur le Pacifique.
-- Touche humaine : Rien à demander.
+- Ouverture : Deux vraies formes à la même échelle : Arles, 757 km², et Paris, 105 km², posée dedans.
+- Jeu : Paris ou Toulouse : laquelle est la plus grande ? Le spectateur parie avant de voir les deux formes (Toulouse gagne).
+- Moment fort : L'ancien mur de Thiers se pose sur la limite d'aujourd'hui, et les deux tracés se répondent.
+- Miniature : Paris découpée en papier, posée dans la forme d'Arles. Piste : SI PETITE ? Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
+- Pièges à corriger avant la voix : Dire « presque plus bougé », jamais « jamais ». Le périphérique n'est pas la cause : le mur vient avant. Trouver une source ouverte sur « pourquoi plus depuis ». 185 communes de métropole plus grandes que Paris : c'est notre compte, à refaire.
+- Touche humaine : Un habitant dont la rue sépare Paris de la banlieue : une photo ou sa voix, avec son accord.
 
 Vérifie que l'ouverture, le jeu et les couleurs sont différents des deux vidéos précédentes.
 
@@ -220,24 +229,25 @@ J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. U
 À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour et sauvegarde (commit et push).
 ```
 
-## 22 · Mer 3 mars · Pourquoi YouTube ne paie pas dans 87 pays ? (à lancer)
+## 22 · Mer 3 mars · La France a un jumeau à l'autre bout du monde (à lancer)
 
 ```
-Fais la vidéo CurioScope numéro 22 : « Pourquoi YouTube ne paie pas dans 87 pays ? », pour le Mer 3 mars 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
-Elle remplace les indicatifs +33 et +221 (accord du créateur, 27 décembre 2026). Le dossier du sujet est sur une autre branche : fais aussi git fetch origin claude/sharp-pascal-m6r348 && git merge --no-edit FETCH_HEAD
+Fais la vidéo CurioScope numéro 22 : « La France a un jumeau à l'autre bout du monde », pour le Mer 3 mars 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
+Si aucune vraie photo ne convient pour la miniature le 20 février, propose-moi un autre sujet français.
 
 Commence par récupérer le travail déjà fait :
 git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD
+git fetch origin claude/sharp-pascal-m6r348 && git merge --no-edit FETCH_HEAD
 
-Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/youtube_pays.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
+Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/jumeau.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
 
 CE QUI EST PROPRE À CETTE VIDÉO (des pistes à améliorer, pas des ordres, sauf les pièges)
-- Ouverture : La vraie liste officielle de YouTube : le Groenland y est. Monaco, non. La Côte d'Ivoire et Haïti, non plus.
-- Jeu : Oui ou non ? Le spectateur devine, pays par pays, si une chaîne de ce pays peut s'inscrire. Il cherche aussi le sien.
-- Moment fort : La carte du monde s'éteint : les 87 pays absents passent au noir un par un, avec un compteur.
-- Miniature : Un vrai objet qui dit l'argent (bouton de lecture, pièce, portefeuille vide) et 1 à 3 mots. Piste : 87 PAYS À ZÉRO, seulement si la vidéo le nuance. Ne pas copier « 41 PAYS EXCLUS » ni la carte d'Afrique de BadrKid. Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
-- Pièges à corriger avant la voix : Aucune raison officielle trouvée : le dire à l'écran, séparer faits et hypothèses ; sans piste solide, changer le titre. Recompter la liste la veille. Dire « une chaîne basée dans ce pays », jamais « personne n'y gagne rien ». Russie suspendue, Chine et Iran : autres histoires, ne pas mélanger. Vérifier Monaco avant l'ouverture. Ne pas expliquer comment tricher sur son pays.
-- Touche humaine : La vraie voix d'une personne qui crée des vidéos à Abidjan, Douala, Cotonou, Lomé ou Port-au-Prince. Prépare-moi un message court, avec demande d'accord, AVANT la voix.
+- Ouverture : Une côte que l'on croit bretonne, puis le nom du vrai pays.
+- Jeu : Trois paires de photos : France, ou l'autre bout du monde ?
+- Moment fort : Deux cartes de France avec le même calcul, à trente ans d'écart : le jumeau a bougé.
+- Miniature : Une vraie photo d'un paysage que tout le monde prendrait pour la France. Piste : PAS EN FRANCE. Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
+- Pièges à corriger avant la voix : Le gagnant change selon les seuils choisis : le dire clairement, ou changer la question du titre. Refaire tourner les calculs du dossier avant d'écrire.
+- Touche humaine : Rien à demander, sauf une photo de côte française si elle manque pour le jeu.
 
 Vérifie que l'ouverture, le jeu et les couleurs sont différents des deux vidéos précédentes.
 
@@ -253,6 +263,7 @@ Ce jour-là, le Ghana fête les 70 ans de son indépendance : la date ne bouge p
 
 Commence par récupérer le travail déjà fait :
 git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD
+git fetch origin claude/sharp-pascal-m6r348 && git merge --no-edit FETCH_HEAD
 
 Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/ghana.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
 
@@ -278,6 +289,7 @@ La date est exacte : nuit du 10 au 11 mars 1911. Elle ne bouge pas.
 
 Commence par récupérer le travail déjà fait :
 git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD
+git fetch origin claude/sharp-pascal-m6r348 && git merge --no-edit FETCH_HEAD
 
 Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/gares.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
 
@@ -295,24 +307,24 @@ J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. U
 À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour et sauvegarde (commit et push).
 ```
 
-## 25 · Sam 13 mars · Nguyen : pourquoi autant de monde porte ce nom ? (provisoire)
+## 25 · Sam 13 mars · Bretagne, Grande-Bretagne : laquelle a donné son nom à l'autre ? (à lancer)
 
 ```
-Fais la vidéo CurioScope numéro 25 : « Nguyen : pourquoi autant de monde porte ce nom ? », pour le Sam 13 mars 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
-Sujet provisoire, le moins bien noté : si une vidéo récente a bien marché, propose-moi d'abord sa suite.
+Fais la vidéo CurioScope numéro 25 : « Bretagne, Grande-Bretagne : laquelle a donné son nom à l'autre ? », pour le Sam 13 mars 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
 
 Commence par récupérer le travail déjà fait :
 git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD
+git fetch origin claude/sharp-pascal-m6r348 && git merge --no-edit FETCH_HEAD
 
-Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/nguyen.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
+Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/bretagne.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
 
 CE QUI EST PROPRE À CETTE VIDÉO (des pistes à améliorer, pas des ordres, sauf les pièges)
-- Ouverture : Le même nom partout sur un interphone.
-- Jeu : Le spectateur compte un signe qu'il ne sait pas lire sur une vraie pierre gravée.
-- Moment fort : La vraie stèle, un caractère qui s'allume à chaque nom, et un compteur.
-- Miniature : De vraies étiquettes de sonnette ou de boîte aux lettres, le même nom sur chacune. Aucun vrai locataire : étiquettes faites par nous. Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
-- Pièges à corriger avant la voix : La stèle de 1442 est postérieure à 1232 : elle prouve « déjà là », jamais « d'où ». La réponse du titre reste en partie ouverte : le dire. Ne pas la confondre avec la vidéo 14 sur les noms : autre ouverture, autre jeu.
-- Touche humaine : La vraie voix d'une personne vietnamienne qui prononce le nom. Prépare-moi un message court, avec demande d'accord, AVANT la voix.
+- Ouverture : « La première Bretagne n'était pas en France » : l'étiquette quitte la France et se pose sur l'île.
+- Jeu : Placer trois noms, Armorique, Britannia et Petite Bretagne, sur une carte sans aucun mot.
+- Moment fort : Le nom traverse la Manche avec des bateaux, puis la carte se renomme toute seule.
+- Miniature : Une étiquette BRETAGNE attachée par une ficelle aux deux terres. Elle ne donne pas la réponse. Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
+- Pièges à corriger avant la voix : La fuite devant les Saxons est l'explication classique, mais une étude la conteste : donner les deux avis. « Grande » ne veut pas dire « glorieuse ». Éviter l'ADN et la Loire-Atlantique. Sept jours après Ghana et Bénin : ne pas refaire la même construction.
+- Touche humaine : Un Breton qui lit un nom de lieu. Prépare-moi un message court, avec demande d'accord, AVANT la voix.
 
 Vérifie que l'ouverture, le jeu et les couleurs sont différents des deux vidéos précédentes.
 
@@ -320,15 +332,67 @@ J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. U
 À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour et sauvegarde (commit et push).
 ```
 
-## 26 à 30 · 17 au 31 mars · Vidéo libre, choisie avec tes résultats (à partir du 17 janvier)
+## 26 · Mer 17 mars · Tu dis soixante-dix. Pourquoi les Belges disent septante ? (à lancer)
 
 ```
-Choisis puis fais la prochaine vidéo CurioScope libre (numéros 26 à 30, du 17 au 31 mars 2027, 17 h). Je te joins les captures ou les fichiers de YouTube Studio.
+Fais la vidéo CurioScope numéro 26 : « Tu dis soixante-dix. Pourquoi les Belges disent septante ? », pour le Mer 17 mars 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
 
-D'abord, sans rien fabriquer : regarde ce qui a marché (vues engagées, durée regardée, clics), cherche ce que les gens tapent et ce qui réussit sur de petites chaînes, puis donne-moi 3 sujets notés sur 100, dont une suite de notre meilleure vidéo. Sous 65, on ne fait pas. Attends mon choix.
+Commence par récupérer le travail déjà fait :
+git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD
+git fetch origin claude/sharp-pascal-m6r348 && git merge --no-edit FETCH_HEAD
+
+Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/septante.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
+
+CE QUI EST PROPRE À CETTE VIDÉO (des pistes à améliorer, pas des ordres, sauf les pièges)
+- Ouverture : Une surprise française : en 1945, l'école conseillait encore « septante » pour apprendre à calculer.
+- Jeu : 80 en Belgique : huitante ou quatre-vingts ? Le spectateur parie (quatre-vingts).
+- Moment fort : La carte du début du XXe siècle s'allume : on disait « septante » dans tout l'est de la France.
+- Miniature : Une vraie ardoise d'écolier avec 70 = ? Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
+- Pièges à corriger avant la voix : Retrouver le texte de 1945 (cité par le linguiste Mathieu Avanzi). Ne pas dire « les Français ont changé » ni « ça vient des Gaulois ». Ouvrir par la France, pas par la Belgique : une autre chaîne a presque le même titre.
+- Touche humaine : Un Belge, un Suisse et un Français lisent le nombre 97. Prépare-moi un message court, avec demande d'accord, AVANT la voix.
+
+Vérifie que l'ouverture, le jeu et les couleurs sont différents des deux vidéos précédentes.
+
+J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. Un seul titre. Ne me pose une question que si tu es bloqué.
+À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour et sauvegarde (commit et push).
+```
+
+## 27 · Sam 20 mars · Guinée, Cameroun, Gabon : d'où viennent vraiment ces noms ? (à lancer)
+
+```
+Fais la vidéo CurioScope numéro 27 : « Guinée, Cameroun, Gabon : d'où viennent vraiment ces noms ? », pour le Sam 20 mars 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
+C'est la version longue de notre vidéo Guinée de 2025, qui reste en ligne : nouvelle question, nouvelles images. Si la vidéo Ghana et Bénin n'a pas marché au bout de 7 jours, dis-le moi et propose de la reculer.
+
+Commence par récupérer le travail déjà fait :
+git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD
+git fetch origin claude/sharp-pascal-m6r348 && git merge --no-edit FETCH_HEAD
+
+Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/guinee.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
+
+CE QUI EST PROPRE À CETTE VIDÉO (des pistes à améliorer, pas des ordres, sauf les pièges)
+- Ouverture : Trois objets sans aucun mot : des crevettes, un manteau, un lion. Trois pays se cachent derrière.
+- Jeu : Associer chaque objet au bon pays avant la réponse.
+- Moment fort : Les objets glissent sur la côte et deviennent les noms, sur une vraie carte ancienne libre de droits.
+- Miniature : Une vraie crevette énorme posée sur une carte du Cameroun, avec 1 à 3 mots. Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
+- Pièges à corriger avant la voix : L'origine de « Guinée » est discutée (mot berbère ou ville de Djenné) : la garder pour la fin et montrer les deux pistes. Ne jamais dire « les marins ont inventé tous ces noms ». Trouver une source d'historien pour chaque nom. Ne raconter ni le Ghana ni le Bénin.
+- Touche humaine : La vraie voix d'une personne du Cameroun, du Gabon ou de Guinée qui dit le nom de son pays. Prépare-moi un message court, avec demande d'accord, AVANT la voix.
+
+Vérifie que l'ouverture, le jeu et les couleurs sont différents des deux vidéos précédentes.
+
+J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. Un seul titre. Ne me pose une question que si tu es bloqué.
+À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour et sauvegarde (commit et push).
+```
+
+## 28 à 30 · 24 au 31 mars · Vidéo libre, choisie avec tes résultats (à partir du 17 janvier)
+
+```
+Choisis puis fais la prochaine vidéo CurioScope libre (numéros 28 à 30, du 24 au 31 mars 2027, 17 h). Je te joins les captures ou les fichiers de YouTube Studio.
+
+D'abord, sans rien fabriquer : regarde ce qui a marché (vues engagées, durée regardée, clics), cherche ce que les gens tapent et ce qui réussit sur de petites chaînes, puis donne-moi 3 sujets notés sur 100, dont une suite de notre meilleure vidéo. Sous 65, on ne fait pas. Règle de dosage : sur 8 vidéos, au moins 3 proches des Français, 2 au plus qui parlent d'abord à un autre public, jamais deux de suite. Attends mon choix.
 
 Ensuite :
 git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD
+git fetch origin claude/sharp-pascal-m6r348 && git merge --no-edit FETCH_HEAD
 Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une. Avant d'écrire, ajoute au dossier : une ouverture, un jeu, un moment fort, une idée de miniature et une touche humaine propres à ce sujet, différents des deux vidéos précédentes, et la liste des pièges.
 
 La miniature ne doit pas faire IA : vraie photo de préférence, dessin permis s'il donne envie de cliquer, jamais d'image générée. Une seule, notée sans la gonfler : sous 9/10, recommence.
