@@ -56,3 +56,13 @@ Dans le chat et dans le Kit CurioScope : vidéo MP4, miniature avec sa note, un 
 - Crédit photo : toujours en texte clair sur bandeau sombre.
 - Captures : vérifier que la phrase entourée n'est pas coupée à droite et que la bande jaune ne mange pas les lignes voisines.
 - Chapitres : prendre le moment où la voix le dit, pas le début du paragraphe suivant.
+
+## Règle du créateur : ça ne doit pas « faire IA »
+Il veut se démarquer des vidéos IA qui circulent partout.
+- **Images** : aucune image ni vidéo générée par IA. Vraies captures, vraies photos et œuvres créditées, cartes et papiers découpés faits pour le sujet.
+- **Clips d'illustration** : 6 au maximum, jamais un clip vague (coucher de soleil flou, personne qui marche) quand un document, un objet ou une carte peut dire la même chose.
+- **Humain** : au moins une vraie trace humaine par vidéo quand c'est possible (voix d'une personne concernée avec son accord, photo prise par le créateur, objet réel).
+- **Texte** : pas de phrases toutes faites (« et ce n'est pas tout », « tu ne vas pas y croire », « plongeons dans », « le plus fou ? »), pas de rafales de trois phrases de deux mots, pas de question à chaque paragraphe. Des détails précis, un avis, une hésitation honnête, un peu d'humour.
+- **Voix** : la réécouter en entier avant livraison si un humain est disponible ; signaler les passages plats. Dire franchement au créateur que la voix est synthétique.
+- **Variété** : ouverture, jeu, couleurs dominantes et moment fort différents de la vidéo précédente.
+- **Contrôle final** : le relecteur neuf répond aussi à « qu'est-ce qui fait IA ici ? » avec les temps, et on corrige avant de livrer.
