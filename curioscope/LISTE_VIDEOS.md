@@ -11,17 +11,17 @@ Notes : contrôle des faits / envie de cliquer, sur 100. Ce sont des avis de rel
 | 13 | Sam 30 janvier | Plus grand que la France et sans rats : pourquoi ? | rats | 74 / 72 | **programmée dans YouTube** |
 | 14 | Mer 3 février | Ndiaye, Diarra, Traoré : pourquoi ces noms sont partout ? | noms | contrôlé au 1er cabinet / 73 | **programmée dans YouTube** |
 | 15 | Sam 6 février | En 1912, on a voulu faire rouler la France à gauche : pourquoi ? | gauche | 76 / 73 | **programmée dans YouTube** |
-| 16 | Mer 10 février | Pourquoi le Japon a deux électricités ? | japon | contrôlé au 1er cabinet / 72 | à faire |
-| 17 | Sam 13 février | Madagascar est en Afrique. Sa langue, d'Asie. Pourquoi ? | madagascar | 71 / 71 | à faire |
+| 16 | Mer 10 février | Pourquoi Paris est si petite ? Regarde ta carte | paris | 82 au premier contrôle | à faire |
+| 17 | Sam 13 février | Bretagne, Grande-Bretagne : laquelle a donné son nom à l'autre ? | bretagne | 78 au premier contrôle | à faire |
 | 18 | Mer 17 février | Groenland oui, Monaco non : où peut-on monétiser sa chaîne YouTube ? | youtube_pays | 73 au premier contrôle | à faire ; liste à recompter la veille |
-| 19 | Sam 20 février | Pourquoi Nice est devenue française ? | nice | 68 après contrôle | à faire ; remplace les phares (accord du créateur, 27 décembre) |
-| 20 | Mer 24 février | Kuaför : pourquoi la Turquie a gardé ce mot français ? | turc | 61 / 67 | provisoire |
-| 21 | Sam 27 février | Pourquoi Paris est si petite ? Regarde ta carte | paris | 82 au premier contrôle | à faire ; remplace Midway |
+| 19 | Sam 20 février | Tu dis soixante-dix. Pourquoi les Belges disent septante ? | septante | 77 au premier contrôle | à faire |
+| 20 | Mer 24 février | Pourquoi le Japon a deux électricités ? | japon | contrôlé au 1er cabinet / 72 | à faire |
+| 21 | Sam 27 février | Madagascar est en Afrique. Sa langue, d'Asie. Pourquoi ? | madagascar | 71 / 71 | à faire |
 | 22 | Mer 3 mars | **LIBRE** : suite de la vidéo qui marche le mieux (secours : La France a un jumeau à l'autre bout du monde) | jumeau | secours : 66 | à choisir vers le 20 février avec les chiffres de Studio (accord du créateur, 27 décembre) |
 | 23 | Sam 6 mars | Pourquoi le Ghana et le Bénin portent le nom d'un royaume étranger ? | ghana | contrôlé au 1er cabinet / 68 | à faire ; 70 ans de l'indépendance du Ghana ce jour-là |
 | 24 | Mer 10 mars | Pourquoi les gares françaises mentaient sur l'heure ? | gares | contrôlé au 1er cabinet / 65 | à faire ; anniversaire de la nuit du 10 au 11 mars 1911 |
-| 25 | Sam 13 mars | Bretagne, Grande-Bretagne : laquelle a donné son nom à l'autre ? | bretagne | 78 au premier contrôle | à faire ; remplace Nguyen |
-| 26 | Mer 17 mars | Tu dis soixante-dix. Pourquoi les Belges disent septante ? | septante | 77 au premier contrôle | à faire |
+| 25 | Sam 13 mars | Pourquoi Nice est devenue française ? | nice | 68 après contrôle | à faire |
+| 26 | Mer 17 mars | Kuaför : pourquoi la Turquie a gardé ce mot français ? | turc | 61 / 67 | provisoire |
 | 27 | Sam 20 mars | Guinée, Cameroun, Gabon : d'où viennent vraiment ces noms ? | guinee | 70 au premier contrôle | à faire ; version longue de la vidéo de 2025 |
 | 28 à 30 | 24, 27, 31 mars | choisies selon les résultats de l'ONU et des Japonais | à créer entre le 17 et le 21 janvier | | ouvertes |
 

@@ -1,23 +1,23 @@
 # Un prompt ciblé par vidéo (fabriqué par prompts.py)
 
-## 16 · Mer 10 février · Pourquoi le Japon a deux électricités ? (à lancer)
+## 16 · Mer 10 février · Pourquoi Paris est si petite ? Regarde ta carte (à lancer)
 
 ```
-Fais la vidéo CurioScope numéro 16 : « Pourquoi le Japon a deux électricités ? », pour le Mer 10 février 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
+Fais la vidéo CurioScope numéro 16 : « Pourquoi Paris est si petite ? Regarde ta carte », pour le Mer 10 février 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
 
 Commence par récupérer le travail déjà fait :
 git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD
 git fetch origin claude/sharp-pascal-m6r348 && git merge --no-edit FETCH_HEAD
 
-Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/japon.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
+Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/paris.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
 
 CE QUI EST PROPRE À CETTE VIDÉO (des pistes à améliorer, pas des ordres, sauf les pièges)
-- Ouverture : Une même ville, une même rivière : d'un côté du pont l'électricité n'est plus la même.
-- Jeu : Le spectateur vérifie chez lui : lire la petite étiquette d'un chargeur et trouver le « 50/60 Hz ».
-- Moment fort : Deux horloges identiques partent ensemble, une sur chaque rive, et ne donnent plus la même heure.
-- Miniature : Une vraie prise, une vraie étiquette de chargeur ou une vraie horloge, photographiée de près, coupée en deux. Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
-- Pièges à corriger avant la voix : Couper la phrase de fin qui annonce une autre vidéo. L'expérience des horloges dépend du type d'horloge : le dire. Vérifier chaque chiffre sur les coupures de 2011.
-- Touche humaine : Demande-moi une photo nette de l'étiquette d'un chargeur, prise avec mon téléphone (numéro de série caché).
+- Ouverture : Deux vraies formes à la même échelle : Arles, 757 km², et Paris, 105 km², posée dedans.
+- Jeu : Paris ou Toulouse : laquelle est la plus grande ? Le spectateur parie avant de voir les deux formes (Toulouse gagne).
+- Moment fort : L'ancien mur de Thiers se pose sur la limite d'aujourd'hui, et les deux tracés se répondent.
+- Miniature : Paris découpée en papier, posée dans la forme d'Arles. Piste : SI PETITE ? Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
+- Pièges à corriger avant la voix : Dire « presque plus bougé », jamais « jamais ». Le périphérique n'est pas la cause : le mur vient avant. Trouver une source ouverte sur « pourquoi plus depuis ». 185 communes de métropole plus grandes que Paris : c'est notre compte, à refaire.
+- Touche humaine : Un habitant dont la rue sépare Paris de la banlieue : une photo ou sa voix, avec son accord.
 
 MINIATURE, règles de la chaîne : police curioscope/polices/Bricolage-800-etroit.ttf (jamais Anton), étiquette jaune ou crème penchée, 0 à 3 mots, 3 éléments au plus, coin bas droit libre pour la durée. Montre la vraie chose dont parle le titre, reconnaissable en une seconde. Avant de me la donner, fais-la juger par l'expert miniatures du cabinet (un agent qui ne l'a pas fabriquée), en tout petit, à côté des trois dernières : donne-moi SA note, pas la tienne.
 
@@ -27,24 +27,24 @@ J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. U
 À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour et sauvegarde (commit et push).
 ```
 
-## 17 · Sam 13 février · Madagascar est en Afrique. Sa langue, d'Asie. Pourquoi ? (à lancer)
+## 17 · Sam 13 février · Bretagne, Grande-Bretagne : laquelle a donné son nom à l'autre ? (à lancer)
 
 ```
-Fais la vidéo CurioScope numéro 17 : « Madagascar est en Afrique. Sa langue, d'Asie. Pourquoi ? », pour le Sam 13 février 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
+Fais la vidéo CurioScope numéro 17 : « Bretagne, Grande-Bretagne : laquelle a donné son nom à l'autre ? », pour le Sam 13 février 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
 
 Commence par récupérer le travail déjà fait :
 git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD
 git fetch origin claude/sharp-pascal-m6r348 && git merge --no-edit FETCH_HEAD
 
-Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/madagascar.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
+Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/bretagne.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
 
 CE QUI EST PROPRE À CETTE VIDÉO (des pistes à améliorer, pas des ordres, sauf les pièges)
-- Ouverture : On compte jusqu'à cinq dans deux langues séparées par un océan, et cela se ressemble.
-- Jeu : Le spectateur doit reconnaître des mots malgaches parmi des mots d'Asie et d'Afrique.
-- Moment fort : L'île s'allume village par village quand un mot se répand, puis d'autres mots arrivent d'Afrique sans éteindre les premiers.
-- Miniature : Une vraie photo qui étonne (pirogue à balancier, rizière de Madagascar que l'on croit en Asie), avec 1 à 3 mots. Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
-- Pièges à corriger avant la voix : « 30 femmes » est le milieu d'une fourchette de 3 à 746 : montrer la fourchette. Donner les deux avis sur l'arrivée. Recouper les nombres en maanyan de l'ouverture. Ne jamais dire que les Malgaches « ne sont pas africains ».
-- Touche humaine : Une vraie voix malgache qui compte jusqu'à cinq et dit 6 mots. Prépare-moi un message court, avec demande d'accord, AVANT la voix. Si je ne trouve personne, cherche un enregistrement libre.
+- Ouverture : « La première Bretagne n'était pas en France » : l'étiquette quitte la France et se pose sur l'île.
+- Jeu : Placer trois noms, Armorique, Britannia et Petite Bretagne, sur une carte sans aucun mot.
+- Moment fort : Le nom traverse la Manche avec des bateaux, puis la carte se renomme toute seule.
+- Miniature : Une étiquette BRETAGNE attachée par une ficelle aux deux terres. Elle ne donne pas la réponse. Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
+- Pièges à corriger avant la voix : La fuite devant les Saxons est l'explication classique, mais une étude la conteste : donner les deux avis. « Grande » ne veut pas dire « glorieuse ». Éviter l'ADN et la Loire-Atlantique. D'autres vidéos sur des noms de pays suivent (Ghana et Bénin, puis Guinée) : garder une construction bien à elle.
+- Touche humaine : Un Breton qui lit un nom de lieu. Prépare-moi un message court, avec demande d'accord, AVANT la voix.
 
 MINIATURE, règles de la chaîne : police curioscope/polices/Bricolage-800-etroit.ttf (jamais Anton), étiquette jaune ou crème penchée, 0 à 3 mots, 3 éléments au plus, coin bas droit libre pour la durée. Montre la vraie chose dont parle le titre, reconnaissable en une seconde. Avant de me la donner, fais-la juger par l'expert miniatures du cabinet (un agent qui ne l'a pas fabriquée), en tout petit, à côté des trois dernières : donne-moi SA note, pas la tienne.
 
@@ -82,25 +82,24 @@ J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. U
 À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour et sauvegarde (commit et push).
 ```
 
-## 19 · Sam 20 février · Pourquoi Nice est devenue française ? (à lancer)
+## 19 · Sam 20 février · Tu dis soixante-dix. Pourquoi les Belges disent septante ? (à lancer)
 
 ```
-Fais la vidéo CurioScope numéro 19 : « Pourquoi Nice est devenue française ? », pour le Sam 20 février 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
-Deux vidéos de chaînes moyennes ont marché, mais les petites chaînes ont échoué sur ce sujet : l'ouverture et la miniature décident de tout.
+Fais la vidéo CurioScope numéro 19 : « Tu dis soixante-dix. Pourquoi les Belges disent septante ? », pour le Sam 20 février 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
 
 Commence par récupérer le travail déjà fait :
 git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD
 git fetch origin claude/sharp-pascal-m6r348 && git merge --no-edit FETCH_HEAD
 
-Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/nice.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
+Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/septante.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
 
 CE QUI EST PROPRE À CETTE VIDÉO (des pistes à améliorer, pas des ordres, sauf les pièges)
-- Ouverture : Garibaldi, le héros qui a fait l'Italie, est né… à Nice. Et c'est en faisant l'Italie que sa ville devient française.
-- Jeu : Italienne ou française ? Des noms de rues et de plats de Nice : le spectateur parie.
-- Moment fort : Le marché sur une vraie carte : l'armée française part vers l'Italie, et Nice et la Savoie glissent vers la France.
-- Miniature : Une vraie plaque de rue de Nice en deux langues, ou une vraie photo de Nice avec l'étiquette ITALIE ? en papier. Une seule idée, 0 à 3 mots. Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
-- Pièges à corriger avant la voix : Dire « royaume de Piémont-Sardaigne » : l'Italie n'existe pas encore en mars 1860. Traité signé avant le vote : le montrer. 99 % des votants, mais environ 84 % des inscrits. La fraude est une accusation : donner les deux avis. Relire les chiffres chez un historien. 1860 revient dans la vidéo de Paris la semaine suivante : ne pas refaire la même ouverture.
-- Touche humaine : Une personne de Nice qui lit une plaque de rue en niçois. Prépare-moi un message court, avec demande d'accord, AVANT la voix.
+- Ouverture : Une surprise française : en 1945, l'école conseillait encore « septante » pour apprendre à calculer.
+- Jeu : 80 en Belgique : huitante ou quatre-vingts ? Le spectateur parie (quatre-vingts).
+- Moment fort : La carte du début du XXe siècle s'allume : on disait « septante » dans tout l'est de la France.
+- Miniature : Une vraie ardoise d'écolier avec 70 = ? Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
+- Pièges à corriger avant la voix : Retrouver le texte de 1945 (cité par le linguiste Mathieu Avanzi). Ne pas dire « les Français ont changé » ni « ça vient des Gaulois ». Ouvrir par la France, pas par la Belgique : une autre chaîne a presque le même titre.
+- Touche humaine : Un Belge, un Suisse et un Français lisent le nombre 97. Prépare-moi un message court, avec demande d'accord, AVANT la voix.
 
 MINIATURE, règles de la chaîne : police curioscope/polices/Bricolage-800-etroit.ttf (jamais Anton), étiquette jaune ou crème penchée, 0 à 3 mots, 3 éléments au plus, coin bas droit libre pour la durée. Montre la vraie chose dont parle le titre, reconnaissable en une seconde. Avant de me la donner, fais-la juger par l'expert miniatures du cabinet (un agent qui ne l'a pas fabriquée), en tout petit, à côté des trois dernières : donne-moi SA note, pas la tienne.
 
@@ -110,25 +109,24 @@ J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. U
 À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour et sauvegarde (commit et push).
 ```
 
-## 20 · Mer 24 février · Kuaför : pourquoi la Turquie a gardé ce mot français ? (provisoire)
+## 20 · Mer 24 février · Pourquoi le Japon a deux électricités ? (à lancer)
 
 ```
-Fais la vidéo CurioScope numéro 20 : « Kuaför : pourquoi la Turquie a gardé ce mot français ? », pour le Mer 24 février 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
-Sujet provisoire : si une vidéo récente a bien marché, propose-moi d'abord sa suite.
+Fais la vidéo CurioScope numéro 20 : « Pourquoi le Japon a deux électricités ? », pour le Mer 24 février 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
 
 Commence par récupérer le travail déjà fait :
 git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD
 git fetch origin claude/sharp-pascal-m6r348 && git merge --no-edit FETCH_HEAD
 
-Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/turc.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
+Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/japon.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
 
 CE QUI EST PROPRE À CETTE VIDÉO (des pistes à améliorer, pas des ordres, sauf les pièges)
-- Ouverture : Le spectateur lit une vraie enseigne à voix haute et entend un mot français.
-- Jeu : Cinq enseignes turques à deviner à l'oreille.
-- Moment fort : Deux portes : l'une chasse des mots, l'autre est restée grande ouverte.
-- Miniature : Une vraie enseigne KUAFÖR photographiée dans la rue, un peu usée. Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
-- Pièges à corriger avant la voix : Le mot est attesté en 1929, la chasse aux mots commence en 1932 : ne pas dire qu'il a « survécu ». « Kuaför nommait autre chose que berber » est contredit par le dictionnaire officiel.
-- Touche humaine : Une vraie voix turque pour cinq mots. Prépare-moi un message court, avec demande d'accord, AVANT la voix.
+- Ouverture : Une même ville, une même rivière : d'un côté du pont l'électricité n'est plus la même.
+- Jeu : Le spectateur vérifie chez lui : lire la petite étiquette d'un chargeur et trouver le « 50/60 Hz ».
+- Moment fort : Deux horloges identiques partent ensemble, une sur chaque rive, et ne donnent plus la même heure.
+- Miniature : Une vraie prise, une vraie étiquette de chargeur ou une vraie horloge, photographiée de près, coupée en deux. Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
+- Pièges à corriger avant la voix : Couper la phrase de fin qui annonce une autre vidéo. L'expérience des horloges dépend du type d'horloge : le dire. Vérifier chaque chiffre sur les coupures de 2011.
+- Touche humaine : Demande-moi une photo nette de l'étiquette d'un chargeur, prise avec mon téléphone (numéro de série caché).
 
 MINIATURE, règles de la chaîne : police curioscope/polices/Bricolage-800-etroit.ttf (jamais Anton), étiquette jaune ou crème penchée, 0 à 3 mots, 3 éléments au plus, coin bas droit libre pour la durée. Montre la vraie chose dont parle le titre, reconnaissable en une seconde. Avant de me la donner, fais-la juger par l'expert miniatures du cabinet (un agent qui ne l'a pas fabriquée), en tout petit, à côté des trois dernières : donne-moi SA note, pas la tienne.
 
@@ -138,24 +136,24 @@ J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. U
 À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour et sauvegarde (commit et push).
 ```
 
-## 21 · Sam 27 février · Pourquoi Paris est si petite ? Regarde ta carte (à lancer)
+## 21 · Sam 27 février · Madagascar est en Afrique. Sa langue, d'Asie. Pourquoi ? (à lancer)
 
 ```
-Fais la vidéo CurioScope numéro 21 : « Pourquoi Paris est si petite ? Regarde ta carte », pour le Sam 27 février 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
+Fais la vidéo CurioScope numéro 21 : « Madagascar est en Afrique. Sa langue, d'Asie. Pourquoi ? », pour le Sam 27 février 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
 
 Commence par récupérer le travail déjà fait :
 git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD
 git fetch origin claude/sharp-pascal-m6r348 && git merge --no-edit FETCH_HEAD
 
-Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/paris.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
+Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/madagascar.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
 
 CE QUI EST PROPRE À CETTE VIDÉO (des pistes à améliorer, pas des ordres, sauf les pièges)
-- Ouverture : Deux vraies formes à la même échelle : Arles, 757 km², et Paris, 105 km², posée dedans.
-- Jeu : Paris ou Toulouse : laquelle est la plus grande ? Le spectateur parie avant de voir les deux formes (Toulouse gagne).
-- Moment fort : L'ancien mur de Thiers se pose sur la limite d'aujourd'hui, et les deux tracés se répondent.
-- Miniature : Paris découpée en papier, posée dans la forme d'Arles. Piste : SI PETITE ? Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
-- Pièges à corriger avant la voix : Dire « presque plus bougé », jamais « jamais ». Le périphérique n'est pas la cause : le mur vient avant. Trouver une source ouverte sur « pourquoi plus depuis ». 185 communes de métropole plus grandes que Paris : c'est notre compte, à refaire.
-- Touche humaine : Un habitant dont la rue sépare Paris de la banlieue : une photo ou sa voix, avec son accord.
+- Ouverture : On compte jusqu'à cinq dans deux langues séparées par un océan, et cela se ressemble.
+- Jeu : Le spectateur doit reconnaître des mots malgaches parmi des mots d'Asie et d'Afrique.
+- Moment fort : L'île s'allume village par village quand un mot se répand, puis d'autres mots arrivent d'Afrique sans éteindre les premiers.
+- Miniature : Une vraie photo qui étonne (pirogue à balancier, rizière de Madagascar que l'on croit en Asie), avec 1 à 3 mots. Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
+- Pièges à corriger avant la voix : « 30 femmes » est le milieu d'une fourchette de 3 à 746 : montrer la fourchette. Donner les deux avis sur l'arrivée. Recouper les nombres en maanyan de l'ouverture. Ne jamais dire que les Malgaches « ne sont pas africains ».
+- Touche humaine : Une vraie voix malgache qui compte jusqu'à cinq et dit 6 mots. Prépare-moi un message court, avec demande d'accord, AVANT la voix. Si je ne trouve personne, cherche un enregistrement libre.
 
 MINIATURE, règles de la chaîne : police curioscope/polices/Bricolage-800-etroit.ttf (jamais Anton), étiquette jaune ou crème penchée, 0 à 3 mots, 3 éléments au plus, coin bas droit libre pour la durée. Montre la vraie chose dont parle le titre, reconnaissable en une seconde. Avant de me la donner, fais-la juger par l'expert miniatures du cabinet (un agent qui ne l'a pas fabriquée), en tout petit, à côté des trois dernières : donne-moi SA note, pas la tienne.
 
@@ -241,24 +239,25 @@ J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. U
 À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour et sauvegarde (commit et push).
 ```
 
-## 25 · Sam 13 mars · Bretagne, Grande-Bretagne : laquelle a donné son nom à l'autre ? (à lancer)
+## 25 · Sam 13 mars · Pourquoi Nice est devenue française ? (à lancer)
 
 ```
-Fais la vidéo CurioScope numéro 25 : « Bretagne, Grande-Bretagne : laquelle a donné son nom à l'autre ? », pour le Sam 13 mars 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
+Fais la vidéo CurioScope numéro 25 : « Pourquoi Nice est devenue française ? », pour le Sam 13 mars 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
+Deux vidéos de chaînes moyennes ont marché, mais les petites chaînes ont échoué sur ce sujet : l'ouverture et la miniature décident de tout.
 
 Commence par récupérer le travail déjà fait :
 git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD
 git fetch origin claude/sharp-pascal-m6r348 && git merge --no-edit FETCH_HEAD
 
-Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/bretagne.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
+Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/nice.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
 
 CE QUI EST PROPRE À CETTE VIDÉO (des pistes à améliorer, pas des ordres, sauf les pièges)
-- Ouverture : « La première Bretagne n'était pas en France » : l'étiquette quitte la France et se pose sur l'île.
-- Jeu : Placer trois noms, Armorique, Britannia et Petite Bretagne, sur une carte sans aucun mot.
-- Moment fort : Le nom traverse la Manche avec des bateaux, puis la carte se renomme toute seule.
-- Miniature : Une étiquette BRETAGNE attachée par une ficelle aux deux terres. Elle ne donne pas la réponse. Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
-- Pièges à corriger avant la voix : La fuite devant les Saxons est l'explication classique, mais une étude la conteste : donner les deux avis. « Grande » ne veut pas dire « glorieuse ». Éviter l'ADN et la Loire-Atlantique. Sept jours après Ghana et Bénin : ne pas refaire la même construction.
-- Touche humaine : Un Breton qui lit un nom de lieu. Prépare-moi un message court, avec demande d'accord, AVANT la voix.
+- Ouverture : Garibaldi, le héros qui a fait l'Italie, est né… à Nice. Et c'est en faisant l'Italie que sa ville devient française.
+- Jeu : Italienne ou française ? Des noms de rues et de plats de Nice : le spectateur parie.
+- Moment fort : Le marché sur une vraie carte : l'armée française part vers l'Italie, et Nice et la Savoie glissent vers la France.
+- Miniature : Une vraie plaque de rue de Nice en deux langues, ou une vraie photo de Nice avec l'étiquette ITALIE ? en papier. Une seule idée, 0 à 3 mots. Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
+- Pièges à corriger avant la voix : Dire « royaume de Piémont-Sardaigne » : l'Italie n'existe pas encore en mars 1860. Traité signé avant le vote : le montrer. 99 % des votants, mais environ 84 % des inscrits. La fraude est une accusation : donner les deux avis. Relire les chiffres chez un historien. La vidéo de Paris (10 février) parle déjà de 1860 : ne pas refaire la même ouverture.
+- Touche humaine : Une personne de Nice qui lit une plaque de rue en niçois. Prépare-moi un message court, avec demande d'accord, AVANT la voix.
 
 MINIATURE, règles de la chaîne : police curioscope/polices/Bricolage-800-etroit.ttf (jamais Anton), étiquette jaune ou crème penchée, 0 à 3 mots, 3 éléments au plus, coin bas droit libre pour la durée. Montre la vraie chose dont parle le titre, reconnaissable en une seconde. Avant de me la donner, fais-la juger par l'expert miniatures du cabinet (un agent qui ne l'a pas fabriquée), en tout petit, à côté des trois dernières : donne-moi SA note, pas la tienne.
 
@@ -268,24 +267,25 @@ J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. U
 À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour et sauvegarde (commit et push).
 ```
 
-## 26 · Mer 17 mars · Tu dis soixante-dix. Pourquoi les Belges disent septante ? (à lancer)
+## 26 · Mer 17 mars · Kuaför : pourquoi la Turquie a gardé ce mot français ? (provisoire)
 
 ```
-Fais la vidéo CurioScope numéro 26 : « Tu dis soixante-dix. Pourquoi les Belges disent septante ? », pour le Mer 17 mars 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
+Fais la vidéo CurioScope numéro 26 : « Kuaför : pourquoi la Turquie a gardé ce mot français ? », pour le Mer 17 mars 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
+Sujet provisoire : si une vidéo récente a bien marché, propose-moi d'abord sa suite.
 
 Commence par récupérer le travail déjà fait :
 git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD
 git fetch origin claude/sharp-pascal-m6r348 && git merge --no-edit FETCH_HEAD
 
-Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/septante.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
+Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». Le dossier du sujet est curioscope/cabinet/sujets/turc.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier. Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
 
 CE QUI EST PROPRE À CETTE VIDÉO (des pistes à améliorer, pas des ordres, sauf les pièges)
-- Ouverture : Une surprise française : en 1945, l'école conseillait encore « septante » pour apprendre à calculer.
-- Jeu : 80 en Belgique : huitante ou quatre-vingts ? Le spectateur parie (quatre-vingts).
-- Moment fort : La carte du début du XXe siècle s'allume : on disait « septante » dans tout l'est de la France.
-- Miniature : Une vraie ardoise d'écolier avec 70 = ? Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
-- Pièges à corriger avant la voix : Retrouver le texte de 1945 (cité par le linguiste Mathieu Avanzi). Ne pas dire « les Français ont changé » ni « ça vient des Gaulois ». Ouvrir par la France, pas par la Belgique : une autre chaîne a presque le même titre.
-- Touche humaine : Un Belge, un Suisse et un Français lisent le nombre 97. Prépare-moi un message court, avec demande d'accord, AVANT la voix.
+- Ouverture : Le spectateur lit une vraie enseigne à voix haute et entend un mot français.
+- Jeu : Cinq enseignes turques à deviner à l'oreille.
+- Moment fort : Deux portes : l'une chasse des mots, l'autre est restée grande ouverte.
+- Miniature : Une vraie enseigne KUAFÖR photographiée dans la rue, un peu usée. Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
+- Pièges à corriger avant la voix : Le mot est attesté en 1929, la chasse aux mots commence en 1932 : ne pas dire qu'il a « survécu ». « Kuaför nommait autre chose que berber » est contredit par le dictionnaire officiel.
+- Touche humaine : Une vraie voix turque pour cinq mots. Prépare-moi un message court, avec demande d'accord, AVANT la voix.
 
 MINIATURE, règles de la chaîne : police curioscope/polices/Bricolage-800-etroit.ttf (jamais Anton), étiquette jaune ou crème penchée, 0 à 3 mots, 3 éléments au plus, coin bas droit libre pour la durée. Montre la vraie chose dont parle le titre, reconnaissable en une seconde. Avant de me la donner, fais-la juger par l'expert miniatures du cabinet (un agent qui ne l'a pas fabriquée), en tout petit, à côté des trois dernières : donne-moi SA note, pas la tienne.
 
