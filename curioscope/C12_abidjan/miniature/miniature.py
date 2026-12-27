@@ -66,5 +66,5 @@ omb=np.asarray(Image.fromarray((C*255).astype(np.uint8)).filter(ImageFilter.Gaus
 a*=(1-.16*omb*(1-C))[...,None]
 a=a*(1-C[...,None]*.97)+vert*C[...,None]*.97+(grain*.35)*C[...,None]
 a*=(1.04-.20*(((xx-W*.45)/W)**2+((yy-H*.45)/H)**2))[...,None]
-o=Image.fromarray((np.clip(a,0,1)*255).astype(np.uint8)).resize((1280,720),Image.LANCZOS);o.save('C12_miniature.jpg',quality=94)
+o=Image.fromarray((np.clip(a,0,1)*255).astype(np.uint8)).resize((1280,720),Image.LANCZOS);o.save('C12_miniature_pinceau.jpg',quality=94)
 f=Image.new('RGB',(1280,1000),'#0f0f0f');f.paste(o,(0,0));f.paste(o.resize((320,180),Image.LANCZOS),(20,760));f.paste(o.resize((168,94),Image.LANCZOS),(380,760));f.save('/tmp/claude-0/s/261772280566/scratchpad/min%s.jpg'%len(sys.argv))
