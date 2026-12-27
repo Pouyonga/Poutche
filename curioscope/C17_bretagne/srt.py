@@ -1,7 +1,7 @@
 # sous_titres.srt à partir de timings.json (lignes de 45 caractères environ)
 import json
 f=lambda t:'%02d:%02d:%02d,%03d'%(t//3600,t//60%60,t%60,round(t%1*1000)%1000)
-R=[('mille neuf cent soixante-quatorze', '1974'), ('mille huit cent cinquante et un', '1851'), ('mille neuf cent vingt et un', '1921'), ('mille neuf cent quatre', '1904'), ('mille neuf cent douze', '1912'), ('mille neuf cent dix', '1910'), ('mille neuf cent trente', '1930'), ('deux cent quatre-vingt-sept', '287'), ('Deux cent quatre-vingt-sept', '287'), ('trois cent sept', '307'), ('soixante-cinq', '65'), ('Vingt-sept à vélo', '27 à vélo'), ('un et demi pour cent', '1,5 %'), ('six à sept pour cent', '6 à 7 %'), ('cent kilomètres', '100 kilomètres'), ('le vingt-sept mai', 'le 27 mai'), ('le quatre août', 'le 4 août'), ('vingt-cinq ans', '25 ans')]
+R=[('mille huit cent cinquante-six', '1856'), ('mille sept cent cinquante', '1750'), ('mille six cent quatre', '1604'), ("l'an cent cinquante", "l'an 150"), ('cinq cent soixante-sept', '567'), ('quatre cent soixante-dix', '470'), ('cent vingt-cinq ans', '125 ans'), ('douze mille hommes', '12 000 hommes'), ('du huitième siècle', 'du VIIIe siècle'), ('Au douzième siècle', 'Au XIIe siècle'), ('au seizième siècle', 'au XVIe siècle')]
 o=[]
 for s in json.load(open('timings.json')):
     c=[]
