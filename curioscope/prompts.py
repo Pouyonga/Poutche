@@ -36,7 +36,7 @@ V=[
 "Une étiquette BRETAGNE attachée par une ficelle aux deux terres. Elle ne donne pas la réponse.",
 "La fuite devant les Saxons est l'explication classique, mais une étude la conteste : donner les deux avis. « Grande » ne veut pas dire « glorieuse ». Éviter l'ADN et la Loire-Atlantique. D'autres vidéos sur des noms de pays suivent (Ghana et Bénin, puis Guinée) : garder une construction bien à elle.",
 "Un Breton qui lit un nom de lieu. Prépare-moi un message court, avec demande d'accord, AVANT la voix."),
-(18,"Mer 17 février","youtube_pays","Groenland oui, Monaco non : où peut-on monétiser sa chaîne YouTube ?","Une seule vidéo de ce genre : on parle de la carte du monde, pas de gagner de l'argent sur YouTube.",
+(18,"Mer 17 février","youtube_pays","Abidjan, Monaco, Groenland : où peut-on monétiser sa chaîne YouTube ?","Une seule vidéo de ce genre : on parle de la carte du monde, pas de gagner de l'argent sur YouTube.",
 "La vraie liste officielle de YouTube, posée sur une carte : le Groenland y est, Monaco n'y est pas.",
 "Oui ou non ? Le spectateur devine, pays par pays, si une chaîne basée là-bas peut s'inscrire.",
 "Les pays absents s'éteignent un par un sur la carte, avec un compteur jusqu'à 87.",

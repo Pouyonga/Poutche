@@ -54,10 +54,10 @@ J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. U
 À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour et sauvegarde (commit et push).
 ```
 
-## 18 · Mer 17 février · Groenland oui, Monaco non : où peut-on monétiser sa chaîne YouTube ? (à lancer)
+## 18 · Mer 17 février · Abidjan, Monaco, Groenland : où peut-on monétiser sa chaîne YouTube ? (à lancer)
 
 ```
-Fais la vidéo CurioScope numéro 18 : « Groenland oui, Monaco non : où peut-on monétiser sa chaîne YouTube ? », pour le Mer 17 février 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
+Fais la vidéo CurioScope numéro 18 : « Abidjan, Monaco, Groenland : où peut-on monétiser sa chaîne YouTube ? », pour le Mer 17 février 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.
 Une seule vidéo de ce genre : on parle de la carte du monde, pas de gagner de l'argent sur YouTube.
 
 Commence par récupérer le travail déjà fait :

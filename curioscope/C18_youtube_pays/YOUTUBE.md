@@ -1,6 +1,6 @@
 # CurioScope C18 : mercredi 17 février 2027, 17 h
 
-**Titre** : Groenland oui, Monaco non : où peut-on monétiser sa chaîne YouTube ?
+**Titre** : Abidjan, Monaco, Groenland : où peut-on monétiser sa chaîne YouTube ?
 
 **Description**
 Le Groenland est sur la liste officielle de YouTube, et même une base militaire au milieu de l'océan Indien. Monaco, non. La Côte d'Ivoire, le Cameroun, le Togo et le Bénin non plus. YouTube n'explique pas pourquoi. Alors on a tout compté, pays par pays.
@@ -39,13 +39,13 @@ Richesse par habitant : Banque mondiale, NY.GDP.PCAP.CD, 2025
 
 À savoir : les deux listes ont été relevées et comptées le 27 décembre 2026 ; YouTube peut les changer. Le compteur porte sur les 193 pays membres de l'ONU. Le rapprochement entre les deux listes est notre observation, pas une règle donnée par YouTube, et Jersey, Guernesey et l'île de Man n'y collent pas. « Pas dans la liste » ne veut pas dire que personne n'y gagne rien : des artistes passent par un label. Russie, Chine et Iran ont chacun leur histoire. Le Sahara occidental, au statut disputé, est dans la liste mais hors de notre compte ; le Kosovo, hors ONU, aussi. Diego Garcia : souveraineté revendiquée par Maurice. Les cartes en papier sont simplifiées. La plaque d'une voiture est floutée. La voix est une voix de synthèse.
 
-Images : Flickr, Richard Whitaker, Tiomax80, amanderson2, Benjamin Welle, abdallahh, lorihowesm, vauvau et Bob Linsdell (CC BY 2.0) ; Kurayba (CC BY-SA 2.0) ; Serendigity (domaine public) ; photos recadrées. Miniature (montage, photos retouchées) : « Qimmeq », chiens de traîneau à Kulusuk, par Markus Trienke, et yacht dans le port de Monaco par Alexandre Prevot, Flickr, CC BY-SA 2.0. Cartes : contours Natural Earth, frontières ajustées (Crimée, Sahara occidental).
+Images : Flickr, Richard Whitaker, Tiomax80, amanderson2, Benjamin Welle, abdallahh, lorihowesm, vauvau et Bob Linsdell (CC BY 2.0) ; Kurayba (CC BY-SA 2.0) ; Serendigity (domaine public) ; photos recadrées. Miniature (montage, photos retouchées) : tour du Plateau à Abidjan, par Citizen59, « Qimmeq », chiens de traîneau à Kulusuk, par Markus Trienke, et yacht dans le port de Monaco, par Alexandre Prevot, Flickr, CC BY-SA 2.0. Cartes : contours Natural Earth, frontières ajustées (Crimée, Sahara occidental).
 
 Une nouvelle question chaque mercredi et chaque samedi à 17 h.
 
 #youtube #carte #culturegénérale
 
-**Tags** : monétiser sa chaîne youtube pays, pays éligibles monétisation youtube, monétisation youtube côte d'ivoire, monétisation youtube cameroun, monétisation youtube togo, monétisation youtube bénin, programme partenaire youtube pays, groenland, monaco, carte du monde, diego garcia, himra, jersey, 8000 heures youtube, culture générale, curioscope
+**Tags** : monétiser sa chaîne youtube pays, pays éligibles monétisation youtube, monétisation youtube côte d'ivoire, monétisation youtube cameroun, monétisation youtube togo, monétisation youtube bénin, programme partenaire youtube pays, groenland, monaco, carte du monde, diego garcia, himra, jersey, 8000 heures youtube, abidjan, culture générale, curioscope
 
 **Commentaire épinglé** : Ton pays, allumé ou éteint ? Et chez le voisin ?
 
@@ -55,4 +55,4 @@ Une nouvelle question chaque mercredi et chaque samedi à 17 h.
 
 **Voix** : voix.mp3 est la sauvegarde de voice.wav ; si le conteneur est neuf : `ffmpeg -i voix.mp3 -ar 44100 -ac 1 voice.wav`, puis `npm i world-atlas topojson-client topojson-server d3` (variable MODS), anim/frontieres.js, anim/anims.py, anim/tout.sh, monter.py, musique.py, montage.py.
 
-**Miniature** : miniature/C18_youtube_pays.jpg. Note du juge du cabinet (il ne l'a pas fabriquée) : 8,3/10, publiable, sous les 9 visés. Composition K de miniature/maquettes.js ; notes des essais précédents : 6 à 8.
+**Miniature** : miniature/C18_youtube_pays.jpg, les trois lieux du titre. Note du juge du cabinet (il ne l'a pas fabriquée) : 7,8/10, publiable, sous les 9 visés ; tour éclaircie et étiquette décalée ensuite à sa demande. Composition L2 de miniature/maquettes.js ; l'ancienne à deux lieux avait 8,3 avec l'ancien titre, 7,4 avec celui-ci.

@@ -13,7 +13,7 @@ Notes : contrôle des faits / envie de cliquer, sur 100. Ce sont des avis de rel
 | 15 | Sam 6 février | En 1912, on a voulu faire rouler la France à gauche : pourquoi ? | gauche | 76 / 73 | **programmée dans YouTube** |
 | 16 | Mer 10 février | Pourquoi Paris est si petite ? Regarde ta carte | paris | 82 au premier contrôle | à faire |
 | 17 | Sam 13 février | Bretagne, Grande-Bretagne : laquelle a donné son nom à l'autre ? | bretagne | 78 au premier contrôle | à faire |
-| 18 | Mer 17 février | Groenland oui, Monaco non : où peut-on monétiser sa chaîne YouTube ? | youtube_pays | 73 au premier contrôle | vidéo prête (7 min 39), miniature 8,3/10 ; liste à recompter la veille |
+| 18 | Mer 17 février | Abidjan, Monaco, Groenland : où peut-on monétiser sa chaîne YouTube ? | youtube_pays | 73 au premier contrôle | vidéo prête (7 min 39), miniature 7,8/10 ; liste à recompter la veille |
 | 19 | Sam 20 février | Tu dis soixante-dix. Pourquoi les Belges disent septante ? | septante | 77 au premier contrôle | à faire |
 | 20 | Mer 24 février | Pourquoi le Japon a deux électricités ? | japon | contrôlé au 1er cabinet / 72 | à faire |
 | 21 | Sam 27 février | Madagascar est en Afrique. Sa langue, d'Asie. Pourquoi ? | madagascar | 71 / 71 | à faire |
