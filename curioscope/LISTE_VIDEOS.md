@@ -1,6 +1,6 @@
 # CurioScope : les 20 prochaines vidéos (mercredi et samedi, 17 h)
 
-Programmées dans YouTube au 27 décembre 2026, ne pas refaire : 28/12 ONU, 30/12 1er janvier, 2/1 café ou thé, 6/1 Chine, 9/1 Japonais, 13/1 Pacifique, 16/1 anglais, 23/1 ponts des euros, et les numéros 11 à 15 ci-dessous. Le numéro 16 est en rendu final ; les numéros 17 à 20 sont déjà lancés dans d’autres conversations. Prochaine à lancer : le numéro 21.
+Programmées dans YouTube au 27 décembre 2026, ne pas refaire : 28/12 ONU, 30/12 1er janvier, 2/1 café ou thé, 6/1 Chine, 9/1 Japonais, 13/1 Pacifique, 16/1 anglais, 23/1 ponts des euros, et les numéros 11 à 15 ci-dessous. Le numéro 16 est prêt ; les numéros 17 à 20 sont déjà lancés dans d’autres conversations. Prochaine à lancer : le numéro 21.
 
 Notes : contrôle des faits / envie de cliquer, sur 100. Ce sont des avis de relecteurs, pas des mesures. Le numéro est celui à écrire : « CurioScope vidéo N ».
 
@@ -11,7 +11,7 @@ Notes : contrôle des faits / envie de cliquer, sur 100. Ce sont des avis de rel
 | 13 | Sam 30 janvier | Plus grand que la France et sans rats : pourquoi ? | rats | 74 / 72 | **programmée dans YouTube** |
 | 14 | Mer 3 février | Ndiaye, Diarra, Traoré : pourquoi ces noms sont partout ? | noms | contrôlé au 1er cabinet / 73 | **programmée dans YouTube** |
 | 15 | Sam 6 février | En 1912, on a voulu faire rouler la France à gauche : pourquoi ? | gauche | 76 / 73 | **programmée dans YouTube** |
-| 16 | Mer 10 février | Pourquoi Paris est si petite ? Regarde ta carte | paris, puis `C16_paris/` | recontrôlé / 72 (titre d'avant) | rendu final en cours |
+| 16 | Mer 10 février | Pourquoi Paris est si petite ? Regarde ta carte | paris, puis `C16_paris/` | recontrôlé / 72 (titre d'avant) | **prête**, à programmer dans YouTube |
 | 17 | Sam 13 février | Bretagne, Grande-Bretagne : laquelle a donné son nom à l'autre ? | bretagne | 77 / 65 | à faire |
 | 18 | Mer 17 février | Groenland oui, Monaco non : où peut-on monétiser sa chaîne YouTube ? | youtube_pays | 73 au premier contrôle | à faire ; liste à recompter la veille |
 | 19 | Sam 20 février | Pourquoi tu dis soixante-dix, et pas septante ? | septante | 80 / 70 | à faire |
