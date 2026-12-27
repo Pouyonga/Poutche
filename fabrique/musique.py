@@ -51,6 +51,8 @@ niveau = 20 * np.log10(np.sqrt((v[np.repeat(actif, pas).nonzero()[0]] ** 2).mean
 parle = signal.sosfiltfilt(signal.butter(2, 1.2, 'low', fs=SR / pas, output='sos'), np.convolve(actif, np.ones(40), 'same') > 4)
 gain = np.interp(np.arange(N), np.arange(len(parle)) * pas, niveau - 13 - 7 * np.clip(parle, 0, 1)) + 20 + 20 * np.log10(CFG.get('volume', 1.0))
 mus *= (10 ** (gain / 20))[:, None]
+for a, b in CFG.get('muet', []):                             # "muet": [["s51", "s53"]] : pas de musique sous un son d'époque
+    t = np.arange(N) / SR; a, b = resolve(a, TIM), resolve(b, TIM); mus *= np.clip(np.maximum((a - t) / .8, (t - b) / .8), 0, 1)[:, None].astype(np.float32)
 mix = mus + np.stack([v, v], 1) + sons.piste(SC, TIM, N, SR)
 sf.write(os.path.join(D, 'mix_pre.wav'), mix.astype(np.float32), SR)
 subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', os.path.join(D, 'mix_pre.wav'), '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '48000', os.path.join(D, 'mix.wav')], check=True)

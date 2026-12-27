@@ -1,0 +1,132 @@
+480.1 s
+s0 0.25 Deux côtes, un même nom.
+s1 2.37 Un moine du huitième siècle l'écrit : ceux qui ont nommé l'île venaient d'e
+s2 8.55 Alors, Bretagne, Grande-Bretagne : laquelle a donné son nom à l'autre ?
+s3 13.86 Tu as peut-être déjà une idée.
+s4 15.94 Entre York et New York, celle qui porte un mot en plus, c'est la copie.
+s5 20.46 Donc la Grande-Bretagne aurait copié la nôtre.
+s6 23.62 Sauf qu'un autre livre, écrit vers l'an cent cinquante, parle déjà d'une « 
+s7 29.34 Et ce n'est pas la nôtre !
+s8 31.00 Et le moine ?
+s9 32.12 Moins d'un siècle après lui, un autre texte raconte un voyage en sens inver
+s10 36.60 Alors, lequel des deux a emporté le nom ?
+s11 39.32 D'abord, cette petite Bretagne : à toi de la trouver.
+s12 43.04 Voici la carte, sans un seul mot.
+s13 45.52 On est au temps des Romains, et il y a trois étiquettes à poser : Britannia
+s14 51.84 Occupe-toi surtout de la dernière.
+s15 53.76 Où est-ce que tu la mets ?
+s16 57.71 Armorique, d'abord.
+s17 59.23 C'est un nom gaulois, qui veut dire à peu près « devant la mer ».
+s18 63.03 Chez Jules César, il couvre une longue côte.
+s19 65.87 Notre Bretagne n'en est qu'un bout.
+s20 68.03 Britannia se pose sur l'île.
+s21 70.11 Ça ne règle rien : d'après le moine, ce sont des gens d'Armorique qui avaie
+s22 76.45 Et Petite Bretagne ?
+s23 77.81 Si tu l'as mise ici, regarde : elle ne tient pas.
+s24 81.46 Le livre est de Ptolémée, un savant qui travaillait en Égypte.
+s25 85.30 Il ne dessine rien ici, il donne des positions en chiffres.
+s26 89.18 Elles sont un peu fausses, mais sa petite Bretagne est bien trop au nord po
+s27 94.14 Et dans son autre livre, à la même hauteur, il place l'Irlande.
+s28 98.18 Les spécialistes pensent donc que c'est elle.
+s29 100.82 Une carte imprimée en mille sept cent cinquante l'écrit encore, en latin : 
+s30 108.94 Évite quand même de ressortir ça dans un pub de Dublin.
+s31 112.30 Il y avait donc déjà une petite et une grande.
+s32 115.53 Mais la nôtre, là-dedans ?
+s33 117.36 Au douzième siècle, un poète, Gautier d'Arras, l'explique en français : « S
+s34 124.38 Dans la plus grande, dit-il, vivent les Anglais.
+s35 127.40 Dans la plus petite, les Bretons.
+s36 129.64 Cette fois, la petite, c'est bien la nôtre.
+s37 132.61 « Grande », ici, c'est juste une histoire de taille.
+s38 135.81 Et l'île gagne largement : elle est près de huit fois plus grande que la ré
+s39 141.01 On fait pareil avec les deux Congo.
+s40 143.09 Le même nom de chaque côté du fleuve, alors on ajoute Brazzaville ou Kinsha
+s41 148.41 Ça évite de prendre le mauvais bateau.
+s42 150.81 « Grande-Bretagne », un roi en a même fait son titre.
+s43 154.49 En mille six cent quatre, Jacques règne sur l'Écosse et sur l'Angleterre.
+s44 158.65 Il lui faut un seul nom pour son île, alors il se proclame roi de Grande-Br
+s45 163.69 Et de France aussi, tant qu'à faire !
+s46 165.53 Regarde, c'est écrit juste après.
+s47 167.61 Mais le nom, lui, traînait dans les livres depuis des siècles.
+s48 171.33 La taille ne nous dira donc pas qui a commencé.
+s49 174.21 Essayons l'oreille.
+s50 175.57 Cet enregistrement a plus de cent vingt-cinq ans.
+s51 178.45 C'est l'hymne de quel pays ?
+s52 180.26 LUI ♪ Chant, enregistrement de 1899 ♪
+s53 194.91 C'est l'hymne du pays de Galles, chanté en gallois.
+s54 197.99 Mais fais écouter cet air à un ami breton : il va te dire que c'est le sien
+s55 202.15 Et il aura raison aussi !
+s56 203.82 C'est la même mélodie.
+s57 205.42 Elle est née au pays de Galles en mille huit cent cinquante-six.
+s58 208.70 Une quarantaine d'années plus tard, un Breton a écrit d'autres paroles dess
+s59 212.81 Pour la chanson, on sait donc qui a prêté à qui.
+s60 216.09 Pour le nom, on a toujours deux textes, et deux voyages en sens contraire.
+s61 220.49 Cherchons un indice que personne n'a écrit exprès.
+s62 223.72 Prends ces trois communes du Finistère, près de Quimper.
+s63 227.04 Lis-les à voix haute.
+s64 231.20 Maintenant, passe la mer : deux lieux et une rivière du pays de Galles.
+s65 236.00 Cherche les jumeaux.
+s66 239.84 Compare-les deux par deux : à quelques lettres près, ce sont les mêmes.
+s67 244.16 Il y a plus d'un siècle, le linguiste Joseph Loth trouvait déjà ça « remarq
+s68 249.48 Le breton et le gallois sont des langues sœurs.
+s69 252.48 Des gens ont donc bien traversé cette mer, et leur langue avec eux.
+s70 256.44 Seulement, un panneau d'entrée de village n'a pas de flèche.
+s71 259.68 Il ne te dit pas qui est parti de chez qui.
+s72 262.45 Il est temps de relire nos deux textes.
+s73 264.77 Le moine s'appelle Bède, et il écrit en latin.
+s74 268.01 Au milieu de sa phrase, il glisse deux petits mots : « ut fertur ».
+s75 272.42 Ça veut dire « à ce qu'on rapporte ».
+s76 275.11 Bède répète ce qu'on lui a dit.
+s77 277.03 Et il a convaincu du monde : au seizième siècle, un savant français, Étienn
+s78 285.83 L'autre texte, ce sont les Annales des rois francs.
+s79 288.99 L'île est envahie, disent-elles, et une grande partie de ses habitants trav
+s80 294.47 Celui qui écrit ça n'a rien vu non plus : il arrive plus de trois siècles a
+s81 299.21 Il nous faut quelqu'un qui écrivait avant eux, et qui connaissait les deux 
+s82 303.88 Jules César a fait la guerre aux peuples de cette côte, et il en donne la l
+s83 308.40 Il y a les Vénètes, qui ont laissé leur nom à Vannes.
+s84 311.48 Les Redones, qui ont laissé le leur à Rennes.
+s85 314.32 Et les Bretons ?
+s86 315.32 Cherche bien.
+s87 317.92 Ils n'y sont pas.
+s88 319.12 Pourtant, César les connaît : il est allé les combattre chez eux, sur l'île
+s89 324.02 Vers quatre cent soixante-dix, en voilà enfin de ce côté-ci.
+s90 328.10 Un roi des Bretons débarque avec douze mille hommes, du moins d'après un hi
+s91 334.02 Et où va-t-il ?
+s92 335.25 Pas en Bretagne.
+s93 336.42 À Bourges !
+s94 337.59 Il perd sa bataille, il s'enfuit, et on perd sa trace.
+s95 341.40 Un siècle passe.
+s96 343.00 À Tours, en cinq cent soixante-sept, des évêques interdisent d'en nommer un
+s97 352.11 Relis bien.
+s98 353.15 Les Bretons sont là.
+s99 354.75 Mais l'endroit, lui, s'appelle toujours Armorique.
+s100 358.41 Quelques années plus tard, dans la même ville, l'évêque Grégoire raconte la
+s101 364.13 Et il écrit où ce prince va se cacher : en Bretagne.
+s102 368.09 Tu viens de voir le nom traverser.
+s103 370.33 D'abord, des gens de l'île arrivent, et on les appelle Bretons.
+s104 374.33 Puis, là où ils vivent, la carte change toute seule.
+s105 379.04 C'est donc l'île qui a donné son nom à notre Bretagne.
+s106 382.00 Le moine avait pris le voyage à l'envers.
+s107 384.28 Et York nous avait bien eus : ici, la copie, c'est celle qui porte le nom l
+s108 390.08 Reste un problème.
+s109 391.52 On lit partout, même dans le Larousse, que ces Bretons fuyaient les Saxons.
+s110 396.12 Sauf que les Saxons arrivent par ici, à l'est.
+s111 399.19 La Cornouailles anglaise et le Devon, juste en face de nous, ne passent sou
+s112 406.15 Alors une historienne de Brest, Magali Coumert, n'y croit pas beaucoup.
+s113 410.44 Pour elle, « un petit groupe puissant et prestigieux » a pu suffire.
+s114 415.00 Des chefs s'installent, et peu à peu, les voisins prennent leur nom.
+s115 419.08 D'autres historiens défendent toujours les grandes migrations.
+s116 422.36 Une foule, ou une poignée ?
+s117 424.44 Personne n'a compté les bateaux.
+s118 426.12 Moi, j'en ai mis autant que la carte pouvait en porter.
+s119 429.70 Et ce nom, au départ, il voulait dire quoi ?
+s120 432.90 César raconte que tous les Bretons de l'île se teignent en bleu.
+s121 436.66 Et pour beaucoup de spécialistes, leur nom voudrait dire quelque chose comm
+s122 441.74 Ce n'est pas certain.
+s123 443.10 Mais Rennes, Brest et Londres réunies par une histoire de peinture bleue, m
+s124 448.87 D'ailleurs, sur l'île, les Gallois n'appellent pas notre Bretagne « Bretagn
+s125 453.35 Ils ont un tout autre mot.
+s126 455.11 Regarde l'étiquette, et essaie de le dire.
+s127 459.07 La nôtre, d'étiquette, est bien à sa place, ici, sur notre côte.
+s128 464.07 Mais le nom qu'elle porte, lui, vient d'en face.
+s129 467.52 Et près de chez toi, quel nom de lieu est venu d'ailleurs ?
+s130 470.70 Raconte-moi, en commentaire.

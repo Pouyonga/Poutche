@@ -1,0 +1,1712 @@
+{
+ "accent": [
+  246,
+  198,
+  55
+ ],
+ "fond": [
+  21,
+  97,
+  106
+ ],
+ "fond_image": "assets/fond.png",
+ "volume_bruitages": 0.75,
+ "rendu": {
+  "sat": 1.02,
+  "con": 1.03,
+  "bri": 1.0
+ },
+ "vignette": 60,
+ "grain": 0.015,
+ "fondu": 0.2,
+ "musique": {
+  "muet": [
+   [
+    "s51+0.4",
+    "s53"
+   ]
+  ],
+  "serie": 1,
+  "plan": [
+   [
+    0,
+    "enquete"
+   ],
+   [
+    "s12",
+    "tension"
+   ],
+   [
+    "s24",
+    "enquete"
+   ],
+   [
+    "s43",
+    "tension"
+   ],
+   [
+    "s53",
+    "enquete"
+   ],
+   [
+    "s72",
+    "tension"
+   ],
+   [
+    "s88",
+    "enquete"
+   ],
+   [
+    "s100",
+    "tension"
+   ],
+   [
+    "s108",
+    "enquete"
+   ],
+   [
+    "s123",
+    "conclusion"
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "start": "s0",
+   "type": "video",
+   "src": "assets/a_ouverture.mp4",
+   "elements": []
+  },
+  {
+   "start": "s1",
+   "type": "doc",
+   "src": "assets/w_bede.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s1+0.7",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Bède, « Histoire ecclésiastique », I, 1 (trad. anglaise, Project Gutenberg)"
+    }
+   ]
+  },
+  {
+   "start": "s1/w:venaient",
+   "type": "photo",
+   "src": "assets/p_sat.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.55
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s1/w:venaient",
+     "text": "« VENUS D’EN FACE »",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 120,
+     "r": 1.4,
+     "bg": [
+      246,
+      198,
+      55
+     ]
+    },
+    {
+     "type": "source",
+     "text": "La Manche vue par satellite, 25 mars 2020 · NASA"
+    }
+   ]
+  },
+  {
+   "start": "s2",
+   "type": "video",
+   "src": "assets/a_titre.mp4",
+   "elements": []
+  },
+  {
+   "start": "s3",
+   "type": "video",
+   "src": "assets/a_york.mp4",
+   "elements": []
+  },
+  {
+   "start": "s6",
+   "type": "doc",
+   "src": "assets/h_petite.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s6/w:petite",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s6/w:petite",
+     "text": "Vers l’an 150, en Égypte",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Ptolémée, « Almageste », traduction Halma, 1813"
+    }
+   ]
+  },
+  {
+   "start": "s7",
+   "type": "video",
+   "src": "assets/a_pasnotre.mp4",
+   "elements": []
+  },
+  {
+   "start": "s8",
+   "type": "video",
+   "src": "assets/a_duel.mp4",
+   "elements": []
+  },
+  {
+   "start": "s11",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s11+0.03",
+     "pos": [
+      430,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s11+0.1",
+     "pos": [
+      1500,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "papier",
+     "at": "s11/w:trouver",
+     "text": "À TOI !",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 210,
+     "r": -1,
+     "bg": [
+      246,
+      198,
+      55
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s12",
+   "type": "video",
+   "src": "assets/a_jeu.mp4",
+   "elements": []
+  },
+  {
+   "start": "s16",
+   "type": "video",
+   "src": "assets/a_armorique.mp4",
+   "elements": []
+  },
+  {
+   "start": "s18",
+   "type": "doc",
+   "src": "assets/w_cesar.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s18/w:longue",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s18/w:longue",
+     "text": "« appelées armoricaines »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : César, « Guerre des Gaules », VII, 75 (texte latin, thelatinlibrary.com)"
+    }
+   ]
+  },
+  {
+   "start": "s19",
+   "type": "video",
+   "src": "assets/a_armorique.mp4",
+   "debut": 8.16,
+   "elements": []
+  },
+  {
+   "start": "s20",
+   "type": "video",
+   "src": "assets/a_britannia.mp4",
+   "elements": []
+  },
+  {
+   "start": "s22",
+   "type": "video",
+   "src": "assets/a_refus.mp4",
+   "elements": []
+  },
+  {
+   "start": "s24",
+   "type": "doc",
+   "src": "assets/h_petite.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s24/w:Ptolémée",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s24/w:Ptolémée",
+     "text": "Ptolémée, au IIe siècle",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Ptolémée, « Almageste », traduction Halma, 1813"
+    }
+   ]
+  },
+  {
+   "start": "s25",
+   "type": "video",
+   "src": "assets/a_regle.mp4",
+   "elements": []
+  },
+  {
+   "start": "s28",
+   "type": "video",
+   "src": "assets/a_irlande.mp4",
+   "elements": []
+  },
+  {
+   "start": "s29",
+   "type": "photo",
+   "src": "assets/p_titre.jpg",
+   "zoom": [
+    1.0,
+    1.45
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.53
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s29/w:Ivernia",
+     "text": "IVERNIA = IRLANDE",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 104,
+     "r": -1,
+     "bg": [
+      246,
+      198,
+      55
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Robert de Vaugondy, 1750 · Boston Public Library (Leventhal)"
+    }
+   ]
+  },
+  {
+   "start": "s30",
+   "type": "photo",
+   "src": "assets/p_irl1750.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s30+0.05",
+     "pos": [
+      1560,
+      1090
+     ],
+     "hauteur": 760,
+     "parle": true
+    },
+    {
+     "type": "source",
+     "text": "Robert de Vaugondy, 1750 · Boston Public Library (Leventhal)"
+    }
+   ]
+  },
+  {
+   "start": "s31",
+   "type": "video",
+   "src": "assets/a_lanotre.mp4",
+   "elements": []
+  },
+  {
+   "start": "s33",
+   "type": "doc",
+   "src": "assets/g_deux.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.06,
+   "entourer": "s33/w:Sachez",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s33/w:Sachez",
+     "text": "Gautier d’Arras, XIIe siècle",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 60,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : « Ille et Galeron », édition Foerster"
+    }
+   ]
+  },
+  {
+   "start": "s34",
+   "type": "video",
+   "src": "assets/a_poete.mp4",
+   "elements": []
+  },
+  {
+   "start": "s37",
+   "type": "video",
+   "src": "assets/a_taille.mp4",
+   "elements": []
+  },
+  {
+   "start": "s39",
+   "type": "photo",
+   "src": "assets/p_congo.jpg",
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.35,
+     0.55
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s39/w:deux",
+     "text": "DEUX CONGO",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 130,
+     "r": -1.4,
+     "bg": [
+      246,
+      198,
+      55
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Le fleuve Congo entre les deux capitales, 2003 · NASA"
+    }
+   ]
+  },
+  {
+   "start": "s40",
+   "type": "video",
+   "src": "assets/a_congo.mp4",
+   "elements": []
+  },
+  {
+   "start": "s42",
+   "type": "photo",
+   "src": "assets/p_piece.jpg",
+   "zoom": [
+    1.0,
+    1.55
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.36,
+     0.62
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s42/w:titre",
+     "text": "« MA. BRI. »",
+     "pos": [
+      1420,
+      860
+     ],
+     "size": 130,
+     "r": -1,
+     "bg": [
+      246,
+      198,
+      55
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Pièce d’or de Jacques Ier, 1619-1620 · Cleveland Museum of Art, CC0"
+    }
+   ]
+  },
+  {
+   "start": "s43",
+   "type": "video",
+   "src": "assets/a_jacques.mp4",
+   "elements": []
+  },
+  {
+   "start": "s44/w:proclame",
+   "type": "doc",
+   "src": "assets/w_1604.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s44/w:GrandeBretagne",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s44/w:GrandeBretagne",
+     "text": "« Roi de Grande-Bretagne »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : archontology.org, titre royal de 1604"
+    }
+   ]
+  },
+  {
+   "start": "s45",
+   "type": "doc",
+   "src": "assets/w_1604b.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s45/w:France",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s45/w:France",
+     "text": "…« de France et d’Irlande »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : archontology.org, titre royal de 1604"
+    }
+   ]
+  },
+  {
+   "start": "s47",
+   "type": "doc",
+   "src": "assets/g_deux.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.06,
+   "entourer": "s47/w:livres",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s47/w:livres",
+     "text": "Déjà quatre siècles plus tôt",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : « Ille et Galeron », édition Foerster"
+    }
+   ]
+  },
+  {
+   "start": "s48",
+   "type": "photo",
+   "src": "assets/p_sat.jpg",
+   "zoom": [
+    1.3,
+    1.1
+   ],
+   "centre": [
+    [
+     0.45,
+     0.6
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s48/w:commencé",
+     "text": "ALORS, QUI ?",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 170,
+     "r": -1,
+     "bg": [
+      246,
+      198,
+      55
+     ]
+    },
+    {
+     "type": "source",
+     "text": "La Manche vue par satellite, 25 mars 2020 · NASA"
+    }
+   ]
+  },
+  {
+   "start": "s49",
+   "type": "video",
+   "src": "assets/a_disque.mp4",
+   "elements": []
+  },
+  {
+   "start": "s54",
+   "type": "video",
+   "src": "assets/a_deuxhymnes.mp4",
+   "elements": []
+  },
+  {
+   "start": "s57",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "etapes",
+     "at": "s57+0.05",
+     "y": 430,
+     "items": [
+      {
+       "text": "1856, pays de Galles : l’air est composé",
+       "at": "s57+0.1",
+       "n": "1"
+      },
+      {
+       "text": "Vers 1897, Bretagne : d’autres paroles",
+       "at": "s58+0.1",
+       "n": "2"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Air : James James ; paroles bretonnes : Taldir (sources en description)"
+    }
+   ]
+  },
+  {
+   "start": "s59",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s59+0.05",
+     "kicker": "L’air est né au pays de Galles. Et le nom ?",
+     "title": "Deux textes, deux sens",
+     "hauteur": 190,
+     "y": 450,
+     "taille": 58,
+     "premiere": 0.42,
+     "colonnes": [
+      "Le texte",
+      "Le voyage"
+     ],
+     "lignes": [
+      {
+       "at": "s60/w:deux",
+       "cells": [
+        "Le moine, vers 731",
+        "de la France vers l’île"
+       ]
+      },
+      {
+       "at": "s60/w:sens",
+       "cells": [
+        "L’autre texte",
+        "de l’île vers la France"
+       ],
+       "fort": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s61",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s61+0.03",
+     "pos": [
+      430,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s61+0.1",
+     "pos": [
+      1500,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "papier",
+     "at": "s61/w:indice",
+     "text": "UN INDICE ?",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 170,
+     "r": -0.7,
+     "bg": [
+      246,
+      198,
+      55
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s62",
+   "type": "photo",
+   "src": "assets/p_trois.jpg",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s63+0.1",
+     "text": "LIS-LES !",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 100,
+     "r": 1.4,
+     "bg": [
+      246,
+      198,
+      55
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Vues de rue SDEF, 2021 et 2025 · Panoramax / IGN, licence ouverte Etalab 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s64",
+   "type": "video",
+   "src": "assets/a_jumeaux.mp4",
+   "elements": []
+  },
+  {
+   "start": "s67",
+   "type": "doc",
+   "src": "assets/l_remarq.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s67/w:remarquable",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s67/w:remarquable",
+     "text": "Joseph Loth, linguiste",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : J. Loth, 1890, cité par J.-Y. Plourin, SHAB, 2017"
+    }
+   ]
+  },
+  {
+   "start": "s68",
+   "type": "video",
+   "src": "assets/a_jumeaux.mp4",
+   "debut": 18.28,
+   "elements": []
+  },
+  {
+   "start": "s69",
+   "type": "video",
+   "src": "assets/a_sansfleche.mp4",
+   "elements": []
+  },
+  {
+   "start": "s72",
+   "type": "doc",
+   "src": "assets/c_bede.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.06,
+   "entourer": "s73",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s73",
+     "text": "Le moine : Bède, en 731",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : M. Coumert, Mémoires de la SHAB, 2013 (shabretagne.com)"
+    }
+   ]
+  },
+  {
+   "start": "s74",
+   "type": "doc",
+   "src": "assets/w_bedelat.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s74/w:ut",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s74/w:ut",
+     "text": "« ut fertur »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Bède, I, 1 (texte latin, thelatinlibrary.com)"
+    }
+   ]
+  },
+  {
+   "start": "s75",
+   "type": "doc",
+   "src": "assets/c_arrange.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s76",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : M. Coumert, Mémoires de la SHAB, 2013 (shabretagne.com)"
+    },
+    {
+     "type": "papier",
+     "at": "s75/w:quon-0.2",
+     "text": "« À CE QU’ON RAPPORTE »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 96,
+     "r": 0.7,
+     "bg": [
+      246,
+      198,
+      55
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s77",
+   "type": "doc",
+   "src": "assets/y_hay.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s77/w:Étienne",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s77/w:Étienne",
+     "text": "Pasquier : l’île tient son nom de nos Bretons",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 58,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : D. Hay, 1956 (Society of Antiquaries of Scotland), citant É. Pasquier"
+    }
+   ]
+  },
+  {
+   "start": "s78",
+   "type": "doc",
+   "src": "assets/c_an2.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.06,
+   "entourer": "s79",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s79",
+     "text": "L’autre texte : les Annales",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : M. Coumert, Mémoires de la SHAB, 2013 (shabretagne.com)"
+    }
+   ]
+  },
+  {
+   "start": "s79/w:grande",
+   "type": "doc",
+   "src": "assets/c_annales.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.06,
+   "entourer": "s79/w:habitants",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s79/w:habitants",
+     "text": "« traversa la mer »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : M. Coumert, Mémoires de la SHAB, 2013 (shabretagne.com)"
+    }
+   ]
+  },
+  {
+   "start": "s80",
+   "type": "video",
+   "src": "assets/a_frise.mp4",
+   "elements": []
+  },
+  {
+   "start": "s82",
+   "type": "doc",
+   "src": "assets/w_cesar.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s82/w:César",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s82/w:César",
+     "text": "Jules César, vers 50 avant J.-C.",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 62,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : César, « Guerre des Gaules », VII, 75 (texte latin, thelatinlibrary.com)"
+    }
+   ]
+  },
+  {
+   "start": "s83",
+   "type": "video",
+   "src": "assets/a_cesar.mp4",
+   "elements": []
+  },
+  {
+   "start": "s86",
+   "type": "doc",
+   "src": "assets/w_liste.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s86",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s86",
+     "text": "CHERCHE « BRITANNI »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : César, « Guerre des Gaules », VII, 75 (texte latin, thelatinlibrary.com)"
+    }
+   ]
+  },
+  {
+   "start": "s88",
+   "type": "video",
+   "src": "assets/a_surlile.mp4",
+   "elements": []
+  },
+  {
+   "start": "s89",
+   "type": "video",
+   "src": "assets/a_bourges.mp4",
+   "elements": []
+  },
+  {
+   "start": "s90/w:moins",
+   "type": "doc",
+   "src": "assets/w_jord.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s90/w:historien",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s90/w:historien",
+     "text": "« douze mille », d’après Jordanès",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Jordanès, « Histoire des Goths » (texte latin, thelatinlibrary.com)"
+    }
+   ]
+  },
+  {
+   "start": "s91",
+   "type": "video",
+   "src": "assets/a_bourges.mp4",
+   "debut": 10.0,
+   "elements": []
+  },
+  {
+   "start": "s95",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "etapes",
+     "at": "s95",
+     "y": 430,
+     "items": [
+      {
+       "text": "Vers 50 avant J.-C. : aucun Breton dans la liste",
+       "at": "s95+0.05",
+       "n": "1"
+      },
+      {
+       "text": "Vers 470 : un roi breton passe… à Bourges",
+       "at": "s95+0.45",
+       "n": "2"
+      },
+      {
+       "text": "567 : ?",
+       "at": "s96/w:cinq",
+       "n": "3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s96/w:interdisent",
+   "type": "doc",
+   "src": "assets/c_concile.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s96/w:breton",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s96/w:breton",
+     "text": "Tours, en 567",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : M. Coumert, Mémoires de la SHAB, 2013 (shabretagne.com)"
+    }
+   ]
+  },
+  {
+   "start": "s98",
+   "type": "video",
+   "src": "assets/a_encore.mp4",
+   "elements": []
+  },
+  {
+   "start": "s100",
+   "type": "doc",
+   "src": "assets/c_titre.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.05,
+   "entourer": "s100/w:Grégoire",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : M. Coumert, Mémoires de la SHAB, 2013 (shabretagne.com)"
+    }
+   ]
+  },
+  {
+   "start": "s101",
+   "type": "doc",
+   "src": "assets/w_gregoire.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "impact": true,
+   "entourer": "s101/w:prince",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s101/w:prince",
+     "text": "« Brittanias petiit » : il gagna les Bretagnes",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 60,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Grégoire de Tours, « Histoires », IV, 20 (texte latin, thelatinlibrary.com)"
+    }
+   ]
+  },
+  {
+   "start": "s102",
+   "type": "video",
+   "src": "assets/a_traverse.mp4",
+   "elements": []
+  },
+  {
+   "start": "s105",
+   "type": "video",
+   "src": "assets/a_reponse.mp4",
+   "impact": true,
+   "elements": []
+  },
+  {
+   "start": "s108",
+   "type": "doc",
+   "src": "assets/w_larousse.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s109/w:Larousse",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s109/w:Larousse",
+     "text": "« les obligèrent à émigrer »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : larousse.fr, article « Bretagne » (l’île)"
+    }
+   ]
+  },
+  {
+   "start": "s110",
+   "type": "video",
+   "src": "assets/a_saxons.mp4",
+   "elements": []
+  },
+  {
+   "start": "s112",
+   "type": "doc",
+   "src": "assets/c_fuir.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s112/w:croit",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s112/w:croit",
+     "text": "« pas de raison de fuir »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : M. Coumert, Mémoires de la SHAB, 2013 (shabretagne.com)"
+    }
+   ]
+  },
+  {
+   "start": "s113",
+   "type": "doc",
+   "src": "assets/c_groupe.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s113/w:puissant",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s113/w:puissant",
+     "text": "L’hypothèse de Magali Coumert",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : M. Coumert, Mémoires de la SHAB, 2013 (shabretagne.com)"
+    }
+   ]
+  },
+  {
+   "start": "s114",
+   "type": "video",
+   "src": "assets/a_chefs.mp4",
+   "elements": []
+  },
+  {
+   "start": "s115",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s115+0.02",
+     "kicker": "Les historiens ne sont pas d’accord",
+     "title": "Combien sont-ils venus ?",
+     "hauteur": 190,
+     "y": 450,
+     "taille": 58,
+     "premiere": 0.5,
+     "colonnes": [
+      "Grande migration",
+      "Petit groupe"
+     ],
+     "lignes": [
+      {
+       "at": "s115+0.3",
+       "cells": [
+        "l’explication classique",
+        "l’hypothèse de M. Coumert"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s116",
+   "type": "video",
+   "src": "assets/a_flotte.mp4",
+   "elements": []
+  },
+  {
+   "start": "s119",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s119+0.03",
+     "pos": [
+      430,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s119+0.1",
+     "pos": [
+      1500,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "papier",
+     "at": "s119/w:nom",
+     "text": "« BRETON » = ?",
+     "pos": [
+      960,
+      430
+     ],
+     "size": 160,
+     "r": 1.4,
+     "bg": [
+      246,
+      198,
+      55
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s120",
+   "type": "doc",
+   "src": "assets/w_bleu.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s120/w:teignent",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s120/w:teignent",
+     "text": "« tous les Bretons se teignent »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : César, « Guerre des Gaules », V, 14 (texte latin, thelatinlibrary.com)"
+    }
+   ]
+  },
+  {
+   "start": "s121",
+   "type": "photo",
+   "src": "assets/p_terres.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.6
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s121/w:gens",
+     "text": "« LES GENS PEINTS » ?",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 130,
+     "r": -0.7,
+     "bg": [
+      246,
+      198,
+      55
+     ]
+    },
+    {
+     "type": "papier",
+     "at": "s122",
+     "text": "pas certain",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 70,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Vue satellite « Blue Marble » · NASA"
+    }
+   ]
+  },
+  {
+   "start": "s123",
+   "type": "video",
+   "src": "assets/a_bleu.mp4",
+   "elements": []
+  },
+  {
+   "start": "s124",
+   "type": "video",
+   "src": "assets/a_llydaw.mp4",
+   "elements": []
+  },
+  {
+   "start": "s126/w:essaie",
+   "type": "photo",
+   "src": "assets/p_llydaw.jpg",
+   "zoom": [
+    1.0,
+    1.35
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.55,
+     0.48
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s126/w:dire",
+     "text": "« LLYDAW » = BRETAGNE",
+     "pos": [
+      960,
+      930
+     ],
+     "size": 92,
+     "r": -0.7,
+     "bg": [
+      246,
+      198,
+      55
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Llanbradach, pays de Galles · Jaggery, Geograph, CC BY-SA 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s127",
+   "type": "video",
+   "src": "assets/a_finale.mp4",
+   "elements": []
+  },
+  {
+   "start": "s129",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s129+0.02",
+     "pos": [
+      430,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s129+0.1",
+     "pos": [
+      1500,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "papier",
+     "at": "s129/w:nom",
+     "text": "ET CHEZ TOI ?",
+     "pos": [
+      960,
+      400
+     ],
+     "size": 150,
+     "r": 0.7,
+     "bg": [
+      246,
+      198,
+      55
+     ]
+    },
+    {
+     "type": "papier",
+     "at": "s130",
+     "text": "Raconte-moi !",
+     "pos": [
+      960,
+      580
+     ],
+     "size": 90,
+     "r": 0.7
+    }
+   ]
+  },
+  {
+   "start": "s130+2.4",
+   "type": "photo",
+   "src": "assets/p_terres.jpg",
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "centre": [
+    [
+     0.5,
+     0.6
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Vue satellite « Blue Marble » · NASA"
+    }
+   ]
+  }
+ ]
+}

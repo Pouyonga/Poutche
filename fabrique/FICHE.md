@@ -65,6 +65,7 @@ Options sur toutes les scènes : `"impact": true` (son grave à la transition), 
 - `stats` : `items`:[{`at`,`value`,`label`,`suffix`}], `y`
 - `barres` : `at`, `kicker`, `title`, `items`:[{`at`,`value`,`label`,`unit`,`color`}]
 - `tableau` : `at`, `kicker`, `title`, `colonnes`:[…], `lignes`:[{`at`,`cells`:[…],`fort`}] (4 lignes maximum ; `fort` = ligne en ambre)
+- `papier` : `at`, `text`, `pos`, `size`, `color`, `bg`, `r` (inclinaison) : étiquette en papier déchiré (CurioScope). À la racine : `fond_image` pour un fond en matière. Exemple : `curioscope/C15_gauche/monter.py`
 - `courbe` : `at`, `duree`, `kicker`, `title`, `unit`, `decimals`, `points`:[{`label`,`value`}] (se trace toute seule ; 3 points ou plus, sinon `barres`)
 - `repartition` : `at`, `kicker`, `title`, `unit`, `decimals`, `items`:[{`at`,`value`,`label`}] (« où vont tes 100 € » ; 4 parts maximum)
 - `citation` : `at`, `out`, `text` (\n pour aller à la ligne), `author`

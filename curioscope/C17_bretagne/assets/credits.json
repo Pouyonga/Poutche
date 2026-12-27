@@ -1,0 +1,34 @@
+{
+ "p_sat": {
+  "titre": "La Manche vue par satellite, 25 mars 2020",
+  "musee": "NASA"
+ },
+ "p_terres": {
+  "titre": "Vue satellite « Blue Marble »",
+  "musee": "NASA"
+ },
+ "p_titre": {
+  "titre": "Robert de Vaugondy, 1750",
+  "musee": "Boston Public Library (Leventhal)"
+ },
+ "p_irl1750": {
+  "titre": "Robert de Vaugondy, 1750",
+  "musee": "Boston Public Library (Leventhal)"
+ },
+ "p_piece": {
+  "titre": "Pièce d’or de Jacques Ier, 1619-1620",
+  "musee": "Cleveland Museum of Art, CC0"
+ },
+ "p_congo": {
+  "titre": "Le fleuve Congo entre les deux capitales, 2003",
+  "musee": "NASA"
+ },
+ "p_trois": {
+  "titre": "Vues de rue SDEF, 2021 et 2025",
+  "musee": "Panoramax / IGN, licence ouverte Etalab 2.0"
+ },
+ "p_llydaw": {
+  "titre": "Llanbradach, pays de Galles",
+  "musee": "Jaggery, Geograph, CC BY-SA 2.0"
+ }
+}
