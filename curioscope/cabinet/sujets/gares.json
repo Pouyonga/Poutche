@@ -1,0 +1,154 @@
+{
+ "cle": "gares",
+ "titre": "Pourquoi les gares françaises mentaient sur l'heure ?",
+ "miniature": "Fond : papier clair de carte de classe, avec en bas deux rails à l'encre qui filent vers la droite (un seul motif, discret). Sujet : une vraie photo d'horloge de gare ancienne, ronde, énorme, 55 % de la hauteur, au centre gauche. La part de cadran entre 12 et 1, soit exactement cinq minutes, est découpée : trou rouge vif à bord blanc. La part est posée à côté, un peu penchée, avec son ombre. Étiquette papier en haut à droite, encre noire, mot « CACHÉES » en rouge de texte, police Bricolage 800 : 5 MIN CACHÉES. Coin bas droit vide. Ce qu'on voit en premier : une horloge à qui il manque une part, comme une tarte. Une seule horloge, pour ne pas ressembler à la miniature « 9H / 9H » du 6 janvier. Pas de visage (exception à faire valider).",
+ "texte_miniature": "5 MIN CACHÉES",
+ "note_clic": "7/10 : l'horloge à qui il manque une part se lit en une seconde et « mentaient » accroche. Mais c'est au passé, personne ne se pose la question, et le sujet ne parle qu'à la France.",
+ "titres_ecartes": [
+  "Pourquoi les gares françaises affichaient une fausse heure ? (clair, mais moins vif que « mentaient »)",
+  "Pourquoi l'heure changeait en entrant dans une gare ?",
+  "Pourquoi les gares avaient deux heures différentes ? (trop proche d'une vidéo française de décembre)",
+  "Pourquoi les horloges des gares avaient 5 minutes de retard ? (donne la réponse et ressemble à une vidéo anglaise)",
+  "Pourquoi ton train partait toujours 5 minutes en retard, exprès ?",
+  "Pourquoi il était 7 h 57 dans la gare et 8 h 02 dehors ?",
+  "Pourquoi la France a caché l'heure anglaise dans une loi ?",
+  "Pourquoi les trains français roulaient à l'heure de Rouen ?",
+  "Pourquoi la France a menti sur l'heure jusqu'en 1911 ? (trop large)"
+ ],
+ "miniatures_ecartees": [
+  "Deux horloges, 8:02 dehors et 7:57 dedans, texte « LAQUELLE MENT ? » : trop proche de la miniature « 9H / 9H » de la vidéo Chine, et illisible en petit",
+  "Une porte de gare découpée dans le papier, jour dehors et nuit dedans : on pense au décalage horaire",
+  "Voyageur qui court, gravure ancienne, texte « TROP TARD ? » : on ne voit pas l'horloge",
+  "Une carte de France avec un trou rouge à Rouen, texte « L'HEURE DE ROUEN » : personne ne connaît, aucune gare visible"
+ ],
+ "intro": [
+  {
+   "t": "0:00-0:05",
+   "voix": "Dehors, il est huit heures deux. Tu passes la porte. Dedans : sept heures cinquante-sept.",
+   "image": "Caméra qui avance vers une gare ancienne (mention « reconstitution »). Horloge dehors : 8:02. On passe la porte. Horloge dedans : 7:57. Un tic, puis plus rien. À 0:04, la page du guide glisse déjà dans l'image."
+  },
+  {
+   "t": "0:05-0:11",
+   "voix": "Ce n'est pas une panne. Ce guide de 1907 l'explique : cinq minutes d'écart, exprès.",
+   "image": "Annuaire Marchal 1907, vraie page. Surligneur jaune sur « ils ont une avance de cinq minutes sur ceux placés à l'intérieur »."
+  },
+  {
+   "t": "0:11-0:14",
+   "voix": "Pourquoi les gares françaises mentaient sur l'heure ?",
+   "image": "La part de cinq minutes est découpée dans le cadran. Trou rouge."
+  },
+  {
+   "t": "0:14-0:21",
+   "voix": "Et ton train de huit heures ? Tu l'as raté, ou pas ? Décide maintenant.",
+   "image": "Un billet « 8 h 00 » au milieu, les deux horloges de chaque côté. Compte à rebours de 3 secondes, presque sans voix."
+  },
+  {
+   "t": "0:21-0:30",
+   "voix": "Et le jour où la France arrête, elle cache autre chose. Dans cette loi, il manque un mot. Tu vas le trouver.",
+   "image": "Texte de la loi du 9 mars 1911 sur papier. Un petit trou rouge s'ouvre dans la marge, après la dernière ligne (jamais sur un mot : le texte est complet)."
+  }
+ ],
+ "plan": [
+  {
+   "m": "0:30",
+   "texte": "Réponse au test. Tu n'as pas raté ton train. Le quai affiche 7 h 57 et le train part quand le quai dit 8 h, donc à 8 h 05 pour la ville. Preuve : le guide de 1907 dit que les cadrans de l'intérieur « marquent seuls l'heure exacte du départ des trains », et que l'horloge du dehors n'est là qu'« à titre de renseignement ». Donc le mensonge était imprimé. Relance : mais avant, c'était bien pire. Il y avait trois heures."
+  },
+  {
+   "m": "1:30",
+   "texte": "Avant le train, chaque ville a son midi. Carte : le soleil passe à Nice, puis Paris, puis Brest. Calcul montré à l'écran d'après les longitudes : quand il est midi à Paris, il est environ 12 h 20 à Nice et 11 h 33 à Brest. À cheval, personne ne s'en rend compte. En train, c'est la pagaille : à quelle heure part-on ?"
+  },
+  {
+   "m": "2:45",
+   "texte": "Les gares imposent Paris. Avant 1891, sur le même trottoir à Brest : 11 h 33 pour la ville, midi sur l'heure de la gare, 11 h 55 sur le quai. L'historien Lucien Baillaud écrit que le même train partait à « trois heures nominales différentes ». Jeu : le spectateur choisit la bonne en 5 secondes. Bonne réponse : le quai."
+  },
+  {
+   "m": "4:00",
+   "texte": "Pourquoi ce retard ? Une erreur d'horloger ? Non : l'écart est réglé, 3 minutes sur le réseau du Nord et 5 ailleurs, puis 5 partout en 1887. La raison donnée à l'époque est dans une phrase de l'ingénieur Nordling, reprise par Baillaud : « donner des jambes aux voyageurs attardés ». Dire franchement que nous n'avons pas trouvé le nom de celui qui a eu l'idée. Lien avec toi : le réveil avancé de cinq minutes, c'est la même ruse."
+  },
+  {
+   "m": "5:10",
+   "texte": "Retournement : le quai avait une adresse. Cinq minutes de moins que Paris, c'est 1 degré 15 minutes plus à l'ouest. On trace la ligne sur la carte : le méridien de Rouen. Même à Marseille ou à Lille, ton train roulait à l'heure de Rouen."
+  },
+  {
+   "m": "6:05",
+   "texte": "Le mensonge survit à la loi. Le 14 mars 1891, l'heure de Paris devient l'heure légale de tout le pays. Les villes s'alignent. Les trains, non : ils gardent leurs cinq minutes. En décembre 1896, à une conférence européenne, les chemins de fer belges proposent de passer le retard à 9 minutes. Pourquoi 9 ? Parce que la France tomberait presque pile sur l'heure anglaise. « Cela ne se fit pas », écrit Baillaud."
+  },
+  {
+   "m": "7:05",
+   "texte": "La loi qui ne dit pas tout. Une proposition existe depuis 1898, celle du député Boudenoot. Il faut attendre 1911. 9 mars, article unique : l'heure légale est celle de Paris, « retardée de neuf minutes vingt et une secondes ». Le spectateur a 5 secondes pour trouver ce qui manque. Le mot absent : Greenwich, près de Londres. C'est pourtant presque exactement son heure. Baillaud parle d'un « ralliement masqué »."
+  },
+  {
+   "m": "8:05",
+   "texte": "La nuit du 10 au 11 mars 1911. WOW : pour changer d'heure, on retarde les horloges du dehors de neuf minutes, mais celles du dedans de quatre seulement. 9 moins 4 égale 5 : l'écart disparaît en une nuit. Preuve : texte publié au Journal officiel, dans les informations, cité par Baillaud. La façade et le quai disent enfin la même chose."
+  },
+  {
+   "m": "9:00",
+   "texte": "Et aujourd'hui ? C'est l'inverse. Avant, la gare te donnait cinq minutes de plus. Aujourd'hui, SNCF Connect écrit que tu peux accéder au TGV INOUI « jusqu'à 2 minutes avant le départ ». On rejoue l'ouverture : 8 h 02, train de 8 h. Cette fois, il est parti. La part de cadran revient dans l'horloge, d'un coup sec. Phrase finale : « La gare mentait. Mais elle t'attendait. » Question à épingler : « Ta montre, tu la mets un peu en avance ? » Fin vers 9:35."
+  }
+ ],
+ "wow": "À 8:05, 16 secondes, musique coupée : deux grands cadrans côte à côte, minuit dehors et 23 h 55 dedans. Un compteur « -9 » et un compteur « -4 » descendent ; les aiguilles reculent d'une minute par seconde, un tic par minute. Celle du dedans s'arrête au bout de 4 tics, celle du dehors continue seule jusqu'à 9. Les deux affichent alors 23 h 51, et les deux anneaux jaunes n'en font plus qu'un. Codable en SVG avec deux rotations : -54 et -24 degrés. Les 21 secondes sont signalées en petit.",
+ "sources": [
+  {
+   "nom": "Annuaire Marchal des chemins de fer et des tramways, 1907, « Code du voyageur » (page scannée, lue à l'œil)",
+   "url": "https://ekeving.se/ext/F/Marchal_1907/1025.pdf",
+   "prouve": "Page 1025, relue à l'œil : dehors l'heure de Paris, cinq minutes d'avance sur le dedans, « qui marquent seuls l'heure exacte du départ des trains ». Page 1026 : « Aucun règlement n'impose » ces horloges aux Compagnies"
+  },
+  {
+   "nom": "Lucien Baillaud, « Les chemins de fer et l'heure légale », Revue d'histoire des chemins de fer, 2006",
+   "url": "https://journals.openedition.org/rhcf/416",
+   "prouve": "3 et 5 minutes, unification en 1887, Nordling, heure de Rouen, trois heures, proposition belge de décembre 1896, Boudenoot 1898, recul de 9 et 4 minutes, « ralliement masqué » (paragraphes 16, 17, 35 à 37, 40)"
+  },
+  {
+   "nom": "Texte de la loi et de l'arrêté du 9 mars 1911, transcription de la liste tz de l'IANA",
+   "url": "https://lists.iana.org/hyperkitty/list/tz@iana.org/message/JUDUVVBB6JUWQCTKQ56MYKZFTHY4UCPO/",
+   "prouve": "Article unique mot pour mot. La nuit du 10 au 11 mars vient d'un arrêté qui vise les bureaux de poste ; pour les gares, c'est le texte cité par Baillaud"
+  },
+  {
+   "nom": "Art Institute of Chicago, Monet, L'arrivée du train de Normandie, gare Saint-Lazare",
+   "url": "https://www.artic.edu/artworks/16571/arrival-of-the-normandy-train-gare-saint-lazare",
+   "prouve": "Image d'époque libre (CC0)"
+  },
+  {
+   "nom": "SNCF Connect, portes d'embarquement",
+   "url": "https://www.sncf-connect.com/aide/portes-embarquement",
+   "prouve": "« Vous pouvez accéder au TGV INOUI jusqu'à 2 minutes avant le départ »"
+  }
+ ],
+ "risques": [
+  "Le mot « mentaient » : le décalage était connu et imprimé dans les guides. Le dire dès la première minute pour rester honnête.",
+  "Le titre complet de la loi parle du « système universel des fuseaux horaires ». Dire que le mot Greenwich est absent, jamais que la loi cache tout.",
+  "Date : Herodote parle de la nuit du 18 au 19 mars 1911. L'arrêté des postes dit du 10 au 11 mars, et Baillaud fait cesser l'écart des gares le 11 mars. Suivre ces deux sources.",
+  "Ne pas dire que les horloges de France se sont arrêtées 9 minutes : la manière exacte du passage est discutée.",
+  "Brest et Nice : c'est notre calcul par la longitude, pas un relevé d'époque. L'afficher à l'écran.",
+  "Terrain moins vide que prévu : au moins cinq petites vidéos françaises en deux mois sur 1911 ou sur les deux heures des gares, toutes sous 100 vues. Signe d'une demande faible, ou de chaînes très petites.",
+  "Proche de la vidéo du 6 janvier sur l'heure en Chine : laisser au moins un mois entre les deux.",
+  "Peu d'images d'horloges de gare des deux côtés d'une porte : l'ouverture sera une reconstitution, à signaler."
+ ],
+ "notes": {
+  "clic": 20,
+  "demande": 7,
+  "retention": 18,
+  "originalite": 6,
+  "vie": 9,
+  "faisabilite": 7
+ },
+ "total": 67,
+ "demande": "À l'étranger, The Tim Traveller fait 336 435 vues en 1 an avec le même sujet (https://youtu.be/PELruSTO3qI, 395 000 abonnés) ; en français, rien ne le prouve : la vidéo la plus proche a 2 vues en 2 semaines (Dossier Pas Du Tout Normal) et SNCF 4 493 vues en 3 ans (https://youtu.be/Gv8Or2x-8iI). Relevé du 27 décembre 2026.",
+ "certitude": "pari : les faits sont prouvés, y compris l'horloge dehors et dedans, mais la demande en français ne l'est pas.",
+ "musique_son": "Un tic-tac régulier sert de rythme à toute la vidéo, s'arrête net à chaque passage de porte, avec une vraie ambiance de gare et de vapeur, puis un silence complet la nuit du 11 mars 1911.",
+ "critique": {
+  "depart": "0:18 dans la première version ; vers 1:30 dans la nouvelle",
+  "raison": "Titre et miniature : je m'arrête une seconde, je clique une fois sur trois. À Dakar, non. La première phrase avait trop de chiffres, et « qui avait décidé » promettait un coupable que la vidéo ne donne jamais. Le test « raté ou pas ? » me retient. Je risque de partir à 1:30, sur le cours des midis de chaque ville : le faire en 50 secondes, carte animée.",
+  "corrige": "Intro raccourcie, question du titre à 0:11, test placé avant 0:21. Promesse du coupable supprimée, car aucune source ne donne son nom. Le papier rouge ne cache plus un mot de la loi : le mot Greenwich n'y a jamais été. « Refusé » remplacé par « cela ne se fit pas ». Deuxième fausse piste inventée (faire payer) retirée. Page TGV INOUI, où les 2 minutes ne figurent pas, remplacée par SNCF Connect. Lien Gallica retiré des preuves (403). Note baissée de 70 à 67 : aucune demande prouvée en français."
+ },
+ "a_verifier": [
+  "Le Journal officiel du 9 mars 1911, page 1873 (horloges des gares), et le texte de la loi : à ouvrir sur Gallica depuis un navigateur (https://gallica.bnf.fr/ark:/12148/bpt6k2022333z/f2, 403 ici). Le plan wow repose dessus.",
+  "Date dans les gares : Herodote dit 18 au 19 mars, nos deux sources 10 au 11 mars.",
+  "Brest 11 h 33 et Nice 12 h 20 : notre calcul par la longitude (refait, juste). L'écrire à l'écran.",
+  "Les trois heures à Brest avant 1891 : notre application de la règle décrite par Baillaud, pas un relevé pris à Brest.",
+  "Rouen : Baillaud parle du méridien de Rouen. Ne pas dire que l'heure était calculée à Rouen.",
+  "Règle des 2 minutes du TGV : la relire la semaine du tournage, elle peut changer.",
+  "Photo libre d'une horloge de gare ancienne pour la miniature : aucune choisie. Miniature sans visage : accord du créateur.",
+  "Tableau de Monet : œuvre indiquée libre (CC0) par le musée, adresse vérifiée par son catalogue ; la page redirige."
+ ]
+}

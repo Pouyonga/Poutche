@@ -1,0 +1,210 @@
+{
+ "cle": "carte",
+ "titre": "Pourquoi l'ONU veut changer la carte de ton école ?",
+ "miniature": "Image faite : images/final/carte.jpg. Fond : carte de classe en papier, mer turquoise #17B3C1, plis, projection de Mercator (Natural Earth). À gauche, un énorme trou rouge vif en forme de Groenland, si grand qu'il sort du cadre en haut. Dedans, une petite pièce jaune : le Groenland à sa vraie taille (surface 16,4 fois plus petite que le trou, calculée). Une flèche jaune la relie à l'étiquette jaune « SA VRAIE TAILLE », en bas à gauche. À droite, l'Afrique entière en vert, pièce de papier posée sur la carte, à la même échelle que la petite pièce (14,0 fois sa surface, calculé). Contour de l'Afrique sans frontières internes. Aucun logo, aucun drapeau, aucun visage (exception à faire valider). Coin bas droit libre pour la durée.",
+ "texte_miniature": "SA VRAIE TAILLE",
+ "note_clic": "7,5/10 : la petite pièce dans le trou géant se comprend sans lire, et « ton école » parle à Lyon comme à Dakar. Mais l'actualité a presque quatre mois, et une partie du public connaît déjà l'erreur du Groenland.",
+ "titres_ecartes": [
+  "Pourquoi un seul pays a dit non à cette carte ?",
+  "Pourquoi la France change de carte du monde ?",
+  "Pourquoi le Groenland est géant sur ta carte ?",
+  "Pourquoi 164 pays ont voté pour une carte ?",
+  "Pourquoi la nouvelle carte du monde est fausse aussi ?",
+  "Pourquoi ta carte du monde vient d'un marin de 1569 ?",
+  "Pourquoi Madagascar paraît plus petite que la France ?",
+  "Pourquoi le Togo a fait voter le monde sur une carte ?",
+  "Pourquoi personne n'arrive à dessiner la vraie carte du monde ?"
+ ],
+ "miniatures_ecartees": [
+  "Main levée dans une salle de classe et « 164 CONTRE 1 » : fort, mais il faut lire le titre pour comprendre, et cela ressemble à une vidéo de politique.",
+  "L'Afrique arrachée de la carte, trop grande pour son trou : spectaculaire mais faux, car c'est le Nord qui est grossi, pas l'Afrique qui est rétrécie à l'équateur.",
+  "Madagascar posée sur la France, « LAQUELLE ? » : bon jeu, mais on perd le lien avec l'ONU.",
+  "Orange épluchée et aplatie, « IMPOSSIBLE » : jolie, mais on croit à une vidéo de cuisine ou de sciences."
+ ],
+ "intro": [
+  {
+   "t": "0:00-0:04",
+   "voix": "Sur cette carte d'école, le Groenland paraît aussi grand que l'Afrique.",
+   "image": "Carte de classe Mercator, déjà en mouvement. Le Groenland se découpe, se soulève et se pose à côté de l'Afrique. Dessous, un trou rouge : la même image que la miniature."
+  },
+  {
+   "t": "0:04-0:08",
+   "voix": "Regarde l'ONU : l'Afrique est environ quatorze fois plus vaste !",
+   "image": "Vraie capture, en français, d'ONU Info (news.un.org/fr). Surligneur sur « environ 14 fois plus vaste ». Première preuve avant 6 s."
+  },
+  {
+   "t": "0:08-0:11",
+   "voix": "Même l'Algérie bat le Groenland.",
+   "image": "La pièce glisse vers le sud, rétrécit et se pose à côté de l'Algérie, à la même échelle. Étiquette : « en surface ». 0,6 s de vide."
+  },
+  {
+   "t": "0:11-0:15",
+   "voix": "Alors, pourquoi l'ONU veut changer la carte de ton école ?",
+   "image": "Question en grand sur une vraie salle de classe. Début de la musique."
+  },
+  {
+   "t": "0:15-0:21",
+   "voix": "En septembre, cent soixante-quatre pays votent pour « corriger la carte ». Un seul dit non.",
+   "image": "Vraie capture : « 164 voix contre une ». À l'écran : 4 septembre 2026. Puis des papiers clairs et un seul rouge."
+  },
+  {
+   "t": "0:21-0:25",
+   "voix": "L'ancienne carte mentait ? Son auteur avait pourtant écrit dessus à quoi elle sert.",
+   "image": "Carte de Mercator de 1569 (domaine public). La caméra plonge vers le titre latin, encore flou."
+  },
+  {
+   "t": "0:25-0:30",
+   "voix": "Et la nouvelle carte ? Elle aussi déforme le monde, mais autrement.",
+   "image": "La carte Equal Earth se pose. La forme d'un pays s'écrase. Coupe avant la fin, 0,5 s de vide."
+  }
+ ],
+ "plan": [
+  {
+   "m": "0:30",
+   "texte": "L'accusée. Lou et Globi entrent après 0:45, déjà dans l'action : Globi tient la pièce du Groenland. On ouvre le procès d'une carte, pas une chasse à trois suspects. Le texte voté est A/80/L.104, « Corriger la carte ». On montre tout de suite la limite : il « encourage », il n'oblige personne et n'interdit pas l'ancienne carte."
+  },
+  {
+   "m": "1:10",
+   "texte": "Le premier choc. On fait glisser le Groenland du pôle vers l'Algérie : en surface, il passe d'environ 16 fois trop grand à 1,3 fois. Surfaces usuelles à l'écran : 2,17 millions de km² pour le Groenland, 2,38 pour l'Algérie, environ 30 pour l'Afrique. Sur Mercator, notre calcul donne même un Groenland un peu plus grand que l'Afrique (environ 6 %, étiquette « calcul CurioScope »)."
+  },
+  {
+   "m": "1:55",
+   "texte": "Le test du spectateur : « Madagascar ou la France métropolitaine, laquelle est la plus grande ? » Trois secondes de silence. Réponse : Madagascar. Sur Mercator, la France paraît pourtant environ 1,7 fois plus grande. Globi demande : « Donc la France triche ? » Non, elle est seulement plus loin de l'équateur."
+  },
+  {
+   "m": "2:45",
+   "texte": "La défense de Mercator. En 1569, à Duisbourg, il dessine pour les marins. On paye la promesse de l'intro : le titre latin dit « ad usum navigantium », pour l'usage des navigateurs. Démonstration : sur sa carte, garder le même cap donne une ligne droite. Sur les cartes à surfaces égales, la même route se courbe. Il n'a pas triché : on a sorti son outil du bateau."
+  },
+  {
+   "m": "3:50",
+   "texte": "L'expérience : on aplatit une peau d'orange. Elle se déchire, ou il faut l'étirer. La résolution le reconnaît elle-même : aucune projection ne peut représenter parfaitement la Terre sur un plan. Il faut donc choisir ce qu'on abîme : la taille, la forme, la distance ou la direction."
+  },
+  {
+   "m": "4:40",
+   "texte": "Boston, mars 2017. Les écoles publiques distribuent dans certaines classes la carte de Gall-Peters : bonnes surfaces, mais formes très étirées. Après la polémique, trois cartographes, Tom Patterson, Bernhard Jenny et Bojan Šavrič, cherchent mieux et publient Equal Earth en 2018. Huit ans plus tard, l'ONU la cite. Patterson réagit : « we never imagined this », ils n'avaient jamais imaginé cela."
+  },
+  {
+   "m": "5:35",
+   "texte": "Le retournement : c'est un pays d'environ 57 000 km², le Togo, qui porte le texte au nom des pays africains. Congrès de Lomé en décembre 2025, décision de l'Union africaine en février 2026, vote le 4 septembre. On surligne dans la liste des auteurs le Sénégal, la Côte d'Ivoire et la Guinée : ton pays y est peut-être. Le texte parle d'une « minimisation symbolique de l'Afrique » : l'image installée dans les têtes, pas seulement une erreur de dessin."
+  },
+  {
+   "m": "6:25",
+   "texte": "Qui a dit non, et pourquoi ? Les États-Unis. Ils parlent d'un « projet idéologique radical » et visent les mots « justice cognitive » et « réparation », qui sont vraiment dans le texte. On montre les deux, on ne juge pas. Six pays s'abstiennent : Estonie, Géorgie, Lituanie, Moldavie, Serbie, Ukraine. L'Ukraine donne une raison inattendue : certaines cartes publiées avec Equal Earth dessinent mal ses territoires occupés par la Russie. La taille et les frontières sont deux combats différents."
+  },
+  {
+   "m": "7:15",
+   "texte": "Et ton école ? ONU Info dit Mercator « omniprésente dans les écoles ». Euronews écrit que la plupart des planisphères des écoles françaises sont encore en Mercator. Puis la surprise, documents à l'écran : sur Eduscol, un planisphère du ministère pour le CP porte déjà la mention « Projection Equal Earth ». Son fichier a été créé fin juin 2026, plus de deux mois AVANT le vote. En sixième, la fiche officielle donne trois cartes à comparer : Lambert, Mercator et Peters. Et la diplomatie française quitte Mercator le jour du vote, pour encore une autre carte selon Euronews : Eckert IV."
+  },
+  {
+   "m": "8:15",
+   "texte": "La réponse, avec le déclic. L'ONU ne demande pas une carte parfaite, elle n'existe pas. Elle encourage deux choses : montrer les vraies tailles quand la taille compte, et apprendre à l'école ce que chaque carte cache. Retour au premier plan : la petite pièce du Groenland est posée dans son grand trou rouge. Cette fois, tu sais pourquoi elle ne le remplit pas."
+  },
+  {
+   "m": "8:55",
+   "texte": "Question du commentaire : « Quelle carte y avait-il au mur de ta classe : un Groenland géant, ou pas ? » Puis une phrase pour la vidéo suivante. Fin vers 9:10."
+  }
+ ],
+ "wow": "Le Groenland voyage, à 1:10 : on découpe sa forme réelle, on la fait tourner sur la sphère (d3.geoRotation) de 72° à 28° de latitude nord, et on la redessine en Mercator image par image pendant 4 s. Elle rétrécit toute seule, sans effet ajouté, puis se pose sur l'Algérie. Compteur à l'écran : « grossi 16 fois » puis « 1,3 fois » (surface). Tout vient de Natural Earth et du calcul.",
+ "sources": [
+  {
+   "nom": "ONU, texte A/80/L.104 en français, 4 août 2026 (5 pages, lu en entier)",
+   "url": "https://undocs.org/Home/Mobile?FinalSymbol=A%2F80%2FL.104&Language=F",
+   "prouve": "Relu en entier. « Encourage », enseignement critique des cartes à l'école (point 11), aucune projection parfaite, navigation non concernée, congrès de Lomé, décisions de l'Union africaine, auteurs dont Sénégal, Côte d'Ivoire et Guinée. C'est le projet : retrouver le numéro du texte final."
+  },
+  {
+   "nom": "ONU Info en français, 4 septembre 2026 (ouvert)",
+   "url": "https://news.un.org/fr/story/2026/09/1159416",
+   "prouve": "À montrer dans l'intro : « 164 voix contre une », « environ 14 fois plus vaste », Mercator « omniprésente dans les écoles », « projet idéologique radical », six abstentions."
+  },
+  {
+   "nom": "ONU, Bureau du conseiller spécial pour l'Afrique, 8 septembre 2026",
+   "url": "https://www.un.org/osaa/fr/node/899",
+   "prouve": "Même contenu, mais la page s'affiche en anglais : préférer ONU Info pour les captures."
+  },
+  {
+   "nom": "NPR, 4 septembre 2026",
+   "url": "https://www.npr.org/2026/09/04/nx-s1-5958611/africa-world-map-un-vote",
+   "prouve": "Vote non contraignant, les trois créateurs d'Equal Earth, réaction de Tom Patterson."
+  },
+  {
+   "nom": "Eduscol, planisphère élève CP",
+   "url": "https://eduscol.education.gouv.fr/sites/default/files/document/cp-th2-planisphere-eleve-127487.pdf",
+   "prouve": "Mention « Projection Equal Earth ». PDF créé le 29 juin 2026 ; date du fichier sur le serveur : 30 juin 2026."
+  },
+  {
+   "nom": "Eduscol, planisphère élève CE1",
+   "url": "https://eduscol.education.gouv.fr/sites/default/files/document/ce1-planisphere-eleve-nb-129316.pdf",
+   "prouve": "Même mention, PDF créé le 29 juin 2026. Mais le fichier du serveur est daté du 4 septembre 2026 : ne pas dire qu'il était en ligne avant."
+  },
+  {
+   "nom": "Eduscol, fiche cartographie cycles 2 et 3",
+   "url": "https://eduscol.education.gouv.fr/sites/default/files/document/fichehgcartoc2c32026-127502.pdf",
+   "prouve": "En sixième : planisphères Lambert, Mercator et Peters. Attention : pour le kit, la fiche écrit « planisphère projection Lambert »."
+  },
+  {
+   "nom": "France Diplomatie, 4 septembre 2026",
+   "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/cartographie-pourquoi-depasser-la-projection-de-mercator",
+   "prouve": "Le ministère des Affaires étrangères abandonne Mercator pour ses usages diplomatiques seulement."
+  },
+  {
+   "nom": "Euronews en français, 5 septembre 2026 (ouvert)",
+   "url": "https://fr.euronews.com/2026/09/05/paris-abandonne-la-projection-de-mercator-la-france-paraitra-desormais-plus-petite-sur-les",
+   "prouve": "Eckert IV ; « dans les établissements scolaires français, la plupart des planisphères sont encore en Mercator » (journaliste et un professeur de Rennes, pas une statistique)."
+  },
+  {
+   "nom": "WGBH, télévision publique de Boston, 21 mars 2017 (ouvert)",
+   "url": "https://www.wgbh.org/news/local/2017-03-21/bostons-public-schools-have-adopted-a-new-more-accurate-world-map",
+   "prouve": "Les classes de Boston reçoivent des cartes Gall-Peters."
+  },
+  {
+   "nom": "Wikipédia (anglais), Equal Earth projection",
+   "url": "https://en.wikipedia.org/wiki/Equal_Earth_projection",
+   "prouve": "Boston 2017 et naissance de la projection. Source secondaire : trouver l'article d'origine avant le tournage."
+  },
+  {
+   "nom": "Wikipédia (anglais), carte de Mercator de 1569",
+   "url": "https://en.wikipedia.org/wiki/Mercator_1569_world_map",
+   "prouve": "Titre latin complet, « ad usum navigantium ». Montrer la carte elle-même."
+  },
+  {
+   "nom": "Calcul du cabinet, Natural Earth 1:50 millions, d3-geo, 27 décembre 2026",
+   "url": "https://www.naturalearthdata.com/",
+   "prouve": "Recalculé par le vérificateur : Groenland grossi 16,4 fois, France métropolitaine 2,1, Madagascar 1,13, Algérie 1,30, Afrique 1,12. Afrique sur Groenland : 13,9 fois en vrai. Sur Mercator, le Groenland dépasse l'Afrique de 5,6 %."
+  }
+ ],
+ "risques": [
+  "Ne jamais dire « l'ONU a interdit » ou « ton école doit changer de carte » : c'est faux. Le dire à l'écran avant 1:10.",
+  "Toutes les écoles n'ont pas une carte de Mercator : dire « peut-être ».",
+  "Ne jamais dire que le Groenland « tient dans » l'Algérie : il est plus long qu'elle du nord au sud. On compare les surfaces, avec l'étiquette « en surface ».",
+  "Sujet politique : citer les deux camps, ne pas se moquer.",
+  "Concurrence d'actualité forte. Notre différence : les documents de l'école française et le Groenland qui voyage.",
+  "Frontières disputées : écrire « carte simplifiée »."
+ ],
+ "notes": {
+  "clic": 23,
+  "demande": 17,
+  "retention": 17,
+  "originalite": 5,
+  "vie": 7,
+  "faisabilite": 9
+ },
+ "demande": "World Maps Online, en anglais : 791 563 vues en 3 mois avec 64,4 k abonnés (https://youtu.be/nZB9tAUFbnw) ; en français, Radio-Canada : 290 359 vues (https://youtu.be/XbAbgxmqRpw) ; mais une vidéo longue française du même thème n'a fait que 10 562 vues (https://youtu.be/pmLADXAHPBM). Relevé le 27/12/2026.",
+ "certitude": "probable : l'intérêt pour le sujet est prouvé, mais surtout sur de grandes chaînes et à chaud ; rien ne garantit la même demande quatre mois après.",
+ "musique_son": "Tension légère façon procès, papier froissé à chaque découpe, vrai silence de 0,6 s quand le Groenland se pose sur l'Algérie, un seul clac net à la réponse.",
+ "total": 78,
+ "critique": {
+  "depart": "0:17 dans la première version ; vers 0:22 dans la version corrigée, si le titre latin est illisible sur téléphone",
+  "raison": "Oui, je clique : je connais cette carte. Mais la date et deux nombres dits en 6 secondes, ça sentait le journal télévisé. À Dakar, le long passage sur l'école française me perdait aussi. Et je connais peut-être déjà l'histoire du Groenland : il faut vite le « non » et le défaut de la nouvelle carte.",
+  "corrige": "Preuve de l'intro prise en français (ONU Info) au lieu de l'anglais. « Tient dans l'Algérie » retiré : vrai en surface, faux en forme. Date passée à l'écran. Afrique : environ 30 millions de km² au lieu de 29,4, écart sur Mercator 6 % au lieu de 8 %. « Quatrième carte » était un mauvais compte. Planisphère du CE1 retiré de l'argument « avant le vote ». Raison du vote américain complétée, Sénégal, Côte d'Ivoire et Guinée ajoutés, main retirée de la miniature. Total baissé de 81 à 78."
+ },
+ "a_verifier": [
+  "Numéro et texte final de la résolution adoptée (A/80/L.104 est le projet).",
+  "Vote de la France : aucune liste officielle lue. Ne pas dire « la France a voté oui ».",
+  "Date de mise en ligne des planisphères Eduscol. La fiche du ministère parle d'un planisphère « Lambert », alors que les PDF disent Equal Earth : garder une capture des deux.",
+  "Aucune statistique trouvée sur les cartes accrochées en classe, ni en France, ni au Sénégal, ni en Côte d'Ivoire.",
+  "Lien entre Boston et Equal Earth : lu sur Wikipédia et dans un résumé de recherche d'un article d'Esri, dont la page est bloquée (403).",
+  "Surfaces de l'Algérie, du Groenland et de Madagascar : lues sur Wikipédia, à doubler avec une source officielle.",
+  "Traduction du titre latin de 1569 et lisibilité du scan ; droits du scan choisi.",
+  "Eckert IV : donné par Euronews, pas écrit sur la page du ministère."
+ ]
+}

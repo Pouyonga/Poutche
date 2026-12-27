@@ -1,0 +1,193 @@
+{
+ "cle": "midway",
+ "titre": "Pourquoi cette île de 40 habitants est le plan B de 44 000 vols ?",
+ "miniature": "Fond : vraie photo lumineuse de la piste de Midway, l'océan derrière. Piste à demander d'abord aux photos de Forest et Kim Starr, publiées en CC BY et reprises par AeroCorner (albatros au bord de la piste ; Boeing 737 sur la piste en 2008) : licence à lire sur la page d'origine. Ce qu'on voit en premier : un énorme trou rouge #FF3D1F en forme d'avion de ligne vu du dessus, découpé dans la piste, bord blanc de 9 px, environ 40 % de l'image. Deuxième élément : un vrai albatros détouré, bord blanc, posé au bord du trou, à gauche. Étiquette papier #FFF9EA penchée de 2 degrés, en haut à gauche, texte encre #0E1B3D, le « 0 » en rouge #D92A0F. Pas de globe, pas de cercle pointillé, pas de flèche : déjà pris par les concurrents. Coin bas droit libre pour la durée.",
+ "texte_miniature": "0 VOL RÉGULIER",
+ "note_clic": "6,5/10 : « 0 vol » contre « 44 000 vols », la contradiction se lit en une seconde. Mais l'île est inconnue en France et à Dakar, et rien ne dit au spectateur que cela le concerne.",
+ "titres_ecartes": [
+  "Pourquoi les avions ont besoin d'une piste où presque personne n'atterrit ? (écarté : c'est presque la traduction du titre de Manicule)",
+  "Pourquoi des milliers de vols comptent sur cette île perdue ? (écarté : trop proche d'un titre déjà en français)",
+  "Pourquoi cette piste vide vaut 100 millions de dollars ?",
+  "Pourquoi cet aéroport sans passagers ne doit pas fermer ?",
+  "Pourquoi 294 passagers se sont réveillés chez les albatros ?",
+  "Pourquoi cet avion a attendu la nuit pour quitter cette île ?",
+  "L'aéroport qui ne sert à rien… sauf le pire jour de ta vie",
+  "Que se passe-t-il si cette île du Pacifique ferme sa piste ?",
+  "Pourquoi tes pilotes espèrent ne jamais voir cette île ?",
+  "Un moteur lâche au milieu du Pacifique : où se pose ton avion ? (écarté : le meilleur clic, mais c'est déjà l'ouverture de la vidéo Pacifique du 13 janvier)"
+ ],
+ "miniatures_ecartees": [
+  "Carte du Pacifique en papier, la pièce de Midway arrachée, un trajet d'avion qui s'arrête au bord du trou, « ET SANS ELLE ? » : clair, mais trop proche des miniatures concurrentes « What if it disappears? ».",
+  "Gros plan d'un vrai albatros sur le bitume, avion flou derrière, « IL A LA PRIORITÉ » : drôle, mais on croit à une vidéo d'animaux.",
+  "Vraie photo du hangar abandonné de Midway, « 40 HABITANTS » : belle ambiance, mais répète le titre et n'explique pas l'avion.",
+  "Une roue de secours posée sur l'océan, « LA PIÈCE CACHÉE » : idée juste, mais image abstraite, pas une vraie photo du lieu."
+ ],
+ "intro": [
+  {
+   "t": "0:00-0:05",
+   "voix": "Juin deux mille onze. Un Boeing 747 vole au-dessus du Pacifique. Son pare-brise vient de se fissurer.",
+   "image": "Capture de la page officielle du refuge (17 juin 2011) dès 0:02, « major crack » surligné avant 0:05. Vent fort, trajet Honolulu vers Osaka coupé net."
+  },
+  {
+   "t": "0:05-0:10",
+   "voix": "Trois cent soixante-dix-huit personnes à bord. Et il se pose… ici.",
+   "image": "« 359 passengers and 19 crew members » surlignés, puis coupe franche : la piste de Midway vue du ciel, l'océan tout autour."
+  },
+  {
+   "t": "0:10-0:15",
+   "voix": "Pourquoi cette île de quarante habitants est le plan B de quarante-quatre mille vols par an ?",
+   "image": "Carte papier. 40 points sur l'île, puis des fils jaunes traversent l'océan. Étiquette lisible : « 44 000 vols par an, estimation de la compagnie United ». Silence de 0,6 s."
+  },
+  {
+   "t": "0:15-0:22",
+   "voix": "Car presque personne ne s'y pose. L'administration américaine compte au moins onze avions déroutés, entre 2003 et 2021.",
+   "image": "Capture du Federal Register, 24 juillet 2026, « at least eleven commercial and military aircraft diversions » entourée. Onze petits avions de papier, un par un."
+  },
+  {
+   "t": "0:22-0:30",
+   "voix": "Et nos passagers ? Ils repartent à cinq heures du matin, juste avant le jour. Car au lever du soleil, sur cette île, tout change.",
+   "image": "Piste de nuit, une seule lumière. Une ombre passe devant l'objectif. Coupe avant de comprendre."
+  }
+ ],
+ "plan": [
+  {
+   "m": "0:30",
+   "texte": "Où est-on ? Midway est à environ 2 100 km de Honolulu. Une piste de 7 800 pieds, soit près de 2 400 m. Une quarantaine d'habitants : équipe du refuge, contractuels, bénévoles. Plus aucun vol commercial régulier depuis 2002. Lou et Globi passent 3 s après 0:45, sans se présenter."
+  },
+  {
+   "m": "1:15",
+   "texte": "Wow n° 1 : trois millions d'oiseaux contre quarante humains. On montre 40 points, puis l'écran se remplit : un point pour 1 000 oiseaux. Le nom hawaïen de l'île, Pihemanu, veut dire « le vacarme des oiseaux ». Boucle ouverte à payer plus tard : pourquoi partir avant le soleil ?"
+  },
+  {
+   "m": "2:00",
+   "texte": "Voyage dans le temps, pas trois suspects. En 1935, la Pan American fait de Midway une escale pour ses hydravions ; un hôtel de 45 chambres y arrive en pièces détachées en 1936, et les passagers y dorment. Puis la guerre, puis une base qui loge souvent plus de 5 000 personnes. En 1996, l'île passe au service de la faune. Les avions ont appris à traverser sans s'arrêter. Question : pourquoi garder la piste ?"
+  },
+  {
+   "m": "3:10",
+   "texte": "Le 6 janvier 2004, très tôt le matin : un Boeing 777 vole de Tokyo vers Houston avec 294 personnes. Problème de pression d'huile sur un moteur. Il se pose à Midway, aucun blessé. En attendant la pièce et les mécaniciens, on propose aux passagers volontaires une visite guidée de l'île. Rappel en 15 s seulement : un bimoteur doit garder un aéroport à portée (déjà expliqué dans la vidéo Pacifique, ne pas refaire la leçon)."
+  },
+  {
+   "m": "4:20",
+   "texte": "Paiement de la première boucle : retour au 747 de 2011. Il s'est posé vers 17 h 40, de jour, et a percuté deux oiseaux ; l'un a abîmé un volet. Les passagers restent à bord jusqu'à l'arrivée d'un deuxième 747, venu du Japon. Ils changent d'avion en pleine nuit et repartent vers 5 h, juste avant que les albatros se mettent à voler. En 2004, le journal d'Honolulu le disait déjà : de jour, un oiseau aspiré peut arrêter un moteur."
+  },
+  {
+   "m": "5:15",
+   "texte": "L'expérience, wow n° 2 : on éteint Midway sur la carte. Surprise : à trois heures de vol, presque rien ne change ! Wake et l'Alaska couvrent encore presque tout. Alors, île inutile ? Globi : « Donc on peut la fermer ? » Silence. Dire tout de suite : c'est notre calcul, et Midway est un plan B parmi d'autres."
+  },
+  {
+   "m": "6:10",
+   "texte": "Le renversement : on rallume Midway et on éteint les deux pistes d'Alaska, comme lors d'un nuage de cendres. Le trou grandit un peu. Puis on éteint aussi Midway : il double d'un coup. Voilà son vrai métier : le plan B quand les autres plans B sont fermés. La preuve : dans sa lettre, United décrit un cas voisin. Aléoutiennes et nord du Japon fermés, Wake inutilisable : sans Midway, 45 à 60 minutes de vol en plus."
+  },
+  {
+   "m": "7:15",
+   "texte": "Le quotidien : qui compte dessus ? Japan Airlines dit la choisir pour tous ses vols vers Hawaï. Zipair, compagnie japonaise à bas prix, pour environ 90 % de ses vols aller vers la côte ouest américaine. Et le futur Sydney-Londres de Qantas, prévu en octobre 2027 : si Midway ET Wake sont fermées, environ 20 minutes de plus, 2 200 kg de carburant en plus, et jusqu'à 22 passagers laissés au sol certains jours. Toujours dire « selon la compagnie »."
+  },
+  {
+   "m": "8:10",
+   "texte": "Le problème : la piste s'abîme. Budget actuel : 2,5 millions plus 2,6 millions de dollars par an. Travaux : plus de 100 millions. Calcul de CurioScope, montré à l'écran : 100 millions divisés par 44 000 vols pendant 20 ans, environ 114 dollars par vol. Avec 250 passagers (hypothèse) : moins de 50 centimes de dollar chacun. Et toi, tu paierais ?"
+  },
+  {
+   "m": "9:00",
+   "texte": "La réponse : une piste peut être utile parce qu'elle attend. Comme un extincteur. Retour à la première image, le trou en forme d'avion. Cette fois, un avion y passe… et continue sa route. Le trou reste vide : c'est la bonne nouvelle. Dire que la décision américaine n'est pas encore connue, à revérifier le jour de l'enregistrement."
+  },
+  {
+   "m": "9:35",
+   "texte": "Question : tu préfères un billet un peu plus cher avec Midway, ou un peu moins cher sans elle ? Puis une phrase isolée vers la vidéo du Pacifique, déjà en ligne. Écran de fin de 10 s, droite libre."
+  }
+ ],
+ "wow": "L'interrupteur (5:15 à 6:40). Carte Natural Earth en papier, un disque de 2 222 km autour de chaque piste (3 h à 740 km/h, hypothèse affichée), zone de 10 à 55 degrés nord. Recalculé par le vérificateur avec une autre liste de 18 pistes : rien d'éteint, 1,36 million de km² hors de portée ; sans Midway, 1,38 ; sans Shemya ni Cold Bay, 2,03 ; sans les trois, 4,36. Le premier calcul donnait 1,44, 1,46, 2,12 et 4,44 : même histoire, le trou double. À la voix, dire « il double », jamais le chiffre exact. Attention : avec un rayon plus large de 15 %, éteindre l'Alaska seule ne change plus rien et le trou triple à la fin. Code : rendus/calcul_jumeau/verif_trou_midway.py.",
+ "sources": [
+  {
+   "nom": "FAA, demande de commentaires sur Midway, Federal Register, 24 juillet 2026",
+   "url": "https://public-inspection.federalregister.gov/2026-14974.pdf",
+   "prouve": "Au moins 11 déroutements de 2003 à 2021, dizaines de milliers de vols par an qui la prévoient, budgets, plus de 100 millions de dollars de travaux, autres pistes de secours. Lu en entier."
+  },
+  {
+   "nom": "AeroCorner, 29 septembre 2026",
+   "url": "https://aerocorner.com/news/midway-atoll-airport-faa-etops-airline-comments/",
+   "prouve": "Résume les lettres : United (44 000 vols, estimation ; 45 à 60 minutes si Aléoutiennes, nord du Japon et Wake sont inutilisables), Qantas (20 minutes, 2 200 kg, 22 passagers si Midway et Wake sont fermées), Zipair (90 % des vols aller). Aucun vol commercial régulier depuis 2002. Lu."
+  },
+  {
+   "nom": "ABC / Good Morning America, 1er octobre 2026",
+   "url": "https://www.goodmorningamerica.com/news/story/flyers-worldwide-higher-prices-remote-airport-closed-136924514",
+   "prouve": "Confirme les 44 000 vols (estimation donnée par United) et environ 40 habitants."
+  },
+  {
+   "nom": "Service américain de la faune, 17 juin 2011",
+   "url": "https://www.fws.gov/story/2011-06/delta-airlines-747-lands-midway-atoll-national-wildlife-refuge",
+   "prouve": "Le 747 : pare-brise fissuré, 359 passagers et 19 membres d'équipage, deux oiseaux touchés, départ de nuit."
+  },
+  {
+   "nom": "The Honolulu Advertiser, janvier 2004",
+   "url": "https://the.honoluluadvertiser.com/article/2004/Jan/06/br/br04p.html",
+   "prouve": "Publié le mardi 6 janvier 2004 à 12 h 24, « early today » : la date est donc le 6. Le 777 avec 294 personnes, la visite guidée, le danger des oiseaux en journée. Lu."
+  },
+  {
+   "nom": "Service américain de la faune, Midway méconnue",
+   "url": "https://www.fws.gov/story/midway-atoll-you-might-not-know",
+   "prouve": "Environ 40 personnes, 3 millions d'oiseaux, Pihemanu, plus de 5 000 habitants à l'époque militaire, passage à la faune en 1996."
+  },
+  {
+   "nom": "AVweb, 30 septembre 2026",
+   "url": "https://avweb.com/aviation-news/midway-atoll-airport-etops-faa-airlines/",
+   "prouve": "Pas de décision annoncée au 30 septembre, commentaires clos le 22 septembre. La FAA ne propose pas de fermer l'île."
+  },
+  {
+   "nom": "Wikipédia (anglais), Henderson Field",
+   "url": "https://en.wikipedia.org/wiki/Henderson_Field_(Midway_Atoll)",
+   "prouve": "Liste des déroutements et passé Pan Am, comme piste de recherche seulement. Sa date du 7 janvier 2004 est contredite par le journal du 6. Son heure de 3 h 10 n'est pas confirmée ailleurs : ne pas la dire."
+  },
+  {
+   "nom": "Service des parcs nationaux américains, Pan American dans le Pacifique",
+   "url": "https://www.nps.gov/articles/000/pan-american-airways-on-the-wwii-home-front-in-the-pacific.htm",
+   "prouve": "Escale de Midway, hôtel préfabriqué de 45 chambres expédié en janvier 1936, premiers passagers en octobre 1936. Lu."
+  },
+  {
+   "nom": "Jalopnik, automne 2026",
+   "url": "https://jalopnik.com/2275860/midway-atoll-remote-airport-at-risk-of-closing",
+   "prouve": "Japan Airlines a écrit à la FAA que tous ses vols vers Hawaï choisissent Midway. Lu dans la presse, pas dans la lettre."
+  },
+  {
+   "nom": "FAA, prolongation des commentaires jusqu'au 22 septembre 2026",
+   "url": "https://public-inspection.federalregister.gov/2026-18010.pdf",
+   "prouve": "Le calendrier officiel. Lu."
+  }
+ ],
+ "risques": [
+  "Le titre donné au départ copiait presque « Why Airlines Need a Runway Almost Nobody Lands On » (Manicule) : changé.",
+  "Correction : la vidéo de Xplain It Simple n'est PAS française. Son vrai titre est « Why Thousands of Flights Depend on This TINY Island With Almost NO People », traduit par YouTube. Nous n'avons trouvé aucune vidéo française sur ce sujet, mais notre titre raconte la même contradiction : garder nos chiffres et « plan B », ne pas s'en rapprocher.",
+  "44 000 est une estimation de United, qui veut garder la piste. Le dire à la voix.",
+  "Midway fait partie du plan de secours de ces vols, elle n'en est pas le seul. Le dire à 5:15.",
+  "Trop proche de la vidéo Pacifique si elle sort juste après : attendre au moins 3 semaines.",
+  "La FAA peut décider avant la sortie : revérifier la veille.",
+  "Le calcul des 114 dollars et le disque de 3 h sont de nous : hypothèses à afficher.",
+  "Doublon avec notre vidéo du 13 janvier : elle ouvre déjà sur un moteur en panne au-dessus du Pacifique et explique la règle des bimoteurs. Ne pas montrer une deuxième fois la même leçon."
+ ],
+ "notes": {
+  "clic": 20,
+  "demande": 13,
+  "retention": 15,
+  "originalite": 7,
+  "vie": 6,
+  "faisabilite": 8
+ },
+ "total": 69,
+ "demande": "The Jet Guy, 826 abonnés : 978 903 vues en 1 mois (https://youtu.be/r3p6YXDMLd4). Manicule : 80 704 (https://youtu.be/8ZRGEEoGcM4). Xplain It Simple, 210 abonnés : 11 091 en 3 semaines (https://youtu.be/aRzBKkzGLGU). Les trois sont en anglais. Relevé du 27 décembre 2026.",
+ "certitude": "probable en anglais, pari en français : aucune vidéo française trouvée, donc aucune preuve de demande ici, et l'actualité refroidit depuis septembre.",
+ "musique_son": "Vent et vrais cris d'oiseaux dès la première image, sans musique avant 0:16, puis nappe tendue ; à 5:15, un clic d'interrupteur par piste éteinte et silence complet de 1 s quand le trou double.",
+ "critique": {
+  "depart": "0:12 dans l'ancienne version ; probablement 5:15 dans la nouvelle",
+  "raison": "Ancienne : deux documents et trois nombres avant de voir un seul être humain en danger. Je suis à Dakar, je ne vais jamais à Osaka, je pars. Nouvelle : je reste pour savoir pourquoi ils partent avant le jour ; une fois les oiseaux expliqués (4:20), le risque revient à la carte.",
+  "corrige": "Ouverture sur le 747 et ses 378 personnes, question à 0:10, document officiel après. Miniature « 0 VOL RÉGULIER » qui contredit le titre. Corrigés : le 6 janvier 2004 et non le 7, l'heure de 3 h 10 retirée, « au moins » onze et militaires compris, l'hôtel de 1936 et non 1935, le cas décrit par United, qui n'est pas l'Alaska seule, et la nationalité de la vidéo concurrente."
+ },
+ "a_verifier": [
+  "Décision de la FAA : rien trouvé au 27 décembre 2026. Revérifier la veille de l'enregistrement et de la sortie.",
+  "Lettres de United (FAA-2026-8185-0042), Qantas (0039), Zipair (0016) : regulations.gov nous a refusés (403). Les lire et les montrer à l'écran, sinon citer la presse.",
+  "AeroCorner écrit que United estime les travaux à environ 0,63 dollar « par vol » sur 20 ans. Notre calcul donne 114 dollars par vol. L'article parle peut-être d'un prix par passager : lire la lettre avant de montrer notre calcul.",
+  "Japan Airlines, « tous les vols vers Hawaï » : une seule source de presse, un autre site dit « presque tous ».",
+  "Aucune photo du 747 à Midway trouvée. La page officielle dit « photos et vidéos sur demande ».",
+  "Photos de Forest et Kim Starr : ouvrir la page d'origine et noter la licence exacte.",
+  "Liste réelle des pistes de secours autorisées pour la carte. La FAA cite Wake, Shemya et Majuro, pas Cold Bay.",
+  "Nombre d'habitants : « environ 40 » selon le service de la faune et ABC ; il était plus élevé en 2011. Dire « aujourd'hui »."
+ ]
+}

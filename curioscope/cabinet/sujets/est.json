@@ -1,0 +1,179 @@
+{
+ "cle": "est",
+ "titre": "Riches à l'ouest, pauvres à l'est : pourquoi si souvent ?",
+ "miniature": "Fond : plan de ville imaginaire en papier clair, vu de dessus, avec une rivière et des rues, plis visibles. Le tiers gauche reste turquoise et net. Sujet : une vraie cheminée d'usine en brique, photographiée, énorme (les trois quarts de la hauteur), posée au centre en découpage ; sa vraie fumée noire part vers la droite et couvre toute cette moitié. Au milieu de la fumée, un quartier manque : trou rouge vif. Étiquette blanche en haut à gauche, encre noire, police Bricolage : PAS UN HASARD. Coin bas droit libre. Pas de petites lettres O et E : illisibles sur téléphone, le titre donne déjà les côtés. Ce qu'on voit en premier : une fumée noire qui avale la moitié d'une ville claire. Aucun habitant montré, aucune vraie ville nommée. Pas de visage (exception à valider).",
+ "texte_miniature": "PAS UN HASARD",
+ "note_clic": "7/10 : contraste visible en petit et titre qui touche chacun chez lui, mais la fumée souffle une partie de la réponse, et ce titre arrive après deux vidéos françaises sur la même question.",
+ "titres_ecartes": [
+  "Pourquoi les quartiers pauvres sont souvent à l'est des villes ? (trop proche du titre anglais existant)",
+  "Pourquoi les beaux quartiers sont souvent à l'ouest ? (trop proche du titre du Point)",
+  "Pourquoi ton quartier a été choisi il y a 150 ans ?",
+  "Le coupable invisible qui a séparé riches et pauvres",
+  "Pourquoi un papillon noir explique le prix de ton quartier ?",
+  "Pourquoi l'est coûte souvent moins cher que l'ouest ?",
+  "Pourquoi les usines ont disparu, mais pas les quartiers pauvres ?",
+  "Est ou ouest : pourquoi ta ville a choisi son côté riche ?",
+  "Pourquoi Londres et Paris ont le même côté riche ?",
+  "Riches à l'ouest, pauvres à l'est : pourquoi tant de villes ? (60 signes, coupé sur téléphone)"
+ ],
+ "miniatures_ecartees": [
+  "Boussole géante avec un E rouge arraché, texte « LE MAUVAIS CÔTÉ » : phrase blessante pour les habitants",
+  "Deux façades réelles, une belle et une abîmée, texte « MÊME VILLE » : déjà vu partout et stigmatisant",
+  "Papillon noir sur un mur de brique, texte « LUI, IL SAIT » : très curieux, mais aucun lien visible avec le titre",
+  "Carte de Paris coupée en deux, 16 contre 20, texte « LA FAUTE À QUI ? » : ferait croire que l'étude porte sur Paris"
+ ],
+ "intro": [
+  {
+   "t": "0:00-0:05",
+   "voix": "À Paris, les trois arrondissements les plus pauvres sont au nord et à l'est.",
+   "image": "Dès 0:01, vraie capture de l'Insee (données 2021) ; la ligne « 18e, 19e et 20e, entre 20 % et 30 % » est surlignée."
+  },
+  {
+   "t": "0:05-0:10",
+   "voix": "En Angleterre, même histoire : dans les anciennes villes d'usines, l'est est souvent plus pauvre.",
+   "image": "À 0:06, vraie capture de l'étude ; la première phrase du résumé est surlignée."
+  },
+  {
+   "t": "0:10-0:14",
+   "voix": "Riches à l'ouest, pauvres à l'est : pourquoi si souvent ?",
+   "image": "Question en étiquette sur le plan papier. Demi-seconde de silence."
+  },
+  {
+   "t": "0:14-0:18",
+   "voix": "Le coupable, tu l'as peut-être senti ce matin… sans le voir.",
+   "image": "Rue d'aujourd'hui, un trou rouge dans le ciel ; rien ne le remplit."
+  },
+  {
+   "t": "0:18-0:24",
+   "voix": "Notre témoin : un papillon. Presque toujours clair… puis, en cinquante ans, surtout noir !",
+   "image": "Papillon clair sur une écorce claire, puis papillon noir sur une écorce noircie. Coupe sèche. Étiquette « deux formes de la même espèce »."
+  },
+  {
+   "t": "0:24-0:30",
+   "voix": "Un homme l'avait deviné dès mille six cent soixante-deux. On ouvre son livre à la fin.",
+   "image": "Vieux livre fermé, daté 1662 ; une main de papier commence à l'ouvrir, coupe."
+  }
+ ],
+ "plan": [
+  {
+   "m": "0:30",
+   "texte": "Vérifier avant d'expliquer. Paris, Insee 2021 : moins de 10 % de pauvreté dans le 7e, de 20 à 30 % dans les 18e, 19e et 20e. L'honnêteté tout de suite : le 16e, à l'ouest, et le 12e, à l'est, sont dans la même classe, de 10 à 20 %. La carte penche, elle n'est pas coupée au couteau. Puis le contre-exemple : à Marseille, l'Insee décrit une population plus pauvre au nord et plus aisée au sud (données 2012). Donc « souvent », jamais « toujours ». Test : « prends le plan de ta ville et montre le côté cher du doigt »."
+  },
+  {
+   "m": "1:25",
+   "texte": "Première piste : les rois et les nobles. À Paris, au début du 18e siècle, un rapport de la Ville montre les nouveaux riches qui préfèrent l'ouest : Saint-Honoré, le Roule, Saint-Germain. C'est vrai, et c'est avant les grandes usines. Mais une mode parisienne n'explique pas Manchester. La pièce couronne n'entre qu'à moitié dans le trou."
+  },
+  {
+   "m": "2:20",
+   "texte": "Des détectives comptent les cheminées. Trois économistes ouvrent les cartes anglaises de 1880 à 1900. Les cartographes y notaient les cheminées d'usine. Ils en retrouvent plus de 5 000, dans 70 grandes villes, puis un ordinateur calcule où tombait la fumée. MOMENT FORT, première partie : les points s'allument un par un."
+  },
+  {
+   "m": "3:20",
+   "texte": "Le témoin aux ailes. La phalène du bouleau était surtout claire. La suie noircit les arbres, la forme noire, très rare, est remarquée dans le nord industriel vers 1848 et domine à la fin du siècle. Les chercheurs s'en servent pour contrôler leur carte : environ 60 points d'écart de papillons noirs entre les lieux les moins et les plus pollués. Le papillon confirme la fumée, pas la pauvreté : le dire."
+  },
+  {
+   "m": "4:20",
+   "texte": "Le vrai coupable : le vent. Silence, puis un mot. En Angleterre, il souffle surtout de l'ouest et du sud-ouest. À Manchester, un rapport de 1915 pèse la saleté tombée du ciel : 30,59 grammes par mètre carré à l'hôpital d'Ancoats, contre 6,25 à Bowdon, soit presque 5 fois plus. Qui peut payer s'éloigne ; qui ne peut pas reste sous la fumée, près de l'usine."
+  },
+  {
+   "m": "5:20",
+   "texte": "La preuve inverse. Et si les usines avaient simplement été mises près des pauvres ? Les chercheurs comparent des quartiers à la même distance d'une cheminée, des deux côtés du vent. En 1817, avant le grand essor du charbon, aucun excès de pauvreté sous le vent. En 1881, il est là. Et ils refont le calcul avec les rivières et les canaux, qui, eux, n'ont pas choisi leurs voisins. Rappel de la promesse : « Et notre homme de 1662 ? Patience, son livre arrive. »"
+  },
+  {
+   "m": "6:15",
+   "texte": "Mais la fumée est partie ! Le smog de Londres de 1952 fait environ 4 000 morts selon l'étude, deux lois suivent en 1956 et 1968, le charbon s'effondre. Pourtant, en 2011, le dessin reste. MOMENT FORT, deuxième partie : on éteint les cheminées, le ciel s'éclaircit, les cases les plus noires restent. Les cases moyennes, elles, s'éclaircissent un peu : l'étude le voit aussi, il faut le montrer. Raison : on déménage peu, et les familles aisées suivent les familles aisées."
+  },
+  {
+   "m": "7:10",
+   "texte": "Combien, exactement ? Entre un quartier très pollué et un quartier très propre d'une ville comme Manchester, l'étude associe un écart de prix des logements d'environ 40 % (ventes de 2000 à 2011). Mais l'ancienne pollution explique au plus 20 % de la séparation des quartiers en 2011. 100 points à l'écran, 20 noirs. Le reste : transports, logement social, histoire locale, travail. Le vent n'écrit pas ton destin."
+  },
+  {
+   "m": "8:00",
+   "texte": "Et chez nous ? À Paris, le vent vient surtout de l'ouest, dans 70 % des cas selon la Ville. L'explication est donc plausible, mais cette étude ne porte pas sur Paris, et l'ouest attirait déjà les nobles. Dakar, Abidjan, Marseille : autre vent, autre mer, autre histoire. Méthode en 3 questions : d'où vient le vent, où étaient les usines, qui habitait là avant ?"
+  },
+  {
+   "m": "8:50",
+   "texte": "Le livre promis dès l'intro. William Petty écrit que les palais de Londres iront vers l'ouest, car le vent en vient près des trois quarts de l'année et les protège des fumées et des puanteurs. Il l'avait écrit plus de 350 ans avant cette étude. Vraie page du livre, phrase surlignée. Il parie même que, dans 500 ans, le palais du roi sera près de Chelsea. Rendez-vous en 2162 ! En attendant, on montre Buckingham et Chelsea sur la carte et on laisse juger."
+  },
+  {
+   "m": "9:35",
+   "texte": "La réponse et la fin. Le vent n'a pas créé la pauvreté ; il a aidé à décider où elle s'installe, et la ville s'en souvient. La pièce en forme de courant d'air entre dans le trou. Même rue que celle de 0:14, avec un cercle jaune sur une vieille cheminée ; le vent fait bouger un linge. Question à épingler : « Chez toi, le côté cher, c'est l'ouest, l'est, ou autre chose ? » Fin vers 9:55."
+  }
+ ],
+ "wow": "De 2:50 à 3:10 puis à 6:40, la ville qui se souvient. Une ville simplifiée en papier : des centaines de points rouges s'allument (les cheminées), des milliers de particules noires partent vers le nord-est et noircissent les cases une par une. Plus tard, on éteint tout : la fumée disparaît en 2 secondes, les cases sombres restent. Codable en canvas dans Playwright : particules, vent réglable, chaque case garde la somme reçue. Étiquette obligatoire : « ville simplifiée ». Une seule phrase de voix : « La fumée est partie. Le dessin est resté. »",
+ "sources": [
+  {
+   "nom": "Heblich, Trew et Zylberberg, East-Side Story, Journal of Political Economy, 2021, texte complet",
+   "url": "https://eprints.gla.ac.uk/223823/1/223823.pdf",
+   "prouve": "Relu. Plus de 5 000 cheminées, 70 grandes agglomérations anglaises, 1817, 1881, 2011, au plus 20 % de la séparation, environ 40 % sur les prix, 60 points sur les papillons, mesures de Manchester, vent du sud-ouest à Manchester. L'introduction cite Paris, Londres et New York, mais seulement comme sujets de presse"
+  },
+  {
+   "nom": "William Petty, A Treatise of Taxes and Contributions, 1662, Projet Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/61588",
+   "prouve": "Relu dans le texte. Vent d'ouest près des trois quarts de l'année, côté ouest protégé des fumées, palais vers Chelsea dans 500 ans"
+  },
+  {
+   "nom": "Insee Analyses Île-de-France n° 190, pauvreté 2021",
+   "url": "https://www.insee.fr/fr/statistiques/8257369",
+   "prouve": "Relu, tableau par arrondissement. 7e sous 10 % ; 18e, 19e, 20e entre 20 et 30 % ; tous les autres, dont le 16e et le 12e, entre 10 et 20 %"
+  },
+  {
+   "nom": "Insee, pauvreté en Provence-Alpes-Côte d'Azur, données 2012",
+   "url": "https://www.insee.fr/fr/statistiques/1285915",
+   "prouve": "Lu. Marseille plus pauvre au nord, plus aisée au sud (données anciennes)"
+  },
+  {
+   "nom": "Ville de Paris, qualité de l'air",
+   "url": "https://www.paris.fr/pages/etat-des-lieux-de-la-qualite-de-l-air-a-paris-7101",
+   "prouve": "Lu. Vents surtout d'ouest, 70 % des cas"
+  },
+  {
+   "nom": "Ville de Paris, rapport sur le Marais",
+   "url": "https://cdn.paris.fr/paris/2020/02/26/20d4f119799192595bf5dc36af1825a6.pdf",
+   "prouve": "Extrait relu. Sous la Régence, les nouveaux riches préfèrent l'ouest : Saint-Honoré, le Roule, voire Saint-Germain"
+  },
+  {
+   "nom": "Wikipédia anglais, évolution de la phalène du bouleau",
+   "url": "https://en.wikipedia.org/wiki/Peppered_moth_evolution",
+   "prouve": "Lu en partie. Forme noire à 98 % en 1895 (à vérifier dans une source d'origine avant de le dire)"
+  }
+ ],
+ "risques": [
+  "L'étude porte sur l'Angleterre : ne jamais dire qu'elle prouve le cas de Paris, Dakar ou Abidjan",
+  "« Jusqu'à 20 % » veut dire au plus un cinquième : l'écrire à l'écran",
+  "Sujet social : ne jamais juger ni filmer des habitants, montrer des plans, des documents et des cheminées",
+  "Dire « plus pauvre » au sens de l'étude : part de travailleurs peu qualifiés, car les revenus n'étaient pas connus",
+  "L'effet mesuré est environ 3 fois plus faible dans le nord-ouest de l'Angleterre en 1881, la région de Manchester : ne pas en faire la ville type",
+  "Petty en 1662 précède l'étude de 1817 : il montre une idée ancienne, pas une preuve",
+  "Cartes anciennes numérisées : licence de chaque scan à lire (page de la Bibliothèque nationale d'Écosse non lue). Sinon, dessin à nous",
+  "Images libres (cheminées, papillons, gravures) à trouver : Commons a limité nos demandes",
+  "Paris : ne jamais dire « tout l'est est pauvre ». Le 12e est dans la même classe que le 16e",
+  "Deux vidéos françaises existent déjà : URBANIA, « Pourquoi les riches vivent-ils à l'Ouest ? » (4:21), et Le Point (1:35). Notre différence doit se voir tôt : le papillon, les cheminées, le livre de 1662"
+ ],
+ "notes": {
+  "clic": 22,
+  "demande": 14,
+  "retention": 17,
+  "originalite": 6,
+  "vie": 9,
+  "faisabilite": 7
+ },
+ "total": 75,
+ "demande": "Relevé du 27 décembre 2026 : 2 260 447 vues en anglais chez Half as Interesting (https://youtu.be/my9fsBix630) et 674 743 chez Cheddar (https://youtu.be/3MlyAvUfh8E). En français : 19 669 pour URBANIA en 2 ans (4:21, https://youtu.be/8PKBlh5kmM4) et 6 793 pour Le Point en 3 ans (1:35, https://youtu.be/IbyBltJSt84). Aucune vidéo française de plus de 5 minutes trouvée sur cette question.",
+ "certitude": "probable à l'étranger, pari en français : le sujet a réussi plusieurs fois en anglais, mais les deux essais français trouvés sont restés sous 20 000 vues.",
+ "musique_son": "Le vent réel est le fil sonore : presque inaudible au début, plus présent à chaque indice, coupé net avec 0,8 seconde de silence avant le mot « Le vent » à 4:20 ; piano grave et retenu, jamais triste.",
+ "critique": {
+  "depart": "0:08 dans l'ancienne version ; 5:20 dans la nouvelle",
+  "raison": "Je clique : je pense tout de suite à ma ville. Avant, la première phrase était vague et l'Angleterre arrivait à 0:04 : à 0:08, je me disais que ça ne me regardait pas. Les pistes « prix des maisons » et « hasard » étaient promises puis jamais traitées. Maintenant Paris ouvre avec un document. Le moment dangereux est 5:20, la preuve par les statistiques : il faut une animation, pas un cours. À Dakar, je reste seulement si la phrase « et dans ta ville ? » vient dès 0:30.",
+  "corrige": "Titre raccourci. Intro réécrite : Paris et l'Insee d'abord, faux suspects retirés, livre de 1662 promis dès l'intro. Paris corrigé : 16e et 12e sont dans la même classe, l'ancien texte ne le disait pas. Papillon : c'est l'espèce qui change, pas l'insecte. Pari de Petty : il court jusqu'en 2162. Persistance nuancée. Vidéo d'URBANIA ajoutée (oubliée). Lettres O et E retirées de la miniature. Note baissée de 82 à 75."
+ },
+ "a_verifier": [
+  "Dakar et Abidjan : aucune donnée cherchée. Ne rien affirmer, ou trouver une source (vent, quartiers) avant tournage",
+  "Durée de la mesure de Manchester de 1915 (par mois ou par an) : l'étude ne la donne pas, donc ne pas la dire ou lire le rapport",
+  "Licence des cartes anciennes : la page de la Bibliothèque nationale d'Écosse nous a refusé l'accès (erreur 405). Sinon, dessin à nous",
+  "Les 98 % de papillons noirs de 1895 (Wikipédia) : non utilisés ; garder « surtout noir »",
+  "« En cinquante ans » : de 1848 environ à la fin du siècle selon l'étude. Le confirmer dans l'article de Cook (2003)",
+  "Images libres de cheminées, papillons et livre de Petty : aucune confirmée",
+  "Miniature sans visage : accord du créateur"
+ ]
+}

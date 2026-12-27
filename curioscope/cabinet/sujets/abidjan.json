@@ -1,0 +1,209 @@
+{
+ "cle": "abidjan",
+ "titre": "Pourquoi Paris pique des mots à Abidjan ?",
+ "miniature": "Image faite : images/final/abidjan.jpg. Fond : une page de dictionnaire en papier crème, fabriquée par nous (définitions écrites par nous, sans logo ni mise en page d'une vraie marque). Une grande bande de papier arrachée, penchée, porte le mot « S'ENJAILLER » énorme, en encre bleu nuit. Elle se soulève. Dessous, un trou rouge vif, et l'origine cachée écrite dans le trou, en blanc : « NÉ À ABIDJAN ». Plus d'étiquette jaune : le trou lui-même donne la réponse, il reste deux éléments. Pas de visage (exception à faire valider), pas de drapeau. Coin bas droit libre.",
+ "texte_miniature": "S'ENJAILLER / NÉ À ABIDJAN",
+ "note_clic": "7/10 : le renversement est clair en 41 signes et peut rendre fier le public ivoirien. Mais celui qui ne connaît pas « s'enjailler » passe, et la miniature repose sur un mot, pas sur une scène.",
+ "titres_ecartes": [
+  "Pourquoi la France copie des mots d'Abidjan ? (« copie » accuse, et « la France » est trop large)",
+  "Pourquoi à Abidjan on parle français, mais pas celui de Paris ?",
+  "Pourquoi ce mot du Larousse vient d'Abidjan ?",
+  "Pourquoi tu parles peut-être déjà comme à Abidjan ?",
+  "Pourquoi Abidjan a inventé son propre français ?",
+  "Pourquoi le français d'Abidjan surprend Paris ?",
+  "Pourquoi un argot d'Abidjan est entré dans le dictionnaire ?",
+  "Pourquoi les Ivoiriens ont réinventé le français ?",
+  "Pourquoi Paris ne comprend pas toujours Abidjan ?",
+  "Pourquoi « s'enjailler » n'est pas né en France ?"
+ ],
+ "miniatures_ecartees": [
+  "Deux bulles, Paris et Abidjan, avec « MÊME LANGUE ? » : clair, mais déjà vu et trop de texte.",
+  "La carte de Côte d'Ivoire remplie de mots découpés, « 60 LANGUES » : beau, illisible en petit.",
+  "Une plaque de rue parisienne bleue avec « S'ENJAILLER », « COPIÉ ! » : drôle, mais accusateur.",
+  "Un gbaka, le minibus d'Abidjan, sous la tour Eiffel, « ILS ARRIVENT » : écarté, phrase blessante et montage trompeur."
+ ],
+ "intro": [
+  {
+   "t": "0:00-0:04",
+   "voix": "« On va s'enjailler ! » Ce mot-là n'est pas né à Paris.",
+   "image": "Vraie ambiance de fête dès la première image. S'ENJAILLER, énorme, se découpe dans une page. Dessous, un trou rouge."
+  },
+  {
+   "t": "0:04-0:08",
+   "voix": "Regarde le Larousse : « mot nouchi ». Le nouchi, c'est l'argot d'Abidjan.",
+   "image": "Vraie capture de larousse.fr. Surligneur sur « mot nouchi » avant 6 s."
+  },
+  {
+   "t": "0:08-0:11",
+   "voix": "Et maintenant, des jeunes le disent en France.",
+   "image": "Même capture : surligneur sur « tend à se répandre en France, dans le vocabulaire des jeunes »."
+  },
+  {
+   "t": "0:11-0:14",
+   "voix": "Alors, pourquoi Paris pique des mots à Abidjan ?",
+   "image": "Question en grand sur une vraie vue d'Abidjan. Début de la musique après la question."
+  },
+  {
+   "t": "0:14-0:22",
+   "voix": "En mille neuf cent quatre-vingt-cinq, une chanson ivoirienne dit déjà « go », pour une fille. Le Petit Robert attendra plus de trente-cinq ans !",
+   "image": "Une cassette, la ligne de l'étude qui cite la chanson, puis le mot « go » qui se clipse dans la page. Aucun extrait de musique."
+  },
+  {
+   "t": "0:22-0:30",
+   "voix": "Le plus fou ? Au départ, c'était un argot codé, fait pour quelques-uns. Alors, qui l'a laissé sortir ?",
+   "image": "Des mots de papier retournés, un seul se retourne. 0,5 s de vide après « sortir »."
+  }
+ ],
+ "plan": [
+  {
+   "m": "0:30",
+   "texte": "Le voyage d'un mot. « Pique » veut dire « emprunte » : on le dit tout de suite. Le mot anglais enjoy, posé hors de la carte, devient s'enjailler à Abidjan selon Larousse (« peut-être », nuance Le Temps), puis un fil jaune part vers Paris. À l'écran : communiqué du Petit Robert 2017, où s'enjailler figure dans la liste, puis l'entrée au Larousse signalée par Le Temps en juillet 2021. Lou et Globi passent après 0:45."
+  },
+  {
+   "m": "1:15",
+   "texte": "Le deuxième mot : « go ». Le Robert écrit « jeune fille, jeune femme », puis « petite amie ». Il est nouveau dans le Petit Robert 2023, et la presse le relie au bambara, une langue du Mali. Attention : il n'est donc pas né à Abidjan, il y est passé. Or, dès 1985, le groupe ivoirien Woya chantait « les hautes go » dans « Oh Loubard ». On montre l'étude qui cite la chanson, on ne passe pas la musique."
+  },
+  {
+   "m": "2:05",
+   "texte": "Première fausse piste : « c'est du français mal parlé ». Une étude publiée par l'université Laval, qui cite la linguiste Suzanne Lafage, dit autre chose : le nouchi garde une base de grammaire française et change surtout les mots. Exemple démonté à l'écran : « bras môgô ». Bras, en français. Môgô, homme, en dioula. Ensemble : un ami, un camarade. Trois secondes pour deviner avant la réponse."
+  },
+  {
+   "m": "3:00",
+   "texte": "Pourquoi du français à Abidjan ? On ne cache pas l'histoire. En 1924, un arrêté colonial écrit : « La langue française est la seule qui doive nous occuper. » Une circulaire ajoute : « Le français doit être imposé au plus grand nombre […] ». Capture de la page, ton calme, une seconde de silence. Rappel simple : cette langue n'a pas été choisie au départ."
+  },
+  {
+   "m": "3:50",
+   "texte": "60 à 70 langues ivoiriennes selon les sources, réparties en quatre grandes familles. En 1960, l'État indépendant choisit le français comme langue officielle, pour s'ouvrir au monde et ne pas dresser les communautés les unes contre les autres. Les gens ne se contentent pas de l'apprendre : ils le remplissent de leur vie."
+  },
+  {
+   "m": "4:45",
+   "texte": "Treichville, années 1970. Selon des témoins repris par les linguistes Boutin et Dodo, des jeunes venus de Guinée mêlent français et soussou. Les mots dioulas, baoulés et bétés arrivent ensuite. Les chercheurs restent prudents : l'origine reste « en partie un mystère ». D'autres travaux parlent du début des années 1980. Même le sens du mot « nouchi » est discuté. On le dit comme un récit, pas comme un fait."
+  },
+  {
+   "m": "5:40",
+   "texte": "On paye l'intro : un argot codé, qui change dès qu'on le comprend. Quand un mot sort du groupe, le premier cercle le remplace. Les mots abandonnés, eux, restent dans la ville. En 1986, le journal Fraternité Matin en parle déjà comme d'« un langage à la mode ». Deux ans plus tard, un étudiant, Lucien Gouedan Aké, lui consacre un mémoire à Paris. L'argot de la rue entre à l'université."
+  },
+  {
+   "m": "6:35",
+   "texte": "Qui l'a laissé sortir ? Les chansons et les familles. « 1er Gaou », de Magic System, enregistré en 1999, devient un succès en France en 2002. Dans son titre, un mot nouchi : gaou, souvent traduit par « idiot ». Le journal Le Temps, qui interroge le linguiste Jérémie Kouadio N'Guessan, cite les diasporas et des artistes comme Aya Nakamura. C'est la piste la plus solide, pas une mesure."
+  },
+  {
+   "m": "7:25",
+   "texte": "Et qui ouvre la porte du dictionnaire ? Trois critères du Petit Robert, expliqués par le CIDJ : la fréquence d'usage, la diffusion, la durée. Donc un mot n'entre pas parce qu'il est « chic ». Kouadio N'Guessan estime qu'une vingtaine de mots et d'expressions de Côte d'Ivoire pourraient encore entrer. On garde sa phrase seulement si l'original en français est retrouvé."
+  },
+  {
+   "m": "8:15",
+   "texte": "La réponse, avec le déclic. Paris ne décide pas : il suit. Les gens voyagent, les chansons aussi, les jeunes répètent, et le dictionnaire finit par noter. Et la langue vit de plus en plus en Afrique : 396 millions de francophones dans le monde en 2025, dont près de 65 % en Afrique (OIF). En Côte d'Ivoire, la nouvelle méthode de l'OIF en compte environ 17 millions, soit 52 % des habitants. Le mot découpé se remet dans la page."
+  },
+  {
+   "m": "8:55",
+   "texte": "Question : « Quel mot de ton pays devrait entrer dans le dictionnaire ? » Vidéo suivante en une phrase. Fin vers 9:10. Le proverbe « Dindin man n'a pas luck » n'est plus promis dans l'intro : une seule étude le cite et aucun lexique trouvé n'explique « dindin ». À remettre en bonus seulement si un Ivoirien le confirme."
+  }
+ ],
+ "wow": "Le mot démonté, à 0:30 et 2:05 : « ENJOY » s'écrit en papier hors de la carte (pas sur Londres : aucune source ne parle de cette ville), les lettres se retournent une par une sur Abidjan et deviennent « S'ENJAILLER », puis un fil jaune part vers Paris et le mot se clipse dans la vraie page Larousse. Même code pour « BRAS » et « MÔGÔ », deux morceaux de couleurs différentes qui s'emboîtent. Codable avec d3-geo, un fil animé et des lettres en CSS, 5 s.",
+ "sources": [
+  {
+   "nom": "Larousse en ligne, s'enjailler",
+   "url": "https://www.larousse.fr/dictionnaires/francais/enjailler",
+   "prouve": "« mot nouchi, altération de l'anglais to enjoy » ; se répand en France chez les jeunes."
+  },
+  {
+   "nom": "Le Robert en ligne, go",
+   "url": "https://dictionnaire.lerobert.com/definition/go",
+   "prouve": "Go : jeune fille, jeune femme ; petite amie. La page ne donne ni l'origine, ni la date d'entrée."
+  },
+  {
+   "nom": "Kouamé, note de recherche ODSEF, université Laval, juin 2012 (relue)",
+   "url": "https://www.odsef.fss.ulaval.ca/sites/odsef.fss.ulaval.ca/files/odsef_nr_kouame_web.pdf",
+   "prouve": "Arrêté de 1924, choix de 1960, trois variétés de français, base grammaticale française du nouchi, proverbe « Dindin man n'a pas luck »."
+  },
+  {
+   "nom": "Boutin et Dodo, chapitre de 2018 (extrait long repris sur un blog)",
+   "url": "https://pancocojams.blogspot.com/2021/07/2018-pdf-excerpt-view-on-updating-of.html",
+   "prouve": "Relu : Treichville, origine en partie mystérieuse, argot codé, article de 1986, mémoire de 1988, « les hautes go » de Woya en 1985, remplacement des mots connus. L'original chez Springer n'a pas pu être ouvert (erreur 503)."
+  },
+  {
+   "nom": "Vido, université d'Abomey-Calavi, 2014",
+   "url": "https://bec.uac.bj/uploads/publication/58dd70d31b1857ef7e65cdeba87172af.pdf",
+   "prouve": "Bras + môgô (dioula) ; naissance au début des années 1980 selon Kouadio ; une explication du mot nouchi."
+  },
+  {
+   "nom": "Université Laval, L'aménagement linguistique, Côte d'Ivoire",
+   "url": "https://axl.cefan.ulaval.ca/afrique/cotiv.htm",
+   "prouve": "Environ 70 langues (la même page parle aussi d'une soixantaine), nouchi né au début des années 1980."
+  },
+  {
+   "nom": "Cacioppo, université de Palerme",
+   "url": "https://iris.unipa.it/retrieve/21e1e08c-28d5-4947-94f4-69e82e494024/La%20variation%20lexicale%20du%20fran%c3%a7ais%20en%20C%c3%b4te%20d%e2%80%99Ivoire.pdf",
+   "prouve": "Quatre grandes familles de langues ; nouchi né dans les années 1980 dans les quartiers populaires d'Abidjan ; emprunts au français, aux langues locales et à l'anglais."
+  },
+  {
+   "nom": "Le Temps, 16 juillet 2021",
+   "url": "https://www.letemps.ch/culture/langue-moliere-senjaille-afrique",
+   "prouve": "S'enjailler vient d'entrer au Larousse ; « peut-être influencé » par enjoy ; diasporas et artistes, dont Aya Nakamura (phrase du journal, pas une citation du linguiste)."
+  },
+  {
+   "nom": "Le Robert, communiqué officiel des mots nouveaux du Petit Robert 2017 (PDF ouvert)",
+   "url": "https://www.lerobert.com/sites/default/files/common/docs/2017-CP-mots-nouveaux.pdf",
+   "prouve": "S'enjailler est dans la liste des mots nouveaux. L'éditeur lui-même, plus besoin de la reprise de presse."
+  },
+  {
+   "nom": "Connexion France, octobre 2022",
+   "url": "https://www.connexionfrance.com/magazine/la-go-brouteur-do-you-know-these-french-words-in-petit-robert-2023/167221",
+   "prouve": "Go dans le Petit Robert 2023, origine bambara, citation et « vingtaine de mots » de Kouadio N'Guessan (propos donnés au Monde)."
+  },
+  {
+   "nom": "CIDJ, 27 octobre 2022",
+   "url": "https://www.cidj.com/bien-vivre/ses-loisirs/ma-go-iel-les-bails-genance-les-nouveaux-mots-du-petit-robert-2023",
+   "prouve": "Les trois critères du Petit Robert."
+  },
+  {
+   "nom": "OIF, synthèse La langue française dans le monde 2026",
+   "url": "https://www.francophonie.org/sites/default/files/2026-04/Synthese_rapport_Langue_francaise_dans_le_monde_2026.pdf",
+   "prouve": "396 millions, près de 65 % en Afrique ; Côte d'Ivoire : 17,069 millions, 52,2 % (méthode 2)."
+  },
+  {
+   "nom": "Wikipédia (anglais), 1er Gaou",
+   "url": "https://en.wikipedia.org/wiki/1er_Gaou",
+   "prouve": "Enregistré en 1999, succès en France trois ans après, mot nouchi. Source secondaire à doubler."
+  }
+ ],
+ "risques": [
+  "Respect : ne jamais imiter l'accent, ne pas dire « petit français », « mal parlé » sans le démentir aussitôt, ni réduire Abidjan à ses quartiers pauvres.",
+  "Ne pas confondre français ivoirien, français populaire ivoirien et nouchi : une étiquette simple à 2:05.",
+  "« Pique » veut dire « emprunte » : l'expliquer dès 0:30, ce n'est pas un vol.",
+  "L'origine du nouchi et le lien avec « enjoy » sont discutés : dire « selon Larousse » et « selon des témoins ».",
+  "La prononciation des mots nouchis doit être vérifiée par un Ivoirien ou un enregistrement libre avant la voix finale.",
+  "Musique : ne pas utiliser les chansons de Woya ou de Magic System.",
+  "Éviter « brouteur » : ce mot associerait la vidéo aux arnaques."
+ ],
+ "notes": {
+  "clic": 20,
+  "demande": 12,
+  "retention": 15,
+  "originalite": 8,
+  "vie": 9,
+  "faisabilite": 6
+ },
+ "demande": "« Le nouchi, langue populaire officielle ? » : 149 533 vues, mais en 6 ans (https://youtu.be/yjI4CO7q2tM, chiffre de l'auteur, non recontrôlé : YouTube a répondu 429) ; France 24 : 52 083 vues en 3 ans (https://youtu.be/WLBSko1XhyY) ; sujet voisin plus chaud, « 8 mots belges que les Français ne comprennent pas » : 75 506 vues en 4 jours, chaîne de 103 abonnés (https://youtu.be/ThakxJJ_wD0). Relevé le 27/12/2026.",
+ "certitude": "pari : l'intérêt existe et la Côte d'Ivoire est déjà dans le public de la chaîne, mais les bonnes vues sur le nouchi sont anciennes et aucune vidéo longue récente du même angle n'a été trouvée en succès.",
+ "musique_son": "Percussions légères et chaleureuses, sans imiter un morceau connu, vrais sons de rue, un clic de papier par mot qui s'emboîte et un vrai silence sur le texte de 1924.",
+ "total": 70,
+ "critique": {
+  "depart": "0:21 dans la première version ; vers 0:14 dans la version corrigée si je ne connais ni « s'enjailler » ni « go »",
+  "raison": "À Abidjan ou à Dakar, je clique : on parle enfin de nous sans se moquer. En France, seulement si je connais le mot. Le défi « Dindin man » me faisait partir : neuf secondes sur une phrase que je ne comprends pas. Et « une chanson, une loi, des jeunes ? », c'étaient encore trois suspects.",
+  "corrige": "Titre refait. Défi retiré de l'intro, car son sens n'est pas confirmé. À la place : la chanson de 1985 et l'énigme de l'argot codé, payée à 5:40 et 6:35. « Go » n'est plus présenté comme un mot d'Abidjan. Fil parti de Londres supprimé. Phrase de Lafage rendue à Lafage seule, phrase du Temps rendue au journal. Reprise de presse remplacée par le PDF de l'éditeur. Réponse finale réécrite, car l'ancienne « preuve » ne prouvait pas le lien. Total baissé de 72 à 70."
+ },
+ "a_verifier": [
+  "Paroles de « Oh Loubard » (Woya, 1985) : lues dans un extrait d'étude repris par un blog. Vérifier l'original avant de garder cette phrase dans l'intro.",
+  "Date d'entrée de « go » : édition 2023 selon le CIDJ et Connexion France, pas de document de l'éditeur lu. Son lien avec le bambara vient de la presse.",
+  "Édition exacte du Larousse pour « s'enjailler » : Le Temps la signale en juillet 2021, sans document de l'éditeur.",
+  "Lien avec « enjoy » : affirmé par Larousse, « peut-être » selon Le Temps. Toujours dire « selon Larousse ».",
+  "Origine du nouchi (années 1970 ou 1980) et sens du mot : sources en désaccord.",
+  "« 1er Gaou » : dates et sens du mot, Wikipédia seulement.",
+  "Citation de Kouadio N'Guessan : originale dans Le Monde non retrouvée. Ne pas la faire dire à la voix en traduction.",
+  "« Dindin man n'a pas luck » : sens de « dindin » introuvable.",
+  "Prononciation de s'enjailler, go, môgô, gaou, nouchi : écoute par un Ivoirien.",
+  "Photos et vidéos libres d'Abidjan, avec licence, et titre des œuvres montrées."
+ ]
+}

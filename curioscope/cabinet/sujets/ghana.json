@@ -1,0 +1,194 @@
+{
+ "cle": "ghana",
+ "titre": "Pourquoi le Ghana et le Bénin portent le nom d'un royaume étranger ?",
+ "miniature": "Fond : carte de classe claire de l'Afrique de l'Ouest, mer #17B3C1, terres #FFF0CC, plis et grain. Sujet : le Ghana seul est découpé, un trou rouge #FF3D1F à bord blanc épais. L'étiquette « GHANA », énorme, est épinglée beaucoup plus haut, au sud de la Mauritanie. Une flèche jaune #FFD23F épaisse la relie au trou. Le Bénin n'est pas découpé : un seul trou, une seule idée. Texte en haut à droite, encre #0E1B3D : « PAS LÀ ! », « LÀ » en rouge #D92A0F. Aucun visage (exception à faire valider), coin bas droit libre.",
+ "texte_miniature": "PAS LÀ !",
+ "note_clic": "7/10 : l'erreur se voit vite, mais il faut savoir où est le Ghana. À Dakar, oui ; en France, un spectateur pressé hésite. Miniature non maquettée.",
+ "titres_ecartes": [
+  "Pourquoi le Ghana et le Bénin ont pris le nom des autres ? (« des autres » : trop flou)",
+  "Pourquoi l'empire du Ghana n'était pas au Ghana ?",
+  "Pourquoi le royaume du Bénin est au Nigeria ?",
+  "Pourquoi le Ghana porte le nom d'un empire situé ailleurs ?",
+  "Pourquoi le Ghana n'est pas là où était le Ghana ?",
+  "Pourquoi le Dahomey s'est rebaptisé Bénin ?",
+  "Ghana, Bénin, Mali : pourquoi ces noms viennent d'ailleurs ?",
+  "Pourquoi deux pays d'Afrique portent le nom d'un voisin ?",
+  "Pourquoi le Ghana a choisi le nom d'un empire disparu ?",
+  "Ces pays d'Afrique portent le nom d'un autre : pourquoi ?"
+ ],
+ "miniatures_ecartees": [
+  "Bronze du Bénin du domaine public, étiquette « NIGERIA », texte « PAS AU BÉNIN » : bel objet, mais il oublie le Ghana et peu de gens reconnaissent l'œuvre.",
+  "Panneau routier GHANA planté dans le désert, texte « 700 KM » : drôle, mais ressemble à une vidéo de voyage.",
+  "Deux passeports Ghana et Bénin avec un nom raturé, texte « NOM EMPRUNTÉ » : ton d'accusation, à éviter.",
+  "Bulletin de vote GHANA ou GOLD COAST, texte « ILS ONT VOTÉ » : fidèle au document, mais aucune anomalie sur la carte."
+ ],
+ "intro": [
+  {
+   "t": "0:00-0:04",
+   "voix": "Le Ghana porte le nom d'un empire… qui n'était pas au Ghana.",
+   "image": "Carte de classe. L'étiquette GHANA se décolle du pays et file vers le nord-ouest, jusqu'au sud de la Mauritanie."
+  },
+  {
+   "t": "0:04-0:09",
+   "voix": "C'est dit au parlement de Londres, trois mois avant l'indépendance.",
+   "image": "À 4,5 s, vraie page du débat du 11 décembre 1956. Phrase surlignée : « an ancient kingdom, in what is now French territory ». Traduction en sous-titre."
+  },
+  {
+   "t": "0:09-0:13",
+   "voix": "Et le royaume du Bénin, celui des bronzes ? Au Nigeria !",
+   "image": "Un bronze du domaine public, puis l'étiquette BÉNIN glisse vers Benin City. Musique coupée sur « Nigeria »."
+  },
+  {
+   "t": "0:13-0:17",
+   "voix": "Alors, pourquoi prendre le nom d'un royaume étranger ?",
+   "image": "0,6 s de vide, puis la question en grand sur la carte aux deux trous rouges."
+  },
+  {
+   "t": "0:17-0:23",
+   "voix": "Une erreur de carte ? Non. Un député a même protesté : pourquoi le nom d'un empire battu ?",
+   "image": "Capture de l'article sur le débat, phrase de Braimah surlignée jusqu'à « a nation defeated », la fin floutée."
+  },
+  {
+   "t": "0:23-0:29",
+   "voix": "Et sous le nom Bénin, il y a un vieux décret français. Sa date change toute l'histoire.",
+   "image": "Le mot BÉNIN en papier, un coin se soulève. L'image s'arrête avant de montrer ce qu'il y a dessous."
+  }
+ ],
+ "plan": [
+  {
+   "m": "0:30",
+   "texte": "On mesure sur la carte. Entre Koumbi Saleh, la ruine souvent présentée comme la capitale, et le coin le plus proche du Ghana actuel : environ 770 kilomètres à vol d'oiseau. Jusqu'à Accra : environ 1 400. On précise que ce sont nos mesures. L'empire couvrait surtout le sud-est de la Mauritanie et l'ouest du Mali. Lou et Globi, 2 secondes, avec une règle."
+  },
+  {
+   "m": "1:20",
+   "texte": "À quoi ressemblait le vrai Ghana ? Vers 1068, al-Bakri décrit une capitale en deux villes, séparées de six milles. L'une a douze mosquées, l'autre est celle du roi. Le détail qui étonne : il écrit depuis l'Espagne et n'y est jamais allé. Il s'appuie sur des livres et des voyageurs."
+  },
+  {
+   "m": "2:20",
+   "texte": "Première surprise : Ghana n'était pas d'abord un nom de pays. C'était le titre du roi, souvent traduit par « chef de guerre ». On l'appelle aussi Wagadu. Donc le pays moderne porte, au départ, un titre de souverain."
+  },
+  {
+   "m": "3:10",
+   "texte": "Et la capitale ? Ruine fouillée à Koumbi Saleh, mosquée retrouvée, mais aucune inscription ne dit « ici, c'est Ghana ». La ville du roi n'a pas été retrouvée. Des chercheurs contestent l'identification. Relance : on a donc donné à un pays le nom d'un empire dont on cherche encore la capitale."
+  },
+  {
+   "m": "4:20",
+   "texte": "Pourquoi la Côte-de-l'Or choisit ce nom. Des auteurs, dont Balmer en 1926, pensent que des traditions akan gardent la mémoire de migrations venues de là. Les historiens d'aujourd'hui n'ont pas confirmé ce lien : on le dit. Danquah envisage d'abord Akanland, critiqué parce que lié à un seul peuple, puis Akan-Ga. Le 10 juillet 1953, Nkrumah propose le nom devant l'assemblée, « non par romantisme, mais comme une inspiration pour l'avenir »."
+  },
+  {
+   "m": "5:40",
+   "texte": "La dispute, dans les débats de l'assemblée. Le 3 août 1956, l'opposition boycotte la séance sur le nom. Quand le sujet revient, le député Braimah refuse : le nord descendrait du Songhaï, qui aurait battu le Ghana, alors « pourquoi accepter le nom d'une nation que nous avons vaincue ? ». Krobo Edusei répond : vous avez proposé ce nom les premiers, vous dites non parce que Nkrumah en aura le mérite. On vote, Ghana gagne. Le 6 mars 1957, la Côte-de-l'Or devient le Ghana."
+  },
+  {
+   "m": "6:50",
+   "texte": "Le deuxième trou : le Bénin. Le royaume célèbre pour ses bronzes avait sa capitale à Benin City, à environ 330 kilomètres de Porto-Novo, au Nigeria. Le pays, lui, s'appelait Dahomey, comme le royaume d'Abomey. Le 30 novembre 1975, Kérékou annonce la République populaire du Bénin."
+  },
+  {
+   "m": "7:50",
+   "texte": "Le moment fort : le nom sous le nom. Dès le 10 mars 1893, un décret français crée une colonie nommée Bénin, du nom du golfe. Le 22 juin 1894, elle est étendue et devient « Dahomey et dépendances ». En 1975, le pays reprend donc un mot déjà posé sur lui 82 ans plus tôt. Pourquoi ? Dahomey rappelait un seul royaume du sud. Selon Afrik.com, Bénin offrait une référence plus large, pour rassembler. Le musée royal de l'Afrique centrale ajoute une autre raison : la gloire de l'Afrique d'avant la colonisation. Deux explications, montrées toutes les deux."
+  },
+  {
+   "m": "9:00",
+   "texte": "Le contre-exemple : le Mali. Entre le 14 et le 17 janvier 1959, à Dakar, on baptise la Fédération du Mali. Elle casse en août 1960. Le 22 septembre, le Soudan français garde le nom seul. Mais lui se trouve bien sur une partie de l'ancien empire. Trois noms anciens, trois raisons différentes."
+  },
+  {
+   "m": "9:50",
+   "texte": "La réponse. Le Ghana a choisi un passé glorieux, à des centaines de kilomètres. Le Bénin a quitté le nom d'un seul de ses royaumes pour un nom plus large, venu du golfe, lui-même nommé d'après le royaume du Nigeria. Un nom de pays ne dit pas toujours où tu es. Il dit parfois ce que tu veux devenir. Les deux étiquettes reviennent, les trous se ferment."
+  },
+  {
+   "m": "10:20",
+   "texte": "Une phrase vers la vidéo Guinée : « Et trois pays d'Afrique partagent, eux, le même mot : Guinée ». Fin à 10:35."
+  }
+ ],
+ "wow": "À 7:50, « le nom sous le nom ». Plein écran, une carte en papier porte l'étiquette BÉNIN 1975. Un coin se soulève : dessous, DAHOMEY 1894. Un deuxième coin se soulève : dessous, BÉNIN 1893. Silence de 0,8 s, puis la page de la Digithèque MJP apparaît, avec la référence du Journal officiel français du 17 mars 1893, page 1378, surlignée. Trois calques HTML avec pli animé et ombre, 6 secondes, faisable en Playwright.",
+ "sources": [
+  {
+   "nom": "Débat au parlement britannique, 11 décembre 1956 (Hansard), lord John Hope",
+   "url": "https://api.parliament.uk/historic-hansard/commons/1956/dec/11/ghana-independence-bill",
+   "prouve": "Nom choisi « in accordance with local wishes » ; ancien royaume « in what is now French territory south of the Sahara »."
+  },
+  {
+   "nom": "MyJoyOnline, 3 août 2020, d'après le livre de Kabral Blay-Amihere",
+   "url": "https://www.myjoyonline.com/the-mps-who-opposed-the-name-ghana-founders-day-special/",
+   "prouve": "Discours de Nkrumah du 10 juillet 1953 (« not out of romanticism, but as an inspiration for the future »), boycott du 3 août 1956, phrases de Braimah, Bawumia et Krobo Edusei, vote."
+  },
+  {
+   "nom": "Citi Newsroom, 5 mars 2026",
+   "url": "https://citinewsroom.com/2026/03/from-gold-coast-to-ghana-history-memory-and-the-naming-of-a-nation/",
+   "prouve": "Situation de l'empire, ghana comme titre du souverain, Balmer 1926, noms envisagés par Danquah. Lien direct avec les Akan non établi par la recherche moderne."
+  },
+  {
+   "nom": "Koumbi Saleh, article avec références",
+   "url": "https://en.wikipedia.org/wiki/Koumbi_Saleh",
+   "prouve": "Description d'al-Bakri, qui n'est jamais venu ; mosquée ; aucune inscription ; identification contestée ; coordonnées du site."
+  },
+  {
+   "nom": "Musée royal de l'Afrique centrale, texte d'Elikia M'Bokolo",
+   "url": "https://independance.africamuseum.be/en/node/174",
+   "prouve": "Ne pas confondre le Bénin actuel et l'ancien Bénin, situé au Nigeria ; Dahomey jusqu'en 1975. Nom choisi en 1975 « in reference to the glorious past of 'precolonial' Africa »."
+  },
+  {
+   "nom": "Afrik.com, Du Dahomey au Bénin",
+   "url": "https://www.afrik.com/du-dahomey-au-benin-pourquoi-mathieu-kerekou-a-change-le-nom-du-pays-il-y-a-51-ans",
+   "prouve": "Annonce du 30 novembre 1975, ordonnance 75-80 du 2 décembre 1975, référence plus large pour rassembler, colonie nommée Bénin par le décret du 10 mars 1893."
+  },
+  {
+   "nom": "Digithèque MJP, université de Perpignan, Bénin : textes coloniaux",
+   "url": "https://mjp.univ-perp.fr/constit/bj1841.htm",
+   "prouve": "« La colonie du Bénin est créée par décret du 10 mars 1893 », JORF du 17 mars 1893, p. 1378 ; texte du décret du 22 juin 1894 sur le Dahomey et dépendances, JORF du 23 juin 1894, p. 2858."
+  },
+  {
+   "nom": "Republic of Dahomey",
+   "url": "https://en.wikipedia.org/wiki/Republic_of_Dahomey",
+   "prouve": "Nom tiré du golfe du Bénin, jugé neutre entre les groupes du pays."
+  },
+  {
+   "nom": "Mali Federation",
+   "url": "https://en.wikipedia.org/wiki/Mali_Federation",
+   "prouve": "Naissance, rupture d'août 1960, nom Mali gardé le 22 septembre 1960."
+  },
+  {
+   "nom": "Kwame Nkrumah, Revolutionary Path (recueil), discours de 1953",
+   "url": "https://www.sahistory.org.za/sites/default/files/archive-files3/kwame_nkrumah_revolutionary_pathbook4me.org_.pdf",
+   "prouve": "Phrase d'origine sur le nom Ghana, « an inspiration for the future ». Livre sous droits : à citer, pas à montrer en longueur."
+  },
+  {
+   "nom": "Digithèque MJP, Fédération du Mali",
+   "url": "https://mjp.univ-perp.fr/constit/mali1960.htm",
+   "prouve": "Assemblée constituante réunie le 14 janvier 1959, Constitution adoptée le 17."
+  }
+ ],
+ "risques": [
+  "La chaîne KhAnubis a « Why the Ghana Empire Wasn't in Ghana », affiché en français par YouTube avec presque les mots de votre question de départ : ne pas reprendre ce titre ni son déroulé. Une petite chaîne française a aussi « L'empire du Ghana n'était pas au Ghana » (71 vues).",
+  "L'origine akan venue de l'ancien Ghana est une idée d'époque, pas un fait prouvé : toujours dire « ils pensaient que ».",
+  "Pour le Bénin, les sources donnent deux raisons : un nom plus large et rassembleur (Afrik.com, Wikipédia), la gloire du passé africain (musée royal de l'Afrique centrale). Montrer les deux, n'en affirmer aucune comme seule cause.",
+  "La phrase de Braimah vient d'un article qui cite un livre : écrire « selon le compte rendu cité par ce livre ». Sa version de l'histoire (Songhaï vainqueur du Ghana) n'est pas à reprendre comme vraie.",
+  "Photos de Koumbi Saleh sur Commons non rouvertes ce jour (limite 429) : licences à vérifier fichier par fichier. Pas de ton moqueur sur la fierté nationale.",
+  "« Royaume étranger » : vrai pour les lieux d'aujourd'hui, mais le nom Bénin est passé par le golfe. Le dire à 7:50, sinon le titre semble trompeur."
+ ],
+ "notes": {
+  "clic": 20,
+  "demande": 12,
+  "retention": 15,
+  "originalite": 5,
+  "vie": 10,
+  "faisabilite": 9
+ },
+ "demande": "La même énigme sur le Ghana a fait 60 516 vues en anglais en 10 mois (https://youtu.be/lg58qG_jA9k), l'histoire du nom Bénin 11 761 vues en 2 mois en français (https://youtu.be/m-ujPYUfXvY), et votre vidéo Guinée reste votre record avec 2 084 vues (https://youtu.be/cQcZlfo8v54). Concurrence en plus : Name Explain a une vidéo sur le passage de Dahomey à Bénin, 45 292 vues en 4 ans, titre affiché en français par YouTube (https://youtu.be/flLUyg7dOP4), et Mémorial Histoire 2 570 vues en 3 mois (https://youtu.be/24_MDmfMSfk).",
+ "certitude": "probable pour les faits, pari pour les vues : le voisin de sujet a marché chez vous, mais la concurrence en français augmente et la vidéo anglaise de référence est sous la médiane de sa chaîne.",
+ "musique_son": "Thème « enquête » discret ; bruit de papier décollé à chaque étiquette qui part, coup de marteau sec au vote, vrai silence de 0,8 s quand apparaît « Bénin 1893 ».",
+ "total": 71,
+ "critique": {
+  "depart": "3:10",
+  "raison": "L'intro me tient. Je pars entre 1:20 et 4:00 : al-Bakri, puis le titre du roi, puis les ruines, trois arrêts d'histoire ancienne avant d'apprendre pourquoi le pays a pris ce nom.",
+  "corrige": "Titre plus concret (« royaume étranger »). Première phrase plus claire. Relance de 0:23 remplacée : l'ancienne reposait sur la neutralité, mal prouvée ; la nouvelle repose sur le décret de 1893, confirmé par une deuxième source avec sa page au Journal officiel. Raison du nom Bénin : deux versions au lieu d'une. « Nkrumah tranche » devient « propose ». Boycott du 3 août 1956 ajouté. La fin ne dit plus que trois pays portent « exactement » le même nom. Un seul trou sur la miniature. Conseil : tenir la partie 1:20 à 4:20 en deux minutes au montage."
+ },
+ "a_verifier": [
+  "Ouvrir la page du Journal officiel français du 17 mars 1893, p. 1378, sur Gallica : seule la référence est confirmée.",
+  "Trouver l'ordonnance 75-80 ou le discours de Kérékou pour la raison officielle du nom.",
+  "Phrases de Braimah et d'Edusei : connues par un article qui cite un livre. Date exacte du vote non donnée.",
+  "Koumbi Saleh et Afrik.com : lus par un outil de lecture (429 et 403 en accès direct). Vérifier que la capture est possible.",
+  "Licences des photos de Koumbi Saleh et du bronze, fichier par fichier.",
+  "Faire valider la miniature sans visage, puis la relire en petit."
+ ]
+}

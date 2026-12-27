@@ -1,0 +1,190 @@
+{
+ "cle": "euros",
+ "titre": "Pourquoi les billets en euros montrent de faux ponts ?",
+ "miniature": "Deux éléments, pas plus. Fond : papier clair de carte de classe, plis visibles. Sujet : une vraie photo du Rialto de Venise, avec ses boutiques, découpée comme une pièce de papier, sur 55 % de la largeur, au centre gauche. Elle est soulevée et un peu penchée : dessous, on voit le bord blanc et le rouge vif de son trou. Derrière, en haut à gauche, un énorme « 50 € » à l'encre orange, à moitié caché par le pont (juste le chiffre : ni format ni décor de billet, à cause des règles de la BCE). Étiquette papier en haut à droite, encre noire, police Bricolage 800 : TROP VRAI. Coin bas droit vide. Ce qu'on voit en premier : un pont célèbre arraché du nombre 50. Pas de visage (exception à faire valider).",
+ "texte_miniature": "TROP VRAI",
+ "note_clic": "7/10 : l'objet est connu et « TROP VRAI » contredit « faux ponts ». Trois points en moins : le mot « ponts » ne fait pas rêver, le sujet parle peu à Dakar ou Abidjan, et la maquette n'est pas encore testée en taille téléphone.",
+ "titres_ecartes": [
+  "Pourquoi tous les ponts des billets en euros sont faux ? (le mot important arrive à la fin, et « tous sont faux » sonne comme une affirmation déjà connue)",
+  "Pourquoi les ponts des billets en euros n'existaient pas ? (le passé fait croire qu'ils ont disparu)",
+  "Pourquoi les ponts des billets en euros n'existent pas ? (trop proche de vidéos déjà en ligne)",
+  "Pourquoi ce pont français a été retiré du billet de 500 euros ? (très fort, mais fait croire à un billet déjà en circulation)",
+  "Pourquoi l'Europe a effacé le Rialto de ses billets ?",
+  "Pourquoi un pont indien était sur le premier billet de 5 euros ? (révèle la surprise, et ce n'était qu'un projet)",
+  "Pourquoi l'euro a caché ses vrais ponts ?",
+  "Pourquoi une ville a construit les ponts des billets en euros ?",
+  "Pourquoi l'Europe a peur des vrais ponts ?",
+  "Pourquoi les ponts de tes billets vont disparaître ? (vrai pour la future série, mais les anciens billets restent valables)"
+ ],
+ "miniatures_ecartees": [
+  "Le pont orange de Spijkenisse avec un passant, texte « IL EXISTE » : trop petit et trop banal en taille téléphone, et photo sous licence CC BY-SA",
+  "Billet de 5 euros tenu en main, trou à la place du pont, texte « VIENT D'INDE » : le mot SPECIMEN obligatoire mange l'image, et la règle sur les billets rend la découpe risquée",
+  "Pont de Normandie sur papier violet, texte « 500 € » : beau, mais on pense au prix du péage",
+  "Sept ponts alignés, un seul coloré, texte « 7 FAUX » : trop d'éléments"
+ ],
+ "intro": [
+  {
+   "t": "0:00-0:06",
+   "voix": "Ce pont est à Venise. Et il était sur le premier dessin du billet de cinquante euros.",
+   "image": "Vraie photo du Rialto, plein écran, dès la première image. À 0:03, un grand 50 orange tombe à côté. À 0:04, capture de la transcription de 99% Invisible, surligneur sur « the 50 is the Rialto in Venice ». Première preuve avant 6 s."
+  },
+  {
+   "t": "0:06-0:10",
+   "voix": "Un journaliste l'a reconnu. Il a fallu redessiner les billets.",
+   "image": "Le pont est arraché d'un coup sec. Trou rouge. Bruit de papier."
+  },
+  {
+   "t": "0:10-0:14",
+   "voix": "Pourquoi les billets en euros montrent de faux ponts ?",
+   "image": "Image officielle SPECIMEN de la BCE (72 dpi), côté pont. Zoom lent sur le pont, sans la retoucher."
+  },
+  {
+   "t": "0:14-0:21",
+   "voix": "Des vrais, il en a reconnu cinq. Et l'un d'eux n'était même pas en Europe.",
+   "image": "Cinq pièces de papier s'arrachent une par une : 500, 50, 100, 10, 5. La dernière, celle du 5, reste retournée. Les coupures 20 et 200 ne bougent pas."
+  },
+  {
+   "t": "0:21-0:30",
+   "voix": "Et quinze ans plus tard, une petite ville a fait le contraire. Ces faux ponts, elle les a construits. En vrai. Tous les sept.",
+   "image": "Plongée sur la carte vers Rotterdam. Sept formes de couleur, sous une bâche de papier. On ne montre pas encore les ponts."
+  }
+ ],
+ "plan": [
+  {
+   "m": "0:30",
+   "texte": "Le détective des ponts. Une phrase de contexte : en décembre 1996, l'Europe présente les dessins de ses futurs billets, avec des ponts annoncés comme inventés. Russ Swan dirige un magazine britannique sur les ponts, Bridge Design and Engineering. Il demande le dossier de presse. Le 500 lui rappelle un pont visité six ou sept semaines plus tôt : le pont de Normandie. L'indice : il manque un pilier au même endroit. Jeu : 5 secondes pour trouver le pilier absent sur nos deux silhouettes. Puis il envoie le dessin par fax au concepteur du pont. Réponse, racontée par Swan : « This is my bridge »."
+  },
+  {
+   "m": "1:50",
+   "texte": "WOW : le Rialto déshabillé. Vraie photo de Venise. On retire les boutiques, puis le toit, puis les rampes. Il reste une arche. Silence. Selon Swan, c'était elle, sur le projet du 50."
+  },
+  {
+   "m": "2:40",
+   "texte": "Les autres tombent, « raconte Swan ». 100 : le pont de Neuilly, à Paris. 10 : l'aqueduc de Ségovie. Et le 5 : des bateaux reliés par des planches, retrouvés sur une gravure d'une construction ancienne, en Inde. On retourne la dernière pièce. Le premier billet de l'Europe n'était même pas en Europe. Dire à l'écran que Swan est la seule source pour le 5 et le 10."
+  },
+  {
+   "m": "3:35",
+   "texte": "Mais où est le problème ? Un beau pont, tout le monde aime ça. La règle du concours : pas de héros, pas de symbole, pas de monument national. À toi de jouer : tu as sept billets, et quatorze banques centrales ont envoyé leurs idées. Tour Eiffel sur le 50, Reichstag sur le 100 : la France se plaint d'avoir le petit billet, les Pays-Bas de n'avoir rien. Voilà la réponse au titre : un vrai pont a un pays, un faux pont n'en a pas."
+  },
+  {
+   "m": "4:45",
+   "texte": "Fabriquer un faux qui tient debout. Swan passe à la télévision britannique, puis la presse d'autres pays reprend l'histoire. Robert Kalina, le dessinateur autrichien, recommence. Des ingénieurs sont consultés : ces ponts inventés doivent rester crédibles. Le 500 gagne son pilier. Le 5 perd ses bateaux et reçoit un aqueduc romain sans nom. Avant et après, avec nos silhouettes en papier."
+  },
+  {
+   "m": "5:40",
+   "texte": "Le code caché dans ta poche. Devant : fenêtres et portes, pour l'ouverture. Derrière : les ponts, pour relier les gens. Un billet, une époque : antique sur le 5, roman sur le 10, gothique sur le 20, Renaissance sur le 50, baroque et rococo sur le 100, fer et verre sur le 200, moderne sur le 500. Preuve : page de la BCE surlignée, « do not show any actual existing monuments or bridges ». Petit défi : sors un billet, trouve son époque."
+  },
+  {
+   "m": "6:35",
+   "texte": "La pizza. Robin Stam, graphiste de Rotterdam, joue avec un billet dans une pizzeria : et si ces ponts devenaient vrais ? Spijkenisse, sa ville d'origine, a justement sept petits ponts à construire dans un nouveau quartier. Il demande l'accord de la BCE. Elle ne s'y oppose pas. Sa phrase : leur souci, c'est la fausse monnaie, et « you can't pay with a bridge »."
+  },
+  {
+   "m": "7:30",
+   "texte": "On enlève la bâche. Visite des sept ponts, du 10 et du 50 ouverts le 26 octobre 2011 aux 100 et 500 ouverts le 26 septembre 2013. Environ 1 million d'euros en tout, selon Big Think. Le détail drôle : ce sont de petits ponts, avec un décor coloré sur les côtés. Kalina s'en amuse, mais regrette une façade « kitsch ». Et le retournement : ces ponts sans pays sont maintenant tous dans un seul pays."
+  },
+  {
+   "m": "8:30",
+   "texte": "Leur fin est annoncée. 14 décembre 2026 : la BCE choisit « Fleuves et oiseaux : force et diversité ». Près de 10 millions de participants en ligne, plus une enquête auprès de 21 000 personnes. Premiers billets au début des années 2030. Les billets actuels gardent leur valeur. Clin d'œil : à Dakar et Abidjan, le billet violet de 10 000 francs CFA montre déjà deux oiseaux, des touracos."
+  },
+  {
+   "m": "9:15",
+   "texte": "Fin. La pièce se remet dans son trou d'un coup sec, et derrière apparaît le vrai pont orange, avec quelqu'un dessus. Phrase finale : « On les avait inventés pour qu'ils ne soient à personne. Maintenant, tu peux marcher dessus. » Question à épingler : « Quel vrai pont de ton pays mettrais-tu sur un billet ? » Fin vers 9:30."
+  }
+ ],
+ "wow": "À 1:50, 14 secondes : photo libre du Rialto découpée en 4 calques (boutiques, toit, rampes, arche). Chaque calque s'arrache vers le haut avec un bruit de papier, à 1,2 s d'intervalle. Musique coupée. L'arche nue glisse dans le trou rouge à côté du grand 50 : clac. Codable avec 4 masques PNG et une animation Playwright. Ne pas faire coïncider au millimètre avec le billet actuel, car il a été redessiné : on montre la méthode, avec la mention « reconstitution d'après le récit de Russ Swan ».",
+ "sources": [
+  {
+   "nom": "99% Invisible, épisode 458, transcription",
+   "url": "https://99percentinvisible.org/episode/458-real-fake-bridges/transcript/",
+   "prouve": "Récit de Russ Swan, seule source complète : règle du concours, Normandie (500), Rialto (50), Neuilly (100), Ségovie (10), pont de bateaux en Inde (5), ingénieurs, dessins refaits. Rouvert et relu le 27/12/2026"
+  },
+  {
+   "nom": "BCE, page sur le dessin des billets",
+   "url": "https://www.ecb.europa.eu/euro/banknotes/current/design/html/index.en.html",
+   "prouve": "Les billets ne montrent aucun monument ni pont réel ; sens des fenêtres et des ponts"
+  },
+  {
+   "nom": "BCE, description des dessins, juillet 1997",
+   "url": "https://www.ecb.europa.eu/press/pr/date/1997/html/pr970710_1.en.html",
+   "prouve": "Les sept époques et le nom de Kalina"
+  },
+  {
+   "nom": "BCE, communiqué du 14 décembre 2026, en français",
+   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.fr.html",
+   "prouve": "Fleuves et oiseaux, 10 millions, 21 000, début des années 2030, anciens billets valables"
+  },
+  {
+   "nom": "Big Think, Euro bridges",
+   "url": "https://bigthink.com/strange-maps/euro-bridges",
+   "prouve": "13 décembre 1996, pizzeria, accord de la BCE, « you can't pay with a bridge », environ 1 million d'euros, avis de Kalina, ponts du 200 et du 500 en acier"
+  },
+  {
+   "nom": "Binnenlands Bestuur (presse des communes néerlandaises)",
+   "url": "https://www.binnenlandsbestuur.nl/ruimte-en-milieu/spijkenisse-bouwt-eurobruggen",
+   "prouve": "Sept ponts étaient déjà prévus et budgétés ; Stam dit que la BCE et la banque centrale néerlandaise n'avaient pas d'objection ; la banque néerlandaise confirme ; base en ciment coulé"
+  },
+  {
+   "nom": "Wikipédia, Eurobridges Spijkenisse",
+   "url": "https://en.wikipedia.org/wiki/Eurobridges_Spijkenisse",
+   "prouve": "Dates d'ouverture et noms des photos"
+  },
+  {
+   "nom": "BCE, règles de reproduction des billets",
+   "url": "https://www.ecb.europa.eu/euro/banknotes/images/html/index.en.html",
+   "prouve": "SPECIMEN en diagonale, 75 % de la longueur et 15 % de la largeur au moins, images à 72 dpi ; élément isolé permis sans fond qui ressemble à un billet"
+  },
+  {
+   "nom": "Wikipédia, Euro banknotes, section Bridges (renvoie au New York Times du 3 août 2001)",
+   "url": "https://en.wikipedia.org/wiki/Euro_banknotes",
+   "prouve": "Les premiers dessins de Kalina montraient de vrais ponts, dont le Rialto et le pont de Neuilly, puis ont été rendus plus neutres. Article du journal non ouvert"
+  },
+  {
+   "nom": "Euronews, 27 juillet 2026",
+   "url": "https://www.euronews.com/2026/07/27/you-can-visit-every-bridge-on-the-back-of-euro-banknotes-and-theyre-all-in-one-town",
+   "prouve": "Les sept ponts se visitent, ouverts entre 2011 et 2013"
+  },
+  {
+   "nom": "BCEAO, billet de 10 000 FCFA (page officielle)",
+   "url": "https://www.bceao.int/fr/content/billet-de-10000-fcfa",
+   "prouve": "Couple de touracos au verso, couleur violette"
+  }
+ ],
+ "risques": [
+  "Règle SPECIMEN : n'utiliser que les images officielles de la BCE, jamais retouchées ni découpées. Pour les effets, des chiffres et des silhouettes sur papier uni.",
+  "Ne jamais dire que de vrais ponts étaient sur les billets en circulation : c'était sur les projets de 1996.",
+  "L'histoire des cinq vrais ponts repose sur le récit de Russ Swan. Seuls le Rialto et Neuilly ont une deuxième trace (Wikipédia, d'après le New York Times de 2001). Euronews écrit même que les ponts n'ont jamais eu de modèle réel. Toujours dire « raconte Swan ».",
+  "Ne pas dire « sept vrais ponts » : Swan en a reconnu cinq. Ne pas dire « tout en béton » : Big Think parle d'acier pour le 200 et le 500.",
+  "Photos des ponts de Spijkenisse : la photo du pont de 50 est en CC BY-SA 4.0 (ScWikiSc). Notre règle évite cette licence. Demander par courriel une autorisation simple à l'auteur, à Robin Stam ou à la ville avant de fabriquer.",
+  "Vidéos récentes sur le même thème (Who Is On The Money, 12 vues ; Raison d'Objet, 16 vues) : garder notre angle, l'enquête de Swan, absent des titres français relevés.",
+  "L'effet d'actualité du 14 décembre baisse vite. Le sujet reste valable sans lui."
+ ],
+ "notes": {
+  "clic": 22,
+  "demande": 13,
+  "retention": 18,
+  "originalite": 8,
+  "vie": 8,
+  "faisabilite": 6
+ },
+ "total": 75,
+ "demande": "Le même fait raconté par Tom Scott a 1 117 584 vues (https://youtu.be/S9E1wsxOSzM) et Qxir fait 116 732 vues en 4 mois (https://youtu.be/61sxbM3hhoQ), mais avec 6,75 M et 1,26 M d'abonnés. En France, c'est l'annonce des billets qui marche : 89 273 vues chez M6 Info (https://youtu.be/bGsw6oViAas), 72 589 vues en 9 jours chez Basti Sans MS (https://youtu.be/_ro4qm7avZo). Les ponts eux-mêmes font peu : Le Point 540 vues en 3 ans (https://youtu.be/-2BfYWv1l6s), Tipsy 136 vues en 4 ans. Relevé du 27 décembre 2026.",
+ "certitude": "pari appuyé : l'intérêt pour les billets est prouvé en français, celui pour les ponts ne l'est pas.",
+ "musique_son": "Cordes pincées et petites percussions d'enquête, bruit de papier déchiré à chaque pont retiré, une seconde de silence avant l'arche du Rialto, puis vraie ambiance d'eau et de vélos pour Spijkenisse.",
+ "critique": {
+  "depart": "0:18 dans la première version ; vers 5:40 dans la nouvelle",
+  "raison": "En France, je clique une fois sur deux : le billet, je le connais, et « trop vrai » m'intrigue. À Dakar, plutôt non. Avant, la voix donnait la réponse dès 0:15 (« c'était fâcher tous les pays oubliés ») : je pouvais partir. Et elle ouvrait sur l'Inde alors que la miniature montrait Venise. Maintenant, je reste pour le pont qui n'est pas en Europe. Le passage sur les sept époques (5:40) est le plus scolaire : 40 secondes au plus.",
+  "corrige": "Titre refait. L'intro commence par le pont de la miniature. La réponse sort de l'intro et arrive à 3:35. L'enquête passe avant la règle, le wow avance de 3:45 à 1:50. Erreurs corrigées : sept ponts arrachés alors que Swan en a reconnu cinq ; « en béton » alors que deux ponts sont en acier selon Big Think ; Inde présentée comme un fait certain. Source officielle de la BCEAO à la place d'Afrik.com (403). Miniature réduite à deux éléments. Note baissée de 80 à 75."
+ },
+ "a_verifier": [
+  "Une image ou un document d'époque des projets de décembre 1996 (presse, archives BCE ou banque d'Autriche). Sans lui, la preuve de l'intro reste un récit. C'est le point le plus important.",
+  "L'article du New York Times du 3 août 2001 (« Etching the Notes of a New European Identity ») et celui de la BBC : bloqués ici. Ils peuvent confirmer le Rialto sans passer par Swan.",
+  "Le site de Russ Swan (russswan.com) renvoie une erreur 500 : à rouvrir.",
+  "Inde (5) et Ségovie (10) : Swan seul. La gravure indienne exacte n'est pas identifiée ; n'en montrer aucune comme si c'était elle.",
+  "Lettre de la BCE à Robin Stam : jamais vue, seulement rapportée.",
+  "Coût d'environ 1 million d'euros : Big Think seul.",
+  "Matière des ponts : Wikipédia dit base en béton et panneaux de béton coloré, Big Think dit acier pour le 200 et le 500. Ne pas en parler à la voix.",
+  "Photos ou vidéos de Spijkenisse : autorisation écrite à obtenir avant de fabriquer (celles trouvées sont en CC BY-SA 4.0).",
+  "Photo libre du Rialto : licence à noter. Miniature sans visage : accord du créateur.",
+  "M6 Info a publié un démenti (« Non, le patrimoine européen n'a pas été effacé des billets en euros », 6 339 vues en 4 jours, https://youtu.be/akevcmt7Qa8). Seul le titre a été lu : le regarder, c'est peut-être une bonne accroche."
+ ]
+}
