@@ -19,3 +19,6 @@ anim/page.js
 musique.log
 anim/rendu*.log
 montage.log
+miniature/d_*.png
+miniature/m_*.png
+miniature/chien_seul.jpg
