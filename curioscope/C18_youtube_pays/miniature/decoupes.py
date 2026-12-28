@@ -36,3 +36,8 @@ cv2.imwrite('chien_seul.jpg',np.clip(im*(1-m)+f*m,0,255).astype(np.uint8),[1,94]
 im=cv2.imread('chien_seul.jpg');H=[[400,700],[400,215],[440,196],[466,181],[477,172],[485,146],[489,141],[494,150],[499,166],[510,172],[528,173],[545,180],[560,187],[570,181],[577,169],[583,164],[588,171],[588,192],[591,212],[598,232],[605,247]]+P[2:25]+[[509,386],[499,384],[487,392],[477,404],[474,425],[474,450]]+[[480,700]]
 m=np.zeros(im.shape[:2],np.uint8);cv2.fillPoly(m,[np.array(H)],255);m=cv2.GaussianBlur(cv2.erode(m,np.ones((3,3))),(0,0),1.8)
 d=im.astype(np.float32)/255;d=np.where(d>.6,.6+(d-.6)*.78,d);cv2.imwrite('d_chien.png',np.dstack([(d*255).astype(np.uint8),m]))
+
+# pelage prolongé derrière la mâchoire (sinon un vide sous le cou)
+c=cv2.imread('d_chien.png',cv2.IMREAD_UNCHANGED).astype(np.float32);p=c[330:420,418:478,:3];t=np.tile(np.hstack([p,p[:,::-1]]),(3,2,1))[:220,:140]
+f=np.zeros_like(c);f[375:595,430:570,:3]=t;m=np.zeros(c.shape[:2],np.uint8);cv2.fillPoly(m,[np.array([[440,370],[520,378],[545,420],[538,445],[530,470],[440,470]])],255);m=cv2.GaussianBlur(m,(0,0),2).astype(np.float32)
+o=np.linspace(.96,.8,60);f[380:440,:,:3]*=o[:,None,None];a=c[...,3:]/255;r=c[...,:3]*a+f[...,:3]*(1-a);cv2.imwrite('d_chien.png',np.dstack([r,np.maximum(c[...,3],m)]).astype(np.uint8))

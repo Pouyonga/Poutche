@@ -55,4 +55,4 @@ Une nouvelle question chaque mercredi et chaque samedi à 17 h.
 
 **Voix** : voix.mp3 est la sauvegarde de voice.wav ; si le conteneur est neuf : `ffmpeg -i voix.mp3 -ar 44100 -ac 1 voice.wav`, puis `npm i world-atlas topojson-client topojson-server d3` (variable MODS), anim/frontieres.js, anim/anims.py, anim/tout.sh, monter.py, musique.py, montage.py.
 
-**Miniature** : miniature/C18_youtube_pays.jpg, trois lieux nommés, chien filmé au téléphone, €. Note du juge du cabinet sur la version livrée (il ne l'a pas fabriquée) : 8,2/10, publiable, sous les 9 visés ; il juge le 9 difficile avec trois lieux. Fabrication : miniature/decoupes.py (pip install opencv-python-headless) puis composition Q de miniature/maquettes.js.
+**Miniature** : miniature/C18_youtube_pays.jpg, trois lieux nommés, chien filmé au téléphone, bouton lecture rouge, €. Note du juge du cabinet (il ne l'a pas fabriquée) : 8,4/10 (7,7 pour la même avec un rond d'enregistrement), publiable, sous les 9 visés ; il juge le 9 difficile avec trois lieux. Fabrication : miniature/decoupes.py (pip install opencv-python-headless) puis composition R de miniature/maquettes.js.
