@@ -1,6 +1,6 @@
 # CurioScope : les 20 prochaines vidéos (mercredi et samedi, 17 h)
 
-Programmées dans YouTube au 27 décembre 2026, ne pas refaire : 28/12 ONU, 30/12 1er janvier, 2/1 café ou thé, 6/1 Chine, 9/1 Japonais, 13/1 Pacifique, 16/1 anglais, 23/1 ponts des euros, et les numéros 11 à 15 ci-dessous. Prochaine à fabriquer : le numéro 16.
+Programmées dans YouTube au 28 décembre 2026, ne pas refaire : 28/12 ONU, 30/12 1er janvier, 2/1 café ou thé, 6/1 Chine, 9/1 Japonais, 13/1 Pacifique, 16/1 anglais, 23/1 ponts des euros, et les numéros 11 à 20 ci-dessous. Le 21 est fait. Prochaine à fabriquer : le numéro 23 (le 22 se choisit avec les chiffres).
 
 Notes : contrôle des faits / envie de cliquer, sur 100. Ce sont des avis de relecteurs, pas des mesures. Le numéro est celui à écrire : « CurioScope vidéo N ».
 
@@ -11,11 +11,11 @@ Notes : contrôle des faits / envie de cliquer, sur 100. Ce sont des avis de rel
 | 13 | Sam 30 janvier | Plus grand que la France et sans rats : pourquoi ? | rats | 74 / 72 | **programmée dans YouTube** |
 | 14 | Mer 3 février | Ndiaye, Diarra, Traoré : pourquoi ces noms sont partout ? | noms | contrôlé au 1er cabinet / 73 | **programmée dans YouTube** |
 | 15 | Sam 6 février | En 1912, on a voulu faire rouler la France à gauche : pourquoi ? | gauche | 76 / 73 | **programmée dans YouTube** |
-| 16 | Mer 10 février | Tu crois Paris immense ? Pourquoi Toulouse est plus grande | paris | 72 / 72 | à faire |
-| 17 | Sam 13 février | Bretagne, Grande-Bretagne : laquelle a donné son nom à l'autre ? | bretagne | 77 / 65 | à faire |
-| 18 | Mer 17 février | Groenland oui, Monaco non : où peut-on monétiser sa chaîne YouTube ? | youtube_pays | 73 au premier contrôle | à faire ; liste à recompter la veille |
-| 19 | Sam 20 février | Tu dis soixante-dix. Pourquoi les Belges disent septante ? | septante | 77 au premier contrôle | à faire |
-| 20 | Mer 24 février | Pourquoi le Japon a deux électricités ? | japon | contrôlé au 1er cabinet / 72 | **faite** : `C20_japon/`, livrée dans le chat et dans le Kit (7 min 35, miniature « MÊME PAYS » 8/10) |
+| 16 | Mer 10 février | Pourquoi Paris est si petite ? Regarde ta carte | paris | 72 / 72 | **programmée dans YouTube** (relevé du 28 décembre) |
+| 17 | Sam 13 février | Bretagne, Grande-Bretagne : laquelle a donné son nom à l'autre ? | bretagne | 77 / 65 | **programmée dans YouTube** (relevé du 28 décembre) |
+| 18 | Mer 17 février | Abidjan, Monaco, Groenland : où peut-on monétiser sa chaîne YouTube ? | youtube_pays | 73 au premier contrôle | **programmée dans YouTube** (relevé du 28 décembre); liste à recompter la veille |
+| 19 | Sam 20 février | Pourquoi tu dis soixante-dix, et pas septante ? | septante | 77 au premier contrôle | **programmée dans YouTube** (relevé du 28 décembre) |
+| 20 | Mer 24 février | Pourquoi le Japon a deux électricités ? | japon | contrôlé au 1er cabinet / 72 | **programmée dans YouTube** (relevé du 28 décembre) |
 | 21 | Sam 27 février | Madagascar est en Afrique. Sa langue, d'Asie. Pourquoi ? | madagascar | 71 / 71 | **faite** : `C21_madagascar/`, livrée dans le chat et dans le Kit (8 min 29, miniature « ASIE ? » 8,7/10) |
 | 22 | Mer 3 mars | **LIBRE** : suite de la vidéo qui marche le mieux (secours : La France a un jumeau à l'autre bout du monde) | jumeau | secours : 66 | à choisir vers le 20 février avec les chiffres de Studio (accord du créateur, 27 décembre) |
 | 23 | Sam 6 mars | Pourquoi le Ghana et le Bénin portent le nom d'un royaume étranger ? | ghana | contrôlé au 1er cabinet / 68 | à faire ; 70 ans de l'indépendance du Ghana ce jour-là |

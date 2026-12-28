@@ -1,160 +1,340 @@
-# Fabrique les prompts ciblés, un par vidéo : PROMPTS.md (relecture) et prompts.json (onglet « Prompts » du Kit)
+# Fabrique les prompts complets, un par vidéo : PROMPTS.md (relecture) et prompts.json (onglet « Prompts » du Kit)
+# Une vidéo lancée ou faite : ajouter son numéro dans FAIT, relancer, republier prompts.json dans le Kit.
 import json
-V=[
-(13,"Sam 30 janvier","rats","Plus grand que la France et sans rats : pourquoi ?","",
-"Dès la première image, un vrai rat, énorme, traité comme un hors-la-loi : ici, en avoir un chez soi est interdit.",
-"Un jeu de surveillance : le spectateur doit repérer le rat dans une vraie photo de ferme ou de grange avant la fin du compte à rebours.",
-"La grange qui se remplit de rats en papier, puis la même animation avec les vrais chiffres officiels le long de la frontière.",
-"Un vrai rat brun photographié et détouré, sur fond uni, avec une étiquette. Piste : ILLÉGAL ICI. Pas de rat mort, pas de poison.",
-"La cause est à réécrire : les raisons officielles sont plusieurs, ne pas en garder une seule. L'Alberta agit dès 1950, la Saskatchewan seulement en 1963. Trouver les surfaces officielles avant de garder « plus grand que la France ». La photo de rat du dossier vient de Bogotá : le dire ou la remplacer.",
-"Rien à demander, sauf si une photo de grange ou de rat manque."),
-(14,"Mer 3 février","noms","Ndiaye, Diarra, Traoré : pourquoi ces noms sont partout ?","Elle doit sortir avant le Ramadan (vers le 8 février).",
-"Une vraie liste officielle de députés du Sénégal, le même nom de famille surligné encore et encore, avec un compteur.",
-"Le spectateur cherche son propre nom, ou celui d'un ami, dans un tableau de correspondances entre deux pays.",
-"Deux vraies listes, Dakar et Bamako : les étiquettes se détachent, se retournent et montrent le nom équivalent de l'autre côté.",
-"De vraies étiquettes de nom photographiées, toutes identiques (NDIAYE, NDIAYE, NDIAYE). Pas de carte découpée si la photo suffit.",
-"La cause du grand nombre de Ndiaye n'est pas prouvée : le dire à l'écran. Ne jamais dire qu'une frontière change un nom. Noms de famille seuls, jamais de personne privée. Ton de respect : ce sont des familles vivantes.",
-"La vraie voix d'une personne sénégalaise ou malienne qui dit son nom et le salut lié à son nom. Prépare-moi un message WhatsApp court, avec demande d'accord, AVANT la voix."),
-(15,"Sam 6 février","gauche","En 1912, on a voulu faire rouler la France à gauche : pourquoi ?","",
-"La vraie page de 1912 qui dit de prendre à gauche, surlignée : on croit lire une loi anglaise, elle est française.",
-"Le spectateur prend le volant : assis à droite, derrière une charrette, il doit dire quand il peut doubler.",
-"On ne déplace pas le volant, on déplace la route entière sous la voiture.",
-"Un vrai volant ou une vraie voiture de 1912, photo libre d'un musée ou d'une archive, avec 1 à 3 mots.",
-"« A failli » exagère : projet adopté à une voix en commission, refusé en masse par les communes. Dire « la majorité des constructeurs ». Retrouver la page de La Vie automobile de 1910 (p. 250-251) et une deuxième source sur la place du volant. Sans elle, propose-moi le sujet suivant.",
-"Rien à demander."),
-(16,"Mer 10 février","paris","Tu crois Paris immense ? Pourquoi Toulouse est plus grande","Lis d'abord curioscope/cabinet/rapports/controle_paris_septante_bretagne.md : ce second contrôle passe avant le dossier.",
-"Les vraies formes de Paris et de Toulouse, découpées à la même échelle : Paris se pose dans Toulouse, et il reste de la place. Dire « en surface » tout de suite. Ne pas ouvrir sur Arles : une autre vidéo le fait déjà.",
-"Combien de fois Paris tient-elle dans Marseille ? Le spectateur parie avant de voir les formes se poser (surfaces officielles à vérifier).",
-"L'ancien mur de Thiers se pose sur la limite d'aujourd'hui, et les deux tracés se répondent.",
-"Paris découpée en papier, posée à côté de Toulouse, à la même échelle, reconnaissable en une seconde. Piste : SI PETITE ?",
-"Ne dis ni « jamais bougé » ni « petites retouches » : environ un quart du Paris actuel a été ajouté après 1860 (bois de Boulogne et de Vincennes, zone autour du mur). La vraie question : pourquoi Paris n'a plus avalé de villes voisines. Le périphérique n'est pas la cause : le mur vient avant. Pour le pourquoi, lire en entier l'historien Bellanger et dire « une explication d'historien », pas « la cause prouvée ». Ne pas aligner les dates du mur vers 1:30. 185 communes de métropole plus grandes que Paris : c'est notre compte, à refaire.",
-"Un habitant dont la rue sépare Paris de la banlieue : une photo ou sa voix, avec son accord."),
-(17,"Sam 13 février","bretagne","Bretagne, Grande-Bretagne : laquelle a donné son nom à l'autre ?","Lis d'abord curioscope/cabinet/rapports/controle_paris_septante_bretagne.md : ce second contrôle passe avant le dossier.",
-"« La première Bretagne n'était pas en France » : l'étiquette quitte la France et se pose sur l'île.",
-"Placer trois noms, Armorique, Britannia et Petite Bretagne, sur une carte sans aucun mot.",
-"Le nom traverse la Manche avec des bateaux, puis la carte se renomme toute seule.",
-"Une étiquette BRETAGNE attachée par une ficelle aux deux terres. Elle ne donne pas la réponse.",
-"La fuite devant les Saxons est l'explication classique, mais une historienne doute d'une migration de masse : donner les deux avis, sans nier les arrivées. Trouver une source solide sur « Grande ». « Grande » ne veut pas dire « glorieuse ». Éviter l'ADN et la Loire-Atlantique. D'autres vidéos sur des noms de pays suivent (Ghana et Bénin, puis Guinée) : garder une construction bien à elle.",
-"Un Breton qui lit un nom de lieu. Prépare-moi un message court, avec demande d'accord, AVANT la voix."),
-(18,"Mer 17 février","youtube_pays","Groenland oui, Monaco non : où peut-on monétiser sa chaîne YouTube ?","Une seule vidéo de ce genre : on parle de la carte du monde, pas de gagner de l'argent sur YouTube.",
-"La vraie liste officielle de YouTube, posée sur une carte : le Groenland y est, Monaco n'y est pas.",
-"Oui ou non ? Le spectateur devine, pays par pays, si une chaîne basée là-bas peut s'inscrire.",
-"Les pays absents s'éteignent un par un sur la carte, avec un compteur jusqu'à 87.",
-"Une carte en papier avec deux étiquettes, OUI et NON. Pas de billets, pas de bouton YouTube. Ne pas copier « 41 PAYS EXCLUS ».",
-"Aucune raison officielle : le dire tôt, séparer faits et hypothèses. Dire « pas dans la liste », jamais « personne n'est payé » : Google affiche des moyens de paiement YouTube pour des pays absents. Recompter la liste la veille. Revérifier le seuil de 8 000 heures du 1er février. Russie, Chine et Iran : autres histoires. Ne pas expliquer comment tricher sur son pays.",
-"La vraie voix d'une personne qui crée des vidéos à Abidjan, Douala, Cotonou, Lomé ou Port-au-Prince. Prépare-moi un message court, avec demande d'accord, AVANT la voix."),
-(19,"Sam 20 février","septante","Pourquoi tu dis soixante-dix, et pas septante ?","Lis d'abord curioscope/cabinet/rapports/controle_paris_septante_bretagne.md : ce second contrôle passe avant le dossier.",
-"Une surprise française : en 1945, l'école conseillait encore « septante » pour apprendre à calculer.",
-"80 en Belgique : huitante ou quatre-vingts ? Le spectateur parie (quatre-vingts).",
-"La carte du début du XXe siècle s'allume : on disait « septante » dans tout l'est de la France.",
-"Une vraie ardoise d'écolier avec 70 = ?",
-"Texte de 1945 introuvable : le citer d'après le linguiste Mathieu Avanzi et l'Académie, ne pas le montrer comme lu. Au Moyen Âge, « septante » était minoritaire (environ 10 %) : ne pas dire que les deux vivaient à égalité, ni que la France l'a « abandonné ». Vaugelas ne décide pas seul. Ajouter le rôle des patois, puis de l'école. Ne pas dire « les Français ont changé » ni « ça vient des Gaulois ». Ouvrir par la France, pas par la Belgique : une autre chaîne a presque le même titre.",
-"Un Belge, un Suisse et un Français lisent le nombre 97. Prépare-moi un message court, avec demande d'accord, AVANT la voix."),
-(20,"Mer 24 février","japon","Pourquoi le Japon a deux électricités ?","",
-"Une même ville, une même rivière : d'un côté du pont l'électricité n'est plus la même.",
-"Le spectateur vérifie chez lui : lire la petite étiquette d'un chargeur et trouver le « 50/60 Hz ».",
-"Deux horloges identiques partent ensemble, une sur chaque rive, et ne donnent plus la même heure.",
-"Une vraie prise, une vraie étiquette de chargeur ou une vraie horloge, photographiée de près, coupée en deux.",
-"Couper la phrase de fin qui annonce une autre vidéo. L'expérience des horloges dépend du type d'horloge : le dire. Vérifier chaque chiffre sur les coupures de 2011.",
-"Demande-moi une photo nette de l'étiquette d'un chargeur, prise avec mon téléphone (numéro de série caché)."),
-(21,"Sam 27 février","madagascar","Madagascar est en Afrique. Sa langue, d'Asie. Pourquoi ?","",
-"On compte jusqu'à cinq dans deux langues séparées par un océan, et cela se ressemble.",
-"Le spectateur doit reconnaître des mots malgaches parmi des mots d'Asie et d'Afrique.",
-"L'île s'allume village par village quand un mot se répand, puis d'autres mots arrivent d'Afrique sans éteindre les premiers.",
-"Une vraie photo qui étonne (pirogue à balancier, rizière de Madagascar que l'on croit en Asie), avec 1 à 3 mots.",
-"« 30 femmes » est le milieu d'une fourchette de 3 à 746 : montrer la fourchette. Donner les deux avis sur l'arrivée. Recouper les nombres en maanyan de l'ouverture. Ne jamais dire que les Malgaches « ne sont pas africains ».",
-"Une vraie voix malgache qui compte jusqu'à cinq et dit 6 mots. Prépare-moi un message court, avec demande d'accord, AVANT la voix. Si je ne trouve personne, cherche un enregistrement libre."),
-(22,"Mer 3 mars","jumeau","La France a un jumeau à l'autre bout du monde","ATTENTION, le 3 mars est une date LIBRE et ce sujet n'est que le secours. Avant de fabriquer, demande-moi les captures de YouTube Studio et propose-moi la suite de la vidéo qui a le mieux marché. Fais le jumeau seulement si je le choisis et si une vraie photo convient pour la miniature.",
-"Une côte que l'on croit bretonne, puis le nom du vrai pays.",
-"Trois paires de photos : France, ou l'autre bout du monde ?",
-"Deux cartes de France avec le même calcul, à trente ans d'écart : le jumeau a bougé.",
-"Une vraie photo d'un paysage que tout le monde prendrait pour la France. Piste : PAS EN FRANCE.",
-"Le gagnant change selon les seuils choisis : le dire clairement, ou changer la question du titre. Refaire tourner les calculs du dossier avant d'écrire.",
-"Rien à demander, sauf une photo de côte française si elle manque pour le jeu."),
-(23,"Sam 6 mars","ghana","Pourquoi le Ghana et le Bénin portent le nom d'un royaume étranger ?","Ce jour-là, le Ghana fête les 70 ans de son indépendance : la date ne bouge pas.",
-"Le nom GHANA se décolle du pays et part vers le nord-ouest, là où était le vrai empire.",
-"Le spectateur pose lui-même le nom au bon endroit sur la carte.",
-"Le nom sous le nom : trois étiquettes collées l'une sur l'autre, que l'on soulève.",
-"Une vraie photo (timbre, pièce ou affiche de l'indépendance) avec une étiquette qui n'est pas à sa place.",
-"Couper la phrase de fin qui annonce une autre vidéo. Ton de respect pour une fête nationale. Dire ce qui est choix politique et ce qui est légende.",
-"Une vraie voix ghanéenne ou béninoise qui dit le nom de son pays et ce qu'il représente. Prépare-moi un message court, avec demande d'accord, AVANT la voix."),
-(24,"Mer 10 mars","gares","Pourquoi les gares françaises mentaient sur l'heure ?","La date est exacte : nuit du 10 au 11 mars 1911. Elle ne bouge pas.",
-"Deux horloges de la même gare, dehors et dedans, qui ne donnent pas la même heure.",
-"Le spectateur a un train à prendre : court-il, ou a-t-il le temps ?",
-"La nuit où deux aiguilles reculent et tombent enfin d'accord.",
-"Une vraie horloge de gare ancienne, énorme, un peu usée, avec un détail impossible.",
-"Vérifier dans les textes officiels les minutes exactes de chaque heure avant l'animation. Aucune horloge à l'écran ne doit contredire la voix.",
-"Demande-moi une photo d'une horloge de gare près de chez moi, sans visage."),
-(25,"Sam 13 mars","nice","Pourquoi Nice est devenue française ?","Deux vidéos de chaînes moyennes ont marché, mais les petites chaînes ont échoué sur ce sujet : l'ouverture et la miniature décident de tout.",
-"Garibaldi, le héros qui a fait l'Italie, est né… à Nice. Et c'est en faisant l'Italie que sa ville devient française.",
-"Italienne ou française ? Des noms de rues et de plats de Nice : le spectateur parie.",
-"Le marché sur une vraie carte : l'armée française part vers l'Italie, et Nice et la Savoie glissent vers la France.",
-"Une vraie plaque de rue de Nice en deux langues, ou une vraie photo de Nice avec l'étiquette ITALIE ? en papier. Une seule idée, 0 à 3 mots.",
-"Dire « royaume de Piémont-Sardaigne » : l'Italie n'existe pas encore en mars 1860. Traité signé avant le vote : le montrer. 99 % des votants, mais environ 84 % des inscrits. La fraude est une accusation : donner les deux avis. Relire les chiffres chez un historien. La vidéo de Paris (10 février) parle déjà de 1860 : ne pas refaire la même ouverture.",
-"Une personne de Nice qui lit une plaque de rue en niçois. Prépare-moi un message court, avec demande d'accord, AVANT la voix."),
-(26,"Mer 17 mars","turc","Kuaför : pourquoi la Turquie a gardé ce mot français ?","Sujet provisoire : si une vidéo récente a bien marché, propose-moi d'abord sa suite.",
-"Le spectateur lit une vraie enseigne à voix haute et entend un mot français.",
-"Cinq enseignes turques à deviner à l'oreille.",
-"Deux portes : l'une chasse des mots, l'autre est restée grande ouverte.",
-"Une vraie enseigne KUAFÖR photographiée dans la rue, un peu usée.",
-"Le mot est attesté en 1929, la chasse aux mots commence en 1932 : ne pas dire qu'il a « survécu ». « Kuaför nommait autre chose que berber » est contredit par le dictionnaire officiel.",
-"Une vraie voix turque pour cinq mots. Prépare-moi un message court, avec demande d'accord, AVANT la voix."),
-(27,"Sam 20 mars","guinee","Guinée, Cameroun, Gabon : d'où viennent vraiment ces noms ?","C'est la version longue de notre vidéo Guinée de 2025, qui reste en ligne : nouvelle question, nouvelles images. Si la vidéo Ghana et Bénin n'a pas marché au bout de 7 jours, dis-le moi et propose de la reculer.",
-"Trois objets sans aucun mot : des crevettes, un manteau, un lion. Trois pays se cachent derrière.",
-"Associer chaque objet au bon pays avant la réponse.",
-"Les objets glissent sur la côte et deviennent les noms, sur une vraie carte ancienne libre de droits.",
-"Une vraie crevette énorme posée sur une carte du Cameroun, avec 1 à 3 mots.",
-"L'origine de « Guinée » est discutée (mot berbère ou ville de Djenné) : la garder pour la fin et montrer les deux pistes. Ne jamais dire « les marins ont inventé tous ces noms ». Trouver une source d'historien pour chaque nom. Ne raconter ni le Ghana ni le Bénin.",
-"La vraie voix d'une personne du Cameroun, du Gabon ou de Guinée qui dit le nom de son pays. Prépare-moi un message court, avec demande d'accord, AVANT la voix."),
+FAIT = set()
+
+RECUP = """git fetch origin claude/vibrant-feynman-2w39gr && git merge --no-edit FETCH_HEAD
+Regarde aussi, sans les fusionner, les branches origin/claude/* qui contiennent un dossier curioscope/C22_ à C30_ (git ls-tree) : ce sont les vidéos faites depuis."""
+
+LIRE = """Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes. Lis aussi curioscope/cabinet/rapports/labo_faits.md, labo_clic.md, v2_retention.md et v2_miniatures.md, et les corrections de curioscope/LISTE_VIDEOS.md.
+Modèle de fabrication : curioscope/C21_madagascar/. En cas de désaccord : ce prompt, puis LISTE_VIDEOS.md, puis le dossier du sujet."""
+
+MINI = """- Au moins 6 idées, 3 maquettes. Une seule chose énorme, 0 à 3 mots, fond simple, coin bas droit libre pour la durée.
+- Vraie photo libre de droits et créditée de préférence. Dessin permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée, jamais de visage.
+- Police curioscope/polices/Bricolage-800-etroit.ttf, jamais Anton.
+- Différente des dernières (curioscope/cabinet/miniatures_recentes/, plus celles des vidéos faites depuis) : pas deux réveils (20), pas un grand mot blanc suivi de « ? » sur ciel bleu (21).
+- Jugée à 168 pixels de large, à côté des trois précédentes et de vraies concurrentes, par un agent qui ne l'a pas fabriquée. Donne-moi SA note, pas la tienne. Sous 9/10, recommence, 3 tours au plus ; ensuite, livre la meilleure et dis ce qui manque."""
+
+RYTHME = """- 8 à 9 minutes, sans remplissage. Repère : 3 minutes regardées par vue engagée.
+- Au moins 20 % du temps sur de vraies preuves : captures des vrais documents, phrase entourée, lisible au téléphone.
+- Une image 2 fois au plus, un changement de forme toutes les 60 à 90 secondes, 6 clips d'illustration au plus, aucun plan vague.
+- Ouverture, jeu, couleurs et moment fort différents des deux vidéos précédentes.
+- Lou et Globi agissent dans les jeux, sans se présenter. Bruitages rares, musiques existantes seulement.
+- Bannis : « ce n'est pas tout », « tu ne vas pas y croire », « plongeons dans », « trois suspects », les rafales de phrases de deux mots, l'annonce de la vidéo suivante."""
+
+CONTROLE = """AVANT LA VOIX, cinq relecteurs séparés :
+1. Faits : il rouvre chaque source. Un fait clé sans deux sources sérieuses sort de la vidéo.
+2. Rétention : il note chaque promesse et sa seconde de paiement, puis retire chaque bloc dont l'absence ne gêne pas. La vraie réponse arrive après 70 %.
+3. Un Français qui ne connaît rien au sujet : à quelle seconde part-il, et pourquoi ?
+4. {regard} Dis-moi que ce relecteur est simulé.
+5. Direction artistique : qu'est-ce qui fait IA ici ?
+Corrige tout ce qui est « bloquant » ou « important », puis fais relire.
+Vérifie le solde ElevenLabs avant la voix : voix « Victoire », une seule prise. Teste d'abord les mots étrangers.
+AVANT DE LIVRER : fabrique/controle.py doit passer. Un relecteur neuf regarde des images de toute la vidéo et vérifie textes, sous-titres, chapitres, crédits et son."""
+
+LIVRER = """Dans le chat et dans le Kit CurioScope : vidéo MP4, une miniature avec sa note, un seul titre, description avec chapitres, sources, limites et crédits, tags, sous-titres .srt, commentaire à épingler, date et heure.
+Dis-moi honnêtement les trois points les plus faibles. Mets à jour la ligne de cette vidéo dans LISTE_VIDEOS.md, puis commit et push.
+
+J'autorise plusieurs agents en parallèle (Workflow). Ne me pose une question que si tu es bloqué."""
+
+HUM = """- Commence par me donner un message WhatsApp court : {qui} Avec son accord écrit pour YouTube.
+- Continue le travail en attendant et laisse la place prête. Sans réponse au moment du rendu, livre sans.
+- Un enregistrement trouvé en ligne n'entre dans le montage que si sa licence le permet. Attention à CC BY-SA : l'associer à une vidéo peut obliger à partager toute la vidéo sous cette licence."""
+
+V = [
+dict(n=23, date="Sam 6 mars", jour="samedi 6 mars 2027", cle="ghana", dossier="C23_ghana_benin", etat="à lancer",
+ titre="Pourquoi le Ghana et le Bénin portent le nom d'un royaume étranger ?",
+ note="Ce jour-là, le Ghana fête les 70 ans de son indépendance : la date ne bouge pas.",
+ but="""Le spectateur doit finir en se disant : « Un nom de pays ne dit pas toujours où tu es. Il dit parfois ce que tu veux devenir. »
+C'est une enquête sur deux étiquettes posées loin de leur origine, pas un cours sur les empires.
+Public : les Français d'abord, puis le Bénin, le Ghana et toute l'Afrique francophone. Ton de fête et de respect, jamais moqueur.""",
+ ouv="""- 0 à 4 s : l'étiquette GHANA se décolle du pays et file vers le nord-ouest. « Le Ghana porte le nom d'un empire… qui n'était pas au Ghana. »
+- 4 à 9 s : la preuve entourée, le débat du parlement de Londres, 11 décembre 1956 : « an ancient kingdom, in what is now French territory ».
+- 9 à 13 s : même surprise pour le Bénin : le royaume des célèbres bronzes était au Nigeria.
+- 13 à 17 s : la question du titre.
+- 17 à 23 s : ce qu'on croit : une erreur de carte. Ce qui casse l'idée : des députés en ont débattu, et l'un d'eux a protesté.
+- 23 à 30 s : une seule promesse : « Sous le nom Bénin, il y a un vieux décret français. Sa date change tout. » Rappelle-la une fois avant de la payer.
+- 30 à 45 s : le jeu commence : pose toi-même l'étiquette GHANA au bon endroit sur une carte muette.""",
+ plan="""1. La mesure : distance entre le Ghana d'aujourd'hui et l'ancien empire (sud de la Mauritanie, ouest du Mali). « Notre calcul ».
+2. Le vrai Ghana, en 60 secondes au plus : « ghana » était le titre du roi, et sa capitale n'est toujours pas identifiée avec certitude. Le dossier s'y attarde trop : c'est là que les gens partent.
+3. La dispute, une seule scène avec des personnages, avant 3 min 30 : le député Braimah demande pourquoi prendre le nom d'une nation vaincue. On vote.
+4. Pourquoi ce nom : Nkrumah, « non par romantisme, mais comme une inspiration pour l'avenir ».
+5. Changement de forme, le deuxième trou : le Dahomey devient Bénin en 1975. Le spectateur parie sur la raison.
+6. Après 70 %, le retournement : le mot Bénin était déjà là en 1893.
+7. Contre-exemple court : le Mali, lui, est bien sur une partie de son ancien empire.
+8. La réponse en deux phrases, les étiquettes reviennent, une question simple.""",
+ fort="« Le nom sous le nom » : trois étiquettes collées l'une sur l'autre. On soulève BÉNIN 1975, dessous DAHOMEY 1894, dessous BÉNIN 1893. Silence, puis le vrai document.",
+ faits="""Relus à la source le 28 décembre 2026 :
+- Débat britannique du 11 décembre 1956 : nom choisi « in accordance with local wishes », royaume « in what is now French territory south of the Sahara » (api.parliament.uk/historic-hansard).
+- « La colonie du Bénin est créée par décret du 10 mars 1893, avant d'être étendue et organisée, en 1894, sous le nom de Dahomey » (Digithèque MJP, mjp.univ-perp.fr/constit/bj1841.htm ; Journal officiel du 17 mars 1893, p. 1378).
+- Boycott du 3 août 1956 et phrase de Braimah : MyJoyOnline, 3 août 2020, d'après un livre.
+Pièges à corriger avant la voix :
+- « Royaume étranger » : le nom Bénin est passé par le golfe du Bénin. Le dire, sinon le titre semble trompeur.
+- Deux raisons existent pour 1975 : un nom plus large que celui d'un seul royaume, et la gloire de l'Afrique d'avant la colonisation. Montrer les deux, n'en choisir aucune.
+- Phrase de Braimah : « selon un livre qui cite les débats ». Ne pas reprendre comme vraie sa version, le Songhaï vainqueur du Ghana.
+- Le lien entre les Akan et l'ancien Ghana : « ils pensaient que », jamais un fait.
+- Essaie d'ouvrir le Journal officiel sur Gallica et l'ordonnance de 1975.
+- Ne raconte pas la Guinée, le Cameroun ni le Gabon : c'est la vidéo du 20 mars.""",
+ qui="une personne du Bénin ou du Ghana dit le nom de son pays, puis en une phrase ce que ce nom représente pour elle.",
+ regard="Un regard béninois ou ghanéen exigeant : fierté, mots justes, clichés.",
+ mini="""A. Un vrai timbre : des timbres de la Côte-de-l'Or auraient été réimprimés « GHANA » pour l'indépendance de 1957 (à vérifier, avec les droits). Un nom posé sur un autre : exactement notre sujet.
+B. Une vraie photo du Ghana, énorme et reconnaissable, avec une étiquette qui n'est pas à sa place : « PAS LÀ ! ».
+C. Un vrai bronze du royaume du Bénin libre de droits, avec l'étiquette « NIGERIA »."""),
+
+dict(n=24, date="Mer 10 mars", jour="mercredi 10 mars 2027", cle="gares", dossier="C24_gares", etat="à lancer",
+ titre="Pourquoi les gares françaises mentaient sur l'heure ?",
+ note="La date est exacte : l'écart disparaît dans la nuit du 10 au 11 mars 1911. Elle ne bouge pas.",
+ but="""Le spectateur doit finir en se disant : « La gare mentait. Mais elle t'attendait. »
+C'est une histoire de voyageur pressé, pas un cours sur les fuseaux horaires.
+Public : tous ceux qui ont déjà couru pour un train. Point faible connu : rien ne prouve que les gens cherchent ce sujet. Le clic dépend donc surtout de la miniature et du mot « mentaient ».""",
+ ouv="""- 0 à 5 s : tu cours vers une vieille gare. Dehors, 8 h 02. Tu passes la porte : 7 h 57.
+- 5 à 11 s : la preuve entourée, un guide de voyage de 1907 : cinq minutes d'écart, exprès.
+- 11 à 14 s : la question du titre.
+- 14 à 21 s : « Ton train est à huit heures. Raté, ou pas ? Décide maintenant. »
+- 21 à 30 s : une seule promesse : « Le jour où la France arrête, elle vote une loi où il manque un mot. Tu vas le trouver. »
+- 30 à 45 s : première réponse : non, tu n'as pas raté ton train. Et le mensonge était imprimé dans le guide.
+La vidéo 20 montrait déjà deux horloges identiques : ici, on suit UN voyageur, UN billet et UNE porte.""",
+ plan="""1. La règle du quai : seule l'heure de l'intérieur commande le départ.
+2. Avant : chaque ville a son midi. 50 secondes au plus, carte animée. C'est le premier endroit où les gens partent.
+3. Trois heures sur le même trottoir, à Brest : la ville, Paris, le quai. Le spectateur choisit la bonne.
+4. La raison donnée à l'époque : « donner des jambes aux voyageurs attardés ». Lien avec toi : ton réveil avancé de cinq minutes.
+5. Le retournement drôle : cinq minutes de moins que Paris, c'est presque l'heure du méridien de Rouen. Même à Marseille.
+6. La loi du 9 mars 1911 : le jeu du mot absent. La réponse est Greenwich.
+7. Après 70 %, la nuit où tout s'aligne (moment fort).
+8. Aujourd'hui, c'est l'inverse : on rejoue l'ouverture avec les règles du TGV. Cette fois, il est parti.""",
+ fort="La nuit du 10 au 11 mars 1911 : dehors on recule de 9 minutes, dedans de 4 seulement. 9 moins 4 égale 5, l'écart disparaît. Musique coupée, un tic par minute.",
+ faits="""Relu le 28 décembre 2026 : SNCF Connect écrit « jusqu'à 2 minutes avant le départ » pour le TGV INOUI. À relire la semaine de la fabrication.
+Refaits par le calcul : Rouen est à environ 1 degré 15 à l'ouest de Paris, soit 5 minutes ; quand il est midi à Paris, il est environ 11 h 33 à Brest et 12 h 20 à Nice.
+Sources principales, à rouvrir dans un navigateur : l'Annuaire Marchal de 1907, p. 1025 et 1026 (ekeving.se), et Lucien Baillaud, « Les chemins de fer et l'heure légale », 2006 (journals.openedition.org/rhcf/416). Je n'ai pas pu les rouvrir aujourd'hui.
+Pièges à corriger avant la voix :
+- « Mentaient » : l'écart était connu et imprimé. Le dire dans la première minute.
+- Le mot Greenwich est absent de la loi, mais son titre parle des fuseaux horaires. Ne jamais dire que la loi cache tout.
+- Brest et Nice : écrire « notre calcul » à l'écran, ce ne sont pas des relevés d'époque.
+- « Le méridien de Rouen », jamais « une heure calculée à Rouen ».
+- Une autre source donne la nuit du 18 au 19 mars. Suivre les textes officiels et essayer d'ouvrir le Journal officiel sur Gallica.
+- Personne ne sait qui a eu l'idée : le dire, ne pas promettre de coupable.
+- La gare de l'ouverture est une reconstitution : l'écrire.
+- Aucune horloge à l'écran ne doit contredire la voix : contrôler chaque cadran, image par image.""",
+ qui="un cheminot, un ancien chef de gare ou un proche raconte en une phrase le train qu'il a raté de peu. Demande-moi aussi une photo d'une vieille horloge de gare près de chez moi, sans visage.",
+ regard="Un passionné de trains très pointilleux : dates, gares, vocabulaire.",
+ mini="""A. Une vraie horloge de gare ancienne, énorme, à qui il manque une part de cinq minutes, comme une tarte. « 5 MIN CACHÉES ».
+B. Un vrai billet de train ancien en carton, énorme, avec « RATÉ ? ».
+C. Une vraie porte de gare ancienne avec une seule horloge au-dessus et une étiquette « FAUX »."""),
+
+dict(n=25, date="Sam 13 mars", jour="samedi 13 mars 2027", cle="nice", dossier="C25_nice", etat="à lancer",
+ titre="Pourquoi Nice est devenue française ?",
+ note="Deux vidéos sur ce sujet ont bien marché, mais plusieurs petites chaînes ont échoué : l'ouverture et la miniature décident de tout.",
+ but="""Le spectateur doit finir en se disant : « On leur a demandé leur avis… une fois le traité signé. »
+C'est l'histoire d'un échange entre deux souverains, vue depuis la rue d'une ville.
+Public : les Français, surtout ceux qui ont de la famille italienne ou des vacances sur la Côte d'Azur.""",
+ ouv="""- 0 à 4 s : « Garibaldi, le héros de l'Italie, est né à Nice. Et ce jour-là, en 1807… Nice était française ! »
+- 4 à 9 s : la preuve entourée : un vrai document sur sa naissance, ou une vraie carte de l'époque.
+- 9 à 12 s : la question du titre.
+- 12 à 18 s : ce qu'on croit : la France a pris Nice par la guerre, ou les habitants l'ont demandé.
+- 18 à 25 s : ce qui casse l'idée : l'armée française se battait POUR l'Italie, et le traité est signé avant le vote.
+- 25 à 30 s : une seule promesse : « Il y a un chiffre énorme dans ce vote : 99 %. Tu vas voir ce qu'il cache. »
+- 30 à 45 s : le jeu : une année s'affiche, tu réponds « France » ou « pas France ». 1800, 1820, 1861.
+Si la naissance de Garibaldi en ville française n'a pas deux sources sérieuses, trouve une autre ouverture aussi forte.""",
+ plan="""1. La ville qui change de camp : résultat du jeu. Elle n'est pas « devenue », elle est REdevenue française.
+2. Le marché : à Plombières, en 1858, Napoléon III promet son armée au royaume de Piémont-Sardaigne contre l'Autriche. Une seule scène, comme une négociation.
+3. La guerre, 30 secondes : pas de liste de batailles.
+4. Changement de forme : le vote. Le spectateur reçoit son bulletin, puis découvre la date du traité.
+5. Le 99 % ouvert en deux : la part des votants, puis la part des inscrits.
+6. Les deux avis sur ce vote : adhésion réelle, ou vote sous pression. Montrer les deux.
+7. Après 70 %, la vraie réponse : un échange. Garibaldi fait l'Italie… et perd sa ville.
+8. Le bout oublié : Tende et La Brigue, françaises seulement en 1947.
+9. La réponse en deux phrases, retour à la plaque de rue de l'ouverture.""",
+ fort="Le marché sur une vraie carte ancienne : l'armée française glisse vers l'Italie et, au même rythme, Nice et la Savoie glissent vers la France.",
+ faits="""ATTENTION : ce dossier est le moins solide de la liste, surtout Wikipédia et Herodote. Commence par une vraie enquête et rends-moi une note. Sous 65/100, arrête et propose deux autres sujets.
+Chiffres du comté de Nice à retrouver chez un historien : 30 712 inscrits, 25 743 oui, 160 non, 30 nuls, 4 779 abstentions. L'addition tombe juste : environ 99 % des votants, mais environ 84 % des inscrits.
+Pistes : Henri Courrière, Cahiers de la Méditerranée ; Paul Guichonnet ; archives des Alpes-Maritimes ; dossier de l'académie de Nice (de nouveau ouvert après le 4 janvier).
+Pièges à corriger avant la voix :
+- En mars 1860, le royaume d'Italie n'existe pas encore : dire « royaume de Piémont-Sardaigne ».
+- La fraude est une accusation, pas un fait établi. Donner les deux avis, sans trancher.
+- Montrer la date du traité (24 mars 1860) et celles du vote (15 et 16 avril).
+- La date de prise de possession varie selon les sources (12 ou 14 juin) : s'en passer.
+- Aucun parti pris sur les revendications d'aujourd'hui, aucune moquerie.
+- La vidéo sur Paris (10 février) parle déjà de 1860 : ne pas refaire la même ouverture ni les mêmes plans.""",
+ qui="une personne de Nice lit une plaque de rue en niçois, puis dit si dans sa famille on se sentait plutôt d'ici ou d'Italie.",
+ regard="Un Niçois et un Italien, tous les deux exigeants : langue, fierté, histoire.",
+ mini="""A. Une vraie chaise bleue de la Promenade des Anglais, énorme, avec une vraie étiquette de prix : « ÉCHANGÉE ».
+B. Une vraie plaque de rue en deux langues, énorme, avec un mot qui étonne.
+C. Un bulletin « OUI » énorme, inspiré d'un vrai bulletin de 1860, avec « 99 % ».
+Pas de « ITALIE ? » : ce serait la copie de la miniature Madagascar (« ASIE ? »), sortie deux semaines plus tôt."""),
+
+dict(n=26, date="Mer 17 mars", jour="mercredi 17 mars 2027", cle="turc", dossier="C26_kuafor", etat="provisoire",
+ titre="Kuaför : pourquoi la Turquie a gardé ce mot français ?",
+ note="""SUJET PROVISOIRE (61/100 pour les faits, 67 pour le clic). Avant de fabriquer : refais la note avec les faits ci-dessous et cherche si une suite d'une vidéo qui a marché ferait mieux. Donne-moi ton avis en 5 lignes et attends mon choix. Sous 65, on ne le fait pas.""",
+ but="""Le spectateur doit finir en se disant : « Le mot n'a pas survécu à la chasse. On ne chassait pas de ce côté-là. »
+C'est un jeu d'oreille qui devient une énigme, pas un cours de turc ni un cours sur Atatürk.
+Public : les Français amusés par leur propre langue, puis les familles franco-turques. Aucun jugement sur la religion, l'arabe ou la politique.""",
+ ouv="""- 0 à 3 s : une vraie enseigne plein cadre. « Lis ce mot à voix haute : kuaför. »
+- 3 à 9 s : la preuve entourée : le dictionnaire officiel turc écrit « Fransızca coiffeur ».
+- 9 à 14 s : la question du titre.
+- 14 à 19 s : ce qu'on croit : une ancienne colonie française. Non.
+- 19 à 27 s : ce qui casse l'idée : dans les années 1930, le pays cherche des remplaçants aux mots étrangers.
+- 27 à 30 s : une seule promesse : « Même le mot école a changé. Et le nouveau va te rappeler quelque chose. »
+- 30 à 45 s : le jeu : asansör, abajur, kamyon. Puis okul : français, ou turc ? Garde ta réponse.""",
+ plan="""1. L'oreille avant l'orthographe : le nouvel alphabet de 1928 note les sons. Une main retire toutes nos lettres muettes.
+2. Ce n'est pas un accident : environ 5 000 mots venus du français. Trois exemples, jamais plus.
+3. L'explication évidente, testée : le français, langue des écoles et de la mode. Ce qu'elle n'explique pas : l'arabe et le persan aussi avaient du prestige.
+4. Changement de forme, le jeu des flèches : dans le dictionnaire, un mot renvoie vers celui qu'on préfère. Surprise : şoför, français, a sa flèche lui aussi.
+5. Après 70 %, la vraie cause : la chasse visait surtout l'arabe et le persan. L'autre porte était ouverte.
+6. Okul paie la promesse : un mot fabriqué en turc, qui ressemble peut-être exprès à « école ». Deux avis.
+7. La réponse en deux phrases, retour à l'enseigne.""",
+ fort="Les deux portes : par la première, des mots sortent un par un ; la caméra glisse, la deuxième est grande ouverte et kuaför entre en file avec asansör et abajur. Écrire « image de principe ».",
+ faits="""Relus à la source le 28 décembre 2026 :
+- Dictionnaire officiel (sozluk.gov.tr) : kuaför = « Fransızca coiffeur », défini comme un « berber » pour femmes, « kadın berberi ».
+- Dictionnaire de Nişanyan : plus anciennes traces trouvées, les journaux Akşam et İkdam, 1929.
+Pièges à corriger avant la voix :
+- RETIRE du dossier l'idée « kuaför nommait autre chose que berber » et « un métier nouveau » : le dictionnaire officiel la contredit.
+- 1929 est la plus ancienne trace trouvée, pas la naissance du mot. La chasse commence en 1932 : ne pas dire qu'il est arrivé après, ni que sa date est prouvée.
+- La cause explique les mots français en général, pas celui-là en particulier : le dire franchement.
+- « Surtout l'arabe et le persan », jamais « tous les mots étrangers » : des milliers de mots arabes sont restés.
+- « Jamais une colonie française », mais pas « jamais occupée » : des troupes françaises étaient présentes après 1918.
+- Okul : la racine est turque, l'influence du français est discutée.
+- Compter : 4 974 ou 5 540 mots selon l'édition. Dire « environ 5 000 ».""",
+ qui="une personne turque ou franco-turque lit cinq mots : kuaför, asansör, abajur, kamyon, okul.",
+ regard="Un regard turc exigeant : prononciation, histoire, clichés.",
+ mini="""A. La vraie enseigne KUAFÖR (photos de Paul Keller sur Wikimedia Commons, licence à relire), énorme, avec « PAS UNE FAUTE ».
+B. Une vraie paire de ciseaux de coiffeur et le mot KUAFÖR seul.
+C. Une vraie vitrine de coiffeur avec le mot seul, sans rien d'autre.
+Pas de drapeau, de carte ni de portrait d'Atatürk."""),
+
+dict(n=27, date="Sam 20 mars", jour="samedi 20 mars 2027", cle="guinee", dossier="C27_guinee", etat="à lancer",
+ titre="Guinée, Cameroun, Gabon : d'où viennent vraiment ces noms ?",
+ note="C'est la version longue de notre vidéo Guinée du 28 mai 2025 (2 084 vues, 5,9 % de clics). L'ancienne reste en ligne : nouvelle question, nouvelles images.",
+ but="""Le spectateur doit finir en se disant : « Un pays entier porte le nom d'une petite bête trouvée dans un fleuve. »
+C'est une enquête par objets, pas une liste d'étymologies. Chaque nom est un regard venu de la mer, et des peuples vivaient déjà là avec leurs propres noms : le montrer.
+Public : la France, le Cameroun, le Gabon, la Guinée et tous ceux qui aiment les cartes.""",
+ ouv="""- 0 à 4 s : trois vrais objets, sans un mot : une crevette, un manteau à capuche, une question. « Derrière chacun, il y a un pays. »
+- 4 à 9 s : la preuve entourée : une vraie carte ancienne où se lit le nom du fleuve, le « Rio dos Camarões ».
+- 9 à 13 s : la question du titre.
+- 13 à 18 s : ce qu'on croit : les pays ont choisi leur nom, ou il vient d'une langue locale.
+- 18 à 25 s : ce qui casse l'idée : des marins ont nommé ce qu'ils voyaient depuis leur bateau.
+- 25 à 30 s : une seule promesse : « Et pour la Guinée, personne n'est d'accord. Tu vas choisir ton camp. »
+- 30 à 45 s : le jeu : relie chaque objet à son pays avant la réponse.""",
+ plan="""1. Le Cameroun et la crevette. Le détail qui étonne : l'animal exact.
+2. Le Gabon et le manteau : le spectateur cherche la forme sur la vraie côte, avant de voir le tracé.
+3. Le retournement : le fleuve avait déjà un nom. Qui vivait là, et comment l'appelait-on ? Une seule scène, avec une source solide.
+4. Changement de forme : la Sierra Leone, 40 secondes. Des lions… ou le bruit de l'orage ? Seulement si les sources tiennent.
+5. Pourquoi les noms sont restés : cartes copiées, puis colonies, puis pays indépendants. C'est la vraie question, celle que les autres vidéos sautent.
+6. Après 70 %, la Guinée : deux pistes à égalité, un mot berbère ou la ville de Djenné. Le spectateur vote.
+7. La réponse en deux phrases, retour aux trois objets, qui ont maintenant un nom.""",
+ fort="Les objets glissent sur une vraie carte ancienne libre de droits, se posent sur la côte et deviennent des mots.",
+ faits="""ATTENTION : ce dossier de départ repose presque seulement sur Wikipédia. Trouve une source d'historien ou de dictionnaire sérieux pour CHAQUE nom avant d'écrire. Rends-moi une note ; sous 65/100, arrête et propose deux autres sujets.
+Relus le 28 décembre 2026, sur Wikipédia seulement, donc à confirmer :
+- Cameroun : du « Rio dos Camarões », la rivière des crevettes, nom donné au fleuve Wouri. L'animal serait une « crevette fantôme », pas une crevette de supermarché : l'écrire si l'image montre autre chose.
+- Gabon : du portugais « gabão », un manteau à capuche, pour la forme de l'estuaire du Komo.
+- Guinée : le mot serait passé par le portugais depuis un terme berbère ; la piste de Djenné existe aussi.
+Pièges à corriger avant la voix :
+- Ne jamais dire « les marins ont inventé tous ces noms ».
+- Des sens anciens du mot Guinée parlent de couleur de peau : le dire sobrement, avec la source, sans en faire un effet.
+- Ne pas traiter ces côtes comme vides, ni faire des navigateurs des héros.
+- Ne raconte ni le Ghana ni le Bénin (vidéo du 6 mars). Regarde sa construction pour ne pas refaire les étiquettes qui se décollent.
+- Une vidéo sur tous les noms de pays d'Afrique a déjà bien marché : trois noms racontés en profondeur, pas un catalogue.""",
+ qui="une personne du Cameroun, du Gabon ou de Guinée dit le nom de son pays et ce qu'on lui a raconté sur son origine.",
+ regard="Un regard camerounais, gabonais ou guinéen exigeant : respect, mots justes, clichés.",
+ mini="""A. Une vraie crevette énorme sur fond uni, avec « UN PAYS ? » ou « C'EST UN PAYS ».
+B. La crevette posée sur une vraie carte ancienne, le mot CAMEROUN à demi caché.
+C. Un vrai vieux manteau à capuche dont la forme répond à celle de la côte."""),
 ]
-DEB="git fetch origin claude/tender-brahmagupta-7qkdwk && git merge --no-edit FETCH_HEAD\ngit fetch origin claude/sharp-pascal-m6r348 && git merge --no-edit FETCH_HEAD"
-REG="""MINIATURE, règles de la chaîne : police curioscope/polices/Bricolage-800-etroit.ttf (jamais Anton), étiquette jaune ou crème penchée, 0 à 3 mots, 3 éléments au plus, coin bas droit libre pour la durée. Montre la vraie chose dont parle le titre, reconnaissable en une seconde. Avant de me la donner, fais-la juger par l'expert miniatures du cabinet (un agent qui ne l'a pas fabriquée), en tout petit, à côté des trois dernières : donne-moi SA note, pas la tienne."""
-def corps(n,avant,ouv,jeu,fort,mini,pieges,hum):
-    return f"""Commence par récupérer le travail déjà fait :
-{DEB}
 
-Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une, avec les leçons et la règle « ça ne doit pas faire IA ». {avant} Le modèle de fabrication est le dernier dossier terminé dans curioscope/ (sinon C11_riches_ouest/).
+def complet(v):
+    return f"""Fais la vidéo CurioScope numéro {v['n']} : « {v['titre']} », pour le {v['jour']} à 17 h. Je veux un travail d'experts, de l'idée à la miniature et à la rétention.
+{v['note']}
 
-CE QUI EST PROPRE À CETTE VIDÉO (des pistes à améliorer, pas des ordres, sauf les pièges)
-- Ouverture : {ouv}
-- Jeu : {jeu}
-- Moment fort : {fort}
-- Miniature : {mini} Dessin ou illustration permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée. Une seule miniature, notée sans la gonfler : sous 9/10, recommence.
-- Pièges à corriger avant la voix : {pieges}
-- Touche humaine : {hum}
+# 1. RÉCUPÉRER LE TRAVAIL
+{RECUP}
+{LIRE}
+Dossier du sujet : curioscope/cabinet/sujets/{v['cle']}.json. Dossier à créer : curioscope/{v['dossier']}/.
 
-{REG}
+# 2. LE BUT
+{v['but']}
 
-Vérifie que l'ouverture, le jeu et les couleurs sont différents des deux vidéos précédentes.
+# 3. L'OUVERTURE (45 secondes, 115 à 125 mots)
+{v['ouv']}
+Interdit dans cette partie : biographie, cours d'histoire, présentation de Lou et Globi.
 
-J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. Un seul titre. Ne me pose une question que si tu es bloqué.
-À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour et sauvegarde (commit et push)."""
-# programmées ou déjà lancées (16 à 20, le 27 décembre) : leur prompt n'est plus montré (relevé du créateur, 27 décembre 2026)
-FAIT={13,14,15,16,17,18,19,20}
-out=[]
-for n,d,cle,t,note,*r in V:
-    if n in FAIT: continue
-    if n==22: out.append(None); continue   # date libre, prompt plus bas
-    p=f"Fais la vidéo CurioScope numéro {n} : « {t} », pour le {d} 2027 à 17 h. Prends le temps qu'il faut : je veux un travail d'experts, de l'idée à la miniature et à la rétention.\n"+(note+"\n" if note else "")+"\n"
-    p+=corps(n,f"Le dossier du sujet est curioscope/cabinet/sujets/{cle}.json, et ses corrections obligatoires sont dans curioscope/LISTE_VIDEOS.md : elles passent avant le dossier.",*r)
-    out.append(dict(n=n,date=d,titre=t,etat="provisoire" if "rovisoire" in note else "à lancer",prompt=p))
-def libre(quoi,secours=""): return f"""Choisis puis fais {quoi}. Je te joins les captures ou les fichiers de YouTube Studio.
+# 4. LE CHEMIN DE L'ENQUÊTE (améliore-le, mais garde la vraie réponse après 70 %)
+{v['plan']}
+MOMENT FORT : {v['fort']}
 
-D'abord, sans rien fabriquer : regarde ce qui a marché (vues engagées, durée regardée, clics), cherche ce que les gens tapent et ce qui réussit sur de petites chaînes, puis donne-moi 3 sujets notés sur 100, dont une suite de notre meilleure vidéo. Sous 65, on ne fait pas. Règle de dosage : sur 8 vidéos, au moins 3 proches des Français, 2 au plus qui parlent d'abord à un autre public, jamais deux de suite. {secours}Attends mon choix.
+# 5. LES FAITS
+{v['faits']}
 
-Ensuite :
-{DEB}
-Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes sans en sauter une. Avant d'écrire, ajoute au dossier : une ouverture, un jeu, un moment fort, une idée de miniature et une touche humaine propres à ce sujet, différents des deux vidéos précédentes, et la liste des pièges.
+# 6. LA VOIX HUMAINE (à demander AVANT la voix off)
+{HUM.format(qui=v['qui'])}
 
-La miniature ne doit pas faire IA : vraie photo de préférence, dessin permis s'il donne envie de cliquer, jamais d'image générée. Une seule, notée sans la gonfler : sous 9/10, recommence.
+# 7. LA MINIATURE (autant de soin que la vidéo)
+Pistes à départager, ou à battre :
+{v['mini']}
+{MINI}
 
-{REG}
+# 8. IMAGES, SON, RYTHME
+{RYTHME}
 
-J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. Un seul titre.
-À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour, ajoute le prompt ciblé de cette vidéo dans curioscope/prompts.py et sauvegarde (commit et push)."""
-sec="Sujet de secours, déjà préparé : « La France a un jumeau à l'autre bout du monde » (66/100, dossier curioscope/cabinet/sujets/jumeau.json), seulement si une vraie photo convient pour la miniature. Son gagnant change selon les seuils choisis : refaire les calculs et le dire. "
-out[out.index(None)]=dict(n=22,date="Mer 3 mars",titre="Date libre : la suite de ta meilleure vidéo",etat="à lancer vers le 20 février",prompt=libre("la vidéo CurioScope numéro 22, pour le mercredi 3 mars 2027 à 17 h",sec))
-out.append(dict(n="28 à 30",date="24, 27 et 31 mars",titre="Vidéo libre, choisie avec tes résultats",etat="à lancer vers le 10 mars",prompt=libre("la prochaine vidéo CurioScope libre (numéros 28 à 30, les 24, 27 et 31 mars 2027, à 17 h)")))
-json.dump(out,open('prompts.json','w'),ensure_ascii=False,indent=1)
-open('PROMPTS.md','w').write("# Un prompt ciblé par vidéo (fabriqué par prompts.py)\n\n"+"\n\n".join(f"## {o['n']} · {o['date']} · {o['titre']} ({o['etat']})\n\n```\n{o['prompt']}\n```" for o in out)+"\n")
-print(len(out),[len(o['prompt']) for o in out])
+# 9. LES CONTRÔLES
+{CONTROLE.format(regard=v['regard'])}
+
+# 10. LIVRER
+{LIVRER}"""
+
+def libre(quoi, secours, dossier):
+    return f"""Choisis avec moi, puis fais {quoi}. Je te joins mes captures ou mes fichiers de YouTube Studio. S'il en manque, demande-les d'abord : vues, clics (CTR), durée regardée et courbe de rétention de chaque vidéo publiée depuis le 26 décembre 2026.
+
+# 1. RÉCUPÉRER LE TRAVAIL
+{RECUP}
+{LIRE}
+
+# 2. CE QUE DISENT MES CHIFFRES (sans rien fabriquer)
+- Classe mes vidéos par vues engagées, clics et minutes regardées. Une vidéo de 3 jours ne se compare pas à une vidéo de 3 semaines.
+- Sépare ce qui est prouvé de ce qui est un hasard : sous 100 vues engagées, écris « trop tôt pour conclure ».
+- Dis-moi en une phrase POURQUOI la meilleure a marché : le sujet, le titre, la miniature ou l'ouverture ?
+
+# 3. TROIS SUJETS, PAS UN DE PLUS
+- Au moins une suite directe de ma meilleure vidéo : même curiosité, autre question. Jamais la même vidéo refaite.
+- Pour chacun : ce que les gens tapent sur YouTube, deux réussites et deux échecs de petites chaînes (vues, abonnés, date, lien), deux documents solides, une idée de miniature en une phrase.
+- Une note sur 100 : faits, clic, demande, rétention, originalité. Sous 65, on ne fait pas. Ne gonfle rien.
+- Dosage : sur 8 vidéos, au moins 3 proches des Français, 2 au plus qui parlent d'abord à un autre public, jamais deux de suite.
+- Pas de sujet déjà fait ou déjà prévu dans LISTE_VIDEOS.md.
+{secours}
+Donne-moi ta recommandation, puis ARRÊTE-TOI et attends mon choix.
+
+# 4. LE DOSSIER, APRÈS MON CHOIX
+Crée curioscope/cabinet/sujets/<sujet>.json et le dossier {dossier}. Écris avant tout le reste : la phrase que le spectateur doit retenir, l'ouverture seconde par seconde, une seule promesse, un jeu, un moment fort, les pièges, une voix humaine à demander, trois idées de miniature. Tout doit être différent des deux vidéos précédentes.
+
+# 5. L'OUVERTURE (45 secondes, 115 à 125 mots)
+0 à 3 s : l'anomalie, comprise sans le son. 3 à 8 s : la preuve entourée. 8 à 12 s : la question du titre. 12 à 18 s : ce que tout le monde croit. 18 à 25 s : le fait qui le casse. 25 à 30 s : une seule promesse. 30 à 45 s : un geste ou un jeu, et une première petite réponse.
+Ensuite : chaque partie donne une petite réponse et ouvre la suivante. La vraie réponse arrive après 70 %.
+
+# 6. LA VOIX HUMAINE (à demander AVANT la voix off)
+{HUM.format(qui="une personne concernée par le sujet dit quelques mots ou raconte un souvenir en une phrase.")}
+
+# 7. LA MINIATURE (autant de soin que la vidéo)
+{MINI}
+
+# 8. IMAGES, SON, RYTHME
+{RYTHME}
+
+# 9. LES CONTRÔLES
+{CONTROLE.format(regard="Une personne du pays ou du métier dont on parle : respect, mots justes, clichés.")}
+
+# 10. LIVRER
+{LIVRER}"""
+
+SEC = "- Sujet de secours pour cette date : « La France a un jumeau à l'autre bout du monde » (66/100, curioscope/cabinet/sujets/jumeau.json). Seulement si une vraie photo de Nouvelle-Zélande peut passer pour la Bretagne. C'est un jumeau de CLIMAT, hors d'Europe : le dire avant 0:45. Le gagnant change selon les réglages : refaire les calculs et l'afficher.\n"
+QUAND = "entre le 17 et le 21 janvier, avec tes chiffres"
+
+out = [dict(n=22, date="Mer 3 mars", titre="Date libre : la suite de ta meilleure vidéo", etat="à lancer " + QUAND + ", ou vers le 20 février",
+            prompt=libre("la vidéo CurioScope numéro 22, pour le mercredi 3 mars 2027 à 17 h", SEC, "curioscope/C22_<sujet>/"))]
+out += [dict(n=v['n'], date=v['date'], titre=v['titre'], etat=v['etat'], prompt=complet(v)) for v in V]
+out.append(dict(n="28 à 30", date="24, 27 et 31 mars", titre="Vidéos libres, choisies avec tes résultats", etat="à lancer " + QUAND,
+            prompt=libre("la prochaine vidéo CurioScope libre (numéros 28, 29 et 30, pour les 24, 27 et 31 mars 2027 à 17 h ; prends la première date encore vide)", "", "curioscope/C28_<sujet>/ (ou C29_, C30_)")))
+out = [o for o in out if o['n'] not in FAIT]
+if __name__ == "__main__":
+    import os; os.chdir(os.path.dirname(os.path.abspath(__file__)))
+    json.dump(out, open('prompts.json', 'w'), ensure_ascii=False, indent=1)
+    open('PROMPTS.md', 'w').write("# Un prompt complet par vidéo (fabriqué par prompts.py)\n\n" + "\n\n".join(
+        f"## {o['n']} · {o['date']} · {o['titre']} ({o['etat']})\n\n````\n{o['prompt']}\n````" for o in out) + "\n")
+    for o in out: print(o['n'], len(o['prompt']))
