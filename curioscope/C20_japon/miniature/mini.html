@@ -1,5 +1,5 @@
 <!doctype html><meta charset=utf-8><style>@font-face{font-family:B;src:url(../../polices/Bricolage-800-etroit.ttf)}*{margin:0;box-sizing:border-box}body{width:1280px;height:720px;overflow:hidden;position:relative;font-family:B;background:#fbf3e2}
-.e{position:absolute;font-size:var(--s);line-height:1;padding:.08em .22em .16em;background:#F7C948;color:#1c1420;transform:rotate(var(--r));box-shadow:0 14px 24px #0007;white-space:nowrap}
+.e{position:absolute;font-size:var(--s);line-height:.92;padding:.08em .22em .16em;background:#F7C948;color:#1c1420;transform:rotate(var(--r));box-shadow:0 14px 24px #0007;white-space:nowrap;text-align:center}
 svg,img,.a{position:absolute}</style><body><script>
 const V=location.hash.slice(1),b=document.body,H=h=>b.insertAdjacentHTML('beforeend',h);
 let g=7;const rnd=()=>(g=(g*16807)%2147483647)/2147483647;
@@ -19,4 +19,42 @@ if(V[0]=='A'&&V!='A4'){ // deux réveils identiques, une déchirure entre les de
  H(`<div class=a style="inset:0;clip-path:polygon(${L.map(p=>p[0]+'px '+p[1]+'px').join()},1300px 740px,1300px -20px)"><img src=h29.png style="width:${W}px;left:${V=='A3'?520:500}px;top:${T}px;transform:rotate(-12deg);${f}"></div>`);
  const t={A1:['VOISINS !',160],A2:['QUI A RAISON ?',118],A3:['QUI A RAISON ?',118]}[V];
  H(`<div class=e style="--s:${t[1]}px;--r:-3deg;left:${44}px;bottom:26px;background:#fbf3e2">${t[0]}</div>`)}
+
+if(V[0]=='B'){ // étiquettes proposées au cabinet, même image de base ; B4 et B6 : vraie prise japonaise ajoutée
+ const P=V=='B4'||V=='B6',L=dech(P?668:690,P?628:604),W=P?860:985,T=P?-64:-74,f='filter:contrast(1.08) saturate(1.1) brightness(1.08) drop-shadow(0 26px 18px #0008)';
+ const pap='<filter id=p><feTurbulence baseFrequency=".8 .06" numOctaves=3 seed=4 /><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .16 0"/><feComposite in2=SourceGraphic operator=in /><feBlend in2=SourceGraphic mode=multiply /></filter>';
+ H(`<svg width=1280 height=720><defs>${pap}</defs><rect width=1280 height=720 fill=#F7C948 filter=url(#p) /></svg>`);
+ H(`<img src=h41.png style="width:${W}px;left:${P?-20:-64}px;top:${T}px;transform:rotate(-12deg);${f}">`);
+ H(`<svg width=1280 height=720 style="filter:drop-shadow(-8px 0 10px #0009)"><polygon points="${L.map(p=>[p[0]-22+rnd()*8,p[1]].join()).join(' ')} 1300,740 1300,-20" fill=#fffaf0 /><polygon points="${L.map(p=>p.join()).join(' ')} 1300,740 1300,-20" fill=#6EC1E4 filter=url(#p) /></svg>`);
+ H(`<div class=a style="inset:0;clip-path:polygon(${L.map(p=>p[0]+'px '+p[1]+'px').join()},1300px 740px,1300px -20px)"><img src=h29.png style="width:${W}px;left:${P?530:520}px;top:${T}px;transform:rotate(-12deg);${f}"></div>`);
+ const E=(t,s,x,y,r,bg)=>H(`<div class=e style="--s:${s}px;--r:${r}deg;left:${x}px;bottom:${y}px;background:${bg||'#fbf3e2'}">${t}</div>`);
+ if(P)H(`<img src=prise.png style="width:330px;left:${V=='B4'?690:475}px;top:488px;border-radius:12px;transform:rotate(${V=='B4'?3:-1}deg);box-shadow:0 0 0 3px #fff8,0 16px 24px #0009">`);
+ if(V=='B1')E('MÊME PRISE ?',138,44,26,-3);if(V=='B2')E('MÊME PAYS ?',146,44,26,-3);
+ if(V=='B3'){E('OSAKA',150,70,24,-3);E('TOKYO',150,672,24,2)}
+ if(V=='B4')E('MÊME PRISE ?',118,34,34,-3);
+ if(V=='B5'){E('60 Hz',150,70,24,-3);E('50 Hz',150,672,24,2)}}
+
+if(V[0]=='G'){ // demande du cabinet : chaque réveil branché dans une vraie prise, « JAPON » à cheval sur la déchirure
+ const L=dech(676,616),W=850,T=-92,f='filter:contrast(1.08) saturate(1.1) brightness(1.08) drop-shadow(0 22px 16px #0008)';
+ const pap='<filter id=p><feTurbulence baseFrequency=".8 .06" numOctaves=3 seed=4 /><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .16 0"/><feComposite in2=SourceGraphic operator=in /><feBlend in2=SourceGraphic mode=multiply /></filter>';
+ const prise=(x,y,w,r,d)=>{const h=w*.636;H(`<img src=prise.png style="width:${w}px;left:${x}px;top:${y}px;border-radius:14px;transform:rotate(${r}deg);filter:brightness(1.12) contrast(1.25);box-shadow:0 2px 3px #0008,0 18px 26px #000a">`);
+  const cx=x+w*(d>0?.70:.30),cy=y+h*.5,k=w/330;
+  const S=d>0?1:-1;H(`<svg width=1280 height=720><defs>
+<filter id=mo filterUnits=userSpaceOnUse x=0 y=0 width=1280 height=720 color-interpolation-filters=sRGB>
+<feGaussianBlur in=SourceAlpha stdDeviation=13 result=b /><feTurbulence type=fractalNoise baseFrequency=.9 numOctaves=2 seed=8 result=n /><feColorMatrix in=n values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .5 .5 0 0 0" result=na /><feComposite in=b in2=na operator=arithmetic k2=1 k3=.028 result=h />
+<feDiffuseLighting in=h surfaceScale=11 diffuseConstant=.95 lighting-color=#5c5860 result=di><feDistantLight azimuth=235 elevation=42 /></feDiffuseLighting>
+<feSpecularLighting in=h surfaceScale=9 specularConstant=.75 specularExponent=16 lighting-color=#fff3e4 result=sp><feDistantLight azimuth=235 elevation=50 /></feSpecularLighting>
+<feComposite in=di in2=sp operator=arithmetic k2=.72 k3=.55 result=li /><feComposite in=li in2=SourceAlpha operator=in result=c /><feGaussianBlur in=c stdDeviation=.35 result=c1 />
+<feDropShadow in=SourceAlpha dx=0 dy=0 stdDeviation=0 flood-opacity=0 result=z /><feGaussianBlur in=SourceAlpha stdDeviation=3 result=s1 /><feOffset in=s1 dx=3 dy=4 result=s2 /><feGaussianBlur in=SourceAlpha stdDeviation=12 result=s3 /><feOffset in=s3 dx=9 dy=16 result=s4 /><feComponentTransfer in=s4 result=s5><feFuncA type=linear slope=.55 /></feComponentTransfer><feMerge><feMergeNode in=s5 /><feMergeNode in=s2 /><feMergeNode in=c1 /></feMerge></filter></defs>
+<g filter=url(#mo) fill=#222><path d="M${cx} ${cy-30} C ${cx-S*2} ${cy-120}, ${cx-S*62} ${cy-110}, ${cx-S*56} ${cy-240}" fill=none stroke=#222 stroke-width=${23*k} /><g transform="translate(${cx} ${cy}) scale(${k}) rotate(${r+S*2})"><path d="M-14 -88 L14 -88 L19 -46 L-19 -46 Z"/><path d="M-30 -52 Q0 -60 30 -52 Q42 -48 43 -34 L46 34 Q46 52 30 54 Q0 58 -30 54 Q-46 52 -46 34 L-43 -34 Q-42 -48 -30 -52 Z"/></g></g>
+<g transform="translate(${cx} ${cy}) scale(${k}) rotate(${r+S*2})" fill=none><rect x=-25 y=-24 width=50 height=52 rx=9 stroke=#0005 stroke-width=2 /><path d="M-23 29 H23" stroke=#fff2 stroke-width=1.5 /></g></svg>`)};
+ H(`<svg width=1280 height=720><defs>${pap}</defs><rect width=1280 height=720 fill=#F7C948 filter=url(#p) /></svg>`);
+ const two=V!='G3',g5=V=='G5',j=V=='G4'?'j':'';
+ g5?prise(34,480,318,-2,1):prise(two?50:60,462,two?330:380,-2,1);
+ H(`<img src=h41${j}.png style="width:${W}px;left:${V=='G4'?-44:-40}px;top:${T}px;transform:rotate(-12deg);${f}">`);
+ H(`<svg width=1280 height=720 style="filter:drop-shadow(-8px 0 10px #0009)"><polygon points="${L.map(p=>[p[0]-22+rnd()*8,p[1]].join()).join(' ')} 1300,740 1300,-20" fill=#fffaf0 /><polygon points="${L.map(p=>p.join()).join(' ')} 1300,740 1300,-20" fill=#6EC1E4 filter=url(#p) /></svg>`);
+ const n0=b.children.length;g5?prise(806,480,318,2,-1):prise(two?800:720,462,two?330:380,2,-1);
+ H(`<div class=a style="inset:0;clip-path:polygon(${L.map(p=>p[0]+'px '+p[1]+'px').join()},1300px 740px,1300px -20px)"><img src=h29${j||'r'}.png style="width:${W}px;left:530px;top:${T}px;transform:rotate(-12deg);${f}"></div>`);
+ const E=(t,s,x,y,r)=>H(`<div class=e style="--s:${s}px;--r:${r}deg;left:${x}px;bottom:${y}px;background:#fbf3e2">${t}</div>`);
+ if(V=='G1'||V=='G4')E('JAPON',138,404,40,-3);if(g5){E('MÊME<br>PAYS',142,388,16,-3);b.lastElementChild.style.paddingTop='.17em'};if(V=='G2')E('MÊME PAYS',92,392,60,-3)}
 </script>

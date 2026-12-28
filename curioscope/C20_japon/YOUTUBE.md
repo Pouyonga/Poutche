@@ -35,7 +35,7 @@ Dix mille milliards de yens (Nikkei, 2012) : https://www.nikkei.com/article/DGXN
 
 À savoir : l'histoire des deux horloges est un calcul (60 ÷ 50 = 1,2), pas une expérience filmée. Elle vaut pour de vieilles horloges branchées au mur qui comptent les allers-retours du courant ; à pile ou à quartz, rien ne bouge, et certains réveils ont un levier 50/60. La carte est simplifiée : près de la limite, il y a des zones mélangées. En 2011, les 23 arrondissements de Tokyo étaient exemptés des coupures, avec quelques exceptions. La conversion en euros est un ordre de grandeur. Les bourdonnements sont reconstitués, la voix est une voix de synthèse, et les dessins en papier sont des schémas.
 
-Images : Wikimedia Commons, photos recadrées et parfois retouchées (numéros de série masqués) : Alpsdake, CC BY-SA 4.0 ; Bio06940, CC BY-SA 4.0 ; David Kernan, CC BY 4.0 ; Honmingjun, CC BY-SA 4.0 ; Joost J. Bakker, CC BY 2.0 ; MetaNest, CC BY-SA 3.0 ; Rjluna2, CC BY-SA 4.0 ; Smiley.toerist, CC BY-SA 4.0 ; WizardTim, CC BY 4.0 ; そらみみ (Soramimi), CC BY-SA 4.0. Tokyo en 1945 : armée américaine (domaine public). Cartes simplifiées : contours Natural Earth. Miniature (montage) : réveil Copal photographié par Joost J. Bakker, CC BY 2.0, détouré et retouché ; l'heure 14:41 a été composée avec les chiffres de la photo pour illustrer le calcul, elle ne dit rien de ce modèle précis.
+Images : Wikimedia Commons, photos recadrées et parfois retouchées (numéros de série masqués) : Alpsdake, CC BY-SA 4.0 ; Bio06940, CC BY-SA 4.0 ; David Kernan, CC BY 4.0 ; Honmingjun, CC BY-SA 4.0 ; Joost J. Bakker, CC BY 2.0 ; MetaNest, CC BY-SA 3.0 ; Rjluna2, CC BY-SA 4.0 ; Smiley.toerist, CC BY-SA 4.0 ; WizardTim, CC BY 4.0 ; そらみみ (Soramimi), CC BY-SA 4.0. Tokyo en 1945 : armée américaine (domaine public). Cartes simplifiées : contours Natural Earth. Miniature (montage, CC BY-SA 4.0) : réveil Copal de Joost J. Bakker (CC BY 2.0), détouré et retouché, et prise murale à deux fentes de Honmingjun (CC BY-SA 4.0), recadrée et éclaircie, lieu de la photo non garanti. Le fil et la fiche sont dessinés, et l'heure 14:41 est composée pour illustrer le calcul : elle ne dit rien de ce modèle précis, et le Japon n'a qu'une seule heure.
 
 Une nouvelle question chaque mercredi et chaque samedi à 17 h.
 
@@ -47,6 +47,6 @@ Une nouvelle question chaque mercredi et chaque samedi à 17 h.
 
 **Écran de fin** : une vidéo déjà en ligne (les prises électriques si elle est sortie, sinon les Japonais) et le bouton d'abonnement.
 
-**Miniature** : miniature/C20_japon.jpg, 8,5/10 (note de l'expert miniatures, pas la mienne). Point faible : l'étonnement (1 sur 2). Une vraie photo du réveil avec son fil branché la ferait monter.
+**Miniature** : miniature/C20_japon.jpg, « MÊME PAYS », deux réveils branchés (décembre 2026, demandée par le créateur). Cabinet : expert 8/10 (l'ancienne « QUI A RAISON ? » : 7), spectateur 7/10 (l'ancienne : 5,5), avant les deux dernières finitions. Refusée par le vérificateur : OSAKA / TOKYO sous les réveils, qui fait croire à deux fuseaux horaires. Refaire l'image : horloges.py, neuf.sh, puis `K=1.5 node rendre.js G5`.
 
 **Voix** : voix.mp3 est la sauvegarde de voice.wav ; si le conteneur est neuf : `ffmpeg -i voix.mp3 -ar 44100 -ac 1 voice.wav`, puis anim/anims.py, `node anim/rendu.js <nom>` pour chaque animation, monter.py, sons_sup.py, musique.py, montage.py.
