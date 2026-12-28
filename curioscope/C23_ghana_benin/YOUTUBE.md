@@ -40,7 +40,7 @@ La Fédération du Mali : Digithèque MJP : https://mjp.univ-perp.fr/constit/mal
 
 À savoir : le nom du Bénin vient du golfe du Bénin, qui doit le sien au royaume. Deux raisons existent pour 1975, un nom plus large que Dahomey et la gloire de l'Afrique d'avant la colonisation : nous ne choisissons pas. Nous n'avons pas pu lire le discours de Mathieu Kérékou, ni l'original du décret de 1893 : la date vient de la Digithèque MJP, et le rapport de 1894 nomme bien cette colonie. Les paroles des députés sont celles d'un livre, cité par MyJoyOnline ; les historiens ne racontent pas la fin de l'empire du Ghana comme le député Braimah. Koumbi Saleh est sans doute une grande ville de l'empire, mais aucune inscription ne le confirme. Les distances sont calculées par CurioScope, à vol d'oiseau. Les cartes sont simplifiées, et les limites des royaumes approximatives. La voix est une voix de synthèse : si tu es du Ghana ou du Bénin, corrige-nous en commentaire !
 
-Images, recadrées : Wikimedia Commons : George Appiah (place de l'Indépendance, Accra), Willem Heerbaart et samurai_dave (Abomey), CC BY 2.0 ; Kurt Dundy (Oualata), CC BY 3.0 ; ArnoldReinhold (musée de Boston), CC BY 4.0 ; Jack Djossou (place de l'Amazone, Cotonou), CC0. Bronzes : The Metropolitan Museum of Art, CC0. Timbres de 1957, cartes de Bellin et de Hansen (BnF) : domaine public. Licences : https://creativecommons.org/licenses/ Contours des cartes : Natural Earth. Miniature : carte CurioScope d'après Natural Earth, contour de l'empire approximatif.
+Images, recadrées : Wikimedia Commons : George Appiah (place de l'Indépendance, Accra), Willem Heerbaart et samurai_dave (Abomey), CC BY 2.0 ; Kurt Dundy (Oualata), CC BY 3.0 ; ArnoldReinhold (musée de Boston), CC BY 4.0 ; Jack Djossou (place de l'Amazone, Cotonou), CC0. Bronzes : The Metropolitan Museum of Art, CC0. Timbres de 1957, cartes de Bellin et de Hansen (BnF) : domaine public. Licences : https://creativecommons.org/licenses/ Contours des cartes : Natural Earth. Miniature : carte CurioScope d'après Natural Earth.
 
 Une nouvelle question chaque mercredi et chaque samedi à 17 h.
 
@@ -52,7 +52,7 @@ Une nouvelle question chaque mercredi et chaque samedi à 17 h.
 
 **Écran de fin** : une vidéo déjà en ligne (Madagascar, ou Abidjan) et le bouton d'abonnement.
 
-**Miniature** : miniature/C23_ghana_benin.jpg, « MÊME NOM ? » : carte de l'Afrique de l'Ouest, l'ancien Ghana (an 1000) et le Ghana d'aujourd'hui. Refaite après la livraison : le créateur ne comprenait pas la première (oiseau, « NIGERIA ! », 3/10 en compréhension par un juge neuf). Juge séparé : 7,5/10, compréhension 8 ; textes et cadrage corrigés ensuite, sans nouvelle note. Refaire : `node miniature/carte.js`.
+**Miniature** : miniature/C23_ghana_benin.jpg, « NOMS EMPRUNTÉS ? » : le Ghana et le Bénin aux couleurs de leurs drapeaux. Juge neuf, à 168 px : 7/10 (compréhension 7,5, accord avec le titre 8,5, envie de cliquer 6). Refaire : `node miniature/carte2.js`. Écartées : oiseau « NIGERIA ! » (le créateur ne la comprenait pas), « MÊME NOM ? » (6/10 face aux autres : le Bénin du titre n'y était pas).
 
 **Voix** : voix.mp3 est la sauvegarde de voice.wav (une seule prise). Conteneur neuf : `ffmpeg -i voix.mp3 -ar 44100 -ac 1 voice.wav`, puis `bash anim/tout.sh`, photos.py, monter.py, sons_sup.py, musique.py, montage.py. Pour ajouter une vraie voix du Ghana ou du Bénin : juste après « Bon anniversaire, le Ghana ! » (vers 3:58).
 

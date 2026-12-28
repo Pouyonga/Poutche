@@ -18,7 +18,7 @@ Notes : contrôle des faits / envie de cliquer, sur 100. Ce sont des avis de rel
 | 20 | Mer 24 février | Pourquoi le Japon a deux électricités ? | japon | contrôlé au 1er cabinet / 72 | **programmée dans YouTube** (relevé du 28 décembre) |
 | 21 | Sam 27 février | Madagascar est en Afrique. Sa langue, d'Asie. Pourquoi ? | madagascar | 71 / 71 | **faite** : `C21_madagascar/`, livrée dans le chat et dans le Kit (8 min 29, miniature « ASIE ? » 8,7/10) |
 | 22 | Mer 3 mars | **LIBRE** : suite de la vidéo qui marche le mieux (secours : La France a un jumeau à l'autre bout du monde) | jumeau | secours : 66 | à choisir vers le 20 février avec les chiffres de Studio (accord du créateur, 27 décembre) |
-| 23 | Sam 6 mars | Pourquoi le Ghana et le Bénin portent le nom d'un royaume étranger ? | ghana | contrôlé au 1er cabinet / 68 | **faite** : `C23_ghana_benin/`, livrée dans le chat et dans le Kit (8 min 06, miniature « MÊME NOM ? » 7,5/10) ; 70 ans de l'indépendance du Ghana ce jour-là |
+| 23 | Sam 6 mars | Pourquoi le Ghana et le Bénin portent le nom d'un royaume étranger ? | ghana | contrôlé au 1er cabinet / 68 | **faite** : `C23_ghana_benin/`, livrée dans le chat et dans le Kit (8 min 06, miniature « NOMS EMPRUNTÉS ? » 7/10) ; 70 ans de l'indépendance du Ghana ce jour-là |
 | 24 | Mer 10 mars | Pourquoi les gares françaises mentaient sur l'heure ? | gares | contrôlé au 1er cabinet / 65 | à faire ; anniversaire de la nuit du 10 au 11 mars 1911 |
 | 25 | Sam 13 mars | Pourquoi Nice est devenue française ? | nice | 68 après contrôle | à faire |
 | 26 | Mer 17 mars | Kuaför : pourquoi la Turquie a gardé ce mot français ? | turc | 61 / 67 | provisoire |
