@@ -22,19 +22,19 @@ V=[
 "Un vrai volant ou une vraie voiture de 1912, photo libre d'un musée ou d'une archive, avec 1 à 3 mots.",
 "« A failli » exagère : projet adopté à une voix en commission, refusé en masse par les communes. Dire « la majorité des constructeurs ». Retrouver la page de La Vie automobile de 1910 (p. 250-251) et une deuxième source sur la place du volant. Sans elle, propose-moi le sujet suivant.",
 "Rien à demander."),
-(16,"Mer 10 février","paris","Pourquoi Paris est si petite ? Regarde ta carte","",
-"Deux vraies formes à la même échelle : Arles, 757 km², et Paris, 105 km², posée dedans.",
-"Paris ou Toulouse : laquelle est la plus grande ? Le spectateur parie avant de voir les deux formes (Toulouse gagne).",
+(16,"Mer 10 février","paris","Tu crois Paris immense ? Pourquoi Toulouse est plus grande","Lis d'abord curioscope/cabinet/rapports/controle_paris_septante_bretagne.md : ce second contrôle passe avant le dossier.",
+"Les vraies formes de Paris et de Toulouse, découpées à la même échelle : Paris se pose dans Toulouse, et il reste de la place. Dire « en surface » tout de suite. Ne pas ouvrir sur Arles : une autre vidéo le fait déjà.",
+"Combien de fois Paris tient-elle dans Marseille ? Le spectateur parie avant de voir les formes se poser (surfaces officielles à vérifier).",
 "L'ancien mur de Thiers se pose sur la limite d'aujourd'hui, et les deux tracés se répondent.",
-"Paris découpée en papier, posée dans la forme d'Arles. Piste : SI PETITE ?",
-"Dire « presque plus bougé », jamais « jamais ». Le périphérique n'est pas la cause : le mur vient avant. Trouver une source ouverte sur « pourquoi plus depuis ». 185 communes de métropole plus grandes que Paris : c'est notre compte, à refaire.",
+"Paris découpée en papier, posée à côté de Toulouse, à la même échelle, reconnaissable en une seconde. Piste : SI PETITE ?",
+"Ne dis ni « jamais bougé » ni « petites retouches » : environ un quart du Paris actuel a été ajouté après 1860 (bois de Boulogne et de Vincennes, zone autour du mur). La vraie question : pourquoi Paris n'a plus avalé de villes voisines. Le périphérique n'est pas la cause : le mur vient avant. Pour le pourquoi, lire en entier l'historien Bellanger et dire « une explication d'historien », pas « la cause prouvée ». Ne pas aligner les dates du mur vers 1:30. 185 communes de métropole plus grandes que Paris : c'est notre compte, à refaire.",
 "Un habitant dont la rue sépare Paris de la banlieue : une photo ou sa voix, avec son accord."),
-(17,"Sam 13 février","bretagne","Bretagne, Grande-Bretagne : laquelle a donné son nom à l'autre ?","",
+(17,"Sam 13 février","bretagne","Bretagne, Grande-Bretagne : laquelle a donné son nom à l'autre ?","Lis d'abord curioscope/cabinet/rapports/controle_paris_septante_bretagne.md : ce second contrôle passe avant le dossier.",
 "« La première Bretagne n'était pas en France » : l'étiquette quitte la France et se pose sur l'île.",
 "Placer trois noms, Armorique, Britannia et Petite Bretagne, sur une carte sans aucun mot.",
 "Le nom traverse la Manche avec des bateaux, puis la carte se renomme toute seule.",
 "Une étiquette BRETAGNE attachée par une ficelle aux deux terres. Elle ne donne pas la réponse.",
-"La fuite devant les Saxons est l'explication classique, mais une étude la conteste : donner les deux avis. « Grande » ne veut pas dire « glorieuse ». Éviter l'ADN et la Loire-Atlantique. D'autres vidéos sur des noms de pays suivent (Ghana et Bénin, puis Guinée) : garder une construction bien à elle.",
+"La fuite devant les Saxons est l'explication classique, mais une historienne doute d'une migration de masse : donner les deux avis, sans nier les arrivées. Trouver une source solide sur « Grande ». « Grande » ne veut pas dire « glorieuse ». Éviter l'ADN et la Loire-Atlantique. D'autres vidéos sur des noms de pays suivent (Ghana et Bénin, puis Guinée) : garder une construction bien à elle.",
 "Un Breton qui lit un nom de lieu. Prépare-moi un message court, avec demande d'accord, AVANT la voix."),
 (18,"Mer 17 février","youtube_pays","Groenland oui, Monaco non : où peut-on monétiser sa chaîne YouTube ?","Une seule vidéo de ce genre : on parle de la carte du monde, pas de gagner de l'argent sur YouTube.",
 "La vraie liste officielle de YouTube, posée sur une carte : le Groenland y est, Monaco n'y est pas.",
@@ -43,12 +43,12 @@ V=[
 "Une carte en papier avec deux étiquettes, OUI et NON. Pas de billets, pas de bouton YouTube. Ne pas copier « 41 PAYS EXCLUS ».",
 "Aucune raison officielle : le dire tôt, séparer faits et hypothèses. Dire « pas dans la liste », jamais « personne n'est payé » : Google affiche des moyens de paiement YouTube pour des pays absents. Recompter la liste la veille. Revérifier le seuil de 8 000 heures du 1er février. Russie, Chine et Iran : autres histoires. Ne pas expliquer comment tricher sur son pays.",
 "La vraie voix d'une personne qui crée des vidéos à Abidjan, Douala, Cotonou, Lomé ou Port-au-Prince. Prépare-moi un message court, avec demande d'accord, AVANT la voix."),
-(19,"Sam 20 février","septante","Tu dis soixante-dix. Pourquoi les Belges disent septante ?","",
+(19,"Sam 20 février","septante","Pourquoi tu dis soixante-dix, et pas septante ?","Lis d'abord curioscope/cabinet/rapports/controle_paris_septante_bretagne.md : ce second contrôle passe avant le dossier.",
 "Une surprise française : en 1945, l'école conseillait encore « septante » pour apprendre à calculer.",
 "80 en Belgique : huitante ou quatre-vingts ? Le spectateur parie (quatre-vingts).",
 "La carte du début du XXe siècle s'allume : on disait « septante » dans tout l'est de la France.",
 "Une vraie ardoise d'écolier avec 70 = ?",
-"Retrouver le texte de 1945 (cité par le linguiste Mathieu Avanzi). Ne pas dire « les Français ont changé » ni « ça vient des Gaulois ». Ouvrir par la France, pas par la Belgique : une autre chaîne a presque le même titre.",
+"Texte de 1945 introuvable : le citer d'après le linguiste Mathieu Avanzi et l'Académie, ne pas le montrer comme lu. Au Moyen Âge, « septante » était minoritaire (environ 10 %) : ne pas dire que les deux vivaient à égalité, ni que la France l'a « abandonné ». Vaugelas ne décide pas seul. Ajouter le rôle des patois, puis de l'école. Ne pas dire « les Français ont changé » ni « ça vient des Gaulois ». Ouvrir par la France, pas par la Belgique : une autre chaîne a presque le même titre.",
 "Un Belge, un Suisse et un Français lisent le nombre 97. Prépare-moi un message court, avec demande d'accord, AVANT la voix."),
 (20,"Mer 24 février","japon","Pourquoi le Japon a deux électricités ?","",
 "Une même ville, une même rivière : d'un côté du pont l'électricité n'est plus la même.",
@@ -129,8 +129,8 @@ Vérifie que l'ouverture, le jeu et les couleurs sont différents des deux vidé
 
 J'autorise plusieurs agents en parallèle (Workflow). Une seule prise de voix. Un seul titre. Ne me pose une question que si tu es bloqué.
 À la fin, livre tout dans le chat et dans le Kit CurioScope, dis-moi les points faibles, mets la liste à jour et sauvegarde (commit et push)."""
-# programmées dans YouTube : leur prompt n'est plus montré (relevé du créateur, 27 décembre 2026)
-FAIT={13,14,15}
+# programmées ou déjà lancées (16 à 20, le 27 décembre) : leur prompt n'est plus montré (relevé du créateur, 27 décembre 2026)
+FAIT={13,14,15,16,17,18,19,20}
 out=[]
 for n,d,cle,t,note,*r in V:
     if n in FAIT: continue
