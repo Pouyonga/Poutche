@@ -1,7 +1,7 @@
 # Fabrique les prompts complets, un par vidéo : PROMPTS.md (relecture) et prompts.json (onglet « Prompts » du Kit)
 # Une vidéo lancée ou faite : ajouter son numéro dans FAIT, relancer, republier prompts.json dans le Kit.
 import json
-FAIT = set()
+FAIT = {23}
 
 RECUP = """git fetch origin claude/vibrant-feynman-2w39gr && git merge --no-edit FETCH_HEAD
 Regarde aussi, sans les fusionner, les branches origin/claude/* qui contiennent un dossier curioscope/C22_ à C30_ (git ls-tree) : ce sont les vidéos faites depuis."""

@@ -1,0 +1,86 @@
+{
+ "indep": {
+  "titre": "Place de l’Indépendance, Accra",
+  "auteur": "George Appiah",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Independence_Square_-_Accra,_Ghana.jpg"
+ },
+ "porte": {
+  "titre": "Porte du Non-Retour, Ouidah",
+  "auteur": "Borisghost",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Porte_du_non-retour_au_Benin.jpg"
+ },
+ "amazone": {
+  "titre": "Place de l’Amazone, Cotonou",
+  "auteur": "Jack Djossou",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Place_de_l%27Amazone_%C3%A0_Cotonou.jpg"
+ },
+ "oualata": {
+  "titre": "Oualata, Mauritanie",
+  "auteur": "Kurt Dundy",
+  "licence": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:View_of_Oualata_1.jpg"
+ },
+ "hansen": {
+  "titre": "Carte de J. Hansen, vers 1892",
+  "auteur": "BnF",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Dahomey_et_pays_limitrophes,_carte_dress%C3%A9e_d%27apr%C3%A8s_les_plus_r%C3%A9centes_explorations_-_par_J._Hansen..._-_btv1b530702110.jpg"
+ },
+ "bellin": {
+  "titre": "Carte de Bellin, XVIIIe siècle",
+  "auteur": "BnF",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Carte_du_golfe_de_Bénin_et_partie_de_la_côte_de_Guinée_depuis_la_rivière_de_Volta_jusqu'u_c._Formosa_-_(Bellin)_;_Croisey_sc._-_btv1b85955855.jpg"
+ },
+ "abomey": {
+  "titre": "À Abomey",
+  "auteur": "Willem Heerbaart",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Abomey_royal_palace_wall.jpg"
+ },
+ "abomey2": {
+  "titre": "Palais royal, Abomey",
+  "auteur": "samurai_dave (Flickr)",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Abomey_Royal_Palace.jpg"
+ },
+ "boston": {
+  "titre": "Musée des Beaux-Arts, Boston",
+  "auteur": "ArnoldReinhold",
+  "licence": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Benin_bronzes,_in_gallery_172_MFA_Boston.agr.jpg"
+ },
+ "bronze1": {
+  "titre": "Plaque du royaume de Bénin",
+  "auteur": "Met Museum",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Plaque-_Warrior_Chief_MET_1979.206.98.jpg"
+ },
+ "bronze2": {
+  "titre": "Plaque du royaume de Bénin",
+  "auteur": "Met Museum",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Plaque-_Warrior_and_Fish_MET_1979.206.97.jpg"
+ },
+ "bronze3": {
+  "titre": "Plaque du royaume de Bénin",
+  "auteur": "Met Museum",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Plaque-_Oba_or_Chief_MET_1991.17.16.jpg"
+ },
+ "gh1s": {
+  "titre": "Timbre de 1957",
+  "auteur": "poste du Ghana",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Ghana_Independence_overprint_on_Gold_Coast_1s_stamp_1957.jpg"
+ },
+ "gh6": {
+  "titre": "Timbre de 1957",
+  "auteur": "poste du Ghana",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:GHA_1957_MiNr0006_pm_B002.jpg"
+ }
+}
