@@ -1,0 +1,2525 @@
+{
+ "accent": [
+  227,
+  176,
+  75
+ ],
+ "fond": [
+  28,
+  72,
+  68
+ ],
+ "fond_image": "assets/fond.png",
+ "volume_bruitages": 0.7,
+ "rendu": {
+  "sat": 1.03,
+  "con": 1.03,
+  "bri": 1.0
+ },
+ "vignette": 50,
+ "grain": 0.015,
+ "fondu": 0.2,
+ "sons_sup": "sons_sup.wav",
+ "baisse": [
+  [
+   "s135:fin-0.2",
+   "s136+0.2"
+  ],
+  [
+   "s184:fin-0.1",
+   "s185+0.2"
+  ]
+ ],
+ "musique": {
+  "serie": 2,
+  "plan": [
+   [
+    0,
+    "enquete"
+   ],
+   [
+    "s26",
+    "enquete"
+   ],
+   [
+    "s58",
+    "tension"
+   ],
+   [
+    "s92",
+    "enquete"
+   ],
+   [
+    "s127",
+    "tension"
+   ],
+   [
+    "s144",
+    "enquete"
+   ],
+   [
+    "s174",
+    "conclusion"
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "start": "s0",
+   "type": "video",
+   "src": "assets/a_telo.mp4",
+   "elements": []
+  },
+  {
+   "start": "s3",
+   "type": "doc",
+   "src": "assets/d_ku_soeur.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s3/w:plus",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s3/w:plus",
+     "text": "« La langue sœur la plus proche »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Kusuma et ses collègues, Scientific Reports, 2016"
+    }
+   ]
+  },
+  {
+   "start": "s4",
+   "type": "photo",
+   "src": "assets/p_baobabs.jpg",
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "centre": [
+    [
+     0.5,
+     0.3
+    ],
+    [
+     0.45,
+     0.28
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s4/w:Afrique",
+     "text": "AFRIQUE",
+     "pos": [
+      1250,
+      330
+     ],
+     "size": 230,
+     "r": -1,
+     "bg": [
+      168,
+      64,
+      44
+     ],
+     "color": [
+      255,
+      255,
+      255
+     ],
+     "out": "s5-0.05"
+    },
+    {
+     "type": "papier",
+     "at": "s5/w:langue-0.1",
+     "text": "SA LANGUE : ASIE ?",
+     "pos": [
+      1200,
+      330
+     ],
+     "size": 150,
+     "r": 0.7
+    },
+    {
+     "type": "source",
+     "text": "Baobab dans une rizière, près de Morondava, Madagascar · Zigomar, CC BY-SA 3.0"
+    }
+   ]
+  },
+  {
+   "start": "s6",
+   "type": "video",
+   "src": "assets/a_traversee.mp4",
+   "elements": []
+  },
+  {
+   "start": "s8+0.3",
+   "type": "doc",
+   "src": "assets/d_ku_terres.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s8/w:vit",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s8/w:vit",
+     "text": "« Terres reculées de l’intérieur »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Kusuma et ses collègues, Scientific Reports, 2016"
+    }
+   ]
+  },
+  {
+   "start": "s9",
+   "type": "photo",
+   "src": "assets/p_grains_riz.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s9/w:riz",
+     "text": "ILS CULTIVENT DU RIZ",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 120,
+     "r": -1.4
+    },
+    {
+     "type": "source",
+     "text": "Épi de riz mûr, Madagascar · Adnosy, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s10",
+   "type": "doc",
+   "src": "assets/d_mer.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s10/w:connu",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s10/w:connu",
+     "text": "Pas de « maîtrise de la navigation »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Kusuma et ses collègues, Scientific Reports, 2016"
+    }
+   ]
+  },
+  {
+   "start": "s11",
+   "type": "video",
+   "src": "assets/a_placard.mp4",
+   "elements": []
+  },
+  {
+   "start": "s13",
+   "type": "video",
+   "src": "assets/a_soleil.mp4",
+   "elements": []
+  },
+  {
+   "start": "s19",
+   "type": "video",
+   "src": "assets/a_placard.mp4",
+   "debut": 3.3,
+   "elements": []
+  },
+  {
+   "start": "s20/w:chapeau",
+   "type": "photo",
+   "src": "assets/p_chapeau_paille.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s20/w:plage",
+     "text": "UN CHAPEAU",
+     "pos": [
+      1330,
+      860
+     ],
+     "size": 120,
+     "r": -1.4
+    },
+    {
+     "type": "source",
+     "text": "Chapeau de paille et lunettes de soleil · Jernej Furman, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s20/w:cabas",
+   "type": "photo",
+   "src": "assets/p_raphia_objet.jpg",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s20/w:cabas+0.1",
+     "text": "UN CABAS",
+     "pos": [
+      1400,
+      540
+     ],
+     "size": 130,
+     "r": 0.7
+    },
+    {
+     "type": "source",
+     "text": "Sac à main en raphia · ODC-SIERRA-LEONE, CC0"
+    }
+   ]
+  },
+  {
+   "start": "s20/w:ficelle",
+   "type": "photo",
+   "src": "assets/p_raphia_fibres_c.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s20/w:ficelle+0.1",
+     "text": "DE LA FICELLE",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 130,
+     "r": 0.7
+    },
+    {
+     "type": "source",
+     "text": "Tissage du raphia, Côte d'Ivoire · Pagnebaoule, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s21",
+   "type": "photo",
+   "src": "assets/p_mains.jpg",
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s21/w:raphia",
+     "text": "LE RAPHIA",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 150,
+     "r": 1.4,
+     "out": "s22+0.1"
+    },
+    {
+     "type": "papier",
+     "at": "s23",
+     "text": "UN MOT MALGACHE",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 150,
+     "r": -1.4,
+     "bg": [
+      227,
+      176,
+      75
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Artisan du raphia, Madagascar · Anai171, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s24",
+   "type": "doc",
+   "src": "assets/d_raphia.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s24/w:emprunté",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s24/w:emprunté",
+     "text": "« Emprunté au malgache »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : CNRTL, Trésor de la langue française"
+    }
+   ]
+  },
+  {
+   "start": "s25",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s25+0.05",
+     "pos": [
+      480,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s25+0.1",
+     "pos": [
+      1440,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "papier",
+     "at": "s25/w:déjà",
+     "text": "TU PARLAIS DÉJÀ",
+     "pos": [
+      960,
+      130
+     ],
+     "size": 130,
+     "r": -1.4
+    },
+    {
+     "type": "papier",
+     "at": "s25/w:mot",
+     "text": "1 MOT DE MALGACHE",
+     "pos": [
+      960,
+      310
+     ],
+     "size": 130,
+     "r": -1,
+     "bg": [
+      227,
+      176,
+      75
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s26",
+   "type": "video",
+   "src": "assets/a_colonnes.mp4",
+   "elements": []
+  },
+  {
+   "start": "s31-0.3",
+   "type": "video",
+   "src": "assets/a_vato.mp4",
+   "elements": []
+  },
+  {
+   "start": "s32-0.3",
+   "type": "video",
+   "src": "assets/a_volana.mp4",
+   "elements": []
+  },
+  {
+   "start": "s33-0.3",
+   "type": "video",
+   "src": "assets/a_lanitra.mp4",
+   "elements": []
+  },
+  {
+   "start": "s34-0.3",
+   "type": "video",
+   "src": "assets/a_chiffres.mp4",
+   "elements": []
+  },
+  {
+   "start": "s36",
+   "type": "video",
+   "src": "assets/a_regle.mp4",
+   "elements": []
+  },
+  {
+   "start": "s48",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s48+0.05",
+     "pos": [
+      480,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s48+0.1",
+     "pos": [
+      1440,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "papier",
+     "at": "s48/w:deviner",
+     "text": "2 MOTS DEVINÉS",
+     "pos": [
+      960,
+      150
+     ],
+     "size": 150,
+     "r": 1.4,
+     "bg": [
+      227,
+      176,
+      75
+     ]
+    },
+    {
+     "type": "papier",
+     "at": "s48/w:langue",
+     "text": "SANS PARLER LA LANGUE",
+     "pos": [
+      960,
+      340
+     ],
+     "size": 96,
+     "r": -0.7
+    }
+   ]
+  },
+  {
+   "start": "s49",
+   "type": "video",
+   "src": "assets/a_jour.mp4",
+   "elements": []
+  },
+  {
+   "start": "s51",
+   "type": "video",
+   "src": "assets/a_emprunt.mp4",
+   "elements": []
+  },
+  {
+   "start": "s54",
+   "type": "video",
+   "src": "assets/a_cousines.mp4",
+   "elements": []
+  },
+  {
+   "start": "s56",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s56+0.05",
+     "kicker": "",
+     "title": "Cousines, pas jumelles",
+     "hauteur": 135,
+     "y": 300,
+     "taille": 60,
+     "premiere": 0.34,
+     "colonnes": [
+      "",
+      "Madagascar",
+      "Bornéo (maanyan)"
+     ],
+     "lignes": [
+      {
+       "at": "s56+0.1",
+       "cells": [
+        "la pierre",
+        "vato",
+        "watu"
+       ]
+      },
+      {
+       "at": "s56+0.6",
+       "cells": [
+        "la lune",
+        "volana",
+        "wulan"
+       ]
+      },
+      {
+       "at": "s56+1.1",
+       "cells": [
+        "sept",
+        "fito",
+        "pitu"
+       ]
+      },
+      {
+       "at": "s56+1.6",
+       "cells": [
+        "le ciel",
+        "lanitra",
+        "langit"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Sources : ABVD et WOLD, bases de vocabulaire"
+    }
+   ]
+  },
+  {
+   "start": "s57",
+   "type": "video",
+   "src": "assets/a_cousines.mp4",
+   "debut": 7.88,
+   "elements": []
+  },
+  {
+   "start": "s57+0.75",
+   "type": "doc",
+   "src": "assets/d_barito.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s57/w:même",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s57/w:même",
+     "text": "La famille du Barito, à Bornéo",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Kusuma et ses collègues, Scientific Reports, 2016"
+    }
+   ]
+  },
+  {
+   "start": "s59",
+   "type": "video",
+   "src": "assets/a_distance.mp4",
+   "elements": []
+  },
+  {
+   "start": "s64-0.65",
+   "type": "photo",
+   "src": "assets/p_borobudur_bateau.jpg",
+   "zoom": [
+    1.0,
+    1.16
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s64/w:mille-0.2",
+     "text": "PLUS DE 1 000 ANS",
+     "pos": [
+      960,
+      130
+     ],
+     "size": 120,
+     "r": -1
+    },
+    {
+     "type": "source",
+     "text": "Relief du bateau de Borobudur, Java, Indonésie · Andreas Sihono, CC BY-SA 3.0"
+    }
+   ]
+  },
+  {
+   "start": "s65",
+   "type": "photo",
+   "src": "assets/p_samudra_coque.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s65/w:pareil-0.2",
+     "text": "LE MÊME, EN 2003",
+     "pos": [
+      480,
+      150
+     ],
+     "size": 100,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Samudra Raksa, réplique du bateau de Borobudur · Phillip Beale / Yusi Avianto, domaine public"
+    }
+   ]
+  },
+  {
+   "start": "s66",
+   "type": "video",
+   "src": "assets/a_replique.mp4",
+   "elements": []
+  },
+  {
+   "start": "s67",
+   "type": "photo",
+   "src": "assets/p_samudra_raksa.jpg",
+   "zoom": [
+    1.15,
+    1.3
+   ],
+   "centre": [
+    [
+     0.5,
+     0.9
+    ],
+    [
+     0.5,
+     0.84
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s67/w:mener-0.2",
+     "text": "QUI SAIT LE MENER ?",
+     "pos": [
+      960,
+      130
+     ],
+     "size": 120,
+     "r": 1.4
+    },
+    {
+     "type": "source",
+     "text": "Samudra Raksa, réplique du bateau de Borobudur · Phillip Beale / Yusi Avianto, domaine public"
+    }
+   ]
+  },
+  {
+   "start": "s68",
+   "type": "video",
+   "src": "assets/a_golfe.mp4",
+   "elements": []
+  },
+  {
+   "start": "s68/w:loin",
+   "type": "doc",
+   "src": "assets/d_ku_golfe.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s68/w:vivait",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s68/w:vivait",
+     "text": "« 200 kilomètres » plus loin, peut-être",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Kusuma et ses collègues, Scientific Reports, 2016"
+    }
+   ]
+  },
+  {
+   "start": "s69",
+   "type": "video",
+   "src": "assets/a_golfe.mp4",
+   "debut": 6.42,
+   "elements": []
+  },
+  {
+   "start": "s70",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s70+0.05",
+     "kicker": "",
+     "title": "Où en est l’enquête ?",
+     "hauteur": 170,
+     "y": 330,
+     "taille": 60,
+     "premiere": 0.62,
+     "colonnes": [
+      "",
+      ""
+     ],
+     "lignes": [
+      {
+       "at": "s70+0.1",
+       "cells": [
+        "D’où vient la langue ?",
+        "Bornéo"
+       ],
+       "fort": true
+      },
+      {
+       "at": "s72",
+       "cells": [
+        "Qui tenait la barre ?",
+        "?"
+       ]
+      },
+      {
+       "at": "s73/w:pourquoi",
+       "cells": [
+        "Pourquoi est-elle restée ?",
+        "?"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s75",
+   "type": "video",
+   "src": "assets/a_boussole.mp4",
+   "elements": []
+  },
+  {
+   "start": "s77+0.2",
+   "type": "doc",
+   "src": "assets/d_barat.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s77/w:malais",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s77/w:malais",
+     "text": "« Nord », du malais « ouest »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : A. Adelaar, ANU Press"
+    }
+   ]
+  },
+  {
+   "start": "s78+0.2",
+   "type": "video",
+   "src": "assets/a_boussole.mp4",
+   "debut": 8.82,
+   "elements": []
+  },
+  {
+   "start": "s85",
+   "type": "video",
+   "src": "assets/a_sambo.mp4",
+   "elements": []
+  },
+  {
+   "start": "s86",
+   "type": "doc",
+   "src": "assets/r_malais.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s87/w:commerce",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s87/w:commerce",
+     "text": "« Des contacts maritimes avec l’Afrique de l’Est »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 60,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : A. Adelaar, 2016"
+    }
+   ]
+  },
+  {
+   "start": "s88",
+   "type": "doc",
+   "src": "assets/r_avent.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s88/w:embarqué",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s88/w:embarqué",
+     "text": "« Rejoint les aventures en mer des Malais »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : A. Adelaar, 2016"
+    }
+   ]
+  },
+  {
+   "start": "s89-0.05",
+   "type": "video",
+   "src": "assets/a_embarque.mp4",
+   "debut": 5.18,
+   "elements": []
+  },
+  {
+   "start": "s92",
+   "type": "photo",
+   "src": "assets/p_cote_madagascar.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Pirogues à l'île aux Nattes, Sainte-Marie, Madagascar · Anai171, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s93",
+   "type": "video",
+   "src": "assets/a_carte.mp4",
+   "debut": 1.0,
+   "elements": []
+  },
+  {
+   "start": "s94/w:cherche",
+   "type": "doc",
+   "src": "assets/d_ambato.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s94/w:vatou",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s94/w:vatou",
+     "text": "vato, la pierre",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : malagasyword.org"
+    }
+   ]
+  },
+  {
+   "start": "s95+0.2",
+   "type": "video",
+   "src": "assets/a_carte.mp4",
+   "debut": 8.43,
+   "elements": []
+  },
+  {
+   "start": "s100",
+   "type": "photo",
+   "src": "assets/p_ranomafana.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s100/w:chaude",
+     "text": "DE L’EAU CHAUDE !",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 120,
+     "r": -1
+    },
+    {
+     "type": "source",
+     "text": "Piscine thermale de Ranomafana, Madagascar · Smiley.toerist, CC BY-SA 3.0"
+    }
+   ]
+  },
+  {
+   "start": "s101",
+   "type": "doc",
+   "src": "assets/d_ranom.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s101+0.15",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s101+0.15",
+     "text": "« eau chaude »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : malagasyword.org"
+    }
+   ]
+  },
+  {
+   "start": "s102",
+   "type": "video",
+   "src": "assets/a_carte.mp4",
+   "debut": 22.87,
+   "elements": []
+  },
+  {
+   "start": "s106",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s106+0.05",
+     "pos": [
+      480,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s107+0.05",
+     "pos": [
+      1440,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "papier",
+     "at": "s108",
+     "text": "ASIE",
+     "pos": [
+      700,
+      150
+     ],
+     "size": 150,
+     "r": 1.4,
+     "bg": [
+      166,
+      212,
+      118
+     ]
+    },
+    {
+     "type": "papier",
+     "at": "s109/w:Afrique",
+     "text": "OU AFRIQUE ?",
+     "pos": [
+      1230,
+      150
+     ],
+     "size": 150,
+     "r": -1,
+     "bg": [
+      168,
+      64,
+      44
+     ],
+     "color": [
+      255,
+      255,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s110",
+   "type": "photo",
+   "src": "assets/p_zebu.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.55,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s110+0.05",
+     "text": "OMBY",
+     "pos": [
+      480,
+      150
+     ],
+     "size": 170,
+     "r": 1.4
+    },
+    {
+     "type": "papier",
+     "at": "s111",
+     "text": "AFRIQUE",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 190,
+     "r": -1,
+     "bg": [
+      168,
+      64,
+      44
+     ],
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Zébu dans un enclos à Fianarantsoa, Madagascar · Louisalphonse28, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s112",
+   "type": "photo",
+   "src": "assets/p_chevre_c.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s112+0.05",
+     "text": "OSY",
+     "pos": [
+      480,
+      150
+     ],
+     "size": 170,
+     "r": 0.7
+    },
+    {
+     "type": "papier",
+     "at": "s113",
+     "text": "AFRIQUE",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 190,
+     "r": -1,
+     "bg": [
+      168,
+      64,
+      44
+     ],
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Chèvres, Madagascar · Felana RASOARIMANANA, CC0"
+    }
+   ]
+  },
+  {
+   "start": "s114",
+   "type": "photo",
+   "src": "assets/p_mouton_c.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s114+0.05",
+     "text": "ONDRY",
+     "pos": [
+      480,
+      150
+     ],
+     "size": 170,
+     "r": -1.4
+    },
+    {
+     "type": "source",
+     "text": "Mouton, région de Fianarantsoa, Madagascar, début du XXe siècle · PrudhommeEmile, domaine public"
+    }
+   ]
+  },
+  {
+   "start": "s115",
+   "type": "photo",
+   "src": "assets/p_chien.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s115/w:ammboua",
+     "text": "AMBOA",
+     "pos": [
+      480,
+      150
+     ],
+     "size": 170,
+     "r": -1.4
+    },
+    {
+     "type": "papier",
+     "at": "s116",
+     "text": "AFRIQUE, ET AFRIQUE",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 150,
+     "r": 1.4,
+     "bg": [
+      168,
+      64,
+      44
+     ],
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Chien couché, Madagascar · Promo2024, CC0"
+    }
+   ]
+  },
+  {
+   "start": "s117",
+   "type": "video",
+   "src": "assets/a_bantou.mp4",
+   "elements": []
+  },
+  {
+   "start": "s117/w:langues",
+   "type": "doc",
+   "src": "assets/r_omby.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s117/w:bantoues",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s117/w:bantoues",
+     "text": "Zébu : du bantou de la côte",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : R. Blench, 2006"
+    }
+   ]
+  },
+  {
+   "start": "s118",
+   "type": "photo",
+   "src": "assets/p_poule.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Poule malgache (akoho gasy) et ses poussins, Madagascar · Leja Mitarika, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s118/w:spécialistes",
+   "type": "doc",
+   "src": "assets/r_poule.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s118/w:daccord",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s118/w:daccord",
+     "text": "Impossible à trancher : bantou ou asiatique",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 62,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : R. Blench, 2006"
+    }
+   ]
+  },
+  {
+   "start": "s119",
+   "type": "photo",
+   "src": "assets/p_zebus3.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s120/w:oumbi",
+     "text": "OMBY",
+     "pos": [
+      640,
+      860
+     ],
+     "size": 190,
+     "r": 1.4,
+     "bg": [
+      168,
+      64,
+      44
+     ],
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "type": "papier",
+     "at": "s120/w:télou",
+     "text": "TELO",
+     "pos": [
+      1290,
+      860
+     ],
+     "size": 190,
+     "r": 1.4,
+     "bg": [
+      166,
+      212,
+      118
+     ]
+    },
+    {
+     "type": "papier",
+     "at": "s121/w:dAfrique",
+     "text": "Afrique",
+     "pos": [
+      640,
+      150
+     ],
+     "size": 100,
+     "r": -1,
+     "bg": [
+      168,
+      64,
+      44
+     ],
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "type": "papier",
+     "at": "s121/w:dAsie",
+     "text": "Asie",
+     "pos": [
+      1290,
+      150
+     ],
+     "size": 100,
+     "r": 1.4,
+     "bg": [
+      166,
+      212,
+      118
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Zébus au bord du lagon, région de Toliara, Madagascar · Martine Lanchec-Girard, CC BY-SA 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s122",
+   "type": "video",
+   "src": "assets/a_poche2.mp4",
+   "elements": []
+  },
+  {
+   "start": "s124",
+   "type": "photo",
+   "src": "assets/p_riz_terrasses.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Cultures en terrasses près d'Ambalandingana, Madagascar · Bernard Gagnon, CC BY-SA 3.0"
+    }
+   ]
+  },
+  {
+   "start": "s125",
+   "type": "doc",
+   "src": "assets/d_crow.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s125/w:fouilles",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s125/w:fouilles",
+     "text": "18 sites fouillés",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Crowther et ses collègues, PNAS, 2016"
+    }
+   ]
+  },
+  {
+   "start": "s125/w:trouve",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s125/w:trouve+0.05",
+     "kicker": "",
+     "title": "Il y a plus de mille ans, on mangeait quoi ?",
+     "hauteur": 190,
+     "y": 390,
+     "taille": 60,
+     "premiere": 0.5,
+     "colonnes": [
+      "",
+      "Surtout"
+     ],
+     "lignes": [
+      {
+       "at": "s125/w:trouve+0.1",
+       "cells": [
+        "Côte africaine",
+        "sorgho, mil"
+       ]
+      },
+      {
+       "at": "s126",
+       "cells": [
+        "Madagascar, Comores",
+        "du riz d’Asie"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Crowther et ses collègues, PNAS, 2016"
+    }
+   ]
+  },
+  {
+   "start": "s127",
+   "type": "photo",
+   "src": "assets/p_riz_terrasses2.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s127/w:coince",
+     "text": "ÇA COINCE",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 150,
+     "r": 1.4,
+     "bg": [
+      168,
+      64,
+      44
+     ],
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Village entouré de terrasses, Ambalandingana, Madagascar · Bernard Gagnon, CC BY-SA 3.0"
+    }
+   ]
+  },
+  {
+   "start": "s128",
+   "type": "doc",
+   "src": "assets/d_pi_sept.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s129/w:sept",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s129/w:sept",
+     "text": "257 villages, 700 ADN lus en détail",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Pierron et ses collègues, PNAS, 2017"
+    }
+   ]
+  },
+  {
+   "start": "s130",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "repartition",
+     "at": "s130+0.05",
+     "kicker": "Moyenne de l’île",
+     "title": "D’où viennent les ancêtres ?",
+     "unit": " %",
+     "items": [
+      {
+       "at": "s130/w:dAfrique",
+       "value": 59,
+       "label": "Afrique",
+       "color": [
+        224,
+        100,
+        74
+       ]
+      },
+      {
+       "at": "s131",
+       "value": 37,
+       "label": "Asie",
+       "color": [
+        156,
+        203,
+        107
+       ]
+      },
+      {
+       "at": "s131+0.5",
+       "value": 4,
+       "label": "Ailleurs",
+       "color": [
+        154,
+        145,
+        124
+       ]
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Pierron et ses collègues, PNAS, 2017"
+    }
+   ]
+  },
+  {
+   "start": "s132",
+   "type": "doc",
+   "src": "assets/d_pi_adn.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s132+0.1",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s132+0.1",
+     "text": "Afrique : 59,4 % en moyenne. De 26 à 93 % selon les gens",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 58,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Pierron et ses collègues, PNAS, 2017"
+    }
+   ]
+  },
+  {
+   "start": "s134",
+   "type": "video",
+   "src": "assets/a_tatu.mp4",
+   "debut": 0.92,
+   "elements": []
+  },
+  {
+   "start": "s134/w:swahili",
+   "type": "doc",
+   "src": "assets/d_tatu.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s134/w:trois",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s134/w:trois",
+     "text": "« tatu », trois, en swahili",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Wiktionary"
+    }
+   ]
+  },
+  {
+   "start": "s135-0.1",
+   "type": "video",
+   "src": "assets/a_tatu.mp4",
+   "debut": 5.44,
+   "elements": []
+  },
+  {
+   "start": "s136",
+   "type": "video",
+   "src": "assets/a_apprend.mp4",
+   "elements": []
+  },
+  {
+   "start": "s139",
+   "type": "video",
+   "src": "assets/a_france.mp4",
+   "elements": []
+  },
+  {
+   "start": "s141/w:guerre",
+   "type": "doc",
+   "src": "assets/d_guerre.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s141/w:guerre+0.15",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s141/w:guerre+0.15",
+     "text": "frq. = francique, la langue des Francs",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : CNRTL, Trésor de la langue française"
+    }
+   ]
+  },
+  {
+   "start": "s142",
+   "type": "video",
+   "src": "assets/a_france.mp4",
+   "debut": 10.23,
+   "elements": []
+  },
+  {
+   "start": "s144",
+   "type": "video",
+   "src": "assets/a_ile.mp4",
+   "elements": []
+  },
+  {
+   "start": "s147",
+   "type": "doc",
+   "src": "assets/d_cox.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s148/w:trentaine",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s148/w:trentaine",
+     "text": "Une estimation : de 3 à 746 femmes",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Cox et ses collègues, Proc. R. Soc. B, 2012"
+    }
+   ]
+  },
+  {
+   "start": "s150",
+   "type": "video",
+   "src": "assets/a_ile.mp4",
+   "debut": 16.35,
+   "elements": []
+  },
+  {
+   "start": "s161",
+   "type": "video",
+   "src": "assets/a_scenarios.mp4",
+   "elements": []
+  },
+  {
+   "start": "s161/w:lAsie",
+   "type": "doc",
+   "src": "assets/d_pi_ling.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s161/w:généticiens",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s161/w:généticiens",
+     "text": "L’Asie d’abord : ce qui expliquerait la langue",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Pierron et ses collègues, PNAS, 2017"
+    }
+   ]
+  },
+  {
+   "start": "s162",
+   "type": "video",
+   "src": "assets/a_scenarios.mp4",
+   "debut": 5.62,
+   "elements": []
+  },
+  {
+   "start": "s163/w:commencé",
+   "type": "doc",
+   "src": "assets/r_est.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s163/w:africaine",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s163/w:africaine",
+     "text": "« Un peuplement depuis l’Afrique de l’Est »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : A. Adelaar, 2016"
+    }
+   ]
+  },
+  {
+   "start": "s164",
+   "type": "video",
+   "src": "assets/a_scenarios.mp4",
+   "debut": 13.55,
+   "elements": []
+  },
+  {
+   "start": "s166",
+   "type": "doc",
+   "src": "assets/r_gram.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s166/w:grammaire",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s166/w:grammaire",
+     "text": "L’influence bantoue, jusque dans la grammaire",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 60,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : A. Adelaar, 2016"
+    }
+   ]
+  },
+  {
+   "start": "s167",
+   "type": "photo",
+   "src": "assets/p_mayotte_lagon.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s167/w:France",
+     "text": "EN FRANCE",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 150,
+     "r": 1.4
+    },
+    {
+     "type": "source",
+     "text": "Lagon vu de Dembéni, Mayotte · Jean-Pierre Dalbéra, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s168",
+   "type": "doc",
+   "src": "assets/d_insee3.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s168/w:kibouchi",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s168/w:kibouchi",
+     "text": "18 % des 15 ans ou plus",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Insee, enquête de 2019"
+    }
+   ]
+  },
+  {
+   "start": "s169",
+   "type": "photo",
+   "src": "assets/p_mayotte.jpg",
+   "zoom": [
+    1.25,
+    1.35
+   ],
+   "centre": [
+    [
+     0.45,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s169/w:Trois",
+     "text": "3 = ?",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 200,
+     "r": -1.4,
+     "out": "s170"
+    },
+    {
+     "type": "papier",
+     "at": "s170",
+     "text": "TELO",
+     "pos": [
+      960,
+      540
+     ],
+     "size": 300,
+     "r": 1.4,
+     "bg": [
+      166,
+      212,
+      118
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Sada vue du ciel, Mayotte · Frédéric Ducarme, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s171",
+   "type": "doc",
+   "src": "assets/d_pollex.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s172",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s172",
+     "text": "Tahiti : « toru »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : POLLEX, base des langues polynésiennes"
+    }
+   ]
+  },
+  {
+   "start": "s173",
+   "type": "video",
+   "src": "assets/a_famille.mp4",
+   "debut": 0.5,
+   "elements": []
+  },
+  {
+   "start": "s174",
+   "type": "video",
+   "src": "assets/a_poche3.mp4",
+   "elements": []
+  },
+  {
+   "start": "s176",
+   "type": "doc",
+   "src": "assets/d_matahari.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s176/w:matahari",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s176/w:matahari",
+     "text": "matahari, le soleil",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Wiktionary"
+    }
+   ]
+  },
+  {
+   "start": "s177",
+   "type": "video",
+   "src": "assets/a_poche3.mp4",
+   "debut": 7.08,
+   "elements": []
+  },
+  {
+   "start": "s181",
+   "type": "doc",
+   "src": "assets/d_masow.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s182/w:lui",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s182/w:lui",
+     "text": "« Emprunté », au bantou",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : WOLD, vocabulaire malgache d’A. Adelaar"
+    }
+   ]
+  },
+  {
+   "start": "s183",
+   "type": "photo",
+   "src": "assets/p_soleil.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.35,
+     0.6
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s183+0.3",
+     "text": "MASO",
+     "pos": [
+      560,
+      150
+     ],
+     "size": 190,
+     "r": 1.4,
+     "bg": [
+      168,
+      64,
+      44
+     ],
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "type": "papier",
+     "at": "s183/w:jour",
+     "text": "ANDRO",
+     "pos": [
+      1330,
+      150
+     ],
+     "size": 190,
+     "r": -1.4,
+     "bg": [
+      166,
+      212,
+      118
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Lever de soleil sur l'allée des baobabs, Morondava, Madagascar · Paolo Crosetto (Lonesome:Cycler), CC BY-SA 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s185",
+   "type": "photo",
+   "src": "assets/p_baobabs.jpg",
+   "zoom": [
+    1.2,
+    1.0
+   ],
+   "centre": [
+    [
+     0.45,
+     0.28
+    ],
+    [
+     0.5,
+     0.3
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s185/w:langue",
+     "text": "POURQUOI D’ASIE ?",
+     "pos": [
+      1230,
+      330
+     ],
+     "size": 140,
+     "r": -1,
+     "bg": [
+      227,
+      176,
+      75
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Baobab dans une rizière, près de Morondava, Madagascar · Zigomar, CC BY-SA 3.0"
+    }
+   ]
+  },
+  {
+   "start": "s186",
+   "type": "video",
+   "src": "assets/a_reponse.mp4",
+   "elements": []
+  },
+  {
+   "start": "s188",
+   "type": "photo",
+   "src": "assets/p_mains.jpg",
+   "zoom": [
+    1.25,
+    1.1
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s188/w:mot",
+     "text": "AU DÉBUT : 1 MOT",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 130,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Artisan du raphia, Madagascar · Anai171, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s189",
+   "type": "video",
+   "src": "assets/a_vingt.mp4",
+   "debut": 3.69,
+   "elements": []
+  },
+  {
+   "start": "s190",
+   "type": "video",
+   "src": "assets/a_telofin.mp4",
+   "elements": []
+  }
+ ]
+}

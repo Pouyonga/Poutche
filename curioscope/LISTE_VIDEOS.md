@@ -16,7 +16,7 @@ Notes : contrôle des faits / envie de cliquer, sur 100. Ce sont des avis de rel
 | 18 | Mer 17 février | Groenland oui, Monaco non : où peut-on monétiser sa chaîne YouTube ? | youtube_pays | 73 au premier contrôle | à faire ; liste à recompter la veille |
 | 19 | Sam 20 février | Tu dis soixante-dix. Pourquoi les Belges disent septante ? | septante | 77 au premier contrôle | à faire |
 | 20 | Mer 24 février | Pourquoi le Japon a deux électricités ? | japon | contrôlé au 1er cabinet / 72 | **faite** : `C20_japon/`, livrée dans le chat et dans le Kit (7 min 35, miniature « MÊME PAYS » 8/10) |
-| 21 | Sam 27 février | Madagascar est en Afrique. Sa langue, d'Asie. Pourquoi ? | madagascar | 71 / 71 | à faire |
+| 21 | Sam 27 février | Madagascar est en Afrique. Sa langue, d'Asie. Pourquoi ? | madagascar | 71 / 71 | **faite** : `C21_madagascar/`, livrée dans le chat et dans le Kit (8 min 29, miniature « ASIE ? » 8,7/10) |
 | 22 | Mer 3 mars | **LIBRE** : suite de la vidéo qui marche le mieux (secours : La France a un jumeau à l'autre bout du monde) | jumeau | secours : 66 | à choisir vers le 20 février avec les chiffres de Studio (accord du créateur, 27 décembre) |
 | 23 | Sam 6 mars | Pourquoi le Ghana et le Bénin portent le nom d'un royaume étranger ? | ghana | contrôlé au 1er cabinet / 68 | à faire ; 70 ans de l'indépendance du Ghana ce jour-là |
 | 24 | Mer 10 mars | Pourquoi les gares françaises mentaient sur l'heure ? | gares | contrôlé au 1er cabinet / 65 | à faire ; anniversaire de la nuit du 10 au 11 mars 1911 |
