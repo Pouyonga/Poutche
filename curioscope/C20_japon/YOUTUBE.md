@@ -47,6 +47,6 @@ Une nouvelle question chaque mercredi et chaque samedi à 17 h.
 
 **Écran de fin** : une vidéo déjà en ligne (les prises électriques si elle est sortie, sinon les Japonais) et le bouton d'abonnement.
 
-**Miniature** : miniature/C20_japon.jpg, « MÊME PAYS », deux réveils branchés (décembre 2026, demandée par le créateur). Cabinet : expert 8/10 (l'ancienne « QUI A RAISON ? » : 7), spectateur 7/10 (l'ancienne : 5,5), avant les deux dernières finitions. Refusée par le vérificateur : OSAKA / TOKYO sous les réveils, qui fait croire à deux fuseaux horaires. Refaire l'image : horloges.py, neuf.sh, puis `K=1.5 node rendre.js G5`.
+**Miniature** : miniature/C20_japon.jpg : drapeau du Japon (idée du créateur) et « MÊME PAYS », deux réveils branchés. Cabinet : expert 8/10, spectateur 7,5/10, avant d'agrandir le texte comme ils le demandaient. Refusée par le vérificateur : OSAKA / TOKYO sous les réveils, qui fait croire à deux fuseaux horaires. Refaire l'image : horloges.py, neuf.sh, puis `K=1.5 node rendre.js G7`.
 
 **Voix** : voix.mp3 est la sauvegarde de voice.wav ; si le conteneur est neuf : `ffmpeg -i voix.mp3 -ar 44100 -ac 1 voice.wav`, puis anim/anims.py, `node anim/rendu.js <nom>` pour chaque animation, monter.py, sons_sup.py, musique.py, montage.py.

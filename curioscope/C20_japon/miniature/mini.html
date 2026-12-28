@@ -49,12 +49,16 @@ if(V[0]=='G'){ // demande du cabinet : chaque réveil branché dans une vraie pr
 <g filter=url(#mo) fill=#222><path d="M${cx} ${cy-30} C ${cx-S*2} ${cy-120}, ${cx-S*62} ${cy-110}, ${cx-S*56} ${cy-240}" fill=none stroke=#222 stroke-width=${23*k} /><g transform="translate(${cx} ${cy}) scale(${k}) rotate(${r+S*2})"><path d="M-14 -88 L14 -88 L19 -46 L-19 -46 Z"/><path d="M-30 -52 Q0 -60 30 -52 Q42 -48 43 -34 L46 34 Q46 52 30 54 Q0 58 -30 54 Q-46 52 -46 34 L-43 -34 Q-42 -48 -30 -52 Z"/></g></g>
 <g transform="translate(${cx} ${cy}) scale(${k}) rotate(${r+S*2})" fill=none><rect x=-25 y=-24 width=50 height=52 rx=9 stroke=#0005 stroke-width=2 /><path d="M-23 29 H23" stroke=#fff2 stroke-width=1.5 /></g></svg>`)};
  H(`<svg width=1280 height=720><defs>${pap}</defs><rect width=1280 height=720 fill=#F7C948 filter=url(#p) /></svg>`);
- const two=V!='G3',g5=V=='G5',j=V=='G4'?'j':'';
+ const two=V!='G3',g5='G5G6G7G8'.includes(V),j=V=='G4'?'j':'';
  g5?prise(34,480,318,-2,1):prise(two?50:60,462,two?330:380,-2,1);
  H(`<img src=h41${j}.png style="width:${W}px;left:${V=='G4'?-44:-40}px;top:${T}px;transform:rotate(-12deg);${f}">`);
  H(`<svg width=1280 height=720 style="filter:drop-shadow(-8px 0 10px #0009)"><polygon points="${L.map(p=>[p[0]-22+rnd()*8,p[1]].join()).join(' ')} 1300,740 1300,-20" fill=#fffaf0 /><polygon points="${L.map(p=>p.join()).join(' ')} 1300,740 1300,-20" fill=#6EC1E4 filter=url(#p) /></svg>`);
  const n0=b.children.length;g5?prise(806,480,318,2,-1):prise(two?800:720,462,two?330:380,2,-1);
  H(`<div class=a style="inset:0;clip-path:polygon(${L.map(p=>p[0]+'px '+p[1]+'px').join()},1300px 740px,1300px -20px)"><img src=h29${j||'r'}.png style="width:${W}px;left:530px;top:${T}px;transform:rotate(-12deg);${f}"></div>`);
  const E=(t,s,x,y,r)=>H(`<div class=e style="--s:${s}px;--r:${r}deg;left:${x}px;bottom:${y}px;background:#fbf3e2">${t}</div>`);
- if(V=='G1'||V=='G4')E('JAPON',138,404,40,-3);if(g5){E('MÊME<br>PAYS',142,388,16,-3);b.lastElementChild.style.paddingTop='.17em'};if(V=='G2')E('MÊME PAYS',92,392,60,-3)}
+ if(V=='G1'||V=='G4')E('JAPON',138,404,40,-3);const DR=(x,y,w,r,z='')=>H(`<div class=a style="left:${x}px;top:${y}px;width:${w}px;height:${w*2/3}px;background:radial-gradient(circle at 50% 50%,#C8102E 0 ${w*.2}px,#fffdf8 ${w*.2+1.2}px);transform:rotate(${r}deg);box-shadow:0 12px 22px #0008;${z}"></div>`);
+ if(V=='G5'){E('MÊME<br>PAYS',142,388,16,-3);b.lastElementChild.style.paddingTop='.17em'}
+ if(V=='G6'){DR(372,424,408,-3);H(`<div class=a style="left:372px;top:424px;width:408px;height:272px;transform:rotate(-3deg);display:grid;place-content:center;text-align:center;font-size:132px;line-height:.92;color:#1c1420;-webkit-text-stroke:16px #fffdf8;paint-order:stroke fill"><span>MÊME<br>PAYS</span></div>`)}
+ if(V=='G7'){DR(412,350,340,-3);E('MÊME PAYS',124,336,14,-3)}
+ if(V=='G8'){DR(366,420,420,-3)};if(V=='G2')E('MÊME PAYS',92,392,60,-3)}
 </script>
