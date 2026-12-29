@@ -1,5 +1,5 @@
 1
-00:00:00,577 --> 00:00:01,573
+00:00:00,577 --> 00:00:01,577
 Tu cours.
 
 2
@@ -51,7 +51,7 @@ Et le jour où la France arrête de mentir, elle vote une loi où
 il manque un mot.
 
 14
-00:00:29,695 --> 00:00:30,691
+00:00:29,695 --> 00:00:30,695
 Tu vas le trouver.
 
 15
@@ -59,7 +59,7 @@ Tu vas le trouver.
 Alors, ce train ?
 
 16
-00:00:32,188 --> 00:00:33,107
+00:00:32,188 --> 00:00:33,188
 Tu ne l'as pas raté.
 
 17
@@ -75,7 +75,7 @@ Il te reste trois minutes.
 Et ce mensonge n'avait rien de secret : tout le monde pouvait
 
 20
-00:00:42,042 --> 00:00:42,846
+00:00:42,042 --> 00:00:43,042
 le lire.
 
 21
@@ -359,7 +359,7 @@ Je te la donne à minuit, sur le quai.
 En attendant, une question bête : l'heure du quai, c'est
 
 91
-00:03:32,570 --> 00:03:33,143
+00:03:32,570 --> 00:03:33,570
 l'heure d'où ?
 
 92
@@ -367,7 +367,7 @@ l'heure d'où ?
 Cinq minutes de retard sur Paris, c'est un peu plus à l'ouest.
 
 93
-00:03:36,916 --> 00:03:37,836
+00:03:36,916 --> 00:03:37,839
 Trace la ligne.
 
 94
@@ -379,7 +379,7 @@ Elle passe tout près de Rouen.
 On a fini par l'appeler l'heure de Rouen.
 
 96
-00:03:42,045 --> 00:03:42,964
+00:03:42,045 --> 00:03:43,045
 C'est un surnom.
 
 97
@@ -387,7 +387,7 @@ C'est un surnom.
 Mais à Marseille, à Lille, à Brest, ton train partait à l'heure
 
 98
-00:03:46,930 --> 00:03:47,657
+00:03:46,930 --> 00:03:47,930
 de Rouen.
 
 99
@@ -399,7 +399,7 @@ Mars 1911.
 Voici la deuxième loi, comme elle est parue au Journal officiel.
 
 101
-00:03:53,775 --> 00:03:54,733
+00:03:53,775 --> 00:03:54,775
 Lis avec moi.
 
 102
@@ -427,11 +427,11 @@ Qui choisit un chiffre pareil ?
 Il manque le nom d'un lieu.
 
 108
-00:04:12,171 --> 00:04:13,013
+00:04:12,171 --> 00:04:13,171
 Cherche.
 
 109
-00:04:16,262 --> 00:04:17,028
+00:04:16,262 --> 00:04:17,070
 Greenwich.
 
 110
@@ -471,7 +471,7 @@ Et ça, c'est voulu.
 En 1896, un député ose écrire Greenwich dans son projet.
 
 119
-00:04:41,541 --> 00:04:42,422
+00:04:41,541 --> 00:04:42,541
 Écarté.
 
 120
@@ -507,7 +507,7 @@ milliers de kilomètres.
 Une heure que les autres pays n'utilisent pas.
 
 128
-00:05:04,833 --> 00:05:05,675
+00:05:04,833 --> 00:05:05,833
 Gênant.
 
 129
@@ -639,7 +639,7 @@ Et si tu le ratais quand même, pour que tu ne viennes pas te plaindre.
 Maintenant, recommence.
 
 161
-00:06:37,347 --> 00:06:38,112
+00:06:37,347 --> 00:06:38,347
 Tu cours.
 
 162
@@ -659,7 +659,7 @@ Dedans, 8 h 02.
 Et ton train de 8 heures ?
 
 166
-00:06:45,062 --> 00:06:46,058
+00:06:45,062 --> 00:06:46,062
 Parti.
 
 167

@@ -5,7 +5,7 @@
 **Description**
 Dehors, sur la gare, il est 8 h 02. Tu passes la porte : 7 h 57. Ce n'est pas une panne, c'est fait exprès, et c'était même écrit dans les guides. Ton train de 8 heures, raté ou pas ?
 
-Avec un seul billet en poche, tu traverses la gare de 1907, le midi de Brest, l'heure de Rouen, une loi où il manque un mot, et la nuit de 1911 où toutes les horloges se sont arrêtées.
+Avec un seul billet en poche, tu traverses la gare de 1907, le midi de Brest, l'heure de Rouen, une loi où il manque un mot, et la nuit de 1911 où les horloges des gares se sont arrêtées.
 
 Chapitres
 0:00 Une gare, deux heures
