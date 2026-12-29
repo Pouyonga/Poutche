@@ -1,0 +1,44 @@
+<body style="margin:0"><style>@font-face{font-family:B;src:url(../../polices/Bricolage-800-etroit.ttf)}</style><canvas id=c width=1280 height=720></canvas><script>
+const x=c.getContext('2d');const im=s=>new Promise(r=>{const i=new Image;i.onload=()=>r(i);i.src=s});
+let H;
+// horloge du Tekniska museet, nettoyée : textes suédois retirés, aiguilles redessinées
+async function horloge(R,h,m,o={}){const s=2*R+40,k=document.createElement('canvas');k.width=k.height=s;const g=k.getContext('2d');
+ const f=R/432*(1200/3000),cx=604*2.5,cy=481*2.5;g.translate(s/2,s/2);g.save();g.beginPath();g.arc(0,0,R-9,0,7);g.clip();g.drawImage(H,-cx*f,-cy*f,H.width*f,H.height*f);g.restore();
+ const u=R/432,dx=-7*u,dy=5*u;
+ // anneau noir
+ g.save();g.lineWidth=88*u;const gr=g.createLinearGradient(-R,-R,R,R);gr.addColorStop(0,'#24242a');gr.addColorStop(.35,'#0c0c0f');gr.addColorStop(.7,'#08080a');gr.addColorStop(1,'#1d1d22');g.strokeStyle=o.anneau||gr;g.beginPath();g.arc(-1*u,2*u,350*u,0,7);g.stroke();
+ g.lineWidth=5*u;g.strokeStyle='#b08a4a';g.beginPath();g.arc(-1*u,2*u,391*u,0,7);g.stroke();g.lineWidth=9*u;g.beginPath();g.arc(dx,dy,294*u,0,7);g.stroke();g.restore();
+ g.save();g.translate(dx,dy);const d=g.createRadialGradient(-40*u,-60*u,10,0,0,170*u);d.addColorStop(0,o.c0||'#d2d6d9');d.addColorStop(1,o.c1||'#c4c9cc');g.fillStyle=d;g.beginPath();g.arc(0,0,150*u,0,7);g.fill();g.strokeStyle='#c6cbcf';g.lineCap='round';g.lineWidth=11*u;g.beginPath();g.lineWidth=15*u;g.moveTo(68*u,122*u);g.lineTo(77*u,137*u);g.stroke();g.lineWidth=9*u;g.beginPath();g.moveTo(74*u,134*u);g.lineTo(84*u,149*u);g.stroke();
+ const main=(a,L,w,c)=>{g.save();g.rotate(a);g.shadowColor='rgba(0,0,0,.4)';g.shadowBlur=10*u;g.shadowOffsetX=5*u;g.shadowOffsetY=8*u;g.fillStyle=c;g.beginPath();g.moveTo(-w*.4,50*u);g.lineTo(-w*.55,0);g.lineTo(-w*.5,-L*.72);g.lineTo(0,-L);g.lineTo(w*.5,-L*.72);g.lineTo(w*.55,0);g.lineTo(w*.4,50*u);g.closePath();g.fill();g.restore()};
+ if(h!=null){const M=h*60+m;const t=-.05;main(M/720*Math.PI*2+t,170*u,34*u,'#141418');main(m/60*Math.PI*2+t,250*u,24*u,o.cm||'#141418');g.fillStyle='#141418';g.beginPath();g.arc(0,0,24*u,0,7);g.fill()}
+ g.restore();return k}
+function et(t,X,Y,S,bg,fg,a=-.04){x.save();x.translate(X,Y);x.rotate(a);x.font=`800 ${S}px B`;x.textAlign='center';x.textBaseline='middle';const w=x.measureText(t).width+S*.42,h=S*1.14;x.shadowColor='rgba(0,0,0,.45)';x.shadowBlur=22;x.shadowOffsetY=10;x.fillStyle=bg;x.fillRect(-w/2,-h/2,w,h);x.shadowColor='transparent';x.fillStyle=fg;x.fillText(t,0,S*.05);x.restore()}
+const pose=(k,X,Y,a=0)=>{x.save();x.translate(X,Y);x.rotate(a);x.shadowColor='rgba(0,0,0,.5)';x.shadowBlur=45;x.shadowOffsetX=14;x.shadowOffsetY=20;x.drawImage(k,-k.width/2,-k.height/2);x.restore()};
+const fond=(a,b)=>{const g=x.createRadialGradient(640,300,60,640,360,900);g.addColorStop(0,a);g.addColorStop(1,b);x.fillStyle=g;x.fillRect(0,0,1280,720)};
+const V={
+ async tranche(){fond('#2aa3a0','#136467');const R=440,X=805,Y=404,k=await horloge(R,null);const t=-.05,u=R/432,a0=-Math.PI/2+t-3*Math.PI/30,a1=-Math.PI/2+t+2*Math.PI/30,cx=X-7,cy=Y+5;
+  pose(k,X,Y);
+  // lettres dorées sur l'anneau, à la place du texte suédois d'origine
+  const tour=(w,r,am,S,bas)=>{x.save();x.translate(X-1,Y+2);x.font=`800 ${S}px B`;x.fillStyle='#d9b36a';x.textAlign='center';x.textBaseline='middle';const L=[...w].map(c=>x.measureText(c).width+S*.16),T=L.reduce((a,b)=>a+b)/r;let q=am-(bas?-1:1)*T/2;L.forEach((l,i)=>{q+=(bas?-1:1)*l/2/r;x.save();x.rotate(q);x.translate(0,bas?r:-r);x.fillText(w[i],0,0);x.restore();q+=(bas?-1:1)*l/2/r});x.restore()};
+  tour('GARE',341*u,-.02,104);
+  // la part des cinq minutes, de 57 à 02, sur le cadran seulement
+  x.save();x.translate(cx,cy);x.globalCompositeOperation='multiply';x.fillStyle='#ffa08f';x.beginPath();x.moveTo(0,0);x.arc(0,0,264*u,a0,a1);x.closePath();x.fill();x.restore();
+  const main=(a,L,w,c1,c2)=>{x.save();x.translate(cx,cy);x.rotate(a);x.shadowColor='rgba(0,0,0,.55)';x.shadowBlur=10;x.shadowOffsetX=6;x.shadowOffsetY=9;w*=u;L*=u;const g=x.createLinearGradient(-w/2,0,w/2,0);g.addColorStop(0,c2);g.addColorStop(.48,c2);g.addColorStop(.52,c1);g.addColorStop(1,c1);x.fillStyle=g;x.beginPath();x.moveTo(-w*.4,52*u);x.lineTo(-w*.55,0);x.lineTo(-w*.5,-L*.74);x.lineTo(0,-L);x.lineTo(w*.5,-L*.74);x.lineTo(w*.55,0);x.lineTo(w*.4,52*u);x.closePath();x.fill();x.restore()};
+  main(479/720*Math.PI*2+t,165,40,'#101013','#2a2a30');main(2/60*Math.PI*2+t,268,26,'#d42a16','#ee3a22');main(57/60*Math.PI*2+t,262,30,'#101013','#2a2a30');
+  const g=x.createRadialGradient(cx-8,cy-10,2,cx,cy,34);g.addColorStop(0,'#4a4a50');g.addColorStop(.5,'#222227');g.addColorStop(1,'#0b0b0e');x.fillStyle=g;x.beginPath();x.arc(cx,cy,32,0,7);x.fill();
+  // grain et usure sur tout l'objet, retouches comprises
+  {const q=document.createElement('canvas');q.width=1280;q.height=720;const g=q.getContext('2d'),d=g.createImageData(1280,720);let z=7;const rn=()=>(z=(z*16807)%2147483647)/2147483647;for(let i=0;i<d.data.length;i+=4){const v=rn()*255;d.data[i]=d.data[i+1]=d.data[i+2]=v;d.data[i+3]=26}g.putImageData(d,0,0);
+   x.save();x.beginPath();x.arc(X,Y,R-10,0,7);x.clip();x.globalCompositeOperation='overlay';x.drawImage(q,0,0);x.drawImage(q,0,0,640,360,0,0,1280,720);x.globalCompositeOperation='source-over';
+   for(let i=0;i<150;i++){const a=rn()*6.28,ra=(305+rn()*80)*u,l=2+rn()*14;x.save();x.translate(X-1,Y+2);x.rotate(a);x.translate(ra,0);x.rotate(rn()*3);x.globalAlpha=.08+rn()*.22;x.fillStyle=rn()<.3?'#c9b48a':'#8d8f94';x.fillRect(0,0,l,.6+rn()*1.6);x.restore()}x.restore()}
+  const L=(T,W)=>{x.font='800 100px B';return 100*W/x.measureText(T).width};
+  et('FAUX',250,270,L('FAUX',370),'#E2452F','#fff');et('EXPRÈS',250,500,L('EXPRÈS',385),'#fff','#1E1A22',-.03)},
+ async nez(){fond('#f6b73c','#e58a1c');const k=await horloge(430,7,57);pose(k,420,360);
+  // nez de bois
+  x.save();x.translate(420-7,365);x.rotate(-.06);const L=760,g=x.createLinearGradient(0,-60,0,60);g.addColorStop(0,'#f3cf94');g.addColorStop(.35,'#dba45c');g.addColorStop(1,'#8a5526');x.shadowColor='rgba(0,0,0,.5)';x.shadowBlur=26;x.shadowOffsetY=40;x.fillStyle=g;x.beginPath();x.moveTo(0,-58);x.lineTo(L-20,-40);x.arc(L-20,0,40,-Math.PI/2,Math.PI/2);x.lineTo(0,58);x.arc(0,0,58,Math.PI/2,-Math.PI/2);x.fill();x.shadowColor='transparent';x.clip();x.strokeStyle='rgba(110,60,20,.35)';for(let i=0;i<16;i++){const y=-52+i*7;x.lineWidth=1+i%3;x.beginPath();x.moveTo(-40,y);x.bezierCurveTo(200,y*.9+Math.sin(i)*8,480,y*.7-Math.cos(i*2)*8,L+30,y*.5);x.stroke()}x.restore();
+  et('MENTEUSE !',930,150,135,'#fff','#1E1A22')},
+ async main(){fond('#7e2c3b','#3f121c');const k=await horloge(470,7,57,{cm:'#E2452F'});pose(k,840,400);et('−5 MIN',290,360,190,'#F0BE55','#1E1A22')},
+ async faux(){const i=await im('../photos/gare_lazare.jpg');x.filter='sepia(.4) brightness(1.25) blur(2px)';const f=1.15;x.drawImage(i,520,150,2100,1181,0,0,1280,720);x.filter='none';const k=await horloge(400,7,57);pose(k,480,350);et('FAUX',900,470,270,'#E2452F','#fff')},
+ async billet(){fond('#3f5d86','#22344f');const i=await im('../photos/billet3.jpg');x.save();x.translate(640,370);x.rotate(-.07);x.shadowColor='rgba(0,0,0,.5)';x.shadowBlur=40;x.shadowOffsetY=20;x.fillStyle='#d8b98a';x.fillRect(-480,-270,960,540);x.shadowColor='transparent';x.globalCompositeOperation='multiply';x.globalAlpha=.5;x.filter='grayscale(1) contrast(1.4)';x.drawImage(i,14,300,560,90,-480,-270,960,540);x.filter='none';x.globalAlpha=1;x.globalCompositeOperation='source-over';x.fillStyle='#8c2434';x.fillRect(-480,-270,120,540);x.fillStyle='#1E1A22';x.textAlign='center';x.font='800 260px B';x.fillText('8 h 00',70,30);x.font='800 90px B';x.fillText('DÉPART',70,-170);x.restore();et('RATÉ ?',800,560,190,'#E2452F','#fff')},
+};
+window.go=async n=>{await document.fonts.load('800 50px B');H=H||await im('../photos/horloge1.jpg');x.setTransform(1,0,0,1,0,0);x.clearRect(0,0,1280,720);await V[n]()};window.noms=Object.keys(V);
+</script>

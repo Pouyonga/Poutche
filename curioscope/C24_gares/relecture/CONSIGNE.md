@@ -1,0 +1,4 @@
+Texte à relire : curioscope/C24_gares/texte_relecture.md (voix off, vidéo YouTube française de 8 min, chaîne CurioScope, mercredi 10 mars 2027, titre « Pourquoi les gares françaises mentaient sur l'heure ? »). Les secondes sont estimées.
+But : le spectateur finit en se disant « La gare mentait. Mais elle t'attendait. » C'est l'histoire d'un voyageur pressé, pas un cours sur les fuseaux.
+Interdits : « ce n'est pas tout », « tu ne vas pas y croire », « plongeons dans », rafales de phrases de deux mots, annonce de la vidéo suivante, présentation des personnages.
+Réponse : une liste. Pour chaque remarque : BLOQUANT, IMPORTANT ou MINEUR ; numéro du paragraphe ; le problème en une phrase ; la phrase corrigée prête à coller (orale, courte, « tu »). Sois sévère mais concret. Termine par ta note sur 10. 500 mots au plus. Ne modifie aucun fichier.

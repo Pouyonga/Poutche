@@ -1,0 +1,703 @@
+1
+00:00:00,577 --> 00:00:01,573
+Tu cours.
+
+2
+00:00:01,654 --> 00:00:04,500
+Dehors, sur la gare, il est 8 h 02.
+
+3
+00:00:04,500 --> 00:00:07,188
+Tu passes la porte : 7 h 57.
+
+4
+00:00:07,271 --> 00:00:08,498
+Ce n'est pas une panne.
+
+5
+00:00:08,810 --> 00:00:13,002
+Cinq minutes d'écart : c'est écrit dans ce guide de voyage de 1907.
+
+6
+00:00:13,002 --> 00:00:14,421
+Et c'est fait exprès.
+
+7
+00:00:14,589 --> 00:00:17,355
+Pourquoi les gares françaises mentaient sur l'heure ?
+
+8
+00:00:17,709 --> 00:00:18,786
+Tu as ton billet.
+
+9
+00:00:18,786 --> 00:00:20,247
+Ton train est à 8 heures.
+
+10
+00:00:20,247 --> 00:00:21,824
+Raté, ou pas ?
+
+11
+00:00:21,824 --> 00:00:22,936
+Décide maintenant.
+
+12
+00:00:24,849 --> 00:00:28,387
+Et le jour où la France arrête de mentir, elle vote une loi où
+
+13
+00:00:28,387 --> 00:00:29,695
+il manque un mot.
+
+14
+00:00:29,695 --> 00:00:30,691
+Tu vas le trouver.
+
+15
+00:00:30,957 --> 00:00:32,188
+Alors, ce train ?
+
+16
+00:00:32,188 --> 00:00:33,107
+Tu ne l'as pas raté.
+
+17
+00:00:33,418 --> 00:00:37,341
+Dedans, il est 7 h 57, et le train part à l'heure du dedans.
+
+18
+00:00:37,341 --> 00:00:38,953
+Il te reste trois minutes.
+
+19
+00:00:39,081 --> 00:00:42,042
+Et ce mensonge n'avait rien de secret : tout le monde pouvait
+
+20
+00:00:42,042 --> 00:00:42,846
+le lire.
+
+21
+00:00:43,200 --> 00:00:44,969
+Le guide est très clair.
+
+22
+00:00:44,969 --> 00:00:48,046
+Les cadrans de l'intérieur « marquent seuls l'heure exacte du
+
+23
+00:00:48,046 --> 00:00:49,315
+départ des trains ».
+
+24
+00:00:49,315 --> 00:00:51,097
+Et la belle horloge de la façade ?
+
+25
+00:00:51,097 --> 00:00:53,581
+Elle donne l'heure « à titre de renseignement ».
+
+26
+00:00:53,807 --> 00:00:56,807
+À la page suivante, il ajoute que si elle marche mal, la
+
+27
+00:00:56,807 --> 00:00:58,341
+compagnie n'est pas responsable.
+
+28
+00:00:58,653 --> 00:01:01,880
+La plus grosse horloge de la gare ne compte pas pour ton train !
+
+29
+00:01:02,103 --> 00:01:05,795
+Et pourtant, la façade dit vrai : c'est l'heure de Paris,
+
+30
+00:01:05,795 --> 00:01:06,984
+l'heure de la loi.
+
+31
+00:01:07,103 --> 00:01:09,218
+C'est l'horloge du dedans qui retarde.
+
+32
+00:01:09,218 --> 00:01:11,868
+Elle ment, et c'est elle que ton train suit.
+
+33
+00:01:12,129 --> 00:01:15,129
+Deux heures dans une seule gare, c'est déjà bizarre.
+
+34
+00:01:15,129 --> 00:01:17,090
+Mais avant, il y en avait trois.
+
+35
+00:01:17,090 --> 00:01:19,539
+Il a fallu deux lois pour en venir à bout.
+
+36
+00:01:19,539 --> 00:01:21,740
+C'est dans la deuxième qu'il manque un mot.
+
+37
+00:01:22,197 --> 00:01:25,428
+Avant le train, chaque ville a son midi : le moment où le
+
+38
+00:01:25,428 --> 00:01:27,659
+soleil est au plus haut, chez elle.
+
+39
+00:01:27,659 --> 00:01:29,223
+Il passe d'abord à Nice.
+
+40
+00:01:29,223 --> 00:01:31,274
+Vingt minutes plus tard, à Paris.
+
+41
+00:01:31,274 --> 00:01:33,655
+Et 27 minutes après, à Brest.
+
+42
+00:01:33,836 --> 00:01:35,793
+À cheval, ça ne gêne personne.
+
+43
+00:01:35,836 --> 00:01:37,216
+Avec le train, si.
+
+44
+00:01:37,528 --> 00:01:40,682
+Alors, peu à peu, les compagnies prennent l'heure de Paris,
+
+45
+00:01:40,682 --> 00:01:41,909
+pour toutes leurs lignes.
+
+46
+00:01:42,275 --> 00:01:45,429
+Te voilà à Brest, avant 1891.
+
+47
+00:01:45,429 --> 00:01:46,733
+Ton train part à midi.
+
+48
+00:01:46,967 --> 00:01:49,352
+Au clocher, il est 11 h 33.
+
+49
+00:01:49,352 --> 00:01:52,044
+Sur la gare, à l'heure de Paris, midi.
+
+50
+00:01:52,044 --> 00:01:54,160
+Sur le quai, 11 h 55.
+
+51
+00:01:54,160 --> 00:01:55,656
+Il te reste combien de temps ?
+
+52
+00:01:58,515 --> 00:01:59,695
+Cinq minutes !
+
+53
+00:01:59,695 --> 00:02:00,819
+Seul le quai compte.
+
+54
+00:02:00,977 --> 00:02:03,823
+Et si tu attends que midi sonne au clocher, ton train est parti
+
+55
+00:02:03,823 --> 00:02:05,396
+depuis 22 minutes.
+
+56
+00:02:05,515 --> 00:02:08,588
+À Nice, c'est l'inverse : tu as le temps de déjeuner.
+
+57
+00:02:08,843 --> 00:02:11,920
+Certaines horloges portaient même deux aiguilles des minutes :
+
+58
+00:02:11,920 --> 00:02:14,686
+une pour l'heure de la ville, une pour l'heure de Paris.
+
+59
+00:02:14,766 --> 00:02:16,147
+Bon courage aux myopes.
+
+60
+00:02:16,408 --> 00:02:21,404
+En 1891, première loi : l'heure de Paris, pour tout le pays.
+
+61
+00:02:21,869 --> 00:02:24,062
+Le clocher finit par rentrer dans le rang.
+
+62
+00:02:24,062 --> 00:02:25,831
+L'horloge du quai, non.
+
+63
+00:02:25,831 --> 00:02:28,100
+Elle garde ses cinq minutes de retard.
+
+64
+00:02:28,100 --> 00:02:32,023
+Pour la faire taire, il faudra l'autre loi, celle du mot manquant.
+
+65
+00:02:32,023 --> 00:02:33,173
+Vingt ans plus tard.
+
+66
+00:02:33,635 --> 00:02:34,708
+Pourquoi cinq ?
+
+67
+00:02:35,019 --> 00:02:37,246
+L'historien Lucien Baillaud a cherché.
+
+68
+00:02:37,327 --> 00:02:40,173
+Le réseau du Nord, lui, se contentait de trois.
+
+69
+00:02:40,173 --> 00:02:43,323
+En 1887, tout le monde passe à cinq.
+
+70
+00:02:43,489 --> 00:02:47,024
+C'est lui aussi qui rapporte la formule d'un ingénieur, Nordling.
+
+71
+00:02:47,336 --> 00:02:49,105
+À quoi sert ce retard ?
+
+72
+00:02:49,105 --> 00:02:52,024
+À « donner des jambes aux voyageurs attardés ».
+
+73
+00:02:52,382 --> 00:02:56,459
+Tu connais cette ruse : c'est ton réveil, avancé de cinq minutes.
+
+74
+00:02:56,459 --> 00:02:58,305
+La gare te la jouait à l'envers.
+
+75
+00:02:58,305 --> 00:02:59,920
+Dehors, la bonne heure.
+
+76
+00:02:59,920 --> 00:03:03,151
+Dedans, une horloge en retard, et ton train avec elle.
+
+77
+00:03:03,151 --> 00:03:04,408
+Tu te croyais en retard ?
+
+78
+00:03:04,408 --> 00:03:06,070
+Il te restait cinq minutes.
+
+79
+00:03:06,422 --> 00:03:09,392
+Mais si tout le monde le sait, est-ce que ça marche ?
+
+80
+00:03:09,422 --> 00:03:11,576
+Même les Anglais en vacances étaient prévenus, dans leur
+
+81
+00:03:11,576 --> 00:03:12,922
+indicateur de trains.
+
+82
+00:03:12,922 --> 00:03:14,264
+À mon avis, oui.
+
+83
+00:03:14,499 --> 00:03:17,191
+Quand tu cours, tu ne calcules pas : tu vois l'heure sur la
+
+84
+00:03:17,191 --> 00:03:18,957
+façade, et tu accélères.
+
+85
+00:03:19,309 --> 00:03:20,536
+Qui a eu l'idée ?
+
+86
+00:03:20,616 --> 00:03:22,536
+Je n'ai trouvé aucun nom sûr.
+
+87
+00:03:22,616 --> 00:03:25,501
+Mais j'ai trouvé une deuxième raison, et celle-là arrange
+
+88
+00:03:25,501 --> 00:03:26,809
+surtout la compagnie.
+
+89
+00:03:26,809 --> 00:03:28,843
+Je te la donne à minuit, sur le quai.
+
+90
+00:03:29,301 --> 00:03:32,570
+En attendant, une question bête : l'heure du quai, c'est
+
+91
+00:03:32,570 --> 00:03:33,143
+l'heure d'où ?
+
+92
+00:03:33,609 --> 00:03:36,912
+Cinq minutes de retard sur Paris, c'est un peu plus à l'ouest.
+
+93
+00:03:36,916 --> 00:03:37,836
+Trace la ligne.
+
+94
+00:03:37,839 --> 00:03:39,451
+Elle passe tout près de Rouen.
+
+95
+00:03:39,661 --> 00:03:41,887
+On a fini par l'appeler l'heure de Rouen.
+
+96
+00:03:42,045 --> 00:03:42,964
+C'est un surnom.
+
+97
+00:03:43,276 --> 00:03:46,930
+Mais à Marseille, à Lille, à Brest, ton train partait à l'heure
+
+98
+00:03:46,930 --> 00:03:47,657
+de Rouen.
+
+99
+00:03:48,121 --> 00:03:50,198
+Mars 1911.
+
+100
+00:03:50,198 --> 00:03:53,775
+Voici la deuxième loi, comme elle est parue au Journal officiel.
+
+101
+00:03:53,775 --> 00:03:54,733
+Lis avec moi.
+
+102
+00:03:54,815 --> 00:03:57,931
+« L'heure légale en France et en Algérie est l'heure, temps
+
+103
+00:03:57,931 --> 00:04:01,812
+moyen de Paris, retardée de 9 minutes 21 secondes. »
+
+104
+00:04:02,402 --> 00:04:07,325
+En clair : on prend l'heure de Paris, et on enlève 9 minutes 21 secondes.
+
+105
+00:04:07,325 --> 00:04:08,966
+Vingt et une secondes !
+
+106
+00:04:08,966 --> 00:04:10,475
+Qui choisit un chiffre pareil ?
+
+107
+00:04:10,787 --> 00:04:12,129
+Il manque le nom d'un lieu.
+
+108
+00:04:12,171 --> 00:04:13,013
+Cherche.
+
+109
+00:04:16,262 --> 00:04:17,028
+Greenwich.
+
+110
+00:04:17,070 --> 00:04:18,259
+À côté de Londres.
+
+111
+00:04:18,570 --> 00:04:22,878
+Paris, moins 9 minutes 21 secondes, c'est l'heure de Greenwich.
+
+112
+00:04:22,878 --> 00:04:26,224
+Une bonne partie de l'Europe règle déjà ses horloges d'après elle.
+
+113
+00:04:26,224 --> 00:04:28,566
+La France vient de s'y mettre, sans le dire.
+
+114
+00:04:28,826 --> 00:04:32,031
+Le titre de la loi parle bien de fuseaux horaires, et personne
+
+115
+00:04:32,031 --> 00:04:32,980
+n'est dupe.
+
+116
+00:04:32,980 --> 00:04:35,134
+Mais Greenwich n'est écrit nulle part.
+
+117
+00:04:35,134 --> 00:04:36,514
+Et ça, c'est voulu.
+
+118
+00:04:36,772 --> 00:04:41,541
+En 1896, un député ose écrire Greenwich dans son projet.
+
+119
+00:04:41,541 --> 00:04:42,422
+Écarté.
+
+120
+00:04:42,541 --> 00:04:45,614
+Un autre propose la même heure, mais sans le mot qui fâche.
+
+121
+00:04:45,926 --> 00:04:49,734
+En 1898, les députés votent sans discuter.
+
+122
+00:04:49,734 --> 00:04:52,461
+Et après, le Sénat fait traîner treize ans.
+
+123
+00:04:52,679 --> 00:04:55,063
+Ce qui débloque l'affaire, d'après l'historien Jacques
+
+124
+00:04:55,063 --> 00:04:57,371
+Gapaillard, c'est la tour Eiffel.
+
+125
+00:04:57,371 --> 00:05:01,025
+Depuis 1910, elle envoie l'heure par radio aux bateaux, à des
+
+126
+00:05:01,025 --> 00:05:02,525
+milliers de kilomètres.
+
+127
+00:05:02,525 --> 00:05:04,829
+Une heure que les autres pays n'utilisent pas.
+
+128
+00:05:04,833 --> 00:05:05,675
+Gênant.
+
+129
+00:05:05,945 --> 00:05:09,830
+Un journal des Hautes-Pyrénées, lui, a trouvé plus près que Londres.
+
+130
+00:05:09,830 --> 00:05:13,791
+La ligne de Greenwich traverse aussi la France, et elle passe à Lourdes.
+
+131
+00:05:13,791 --> 00:05:17,172
+La nouvelle heure, écrit-il, c'est l'heure de Lourdes !
+
+132
+00:05:17,429 --> 00:05:19,168
+Et le quai, dans tout ça ?
+
+133
+00:05:19,198 --> 00:05:21,694
+La France doit reculer d'un peu plus de neuf minutes.
+
+134
+00:05:21,737 --> 00:05:24,737
+Lui, il a déjà cinq minutes de retard : il ne lui en manque
+
+135
+00:05:24,737 --> 00:05:25,775
+plus que quatre.
+
+136
+00:05:25,775 --> 00:05:27,660
+Tu te souviens, je t'ai donné rendez-vous.
+
+137
+00:05:27,660 --> 00:05:28,887
+Il va être minuit.
+
+138
+00:05:29,452 --> 00:05:32,606
+Nuit du 10 au 11 mars 1911.
+
+139
+00:05:32,606 --> 00:05:35,503
+Dans les gares de France et d'Algérie, horlogers et cheminots
+
+140
+00:05:35,503 --> 00:05:36,798
+sont à leur poste.
+
+141
+00:05:36,798 --> 00:05:40,371
+Un journal raconte des gens montre en main, prêts à la régler.
+
+142
+00:05:40,537 --> 00:05:44,268
+À minuit, heure de Paris, on arrête l'horloge de la façade.
+
+143
+00:05:44,268 --> 00:05:47,691
+Dedans, il est minuit moins cinq : celle-là continue.
+
+144
+00:05:47,691 --> 00:05:48,995
+Écoute les minutes.
+
+145
+00:05:54,162 --> 00:05:56,273
+Minuit, sur le quai aussi.
+
+146
+00:05:56,392 --> 00:05:58,619
+L'horloge du dehors a attendu l'autre.
+
+147
+00:05:58,700 --> 00:06:00,277
+On arrête celle du dedans.
+
+148
+00:06:00,277 --> 00:06:02,162
+Plus aucune aiguille ne tourne.
+
+149
+00:06:02,162 --> 00:06:03,585
+Encore quatre minutes.
+
+150
+00:06:03,585 --> 00:06:05,619
+Le temps de te donner la deuxième raison.
+
+151
+00:06:05,800 --> 00:06:09,219
+Les deux historiens la donnent : éviter les réclamations.
+
+152
+00:06:09,338 --> 00:06:11,565
+Quelqu'un arrive furieux, il a raté son train ?
+
+153
+00:06:11,877 --> 00:06:14,335
+« Monsieur, on vous avait laissé cinq minutes. »
+
+154
+00:06:18,538 --> 00:06:21,073
+Et les deux horloges repartent, ensemble.
+
+155
+00:06:21,154 --> 00:06:23,846
+Neuf minutes d'arrêt dehors, quatre dedans.
+
+156
+00:06:23,846 --> 00:06:26,919
+Neuf moins quatre : les cinq minutes ont disparu.
+
+157
+00:06:27,856 --> 00:06:30,663
+Voilà pourquoi les gares mentaient sur l'heure : pour que tu
+
+158
+00:06:30,663 --> 00:06:31,775
+attrapes ton train.
+
+159
+00:06:31,856 --> 00:06:35,006
+Et si tu le ratais quand même, pour que tu ne viennes pas te plaindre.
+
+160
+00:06:35,655 --> 00:06:37,305
+Maintenant, recommence.
+
+161
+00:06:37,347 --> 00:06:38,112
+Tu cours.
+
+162
+00:06:38,347 --> 00:06:40,039
+Dehors, 8 h 02.
+
+163
+00:06:40,039 --> 00:06:41,232
+Tu passes la porte.
+
+164
+00:06:41,232 --> 00:06:43,001
+Dedans, 8 h 02.
+
+165
+00:06:43,001 --> 00:06:44,420
+Et ton train de 8 heures ?
+
+166
+00:06:45,062 --> 00:06:46,058
+Parti.
+
+167
+00:06:46,589 --> 00:06:50,410
+Et si c'est un TGV INOUI, il faut même arriver plus tôt :
+
+168
+00:06:50,410 --> 00:06:54,051
+l'accès est ouvert « jusqu'à deux minutes avant le départ ».
+
+169
+00:06:54,051 --> 00:06:55,432
+Sept heures cinquante-huit.
+
+170
+00:06:55,590 --> 00:06:59,937
+En 1907, billet en poche, tu pouvais monter jusqu'à 8 h 05, à
+
+171
+00:06:59,937 --> 00:07:01,167
+l'horloge de la rue.
+
+172
+00:07:01,167 --> 00:07:03,321
+Aujourd'hui, 7 h 58.
+
+173
+00:07:03,321 --> 00:07:05,125
+On t'a repris sept minutes.
+
+174
+00:07:05,584 --> 00:07:08,272
+Et toi, ton réveil, il ment de combien ?
+
+175
+00:07:09,012 --> 00:07:10,665
+La gare mentait.
+
+176
+00:07:10,665 --> 00:07:11,931
+Mais elle t'attendait.

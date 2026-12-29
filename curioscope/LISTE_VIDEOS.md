@@ -19,7 +19,7 @@ Notes : contrôle des faits / envie de cliquer, sur 100. Ce sont des avis de rel
 | 21 | Sam 27 février | Madagascar est en Afrique. Sa langue, d'Asie. Pourquoi ? | madagascar | 71 / 71 | **faite** : `C21_madagascar/`, livrée dans le chat et dans le Kit (8 min 29, miniature « ASIE ? » 8,7/10) |
 | 22 | Mer 3 mars | **LIBRE** : suite de la vidéo qui marche le mieux (secours : La France a un jumeau à l'autre bout du monde) | jumeau | secours : 66 | à choisir vers le 20 février avec les chiffres de Studio (accord du créateur, 27 décembre) |
 | 23 | Sam 6 mars | Pourquoi le Ghana et le Bénin portent le nom d'un royaume étranger ? | ghana | contrôlé au 1er cabinet / 68 | à faire ; 70 ans de l'indépendance du Ghana ce jour-là |
-| 24 | Mer 10 mars | Pourquoi les gares françaises mentaient sur l'heure ? | gares | contrôlé au 1er cabinet / 65 | à faire ; anniversaire de la nuit du 10 au 11 mars 1911 |
+| 24 | Mer 10 mars | Pourquoi les gares françaises mentaient sur l'heure ? | gares | contrôlé au 1er cabinet / 65 | **faite, prête à programmer** (`C24_gares/`, 7 min 14) ; anniversaire de la nuit du 10 au 11 mars 1911 ; relire la règle SNCF des 2 minutes la semaine de publication |
 | 25 | Sam 13 mars | Pourquoi Nice est devenue française ? | nice | 68 après contrôle | à faire |
 | 26 | Mer 17 mars | Kuaför : pourquoi la Turquie a gardé ce mot français ? | turc | 61 / 67 | provisoire |
 | 27 | Sam 20 mars | Guinée, Cameroun, Gabon : d'où viennent vraiment ces noms ? | guinee | 70 au premier contrôle | à faire ; version longue de la vidéo de 2025 |

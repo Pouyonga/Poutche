@@ -1,0 +1,77 @@
+{
+ "p_facade1": {
+  "titre": "Gare du Nord, Paris, XIXe siècle",
+  "musee": "TU Berlin, CC0 1.0",
+  "page": "https://doi.org/10.25645/r1qs-bb3s"
+ },
+ "p_gare_nord": {
+  "titre": "Gare du Nord, Paris, vers 1910",
+  "musee": "E.L.D., domaine public",
+  "page": "https://archive.org/details/pc-0177r"
+ },
+ "p_gare_lazare": {
+  "titre": "Gare Saint-Lazare, Paris, vers 1910",
+  "musee": "E.L.D., domaine public",
+  "page": "https://archive.org/details/pc-0186r"
+ },
+ "p_gare_est": {
+  "titre": "Gare de l’Est, Paris, vers 1910",
+  "musee": "E.L.D., domaine public",
+  "page": "https://archive.org/details/pc-0176r"
+ },
+ "p_nice": {
+  "titre": "Nice, avenue de la Gare, vers 1880",
+  "musee": "Rijksmuseum, domaine public",
+  "page": "http://hdl.handle.net/10934/RM0001.COLLECT.578479"
+ },
+ "p_rouen": {
+  "titre": "Rouen, le Gros-Horloge, 1908",
+  "musee": "S. Curman, Tekniska museet, domaine public",
+  "page": "https://www.europeana.eu/item/916118/S_TEK_photo_TEKA0118508"
+ },
+ "p_depute2": {
+  "titre": "Palais-Bourbon, XIXe siècle",
+  "musee": "Léon & Lévy, TU Berlin, CC0 1.0",
+  "page": "https://doi.org/10.25645/7cea-tb05"
+ },
+ "p_depute": {
+  "titre": "Chambre des députés, XIXe siècle",
+  "musee": "TU Berlin, CC0 1.0",
+  "page": "https://doi.org/10.25645/es90-fntw"
+ },
+ "p_monet": {
+  "titre": "Claude Monet, 1877",
+  "musee": "Art Institute of Chicago, CC0 1.0",
+  "page": "https://www.artic.edu/artworks/16571"
+ },
+ "p_greenwich": {
+  "titre": "Greenwich, 1824",
+  "musee": "Wellcome Collection, CC BY 4.0",
+  "page": "https://wellcomecollection.org/works/tzx4cgp6"
+ },
+ "p_reveil": {
+  "titre": "Réveil Junghans",
+  "musee": "Musée de Västernorrland, CC BY 4.0",
+  "page": "https://www.europeana.eu/item/1351/S_YLM_object_M16709"
+ },
+ "p_fiacre": {
+  "titre": "Fiacre devant Saint-Lazare, 1905",
+  "musee": "A. Roussel, Rijksmuseum, domaine public",
+  "page": "http://hdl.handle.net/10934/RM0001.COLLECT.364594"
+ },
+ "p_valise": {
+  "titre": "Valise ancienne (Suède)",
+  "musee": "Musée de Vänersborg, CC BY 4.0",
+  "page": "https://www.europeana.eu/item/916106/vbg_object_VM29062"
+ },
+ "p_billet1": {
+  "titre": "Billet suédois, 3e classe",
+  "musee": "Musée de Vänersborg, CC BY 4.0",
+  "page": "https://www.europeana.eu/item/916106/vbg_object_VM29085"
+ },
+ "p_observatoire": {
+  "titre": "Observatoire de Paris, gravure",
+  "musee": "Rijksmuseum, domaine public",
+  "page": "http://hdl.handle.net/10934/RM0001.COLLECT.471396"
+ }
+}

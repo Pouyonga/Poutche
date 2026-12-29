@@ -1,0 +1,10 @@
+assets/a_*.mp4
+sources/*.pdf
+sources/*.html
+apercus/
+cache_voix/
+kit/
+*.wav
+*.mp4
+*.srt.bak
+assets/*_titre.png

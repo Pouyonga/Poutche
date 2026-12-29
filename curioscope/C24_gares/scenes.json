@@ -1,0 +1,1386 @@
+{
+ "accent": [
+  240,
+  190,
+  85
+ ],
+ "fond": [
+  91,
+  31,
+  43
+ ],
+ "fond_image": "assets/fond.png",
+ "volume_bruitages": 0.6,
+ "rendu": {
+  "sat": 1.02,
+  "con": 1.03,
+  "bri": 1.0
+ },
+ "vignette": 45,
+ "grain": 0.015,
+ "fondu": 0.2,
+ "sons_sup": "sons_sup.wav",
+ "baisse": [
+  [
+   "s120:fin",
+   "s133+0.3"
+  ]
+ ],
+ "musique": {
+  "serie": 2,
+  "plan": [
+   [
+    0,
+    "tension"
+   ],
+   [
+    "s31",
+    "enquete"
+   ],
+   [
+    "s56",
+    "enquete"
+   ],
+   [
+    "s84",
+    "tension"
+   ],
+   [
+    "s113",
+    "tension"
+   ],
+   [
+    "s138",
+    "conclusion"
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "start": "s0",
+   "type": "video",
+   "src": "assets/a_course.mp4",
+   "elements": []
+  },
+  {
+   "start": "s3+0.1",
+   "type": "doc",
+   "src": "assets/r_cinq.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s4/w:cinq",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s4/w:cinq",
+     "text": "« Cinq minutes » d’écart, noir sur blanc",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Guide Marchal, 1907"
+    }
+   ]
+  },
+  {
+   "start": "s5+0.1",
+   "type": "photo",
+   "src": "assets/p_gare_lazare.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s5/w:exprès-0.1",
+     "text": "FAIT EXPRÈS",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 150,
+     "r": -0.7,
+     "bg": [
+      226,
+      69,
+      47
+     ],
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Gare Saint-Lazare, Paris, vers 1910 · E.L.D., domaine public"
+    }
+   ]
+  },
+  {
+   "start": "s6",
+   "type": "video",
+   "src": "assets/a_question.mp4",
+   "elements": []
+  },
+  {
+   "start": "s7",
+   "type": "video",
+   "src": "assets/a_choix.mp4",
+   "elements": []
+  },
+  {
+   "start": "s11",
+   "type": "video",
+   "src": "assets/a_promesse.mp4",
+   "elements": []
+  },
+  {
+   "start": "s13",
+   "type": "video",
+   "src": "assets/a_trois.mp4",
+   "elements": []
+  },
+  {
+   "start": "s17",
+   "type": "doc",
+   "src": "assets/r_code.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s17/w:monde-0.2",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s17/w:monde-0.2",
+     "text": "« Code du voyageur »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Guide Marchal, 1907"
+    }
+   ]
+  },
+  {
+   "start": "s18+0.4",
+   "type": "doc",
+   "src": "assets/r_exacte.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s19/w:marquent-0.1",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s19/w:marquent-0.1",
+     "text": "« Marquent seuls l’heure exacte »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Guide Marchal, 1907"
+    }
+   ]
+  },
+  {
+   "start": "s20",
+   "type": "photo",
+   "src": "assets/p_facade1.jpg",
+   "zoom": [
+    1.0,
+    1.35
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.55
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s20/w:façade",
+     "text": "LA FAÇADE ?",
+     "pos": [
+      420,
+      860
+     ],
+     "size": 120,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Gare du Nord, Paris, XIXe siècle · TU Berlin, CC0 1.0"
+    }
+   ]
+  },
+  {
+   "start": "s21-0.35",
+   "type": "doc",
+   "src": "assets/r_rens.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s21/w:renseignement-0.3",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s21/w:renseignement-0.3",
+     "text": "« À titre de renseignement »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Guide Marchal, 1907"
+    }
+   ]
+  },
+  {
+   "start": "s22",
+   "type": "doc",
+   "src": "assets/r_resp.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s22/w:compagnie",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s22/w:compagnie",
+     "text": "Responsabilité : « ne saurait être engagée »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Guide Marchal, 1907"
+    }
+   ]
+  },
+  {
+   "start": "s23",
+   "type": "video",
+   "src": "assets/a_comptepas.mp4",
+   "elements": []
+  },
+  {
+   "start": "s24",
+   "type": "video",
+   "src": "assets/a_coupe.mp4",
+   "elements": []
+  },
+  {
+   "start": "s27",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s27+0.05",
+     "kicker": "",
+     "title": "Combien d’heures dans une seule gare ?",
+     "hauteur": 170,
+     "y": 330,
+     "taille": 62,
+     "premiere": 0.55,
+     "colonnes": [
+      "",
+      ""
+     ],
+     "lignes": [
+      {
+       "at": "s28",
+       "cells": [
+        "Avant 1891",
+        "3 heures"
+       ]
+      },
+      {
+       "at": "s29",
+       "cells": [
+        "Après la 1re loi",
+        "2 heures"
+       ]
+      },
+      {
+       "at": "s30",
+       "cells": [
+        "Après la 2e loi",
+        "1 heure"
+       ],
+       "fort": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s31",
+   "type": "video",
+   "src": "assets/a_midis.mp4",
+   "elements": []
+  },
+  {
+   "start": "s35",
+   "type": "photo",
+   "src": "assets/p_fiacre.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.6
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s35/w:gêne-0.2",
+     "text": "À CHEVAL : AUCUN SOUCI",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 110,
+     "r": -1
+    },
+    {
+     "type": "source",
+     "text": "Fiacre devant Saint-Lazare, 1905 · A. Roussel, Rijksmuseum, domaine public"
+    }
+   ]
+  },
+  {
+   "start": "s36",
+   "type": "video",
+   "src": "assets/a_lignes.mp4",
+   "debut": 0.0,
+   "elements": []
+  },
+  {
+   "start": "s38",
+   "type": "video",
+   "src": "assets/a_brest.mp4",
+   "elements": []
+  },
+  {
+   "start": "s48",
+   "type": "video",
+   "src": "assets/a_deux.mp4",
+   "elements": []
+  },
+  {
+   "start": "s50",
+   "type": "video",
+   "src": "assets/a_loi91.mp4",
+   "elements": []
+  },
+  {
+   "start": "s56",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s56+0.05",
+     "kicker": "",
+     "title": "Le retard du quai",
+     "hauteur": 170,
+     "y": 330,
+     "taille": 62,
+     "premiere": 0.6,
+     "colonnes": [
+      "",
+      ""
+     ],
+     "lignes": [
+      {
+       "at": "s57",
+       "cells": [
+        "Les autres réseaux",
+        "5 min"
+       ]
+      },
+      {
+       "at": "s58",
+       "cells": [
+        "Le réseau du Nord",
+        "3 min"
+       ]
+      },
+      {
+       "at": "s59/w:tout",
+       "cells": [
+        "Tout le monde, en 1887",
+        "5 min"
+       ],
+       "fort": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : L. Baillaud, RHCF, 2006"
+    }
+   ]
+  },
+  {
+   "start": "s60-0.35",
+   "type": "doc",
+   "src": "assets/d_vox.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s60",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s60",
+     "text": "1887 : la même date, chez d’autres auteurs",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : voxbaguette.com"
+    }
+   ]
+  },
+  {
+   "start": "s61",
+   "type": "video",
+   "src": "assets/a_jambes.mp4",
+   "debut": 0.0,
+   "elements": []
+  },
+  {
+   "start": "s63",
+   "type": "video",
+   "src": "assets/a_reveil.mp4",
+   "elements": []
+  },
+  {
+   "start": "s69",
+   "type": "photo",
+   "src": "assets/p_valise.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s69/w:marche-0.3",
+     "text": "ÇA MARCHE ENCORE ?",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 120,
+     "r": 0.7
+    },
+    {
+     "type": "source",
+     "text": "Valise ancienne (Suède) · Musée de Vänersborg, CC BY 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s70",
+   "type": "doc",
+   "src": "assets/d_cook.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s70/w:prévenus-0.2",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s70/w:prévenus-0.2",
+     "text": "« 5 minutes slower » : 5 minutes de retard",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Scientific American Reference Book"
+    }
+   ]
+  },
+  {
+   "start": "s71",
+   "type": "photo",
+   "src": "assets/p_monet.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.55,
+     0.6
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s71/w:avis",
+     "text": "À MON AVIS : OUI",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 130,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Claude Monet, 1877 · Art Institute of Chicago, CC0 1.0"
+    }
+   ]
+  },
+  {
+   "start": "s72",
+   "type": "video",
+   "src": "assets/a_accelere.mp4",
+   "elements": []
+  },
+  {
+   "start": "s73",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s73+0.05",
+     "pos": [
+      480,
+      1090
+     ],
+     "hauteur": 800,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s73+0.1",
+     "pos": [
+      1440,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "papier",
+     "at": "s73/w:lidée-0.2",
+     "text": "QUI A EU L’IDÉE ?",
+     "pos": [
+      960,
+      130
+     ],
+     "size": 130,
+     "r": -1
+    },
+    {
+     "type": "papier",
+     "at": "s74/w:aucun",
+     "text": "AUCUN NOM TROUVÉ",
+     "pos": [
+      960,
+      310
+     ],
+     "size": 120,
+     "r": -0.7,
+     "bg": [
+      226,
+      69,
+      47
+     ],
+     "color": [
+      255,
+      255,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s75",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s75+0.05",
+     "kicker": "",
+     "title": "Pourquoi cinq minutes ?",
+     "hauteur": 190,
+     "y": 370,
+     "taille": 64,
+     "premiere": 0.6,
+     "colonnes": [
+      "",
+      ""
+     ],
+     "lignes": [
+      {
+       "at": "s75+0.2",
+       "cells": [
+        "Pour toi : te faire courir",
+        "trouvé"
+       ]
+      },
+      {
+       "at": "s75/w:compagnie-0.2",
+       "cells": [
+        "Pour la compagnie",
+        "à minuit"
+       ],
+       "fort": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s77",
+   "type": "video",
+   "src": "assets/a_rouen.mp4",
+   "debut": 0.0,
+   "elements": []
+  },
+  {
+   "start": "s80/w:Rouen+0.3",
+   "type": "photo",
+   "src": "assets/p_rouen.jpg",
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.42,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s81/w:lheure+0.1",
+     "text": "« L’HEURE DE ROUEN »",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 120,
+     "r": -1.4,
+     "bg": [
+      240,
+      190,
+      85
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Rouen, le Gros-Horloge, 1908 · S. Curman, Tekniska museet, domaine public"
+    }
+   ]
+  },
+  {
+   "start": "s82",
+   "type": "video",
+   "src": "assets/a_rouen.mp4",
+   "debut": 12.74,
+   "elements": []
+  },
+  {
+   "start": "s84",
+   "type": "doc",
+   "src": "assets/r_titre.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.04,
+   "entourer": "s85/w:Journal-0.1",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s85/w:Journal-0.1",
+     "text": "« Journal officiel », mars 1911",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : fac-similé, J. Gapaillard, Pour la Science, 2011"
+    }
+   ]
+  },
+  {
+   "start": "s86",
+   "type": "doc",
+   "src": "assets/r_loi.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.05,
+   "entourer": "s87/w:lheure",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s87/w:lheure",
+     "text": "La loi entière : une phrase",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Journal officiel, fac-similé, J. Gapaillard, Pour la Science, 2011"
+    }
+   ]
+  },
+  {
+   "start": "s88",
+   "type": "video",
+   "src": "assets/a_trou.mp4",
+   "elements": []
+  },
+  {
+   "start": "s95",
+   "type": "video",
+   "src": "assets/a_meridien.mp4",
+   "debut": 0.6,
+   "elements": []
+  },
+  {
+   "start": "s98",
+   "type": "doc",
+   "src": "assets/r_titre.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.05,
+   "entourer": "s98/w:fuseaux-0.3",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s98/w:fuseaux-0.3",
+     "text": "« Fuseaux horaires » : le titre, lui, le dit",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 62,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Journal officiel, fac-similé, J. Gapaillard, Pour la Science, 2011"
+    }
+   ]
+  },
+  {
+   "start": "s99-0.1",
+   "type": "photo",
+   "src": "assets/p_greenwich.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s99+0.1",
+     "text": "GREENWICH : ABSENT",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 130,
+     "r": 0.7,
+     "bg": [
+      226,
+      69,
+      47
+     ],
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Greenwich, 1824 · Wellcome Collection, CC BY 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s101-0.4",
+   "type": "video",
+   "src": "assets/a_projets.mp4",
+   "debut": -0.4,
+   "elements": []
+  },
+  {
+   "start": "s101/w:ose-0.1",
+   "type": "doc",
+   "src": "assets/r_dev.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s101/w:Grinitch-0.2",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s101/w:Grinitch-0.2",
+     "text": "« Le méridien de Greenwich »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : J. Gapaillard, Pour la Science, 2011"
+    }
+   ]
+  },
+  {
+   "start": "s102-0.1",
+   "type": "video",
+   "src": "assets/a_projets.mp4",
+   "debut": 4.67,
+   "elements": []
+  },
+  {
+   "start": "s103+0.6",
+   "type": "doc",
+   "src": "assets/r_boud.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s103/w:fâche-0.6",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s103/w:fâche-0.6",
+     "text": "« Évite adroitement de mentionner Greenwich »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : J. Gapaillard, Pour la Science, 2011"
+    }
+   ]
+  },
+  {
+   "start": "s104",
+   "type": "photo",
+   "src": "assets/p_depute.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s104/w:discuter-0.3",
+     "text": "ADOPTÉ SANS DISCUTER",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 120,
+     "r": -1.4
+    },
+    {
+     "type": "source",
+     "text": "Chambre des députés, XIXe siècle · TU Berlin, CC0 1.0"
+    }
+   ]
+  },
+  {
+   "start": "s105",
+   "type": "video",
+   "src": "assets/a_projets.mp4",
+   "debut": 12.96,
+   "elements": []
+  },
+  {
+   "start": "s106",
+   "type": "doc",
+   "src": "assets/r_eiffel.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.08,
+   "entourer": "s106/w:tour-0.2",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s106/w:tour-0.2",
+     "text": "La tour Eiffel débloque tout",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : J. Gapaillard, Pour la Science, 2011"
+    }
+   ]
+  },
+  {
+   "start": "s107",
+   "type": "video",
+   "src": "assets/a_ondes.mp4",
+   "elements": []
+  },
+  {
+   "start": "s110",
+   "type": "doc",
+   "src": "assets/d_lourdes.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s110/w:Londres",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s110/w:Londres",
+     "text": "« L’heure de Lourdes »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Retronews, le site de presse de la BnF"
+    }
+   ]
+  },
+  {
+   "start": "s111",
+   "type": "video",
+   "src": "assets/a_lourdes.mp4",
+   "elements": []
+  },
+  {
+   "start": "s113",
+   "type": "video",
+   "src": "assets/a_reste.mp4",
+   "elements": []
+  },
+  {
+   "start": "s118",
+   "type": "doc",
+   "src": "assets/d_matin.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s118/w:mars",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s118/w:mars",
+     "text": "L’heure des gares, dans la presse",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Le Matin, 11 mars 1911, recopié sur webastro.net"
+    }
+   ]
+  },
+  {
+   "start": "s119",
+   "type": "doc",
+   "src": "assets/d_histo.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s119/w:horlogers",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s119/w:horlogers",
+     "text": "« 9 minutes et 21 secondes »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : La Vie du Rail, historail.fr"
+    }
+   ]
+  },
+  {
+   "start": "s120",
+   "type": "doc",
+   "src": "assets/d_retro.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.06,
+   "entourer": "s120/w:montre-0.2",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s120/w:montre-0.2",
+     "text": "« Des gens sortaient leurs montres »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Retronews, le site de presse de la BnF"
+    }
+   ]
+  },
+  {
+   "start": "s121",
+   "type": "video",
+   "src": "assets/a_nuit.mp4",
+   "elements": []
+  },
+  {
+   "start": "s129",
+   "type": "doc",
+   "src": "assets/r_recl.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s130/w:réclamations",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s130/w:réclamations",
+     "text": "« Prévenir d’éventuelles réclamations »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : J. Gapaillard, Pour la Science, 2011"
+    }
+   ]
+  },
+  {
+   "start": "s131",
+   "type": "video",
+   "src": "assets/a_guichet.mp4",
+   "elements": []
+  },
+  {
+   "start": "s132:fin+0.1",
+   "type": "video",
+   "src": "assets/a_nuit2.mp4",
+   "elements": []
+  },
+  {
+   "start": "s136",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s136+0.05",
+     "kicker": "",
+     "title": "Pourquoi les gares mentaient ?",
+     "hauteur": 190,
+     "y": 370,
+     "taille": 62,
+     "premiere": 0.5,
+     "colonnes": [
+      "",
+      ""
+     ],
+     "lignes": [
+      {
+       "at": "s136/w:attrapes-0.2",
+       "cells": [
+        "Pour toi",
+        "attraper ton train"
+       ]
+      },
+      {
+       "at": "s137",
+       "cells": [
+        "Pour elles",
+        "pas de réclamation"
+       ],
+       "fort": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s138",
+   "type": "video",
+   "src": "assets/a_recommence.mp4",
+   "elements": []
+  },
+  {
+   "start": "s145",
+   "type": "doc",
+   "src": "assets/d_sncf.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s145/w:deux",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s145/w:deux",
+     "text": "« 2 minutes avant le départ »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : SNCF Connect, page lue le 29 décembre 2026"
+    }
+   ]
+  },
+  {
+   "start": "s147",
+   "type": "video",
+   "src": "assets/a_sept.mp4",
+   "debut": 0.0,
+   "elements": []
+  },
+  {
+   "start": "s150",
+   "type": "photo",
+   "src": "assets/p_reveil.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s150/w:ment-0.1",
+     "text": "IL MENT DE COMBIEN ?",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 120,
+     "r": -1.4,
+     "bg": [
+      240,
+      190,
+      85
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Réveil Junghans · Musée de Västernorrland, CC BY 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s151",
+   "type": "video",
+   "src": "assets/a_attend.mp4",
+   "elements": []
+  }
+ ]
+}
