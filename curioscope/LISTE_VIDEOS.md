@@ -1,6 +1,6 @@
 # CurioScope : les 20 prochaines vidéos (mercredi et samedi, 17 h)
 
-Programmées dans YouTube au 28 décembre 2026, ne pas refaire : 28/12 ONU, 30/12 1er janvier, 2/1 café ou thé, 6/1 Chine, 9/1 Japonais, 13/1 Pacifique, 16/1 anglais, 23/1 ponts des euros, et les numéros 11 à 20 ci-dessous. Le 21 est fait. Prochaine à fabriquer : le numéro 23 (le 22 se choisit avec les chiffres).
+Programmées dans YouTube au 28 décembre 2026, ne pas refaire : 28/12 ONU, 30/12 1er janvier, 2/1 café ou thé, 6/1 Chine, 9/1 Japonais, 13/1 Pacifique, 16/1 anglais, 23/1 ponts des euros, et les numéros 11 à 20 ci-dessous. Le 21 et le 23 sont faits. Prochaine à fabriquer : le numéro 24 (le 22 se choisit avec les chiffres).
 
 Notes : contrôle des faits / envie de cliquer, sur 100. Ce sont des avis de relecteurs, pas des mesures. Le numéro est celui à écrire : « CurioScope vidéo N ».
 
@@ -18,10 +18,10 @@ Notes : contrôle des faits / envie de cliquer, sur 100. Ce sont des avis de rel
 | 20 | Mer 24 février | Pourquoi le Japon a deux électricités ? | japon | contrôlé au 1er cabinet / 72 | **programmée dans YouTube** (relevé du 28 décembre) |
 | 21 | Sam 27 février | Madagascar est en Afrique. Sa langue, d'Asie. Pourquoi ? | madagascar | 71 / 71 | **faite** : `C21_madagascar/`, livrée dans le chat et dans le Kit (8 min 29, miniature « ASIE ? » 8,7/10) |
 | 22 | Mer 3 mars | **LIBRE** : suite de la vidéo qui marche le mieux (secours : La France a un jumeau à l'autre bout du monde) | jumeau | secours : 66 | à choisir vers le 20 février avec les chiffres de Studio (accord du créateur, 27 décembre) |
-| 23 | Sam 6 mars | Pourquoi le Ghana et le Bénin portent le nom d'un royaume étranger ? | ghana | contrôlé au 1er cabinet / 68 | à faire ; 70 ans de l'indépendance du Ghana ce jour-là |
+| 23 | Sam 6 mars | Pourquoi le Ghana et le Bénin portent le nom d'un royaume étranger ? | ghana | contrôlé au 1er cabinet / 68 | **faite** : `C23_ghana_benin/`, livrée dans le chat et dans le Kit (8 min 06, miniature « NOMS EMPRUNTÉS ? » 7/10) ; 70 ans de l'indépendance du Ghana ce jour-là |
 | 24 | Mer 10 mars | Pourquoi les gares françaises mentaient sur l'heure ? | gares | contrôlé au 1er cabinet / 65 | **faite, prête à programmer** (`C24_gares/`, 7 min 14) ; anniversaire de la nuit du 10 au 11 mars 1911 ; relire la règle SNCF des 2 minutes la semaine de publication |
 | 25 | Sam 13 mars | Pourquoi Nice est devenue française ? | nice | 68 après contrôle | à faire |
-| 26 | Mer 17 mars | Kuaför : pourquoi la Turquie a gardé ce mot français ? | turc | 61 / 67 | provisoire |
+| 26 | Mer 17 mars | Pourquoi le Sud-Ouest dit chocolatine, et pas le reste de la France ? | chocolatine | 78 / 74 (avis de départ, pas encore relu par le cabinet) | à faire ; essai « opinion impopulaire, mais prouvée » (accord du créateur, 30 décembre) |
 | 27 | Sam 20 mars | Guinée, Cameroun, Gabon : d'où viennent vraiment ces noms ? | guinee | 70 au premier contrôle | à faire ; version longue de la vidéo de 2025 |
 | 28 à 30 | 24, 27, 31 mars | choisies selon les résultats de l'ONU et des Japonais | à créer entre le 17 et le 21 janvier | | ouvertes |
 
@@ -30,6 +30,8 @@ Notes : contrôle des faits / envie de cliquer, sur 100. Ce sont des avis de rel
 Écartés par le labo : Sydney-Londres et Paris-Tahiti (le chiffre principal était mal lu), la vapeur de New York (59 / 58, aucune petite chaîne n'a réussi), les noms philippins (64 / 60 ; à reprendre seulement autour de la ville d'Oas et de la lettre R).
 
 Mis en réserve le 27 décembre : les indicatifs +33 et +221 (62).
+
+Retiré du calendrier le 30 décembre (accord du créateur) : Kuaför (61 / 67), remplacé par la chocolatine. Dossier gardé : `cabinet/sujets/turc.json`.
 
 En réserve aussi : les phares (cause à réécrire, ni pays ni carte), Midway (64, trop proche du Pacifique), Nguyen (61, double les Ndiaye), les villes en -ac et -y (70), les villes en « Saint- » (69), la Bretagne sans péage (67), les numéros des départements (66).
 Écarté seul : « Pourquoi le Cameroun est appelé le continent ? » (54 ; origine du surnom inconnue).
@@ -46,7 +48,8 @@ Détail complet : `cabinet/rapports/labo_faits.md` et `labo_clic.md`. Ces correc
 - **madagascar** : « 30 femmes » est le milieu d'une fourchette de 3 à 746 : montrer la fourchette. Donner les deux avis sur l'arrivée. Recouper les nombres en maanyan de l'ouverture.
 - **jumeau** : le gagnant change selon les seuils choisis : le dire, ou changer la question.
 - **phares** : la phrase « ton œil est absent du banc d'essai » est fausse (point de mesure B50L). Cause plus modeste : quelques points mesurés, voiture immobile et à plat. Relire la version en vigueur du règlement ONU 48. Sans cela, ne pas faire.
-- **turc** : le mot est attesté en 1929, la chasse aux mots commence en 1932. « Kuaför nommait autre chose que berber » est contredit par le dictionnaire officiel.
+- **chocolatine** : jamais « seul » ni « 16 % du Sud-Ouest » : le Québec le dit aussi, et 16 % est le chiffre national. Le lien entre le bonbon parisien de 1853 et la viennoiserie n'est pas prouvé. Personne ne sait dire pourquoi ce coin de France et pas un autre : le dire.
+- **turc** (retiré) : le mot est attesté en 1929, la chasse aux mots commence en 1932. « Kuaför nommait autre chose que berber » est contredit par le dictionnaire officiel.
 - **midway** : 114 dollars par vol (notre calcul) contre 0,63 dollar dans un article : à résoudre.
 - **youtube_pays** : aucune raison officielle, le dire tôt ; « pas dans la liste », jamais « personne n'est payé » ; recompter la veille.
 - **paris, septante, bretagne** : second contrôle fait, lire `cabinet/rapports/controle_paris_septante_bretagne.md`.

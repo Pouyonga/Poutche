@@ -1,9 +1,9 @@
 # Fabrique les prompts complets, un par vidéo : PROMPTS.md (relecture) et prompts.json (onglet « Prompts » du Kit)
 # Une vidéo lancée ou faite : ajouter son numéro dans FAIT, relancer, republier prompts.json dans le Kit.
 import json
-FAIT = set()
+FAIT = {23}
 
-RECUP = """git fetch origin claude/vibrant-feynman-2w39gr && git merge --no-edit FETCH_HEAD
+RECUP = """git fetch origin claude/wonderful-noether-2nst07 && git merge --no-edit FETCH_HEAD
 Regarde aussi, sans les fusionner, les branches origin/claude/* qui contiennent un dossier curioscope/C22_ à C30_ (git ls-tree) : ce sont les vidéos faites depuis."""
 
 LIRE = """Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes. Lis aussi curioscope/cabinet/rapports/labo_faits.md, labo_clic.md, v2_retention.md et v2_miniatures.md, et les corrections de curioscope/LISTE_VIDEOS.md.
@@ -81,7 +81,7 @@ Pièges à corriger avant la voix :
 B. Une vraie photo du Ghana, énorme et reconnaissable, avec une étiquette qui n'est pas à sa place : « PAS LÀ ! ».
 C. Un vrai bronze du royaume du Bénin libre de droits, avec l'étiquette « NIGERIA »."""),
 
-dict(n=24, date="Mer 10 mars", jour="mercredi 10 mars 2027", cle="gares", dossier="C24_gares", etat="à lancer",
+dict(n=24, date="Mer 10 mars", jour="mercredi 10 mars 2027", cle="gares", dossier="C24_gares", etat="faite, dans le Kit",
  titre="Pourquoi les gares françaises mentaient sur l'heure ?",
  note="La date est exacte : l'écart disparaît dans la nuit du 10 au 11 mars 1911. Elle ne bouge pas.",
  but="""Le spectateur doit finir en se disant : « La gare mentait. Mais elle t'attendait. »
@@ -162,44 +162,46 @@ B. Une vraie plaque de rue en deux langues, énorme, avec un mot qui étonne.
 C. Un bulletin « OUI » énorme, inspiré d'un vrai bulletin de 1860, avec « 99 % ».
 Pas de « ITALIE ? » : ce serait la copie de la miniature Madagascar (« ASIE ? »), sortie deux semaines plus tôt."""),
 
-dict(n=26, date="Mer 17 mars", jour="mercredi 17 mars 2027", cle="turc", dossier="C26_kuafor", etat="provisoire",
- titre="Kuaför : pourquoi la Turquie a gardé ce mot français ?",
- note="""SUJET PROVISOIRE (61/100 pour les faits, 67 pour le clic). Avant de fabriquer : refais la note avec les faits ci-dessous et cherche si une suite d'une vidéo qui a marché ferait mieux. Donne-moi ton avis en 5 lignes et attends mon choix. Sous 65, on ne le fait pas.""",
- but="""Le spectateur doit finir en se disant : « Le mot n'a pas survécu à la chasse. On ne chassait pas de ce côté-là. »
-C'est un jeu d'oreille qui devient une énigme, pas un cours de turc ni un cours sur Atatürk.
-Public : les Français amusés par leur propre langue, puis les familles franco-turques. Aucun jugement sur la religion, l'arabe ou la politique.""",
- ouv="""- 0 à 3 s : une vraie enseigne plein cadre. « Lis ce mot à voix haute : kuaför. »
-- 3 à 9 s : la preuve entourée : le dictionnaire officiel turc écrit « Fransızca coiffeur ».
-- 9 à 14 s : la question du titre.
-- 14 à 19 s : ce qu'on croit : une ancienne colonie française. Non.
-- 19 à 27 s : ce qui casse l'idée : dans les années 1930, le pays cherche des remplaçants aux mots étrangers.
-- 27 à 30 s : une seule promesse : « Même le mot école a changé. Et le nouveau va te rappeler quelque chose. »
-- 30 à 45 s : le jeu : asansör, abajur, kamyon. Puis okul : français, ou turc ? Garde ta réponse.""",
- plan="""1. L'oreille avant l'orthographe : le nouvel alphabet de 1928 note les sons. Une main retire toutes nos lettres muettes.
-2. Ce n'est pas un accident : environ 5 000 mots venus du français. Trois exemples, jamais plus.
-3. L'explication évidente, testée : le français, langue des écoles et de la mode. Ce qu'elle n'explique pas : l'arabe et le persan aussi avaient du prestige.
-4. Changement de forme, le jeu des flèches : dans le dictionnaire, un mot renvoie vers celui qu'on préfère. Surprise : şoför, français, a sa flèche lui aussi.
-5. Après 70 %, la vraie cause : la chasse visait surtout l'arabe et le persan. L'autre porte était ouverte.
-6. Okul paie la promesse : un mot fabriqué en turc, qui ressemble peut-être exprès à « école ». Deux avis.
-7. La réponse en deux phrases, retour à l'enseigne.""",
- fort="Les deux portes : par la première, des mots sortent un par un ; la caméra glisse, la deuxième est grande ouverte et kuaför entre en file avec asansör et abajur. Écrire « image de principe ».",
- faits="""Relus à la source le 28 décembre 2026 :
-- Dictionnaire officiel (sozluk.gov.tr) : kuaför = « Fransızca coiffeur », défini comme un « berber » pour femmes, « kadın berberi ».
-- Dictionnaire de Nişanyan : plus anciennes traces trouvées, les journaux Akşam et İkdam, 1929.
+dict(n=26, date="Mer 17 mars", jour="mercredi 17 mars 2027", cle="chocolatine", dossier="C26_chocolatine", etat="à lancer",
+ titre="Pourquoi le Sud-Ouest dit chocolatine, et pas le reste de la France ?",
+ note="""C'est notre essai « opinion impopulaire, mais prouvée ». L'opinion : les deux camps ont tort de croire qu'il existe un seul bon mot. On la prouve, sans se moquer d'aucun camp. Les notes de départ (78 pour les faits, 74 pour le clic) n'ont pas été relues par le cabinet : refais-les. Sous 65, arrête et dis-le-moi.""",
+ but="""Le spectateur doit finir en se disant : « Avant d'être une viennoiserie du Sud-Ouest, chocolatine était un bonbon parisien. »
+C'est l'enquête d'un mot qui disparaît puis revient, pas un énième match « on dit comment ? ».
+Public : toute la France, puis le Québec, la Belgique et la Suisse. Aucun accent imité, aucune moquerie.""",
+ ouv="""- 0 à 3 s : la viennoiserie énorme, seule. « Dis son nom à voix haute. »
+- 3 à 9 s : la preuve entourée : dans un journal de 1853, un confiseur de Paris vend des « chocolatines ».
+- 9 à 13 s : la question du titre.
+- 13 à 19 s : ce qu'on croit : un vieux mot du Sud-Ouest, ou un reste des Anglais en Aquitaine.
+- 19 à 26 s : ce qui casse l'idée : en 1853, ce mot n'est pas une viennoiserie. C'est un bonbon.
+- 26 à 30 s : une seule promesse : « Et l'endroit où ce mot gagne le plus largement n'est pas en France. »
+- 30 à 45 s : le jeu : devine la frontière sur une carte muette avant qu'elle s'allume.""",
+ plan="""1. La carte se remplit : il n'y a pas deux camps. Petit pain au Nord et en Alsace, croissant au chocolat dans l'Est, couque en Belgique.
+2. La légende anglaise, testée par les dates : Bordeaux quitte la couronne anglaise en 1453, avant l'arrivée du chocolat en Europe.
+3. Le bonbon de 1853, vendu par Perron, rue Vivienne, dans toute la France. Le mot n'avait pas de région.
+4. Changement de forme : le même mot devient un médicament à la quinine pour enfants, contre le paludisme. Puis il disparaît.
+5. Le débat jusqu'à l'Assemblée : l'amendement de mai 2018, rejeté. Une scène, 30 secondes, aucun parti pris.
+6. Après 70 %, la réponse : le mot revient du côté de Bordeaux, pour la viennoiserie, quand elle se répand. Le reste de la France dit déjà autre chose. Pourquoi là ? Dire franchement ce qu'on ne sait pas.
+7. Le Québec paie la promesse, puis l'opinion : aucun camp n'a le seul vrai mot. Retour à la viennoiserie : « Et toi, tu dis quoi ? »""",
+ fort="La même étiquette « chocolatine » se décolle du bonbon, se colle sur la boîte de médicament, tombe dans le noir, puis se repose sur la viennoiserie.",
+ faits="""Relus le 30 décembre 2026 :
+- André Thibault (francaisdenosregions.com, 13 janvier 2017) : publicité Perron du Journal des débats, 15 novembre 1853 ; le bonbon entre dans le Larousse du XIXe siècle ; médicament à la quinine, attesté en 1906 ; le sens disparaît vers la Seconde Guerre mondiale ; au Québec, le mot n'apparaît pas avant 1988 et atteint 90 % par endroits.
+- Mathieu Avanzi (1er septembre 2016) : enquête de plus de 10 000 réponses, avec cartes. Des volontaires en ligne, pas un sondage représentatif.
+- Public Sénat (27 mai 2018) : amendement « chocolatine » rejeté.
+- Wiktionnaire : des « chocolatines » vendues avec petits pains et croissants dans Le Courrier français du Sud-Ouest, édition Bordeaux, 18 et 19 mai 1946.
 Pièges à corriger avant la voix :
-- RETIRE du dossier l'idée « kuaför nommait autre chose que berber » et « un métier nouveau » : le dictionnaire officiel la contredit.
-- 1929 est la plus ancienne trace trouvée, pas la naissance du mot. La chasse commence en 1932 : ne pas dire qu'il est arrivé après, ni que sa date est prouvée.
-- La cause explique les mots français en général, pas celui-là en particulier : le dire franchement.
-- « Surtout l'arabe et le persan », jamais « tous les mots étrangers » : des milliers de mots arabes sont restés.
-- « Jamais une colonie française », mais pas « jamais occupée » : des troupes françaises étaient présentes après 1918.
-- Okul : la racine est turque, l'influence du français est discutée.
-- Compter : 4 974 ou 5 540 mots selon l'édition. Dire « environ 5 000 ».""",
- qui="une personne turque ou franco-turque lit cinq mots : kuaför, asansör, abajur, kamyon, okul.",
- regard="Un regard turc exigeant : prononciation, histoire, clichés.",
- mini="""A. La vraie enseigne KUAFÖR (photos de Paul Keller sur Wikimedia Commons, licence à relire), énorme, avec « PAS UNE FAUTE ».
-B. Une vraie paire de ciseaux de coiffeur et le mot KUAFÖR seul.
-C. Une vraie vitrine de coiffeur avec le mot seul, sans rien d'autre.
-Pas de drapeau, de carte ni de portrait d'Atatürk."""),
+- Ifop 2019 (84 % pain au chocolat, 16 % chocolatine) : rapport PAS lu, le site n'a pas répondu. À lire avant de citer un seul chiffre. 16 % est national, jamais « 16 % du Sud-Ouest ».
+- Jamais « le Sud-Ouest est seul » : le Québec le dit aussi.
+- Ne pas dire que la viennoiserie descend du bonbon : Thibault pense qu'il n'y a peut-être aucun lien. Le mot a pu être formé deux fois (chocolat + -ine, comme amandine).
+- Première trace de la viennoiserie : Thibault écrit 1960, le Wiktionnaire cite 1946. Remonter au journal. Dire « la plus ancienne trace trouvée », jamais « l'invention du mot ».
+- L'enseigne bordelaise de 1790 : personne ne sait ce que le mot y désignait. La citer honnêtement ou pas du tout.
+- Pistes allemande (Schokoladencroissant) et gasconne (chocolatina) : hypothèses. Légende anglaise : trouver une source qui la raconte.
+- La vidéo « septante » (20 février) utilise aussi les cartes d'Avanzi : autre mise en scène. Demander l'accord avant de montrer une carte entière, ou la refaire en citant la source.""",
+ qui="deux personnes, une du Sud-Ouest et une d'une autre région (ou du Québec), disent en une phrase comment elles commandent cette viennoiserie.",
+ regard="Un regard exigeant du Sud-Ouest, puis un regard québécois : clichés, moqueries, mots justes.",
+ mini="""A. La viennoiserie énorme, une vraie étiquette de boulangerie plantée dedans avec « CHOCOLATINE » barré d'un trait.
+B. La viennoiserie cassée en deux, chocolat visible, une moitié par camp, avec « FAUX ? ».
+C. Un vrai bonbon au chocolat ancien à côté de la viennoiserie, même étiquette sur les deux.
+Pas de « 16 % » tant que le rapport Ifop n'est pas lu. Pas de carte de France : déjà beaucoup vue sur ce sujet."""),
 
 dict(n=27, date="Sam 20 mars", jour="samedi 20 mars 2027", cle="guinee", dossier="C27_guinee", etat="à lancer",
  titre="Guinée, Cameroun, Gabon : d'où viennent vraiment ces noms ?",

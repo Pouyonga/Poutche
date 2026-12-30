@@ -1,0 +1,2660 @@
+{
+ "accent": [
+  217,
+  58,
+  38
+ ],
+ "fond": [
+  227,
+  185,
+  176
+ ],
+ "fond_image": "assets/fond.png",
+ "volume_bruitages": 0.7,
+ "rendu": {
+  "sat": 1.03,
+  "con": 1.03,
+  "bri": 1.0
+ },
+ "vignette": 30,
+ "grain": 0.015,
+ "fondu": 0.2,
+ "sons_sup": "sons_sup.wav",
+ "baisse": [
+  [
+   "s108:fin-0.2",
+   "s111"
+  ],
+  [
+   "s85:fin",
+   "s86+0.2"
+  ]
+ ],
+ "musique": {
+  "serie": 3,
+  "plan": [
+   [
+    0,
+    "enquete"
+   ],
+   [
+    "s32",
+    "tension"
+   ],
+   [
+    "s68",
+    "conclusion"
+   ],
+   [
+    "s76",
+    "enquete"
+   ],
+   [
+    "s104",
+    "tension"
+   ],
+   [
+    "s127",
+    "enquete"
+   ],
+   [
+    "s138",
+    "conclusion"
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "start": "s0",
+   "type": "video",
+   "src": "assets/a_etiquette.mp4",
+   "elements": []
+  },
+  {
+   "start": "s2",
+   "type": "doc",
+   "src": "assets/d_ha_royaume_titre.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Parlement britannique, débat du 11 décembre 1956 (Hansard)"
+    }
+   ]
+  },
+  {
+   "start": "s2/w:mille-0.3",
+   "type": "doc",
+   "src": "assets/d_ha_royaume.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s2/w:ancien",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s2/w:ancien",
+     "text": "« Un ancien royaume, en territoire français »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 72,
+     "r": -0.7,
+     "bg": [
+      27,
+      32,
+      54
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Parlement britannique, débat du 11 décembre 1956 (Hansard)"
+    }
+   ]
+  },
+  {
+   "start": "s3",
+   "type": "photo",
+   "src": "assets/p_bronze3.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.4
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s3+0.1",
+     "text": "ET LE BÉNIN ?",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 150,
+     "r": 0.7,
+     "bg": [
+      46,
+      63,
+      148
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ],
+     "out": "s4/w:lactuel-0.2"
+    },
+    {
+     "type": "papier",
+     "at": "s4/w:lactuel-0.1",
+     "text": "C’ÉTAIT AU NIGERIA",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 150,
+     "r": 0.7,
+     "bg": [
+      217,
+      58,
+      38
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Plaque du royaume de Bénin · Met Museum, CC0"
+    }
+   ]
+  },
+  {
+   "start": "s5",
+   "type": "video",
+   "src": "assets/a_question.mp4",
+   "elements": []
+  },
+  {
+   "start": "s6",
+   "type": "video",
+   "src": "assets/a_erreur.mp4",
+   "elements": []
+  },
+  {
+   "start": "s7",
+   "type": "doc",
+   "src": "assets/d_jo_braimah.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s7/w:protesté-0.6",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s7/w:protesté-0.6",
+     "text": "« Pourquoi le nom d’une nation vaincue ? »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 72,
+     "r": -0.7,
+     "bg": [
+      27,
+      32,
+      54
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : MyJoyOnline, 3 août 2020, d’après un livre"
+    }
+   ]
+  },
+  {
+   "start": "s8",
+   "type": "video",
+   "src": "assets/a_indice.mp4",
+   "elements": []
+  },
+  {
+   "start": "s10",
+   "type": "video",
+   "src": "assets/a_jeu.mp4",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s10+0.1",
+     "pos": [
+      230,
+      1060
+     ],
+     "hauteur": 400,
+     "phase": 1.3
+    }
+   ]
+  },
+  {
+   "start": "s15",
+   "type": "video",
+   "src": "assets/a_pose.mp4",
+   "elements": []
+  },
+  {
+   "start": "s17",
+   "type": "video",
+   "src": "assets/a_mesure.mp4",
+   "elements": []
+  },
+  {
+   "start": "s19",
+   "type": "video",
+   "src": "assets/a_varsovie.mp4",
+   "elements": []
+  },
+  {
+   "start": "s20",
+   "type": "video",
+   "src": "assets/a_mesure.mp4",
+   "debut": 8.77,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s20/w:sept-0.2",
+     "text": "767 KM JUSQU’À LA FRONTIÈRE",
+     "pos": [
+      600,
+      930
+     ],
+     "size": 88,
+     "r": -1,
+     "bg": [
+      27,
+      32,
+      54
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s21",
+   "type": "doc",
+   "src": "assets/d_ci_titre.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s22+0.1",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s22+0.1",
+     "text": "« Ghana » : « le titre du souverain »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 72,
+     "r": -0.7,
+     "bg": [
+      27,
+      32,
+      54
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Citi Newsroom, 5 mars 2026"
+    }
+   ]
+  },
+  {
+   "start": "s23",
+   "type": "video",
+   "src": "assets/a_majeste.mp4",
+   "elements": []
+  },
+  {
+   "start": "s25",
+   "type": "video",
+   "src": "assets/a_wagadou.mp4",
+   "elements": []
+  },
+  {
+   "start": "s26",
+   "type": "video",
+   "src": "assets/a_or_.mp4",
+   "elements": []
+  },
+  {
+   "start": "s27",
+   "type": "doc",
+   "src": "assets/d_kou_bakri.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s28/w:jamais",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s28/w:jamais",
+     "text": "Al-Bakri « n’est jamais venu »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 72,
+     "r": -0.7,
+     "bg": [
+      27,
+      32,
+      54
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia"
+    }
+   ]
+  },
+  {
+   "start": "s29",
+   "type": "video",
+   "src": "assets/a_villes.mp4",
+   "elements": []
+  },
+  {
+   "start": "s30",
+   "type": "photo",
+   "src": "assets/p_oualata.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s30/w:pierre-0.2",
+     "text": "ICI, OUALATA, UNE AUTRE VILLE",
+     "pos": [
+      960,
+      900
+     ],
+     "size": 105,
+     "r": 1.4,
+     "bg": [
+      247,
+      241,
+      228
+     ],
+     "color": [
+      27,
+      32,
+      54
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Oualata, Mauritanie · Kurt Dundy, CC BY 3.0"
+    }
+   ]
+  },
+  {
+   "start": "s31-0.6",
+   "type": "doc",
+   "src": "assets/d_kou_ins.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s31+0.1",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s31+0.1",
+     "text": "« Aucune inscription » ne l’identifie",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 72,
+     "r": -0.7,
+     "bg": [
+      27,
+      32,
+      54
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia"
+    }
+   ]
+  },
+  {
+   "start": "s32",
+   "type": "video",
+   "src": "assets/a_saut.mp4",
+   "elements": []
+  },
+  {
+   "start": "s34",
+   "type": "video",
+   "src": "assets/a_goldcoast.mp4",
+   "elements": []
+  },
+  {
+   "start": "s37",
+   "type": "doc",
+   "src": "assets/d_ci_akan.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s39/w:autre",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s39/w:autre",
+     "text": "J. B. Danquah cherche un autre nom",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 72,
+     "r": -0.7,
+     "bg": [
+      27,
+      32,
+      54
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Citi Newsroom, 5 mars 2026"
+    }
+   ]
+  },
+  {
+   "start": "s40",
+   "type": "video",
+   "src": "assets/a_akans.mp4",
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s40+0.1",
+     "text": "J. B. DANQUAH, AVOCAT",
+     "pos": [
+      960,
+      130
+     ],
+     "size": 120,
+     "r": -0.7,
+     "bg": [
+      27,
+      32,
+      54
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s42",
+   "type": "doc",
+   "src": "assets/d_ho.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s42/w:lancien",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s42/w:lancien",
+     "text": "« New Ghana », le nouveau Ghana",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 72,
+     "r": -0.7,
+     "bg": [
+      27,
+      32,
+      54
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Citi Newsroom, 5 mars 2026"
+    }
+   ]
+  },
+  {
+   "start": "s43",
+   "type": "doc",
+   "src": "assets/d_ci_preuve.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s44/w:preuve",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s44/w:preuve",
+     "text": "« Pas de lien direct établi »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 72,
+     "r": -0.7,
+     "bg": [
+      27,
+      32,
+      54
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Citi Newsroom, 5 mars 2026"
+    }
+   ]
+  },
+  {
+   "start": "s45",
+   "type": "doc",
+   "src": "assets/d_jo2_titre.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s45+0.1",
+     "text": "1956",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 150,
+     "r": 1.4,
+     "bg": [
+      27,
+      32,
+      54
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : MyJoyOnline, 3 août 2020, d’après un livre"
+    }
+   ]
+  },
+  {
+   "start": "s47",
+   "type": "video",
+   "src": "assets/a_vote72.mp4",
+   "elements": []
+  },
+  {
+   "start": "s49",
+   "type": "video",
+   "src": "assets/a_debat.mp4",
+   "elements": []
+  },
+  {
+   "start": "s53",
+   "type": "doc",
+   "src": "assets/d_jo_braimah.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s54",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s54",
+     "text": "« Une nation battue par nous »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 72,
+     "r": -0.7,
+     "bg": [
+      27,
+      32,
+      54
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : MyJoyOnline, 3 août 2020, d’après un livre"
+    }
+   ]
+  },
+  {
+   "start": "s55",
+   "type": "photo",
+   "src": "assets/fond_encre.png",
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "sujet": "fond_s55",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s55+0.05",
+     "kicker": "",
+     "title": "Qui a battu l’empire du Ghana ?",
+     "hauteur": 170,
+     "y": 360,
+     "taille": 60,
+     "premiere": 0.42,
+     "colonnes": [
+      "",
+      ""
+     ],
+     "lignes": [
+      {
+       "at": "s55+0.1",
+       "cells": [
+        "Le député",
+        "le Songhaï, ses ancêtres"
+       ]
+      },
+      {
+       "at": "s55/w:historiens-0.1",
+       "cells": [
+        "Les historiens",
+        "pas d’accord"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Sources : MyJoyOnline, 3 août 2020 ; Wikipédia, « Ghana Empire »"
+    }
+   ]
+  },
+  {
+   "start": "s56",
+   "type": "video",
+   "src": "assets/a_ancetres.mp4",
+   "elements": []
+  },
+  {
+   "start": "s57",
+   "type": "doc",
+   "src": "assets/d_jo_conseils.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s57/w:conseils",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s57/w:conseils",
+     "text": "« Trois conseils territoriaux » : Gold Coast",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 72,
+     "r": -0.7,
+     "bg": [
+      27,
+      32,
+      54
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : MyJoyOnline, 3 août 2020, d’après un livre"
+    }
+   ]
+  },
+  {
+   "start": "s58",
+   "type": "doc",
+   "src": "assets/d_jo_edusei.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s58/w:proposé-0.3",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s58/w:proposé-0.3",
+     "text": "« Les premiers à avoir proposé ce nom »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 72,
+     "r": -0.7,
+     "bg": [
+      27,
+      32,
+      54
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : MyJoyOnline, 3 août 2020, d’après un livre"
+    }
+   ]
+  },
+  {
+   "start": "s59",
+   "type": "video",
+   "src": "assets/a_parti.mp4",
+   "elements": []
+  },
+  {
+   "start": "s61",
+   "type": "video",
+   "src": "assets/a_urne.mp4",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s61+0.05",
+     "pos": [
+      360,
+      1090
+     ],
+     "hauteur": 560,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s61+0.1",
+     "pos": [
+      1560,
+      1060
+     ],
+     "hauteur": 380,
+     "phase": 1.3
+    }
+   ]
+  },
+  {
+   "start": "s63",
+   "type": "video",
+   "src": "assets/a_gagne.mp4",
+   "elements": []
+  },
+  {
+   "start": "s64",
+   "type": "doc",
+   "src": "assets/d_ha_romantic_titre.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Parlement britannique, débat du 11 décembre 1956 (Hansard)"
+    }
+   ]
+  },
+  {
+   "start": "s64/w:regrettera-0.2",
+   "type": "doc",
+   "src": "assets/d_ha_romantic.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s65/w:romantique-0.2",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s65/w:romantique-0.2",
+     "text": "« Certaines associations romantiques »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 72,
+     "r": -0.7,
+     "bg": [
+      27,
+      32,
+      54
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : John Hall, Parlement britannique, débat du 11 décembre 1956 (Hansard)"
+    }
+   ]
+  },
+  {
+   "start": "s66",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s66+0.05",
+     "pos": [
+      420,
+      1090
+     ],
+     "hauteur": 760,
+     "parle": true
+    },
+    {
+     "type": "papier",
+     "at": "s66/w:répondu",
+     "text": "NKRUMAH, 10 JUILLET 1953",
+     "pos": [
+      1190,
+      420
+     ],
+     "size": 110,
+     "r": 1.4,
+     "bg": [
+      46,
+      63,
+      148
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "papier",
+     "at": "s66/w:mille",
+     "text": "3 ANS AVANT LE DÉBAT",
+     "pos": [
+      1190,
+      620
+     ],
+     "size": 110,
+     "r": -1.4,
+     "bg": [
+      247,
+      241,
+      228
+     ],
+     "color": [
+      27,
+      32,
+      54
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s67",
+   "type": "doc",
+   "src": "assets/d_jo_romant.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s67/w:romantisme-0.2",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s67/w:romantisme-0.2",
+     "text": "« … comme une inspiration pour l’avenir »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 72,
+     "r": -0.7,
+     "bg": [
+      27,
+      32,
+      54
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : MyJoyOnline, 3 août 2020, d’après un livre"
+    }
+   ]
+  },
+  {
+   "start": "s68",
+   "type": "photo",
+   "src": "assets/p_indep.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s68+0.3",
+     "text": "6 MARS 1957",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 170,
+     "r": -0.7,
+     "bg": [
+      27,
+      32,
+      54
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Place de l’Indépendance, Accra · George Appiah, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s69",
+   "type": "photo",
+   "src": "assets/p_timbre.jpg",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Timbre de 1957 · poste du Ghana, domaine public"
+    }
+   ]
+  },
+  {
+   "start": "s70",
+   "type": "photo",
+   "src": "assets/p_gold.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Timbre de 1957 · poste du Ghana, domaine public"
+    }
+   ]
+  },
+  {
+   "start": "s71",
+   "type": "photo",
+   "src": "assets/p_surcharge.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Timbre de 1957 · poste du Ghana, domaine public"
+    }
+   ]
+  },
+  {
+   "start": "s72",
+   "type": "photo",
+   "src": "assets/p_timbres2.jpg",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Timbre de 1957 · poste du Ghana, domaine public"
+    }
+   ]
+  },
+  {
+   "start": "s73",
+   "type": "photo",
+   "src": "assets/p_surcharge6.jpg",
+   "zoom": [
+    1.05,
+    1.0
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s73/w:lancien",
+     "text": "LE NOUVEAU NOM SUR L’ANCIEN",
+     "pos": [
+      960,
+      910
+     ],
+     "size": 104,
+     "r": -1,
+     "bg": [
+      27,
+      32,
+      54
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Timbre de 1957 · poste du Ghana, domaine public"
+    }
+   ]
+  },
+  {
+   "start": "s74",
+   "type": "photo",
+   "src": "assets/p_indep.jpg",
+   "zoom": [
+    1.15,
+    1.3
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.42
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s74+0.1",
+     "text": "70 ANS",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 230,
+     "r": -0.7,
+     "bg": [
+      217,
+      58,
+      38
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ],
+     "out": "s75"
+    },
+    {
+     "type": "papier",
+     "at": "s75",
+     "text": "BON ANNIVERSAIRE, LE GHANA !",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 130,
+     "r": 0.7,
+     "bg": [
+      217,
+      58,
+      38
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Place de l’Indépendance, Accra · George Appiah, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s76",
+   "type": "video",
+   "src": "assets/a_couches.mp4",
+   "elements": []
+  },
+  {
+   "start": "s79",
+   "type": "video",
+   "src": "assets/a_dahomey.mp4",
+   "elements": []
+  },
+  {
+   "start": "s80/w:palais-0.3",
+   "type": "photo",
+   "src": "assets/p_abomey2.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s80/w:Abomey-0.1",
+     "text": "À ABOMEY",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 150,
+     "r": 0.7,
+     "bg": [
+      217,
+      58,
+      38
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Palais royal, Abomey · samurai_dave (Flickr), CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s81",
+   "type": "video",
+   "src": "assets/a_echange.mp4",
+   "elements": []
+  },
+  {
+   "start": "s82",
+   "type": "photo",
+   "src": "assets/fond_encre.png",
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "sujet": "fond_s82",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s82+0.05",
+     "pos": [
+      360,
+      1090
+     ],
+     "hauteur": 430,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s82+0.1",
+     "pos": [
+      1600,
+      1050
+     ],
+     "hauteur": 360,
+     "phase": 1.3
+    },
+    {
+     "type": "tableau",
+     "at": "s82+0.1",
+     "kicker": "",
+     "title": "Pourquoi changer de nom ?",
+     "hauteur": 130,
+     "y": 335,
+     "taille": 62,
+     "premiere": 0.16,
+     "colonnes": [
+      "",
+      ""
+     ],
+     "lignes": [
+      {
+       "at": "s83",
+       "cells": [
+        "1",
+        "plus le nom d’un seul royaume"
+       ]
+      },
+      {
+       "at": "s84",
+       "cells": [
+        "2",
+        "pour la gloire"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s86",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s86+0.05",
+     "pos": [
+      420,
+      1090
+     ],
+     "hauteur": 760,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s86+0.1",
+     "pos": [
+      1500,
+      900
+     ],
+     "hauteur": 460,
+     "phase": 1.3
+    },
+    {
+     "type": "papier",
+     "at": "s86/w:trouve",
+     "text": "LES DEUX !",
+     "pos": [
+      1000,
+      250
+     ],
+     "size": 230,
+     "r": -1.4,
+     "bg": [
+      217,
+      58,
+      38
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s87",
+   "type": "photo",
+   "src": "assets/p_abomey.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s87/w:Fons-0.1",
+     "text": "LE ROYAUME DES FONS",
+     "pos": [
+      960,
+      130
+     ],
+     "size": 120,
+     "r": 1.4,
+     "bg": [
+      217,
+      58,
+      38
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "À Abomey · Willem Heerbaart, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s88",
+   "type": "video",
+   "src": "assets/a_royaumes.mp4",
+   "elements": []
+  },
+  {
+   "start": "s89",
+   "type": "doc",
+   "src": "assets/d_dah.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s89+0.4",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s89+0.4",
+     "text": "Bénin : un nom « neutre »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 72,
+     "r": -0.7,
+     "bg": [
+      27,
+      32,
+      54
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Wikipédia"
+    }
+   ]
+  },
+  {
+   "start": "s90",
+   "type": "doc",
+   "src": "assets/d_af_gloire_titre.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : Elikia M’Bokolo, AfricaMuseum"
+    }
+   ]
+  },
+  {
+   "start": "s90/w:nom-0.2",
+   "type": "doc",
+   "src": "assets/d_af_gloire.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s90/w:glorieux-0.3",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s90/w:glorieux-0.3",
+     "text": "« Le passé glorieux » de l’Afrique",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 72,
+     "r": -0.7,
+     "bg": [
+      27,
+      32,
+      54
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Elikia M’Bokolo, AfricaMuseum"
+    }
+   ]
+  },
+  {
+   "start": "s91",
+   "type": "photo",
+   "src": "assets/fond_encre.png",
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "sujet": "fond_s91",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s91+0.05",
+     "pos": [
+      360,
+      1090
+     ],
+     "hauteur": 360,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s91+0.1",
+     "pos": [
+      1600,
+      1060
+     ],
+     "hauteur": 310,
+     "phase": 1.3
+    },
+    {
+     "type": "tableau",
+     "at": "s91+0.05",
+     "kicker": "",
+     "title": "Où en est l’enquête ?",
+     "hauteur": 125,
+     "y": 320,
+     "taille": 58,
+     "premiere": 0.68,
+     "colonnes": [
+      "",
+      ""
+     ],
+     "lignes": [
+      {
+       "at": "s91/w:discours",
+       "cells": [
+        "Discours de Mathieu Kérékou, 1975",
+        "pas lu"
+       ]
+      },
+      {
+       "at": "s93",
+       "cells": [
+        "Un nom plus large",
+        "possible"
+       ]
+      },
+      {
+       "at": "s93+0.4",
+       "cells": [
+        "Un nom glorieux",
+        "possible"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s94",
+   "type": "photo",
+   "src": "assets/p_bronze2.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.4
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s95/w:lancien",
+     "text": "L’ANCIEN ROYAUME",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 150,
+     "r": -0.7,
+     "bg": [
+      217,
+      58,
+      38
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Plaque du royaume de Bénin · Met Museum, CC0"
+    }
+   ]
+  },
+  {
+   "start": "s97",
+   "type": "video",
+   "src": "assets/a_jeu2.mp4",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s97+0.1",
+     "pos": [
+      230,
+      1060
+     ],
+     "hauteur": 400,
+     "phase": 1.3
+    }
+   ]
+  },
+  {
+   "start": "s98",
+   "type": "video",
+   "src": "assets/a_benincity.mp4",
+   "elements": []
+  },
+  {
+   "start": "s100",
+   "type": "photo",
+   "src": "assets/p_bronze1.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s100/w:palais",
+     "text": "LE DÉCOR DU PALAIS",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 130,
+     "r": 0.7,
+     "bg": [
+      247,
+      241,
+      228
+     ],
+     "color": [
+      27,
+      32,
+      54
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Plaque du royaume de Bénin · Met Museum, CC0"
+    }
+   ]
+  },
+  {
+   "start": "s101",
+   "type": "doc",
+   "src": "assets/d_alj.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s101/w:soldats",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s101/w:soldats",
+     "text": "« Les objets ont été volés en 1897 »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 72,
+     "r": -0.7,
+     "bg": [
+      27,
+      32,
+      54
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Al Jazeera, 21 juin 2025"
+    }
+   ]
+  },
+  {
+   "start": "s102",
+   "type": "photo",
+   "src": "assets/p_boston.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Musée des Beaux-Arts, Boston · ArnoldReinhold, CC BY 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s103",
+   "type": "doc",
+   "src": "assets/d_nl.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s103/w:cent-0.2",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s103/w:cent-0.2",
+     "text": "119 bronzes rendus au Nigeria",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 72,
+     "r": -0.7,
+     "bg": [
+      27,
+      32,
+      54
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Gouvernement des Pays-Bas, 18 juin 2025"
+    }
+   ]
+  },
+  {
+   "start": "s104",
+   "type": "photo",
+   "src": "assets/p_bronze3.jpg",
+   "zoom": [
+    1.35,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.4
+    ],
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s104/w:voisin-0.3",
+     "text": "ET LE NOM ?",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 160,
+     "r": -0.7,
+     "bg": [
+      46,
+      63,
+      148
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Plaque du royaume de Bénin · Met Museum, CC0"
+    }
+   ]
+  },
+  {
+   "start": "s105",
+   "type": "video",
+   "src": "assets/a_decolle.mp4",
+   "elements": []
+  },
+  {
+   "start": "s111",
+   "type": "doc",
+   "src": "assets/d_mj_1893.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s111/w:colonie-0.4",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s111/w:colonie-0.4",
+     "text": "La « colonie du Bénin » : 10 mars 1893",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 72,
+     "r": -0.7,
+     "bg": [
+      27,
+      32,
+      54
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Digithèque MJP, université de Perpignan"
+    }
+   ]
+  },
+  {
+   "start": "s112",
+   "type": "video",
+   "src": "assets/a_ans82.mp4",
+   "elements": []
+  },
+  {
+   "start": "s113",
+   "type": "video",
+   "src": "assets/a_efface.mp4",
+   "elements": []
+  },
+  {
+   "start": "s114",
+   "type": "doc",
+   "src": "assets/d_mj_vocable.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s115/w:sapplique",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s115/w:sapplique",
+     "text": "« Aux vastes territoires anglais »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 72,
+     "r": -0.7,
+     "bg": [
+      27,
+      32,
+      54
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : rapport du 22 juin 1894, Digithèque MJP"
+    }
+   ]
+  },
+  {
+   "start": "s115/w:territoires",
+   "type": "photo",
+   "src": "assets/p_carte_ang.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s116/w:Nigeria-0.2",
+     "text": "AUJOURD’HUI, LE NIGERIA",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 130,
+     "r": 0.7,
+     "bg": [
+      217,
+      58,
+      38
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Carte de J. Hansen, vers 1892 · BnF, domaine public"
+    }
+   ]
+  },
+  {
+   "start": "s117",
+   "type": "video",
+   "src": "assets/a_colle.mp4",
+   "elements": []
+  },
+  {
+   "start": "s117/w:éviter",
+   "type": "doc",
+   "src": "assets/d_mj_erreurs.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s117/w:erreurs",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s117/w:erreurs",
+     "text": "« Pour éviter des erreurs géographiques »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 72,
+     "r": -0.7,
+     "bg": [
+      27,
+      32,
+      54
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : rapport du 22 juin 1894, Digithèque MJP"
+    }
+   ]
+  },
+  {
+   "start": "s118",
+   "type": "video",
+   "src": "assets/a_avis.mp4",
+   "elements": []
+  },
+  {
+   "start": "s120",
+   "type": "doc",
+   "src": "assets/d_mj_conquete.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s120/w:souvenir-0.3",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s120/w:souvenir-0.3",
+     "text": "« Consacrer le souvenir de la conquête »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 72,
+     "r": -0.7,
+     "bg": [
+      27,
+      32,
+      54
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : rapport du 22 juin 1894, Digithèque MJP"
+    }
+   ]
+  },
+  {
+   "start": "s121",
+   "type": "photo",
+   "src": "assets/p_amazone.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s121+0.2",
+     "text": "DAHOMEY, 1894",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 150,
+     "r": 0.7,
+     "bg": [
+      27,
+      32,
+      54
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Place de l’Amazone, Cotonou · Jack Djossou, CC0"
+    }
+   ]
+  },
+  {
+   "start": "s122",
+   "type": "photo",
+   "src": "assets/fond_encre.png",
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "sujet": "fond_s122",
+   "elements": [
+    {
+     "type": "tableau",
+     "at": "s122+0.05",
+     "kicker": "",
+     "title": "Dahomey, un seul mot",
+     "hauteur": 190,
+     "y": 360,
+     "taille": 62,
+     "premiere": 0.4,
+     "colonnes": [
+      "",
+      ""
+     ],
+     "lignes": [
+      {
+       "at": "s122+0.1",
+       "cells": [
+        "À Paris, en 1894",
+        "« le souvenir de la conquête »"
+       ]
+      },
+      {
+       "at": "s122/w:trophée-0.3",
+       "cells": [
+        "Au Bénin, aujourd’hui",
+        "?"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Sources : rapport du 22 juin 1894, Digithèque MJP ; presidence.bj"
+    }
+   ]
+  },
+  {
+   "start": "s123",
+   "type": "doc",
+   "src": "assets/d_pres_titre.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : présidence du Bénin, presidence.bj"
+    }
+   ]
+  },
+  {
+   "start": "s123/w:Dahomey-0.3",
+   "type": "doc",
+   "src": "assets/d_pres.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s123/w:résistant-0.5",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s123/w:résistant-0.5",
+     "text": "« Le plus résistant à l’occupation »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 72,
+     "r": -0.7,
+     "bg": [
+      27,
+      32,
+      54
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : présidence du Bénin, presidence.bj"
+    }
+   ]
+  },
+  {
+   "start": "s124",
+   "type": "doc",
+   "src": "assets/d_trib_titre.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "source",
+     "text": "Source : La Nouvelle Tribune, 30 novembre 2022"
+    }
+   ]
+  },
+  {
+   "start": "s125",
+   "type": "doc",
+   "src": "assets/d_trib.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s125/w:retrouvé-0.1",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s125/w:retrouvé-0.1",
+     "text": "« Sa première dénomination, le Bénin »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 72,
+     "r": -0.7,
+     "bg": [
+      27,
+      32,
+      54
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : La Nouvelle Tribune, 30 novembre 2022"
+    }
+   ]
+  },
+  {
+   "start": "s126",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s126+0.05",
+     "pos": [
+      420,
+      1090
+     ],
+     "hauteur": 760,
+     "parle": true
+    },
+    {
+     "type": "papier",
+     "at": "s126/w:texte-0.1",
+     "text": "UN TEXTE DE 1975 ?",
+     "pos": [
+      1190,
+      420
+     ],
+     "size": 130,
+     "r": 0.7,
+     "bg": [
+      46,
+      63,
+      148
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "papier",
+     "at": "s126/w:confirme-0.2",
+     "text": "PAS TROUVÉ",
+     "pos": [
+      1190,
+      630
+     ],
+     "size": 150,
+     "r": -1.4,
+     "bg": [
+      217,
+      58,
+      38
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s127",
+   "type": "photo",
+   "src": "assets/p_bellin_roy.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.65,
+     0.4
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s127/w:français-0.2",
+     "text": "UN ROYAUME AFRICAIN",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 130,
+     "r": 1.4,
+     "bg": [
+      217,
+      58,
+      38
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Carte de Bellin, XVIIIe siècle · BnF, domaine public"
+    }
+   ]
+  },
+  {
+   "start": "s128",
+   "type": "video",
+   "src": "assets/a_golfe.mp4",
+   "elements": []
+  },
+  {
+   "start": "s130",
+   "type": "photo",
+   "src": "assets/p_bellin_golfe.jpg",
+   "zoom": [
+    1.0,
+    1.35
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.42
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s131/w:cartes-0.2",
+     "text": "DÉJÀ ÉCRIT, AU XVIIIe SIÈCLE",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 120,
+     "r": 0.7,
+     "bg": [
+      27,
+      32,
+      54
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Carte de Bellin, XVIIIe siècle · BnF, domaine public"
+    }
+   ]
+  },
+  {
+   "start": "s132",
+   "type": "video",
+   "src": "assets/a_mali.mp4",
+   "elements": []
+  },
+  {
+   "start": "s135",
+   "type": "video",
+   "src": "assets/a_federation.mp4",
+   "elements": []
+  },
+  {
+   "start": "s137",
+   "type": "doc",
+   "src": "assets/d_mali.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s137+0.2",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s137+0.2",
+     "text": "22 septembre 1960 : « République du Mali »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 72,
+     "r": -0.7,
+     "bg": [
+      27,
+      32,
+      54
+     ],
+     "color": [
+      247,
+      241,
+      228
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Source : Digithèque MJP"
+    }
+   ]
+  },
+  {
+   "start": "s138",
+   "type": "video",
+   "src": "assets/a_reponse.mp4",
+   "elements": []
+  },
+  {
+   "start": "s141",
+   "type": "video",
+   "src": "assets/a_qualites.mp4",
+   "elements": []
+  },
+  {
+   "start": "s142",
+   "type": "video",
+   "src": "assets/a_devenir.mp4",
+   "elements": []
+  },
+  {
+   "start": "s145",
+   "type": "video",
+   "src": "assets/a_cheztoi.mp4",
+   "elements": []
+  }
+ ]
+}
