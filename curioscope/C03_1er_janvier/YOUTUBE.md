@@ -1,6 +1,7 @@
 # CurioScope C03 : mercredi 30 décembre 2026, 17 h
 
-**Titre** : Pourquoi l'année ne commençait pas le 1er janvier ?
+**Titre** : Sur sa tombe, il meurt 3 mois avant d'être né : pourquoi ?
+(changé le 31 décembre 2026 ; avant : « Pourquoi l'année ne commençait pas le 1er janvier ? »)
 
 **Description**
 Une pierre tombale anglaise raconte une histoire impossible : un petit garçon né le 13 mai 1683… et mort le 19 février de la même année. Aucune erreur sur la pierre ! La clé du mystère : pendant longtemps, l'année ne commençait pas le 1er janvier.

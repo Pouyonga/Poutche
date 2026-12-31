@@ -1,6 +1,7 @@
 # CurioScope C04 : samedi 2 janvier 2027, 17 h
 
-**Titre** : Café ou thé : lequel est le meilleur pour ta santé ?
+**Titre** : Ce roi aurait testé le café sur deux jumeaux : qui meurt en premier ?
+(changé le 31 décembre 2026 ; avant : « Café ou thé : lequel est le meilleur pour ta santé ? »)
 
 **Description**
 Un roi de Suède aurait voulu prouver que le café était un poison… en l'essayant sur deux jumeaux condamnés à mort : l'un au café, l'autre au thé. Lequel est mort le premier ? Et surtout, que disent les vraies études d'aujourd'hui ?

@@ -1,6 +1,7 @@
 # CurioScope C05 : mercredi 6 janvier 2027, 17 h
 
-**Titre** : Pourquoi la Chine n'a qu'une seule heure ?
+**Titre** : 9 h du matin et il fait encore nuit : pourquoi la Chine n'a qu'une heure ?
+(changé le 31 décembre 2026 ; avant : « Pourquoi la Chine n'a qu'une seule heure ? »)
 
 **Description**
 Il est 9 heures du matin et il fait encore nuit… Bienvenue à Kachgar, tout à l'ouest de la Chine ! Le pays est assez large pour cinq fuseaux horaires, mais il n'en a qu'un seul : l'heure de Pékin. Pourquoi ? Et pourquoi ta montre, en France, te joue-t-elle un tour elle aussi ?
@@ -38,4 +39,4 @@ Une nouvelle question chaque mercredi et chaque samedi à 17 h.
 
 **Commentaire épinglé** : Tu préfères quoi : te lever avec le soleil, ou avoir la même heure que tout le monde ?
 
-**Miniature** : miniature/miniature_v2.jpg (27 décembre 2026, sans visage, style « La pièce manquante »). L'ancienne reste dans miniature/miniature.jpg.
+**Miniature** : miniature/miniature_v3.jpg (31 décembre 2026 : nuit à l'ouest, jour à l'est, « 9H » partout, « MÊME PAYS » ; code : miniature/v3.js). « IL EN FAUT 5 » (v2) n'était pas clair.
