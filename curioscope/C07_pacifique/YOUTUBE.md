@@ -1,6 +1,9 @@
 # CurioScope C07 : mercredi 13 janvier 2027, 17 h
 
-**Titre** : Pourquoi les avions ne survolent pas le Pacifique ?
+**Titre** : Pourquoi presque aucun avion ne survole le Pacifique Sud ?
+(changé le 31 décembre 2026 ; avant : « Pourquoi les avions ne survolent pas le Pacifique ? », contredit par la vidéo)
+
+**Miniature** : miniature/miniature_v2.jpg (« ET ICI ? », image satellite NASA Blue Marble, domaine public ; code : miniature/globe.py puis pac.js). « INTERDIT ? » (v1) lançait une fausse piste.
 
 **Description**
 17 mars 2003 : au-dessus du Pacifique, un avion de ligne perd un de ses deux moteurs. L'aéroport le plus proche est à plus de trois heures de vol. Voilà pourquoi tout le monde répète que les avions évitent cet océan… Sauf que c'est presque entièrement faux !
