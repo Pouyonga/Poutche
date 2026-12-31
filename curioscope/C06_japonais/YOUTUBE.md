@@ -1,6 +1,7 @@
 # CurioScope C06 : samedi 9 janvier 2027, 17 h
 
-**Titre** : Pourquoi les Japonais ne grossissent pas ?
+**Titre** : Les Japonais restent minces. Qu'est-il arrivé à cette île ?
+(changé le 31 décembre 2026 ; avant : « Pourquoi les Japonais ne grossissent pas ? »)
 
 **Description**
 Un journaliste visite une école de Tokyo : pas un seul enfant en surpoids. Aucun ! Au Japon, environ un adulte sur vingt est obèse, contre plus de quatre sur dix aux États-Unis. Pourtant, les Japonais adorent les nouilles, les fritures, et ils ont des McDonald's partout…
