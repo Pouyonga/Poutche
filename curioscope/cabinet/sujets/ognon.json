@@ -1,0 +1,49 @@
+{
+ "cle": "ognon",
+ "certitude": "dossier de départ, 31 décembre 2026 ; notes du cabinet = jugement",
+ "titre": "Ces fautes d'orthographe qui n'en sont plus depuis 1990",
+ "date": "mer. 31 mars",
+ "notes": {
+  "faits": 88,
+  "clic": 72,
+  "demande": 72
+ },
+ "total": 77,
+ "reponse": "L'orthographe n'a jamais été fixe. Le dictionnaire de l'Académie écrivait « ognon » en 1798 et a toujours écrit « nénufar », sauf dans l'édition de 1932-1935. En 1990, des rectifications ont recommandé ces formes ; les deux restent admises.",
+ "sources": [
+  {
+   "nom": "Journal officiel, 6 décembre 1990 (lu) : « ognon (au lieu de oignon) », note sur nénufar, comparaison avec 1835",
+   "url": "https://academie-francaise.fr/sites/academie-francaise.fr/files/rectifications.pdf"
+  },
+  {
+   "nom": "Académie française, réponse sur « oignon » (lu) : 1718-1762 oignon, 1798 ognon, 1835 et 1878 les deux, 1935 oignon",
+   "url": "https://dictionnaire-academie.fr/article/QR_0045"
+  },
+  {
+   "nom": "Académie française, position sur les rectifications (lu)",
+   "url": "https://dictionnaire-academie.fr/article/QDL073"
+  },
+  {
+   "nom": "Ministère de la Culture, Langues et cité n° 7, 2006 (lu en partie)",
+   "url": "https://www.culture.gouv.fr/content/download/93529/file/lc_7_nouvelle_orthographe_def.pdf"
+  },
+  {
+   "nom": "wordhistories.net (lu) : le i qui « mouille » le g ; rognon s'écrivait roignon",
+   "url": "https://wordhistories.net/2019/06/16/oignon-ognon/"
+  },
+  {
+   "nom": "Bulletin officiel du 3 mai 2012 (PAS lu, page refusée)",
+   "url": "https://www.education.gouv.fr/bo/12/Hebdo18/MENE1200155C.htm"
+  }
+ ],
+ "concurrence": [
+  "Cousins de Langue, lettres muettes : 21 717 vues en 2 jours, 69 abonnés : https://youtu.be/t6aDD45e8sQ",
+  "échecs : Le Racinologue 37 vues ; Sandrine Escoffier 171 ; Français avec Madame 151"
+ ],
+ "a_verifier": [
+  "Bulletin officiel de 2012 : lire la phrase exacte sur les deux graphies avant de la citer.",
+  "Pages numérisées du dictionnaire de 1798 (ognon) et de l'édition 1932-1935 (nénuphar) : ce sont les deux images clés.",
+  "Programmes scolaires en vigueur en 2027.",
+  "Pourquoi « nénuphar » a pris un ph vers 1935 : cause à sourcer, sinon ne pas l'expliquer."
+ ]
+}

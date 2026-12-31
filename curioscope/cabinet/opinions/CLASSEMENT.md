@@ -1,7 +1,7 @@
 # Opinions impopulaires, mais prouvées : classement du cabinet (31 décembre 2026)
 Notes sur 100 = jugements de trois experts simulés, pas des chances de réussite. Moyenne simple faits / clic / demande. Détails : faits.md, clic.md, demande.md.
 Le nombre de commentaires des vidéos concurrentes n'a pas pu être relevé : le potentiel de débat est jugé, pas mesuré.
-Règle : pas d'étiquette « opinion impopulaire » dans le titre ; deux ou trois sujets au plus avant le bilan de la chocolatine (17 mars). Aucune date n'est décidée.
+Règle : pas d'étiquette « opinion impopulaire » dans le titre ; deux ou trois sujets au plus avant le bilan de la chocolatine (17 mars). Les quatre sujets « à garder » sont validés par le créateur (31 décembre). Ognon : mercredi 31 mars 2027 ; les trois autres sans date.
 
 ## À garder
 | Rang | Sujet | Faits | Clic | Demande | Moyenne | Titre de travail |

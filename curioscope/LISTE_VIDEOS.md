@@ -23,10 +23,20 @@ Notes : contrôle des faits / envie de cliquer, sur 100. Ce sont des avis de rel
 | 25 | Sam 13 mars | Pourquoi Nice est devenue française ? | nice | 68 après contrôle | à faire |
 | 26 | Mer 17 mars | Pourquoi le Sud-Ouest dit chocolatine, et pas le reste de la France ? | chocolatine | 78 / 74 (avis de départ, pas encore relu par le cabinet) | à faire ; essai « opinion impopulaire, mais prouvée » (accord du créateur, 30 décembre) |
 | 27 | Sam 20 mars | Guinée, Cameroun, Gabon : d'où viennent vraiment ces noms ? | guinee | 70 au premier contrôle | à faire ; version longue de la vidéo de 2025 |
-| 28 à 30 | 24, 27, 31 mars | choisies selon les résultats de l'ONU et des Japonais | à créer entre le 17 et le 21 janvier | | ouvertes |
+| 28 et 29 | 24 et 27 mars | choisies selon les résultats de l'ONU et des Japonais | à créer entre le 17 et le 21 janvier | | ouvertes |
+| 30 | Mer 31 mars | Ces fautes d'orthographe qui n'en sont plus depuis 1990 (« ognon », « nénufar ») | ognon | 88 / 72, demande 72 (cabinet, 31 décembre) | à faire ; validée par le créateur |
 
 « Provisoire » : note trop basse pour s'engager. Un meilleur sujet, ou la suite d'une vidéo qui marche, prend la place.
 
+## Sujets validés par le créateur, sans date (31 décembre)
+Série « opinion impopulaire, mais prouvée ». Dates à choisir après les chiffres de la chocolatine et d'ognon. Détail : `cabinet/opinions/CLASSEMENT.md`. Ne jamais mettre « opinion impopulaire » dans un titre.
+| Sujet | Titre de travail | Faits / clic / demande | Condition |
+|---|---|---|---|
+| Pourboire | Pourboire : pourquoi la France n'a pas suivi l'Amérique ? | 90 / 72 / 68 | comparer la France et les États-Unis ; conseil : début de l'été |
+| Accent | Tu crois ne pas avoir d'accent ? Écoute bien | 72 / 71 / 70 | parler à tous, pas des Parisiens seulement ; droits du son de 1912 à vérifier |
+| Baguette | Pourquoi la baguette est plus jeune que tu crois ? | 80 / 55 / 76 | trouver deux vrais camps ; croissant en chapitre ; conseil : mai |
+
+## Sujets écartés ou en réserve
 Écartés par le labo : Sydney-Londres et Paris-Tahiti (le chiffre principal était mal lu), la vapeur de New York (59 / 58, aucune petite chaîne n'a réussi), les noms philippins (64 / 60 ; à reprendre seulement autour de la ville d'Oas et de la lettre R).
 
 Mis en réserve le 27 décembre : les indicatifs +33 et +221 (62).

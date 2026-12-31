@@ -451,10 +451,10 @@ Dis-moi honnêtement les trois points les plus faibles. Mets à jour la ligne de
 J'autorise plusieurs agents en parallèle (Workflow). Ne me pose une question que si tu es bloqué.
 ````
 
-## 28 à 30 · 24, 27 et 31 mars · Vidéos libres, choisies avec tes résultats (à lancer entre le 17 et le 21 janvier, avec tes chiffres)
+## 28 et 29 · 24 et 27 mars · Vidéos libres, choisies avec tes résultats (à lancer entre le 17 et le 21 janvier, avec tes chiffres)
 
 ````
-Choisis avec moi, puis fais la prochaine vidéo CurioScope libre (numéros 28, 29 et 30, pour les 24, 27 et 31 mars 2027 à 17 h ; prends la première date encore vide). Je te joins mes captures ou mes fichiers de YouTube Studio. S'il en manque, demande-les d'abord : vues, clics (CTR), durée regardée et courbe de rétention de chaque vidéo publiée depuis le 26 décembre 2026.
+Choisis avec moi, puis fais la prochaine vidéo CurioScope libre (numéros 28 et 29, pour les 24 et 27 mars 2027 à 17 h ; prends la première date encore vide). Je te joins mes captures ou mes fichiers de YouTube Studio. S'il en manque, demande-les d'abord : vues, clics (CTR), durée regardée et courbe de rétention de chaque vidéo publiée depuis le 26 décembre 2026.
 
 # 1. RÉCUPÉRER LE TRAVAIL
 git fetch origin claude/wonderful-noether-2nst07 && git merge --no-edit FETCH_HEAD
@@ -477,7 +477,7 @@ Modèle de fabrication : curioscope/C21_madagascar/. En cas de désaccord : ce p
 Donne-moi ta recommandation, puis ARRÊTE-TOI et attends mon choix.
 
 # 4. LE DOSSIER, APRÈS MON CHOIX
-Crée curioscope/cabinet/sujets/<sujet>.json et le dossier curioscope/C28_<sujet>/ (ou C29_, C30_). Écris avant tout le reste : la phrase que le spectateur doit retenir, l'ouverture seconde par seconde, une seule promesse, un jeu, un moment fort, les pièges, une voix humaine à demander, trois idées de miniature. Tout doit être différent des deux vidéos précédentes.
+Crée curioscope/cabinet/sujets/<sujet>.json et le dossier curioscope/C28_<sujet>/ (ou C29_). Écris avant tout le reste : la phrase que le spectateur doit retenir, l'ouverture seconde par seconde, une seule promesse, un jeu, un moment fort, les pièges, une voix humaine à demander, trois idées de miniature. Tout doit être différent des deux vidéos précédentes.
 
 # 5. L'OUVERTURE (45 secondes, 115 à 125 mots)
 0 à 3 s : l'anomalie, comprise sans le son. 3 à 8 s : la preuve entourée. 8 à 12 s : la question du titre. 12 à 18 s : ce que tout le monde croit. 18 à 25 s : le fait qui le casse. 25 à 30 s : une seule promesse. 30 à 45 s : un geste ou un jeu, et une première petite réponse.
@@ -509,6 +509,101 @@ AVANT LA VOIX, cinq relecteurs séparés :
 2. Rétention : il note chaque promesse et sa seconde de paiement, puis retire chaque bloc dont l'absence ne gêne pas. La vraie réponse arrive après 70 %.
 3. Un Français qui ne connaît rien au sujet : à quelle seconde part-il, et pourquoi ?
 4. Une personne du pays ou du métier dont on parle : respect, mots justes, clichés. Dis-moi que ce relecteur est simulé.
+5. Direction artistique : qu'est-ce qui fait IA ici ?
+Corrige tout ce qui est « bloquant » ou « important », puis fais relire.
+Vérifie le solde ElevenLabs avant la voix : voix « Victoire », une seule prise. Teste d'abord les mots étrangers.
+AVANT DE LIVRER : fabrique/controle.py doit passer. Un relecteur neuf regarde des images de toute la vidéo et vérifie textes, sous-titres, chapitres, crédits et son.
+
+# 10. LIVRER
+Dans le chat et dans le Kit CurioScope : vidéo MP4, une miniature avec sa note, un seul titre, description avec chapitres, sources, limites et crédits, tags, sous-titres .srt, commentaire à épingler, date et heure.
+Dis-moi honnêtement les trois points les plus faibles. Mets à jour la ligne de cette vidéo dans LISTE_VIDEOS.md, puis commit et push.
+
+J'autorise plusieurs agents en parallèle (Workflow). Ne me pose une question que si tu es bloqué.
+````
+
+## 30 · Mer 31 mars · Ces fautes d'orthographe qui n'en sont plus depuis 1990 (à lancer)
+
+````
+Fais la vidéo CurioScope numéro 30 : « Ces fautes d'orthographe qui n'en sont plus depuis 1990 », pour le mercredi 31 mars 2027 à 17 h. Je veux un travail d'experts, de l'idée à la miniature et à la rétention.
+Deuxième essai « opinion impopulaire, mais prouvée ». L'opinion : écrire « ognon » n'est pas une faute. Avant de fabriquer, regarde les chiffres de la chocolatine (17 mars) s'ils existent déjà, et dis-moi en trois lignes ce qu'ils changent. Le mot « ognon » n'attire personne dans un titre : le garder pour la miniature et la preuve.
+
+# 1. RÉCUPÉRER LE TRAVAIL
+git fetch origin claude/wonderful-noether-2nst07 && git merge --no-edit FETCH_HEAD
+Regarde aussi, sans les fusionner, les branches origin/claude/* qui contiennent un dossier curioscope/C22_ à C30_ (git ls-tree) : ce sont les vidéos faites depuis.
+Lis en entier curioscope/PROMPT_VIDEO.md et suis ses 7 étapes. Lis aussi curioscope/cabinet/rapports/labo_faits.md, labo_clic.md, v2_retention.md et v2_miniatures.md, et les corrections de curioscope/LISTE_VIDEOS.md.
+Modèle de fabrication : curioscope/C21_madagascar/. En cas de désaccord : ce prompt, puis LISTE_VIDEOS.md, puis le dossier du sujet.
+Dossier du sujet : curioscope/cabinet/sujets/ognon.json. Dossier à créer : curioscope/C30_ognon/.
+
+# 2. LE BUT
+Le spectateur doit finir en se disant : « Mes arrière-arrière-grands-parents pouvaient écrire ognon, et c'est nous qui avons oublié. »
+C'est une enquête sur une règle qui change, pas une leçon de grammaire ni un procès des profs.
+Public : tous ceux qui ont eu une dictée, en France et en Afrique francophone. Ne jamais se moquer de ceux qui font des fautes, ni de ceux qui y tiennent.
+
+# 3. L'OUVERTURE (45 secondes, 115 à 125 mots)
+- 0 à 3 s : une vraie feuille, le mot « ognon », un stylo rouge qui s'approche. « Faute ? »
+- 3 à 9 s : la preuve entourée : le Journal officiel du 6 décembre 1990, « ognon (au lieu de oignon) ».
+- 9 à 13 s : la question : comment une faute peut-elle cesser d'en être une ?
+- 13 à 19 s : ce qu'on croit : on a simplifié la langue parce que plus personne ne sait écrire.
+- 19 à 26 s : ce qui casse l'idée : en 1798, le dictionnaire de l'Académie écrivait déjà « ognon ».
+- 26 à 30 s : une seule promesse : « Et pour nénufar, c'est encore pire : l'intrus, c'est le ph. »
+- 30 à 45 s : le jeu : cinq mots écrits, tu mets le stylo rouge ou tu passes. Garde ton score.
+Interdit dans cette partie : biographie, cours d'histoire, présentation de Lou et Globi.
+
+# 4. LE CHEMIN DE L'ENQUÊTE (améliore-le, mais garde la vraie réponse après 70 %)
+1. À quoi sert ce i qu'on ne prononce pas ? Il « mouillait » le g. Montaigne et montagne, roignon et rognon : les autres l'ont perdu, l'oignon l'a gardé.
+2. Le va-et-vient d'un seul mot, édition par édition : oignon, ognon en 1798, les deux en 1835 et 1878, oignon en 1935.
+3. Changement de forme : 1835, quand « j'avois » est devenu « j'avais ». Chateaubriand approuve, mais continue d'écrire comme avant.
+4. 1990 : ce que le texte change vraiment, et ce qu'il ne change pas. Rien n'est obligatoire, les deux formes restent admises.
+5. Le camp d'en face, dit honnêtement : un recruteur ou un lecteur verra quand même une faute ; une langue écrite est aussi un héritage.
+6. Après 70 %, la vraie réponse avec nénufar : l'Académie l'a toujours écrit avec un f, sauf dans son édition de 1932-1935. L'orthographe est une décision, et on peut la reprendre.
+7. Retour au score du jeu, puis à la feuille : le stylo rouge repart sans rien barrer. « Et toi, tu l'écris comment ? »
+MOMENT FORT : Le i d'oignon tombe, revient, retombe au fil des vraies pages de dictionnaires qui se tournent, avec l'année qui change.
+
+# 5. LES FAITS
+Relus à la source le 31 décembre 2026 :
+- Journal officiel, documents administratifs, 6 décembre 1990 : « ognon (au lieu de oignon) », « nénufar (au lieu de nénuphar) ». Note du même texte : « L'Académie a toujours écrit nénufar, sauf dans la huitième édition (1932-1935). »
+- Même document, présentation de Maurice Druon : l'orthographe actuelle « doit rester admise » ; comparaison avec 1835 et anecdote de Chateaubriand.
+- Académie française, courrier des internautes : oignon de 1718 à 1762, ognon en 1798, les deux en 1835 et 1878, oignon en 1935, ognon accepté aujourd'hui.
+- Académie française : une recommandation, sans caractère impératif.
+Pièges à corriger avant la voix :
+- Ne jamais dire que « oignon » est devenu faux, ni que la nouvelle orthographe est obligatoire.
+- Le Bulletin officiel du 3 mai 2012 dirait qu'on ne peut sanctionner aucune des deux formes : page refusée, PAS lue. À ouvrir avant de le dire. Vérifier aussi les programmes en vigueur.
+- « 1835 : les deux formes » : oignon y est l'entrée, avec « quelques-uns écrivent ognon ». Le montrer tel quel.
+- Ne pas expliquer pourquoi le ph de nénuphar est arrivé sans une vraie source.
+- « L'orthographe difficile est un choix pour trier les gens » : non vérifié, à laisser de côté.
+- Tous les mots du jeu doivent être dans le texte de 1990 (exemples lus : charriot, combattivité, évènement, relai, imbécilité).
+- Aucun ministre ni parti d'aujourd'hui : la polémique de 2016 en une phrase, pas plus.
+
+# 6. LA VOIX HUMAINE (à demander AVANT la voix off)
+- Commence par me donner un message WhatsApp court : une personne raconte en une phrase le mot sur lequel elle fait toujours la faute. Avec son accord écrit pour YouTube.
+- Continue le travail en attendant et laisse la place prête. Sans réponse au moment du rendu, livre sans.
+- Un enregistrement trouvé en ligne n'entre dans le montage que si sa licence le permet. Attention à CC BY-SA : l'associer à une vidéo peut obliger à partager toute la vidéo sous cette licence.
+
+# 7. LA MINIATURE (autant de soin que la vidéo)
+Pistes à départager, ou à battre :
+A. Un vrai oignon coupé en deux, énorme, barré d'un trait de stylo rouge, avec « SANS I ».
+B. Une vraie copie d'écolier, le mot « ognon » entouré, avec « JUSTE ».
+C. Un vrai nénuphar et une étiquette « NÉNUFAR » plantée dedans, sans autre mot.
+- Au moins 6 idées, 3 maquettes. Une seule chose énorme, 0 à 3 mots, fond simple, coin bas droit libre pour la durée.
+- Vraie photo libre de droits et créditée de préférence. Dessin permis s'il ne fait pas IA et donne envie de cliquer. Jamais d'image générée, jamais de visage.
+- Police curioscope/polices/Bricolage-800-etroit.ttf, jamais Anton.
+- Différente des dernières (curioscope/cabinet/miniatures_recentes/, plus celles des vidéos faites depuis) : pas deux réveils (20), pas un grand mot blanc suivi de « ? » sur ciel bleu (21).
+- Jugée à 168 pixels de large, à côté des trois précédentes et de vraies concurrentes, par un agent qui ne l'a pas fabriquée. Donne-moi SA note, pas la tienne. Sous 9/10, recommence, 3 tours au plus ; ensuite, livre la meilleure et dis ce qui manque.
+
+# 8. IMAGES, SON, RYTHME
+- 8 à 9 minutes, sans remplissage. Repère : 3 minutes regardées par vue engagée.
+- Au moins 20 % du temps sur de vraies preuves : captures des vrais documents, phrase entourée, lisible au téléphone.
+- Une image 2 fois au plus, un changement de forme toutes les 60 à 90 secondes, 6 clips d'illustration au plus, aucun plan vague.
+- Ouverture, jeu, couleurs et moment fort différents des deux vidéos précédentes.
+- Lou et Globi agissent dans les jeux, sans se présenter. Bruitages rares, musiques existantes seulement.
+- Bannis : « ce n'est pas tout », « tu ne vas pas y croire », « plongeons dans », « trois suspects », les rafales de phrases de deux mots, l'annonce de la vidéo suivante.
+
+# 9. LES CONTRÔLES
+AVANT LA VOIX, cinq relecteurs séparés :
+1. Faits : il rouvre chaque source. Un fait clé sans deux sources sérieuses sort de la vidéo.
+2. Rétention : il note chaque promesse et sa seconde de paiement, puis retire chaque bloc dont l'absence ne gêne pas. La vraie réponse arrive après 70 %.
+3. Un Français qui ne connaît rien au sujet : à quelle seconde part-il, et pourquoi ?
+4. Une professeure de français exigeante, attachée à l'orthographe : exactitude, respect, nuance. Dis-moi que ce relecteur est simulé.
 5. Direction artistique : qu'est-ce qui fait IA ici ?
 Corrige tout ce qui est « bloquant » ou « important », puis fais relire.
 Vérifie le solde ElevenLabs avant la voix : voix « Victoire », une seule prise. Teste d'abord les mots étrangers.

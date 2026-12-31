@@ -240,6 +240,46 @@ Pièges à corriger avant la voix :
  mini="""A. Une vraie crevette énorme sur fond uni, avec « UN PAYS ? » ou « C'EST UN PAYS ».
 B. La crevette posée sur une vraie carte ancienne, le mot CAMEROUN à demi caché.
 C. Un vrai vieux manteau à capuche dont la forme répond à celle de la côte."""),
+
+dict(n=30, date="Mer 31 mars", jour="mercredi 31 mars 2027", cle="ognon", dossier="C30_ognon", etat="à lancer",
+ titre="Ces fautes d'orthographe qui n'en sont plus depuis 1990",
+ note="""Deuxième essai « opinion impopulaire, mais prouvée ». L'opinion : écrire « ognon » n'est pas une faute. Avant de fabriquer, regarde les chiffres de la chocolatine (17 mars) s'ils existent déjà, et dis-moi en trois lignes ce qu'ils changent. Le mot « ognon » n'attire personne dans un titre : le garder pour la miniature et la preuve.""",
+ but="""Le spectateur doit finir en se disant : « Mes arrière-arrière-grands-parents pouvaient écrire ognon, et c'est nous qui avons oublié. »
+C'est une enquête sur une règle qui change, pas une leçon de grammaire ni un procès des profs.
+Public : tous ceux qui ont eu une dictée, en France et en Afrique francophone. Ne jamais se moquer de ceux qui font des fautes, ni de ceux qui y tiennent.""",
+ ouv="""- 0 à 3 s : une vraie feuille, le mot « ognon », un stylo rouge qui s'approche. « Faute ? »
+- 3 à 9 s : la preuve entourée : le Journal officiel du 6 décembre 1990, « ognon (au lieu de oignon) ».
+- 9 à 13 s : la question : comment une faute peut-elle cesser d'en être une ?
+- 13 à 19 s : ce qu'on croit : on a simplifié la langue parce que plus personne ne sait écrire.
+- 19 à 26 s : ce qui casse l'idée : en 1798, le dictionnaire de l'Académie écrivait déjà « ognon ».
+- 26 à 30 s : une seule promesse : « Et pour nénufar, c'est encore pire : l'intrus, c'est le ph. »
+- 30 à 45 s : le jeu : cinq mots écrits, tu mets le stylo rouge ou tu passes. Garde ton score.""",
+ plan="""1. À quoi sert ce i qu'on ne prononce pas ? Il « mouillait » le g. Montaigne et montagne, roignon et rognon : les autres l'ont perdu, l'oignon l'a gardé.
+2. Le va-et-vient d'un seul mot, édition par édition : oignon, ognon en 1798, les deux en 1835 et 1878, oignon en 1935.
+3. Changement de forme : 1835, quand « j'avois » est devenu « j'avais ». Chateaubriand approuve, mais continue d'écrire comme avant.
+4. 1990 : ce que le texte change vraiment, et ce qu'il ne change pas. Rien n'est obligatoire, les deux formes restent admises.
+5. Le camp d'en face, dit honnêtement : un recruteur ou un lecteur verra quand même une faute ; une langue écrite est aussi un héritage.
+6. Après 70 %, la vraie réponse avec nénufar : l'Académie l'a toujours écrit avec un f, sauf dans son édition de 1932-1935. L'orthographe est une décision, et on peut la reprendre.
+7. Retour au score du jeu, puis à la feuille : le stylo rouge repart sans rien barrer. « Et toi, tu l'écris comment ? »""",
+ fort="Le i d'oignon tombe, revient, retombe au fil des vraies pages de dictionnaires qui se tournent, avec l'année qui change.",
+ faits="""Relus à la source le 31 décembre 2026 :
+- Journal officiel, documents administratifs, 6 décembre 1990 : « ognon (au lieu de oignon) », « nénufar (au lieu de nénuphar) ». Note du même texte : « L'Académie a toujours écrit nénufar, sauf dans la huitième édition (1932-1935). »
+- Même document, présentation de Maurice Druon : l'orthographe actuelle « doit rester admise » ; comparaison avec 1835 et anecdote de Chateaubriand.
+- Académie française, courrier des internautes : oignon de 1718 à 1762, ognon en 1798, les deux en 1835 et 1878, oignon en 1935, ognon accepté aujourd'hui.
+- Académie française : une recommandation, sans caractère impératif.
+Pièges à corriger avant la voix :
+- Ne jamais dire que « oignon » est devenu faux, ni que la nouvelle orthographe est obligatoire.
+- Le Bulletin officiel du 3 mai 2012 dirait qu'on ne peut sanctionner aucune des deux formes : page refusée, PAS lue. À ouvrir avant de le dire. Vérifier aussi les programmes en vigueur.
+- « 1835 : les deux formes » : oignon y est l'entrée, avec « quelques-uns écrivent ognon ». Le montrer tel quel.
+- Ne pas expliquer pourquoi le ph de nénuphar est arrivé sans une vraie source.
+- « L'orthographe difficile est un choix pour trier les gens » : non vérifié, à laisser de côté.
+- Tous les mots du jeu doivent être dans le texte de 1990 (exemples lus : charriot, combattivité, évènement, relai, imbécilité).
+- Aucun ministre ni parti d'aujourd'hui : la polémique de 2016 en une phrase, pas plus.""",
+ qui="une personne raconte en une phrase le mot sur lequel elle fait toujours la faute.",
+ regard="Une professeure de français exigeante, attachée à l'orthographe : exactitude, respect, nuance.",
+ mini="""A. Un vrai oignon coupé en deux, énorme, barré d'un trait de stylo rouge, avec « SANS I ».
+B. Une vraie copie d'écolier, le mot « ognon » entouré, avec « JUSTE ».
+C. Un vrai nénuphar et une étiquette « NÉNUFAR » plantée dedans, sans autre mot."""),
 ]
 
 def complet(v):
@@ -331,8 +371,10 @@ QUAND = "entre le 17 et le 21 janvier, avec tes chiffres"
 out = [dict(n=22, date="Mer 3 mars", titre="Date libre : la suite de ta meilleure vidéo", etat="à lancer " + QUAND + ", ou vers le 20 février",
             prompt=libre("la vidéo CurioScope numéro 22, pour le mercredi 3 mars 2027 à 17 h", SEC, "curioscope/C22_<sujet>/"))]
 out += [dict(n=v['n'], date=v['date'], titre=v['titre'], etat=v['etat'], prompt=complet(v)) for v in V]
-out.append(dict(n="28 à 30", date="24, 27 et 31 mars", titre="Vidéos libres, choisies avec tes résultats", etat="à lancer " + QUAND,
-            prompt=libre("la prochaine vidéo CurioScope libre (numéros 28, 29 et 30, pour les 24, 27 et 31 mars 2027 à 17 h ; prends la première date encore vide)", "", "curioscope/C28_<sujet>/ (ou C29_, C30_)")))
+fin = [out.pop()]  # le 30 passe après les vidéos libres 28 et 29
+out.append(dict(n="28 et 29", date="24 et 27 mars", titre="Vidéos libres, choisies avec tes résultats", etat="à lancer " + QUAND,
+            prompt=libre("la prochaine vidéo CurioScope libre (numéros 28 et 29, pour les 24 et 27 mars 2027 à 17 h ; prends la première date encore vide)", "", "curioscope/C28_<sujet>/ (ou C29_)")))
+out += fin
 out = [o for o in out if o['n'] not in FAIT]
 if __name__ == "__main__":
     import os; os.chdir(os.path.dirname(os.path.abspath(__file__)))
