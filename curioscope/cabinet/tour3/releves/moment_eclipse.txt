@@ -1,0 +1,12 @@
+Éclipse du 6 février 2027, calcul fait avec PyEphem le 1er janvier 2027 (heures UTC = heure d'Abidjan, Accra et Lomé ; +1 h à Cotonou et Lagos).
+Recoupé avec la ligne centrale de la NASA : https://eclipse.gsfc.nasa.gov/SEpath/SEpath2001/SE2027Feb06Apath.html
+Ville : maximum, hauteur du soleil, anneau
+Abidjan : 17:52, 7,6 degrés, anneau au plus 20 secondes, AU BORD DE LA BANDE (à ne pas promettre)
+Grand-Bassam : 17:52, 7,4 degrés, 17:51:00 à 17:53:40
+San Pedro : 17:52, pas d'anneau
+Accra : 17:52, 3,9 degrés, 17:49:50 à 17:55:00
+Lomé : 17:52, 2,3 degrés, 17:50:10 à 17:55:10
+Cotonou : 17:52, 1,1 degré, 17:50:00 à 17:55:10
+Lagos : 17:52, 0,2 degré, au ras de l'horizon
+Dakar, Bamako, Ouagadougou, Conakry : éclipse partielle
+Paris, Marseille : rien
