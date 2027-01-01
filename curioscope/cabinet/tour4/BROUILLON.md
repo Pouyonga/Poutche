@@ -1,4 +1,5 @@
 # Brouillon à attaquer (1er janvier 2027)
+> **Version de travail, remplacée** par `page.html` après les corrections de `contre_expert.md` (scores, simulations, ouvertures, titre de la Camargue).
 CurioScope tutoie dans ses vidéos ; cette page vouvoie le créateur. Calculs : `scores.py`, `releves/scores.csv`, `releves/simulations.csv`.
 
 ## 1. Réponse

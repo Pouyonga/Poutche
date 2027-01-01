@@ -4,8 +4,8 @@ import csv,re,math,random,statistics as S,collections as C
 L=lambda f:list(csv.DictReader(open('releves/'+f),delimiter='|'))
 t={r['id']:r['titre'] for r in L('videos_mesurees.csv')}; nom={r['cid']:r['chaine'] for r in L('echecs_chaines.csv')}
 V=[(r['formule'],r['cid'],int(r['vues']),int(float(r['jours'])),int(float(r['secondes'])),t[r['id']].lower()) for r in L('echecs_videos.csv')]
-lieu=r"franc(e|ais)|paris|marseille|lyon|toulouse|nice\b|nantes|montpellier|strasbourg|bordeaux|lille|rennes|reims|toulon|grenoble|dijon|angers|n[iî]mes|clermont|le havre|saint-[eé]tienne|brest|tours\b|limoges|amiens|metz|perpignan|besan[cç]on|orl[eé]ans|rouen|mulhouse|caen|nancy|bretagne|breton|normand|corse|alsace|lorraine|auvergne|provence|occitanie|picardie|creuse|cantal|loz[eè]re|ard[eè]nn?|camargue|landes|jura|vosges|alpes|pyr[eé]n[eé]es|loire|gironde|savoie|ventoux|millau|calais|dunkerque|roubaix|m[eé]tro|tgv|rer\b|p[eé]riph|la d[eé]fense|versailles|cannes|avignon|biarritz|pau\b|guyane|r[eé]union|martinique|guadeloupe|mayotte|polyn[eé]sie|nouvelle-cal[eé]donie|hexagone|monaco|outre-mer"
-enq=r"coupable|menteur|ment\b|qui (a|l'a|est)|assassin|meurtr|suspect|d[eé]tective|enqu[eê]te|[eé]nigme"
+lieu=r"fran[cç](e|ais)|paris|marseille|lyon|toulouse|nice\b|nantes|montpellier|strasbourg|bordeaux|lille|rennes|reims|toulon|grenoble|dijon|angers|n[iî]mes|clermont|le havre|saint-[eé]tienne|brest|tours\b|limoges|amiens|metz|perpignan|besan[cç]on|orl[eé]ans|rouen|mulhouse|caen|nancy|bretagne|breton|normand|corse|alsace|lorraine|auvergne|provence|occitanie|picardie|creuse|cantal|loz[eè]re|ard[eè]nn?|camargue|landes|jura|vosges|alpes|pyr[eé]n[eé]es|loire|gironde|savoie|ventoux|millau|calais|dunkerque|roubaix|m[eé]tro|tgv|rer\b|p[eé]riph|la d[eé]fense|versailles|cannes|avignon|biarritz|pau\b|guyane|r[eé]union|martinique|guadeloupe|mayotte|polyn[eé]sie|nouvelle-cal[eé]donie|hexagone|monaco|outre-mer"
+enq=r"coupable|menteur|\b(ment|mentent)\b|qui (a|l'a|est)|assassin|meurtr|suspect|d[eé]tective|enqu[eê]te|[eé]nigme"
 HORS={'Top Projets','Secret Africain Moderne'}           # Algérie, Côte d'Ivoire
 def g(cond,mini=3):
   d=C.defaultdict(list)
@@ -56,10 +56,10 @@ if __name__=='__main__':
     w.writerow([k,*[round(x,2) for x in s],F[k][5]]); print(f"{k:32}",*[round(x,2) if x<1 else round(x) for x in s],F[k][5])
   random.seed(1); w=csv.writer(open('releves/simulations.csv','w'),delimiter='|'); w.writerow('formule|cas|vues_15|heures_15|part_engagee'.split('|'))
   print()
-  for k in [k for s,k in R if not F[k][5]][:7]:
-    G=list(F[k][0].values()); T=[]
+  for k in [k for s,k in R if not F[k][5]][:9]:
+    G=[F[k][0][c] for c in sorted(F[k][0])]; T=[]
     for _ in range(20000):
       l=random.choice(G); T.append([random.choice(l)[2] for _ in range(15)])
     tot=sorted(map(sum,T)); z=[tot[int(len(tot)*p)] for p in(.1,.5,.9)]; m=minu(F[k][1])
-    for c,x,e in zip(('mauvais','moyen','bon'),z,(.24,.33,.41)): w.writerow([k,c,x,round(x*e*m/60),e])
-    print(k,[(x,round(x*e*m/60)) for x,e in zip(z,(.24,.33,.41))],'≥1 à 10k:',round(sum(max(a)>=10000 for a in T)/200),'% ; 3000h moyen:',round(sum(sum(a)*.33*m/60>=3000 for a in T)/200),'%','min/vue',round(m,1))
+    for c,x,e in zip(('mauvais','moyen','bon'),z,(.24,)*3): w.writerow([k,c,x,round(x*e*m/60),e])
+    print(k,[(x,round(x*e*m/60)) for x,e in zip(z,(.24,)*3)],'≥1 à 10k:',round(sum(max(a)>=10000 for a in T)/200),'% ; 3000h moyen:',round(sum(sum(a)*.24*m/60>=3000 for a in T)/200),'%','min/vue',round(m,1))
