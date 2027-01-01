@@ -1,0 +1,3 @@
+// temps de calcul d'une image, dessin et finition séparés
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch({args:['--allow-file-access-from-files','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']}),p=await b.newPage();await p.goto('file://'+__dirname+'/page.html');
+console.log(await p.evaluate(()=>{const r=[],f=finir;let d=0;finir=(...a)=>{const q=performance.now();toile.getContext('2d').getImageData(0,0,1,1);const q1=performance.now();const o=f(...a);d=[q1-q,0];return o};for(const t of[1,1.04,1.08,8,8.04,8.08]){const q=performance.now();rendre('jeu7',t,null);r.push([Math.round(performance.now()-q),Math.round(d[0])])}return JSON.stringify(r)}));await b.close()})()

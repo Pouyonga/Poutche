@@ -14,7 +14,7 @@ function wax(dans,cx,dem,nom,c,k=46){C.save();C.clip(dans);for(let j=0;j<26;j++)
 const pli=(d,l,w,a=.5,c='#1a0a18')=>{C.save();C.clip(d);C.globalAlpha=a;C.filter='blur(7px)';encre(l,w,c,{a:.3,b:.5});C.restore();C.save();C.globalAlpha=.75;tr(l,3.2,{a:.2,b:.6});C.restore()};
 function personnage(nom,t,o){const c=PERSOS[nom],d=o.tour,H=c.homme,re=Math.sin(t*1.6)*2;
  const X=(x,k=1)=>x*(x*d>0?1-.2*Math.abs(d):1+.03*Math.abs(d))+d*30*k,V=a=>a.map(q=>[X(q[0]),q[1],q[2]]);
- C.save();C.translate(0,re);corpsP(nom,c,t);C.restore();
+ C.save();C.translate(0,re);corpsCache(nom,c);C.restore();
  C.save();C.translate(0,200);C.rotate(o.tete||0);C.translate(0,-200+re*.6+(c.homme?44:nom==='afi'?40:34));
  if(nom==='afi'){ // chignon bas et cheveux derrière
   C.save();C.translate(-d*40,26);const ch1=P([[-d*96-62,-92],[-d*96-78,-130],[-d*96-60,-176],[-d*96-8,-196],[-d*96+44,-180],[-d*96+62,-134],[-d*96+40,-90]]);F(ch1,'#22141a');for(let i=0;i<5;i++)tr([[-d*96-66+i*13,-112-i*6],[-d*96-34+i*15,-160-i*4],[-d*96+22+i*8,-176+i*10]],2.6,{c:'#5a3a3c'});C.restore()}
@@ -104,7 +104,11 @@ function coiffe(nom,c,t,d,X,V,vis){
 function fondP(a,b){C.fillStyle=a;C.fillRect(0,0,W,H);C.save();C.filter='blur(60px)';C.fillStyle=b;C.beginPath();C.ellipse(W*.3,H*.35,800,520,0,0,TAU);C.fill();C.restore()}
 const REPOS={tour:0,tete:0,oeil:1,cli:0,regard:0,bas:0,souci:0,colere:0,bouche:0,sourire:0};
 const SP={...STYLES.crayon,trait:1,doux:1,encre:E1,post:'crayon2'};
-function fondScene(t,cx,z,fl,voile){z=Math.max(z,1.24);cx=cl(cx,960/z-70,1990-960/z);C.save();C.filter=`blur(${fl}px)`;C.translate(W/2,H/2);C.scale(z,z);C.translate(-cx,-Math.max(410,540/z-30));const s=S;S={...S,trait:.5};cour(t);S=s;C.restore();if(voile){C.fillStyle=voile;C.fillRect(0,0,W,H)}}
+// décor flou et vêtements : dessinés une seule fois, puis gardés en mémoire
+const CACHE={};
+function garde(cle,w,h,f){if(!CACHE[cle]){const k=document.createElement('canvas');k.width=w;k.height=h;const a=C;C=k.getContext('2d');f();C=a;CACHE[cle]=k}return CACHE[cle]}
+function corpsCache(nom,c){const z=1.7,k=garde('corps'+nom,820*z,740*z,()=>{C.scale(z,z);C.translate(410,-70);corpsP(nom,c,0)});C.drawImage(k,-410,70,820,740)}
+function fondScene(t,cx,z,fl,voile){const k=garde('fond'+fl,2080,1180,()=>{C.filter='none';const u=document.createElement('canvas');u.width=2080;u.height=1180;const a=C,s=S;C=u.getContext('2d');C.translate(80,50);S={...S,trait:.5};cour(2);S=s;C=a;C.filter=`blur(${fl}px)`;C.drawImage(u,0,0)});z=Math.max(z,1.24);cx=cl(cx,960/z-50,1970-960/z);C.save();C.translate(W/2,H/2);C.scale(z,z);C.translate(-cx,-Math.max(410,540/z-25));C.drawImage(k,-80,-50);C.restore();if(voile){C.fillStyle=voile;C.fillRect(0,0,W,H)}}
 STYLES.planche={...SP,jeu:t=>({}),scene(t){fondScene(t,900,1,7,'rgba(70,24,40,.34)');pos(1010,410,.92,0,()=>personnage('ayoko',t,{...REPOS,tour:-.25,regard:-.4,colere:.4}));pos(400,420,.96,0,()=>personnage('afi',t,{...REPOS,tour:.5,regard:.35,souci:.55,tete:-.03,oeil:1.02}));pos(1580,370,.94,0,()=>personnage('kossi',t,{...REPOS,tour:-.55,regard:-.5,sourire:.9,biais:-5,tete:.05,oeil:.85}))}};
 // petite scène : quatre plans, voix existantes
 const cligne=(t,l)=>Math.max(0,...l.map(k=>ss(k,k+.07,t)-ss(k+.1,k+.22,t)));
