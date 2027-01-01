@@ -12,9 +12,9 @@
 | Mar 12 | **France 2 : les six villages à zéro habitant qui ont un maire** | à faire |
 | Jeu 14 | **Chocolatine** | à faire |
 | Sam 16 | **France 3 : le quartier chinois de Paris** | à faire |
-| Lun 18 | **France 4 : Miquelon, le village qui déménage** | à faire |
-| Mer 20 | **France 5 : Tignes, le village noyé** | à faire |
-| Ven 22 | **France 6 : l'île des Faisans** (elle passe à l'Espagne le 1er février) | à faire |
+| Lun 18 | **Monde 1 : Yamoussoukro, une basilique géante** (sources et concurrence à vérifier) | à faire |
+| Mer 20 | **Monde 2 : Bir Tawil, la terre que personne ne réclame** (sources et concurrence à vérifier) | à faire |
+| Ven 22 | **France 4 : l'île des Faisans** (elle passe à l'Espagne le 1er février) | à faire |
 | Dim 24 | **Documentaire : le français en 1794** | à faire, à retirer en premier si retard |
 | Mar 26 | Anglais | prête |
 | Jeu 28 | Riches à l'ouest | prête |
@@ -31,6 +31,8 @@
 | Ven 19 | Madagascar | prête |
 | Sam 6 mars | Ghana | prête |
 | Mer 10 mars | Gares | prête |
+
+**Validé par le créateur le 1er janvier, au soir :** promesse élargie, « Les lieux les plus étranges, expliqués par la carte », en France et ailleurs ; vidéos de 10 à 12 minutes, sans remplissage ; miniature et court aperçu montrés avant le rendu complet. Miquelon et Tignes en réserve.
 
 **Décisions du 1er janvier, au soir.** Grenoble et les 35 000 communes passent en réserve : pas d'anomalie visible. Remplacés par les six villages et Miquelon.
 Faits déjà sourcés :

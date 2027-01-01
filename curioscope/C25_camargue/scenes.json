@@ -1,0 +1,234 @@
+{
+ "scenes": [
+  {
+   "start": "s0",
+   "type": "video",
+   "src": "assets/a_ouvre.mp4",
+   "elements": []
+  },
+  {
+   "start": "s1/w:lInsee-0.25",
+   "type": "doc",
+   "src": "assets/d_insee_gm.png",
+   "largeur": 1840,
+   "hauteur": 760,
+   "dy": -60,
+   "dy_hl": -60,
+   "zoom_hl": 1.0,
+   "entourer": "s1/w:lInsee+0.3",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s1/w:lInsee+0.3",
+     "text": "« 56 » : le recensement de 1968",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Insee, dossier complet, commune 34344"
+    }
+   ]
+  },
+  {
+   "start": "s2-0.4",
+   "type": "video",
+   "src": "assets/a_ouvre.mp4",
+   "debut": 5.08,
+   "elements": []
+  },
+  {
+   "start": "s3",
+   "type": "video",
+   "src": "assets/a_vol.mp4",
+   "elements": []
+  },
+  {
+   "start": "s4",
+   "type": "video",
+   "src": "assets/a_saintes.mp4",
+   "elements": []
+  },
+  {
+   "start": "s7",
+   "type": "video",
+   "src": "assets/a_question.mp4",
+   "elements": []
+  },
+  {
+   "start": "s8",
+   "type": "video",
+   "src": "assets/a_parc.mp4",
+   "elements": []
+  },
+  {
+   "start": "s11",
+   "type": "video",
+   "src": "assets/a_essais.mp4",
+   "elements": []
+  },
+  {
+   "start": "s12",
+   "type": "video",
+   "src": "assets/a_jeu.mp4",
+   "elements": []
+  },
+  {
+   "start": "s18",
+   "type": "video",
+   "src": "assets/a_rate.mp4",
+   "elements": []
+  },
+  {
+   "start": "s20",
+   "type": "video",
+   "src": "assets/a_profil.mp4",
+   "elements": []
+  },
+  {
+   "start": "s24",
+   "type": "video",
+   "src": "assets/a_assiette.mp4",
+   "elements": []
+  },
+  {
+   "start": "s27",
+   "type": "video",
+   "src": "assets/a_plage.mp4",
+   "elements": []
+  },
+  {
+   "start": "s31",
+   "type": "photo",
+   "src": "assets/p_moustique.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.58,
+     0.45
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s31/w:leau-0.1",
+     "text": "L’EAU QUI DORT",
+     "pos": [
+      520,
+      860
+     ],
+     "size": 110,
+     "r": 1.4,
+     "bg": [
+      51,
+      70,
+      95
+     ],
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Un anophèle au microscope, image d’illustration · Wellcome Collection, CC BY 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s34",
+   "type": "doc",
+   "src": "assets/d_palu.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s34/w:1943-0.3",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s34/w:1943-0.3",
+     "text": "La dernière épidémie : 1943, environ 400 malades",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Ponçon et al., Emerging Infectious Diseases, 2007"
+    }
+   ]
+  },
+  {
+   "start": "s35",
+   "type": "fond",
+   "elements": []
+  }
+ ],
+ "accent": [
+  240,
+  190,
+  85
+ ],
+ "fond": [
+  22,
+  58,
+  70
+ ],
+ "volume_bruitages": 0.6,
+ "rendu": {
+  "sat": 1.02,
+  "con": 1.03,
+  "bri": 1.0
+ },
+ "vignette": 45,
+ "grain": 0.015,
+ "fondu": 0.12,
+ "musique": {
+  "serie": 3,
+  "plan": [
+   [
+    0,
+    "tension"
+   ],
+   [
+    "s31",
+    "enquete"
+   ],
+   [
+    "s69",
+    "tension"
+   ],
+   [
+    "s94",
+    "enquete"
+   ],
+   [
+    "s140",
+    "tension"
+   ],
+   [
+    "s170",
+    "conclusion"
+   ]
+  ]
+ }
+}
