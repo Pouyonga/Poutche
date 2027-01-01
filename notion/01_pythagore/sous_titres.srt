@@ -1,0 +1,687 @@
+1
+00:00:00,566 --> 00:00:01,219
+Tu as faim.
+
+2
+00:00:01,219 --> 00:00:02,904
+Deux offres, au même prix.
+
+3
+00:00:02,980 --> 00:00:05,875
+À gauche : deux pizzas, une de trente centimètres,
+
+4
+00:00:05,875 --> 00:00:07,169
+et une de quarante.
+
+5
+00:00:07,169 --> 00:00:09,697
+À droite : une seule pizza, de cinquante.
+
+6
+00:00:10,003 --> 00:00:11,750
+Tu prends laquelle ?
+
+7
+00:00:12,842 --> 00:00:14,861
+Trente plus quarante, ça fait soixante-dix.
+
+8
+00:00:14,861 --> 00:00:17,484
+Donc les deux petites, évidemment...
+
+9
+00:00:17,484 --> 00:00:17,897
+Non ?
+
+10
+00:00:18,432 --> 00:00:18,885
+Regarde.
+
+11
+00:00:18,885 --> 00:00:21,903
+Je prends les deux petites, et je remplis la grande.
+
+12
+00:00:24,280 --> 00:00:24,684
+Pile.
+
+13
+00:00:24,684 --> 00:00:25,873
+Pas une miette de trop.
+
+14
+00:00:25,873 --> 00:00:27,607
+C'est exactement la même quantité.
+
+15
+00:00:28,262 --> 00:00:29,468
+Un hasard ?
+
+16
+00:00:29,468 --> 00:00:29,862
+Non.
+
+17
+00:00:29,908 --> 00:00:32,429
+Dans quelques minutes, tu sauras pourquoi.
+
+18
+00:00:32,555 --> 00:00:35,070
+Et tu sauras faire un exercice comme au brevet.
+
+19
+00:00:35,496 --> 00:00:38,589
+Coupe chaque pizza en deux, et pose les moitiés bord à bord.
+
+20
+00:00:38,615 --> 00:00:40,626
+Au milieu, un triangle apparaît.
+
+21
+00:00:40,654 --> 00:00:42,664
+Et il a un angle droit.
+
+22
+00:00:42,991 --> 00:00:44,802
+Dès qu'il y a un angle droit, ça marche.
+
+23
+00:00:44,823 --> 00:00:45,707
+Toujours.
+
+24
+00:00:45,734 --> 00:00:48,123
+Et je vais te le prouver sans un seul calcul.
+
+25
+00:00:48,561 --> 00:00:50,487
+Remplaçons les pizzas par des carrés.
+
+26
+00:00:50,487 --> 00:00:51,392
+J'ai le droit ?
+
+27
+00:00:51,392 --> 00:00:53,216
+Garde la question, on y reviendra.
+
+28
+00:00:53,216 --> 00:00:55,806
+Le bleu est-il aussi grand que les deux autres réunis ?
+
+29
+00:00:56,415 --> 00:00:57,337
+Prends une boîte carrée.
+
+30
+00:00:57,337 --> 00:00:59,536
+Mets-y quatre fois le même triangle rectangle.
+
+31
+00:00:59,536 --> 00:01:02,679
+Au milieu, il reste un trou : c'est le carré bleu.
+
+32
+00:01:03,307 --> 00:01:05,193
+Maintenant, je fais glisser les triangles.
+
+33
+00:01:05,243 --> 00:01:06,778
+Je n'ajoute rien.
+
+34
+00:01:06,905 --> 00:01:09,269
+Je n'enlève rien.
+
+35
+00:01:10,698 --> 00:01:12,646
+Et le trou est devenu...
+
+36
+00:01:12,646 --> 00:01:15,992
+le carré orange, et le carré rouge.
+
+37
+00:01:16,614 --> 00:01:17,256
+Même boîte.
+
+38
+00:01:17,256 --> 00:01:18,141
+Mêmes triangles.
+
+39
+00:01:18,141 --> 00:01:19,450
+Donc, même vide.
+
+40
+00:01:19,450 --> 00:01:21,745
+Orange plus rouge, égale bleu.
+
+41
+00:01:22,373 --> 00:01:23,504
+En maths, on l'écrit comme ça.
+
+42
+00:01:23,519 --> 00:01:26,862
+Dans un triangle rectangle, et seulement là :
+
+43
+00:01:26,862 --> 00:01:29,768
+a au carré, plus b au carré, égale c au carré.
+
+44
+00:01:29,882 --> 00:01:31,579
+C'est le théorème de Pythagore.
+
+45
+00:01:32,292 --> 00:01:34,781
+Avant de t'en servir, il faut savoir qui est le bleu.
+
+46
+00:01:34,819 --> 00:01:37,725
+Facile : c'est le côté en face de l'angle droit.
+
+47
+00:01:37,775 --> 00:01:39,309
+Le plus long des trois.
+
+48
+00:01:39,367 --> 00:01:41,725
+Son nom, c'est l'hypoténuse.
+
+49
+00:01:42,055 --> 00:01:42,620
+À toi.
+
+50
+00:01:42,620 --> 00:01:45,224
+Trois triangles, et ils sont tournés exprès.
+
+51
+00:01:45,239 --> 00:01:47,487
+Montre l'hypoténuse du doigt.
+
+52
+00:01:50,751 --> 00:01:51,757
+Trois sur trois ?
+
+53
+00:01:51,757 --> 00:01:53,392
+Alors voici la phrase à retenir.
+
+54
+00:01:53,518 --> 00:01:58,108
+Si un triangle est rectangle, le carré de l'hypoténuse est égal
+
+55
+00:01:58,108 --> 00:02:00,259
+à la somme des carrés des deux autres côtés.
+
+56
+00:02:00,965 --> 00:02:02,209
+Tu veux traverser un parc.
+
+57
+00:02:02,209 --> 00:02:04,990
+Par les allées, qui se croisent à angle droit :
+
+58
+00:02:04,990 --> 00:02:06,957
+soixante mètres, puis quatre-vingts.
+
+59
+00:02:06,957 --> 00:02:08,284
+Cent quarante mètres.
+
+60
+00:02:08,311 --> 00:02:10,157
+Ou alors, tu coupes par la pelouse.
+
+61
+00:02:10,157 --> 00:02:11,228
+Combien tu gagnes ?
+
+62
+00:02:11,756 --> 00:02:13,830
+Le raccourci est en face de l'angle droit :
+
+63
+00:02:13,830 --> 00:02:14,472
+c'est le bleu.
+
+64
+00:02:14,548 --> 00:02:16,132
+Donc j'additionne.
+
+65
+00:02:16,207 --> 00:02:19,026
+Soixante au carré, c'est soixante fois soixante :
+
+66
+00:02:19,026 --> 00:02:19,906
+trois mille six cents.
+
+67
+00:02:20,032 --> 00:02:22,974
+Quatre-vingts au carré : six mille quatre cents.
+
+68
+00:02:22,974 --> 00:02:24,283
+En tout, dix mille.
+
+69
+00:02:24,717 --> 00:02:26,906
+Attention, dix mille, ce n'est pas la longueur du raccourci.
+
+70
+00:02:26,981 --> 00:02:28,616
+C'est la surface du carré bleu.
+
+71
+00:02:28,616 --> 00:02:30,075
+Il nous faut son côté.
+
+72
+00:02:30,414 --> 00:02:33,710
+Quel nombre positif, multiplié par lui-même,
+
+73
+00:02:33,710 --> 00:02:36,135
+donne dix mille ?
+
+74
+00:02:36,135 --> 00:02:37,146
+Cent.
+
+75
+00:02:37,146 --> 00:02:40,792
+Chercher le côté d'un carré quand on connaît sa surface,
+
+76
+00:02:40,792 --> 00:02:42,414
+c'est ça, la racine carrée.
+
+77
+00:02:42,836 --> 00:02:44,269
+Le raccourci fait cent mètres.
+
+78
+00:02:44,270 --> 00:02:46,004
+Tu en économises quarante.
+
+79
+00:02:46,826 --> 00:02:48,948
+Et la pelouse te déteste.
+
+80
+00:02:49,650 --> 00:02:51,385
+Ton ballon est coincé dans une gouttière,
+
+81
+00:02:51,385 --> 00:02:52,290
+à six mètres de haut.
+
+82
+00:02:52,348 --> 00:02:54,580
+Ton échelle mesure six mètres cinquante,
+
+83
+00:02:54,580 --> 00:02:56,631
+et son pied est à deux mètres cinquante du mur.
+
+84
+00:02:56,631 --> 00:02:58,026
+Est-ce qu'elle arrive au ballon ?
+
+85
+00:02:58,637 --> 00:03:00,108
+Cette fois, le bleu, on l'a déjà :
+
+86
+00:03:00,108 --> 00:03:01,956
+c'est l'échelle, en face de l'angle droit.
+
+87
+00:03:02,082 --> 00:03:03,818
+Il manque un petit côté.
+
+88
+00:03:03,818 --> 00:03:05,126
+Alors, on enlève.
+
+89
+00:03:05,467 --> 00:03:08,608
+Le carré bleu : six virgule cinq fois six virgule cinq,
+
+90
+00:03:08,608 --> 00:03:10,901
+quarante-deux virgule vingt-cinq.
+
+91
+00:03:10,901 --> 00:03:14,562
+Le carré orange : deux virgule cinq fois deux virgule cinq,
+
+92
+00:03:14,562 --> 00:03:16,259
+six virgule vingt-cinq.
+
+93
+00:03:16,525 --> 00:03:19,277
+J'enlève : il reste trente-six.
+
+94
+00:03:19,711 --> 00:03:22,090
+Et le côté d'un carré de trente-six, c'est six.
+
+95
+00:03:22,090 --> 00:03:23,334
+Six mètres, pile.
+
+96
+00:03:23,365 --> 00:03:24,919
+Ballon récupéré.
+
+97
+00:03:25,449 --> 00:03:27,355
+Donc une seule question à te poser :
+
+98
+00:03:27,355 --> 00:03:28,844
+est-ce que je cherche le bleu ?
+
+99
+00:03:29,034 --> 00:03:30,534
+Oui, j'ajoute.
+
+100
+00:03:30,534 --> 00:03:31,562
+Non, j'enlève.
+
+101
+00:03:32,264 --> 00:03:33,433
+Maintenant, tu es le prof.
+
+102
+00:03:33,433 --> 00:03:34,848
+Trois copies, trois erreurs.
+
+103
+00:03:34,848 --> 00:03:38,677
+Copie numéro un : le raccourci du parc mesure dix mille mètres.
+
+104
+00:03:40,615 --> 00:03:42,711
+Dix kilomètres pour traverser une pelouse !
+
+105
+00:03:42,711 --> 00:03:44,170
+Il a oublié la racine carrée.
+
+106
+00:03:44,798 --> 00:03:48,193
+Copie numéro deux : l'échelle mesure six mètres cinquante,
+
+107
+00:03:48,219 --> 00:03:51,438
+et elle touche le mur à presque sept mètres de haut.
+
+108
+00:03:53,002 --> 00:03:55,543
+Impossible : c'est plus haut que l'échelle elle-même.
+
+109
+00:03:55,543 --> 00:03:57,304
+Il a ajouté au lieu d'enlever.
+
+110
+00:03:57,568 --> 00:04:00,021
+Aucun côté ne peut dépasser l'hypoténuse.
+
+111
+00:04:00,634 --> 00:04:01,691
+Copie numéro trois.
+
+112
+00:04:01,792 --> 00:04:03,350
+Le calcul est parfait.
+
+113
+00:04:03,401 --> 00:04:05,087
+Et pourtant, c'est faux.
+
+114
+00:04:05,200 --> 00:04:07,830
+Regarde le triangle...
+
+115
+00:04:07,830 --> 00:04:08,936
+Il n'a pas d'angle droit.
+
+116
+00:04:08,981 --> 00:04:11,804
+Sans angle droit, pas de Pythagore.
+
+117
+00:04:12,525 --> 00:04:15,493
+Mais alors, comment savoir si un angle est vraiment droit ?
+
+118
+00:04:15,493 --> 00:04:17,127
+On fait tourner le théorème à l'envers.
+
+119
+00:04:17,458 --> 00:04:18,966
+Tu fixes une étagère au mur.
+
+120
+00:04:19,043 --> 00:04:22,740
+En partant du coin, tu marques trente centimètres vers le haut,
+
+121
+00:04:22,791 --> 00:04:24,665
+et quarante sur l'étagère.
+
+122
+00:04:24,665 --> 00:04:27,041
+Entre les deux marques, tu mesures cinquante.
+
+123
+00:04:27,370 --> 00:04:29,104
+Cinquante au carré : deux mille cinq cents.
+
+124
+00:04:29,180 --> 00:04:31,459
+Neuf cents plus mille six cents :
+
+125
+00:04:31,459 --> 00:04:32,766
+deux mille cinq cents aussi.
+
+126
+00:04:32,766 --> 00:04:34,462
+C'est égal, donc l'angle est droit.
+
+127
+00:04:34,540 --> 00:04:36,198
+C'est la réciproque de Pythagore.
+
+128
+00:04:36,730 --> 00:04:38,579
+Et si tu trouves cinquante-deux ?
+
+129
+00:04:38,579 --> 00:04:41,181
+Cinquante-deux au carré, deux mille sept cent quatre.
+
+130
+00:04:41,295 --> 00:04:42,162
+Trop grand.
+
+131
+00:04:42,163 --> 00:04:43,823
+Donc, pas d'angle droit.
+
+132
+00:04:44,125 --> 00:04:45,786
+Ça, c'est la contraposée.
+
+133
+00:04:45,786 --> 00:04:49,106
+Ton étagère penche, et tes livres vont finir par terre.
+
+134
+00:04:49,827 --> 00:04:51,841
+Un exercice comme au brevet, et après,
+
+135
+00:04:51,841 --> 00:04:52,846
+on retourne aux pizzas.
+
+136
+00:04:53,187 --> 00:04:55,940
+A, B, C est un triangle rectangle en B.
+
+137
+00:04:56,168 --> 00:04:58,279
+A B mesure sept centimètres.
+
+138
+00:04:58,432 --> 00:05:00,317
+B C, quatre centimètres.
+
+139
+00:05:00,334 --> 00:05:01,902
+Calcule A C.
+
+140
+00:05:01,903 --> 00:05:03,411
+Arrondis au millimètre.
+
+141
+00:05:03,488 --> 00:05:05,751
+Mets pause, et essaie.
+
+142
+00:05:08,456 --> 00:05:10,266
+On corrige, comme sur ta copie.
+
+143
+00:05:10,608 --> 00:05:14,040
+D'abord, j'écris que le triangle est rectangle en B.
+
+144
+00:05:14,057 --> 00:05:16,379
+Sans cette phrase, tu peux perdre des points.
+
+145
+00:05:16,716 --> 00:05:21,923
+L'angle droit est en B, donc l'hypoténuse est en face : A C.
+
+146
+00:05:22,112 --> 00:05:24,110
+D'après le théorème de Pythagore,
+
+147
+00:05:24,262 --> 00:05:27,629
+A C au carré égale A B au carré,
+
+148
+00:05:27,629 --> 00:05:29,695
+plus B C au carré.
+
+149
+00:05:30,028 --> 00:05:32,592
+Quarante-neuf plus seize : soixante-cinq.
+
+150
+00:05:32,934 --> 00:05:35,762
+A C, c'est la racine carrée de soixante-cinq.
+
+151
+00:05:35,952 --> 00:05:38,577
+Ça ne tombe pas juste, et c'est normal.
+
+152
+00:05:38,577 --> 00:05:41,875
+Calculatrice : huit virgule zéro six.
+
+153
+00:05:41,903 --> 00:05:45,272
+Au millimètre près, huit virgule un centimètres.
+
+154
+00:05:45,701 --> 00:05:47,964
+Dernier réflexe : huit virgule un,
+
+155
+00:05:48,004 --> 00:05:50,606
+c'est plus long que sept, et plus long que quatre.
+
+156
+00:05:50,625 --> 00:05:52,945
+Logique, c'est l'hypoténuse.
+
+157
+00:05:53,649 --> 00:05:55,259
+Et nos pizzas ?
+
+158
+00:05:55,259 --> 00:05:56,742
+Je les avais remplacées par des carrés.
+
+159
+00:05:56,858 --> 00:05:57,724
+J'avais le droit ?
+
+160
+00:05:58,012 --> 00:05:59,430
+Pose une pizza dans un carré.
+
+161
+00:05:59,430 --> 00:06:01,464
+Elle en occupe toujours la même part :
+
+162
+00:06:01,464 --> 00:06:03,370
+environ soixante-dix-neuf pour cent.
+
+163
+00:06:03,447 --> 00:06:06,464
+La petite, la moyenne, la grande.
+
+164
+00:06:06,579 --> 00:06:09,201
+Donc si les carrés s'équilibrent,
+
+165
+00:06:09,201 --> 00:06:10,162
+les pizzas aussi.
+
+166
+00:06:12,089 --> 00:06:14,127
+Trente au carré, plus quarante au carré,
+
+167
+00:06:14,127 --> 00:06:15,635
+égale cinquante au carré.
+
+168
+00:06:15,762 --> 00:06:18,050
+Voilà pourquoi il ne restait pas une miette.
+
+169
+00:06:18,880 --> 00:06:22,427
+Alors, la prochaine fois : deux pizzas de vingt-six centimètres,
+
+170
+00:06:22,427 --> 00:06:23,961
+ou une seule de quarante ?
+
+171
+00:06:24,038 --> 00:06:26,000
+Même prix, même épaisseur.
+
+172
+00:06:26,076 --> 00:06:28,791
+Fais le calcul, et écris ta réponse en commentaire.

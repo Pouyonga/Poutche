@@ -2,3 +2,5 @@ fr/
 *.wav
 cache_voix/
 ap_*.jpg
+seg/
+video_sansson.mp4

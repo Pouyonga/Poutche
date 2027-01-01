@@ -1,0 +1,1 @@
+const{chromium}=require('/opt/node-tools/node_modules/playwright');(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1280,height:720}});await p.goto('file://'+__dirname+'/miniature.html');await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(200);await p.screenshot({path:'miniature.png'});await b.close()})()
