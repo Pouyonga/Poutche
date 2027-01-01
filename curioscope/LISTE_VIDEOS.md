@@ -1,4 +1,44 @@
-# CurioScope : les 20 prochaines vidéos (mercredi et samedi, 17 h)
+# CurioScope : calendrier en vigueur (une vidéo tous les deux jours, 17 h)
+
+**Accord du créateur, 1er janvier 2027** : série « La France vue sur la carte », Camargue en premier. Ce tableau remplace les dates plus bas. Le créateur change lui-même les dates dans YouTube Studio. Étude : `cabinet/tour4/` ; recette de Mastodonte : `cabinet/tour4/MASTODONTE.md`.
+
+| Date | Vidéo | État |
+|---|---|---|
+| Sam 2 janv. | Café ou thé | prête |
+| Lun 4 | Chine (couper à 3:31) | prête |
+| Mer 6 | Paris si petite | prête |
+| Ven 8 | Septante | prête |
+| Dim 10 | **France 1 : la Camargue** | à faire |
+| Mar 12 | **France 2 : le quartier chinois de Paris** | à faire |
+| Jeu 14 | **Chocolatine** | à faire |
+| Sam 16 | **France 3 : l'île des Faisans** | à faire |
+| Lun 18 | **France 4 : Grenoble** | à faire |
+| Mer 20 | **France 5 : les 35 000 communes** | à faire |
+| Ven 22 | **France 6 : Tignes** | à faire |
+| Dim 24 | **Documentaire : le français en 1794** | à faire, à retirer en premier si retard |
+| Mar 26 | Anglais | prête |
+| Jeu 28 | Riches à l'ouest | prête |
+| Sam 30 | Ndiaye, Diarra (avant le 8 février) | prête |
+| Lun 1er févr. | S'enjailler | prête |
+| Mer 3 | Bretagne | prête |
+| Ven 5 | La France à gauche | prête |
+| Dim 7 | Monétiser sa chaîne (recompter le 6) | prête |
+| Mar 9 | Ponts des euros | prête |
+| Jeu 11 | Japonais (couper à 7:54) | prête |
+| Sam 13 | Rats | prête |
+| Lun 15 | Pacifique (couper à 7:51) | prête |
+| Mer 17 | Japon, deux électricités | prête |
+| Ven 19 | Madagascar | prête |
+| Sam 6 mars | Ghana | prête |
+| Mer 10 mars | Gares | prête |
+
+Verdict de la série France vers le 22 février : meilleure vidéo sous 1 000 vues, on arrête ; 1 000 à 10 000, on va jusqu'à 12 ; plus de 10 000, trois suites.
+
+---
+
+# Ancienne liste (dates remplacées ci-dessus, notes de fabrication toujours utiles)
+
+## Les 20 vidéos (mercredi et samedi, 17 h)
 
 Programmées dans YouTube au 28 décembre 2026, ne pas refaire : 28/12 ONU, 30/12 1er janvier, 2/1 café ou thé, 6/1 Chine, 9/1 Japonais, 13/1 Pacifique, 16/1 anglais, 23/1 ponts des euros, et les numéros 11 à 20 ci-dessous. Le 21 et le 23 sont faits. Prochaine à fabriquer : le numéro 24 (le 22 se choisit avec les chiffres).
 
