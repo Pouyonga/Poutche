@@ -9,12 +9,12 @@
 | Mer 6 | Paris si petite | prête |
 | Ven 8 | Septante | prête |
 | Dim 10 | **France 1 : la Camargue** | à faire |
-| Mar 12 | **France 2 : le quartier chinois de Paris** | à faire |
+| Mar 12 | **France 2 : les six villages à zéro habitant qui ont un maire** | à faire |
 | Jeu 14 | **Chocolatine** | à faire |
-| Sam 16 | **France 3 : l'île des Faisans** | à faire |
-| Lun 18 | **France 4 : Grenoble** | à faire |
-| Mer 20 | **France 5 : les 35 000 communes** | à faire |
-| Ven 22 | **France 6 : Tignes** | à faire |
+| Sam 16 | **France 3 : le quartier chinois de Paris** | à faire |
+| Lun 18 | **France 4 : Miquelon, le village qui déménage** | à faire |
+| Mer 20 | **France 5 : Tignes, le village noyé** | à faire |
+| Ven 22 | **France 6 : l'île des Faisans** (elle passe à l'Espagne le 1er février) | à faire |
 | Dim 24 | **Documentaire : le français en 1794** | à faire, à retirer en premier si retard |
 | Mar 26 | Anglais | prête |
 | Jeu 28 | Riches à l'ouest | prête |
@@ -31,6 +31,14 @@
 | Ven 19 | Madagascar | prête |
 | Sam 6 mars | Ghana | prête |
 | Mer 10 mars | Gares | prête |
+
+**Décisions du 1er janvier, au soir.** Grenoble et les 35 000 communes passent en réserve : pas d'anomalie visible. Remplacés par les six villages et Miquelon.
+Faits déjà sourcés :
+- **Camargue** : la mission Racine (1963-1983) couvrait le Gard, l'Hérault, l'Aude et les Pyrénées-Orientales, pas les Bouches-du-Rhône ([dépliant, ministère de la Culture](https://www.culture.gouv.fr/Media/Regions/Drac-Occitanie/Files/Doc-Actu/Doc-Actu-2018/La-Grande-Motte/Depliant-Mission-Racine)). Le parc de 1970 devait « établir une coupure verte » entre les complexes touristiques et industriels ([dossier du Parc](https://www.parc-camargue.fr/parc-camargue/201100482/0001/DP_40_ans_Parc_camargue.pdf)). Avant : delta « instable et peu propice à l'installation humaine », mer et crues ; digue à la mer en 1859, endiguement en 1869 (document « Données géographiques » du Parc). Reste à vérifier : l'État a-t-il discuté d'un projet balnéaire aux Saintes-Maries ? Ne pas dire que la limite administrative est la seule cause.
+- **Six villages** : Beaumont-en-Verdunois, Bezonvaux, Cumières-le-Mort-Homme, Fleury-devant-Douaumont, Haumont-près-Samogneux, Louvemont-Côte-du-Poivre ; population 0 (geo.api.gouv.fr, 1er janvier 2027). Commission de trois membres nommés par le préfet. Date de la loi à vérifier : 17 avril ou 18 octobre 1919. Ton digne, jamais moqueur.
+- **Faisans** : espagnole du 1er février au 31 juillet, française du 1er août au 31 janvier. Date du statut à vérifier dans un texte officiel : les sources se contredisent.
+- **Tignes** : avril 1952. Nombre d'habitants et de CRS à vérifier : sources faibles.
+- **Miquelon** : chantier en cours ; avis de l'autorité environnementale du 6 juillet 2026 à lire.
 
 Verdict de la série France vers le 22 février : meilleure vidéo sous 1 000 vues, on arrête ; 1 000 à 10 000, on va jusqu'à 12 ; plus de 10 000, trois suites.
 
