@@ -24,7 +24,7 @@ TXT=[
 ('aveu',[('=','08.1'),('+',F,"[perdue] Mais le chiffre… il montait."),('+',A,"[doucement] Ce n'était pas ce que tu devais. [pause] C'était ce que tu avais."),
   ('=','08.2'),('=','08.3'),('+',F,"[voix brisée] Pourquoi ne m'avoir rien dit ?"),
   ('+',A,"[doucement] Tu n'aurais pas su mentir à ton oncle. [pause] Et moi… je n'aurais pas su te regarder partir.")]),
-('matin',[('=','09.0'),('+',N,"[à voix basse] Ses sandales sentent le pétrole."),('=','09.1'),('=','09.2'),('+',N,"[calme] L'oncle Kossi regarde ses chaussures.")]),
+('matin',[('=','09.0'),('+',N,"[à voix basse] Ses sandales… sentent encore le pétrole."),('=','09.1'),('=','09.2'),('+',N,"[calme] L'oncle Kossi regarde ses chaussures.")]),
 ('fin',[('+',N,"[chaleureux] Afi a rebâti la boutique. Au-dessus de la porte, elle a fait peindre deux noms. Le sien, et celui d'Ayoko. [pause] Et le soir, c'est elle, maintenant, qui écrit dans le cahier."),
   ('+',N,"Et vous ? À sa place… est-ce que vous auriez pardonné ?")]),
 ]

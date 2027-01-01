@@ -1,0 +1,1 @@
+const fs=require('fs');global.window=global;global.document={createElement:()=>({getContext:()=>({})})};const src=['base','timing','plans'].map(f=>fs.readFileSync(__dirname+'/'+f+'.js','utf8')).join('\n');(0,eval)(src);const l=DEBUTS;for(let i=1;i<l.length;i++)if(l[i]-l[i-1]<.7)console.error('court',i,l[i-1],l[i]);console.log(JSON.stringify(l.map(x=>+x.toFixed(2))));
