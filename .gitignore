@@ -17,3 +17,4 @@ curioscope/**/cache_voix/
 curioscope/**/apercus/
 curioscope/**/kit/
 curioscope/**/*.log
+curioscope/**/cache_voix.json
