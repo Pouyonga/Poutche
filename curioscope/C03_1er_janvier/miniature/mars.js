@@ -1,0 +1,10 @@
+// Miniature v3 du 1er janvier. node mars.js <photo feu d'artifice (Mixkit 4064)> <sortie.png> <variante>
+const M=require('./v2_final.js'),fs=require('fs');const {V,css,svg,et}=M;const {chromium}=require('playwright');
+const cal=(x,y,w,r)=>{const h=w*1.06;return `<div style="position:absolute;left:${x}px;top:${y}px;width:${w}px;height:${h}px;transform:rotate(${r}deg);filter:drop-shadow(0 24px 26px #000b)">
+${[9,5].map(d=>`<div style="position:absolute;inset:0;transform:translate(${d}px,${d*1.5}px) rotate(${d*.12}deg);background:#e6dcc0;border-radius:10px;border:1px solid #b9ab84"></div>`).join('')}
+<div style="position:absolute;inset:0;background:linear-gradient(170deg,#FFFDF4,#F6EDD5);border-radius:10px;overflow:hidden;text-align:center;color:${V.encre}"><div style="background:#E0301E;color:#fff;font-size:${w*.235}px;line-height:${w*.25}px;padding-top:${w*.035}px;letter-spacing:.01em">MARS</div><div style="font-size:${w*.80}px;line-height:${w*.74}px;letter-spacing:-.03em">25</div>
+<svg width="${w}" height="${h}" style="position:absolute;inset:0;mix-blend-mode:multiply"><rect width="100%" height="100%" filter="url(#fibre)" opacity=".3"/></svg></div>
+${[.27,.73].map(k=>`<div style="position:absolute;left:${w*k-13}px;top:-30px;width:26px;height:54px;border-radius:13px;background:linear-gradient(90deg,#777,#f4f4f4 45%,#888);box-shadow:0 4px 6px #0008"></div>`).join('')}</div>`};
+const S={a:()=>cal(606,50,536,4)+et(40,150,190,'BONNE<br>ANNÉE <b>!</b>',-4,`background:${V.jaune};text-align:center`)};
+(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1280,height:720},deviceScaleFactor:1.5});const g=fs.readFileSync(process.argv[2]).toString('base64');
+await p.setContent(css+`<img src="data:image/jpeg;base64,${g}" style="position:absolute;inset:0;width:1280px;height:720px;object-fit:cover;filter:brightness(1.05) saturate(1.4)">`+svg('')+S[process.argv[4]]());await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:process.argv[3]});await b.close()})();

@@ -1,6 +1,7 @@
 # CurioScope C03 : mercredi 30 décembre 2026, 17 h
 
-**Titre** : Sur sa tombe, il meurt 3 mois avant d'être né : pourquoi ?
+**Titre** : Le nouvel an tombait en mars. Qui l'a déplacé en janvier ?
+(1er janvier 2027 ; avant : « Sur sa tombe, il meurt 3 mois avant d'être né : pourquoi ? »)
 (changé le 31 décembre 2026 ; avant : « Pourquoi l'année ne commençait pas le 1er janvier ? »)
 
 **Description**
@@ -40,4 +41,4 @@ Une nouvelle question chaque mercredi et chaque samedi à 17 h.
 
 **Commentaire à épingler** : Si tu pouvais choisir, tu ferais commencer l'année quel jour ?
 
-**Miniature à utiliser** : miniature/miniature_v2.jpg (« né en mai, mort en février 1683 », la même énigme que l'ouverture de la vidéo).
+**Miniature à utiliser** : miniature/miniature_v3.jpg (« BONNE ANNÉE ! » + 25 mars, feu d'artifice Mixkit 4064 ; code : miniature/mars.js). La v2 demandait de comparer deux dates.
