@@ -1,0 +1,20 @@
+source|resultat du 1er janvier 2027|usage
+IGN Géoplateforme (data.geopf.fr)|200 ; photos aériennes d'aujourd'hui et de 1950-1965, état-major, altitudes ; un 502 passager|oui, crédit IGN ; BD ORTHO Historique en Licence Ouverte (data.gouv.fr)
+Relief (elevation-tiles-prod, Copernicus DEM sur AWS)|200|oui
+geo.api.gouv.fr|200 ; 34 969 communes, population et surface|oui
+Cartes geojson (Natural Earth, france-geojson)|200|oui
+NASA Images|200 ; 922 images pour « france » ; fichier original lu|oui
+Internet Archive|200 ; 254 notices Prelinger pour France, Paris ou lighthouse|oui, licence à lire fiche par fiche
+Library of Congress|200 ; 1 410 images pour « lighthouse »|oui, droits à lire fiche par fiche
+Wellcome, Art Institute of Chicago, Rijksmuseum|200|oui, selon licence
+Wikimedia Commons|recherche saturée, une liste de catégorie lue, 4 téléchargements refusés (429) ; 187 crédits Commons dans C20, C21, C23 fin décembre|oui, lentement
+Mixkit|429, puis une page lue (24 clips « sea »), puis blocage ; aucun fichier téléchargé ni licence de clip contrôlée ce jour|oui, lentement, licence clip par clip
+Coverr|page et licence lues ; aucun clip téléchargé ; une partie du fonds est générée par IA (badge)|secours, refuser les clips IA
+Flickr|page de recherche lue|secours, licence photo par photo
+Openverse|429|secours
+Gallica|API sans réponse, image et accueil 403|non d'ici
+Pexels|site 403, API 401 sans clé|par le créateur
+Pixabay, Europeana (site), Légifrance|403|non d'ici
+Overpass, Wayback Machine|pas de réponse|non
+Insee, Persée, Retronews|200 (pages d'accueil ou de recherche)|captures à tester page par page
+ElevenLabs (lecture du compte, sans crédit)|208 267 signes utilisés sur 226 247 ; remise à zéro le 4 janvier 2027 à 00:21 UTC|17 980 signes restants
