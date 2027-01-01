@@ -1,0 +1,16 @@
+{"tempo":1.05,"paragraphs":[
+"Tu as faim. Deux offres, au même prix. À gauche : deux pizzas, une de trente centimètres, et une de quarante. À droite : une seule pizza, de cinquante.",
+"[curious] Tu prends laquelle ?",
+"Trente plus quarante, ça fait soixante-dix. Donc les deux petites, évidemment... Non ?",
+"Regarde. Je prends les deux petites, et je remplis la grande.",
+"[impressed] Pile. Pas une miette de trop. C'est exactement la même quantité.",
+"[curious] Un hasard ? Coupe chaque pizza en deux, et pose les moitiés bord à bord. Au milieu, un triangle apparaît. Et il a un angle droit.",
+"Dès qu'il y a un angle droit, ça marche. Toujours. Et je vais te le prouver sans un seul calcul.",
+"Remplaçons les pizzas par des carrés. Le bleu est-il aussi grand que les deux autres réunis ?",
+"Prends une boîte. Mets-y quatre fois le même triangle. Au milieu, il reste un trou : c'est le carré bleu.",
+"Maintenant, je fais glisser les triangles. Je n'ajoute rien. Je n'enlève rien.",
+"[impressed] Et le trou est devenu... le carré orange, et le carré rouge.",
+"Même boîte. Mêmes triangles. Donc, même vide. Orange plus rouge, égale bleu.",
+"En maths, on l'écrit comme ça : a au carré, plus b au carré, égale c au carré. C'est le théorème de Pythagore.",
+"[warmly] Et toi, tu ne l'as pas appris par cœur. Tu viens de le voir."],
+"pauses":[0.4,1.3,0.7,2.6,0.8,0.6,0.5,0.7,0.8,1.9,0.9,0.9,0.7,1.5]}
