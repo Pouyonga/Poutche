@@ -1,17 +1,18 @@
 # Assemble les répliques choisies : silences internes plafonnés, niveau égalisé réplique par réplique, respirations écrites. -> voix.wav, lignes.json, sous_titres.srt
 import json,re,subprocess,numpy as np,soundfile as sf,os
 from enregistrer import SC,ICI
-SR=48000;TEMPO=1.055   # un peu plus vif, sans changer la hauteur
+SR=48000   # tempo un peu plus vif, sans changer la hauteur
 def dec(f):return np.frombuffer(subprocess.run(['ffmpeg','-loglevel','error','-i',f,'-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True).stdout,np.float32)
 PRISE={**{('02',i):'c' for i in range(5)},('05',0):'a',('05',1):'c',('05',2):'c'}   # b par défaut
 PRISE.update(json.load(open(ICI+'/prises.json'),object_hook=lambda d:{tuple([k.split('.')[0],int(k.split('.')[1])]):v for k,v in d.items()}) if os.path.exists(ICI+'/prises.json') else {})
 # silence après chaque réplique (s)
 APRES={('01',0):1.5,('02',0):.5,('02',1):.45,('02',2):.55,('02',3):.55,('02',4):.8,('03',0):.5,('03',1):.7,('03',2):.5,('03',3):.8,('04',0):.4,('04',1):.5,('04',2):.8,('05',0):.6,('05',1):.55,('05',2):1.3,
- ('06',0):.35,('06',1):.6,('06',2):.5,('06',3):4.2,('07',0):2.6,('08',0):1.1,('08',1):.9,('08',2):.9,('08',3):1.35,('09',0):.35,('09',1):.6,('09',2):3.6}
+ ('06',0):.35,('06',1):.6,('06',2):.5,('06',3):4.2,('07',0):2.6,('08',0):1.1,('08',1):.65,('08',2):.65,('08',3):1.35,('09',0):.35,('09',1):.6,('09',2):3.6}
 MAXI={('02',2):.6,('05',0):.6,('08',0):.8,('08',3):.6,('09',2):.75,('04',1):.5}
 out=[np.zeros(int(.7*SR))];cur=.7;L=[]
 for k,l in SC.items():
   for i,(q,t) in enumerate(l):
+    TEMPO=1.075 if q=='CONTEUR' else 1.055
     p=PRISE.get((k,i),'b');x=dec(f'{ICI}/voix/{k}_{p}.mp3');d=json.load(open(f'{ICI}/voix/{k}_{p}.json'))
     sg=[s for s in d['voice_segments'] if s['dialogue_input_index']==i];a=int(sg[0]['start_time_seconds']*SR);b=int(sg[-1]['end_time_seconds']*SR);y=x[a:b].astype(float)
     n=SR//100;e=np.array([np.sqrt((y[j:j+n]**2).mean()) for j in range(0,len(y)-n,n)]);pk=np.percentile(e,97);v=e>pk*.045

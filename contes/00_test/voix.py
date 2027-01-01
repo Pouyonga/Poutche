@@ -1,9 +1,9 @@
 # Voix ElevenLabs avec plafond de crédits (6 000 pour tout le test). Chaque appel lit le solde avant et après et l'inscrit dans credits.csv (le solde a quelques minutes de retard).
 import json,os,subprocess,base64,time,urllib.request,urllib.error
 ICI=os.path.dirname(os.path.abspath(__file__)); API='https://api.elevenlabs.io/v1/'
-PLANCHER=10500   # une autre session dépense sur le même compte : on protège les 10 000 crédits de CurioScope
-MAX=6000   # dépense propre à ce test, comptée à 0,5 crédit par signe (tarif vérifié dans /v1/history)
-V=dict(CONTEUR='hzuja6LJVafBxphAzQRB',DEDE='BOeZBA6bLPZ8ilXiFzKW',AFI='2mKBTbY0l488i1XZBHuM',KOSSI='FiYjOo2bOxrYGB5wO4MY')
+PLANCHER=8555   # accord du 1er janvier 2027 : 700 crédits au plus pour changer de conteur, même sous la réserve de CurioScope (solde de départ 9 255)
+MAX=2738   # dépense propre à ce test, comptée à 0,5 crédit par signe (tarif vérifié dans /v1/history)
+V=dict(CONTEUR='W7cPrdsmulsYkUzeQZYe',DEDE='BOeZBA6bLPZ8ilXiFzKW',AFI='2mKBTbY0l488i1XZBHuM',KOSSI='US7JNDBXysgQy5N58jgS')
 def appel(chemin,corps=None,brut=False):
     r=urllib.request.Request(API+chemin,data=json.dumps(corps).encode() if corps is not None else None,headers={'Content-Type':'application/json','xi-api-key':'x'})
     try: d=urllib.request.urlopen(r,timeout=180).read()

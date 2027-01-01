@@ -1,3 +1,4 @@
+# prise m = seulement le conteur (Mbayo) et l'oncle (Koffi), les autres répliques restent celles des prises b et c.
 # Enregistre les scènes en vrais dialogues (text-to-dialogue, eleven_v3). usage : python3 enregistrer.py <prise> [scène ...]
 import sys; from voix import *
 V['AYOKO']=V.pop('DEDE'); N,A,F,K='CONTEUR','AYOKO','AFI','KOSSI'
@@ -22,7 +23,8 @@ SC={
 if __name__=='__main__':
     p=sys.argv[1]
     for k in sys.argv[2:] or SC:
-        f=f'{ICI}/voix/{k}_{p}'; tot=sum(len(t) for _,t in SC[k])
+        f=f'{ICI}/voix/{k}_{p}'; ix=[i for i,(q,_) in enumerate(SC[k]) if p not in 'mno' or q in (N,K)]; l=[SC[k][i] for i in ix]; tot=sum(len(t) for _,t in l)
         d=payer(f'dialogue {k} prise {p}',tot,'text-to-dialogue/with-timestamps?output_format=mp3_44100_192',
-          dict(inputs=[dict(text=t,voice_id=V[q]) for q,t in SC[k]],model_id='eleven_v3',language_code='fr',seed=100+ord(p),settings=dict(stability=.5)))
+          dict(inputs=[dict(text=t,voice_id=V[q]) for q,t in l],model_id='eleven_v3',language_code='fr',seed=100+ord(p),settings=dict(stability=.5)))
+        for g in d['voice_segments']: g['dialogue_input_index']=ix[g['dialogue_input_index']]
         open(f+'.mp3','wb').write(base64.b64decode(d.pop('audio_base64'))); json.dump(d,open(f+'.json','w'),ensure_ascii=False)
