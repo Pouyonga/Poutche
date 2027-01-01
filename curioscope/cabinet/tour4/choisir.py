@@ -6,7 +6,7 @@ def s(d):
 by=collections.defaultdict(dict)
 for r in csv.DictReader(open('releves/recherches.csv'),delimiter='|'):
     if s(r['duree'])>=180 and r['cid'].startswith('UC'): by[r['langue'],r['formule']].setdefault(r['cid'],[]).append(r)
-random.seed(1); L=[]
+random.seed(1); G=[]
 for k,c in sorted(by.items()):
-    ids=sorted(c); random.shuffle(ids); n=45 if k[0]=='fr' else 20; L+=ids[:n]; print(k,len(c),end='; ')
-L=list(dict.fromkeys(L)); print('\n',len(L)); json.dump(L,open('releves/chaines_a_lire.json','w'))
+    ids=sorted(c); random.shuffle(ids); n=26 if k[0]=='fr' else 12; G.append(ids[:n])
+L=list(dict.fromkeys(g[i] for i in range(45) for g in G if i<len(g))); print(len(L))  # tour à tour entre formules; json.dump(L,open('releves/chaines_a_lire.json','w'))
