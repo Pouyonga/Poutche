@@ -53,7 +53,7 @@ P=[
 ("Après, le fichier compte encore quelques personnes, par moments. Cinq à Fleury, en 1990. Et à Cumières, la même année, une seule. Depuis 1999, c'est zéro partout.",.8),
 # --- octobre : la fête, le vote
 ("Octobre. Premier dimanche du mois, à Cumières. Et là, surprise : il y a du monde ! Chaque année, le maire rassemble les descendants des anciens habitants.",.45),
-("Leurs grands-parents, ou leurs arrière-grands-parents, avaient une maison ici. Pendant quelques heures, le village à zéro habitant est plein. Et le soir, tout le monde rentre chez soi.",.7),
+("Leurs familles vivaient ici, avant la guerre. Pendant quelques heures, il y a de nouveau des voix dans le village. Et le soir, tout le monde rentre chez soi.",.7),
 ("Quelques jours plus tard, tu votes de l'argent pour une école maternelle. Et tu n'as pas un seul enfant dans ta commune.",.6),
 ("Ta commune fait partie de l'agglomération de Verdun, donc tu as une voix. Voici la délibération du 8 octobre 2026 : les six noms y sont, trois présents, trois représentés. Et dans ce budget, il y a l'agrandissement d'une maternelle.",.5),
 ("Tu trouves ça beau, ou tu trouves ça bizarre ?",.8),

@@ -1,4 +1,4 @@
-# Texte à relire : 7722 caractères, environ 8 min 04
+# Texte à relire : 7695 caractères, environ 8 min 03
 
 1. [0:00] Félicitations, tu es maire. Tu as l'écharpe, le budget, et plus de mille hectares de territoire. Il te manque juste un détail : des habitants.
 2. [0:08] Regarde le fichier de l'Insee. Fleury-devant-Douaumont, dans la Meuse. Population en 2025 : zéro. Et pourtant, la commune existe, et quelqu'un la dirige.
@@ -38,15 +38,15 @@
 36. [5:31] Pourquoi il n'y a plus personne ? Je n'ai pas trouvé de document solide qui l'explique, alors je ne vais rien inventer. Si ta famille vient de là, raconte-moi en commentaire.
 37. [5:42] Après, le fichier compte encore quelques personnes, par moments. Cinq à Fleury, en 1990. Et à Cumières, la même année, une seule. Depuis 1999, c'est zéro partout.
 38. [5:52] Octobre. Premier dimanche du mois, à Cumières. Et là, surprise : il y a du monde ! Chaque année, le maire rassemble les descendants des anciens habitants.
-39. [6:02] Leurs grands-parents, ou leurs arrière-grands-parents, avaient une maison ici. Pendant quelques heures, le village à zéro habitant est plein. Et le soir, tout le monde rentre chez soi.
-40. [6:13] Quelques jours plus tard, tu votes de l'argent pour une école maternelle. Et tu n'as pas un seul enfant dans ta commune.
-41. [6:21] Ta commune fait partie de l'agglomération de Verdun, donc tu as une voix. Voici la délibération du 8 octobre 2026 : les six noms y sont, trois présents, trois représentés. Et dans ce budget, il y a l'agrandissement d'une maternelle.
-42. [6:35] Tu trouves ça beau, ou tu trouves ça bizarre ?
-43. [6:38] Les deux se défendent. Une voix pour zéro habitant, c'est étrange. Mais il y a des chemins, des chapelles, des visiteurs. Il faut bien que quelqu'un s'en occupe.
-44. [6:48] Novembre. L'heure du verdict. Est-ce qu'on supprime ton poste ? Sur la carte, ce serait simple. On donne tes terres au voisin, et on efface une ligne.
-45. [6:57] Dans l'Aisne, d'après Wikipédia, c'est arrivé à d'autres villages détruits. Et le maire de Louvemont le disait déjà en 2014 : il ne faudrait pas qu'un jour, un redécoupage décide que ces villages ne servent à rien.
-46. [7:10] Regarde ce qu'il te reste. Plus de mairie, plus d'école. Une chapelle, des bornes, et un nom sur un panneau.
-47. [7:18] Ce nom, d'ailleurs, existe aussi en Normandie. Là-bas, une commune s'appelait Allemagne. En pleine guerre, c'était difficile à porter. Alors elle a pris le nom de Fleury, en hommage. C'est aujourd'hui Fleury-sur-Orne.
-48. [7:31] Décembre. Ton année est finie. Tu as fait tondre, voté un budget, marié un couple, répondu au téléphone. Et tu n'as pas croisé un seul habitant.
-49. [7:40] Alors, à quoi sert le maire d'un village de zéro habitant ? À ce que l'endroit garde son nom, que les traces restent visibles, et que quelqu'un réponde quand on retrouve un soldat.
-50. [7:51] Maintenant, à toi de voter. On garde ton poste, ou on le supprime ? Dis-moi pourquoi en commentaire. Moi, je le garde.
+39. [6:02] Leurs familles vivaient ici, avant la guerre. Pendant quelques heures, il y a de nouveau des voix dans le village. Et le soir, tout le monde rentre chez soi.
+40. [6:12] Quelques jours plus tard, tu votes de l'argent pour une école maternelle. Et tu n'as pas un seul enfant dans ta commune.
+41. [6:19] Ta commune fait partie de l'agglomération de Verdun, donc tu as une voix. Voici la délibération du 8 octobre 2026 : les six noms y sont, trois présents, trois représentés. Et dans ce budget, il y a l'agrandissement d'une maternelle.
+42. [6:33] Tu trouves ça beau, ou tu trouves ça bizarre ?
+43. [6:37] Les deux se défendent. Une voix pour zéro habitant, c'est étrange. Mais il y a des chemins, des chapelles, des visiteurs. Il faut bien que quelqu'un s'en occupe.
+44. [6:47] Novembre. L'heure du verdict. Est-ce qu'on supprime ton poste ? Sur la carte, ce serait simple. On donne tes terres au voisin, et on efface une ligne.
+45. [6:56] Dans l'Aisne, d'après Wikipédia, c'est arrivé à d'autres villages détruits. Et le maire de Louvemont le disait déjà en 2014 : il ne faudrait pas qu'un jour, un redécoupage décide que ces villages ne servent à rien.
+46. [7:09] Regarde ce qu'il te reste. Plus de mairie, plus d'école. Une chapelle, des bornes, et un nom sur un panneau.
+47. [7:16] Ce nom, d'ailleurs, existe aussi en Normandie. Là-bas, une commune s'appelait Allemagne. En pleine guerre, c'était difficile à porter. Alors elle a pris le nom de Fleury, en hommage. C'est aujourd'hui Fleury-sur-Orne.
+48. [7:29] Décembre. Ton année est finie. Tu as fait tondre, voté un budget, marié un couple, répondu au téléphone. Et tu n'as pas croisé un seul habitant.
+49. [7:38] Alors, à quoi sert le maire d'un village de zéro habitant ? À ce que l'endroit garde son nom, que les traces restent visibles, et que quelqu'un réponde quand on retrouve un soldat.
+50. [7:50] Maintenant, à toi de voter. On garde ton poste, ou on le supprime ? Dis-moi pourquoi en commentaire. Moi, je le garde.
