@@ -1,4 +1,4 @@
-# La Case aux Secrets : plan de janvier 2027 (une vidéo tous les deux jours)
+# La Cour aux Secrets : plan de janvier 2027 (une vidéo tous les deux jours)
 
 | Date | N° | Vidéo | État |
 |---|---|---|---|

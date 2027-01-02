@@ -10,7 +10,7 @@ Sena a une nuit pour trouver le vrai coupable. Elle prend un peu de teinture ble
 
 Et vous, à qui auriez-vous pardonné ? Dites-le en commentaire.
 
-La Case aux Secrets : une famille, un secret, une vérité qui éclate.
+La Cour aux Secrets : une famille, un secret, une vérité qui éclate.
 
 Cette histoire est une fiction originale. Les personnages sont imaginaires. Les voix sont des voix de synthèse.
 

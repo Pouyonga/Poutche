@@ -1,4 +1,4 @@
-Fabrique le film numéro NN de ma chaîne « La Case aux Secrets ».
+Fabrique le film numéro NN de ma chaîne « La Cour aux Secrets ».
 
 D'abord : git fetch origin, puis récupère dans ta branche claude/affectionate-knuth-1pyzlz et la branche où se trouvent les scénarios (cherche contes/scenarios/NN_*.md dans les branches récentes). Lis contes/FABRICATION.md en entier, contes/PLAN_JANVIER.md, le scénario NN, et ta mémoire sur la chaîne.
 
