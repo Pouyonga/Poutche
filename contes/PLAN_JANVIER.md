@@ -12,7 +12,7 @@
 | mar. 19 | 8 | La servante qui savait lire | scénario écrit (`scenarios/08_servante.md`) |
 | jeu. 21 | 9 | L'enfant laissée à la gare (+ bande-annonce de la série, en Short) | scénario écrit (`scenarios/09_gare.md`) ; bande-annonce à écrire |
 | sam. 23 | 10 | Série « Mon mari mort m'a envoyé de l'argent », épisode 1 | scénario écrit (`scenarios/10_mari_mort_ep1.md`) |
-| lun. 25 | 11 | Série, épisode 2 | scénario à écrire |
+| lun. 25 | 11 | Série, épisode 2 | scénario écrit (`scenarios/11_mari_mort_ep2.md`) |
 | mer. 27 | 12 | Série, épisode 3 et fin | scénario à écrire |
 | ven. 29 | 13 | Ma sœur a pris ma place dans l'avion | scénario à écrire |
 | dim. 31 | 14 | Elle avait honte de sa mère, vendeuse de beignets | scénario à écrire |
