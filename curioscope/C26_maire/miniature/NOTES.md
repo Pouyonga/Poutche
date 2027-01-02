@@ -10,3 +10,5 @@ Limites : montage visible en grand, pas de présence humaine, ruines peu lisible
 **2 janvier 2027 : le créateur valide « MAIRE DE QUI ? » et demande l'écharpe.**
 Photo choisie (une écharpe seule, sans personne : pas de buste d'un vrai maire, il n'était pas à Fleury) : « Écharpe tricolore de maire (France).jpg », Claude Humbert, 26 mai 2020, CC BY-SA 4.0 d'après la page (à relire) : https://commons.wikimedia.org/wiki/File:%C3%89charpe_tricolore_de_maire_(France).jpg
 Wikimedia a refusé le téléchargement automatique (règles sur les robots) : ne pas contourner, le créateur joint la photo dans le chat. Ensuite : détourer, poser sur le panneau (essai `z`), refaire juger à 168 px. La miniature devra être partagée sous la même licence.
+
+**Version avec écharpe (fonction `G2`), 2 janvier 2027.** Photo jointe par le créateur, `photos/echarpe.jpg`, détourée par `miniature/detoure.py`. Avis neutres : écharpe couchée 6,5 ; accrochée 7,5 ; F1 7 ; F2 6,5. G2 corrige le « T » caché et l'inclinaison, sans nouvel avis. Limites : l'effet de montage se voit en grand, et l'écharpe peut se lire comme un drapeau en petit.

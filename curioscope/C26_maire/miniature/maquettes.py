@@ -73,8 +73,30 @@ def w():im=fond('fleury_1916',100,140,1480);pose(im,panneau(1400),-90,-55);et(im
 def x():im=fond('ruines_1916',28,850,1225);k=panneau(1400);pose(im,k,-90,-55);return im
 def y():im=fond('ruines_1916',28,850,1225);pose(im,panneau(1400),-90,-55);et(im,'À TOI ?',250,600,380,R,BL,-2);return im
 def z():im=fond('ruines_1916',28,850,1225);pose(im,panneau(1400),-90,-55);et(im,'MAIRE DE QUI ?',395,600,690,R,BL,-2);return im
+def ech(w,rot=0,flip=False,br=1.12):
+    k=Image.open('photos/echarpe.png');a=k.split()[3];r=ImageEnhance.Color(ImageEnhance.Brightness(k.convert('RGB')).enhance(br)).enhance(1.1);r.putalpha(a)
+    if flip:r=r.transpose(Image.FLIP_LEFT_RIGHT)
+    r=r.resize((w,int(w*r.height/r.width)),Image.LANCZOS);return r.rotate(rot,resample=Image.BICUBIC,expand=True) if rot else r
+RU=lambda:fond('ruines_1916',28,850,1225)
+def A():im=RU();pose(im,panneau(1400),-90,-55);pose(im,ech(720),565,362);et(im,'MAIRE DE QUI ?',330,612,600,R,BL,-2);return im
+def B():im=RU();pose(im,panneau(1330),-95,-60);pose(im,ech(820,4),530,300);et(im,'MAIRE DE QUI ?',330,612,600,R,BL,-2);return im
+def C():im=RU();pose(im,panneau(1270),-112,-50);pose(im,ech(930,62),800,-262);et(im,'MAIRE DE QUI ?',350,600,620,R,BL,-2);return im
+def D():im=RU();pose(im,panneau(1400),-90,-55);pose(im,ech(860,20),560,220);et(im,'MAIRE DE QUI ?',330,612,600,R,BL,-2);return im
+def porte(im,k,x,y):   # ombre large + ombre de contact, tissu un peu adouci et réchauffé
+    a=k.split()[3];r=ImageEnhance.Color(k.convert('RGB')).enhance(.88);q=np.asarray(r).astype(float)*np.array((1.0,.965,.90));r=Image.fromarray(q.clip(0,255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(.5))
+    for dx,dy,b,f in((-16,26,16,.6),(-5,8,4,.75)):
+        o=Image.new('RGBA',k.size,(14,8,6,0));o.putalpha(a.filter(ImageFilter.GaussianBlur(b)).point(lambda v,f=f:int(v*f)));im.paste(o,(x+dx,y+dy),o)
+    im.paste(r,(x,y),a)
+def E1():im=RU();pose(im,panneau(1250),-112,-46);porte(im,ech(1000,80),760,-330);et(im,'MAIRE DE QUI ?',350,604,660,R,BL,-2);return im
+def E2():im=RU();pose(im,panneau(1210),-106,-40);porte(im,ech(1120,70),660,-420);et(im,'MAIRE DE QUI ?',350,600,660,R,BL,-2);return im
+def E3():im=RU();pose(im,panneau(1270),-112,-50);porte(im,ech(1000,97),800,-330);et(im,'MAIRE DE QUI ?',350,604,660,R,BL,-2);return im
+def E4():im=RU();pose(im,panneau(1210),-106,-40);porte(im,ech(1120,84,True),700,-420);et(im,'MAIRE DE QUI ?',350,600,660,R,BL,-2);return im
+def F1():im=RU();pose(im,panneau(1235),-112,-44);porte(im,ech(1000,93),850,-395);et(im,'MAIRE DE QUI ?',362,600,680,R,BL,-2);return im
+def F2():im=RU();pose(im,panneau(1235),-112,-44);porte(im,ech(1050,82),812,-420);et(im,'MAIRE DE QUI ?',362,600,680,R,BL,-2);return im
+def G1():im=RU();pose(im,panneau(1190),-112,-30);porte(im,ech(1000,93),882,-385);et(im,'MAIRE DE QUI ?',362,600,680,R,BL,-2);return im
+def G2():im=RU();pose(im,panneau(1190),-112,-30);porte(im,ech(960,86),872,-345);et(im,'MAIRE DE QUI ?',362,600,680,R,BL,-2);return im
 L=[]
-for nom in 'zxwy':
+for nom in ('G1','G2'):
     im=globals()[nom]();im.save(f'{O}/m_{nom}.jpg',quality=92);L.append(im)
 S=Image.new('RGB',(1300,850),'#181818')
 for i,im in enumerate(L):S.paste(im.resize((640,360)),(5+650*(i%2),5+370*(i//2)));S.paste(im.resize((168,94),Image.LANCZOS),(5+i*190,750))
