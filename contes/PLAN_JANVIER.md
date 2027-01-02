@@ -6,7 +6,7 @@
 | jeu. 7 | 2 | Le cahier de Lomé | prête |
 | sam. 9 | 3 | Deux mariages, le même samedi | scénario écrit (`scenarios/03_deux_mariages.md`) |
 | lun. 11 | 4 | Elle est rentrée de Paris en haillons | scénario écrit (`scenarios/04_haillons.md`) |
-| mer. 13 | 5 | L'arnaqueur et la dame seule | scénario à écrire |
+| mer. 13 | 5 | L'arnaqueur et la dame seule | scénario écrit (`scenarios/05_arnaqueur.md`) |
 | ven. 15 | 6 | Sept ans sans enfant | scénario à écrire |
 | dim. 17 | 7 | L'argent que j'envoyais pour la maison | scénario à écrire |
 | mar. 19 | 8 | La servante qui savait lire | scénario à écrire |
