@@ -30,20 +30,20 @@ Accessoires : le téléphone d'Awa et son écran ; la photo de mariage ; le pilo
 
 ## 5. Le texte
 
-Environ 35 secondes : 420 signes dits, silences compris. Musique : une seule note tenue, puis la vibration du téléphone comme rythme.
+Environ 35 secondes : 430 signes dits, plus 7 secondes de silences. Musique : une seule note tenue, puis la vibration du téléphone comme rythme.
 
 ```python
 # Bande-annonce de la série (Short vertical, 35 s) : fiction. (qui, texte avec indications de jeu, silence après en s)
 N,A,H,B='CONTEUR','AWA','HADJA','BOUKARY'
 TXT=[
 ('vibration',[(N,"[grave] Ouagadougou. Trois mois après l'enterrement de son mari…",.6),
- (A,"[lit, la voix blanche] Cinquante mille francs. Expéditeur… Karim ?",1.0)]),
+ (A,"[lit, la voix blanche] Cinquante mille francs. Expéditeur… Karim ?",.8)]),
 ('message',[(A,"[lit, très bas] « Ne dis rien à ma mère. »",1.2)]),
-('questions',[(B,"[rieur] Grande sœur, ici, on envoie, on retire. On ne ressuscite pas.",.5),
+('questions',[(B,"[rieur] Ici, on envoie, on retire. On ne ressuscite pas.",.4),
  (H,"[sèche] Qu'est-ce que tu me caches ?",.6),
  (A,"[voix off, un souffle] J'ai compté les pelletées. Quarante-deux.",1.0)]),
 ('titre',[(N,"[grave] Qui tient le téléphone d'un mort ?",.8),
- (N,"« Mon mari mort m'a envoyé de l'argent. » Trois épisodes. Dès samedi, sur La Cour aux Secrets.",1.5)])]
+ (N,"« Mon mari mort m'a envoyé de l'argent. » Trois épisodes. Dès samedi.",1.5)])]
 ```
 
 ## 6. Ce qu'on voit, plan par plan

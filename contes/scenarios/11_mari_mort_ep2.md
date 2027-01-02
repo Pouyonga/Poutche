@@ -50,7 +50,7 @@ Accessoires : les deux téléphones avec le même message ; le poisson frit dans
 # Série « Mon mari mort m'a envoyé de l'argent », épisode 2 : histoire originale, fiction. (qui, texte avec indications de jeu, silence après en s)
 N,A,M,B,H='CONTEUR','AWA','MARIAM','BOUKARY','HADJA'
 TXT=[
-('rappel',[(N,"[grave] Ouagadougou. Le mari d'Awa est mort depuis trois mois. Pourtant, son numéro lui envoie de l'argent, avec un ordre : « Ne dis rien à ma mère. » Et ce même numéro paie, depuis six ans, une autre femme… qui a un petit garçon.",2.0)]),
+('rappel',[(N,"[grave] Ouagadougou. Un petit garçon vient de sourire à Awa. Avec le sourire de son mari, mort depuis trois mois. Ce mari dont le numéro lui envoie encore de l'argent, avec un ordre : « Ne dis rien à ma mère. » Et qui payait en secret, depuis six ans… la mère de cet enfant.",2.0)]),
 ('marche',[(M,"[sans lever les yeux] Du poisson ? Deux cents francs la pièce.",.5),
  (A,"[tendue] Je suis la femme de Karim.",.8),
  (M,"Je sais. Il avait ta photo dans son porte-monnaie. Tu es mieux en vrai.",.6),

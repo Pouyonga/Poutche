@@ -149,14 +149,14 @@ TXT=[
 7. **hopital** : souvenir bleuté : une table de chevet d'hôpital, le téléphone fêlé avec son autocollant ; fondu : la même table, vide, au matin. Le visage fermé de Hadja dans le couloir.
 8. **deuxieme** : l'aube ; Awa assise sur son lit, le téléphone dans les deux mains. La vibration. Elle lit, lève les yeux vers la robe rouge. Souvenir très court : Karim, dans l'encadrement de la porte, rit en la regardant essayer le tissu.
 9. **fil** : la nuit, sous la lampe, l'aiguille pique le tissu rouge. L'ombre de Hadja s'allonge sur la véranda ; elle touche l'ourlet du bout des doigts, vérifie un point, repart sans se retourner.
-9 bis. **cimetiere** : brume de l'aube ; une tombe de terre ; la main d'Awa à plat dessus. Quatre noix de kola sur une pierre. Des empreintes étroites dans la poussière. Le gardien, appuyé sur sa pelle, montre le chemin d'un geste du menton.
-10. **bracelets** : le pilon monte et descend ; à chaque coup, les quatre bracelets s'entrechoquent (on les voit, sans insister). Awa, un seau à la main, ouvre la bouche, la referme.
-11. **releve** : le kiosque au crépuscule ; un rouleau de papier sort de la machine, interminable ; le doigt de Boukary descend le long d'une colonne de « 50 000 ». Awa recule d'un pas.
-12. **nuit** : la photo de mariage à la lueur du téléphone : le sourire en coin, les oreilles. Nafi endormie à côté. Sur l'écran, un numéro composé, le pouce suspendu au-dessus ; elle éteint.
-13. **adresse** : Boukary écrit « Tampouy, le 5, midi » dans la paume d'Awa avec un stylo. Il baisse ses lunettes de soleil pour la première fois. Puis il ouvre les bras : elle prend ses mesures pour une veste.
-14. **tampouy** : le marché, la fumée des fritures ; Awa derrière un étal de tomates, son téléphone qui vibre. De dos, une grande femme au foulard orange devant un kiosque ; ses doigts comptent les billets ; une petite main accrochée à son pagne.
-15. **sourire** : les pieds d'Awa avancent seuls entre les étals. Le garçon se retourne : les oreilles, puis le sourire en coin, exactement celui de la photo. Arrêt sur image.
-16. **fin** : écran coupé en deux : à gauche la photo de Karim, à droite le visage de l'enfant. Noir. Carton : « Épisode 2 : lundi ».
+10. **cimetiere** : brume de l'aube ; une tombe de terre ; la main d'Awa à plat dessus. Quatre noix de kola sur une pierre. Des empreintes étroites dans la poussière. Le gardien, appuyé sur sa pelle, montre le chemin d'un geste du menton.
+11. **bracelets** : le pilon monte et descend ; à chaque coup, les quatre bracelets s'entrechoquent (on les voit, sans insister). Awa, un seau à la main, ouvre la bouche, la referme.
+12. **releve** : le kiosque au crépuscule ; un rouleau de papier sort de la machine, interminable ; le doigt de Boukary descend le long d'une colonne de « 50 000 ». Awa recule d'un pas.
+13. **nuit** : la photo de mariage à la lueur du téléphone : le sourire en coin, les oreilles. Nafi endormie à côté. Sur l'écran, un numéro composé, le pouce suspendu au-dessus ; elle éteint.
+14. **adresse** : Boukary écrit « Tampouy, le 5, midi » dans la paume d'Awa avec un stylo. Il baisse ses lunettes de soleil pour la première fois. Puis il ouvre les bras : elle prend ses mesures pour une veste.
+15. **tampouy** : le marché, la fumée des fritures ; Awa derrière un étal de tomates, son téléphone qui vibre. De dos, une grande femme au foulard orange devant un kiosque ; ses doigts comptent les billets ; une petite main accrochée à son pagne.
+16. **sourire** : les pieds d'Awa avancent seuls entre les étals. Le garçon se retourne : les oreilles, puis le sourire en coin, exactement celui de la photo. Arrêt sur image.
+17. **fin** : écran coupé en deux : à gauche la photo de Karim, à droite le visage de l'enfant. Noir. Carton : « Épisode 2 : lundi ».
 
 ## 7. Description YouTube et commentaire épinglé
 

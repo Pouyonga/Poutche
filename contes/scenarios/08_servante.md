@@ -6,7 +6,7 @@ Sortie prévue : mardi 19 janvier 2027. Niamey, Niger. Fiction.
 
 **Titre :** On m'a engagée parce que je ne savais pas lire. J'avais menti
 
-**Miniature :** la nuit, une jeune bonne à genoux lit une lettre à la lueur d'une lampe, une boîte en fer ouverte devant elle ; derrière, dans l'ombre de la porte, un vieil homme en grand boubou tient un journal à l'envers. Texte : « ELLE SAIT LIRE ».
+**Miniature :** la nuit, une jeune bonne à genoux lit une lettre à la lueur d'une lampe, une boîte en fer ouverte devant elle ; derrière elle, assis, un vieil homme en grand boubou tient un journal à l'envers. Texte : « ELLE SAIT LIRE ».
 
 ## 2. Le secret
 
@@ -42,9 +42,9 @@ Accessoires : la boîte à biscuits en fer rouillée ; trente et une enveloppes 
 # « La servante qui savait lire » : histoire originale, fiction. (qui, texte avec indications de jeu, silence après en s)
 N,R,E,H,S='CONTEUR','REKIA','ELHADJ','HADIZA','SALIF'
 TXT=[
-('accroche',[(N,"[à voix basse] Niamey, minuit. Dans le bureau de son patron, une bonne de dix-neuf ans ouvre une boîte en fer. Dedans, des lettres. Elle en déplie une. Et ses lèvres bougent.",.7),
- (R,"[chuchote] Mon cher père…",1.0),
- (N,"[grave] Dans cette maison, tout le monde croit qu'elle ne sait pas lire. C'est même pour ça qu'on l'a engagée.",2.6)]),
+('accroche',[(N,"[grave] Niamey. Dans la cour d'une grande maison, un vieil homme riche tient une lettre. Devant tous ses employés, sa femme lui ordonne de la lire.",.6),
+ (H,"[forte] Lis-la ! Qu'on sache ce que ta bonne te volait !",.9),
+ (N,"Il ne peut pas. Il n'a jamais su lire. Personne ne le sait. Sauf la bonne, justement. Celle qu'on avait engagée… parce qu'elle jurait ne pas savoir lire.",2.8)]),
 ('embauche',[(N,"[calme] Sept mois plus tôt. La maison d'El Hadj Boubacar, le plus gros commerçant de tissus du Grand Marché. C'est sa femme, Hadiza, qui choisit les bonnes.",.6),
  (H,"[rapide] Ton nom ?",.3),(R,"Aïcha, madame.",.4),
  (H,"Tu viens d'où ?",.3),(R,"D'un village, vers Dosso, madame.",.4),
@@ -121,7 +121,7 @@ TXT=[
  (E,"[dur] Et c'est lui qui savait écrire.",1.2),
  (R,"[pose le stylo] Je n'écris pas ça.",.8),
  (E,"[un temps] Alors je l'écrirai moi-même. … Montre-moi.",2.6)]),
-('un_mot',[(N,"[chaleureux] Il a fallu un mois. Chaque nuit, un grand-père de soixante et onze ans, penché sur un cahier d'écolier, la langue entre les dents. Et une bonne qui disait : « Peut mieux faire. »",1.0),
+('un_mot',[(N,"[chaleureux] Il a fallu un mois. Chaque nuit, un grand-père de soixante et onze ans, penché sur un cahier d'écolier, la langue entre les dents. Et une bonne qui disait : « Recommencez, El Hadj. »",1.0),
  (N,"La trente-troisième lettre est partie pour Parakou. Elle ne contenait qu'un seul mot. Écrit gros. De travers.",1.0),
  (N,"[ému] Dans sa classe, un instituteur a ouvert l'enveloppe. Il n'a pas reconnu l'écriture. Évidemment. Il ne l'avait jamais vue. Le mot, c'était : « Viens. »",3.4)]),
 ('fin',[(N,"[chaleureux] Vingt-cinq ans de silence. La faute du père, qui ne savait pas lire… ou du fils, qui n'est jamais revenu ? Et vous : à qui auriez-vous pardonné ?",5.0)])]
@@ -129,7 +129,7 @@ TXT=[
 
 ## 6. Ce qu'on voit, scène par scène
 
-1. **accroche** : une lampe ; deux mains soulèvent le couvercle d'une boîte rouillée ; des enveloppes serrées. Le visage de la bonne, éclairé par en dessous, ses lèvres qui suivent les lignes. Au fond, un coffre vert entrouvert.
+1. **accroche** : plein soleil, une cour ; un cercle d'employés. Au centre, un vieil homme en boubou bleu, une feuille dans les mains ; une femme en voile rose, le bras tendu vers lui. Très gros plan : ses yeux derrière les lunettes dorées, qui ne bougent pas sur les lignes. En bordure du cercle, une jeune bonne, pieds nus, le regarde.
 2. **embauche** : Hadiza, assise comme une reine, bracelets qui tintent ; la jeune fille debout, baluchon aux pieds. Derrière elles, sur une étagère, des piles de factures. Hadiza coche une case imaginaire.
 3. **journal** : la terrasse, le fleuve au loin. El Hadj en majesté derrière son journal ; on voit les titres, tête en bas. Le torchon d'Aïcha glisse sur la table et fait pivoter la page. Deux regards par-dessus les lunettes dorées.
 4. **notice** : une notice dépliée, immense, qu'il tient à bout de bras. Aïcha pose deux comprimés dans sa paume, un par un. Il les avale, digne.
@@ -151,7 +151,7 @@ TXT=[
 ## 7. Description YouTube et commentaire épinglé
 
 **Description :**
-À Niamey, on engage Aïcha comme bonne pour une seule raison : elle dit qu'elle ne sait pas lire. Dans cette maison, il y a trop de papiers. Mais la nuit, elle ouvre une boîte en fer cachée dans le coffre du patron, et elle lit. Trente et une lettres que personne n'a jamais ouvertes. Pourquoi ?
+À Niamey, on engage Aïcha comme bonne pour une seule raison : elle dit qu'elle ne sait pas lire. Dans cette maison, il y a trop de papiers. Mais la nuit, le patron la fait venir dans son bureau, ouvre son coffre, et en sort une vieille boîte en fer. Trente et une lettres que personne n'a jamais ouvertes. Pourquoi ?
 
 Une histoire originale de La Cour aux Secrets.
 Ceci est une fiction : les personnages, les noms et les faits sont inventés. Toute ressemblance avec des personnes réelles serait un hasard.
