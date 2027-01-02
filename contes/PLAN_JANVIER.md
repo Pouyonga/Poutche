@@ -10,7 +10,7 @@
 | ven. 15 | 6 | Sept ans sans enfant | scénario écrit (`scenarios/06_sept_ans.md`) |
 | dim. 17 | 7 | L'argent que j'envoyais pour la maison | scénario écrit (`scenarios/07_maison.md`) |
 | mar. 19 | 8 | La servante qui savait lire | scénario écrit (`scenarios/08_servante.md`) |
-| jeu. 21 | 9 | L'enfant laissée à la gare (+ bande-annonce de la série, en Short) | scénario à écrire |
+| jeu. 21 | 9 | L'enfant laissée à la gare (+ bande-annonce de la série, en Short) | scénario écrit (`scenarios/09_gare.md`) ; bande-annonce à écrire |
 | sam. 23 | 10 | Série « Mon mari mort m'a envoyé de l'argent », épisode 1 | scénario à écrire |
 | lun. 25 | 11 | Série, épisode 2 | scénario à écrire |
 | mer. 27 | 12 | Série, épisode 3 et fin | scénario à écrire |
