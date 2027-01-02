@@ -15,7 +15,7 @@
 | lun. 25 | 11 | Série, épisode 2 | scénario écrit (`scenarios/11_mari_mort_ep2.md`) |
 | mer. 27 | 12 | Série, épisode 3 et fin | scénario écrit (`scenarios/12_mari_mort_ep3.md`) |
 | ven. 29 | 13 | Ma sœur a pris ma place dans l'avion | scénario écrit (`scenarios/13_avion.md`) |
-| dim. 31 | 14 | Elle avait honte de sa mère, vendeuse de beignets | scénario à écrire |
+| dim. 31 | 14 | Elle avait honte de sa mère, vendeuse de beignets | scénario écrit (`scenarios/14_beignets.md`) |
 
 En réserve pour février : Les jumelles et le seul cartable ; Le gardien de nuit.
 Budget voix : 3 900 crédits au plus par film, environ 47 000 pour les 12 films à faire.
