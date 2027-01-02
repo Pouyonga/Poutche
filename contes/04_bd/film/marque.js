@@ -1,4 +1,4 @@
-// identité de la chaîne « La Case aux Secrets » : node rendu_mini.js image profil 0 - p.jpg banniere 0 - b.jpg (profil : recadrer le carré central)
+// identité de la chaîne « La Cour aux Secrets » : node rendu_mini.js image profil 0 - p.jpg banniere 0 - b.jpg (profil : recadrer le carré central)
 const CHUT=t=>({f:.12,b:.05,rx:0,ry:.05,si:-.35,se:0,oeil:.98,sour:.1,bo:0,bw:.7,g:{p:[84,46],pose:'index',an:CHUT.an,dev:1},d:{p:[150,340],pose:'tient'}});CHUT.an=-.9;
 const nomCh=(x,y,z,al='center')=>{C.save();C.textAlign=al;C.textBaseline='middle';C.lineJoin='round';const l=[['LA CASE',z*.62,'#fff6e0',-z*.52],['AUX SECRETS',z,'#ffc53d',z*.30]];for(const[s,q,c,d]of l){C.font=`800 ${q}px gros`;C.lineWidth=q*.24;C.strokeStyle=TR;C.strokeText(s,x,y+d);C.fillStyle=c;C.fillText(s,x,y+d)}C.restore()};
 SCB.profil=()=>{const t=3;degr([0,'#e2574c'],[1,'#b8324a']);halo_(960,430,760,'#ffb35a',.75);perso('ayoko',945,600,1.66,CHUT,t,{L:1})};

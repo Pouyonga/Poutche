@@ -1,4 +1,4 @@
-# Fabriquer un film de La Case aux Secrets
+# Fabriquer un film de La Cour aux Secrets
 
 Modèle : `05_viande/` (8 min 15, adoré par le créateur). Créer `contes/NN_nom/` et y copier les scripts ; adapter les chemins. Tout est dessiné par code (Canvas 2D dans Chromium, 1920x1080, 25 images/s).
 

@@ -1,10 +1,10 @@
-# La Case aux Secrets : plan de janvier 2027 (une vidéo tous les deux jours)
+# La Cour aux Secrets : plan de janvier 2027 (une vidéo tous les deux jours)
 
 | Date | N° | Vidéo | État |
 |---|---|---|---|
 | mar. 5 | 1 | Ma belle-mère comptait les morceaux de viande | prête |
 | jeu. 7 | 2 | Le cahier de Lomé | prête |
-| sam. 9 | 3 | Deux mariages, le même samedi | scénario à écrire |
+| sam. 9 | 3 | Deux mariages, le même samedi | scénario écrit (`scenarios/03_deux_mariages.md`) |
 | lun. 11 | 4 | Elle est rentrée de Paris en haillons | scénario à écrire |
 | mer. 13 | 5 | L'arnaqueur et la dame seule | scénario à écrire |
 | ven. 15 | 6 | Sept ans sans enfant | scénario à écrire |

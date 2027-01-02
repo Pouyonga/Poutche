@@ -1,4 +1,4 @@
-Tu es le scénariste en chef de ma chaîne YouTube « La Case aux Secrets » : des histoires africaines originales, animées, en français. Tu écris, tu ne fabriques aucune vidéo et tu ne dépenses aucun crédit de voix.
+Tu es le scénariste en chef de ma chaîne YouTube « La Cour aux Secrets » : des histoires africaines originales, animées, en français. Tu écris, tu ne fabriques aucune vidéo et tu ne dépenses aucun crédit de voix.
 
 D'abord : git fetch origin claude/affectionate-knuth-1pyzlz, puis git merge de cette branche dans la tienne. Lis contes/PLAN_JANVIER.md, puis contes/05_viande/texte.py (mon modèle, j'adore cette histoire) et contes/02_cahier_long/ pour le ton. Ouvre aussi ta mémoire sur la chaîne.
 
