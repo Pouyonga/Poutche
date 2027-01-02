@@ -102,3 +102,10 @@ QUI.zem={peau:'#8a5138',om:'#643428',lum:'#b57a55',homme:1,cou:70,ow:28,oh:21,le
  cheveux:(c,s,t,{f,dx,L})=>{cel(PL_([[-130+f*28,-50,1],[-140,-120],[-90,-184],[0,-196],[92,-184],[132,-118],[122-8*f,-50,1],[dx,-74]],9),'#2f6fc4',{L,d:24,lu:'#cfe6ff'});cel(PL_([[dx*1.3-96,-78],[dx*1.3,-96],[dx*1.3+96,-78],[dx*1.5+84,-52],[dx*1.5,-64],[dx*1.5-84,-52]]),'#1f4f94',{L,d:8})},manche:MAIL('#ffd21f','#b98a00','').manche,tenue:MAIL('#ffd21f','#39445e','229').tenue};
 
 for(const n of['bouchere','tantine'])QUI[n].manche=(c,k,L)=>{cel(PL_([k(-44,0),k(-22,-52),k(44,-60),[...k(84,-56),1],[...k(84,56),1],k(44,60),k(-22,52)],8),c.rob,{L,d:18,mot:()=>c===QUI.tantine?petales('#fff','#d2355f'):cercles('#ff9c6b','#d8403a',70)});li([k(80,-54),k(80,54)],8,'#fff')};
+
+// mêmes personnages, autres moments
+QUI.firminB={...QUI.firmin,main:'#3b62d6',mainOm:'#23398f'};
+QUI.senaB={...QUI.sena};
+const QUEUE=(c,s,t,{f,lag,L})=>{cel(PL_([[-20-f*40,-190],[-110-f*50-lag*8,-210],[-200-lag*14,-90],[-196-lag*20,90],[-150-lag*18,160],[-140-lag*12,20],[-120,-90]]),NUIT_C,{L,d:18,lu:REF_C})};
+QUI.autre={...QUI.tantine,peau:'#b0764f',om:'#85523a',lum:'#d69a6c',rob:'#1f7f6a',derriere:QUEUE,cheveux:(c,s,t,{f,dx,L})=>{cel(rase(f,dx,10,-112),NUIT_C,{L,d:22,lu:REF_C});li([[-60-f*20,-170],[-26-f*24,-196]],18,'#ffd24a')},boucle:L=>{const r=new Path2D();r.arc(0,24,24,0,TAU);cont(r,11);cont(r,5,'#ffd24a')}};
+QUI.fillette={...QUI.tantine,peau:'#7a4630',om:'#56301f',lum:'#a5683f',k:.64,cou:44,ow:37,oh:31,levre:'#b0434c',rob:'#8fd0e0',vis:QUI.dodji.vis,derriere:(c,s,t,{f,lag,L})=>{for(const q of[-1,1]){const x=q*118-f*18-lag*7;cel(boule(x,-130,54,50,9,.08),NUIT_C,{L,d:12,lu:REF_C});rondP(x-q*36,-104,13,'#ff6f91',TR,5)}},cheveux:(c,s,t,{f,dx,L})=>{cel(rase(f,dx,2,-106),NUIT_C,{L,d:20,lu:REF_C});li([[dx*.6,-108],[-10*f,-170]],5,'#8a6070')}};
