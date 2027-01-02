@@ -1,7 +1,9 @@
-const SC={tetes(t){fillR('#b98a5a');const n=['afi','ayoko','kossi','enfant'];n.forEach((k,j)=>{for(let i=0;i<7;i++)pos(150+i*270,180+j*255,.56,0,()=>tete(k,PERSOS[k],t,-1.57+i*.523,{...REPOS,bouche:i%3*.4}))})},
-corps(t){fillR('#b98a5a');['afi','ayoko','kossi'].forEach((k,j)=>{for(let i=0;i<5;i++)pantin(k,t,{x:130+j*640+i*135,y:520,z:.26,a:-1.2+i*.6})});for(let i=0;i<4;i++){pantin('kossi',t,{x:150+i*210,y:1040,z:.26,a:1.35,pas:i/4});pantin('afi',t,{x:1080+i*230,y:1040,z:.26,a:1.45,pas:i/4,cours:1,foulee:330})}}};
-const FL=t=>.8+.2*br(t*7)+.1*br(t*17),flammes=(t,l)=>{for(const[x,y,w,h,g]of l)feu(x,y,w,h,g,t)};
-const D_=k=>LG[k][0],FI=k=>LG[k][1],clin=(t,g)=>{const p=2.9+hash(g)*1.3,x=(t+hash(g+2)*3)%p;return ss(0,.06,x)*(1-ss(.1,.2,x))};
+Object.assign(SC,{tetes(t){fillR('#b98a5a');const n=['afi','ayoko','kossi','enfant'];n.forEach((k,j)=>{for(let i=0;i<7;i++)pos(150+i*270,180+j*255,.56,0,()=>tete(k,PERSOS[k],t,-1.57+i*.523,{...REPOS,bouche:i%3*.4}))})},
+corps(t){fillR('#b98a5a');['afi','ayoko','kossi'].forEach((k,j)=>{for(let i=0;i<5;i++)pantin(k,t,{x:130+j*640+i*135,y:520,z:.26,a:-1.2+i*.6})});for(let i=0;i<4;i++){pantin('kossi',t,{x:150+i*210,y:1040,z:.26,a:1.35,pas:i/4});pantin('afi',t,{x:1080+i*230,y:1040,z:.26,a:1.45,pas:i/4,cours:1,foulee:330})}}});
+SC.bras=t=>{fillR('#c99a68');['afi','ayoko','kossi'].forEach((k,j)=>{const H=[{},{md:{p:[.6,480,300],pose:'ouverte'},mg:{p:[1.1,640,160]}},{md:{p:[1,150,210],pose:'paume'}},{md:{p:[-.1,470,170],pose:'plat'}},{mg:{p:[.5,560,330],pose:'tient'},md:{p:[.5,560,330],pose:'tient'}},{md:{p:[.9,330,430],pose:'index'}}];H.forEach((h,i)=>pantin(k,t,{x:170+i*315,y:640+j*350-(j==2?10:0),z:.37,a:[0,.6,1.2,.35,1.4,-.9][i],...h}))})};
+SC.assis=t=>{fillR('#c99a68');['afi','ayoko','enfant'].forEach((k,j)=>[0,.6,1.35,-.9,3.1].forEach((a,i)=>pantin(k,t,{x:130+j*640+i*130,y:520,z:.24,a,assis:1,mg:{p:[.5,690,300]},md:{p:[.5,690,300]}})));[0,.5,1.2,-.7,3.1].forEach((a,i)=>pantin('kossi',t,{x:200+i*330,y:1060,z:.3,a,pas:i/5,foulee:200}))};
+SC.tous=t=>{fillR('#c99a68');Object.keys(PERSOS).forEach((k,i)=>{const X=90+(i%11)*175;pantin(k,t,{x:X,y:520,z:.28,a:.5});pantin(k,t,{x:X,y:1050,z:.28,a:3.05,pas:i/9,foulee:190})})};
+const D_=k=>LG[k][0],FI=k=>LG[k][1];
 let CM=null;const cam=(cx,cy,z,f)=>{C.save();C.translate(W/2,H/2);C.scale(z,z);C.translate(-cx,-cy);CM=C.getTransform();f();C.restore()},monde=f=>{C.save();C.setTransform(CM);f();C.restore()};
 const qui=(t,q)=>q.some(k=>t>D_(k)-.05&&t<FI(k)+.1);
 // jeu commun : bouche, hochements sur les mots, clignements, petites dérives
