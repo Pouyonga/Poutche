@@ -15,5 +15,6 @@ for f in (sys.argv[1:] or sorted(glob.glob('*.md'))):
         for q,t,_s in sc:c[q]+=len(t)
     n=sum(c.values());sil=sum(r[2] for _,sc in T for r in sc)
     ok='OK' if 7000<=n<=7800 else ('court' if n<7000 else 'TROP LONG')
+    if 'bande_annonce' in f:ok='bande-annonce, 35 s visées'
     print(f"{f}: {n} signes ({ok}), {len(T)} scènes, {len(c)} voix, conteur {100*c.get('CONTEUR',0)//n} %, ~{(n/13.5+sil)/60:.1f} min, crédits ~{n//2}")
     print('   ',dict(c))
