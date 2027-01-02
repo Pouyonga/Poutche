@@ -6,3 +6,7 @@ Photos (Wikimedia Commons ; auteur et licence à relever AVANT publication) :
 - fleury_1916.jpg : Fleury-devant-Douaumont-FR-55-fin_juin_1916-A.jpg
 - boulanger.jpg : Fleury-devant-Douaumont_2019_xy8.jpg
 Limites : montage visible en grand, pas de présence humaine, ruines peu lisibles en petit. Piste : vraie écharpe de maire photographiée.
+
+**2 janvier 2027 : le créateur valide « MAIRE DE QUI ? » et demande l'écharpe.**
+Photo choisie (une écharpe seule, sans personne : pas de buste d'un vrai maire, il n'était pas à Fleury) : « Écharpe tricolore de maire (France).jpg », Claude Humbert, 26 mai 2020, CC BY-SA 4.0 d'après la page (à relire) : https://commons.wikimedia.org/wiki/File:%C3%89charpe_tricolore_de_maire_(France).jpg
+Wikimedia a refusé le téléchargement automatique (règles sur les robots) : ne pas contourner, le créateur joint la photo dans le chat. Ensuite : détourer, poser sur le panneau (essai `z`), refaire juger à 168 px. La miniature devra être partagée sous la même licence.
