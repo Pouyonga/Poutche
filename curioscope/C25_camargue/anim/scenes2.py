@@ -115,7 +115,7 @@ def chantier(t,d,e):   # avant / après, zoom sur le port
 def limite(t,d,e):   # quatre départements, et la limite
     z=io(pr(t,e['z'],1.8));F,f=su(L(1180,1620,z),L(800,520,z),L(.9,3.1,z));
     for i,(n,q) in enumerate((('PYRÉNÉES-ORIENTALES',Q(42.60,2.55)),('AUDE',Q(43.10,2.65)),('HÉRAULT',Q(43.62,3.35)),('GARD',Q(43.95,4.15)))):
-        if z<.5:x,y=f(*q);E(F,t,e['q']+.25*i,cl(x,420,1700),y,n,80,AMB)
+        if z<.5:x,y=f(*q);E(F,t,e['q']+.25*i,cl(x,480,1700),cl(y,90,900),n,80,AMB)
     if z>0:
         P=[f(*Q(a,b)) for a,b in((43.72,4.47),(43.60,4.40),(43.55,4.36),(43.50,4.29),(43.455,4.24),(43.40,4.24))];trait(F,P,ROU,16,pr(t,e['z']+1.1,1.2),44)
     if z>=.9:

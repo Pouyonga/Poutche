@@ -54,6 +54,7 @@ const REFUS=process.env.COOKIES==='oui'?/^(j'accepte|tout accepter|accepter)\b/i
   const cadre=(bloc,av,ap)=>{   // agrandit autour du bloc sans prendre de grande photo
    let a=Math.max(0,bloc.y-av),z=Math.min(r.haut,bloc.y+bloc.h+ap);
    for(const i of r.im){ if(i.y+i.h<=bloc.y+4&&i.y+i.h>a) a=i.y+i.h+4; if(i.y>=bloc.y+bloc.h-4&&i.y<z) z=i.y-6; }
+   if(z-a<bloc.h+20){ a=Math.max(0,bloc.y-25); z=Math.min(r.haut,bloc.y+bloc.h+25); }   // page où des cadres invisibles recouvrent le texte
    return {x:0,y:a,width:Math.min(L,r.large),height:z-a}; };
   const c=cadre(r.b,150,150);   // resserré sur la colonne de texte : lisible sur téléphone
   const x0=Math.max(0,Math.min(r.col.x,r.b.x)-50),x1=Math.min(r.large,Math.max(x0+MIN,Math.min(r.col.x+r.col.w,L)+50));
