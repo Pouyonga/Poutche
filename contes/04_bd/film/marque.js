@@ -7,5 +7,5 @@ SCB.banniere=()=>{const t=3;D_('cournuit',t,1.15,0,40,3);teinte('#8a7ad0',.25);h
  perso('kossi',1775,535,.66,t=>({f:-.5,rx:-.9,oeil:1.05,sour:-.4,bo:0,g:null,d:null}),t,{L:-1});
  perso('ayoko',500,552,.72,CHUT,t,{L:1});
  perso('afi',1425,548,.72,t=>({f:-.45,rx:-.9,oeil:1.25,sour:.5,bo:.25,g:{p:[-50,330],pose:'tient'},d:{p:[90,330],pose:'tient'}}),t,{L:-1,devant:()=>cahierB(10,330,.7,-.05)});
- nomCh(958,525,132);C.save();C.textAlign='center';C.textBaseline='middle';C.font='31px titre';C.lineJoin='round';C.lineWidth=10;C.strokeStyle=TR;C.strokeText('Histoires africaines, pour les grands',958,668);C.fillStyle='#fff6e0';C.fillText('Histoires africaines, pour les grands',958,668);C.restore();
+ nomCh(958,525,132);C.save();C.textAlign='center';C.textBaseline='middle';C.font='31px titre';C.lineJoin='round';C.lineWidth=10;C.strokeStyle=TR;C.strokeText('Une famille, un secret, une vérité',958,668);C.fillStyle='#fff6e0';C.fillText('Une famille, un secret, une vérité',958,668);C.restore();
  if(window.GUIDE){C.strokeStyle='#0f0';C.lineWidth=3;C.strokeRect(380,381,1160,317);C.strokeRect(0,381,1920,317)}};
