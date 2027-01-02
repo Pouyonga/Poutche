@@ -14,7 +14,7 @@
 | sam. 23 | 10 | Série « Mon mari mort m'a envoyé de l'argent », épisode 1 | scénario écrit (`scenarios/10_mari_mort_ep1.md`) |
 | lun. 25 | 11 | Série, épisode 2 | scénario écrit (`scenarios/11_mari_mort_ep2.md`) |
 | mer. 27 | 12 | Série, épisode 3 et fin | scénario écrit (`scenarios/12_mari_mort_ep3.md`) |
-| ven. 29 | 13 | Ma sœur a pris ma place dans l'avion | scénario à écrire |
+| ven. 29 | 13 | Ma sœur a pris ma place dans l'avion | scénario écrit (`scenarios/13_avion.md`) |
 | dim. 31 | 14 | Elle avait honte de sa mère, vendeuse de beignets | scénario à écrire |
 
 En réserve pour février : Les jumelles et le seul cartable ; Le gardien de nuit.
