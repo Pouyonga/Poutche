@@ -1,6 +1,6 @@
-# Style dessin animé à aplats (remplace le style papier)
-Conte original, fiction. Scène de l'aveu du « Cahier de Lomé » : `livraison/aveu.mp4` (36 s).
-- `film/perso.js` : personnages (visage, bras, vêtements, cheveux) ; `film/scene.js` : décors et plans.
-- Contrôle : `./planche.sh <t0> <t1> <pas> <sortie.jpg> [colonnes]` (temps du film complet).
-- Rendu : `cd film && node rendu.js film aveu 6161 7066 sortie.mp4` (25 i/s), puis ajouter le son.
-- Bras : `brasT`/`os3` dans `perso.js` (coude toujours en bas et dehors). `controle_bras.js <i0> <i1>` signale tout pivot brusque ; seuls les changements de plan doivent ressortir.
+# Le cahier de Lomé, version dessin animé
+Conte original, fiction. Film entier (5 min 22), sous-titres, miniature et texte de publication dans `livraison/`. `livraison/aveu.mp4` est l'ancien extrait d'essai.
+- `film/perso.js` : personnages (visage, bras, vêtements, marche, vue de dos). `film/decors.js` : marché, cour, rue, boutique, feu, animaux, objets. `film/film.js` : tous les plans. `film/scene.js` : outils de mise en scène et scène de l'aveu. `film/mini.js` : miniature.
+- Contrôles : `voir.sh <sortie.jpg> <colonnes> film:12.5 film:40 …` (planche d'images), `planche.sh` (suite régulière), `bras.sh` (mouvements de bras trop brusques).
+- Rendu : `rendre.sh <dossier>` (morceaux de 250 images, reprend où il s'est arrêté), puis assemblage ffmpeg.
+- Son : `../03_anime/son.py` (voix déjà enregistrées, musique calculée), puis `son_plus.py` pour les bruitages ajoutés.
