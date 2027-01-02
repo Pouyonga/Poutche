@@ -8,8 +8,8 @@
 | Lun 4 | Chine (couper à 3:31) | prête |
 | Mer 6 | Paris si petite | prête |
 | Ven 8 | Septante | prête |
-| Dim 10 | **France 1 : la Camargue** | à faire |
-| Mar 12 | **France 2 : les six villages à zéro habitant qui ont un maire** | à faire |
+| Dim 10 | **France 1 : la Camargue** (`C25_camargue/`) | prête, livrée le 2 janvier |
+| Mar 12 | **« Et si tu étais le maire d'un village de 0 habitant ? »** : les six villages de la Meuse (`C26_maire/`) | miniature proposée, faits en cours |
 | Jeu 14 | **Chocolatine** | à faire |
 | Sam 16 | **France 3 : le quartier chinois de Paris** | à faire |
 | Lun 18 | **Monde 1 : Yamoussoukro, une basilique géante** (sources et concurrence à vérifier) | à faire |

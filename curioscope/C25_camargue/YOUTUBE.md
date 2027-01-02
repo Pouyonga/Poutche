@@ -58,3 +58,5 @@ Une nouvelle question tous les deux jours à 17 h.
 **Miniature** : miniature/C25_camargue.jpg, « PAS ICI ! », un vrai flamant ailes ouvertes. Juge neuf, 168 px : **8/10** avant la dernière retouche. Point faible : sans le titre, elle peut passer pour une vidéo d'animaux.
 
 **Voix** : voix.mp3 est la sauvegarde de voice.wav (Victoire, une seule prise). Conteneur neuf : `ffmpeg -i voix.mp3 -ar 44100 -ac 1 voice.wav`, `python3 anim/anims.py`, `python3 anim/aerien.py <noms>`, `bash captures.sh`, `python3 pages.py`, `python3 photos.py`, `python3 monter.py`, musique.py, montage.py.
+
+**Livraison** : `video.mp4` fait 501 Mo, au-dessus de la limite d'envoi du chat (500 Mo) ; copie livrée à 4 800 kbit/s. Kit : la fiche est dans `suite.json` (copie `../kit_suite.json`), plus besoin de toucher à index.html pour ajouter une vidéo ou changer le calendrier.
