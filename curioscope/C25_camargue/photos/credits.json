@@ -1,1 +1,200 @@
-{"moustique":{"titre":"Un anophèle au microscope, image d’illustration","auteur":"Wellcome Collection","licence":"CC BY 4.0","page":"https://wellcomecollection.org/works/dynpuf65","cadre":[-0.2,0.02,1.2]}}
+{
+ "moustique": {
+  "titre": "Un anophèle au microscope, image d’illustration",
+  "auteur": "Wellcome Collection",
+  "licence": "CC BY 4.0",
+  "page": "https://wellcomecollection.org/works/dynpuf65",
+  "cadre": [
+   -0.2,
+   0.02,
+   1.2
+  ]
+ },
+ "salins": {
+  "titre": "Salins de Salin-de-Giraud",
+  "auteur": "Einaz80",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Salins_de_Salin-de-Giraud_3.jpg",
+  "cadre": [
+   0,
+   0.2,
+   1
+  ]
+ },
+ "canal": {
+  "titre": "Canal près de l’étang de Vaccarès",
+  "auteur": "Vi..Cult...",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Canal_d%27eau_pr%C3%A8s_de_l%27%C3%A9tang_de_Vaccar%C3%A8s.JPG",
+  "cadre": [
+   0,
+   0.12,
+   1
+  ]
+ },
+ "vanne": {
+  "titre": "Vannes, étang de Vaccarès",
+  "auteur": "Dr Mary Gillham Archive Project",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Eel_traps_set_at_opening_in_sluice_gates._Etang_de_Vaccares_(38312586321).jpg",
+  "cadre": [
+   0,
+   0.0,
+   1
+  ]
+ },
+ "etang": {
+  "titre": "Flamants, étang de Vaccarès",
+  "auteur": "Marianne Casamance",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Flamands_roses_%C3%A0_l%27%C3%A9tang_Vaccar%C3%A8s.jpg",
+  "cadre": [
+   0,
+   0.12,
+   1
+  ]
+ },
+ "panneau": {
+  "titre": "Réserve nationale de Camargue",
+  "auteur": "ell brown",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:R%C3%A9serve_nationale_Camargue.jpg",
+  "cadre": [
+   0,
+   0.07,
+   1
+  ]
+ },
+ "taureau": {
+  "titre": "Vache de Camargue",
+  "auteur": "Henk Monster",
+  "licence": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Typial_Camargue_cow,_very_impressive,_but_rathe_domesticated_-_panoramio.jpg",
+  "cadre": [
+   0,
+   0.04,
+   1
+  ]
+ },
+ "flamants": {
+  "titre": "Flamants roses, Camargue",
+  "auteur": "Giles Laurent",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:005g_Greater_flamingos_courtship_display_in_the_Camargue_during_mating_season_Photo_by_Giles_Laurent.jpg",
+  "cadre": [
+   0,
+   0.08,
+   1
+  ]
+ },
+ "flamants2": {
+  "titre": "Flamants roses, Camargue",
+  "auteur": "Giles Laurent",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:004_Greater_flamingos_walking_in_the_Camargue_during_mating_season_Photo_by_Giles_Laurent.jpg",
+  "cadre": [
+   0,
+   0.0,
+   1
+  ]
+ },
+ "flamant": {
+  "titre": "Flamant rose, Camargue",
+  "auteur": "Giles Laurent",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:019_Greater_flamingo_landing_in_the_Camargue_Photo_by_Giles_Laurent.jpg",
+  "cadre": [
+   0,
+   0.0,
+   1
+  ]
+ },
+ "vol": {
+  "titre": "Flamants en vol, Camargue",
+  "auteur": "Giles Laurent",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:014_Greater_flamingos_in_flight_in_the_Camargue_Photo_by_Giles_Laurent.jpg",
+  "cadre": [
+   0,
+   0.1,
+   1
+  ]
+ },
+ "pieux": {
+  "titre": "Étang de Vaccarès",
+  "auteur": "Ddeveze",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Camargue_%C3%89tang_de_Vaccar%C3%A8s.jpg",
+  "cadre": [
+   0,
+   0.15,
+   1
+  ]
+ },
+ "manade": {
+  "titre": "Manade en Camargue",
+  "auteur": "Ddeveze",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Camargue_Tri_taureaux_dans_manade.jpg",
+  "cadre": [
+   0,
+   0.1,
+   1
+  ]
+ },
+ "taureaux": {
+  "titre": "Taureaux de Camargue, Saint-Gilles",
+  "auteur": "Christian Ferrer",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Camargue_cattle,_Saint-Gilles_07.jpg",
+  "cadre": [
+   0,
+   0.1,
+   1
+  ]
+ },
+ "digue": {
+  "titre": "Étang de Vaccarès, 2006",
+  "auteur": "Jess & Peter",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%C3%89tang_de_Vaccar%C3%A8s_en_ao%C3%BBt_2006.jpg",
+  "cadre": [
+   0,
+   0.1,
+   1
+  ]
+ },
+ "feu": {
+  "titre": "Brûlis de rizière, image d’illustration",
+  "auteur": "Ddeveze",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Camargue_brulis_chaume_rizi%C3%A8re.jpg",
+  "cadre": [
+   0,
+   0.15,
+   1
+  ]
+ },
+ "gm_ciel": {
+  "titre": "La Grande-Motte vue d’avion",
+  "auteur": "Olivier Cleynen",
+  "licence": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_La_Grande-Motte_02.jpg",
+  "cadre": [
+   0,
+   0.1,
+   1
+  ]
+ },
+ "guichard": {
+  "titre": "Olivier Guichard, 1973",
+  "auteur": "MontdErve, Badzil, Wikimedia Commons",
+  "licence": "domaine public",
+  "page": "https://commons.wikimedia.org/wiki/File:Olivier_Guichard.jpg",
+  "cadre": [
+   -1.0,
+   0,
+   1.0
+  ]
+ }
+}

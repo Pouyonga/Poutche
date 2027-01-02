@@ -3,5 +3,90 @@
   "titre": "Un anophèle au microscope, image d’illustration",
   "musee": "Wellcome Collection, CC BY 4.0",
   "page": "https://wellcomecollection.org/works/dynpuf65"
+ },
+ "p_salins": {
+  "titre": "Salins de Salin-de-Giraud",
+  "musee": "Einaz80, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Salins_de_Salin-de-Giraud_3.jpg"
+ },
+ "p_canal": {
+  "titre": "Canal près de l’étang de Vaccarès",
+  "musee": "Vi..Cult..., CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Canal_d%27eau_pr%C3%A8s_de_l%27%C3%A9tang_de_Vaccar%C3%A8s.JPG"
+ },
+ "p_vanne": {
+  "titre": "Vannes, étang de Vaccarès",
+  "musee": "Dr Mary Gillham Archive Project, CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Eel_traps_set_at_opening_in_sluice_gates._Etang_de_Vaccares_(38312586321).jpg"
+ },
+ "p_etang": {
+  "titre": "Flamants, étang de Vaccarès",
+  "musee": "Marianne Casamance, CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Flamands_roses_%C3%A0_l%27%C3%A9tang_Vaccar%C3%A8s.jpg"
+ },
+ "p_panneau": {
+  "titre": "Réserve nationale de Camargue",
+  "musee": "ell brown, CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:R%C3%A9serve_nationale_Camargue.jpg"
+ },
+ "p_taureau": {
+  "titre": "Vache de Camargue",
+  "musee": "Henk Monster, CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Typial_Camargue_cow,_very_impressive,_but_rathe_domesticated_-_panoramio.jpg"
+ },
+ "p_flamants": {
+  "titre": "Flamants roses, Camargue",
+  "musee": "Giles Laurent, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:005g_Greater_flamingos_courtship_display_in_the_Camargue_during_mating_season_Photo_by_Giles_Laurent.jpg"
+ },
+ "p_flamants2": {
+  "titre": "Flamants roses, Camargue",
+  "musee": "Giles Laurent, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:004_Greater_flamingos_walking_in_the_Camargue_during_mating_season_Photo_by_Giles_Laurent.jpg"
+ },
+ "p_flamant": {
+  "titre": "Flamant rose, Camargue",
+  "musee": "Giles Laurent, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:019_Greater_flamingo_landing_in_the_Camargue_Photo_by_Giles_Laurent.jpg"
+ },
+ "p_vol": {
+  "titre": "Flamants en vol, Camargue",
+  "musee": "Giles Laurent, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:014_Greater_flamingos_in_flight_in_the_Camargue_Photo_by_Giles_Laurent.jpg"
+ },
+ "p_pieux": {
+  "titre": "Étang de Vaccarès",
+  "musee": "Ddeveze, CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Camargue_%C3%89tang_de_Vaccar%C3%A8s.jpg"
+ },
+ "p_manade": {
+  "titre": "Manade en Camargue",
+  "musee": "Ddeveze, CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Camargue_Tri_taureaux_dans_manade.jpg"
+ },
+ "p_taureaux": {
+  "titre": "Taureaux de Camargue, Saint-Gilles",
+  "musee": "Christian Ferrer, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Camargue_cattle,_Saint-Gilles_07.jpg"
+ },
+ "p_digue": {
+  "titre": "Étang de Vaccarès, 2006",
+  "musee": "Jess & Peter, CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%C3%89tang_de_Vaccar%C3%A8s_en_ao%C3%BBt_2006.jpg"
+ },
+ "p_feu": {
+  "titre": "Brûlis de rizière, image d’illustration",
+  "musee": "Ddeveze, CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Camargue_brulis_chaume_rizi%C3%A8re.jpg"
+ },
+ "p_gm_ciel": {
+  "titre": "La Grande-Motte vue d’avion",
+  "musee": "Olivier Cleynen, CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_La_Grande-Motte_02.jpg"
+ },
+ "p_guichard": {
+  "titre": "Olivier Guichard, 1973",
+  "musee": "MontdErve, Badzil, Wikimedia Commons, domaine public",
+  "page": "https://commons.wikimedia.org/wiki/File:Olivier_Guichard.jpg"
  }
 }

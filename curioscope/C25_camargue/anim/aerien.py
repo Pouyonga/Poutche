@@ -72,6 +72,7 @@ _o=xy(43.50,4.50);C=lambda lat,lon:(xy(lat,lon)[0]-_o[0]+3100,xy(lat,lon)[1]-_o[
 GM,SM,FOS,VAC=C(43.5585,4.085),C(43.4515,4.4285),C(43.425,4.90),C(43.535,4.59);PA,PB,PC=C(43.505,4.716),C(43.542,4.665),C(43.4535,4.445)
 GMv,SMv=(2000,1150),(1920,1250)
 exec(open(os.path.dirname(os.path.abspath(__file__))+'/scenes.py').read())
+exec(open(os.path.dirname(os.path.abspath(__file__))+'/scenes2.py').read())
 if __name__=='__main__':
     P=json.load(open(ICI+'/anim/plan.json'));a=sys.argv[1:];k=a.index('--image') if '--image' in a else None;ts=[float(x) for x in a[k+1:]] if k is not None else None
     for n in (a[:k] if k is not None else a):

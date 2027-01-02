@@ -179,7 +179,2023 @@
   },
   {
    "start": "s35",
+   "type": "video",
+   "src": "assets/a_bilan.mp4",
+   "elements": []
+  },
+  {
+   "start": "s36",
+   "type": "video",
+   "src": "assets/a_digues.mp4",
+   "elements": []
+  },
+  {
+   "start": "s37+1.2",
+   "type": "doc",
+   "src": "assets/d_picon.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s38/w:digues-0.5",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s38/w:digues-0.5",
+     "text": "1859 et 1869 : le delta est fermé",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Bernard Picon, Progressistes, 2016"
+    }
+   ]
+  },
+  {
+   "start": "s39-0.4",
+   "type": "video",
+   "src": "assets/a_digues.mp4",
+   "debut": 8.37,
+   "elements": []
+  },
+  {
+   "start": "s41",
+   "type": "photo",
+   "src": "assets/p_salins.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s41/w:blague-0.1",
+     "text": "SAUF QUE…",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 130,
+     "r": 1.4,
+     "bg": [
+      240,
+      190,
+      85
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Salins de Salin-de-Giraud · Einaz80, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s42",
+   "type": "video",
+   "src": "assets/a_sel.mp4",
+   "elements": []
+  },
+  {
+   "start": "s46",
+   "type": "doc",
+   "src": "assets/d_evap.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s46/w:deux-0.2",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s46/w:deux-0.2",
+     "text": "Il s’évapore 1 200 mm. Il en pleut 500.",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Bernard Picon, Progressistes, 2016"
+    }
+   ]
+  },
+  {
+   "start": "s47",
+   "type": "video",
+   "src": "assets/a_sel.mp4",
+   "debut": 11.69,
+   "elements": []
+  },
+  {
+   "start": "s49",
+   "type": "photo",
+   "src": "assets/p_canal.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.4,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s49/w:remettre-0.1",
+     "text": "REMETTRE L’EAU",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 130,
+     "r": 1.4,
+     "bg": [
+      51,
+      70,
+      95
+     ],
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Canal près de l’étang de Vaccarès · Vi..Cult..., CC BY-SA 3.0"
+    }
+   ]
+  },
+  {
+   "start": "s50",
+   "type": "photo",
+   "src": "assets/p_vanne.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s51/w:dessale-0.1",
+     "text": "ON DESSALE",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 130,
+     "r": -1.4
+    },
+    {
+     "type": "source",
+     "text": "Vannes, étang de Vaccarès · Dr Mary Gillham Archive Project, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s52",
+   "type": "video",
+   "src": "assets/a_vigne.mp4",
+   "elements": []
+  },
+  {
+   "start": "s55",
    "type": "fond",
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s55+0.05",
+     "text": "CE QUE LA CAMARGUE BOIT",
+     "pos": [
+      960,
+      190
+     ],
+     "size": 110,
+     "r": 0.7,
+     "bg": [
+      240,
+      190,
+      85
+     ]
+    },
+    {
+     "type": "tableau",
+     "at": "s55+0.05",
+     "kicker": "",
+     "title": "",
+     "hauteur": 165,
+     "y": 330,
+     "taille": 68,
+     "premiere": 0.55,
+     "colonnes": [
+      "",
+      ""
+     ],
+     "lignes": [
+      {
+       "at": "s56/w:quatre-0.2",
+       "cells": [
+        "Par an",
+        "400 millions de m³"
+       ]
+      },
+      {
+       "at": "s57/w:piscine-0.2",
+       "cells": [
+        "Une piscine olympique",
+        "2 500 m³"
+       ]
+      },
+      {
+       "at": "s57/w:toutes-0.2",
+       "cells": [
+        "Donc, une piscine toutes les",
+        "3 minutes"
+       ],
+       "fort": true
+      },
+      {
+       "at": "s58/w:presque-0.2",
+       "cells": [
+        "Pendant cette vidéo",
+        "presque 3"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s59",
+   "type": "video",
+   "src": "assets/a_domaines.mp4",
+   "elements": []
+  },
+  {
+   "start": "s62",
+   "type": "doc",
+   "src": "assets/r_louis.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "entourer": "s62/w:Louisiane",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s62/w:Louisiane",
+     "text": "« Louisiane », « Cameroun », « Tonkin »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : « Pour mémoire », ministère de l’Environnement, 2017"
+    }
+   ]
+  },
+  {
+   "start": "s64",
+   "type": "photo",
+   "src": "assets/p_manade.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.58
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s64/w:colonie-0.2",
+     "text": "UNE COLONIE ?",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 130,
+     "r": 0.7,
+     "bg": [
+      240,
+      190,
+      85
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Manade en Camargue · Ddeveze, CC BY-SA 3.0"
+    }
+   ]
+  },
+  {
+   "start": "s66",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s66+0.05",
+     "text": "POURQUOI SI VIDE ?",
+     "pos": [
+      960,
+      190
+     ],
+     "size": 110,
+     "r": 0.7,
+     "bg": [
+      240,
+      190,
+      85
+     ]
+    },
+    {
+     "type": "tableau",
+     "at": "s66+0.05",
+     "kicker": "",
+     "title": "",
+     "hauteur": 190,
+     "y": 360,
+     "taille": 76,
+     "premiere": 0.62,
+     "colonnes": [
+      "",
+      ""
+     ],
+     "lignes": [
+      {
+       "at": "s66/w:première-0.1",
+       "cells": [
+        "Terre salée, grands domaines",
+        "oui"
+       ]
+      },
+      {
+       "at": "s67/w:plage-0.2",
+       "cells": [
+        "Et la plage ?",
+        "???"
+       ],
+       "fort": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s69",
+   "type": "photo",
+   "src": "assets/p_salins.jpg",
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "centre": [
+    [
+     0.6,
+     0.4
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s69/w:vendons-0.1",
+     "text": "VENDRE LE SEL",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 140,
+     "r": 0.7,
+     "bg": [
+      240,
+      190,
+      85
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Salins de Salin-de-Giraud · Einaz80, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s70",
+   "type": "video",
+   "src": "assets/a_saline.mp4",
+   "elements": []
+  },
+  {
+   "start": "s71",
+   "type": "doc",
+   "src": "assets/d_ha.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s71/w:Bernard-0.4",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s71/w:Bernard-0.4",
+     "text": "Un marais salant de 30 000 hectares",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Bernard Picon, Progressistes, 2016"
+    }
+   ]
+  },
+  {
+   "start": "s72-0.2",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s72-0.15",
+     "text": "EN HECTARES",
+     "pos": [
+      960,
+      190
+     ],
+     "size": 110,
+     "r": -0.7,
+     "bg": [
+      240,
+      190,
+      85
+     ]
+    },
+    {
+     "type": "barres",
+     "at": "s72-0.15",
+     "kicker": "",
+     "title": "",
+     "items": [
+      {
+       "at": "s72-0.1",
+       "value": 10500,
+       "label": "Paris",
+       "unit": "",
+       "decimals": 0,
+       "color": [
+        226,
+        69,
+        47
+       ]
+      },
+      {
+       "at": "s72/w:trois-0.3",
+       "value": 30000,
+       "label": "Le marais salant",
+       "unit": "",
+       "decimals": 0,
+       "color": [
+        240,
+        190,
+        85
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s73",
+   "type": "video",
+   "src": "assets/a_voisins.mp4",
+   "elements": []
+  },
+  {
+   "start": "s79",
+   "type": "doc",
+   "src": "assets/d_proces.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s79/w:procès-0.3",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s79/w:procès-0.3",
+     "text": "1906 : le procès ne règle rien",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Bernard Picon, Progressistes, 2016"
+    }
+   ]
+  },
+  {
+   "start": "s81",
+   "type": "photo",
+   "src": "assets/p_etang.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s81+0.5",
+     "text": "1927",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 150,
+     "r": 1.4,
+     "bg": [
+      240,
+      190,
+      85
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Flamants, étang de Vaccarès · Marianne Casamance, CC BY-SA 3.0"
+    }
+   ]
+  },
+  {
+   "start": "s82",
+   "type": "doc",
+   "src": "assets/r_reserve.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "entourer": "s82/w:confient",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s82/w:confient",
+     "text": "Une réserve, pour finir la dispute",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : « Pour mémoire », ministère de l’Environnement, 2017"
+    }
+   ]
+  },
+  {
+   "start": "s83",
+   "type": "photo",
+   "src": "assets/p_panneau.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Réserve nationale de Camargue · ell brown, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s85",
+   "type": "photo",
+   "src": "assets/p_taureau.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.42,
+     0.45
+    ]
+   ],
+   "elements": [
+    {
+     "type": "source",
+     "text": "Vache de Camargue · Henk Monster, CC BY 3.0"
+    }
+   ]
+  },
+  {
+   "start": "s85/w:réclame-0.4",
+   "type": "doc",
+   "src": "assets/d_marquis.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s85/w:ceinture-0.1",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s85/w:ceinture-0.1",
+     "text": "Baroncelli : « à jamais inviolable »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : article de B. Picon, Progressistes, 2016"
+    }
+   ]
+  },
+  {
+   "start": "s86",
+   "type": "photo",
+   "src": "assets/p_flamants2.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.4
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s87/w:pelleteuse-0.2",
+     "text": "PAS UNE PELLETEUSE",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 110,
+     "r": 0.7,
+     "bg": [
+      226,
+      69,
+      47
+     ],
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Flamants roses, Camargue · Giles Laurent, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s89",
+   "type": "video",
+   "src": "assets/a_mission.mp4",
+   "elements": []
+  },
+  {
+   "start": "s94",
+   "type": "video",
+   "src": "assets/a_pilote.mp4",
+   "elements": []
+  },
+  {
+   "start": "s98",
+   "type": "doc",
+   "src": "assets/d_moust.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s98/w:royaume-0.2",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s98/w:royaume-0.2",
+     "text": "« Royaume des moustiques »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : INA, fresque Rivages héraultais"
+    }
+   ]
+  },
+  {
+   "start": "s99",
+   "type": "photo",
+   "src": "assets/p_etang.jpg",
+   "zoom": [
+    1.25,
+    1.1
+   ],
+   "centre": [
+    [
+     0.4,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s99/w:rappelle-0.1",
+     "text": "ÇA TE RAPPELLE QUOI ?",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 110,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Flamants, étang de Vaccarès · Marianne Casamance, CC BY-SA 3.0"
+    }
+   ]
+  },
+  {
+   "start": "s101-0.2",
+   "type": "video",
+   "src": "assets/a_quiz.mp4",
+   "debut": 0,
+   "elements": []
+  },
+  {
+   "start": "s107",
+   "type": "doc",
+   "src": "assets/d_cabanes.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s107/w:pêcheurs-0.2",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s107/w:pêcheurs-0.2",
+     "text": "Ici vivaient des pêcheurs d’anguilles",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : INA, fresque Rivages héraultais"
+    }
+   ]
+  },
+  {
+   "start": "s108",
+   "type": "video",
+   "src": "assets/a_quiz.mp4",
+   "debut": 21.43,
+   "elements": []
+  },
+  {
+   "start": "s109",
+   "type": "video",
+   "src": "assets/a_chantier.mp4",
+   "elements": []
+  },
+  {
+   "start": "s110",
+   "type": "doc",
+   "src": "assets/d_sable.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s110/w:six-0.1",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s110/w:six-0.1",
+     "text": "6 millions de m³ de sable et de boue",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : INA, fresque Rivages héraultais"
+    }
+   ]
+  },
+  {
+   "start": "s111-0.2",
+   "type": "video",
+   "src": "assets/a_chantier.mp4",
+   "debut": 5.29,
+   "elements": []
+  },
+  {
+   "start": "s113",
+   "type": "photo",
+   "src": "assets/p_gm_ciel.jpg",
+   "zoom": [
+    1.0,
+    1.35
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.62,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s113/w:cent-0.2",
+     "text": "PRÈS DE 100 000 L’ÉTÉ",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 105,
+     "r": -0.7,
+     "bg": [
+      226,
+      69,
+      47
+     ],
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "type": "papier",
+     "at": "s114/w:cinquante-six-0.2",
+     "text": "1968 : 56 HABITANTS",
+     "pos": [
+      960,
+      200
+     ],
+     "size": 105,
+     "r": 1.4,
+     "bg": [
+      240,
+      190,
+      85
+     ]
+    },
+    {
+     "type": "source",
+     "text": "La Grande-Motte vue d’avion · Olivier Cleynen, CC BY 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s115",
+   "type": "photo",
+   "src": "assets/p_moustique.jpg",
+   "zoom": [
+    1.15,
+    1.0
+   ],
+   "centre": [
+    [
+     0.58,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s115/w:moustique-0.1",
+     "text": "RESTE LUI",
+     "pos": [
+      520,
+      860
+     ],
+     "size": 120,
+     "r": 1.4,
+     "bg": [
+      226,
+      69,
+      47
+     ],
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Un anophèle au microscope, image d’illustration · Wellcome Collection, CC BY 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s117",
+   "type": "doc",
+   "src": "assets/r_communes.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "entourer": "s118-0.1",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s118-0.1",
+     "text": "210 communes, 300 000 hectares à terme",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : dossier de la Tour du Valat"
+    }
+   ]
+  },
+  {
+   "start": "s119",
+   "type": "doc",
+   "src": "assets/r_toxique.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s119/w:hautement-0.2",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s119/w:hautement-0.2",
+     "text": "« Hautement toxiques », interdits depuis",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : synthèse du Parc de Camargue, 2011"
+    }
+   ]
+  },
+  {
+   "start": "s121",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s121+0.05",
+     "text": "DANS LES ANNÉES 60, ON SAIT…",
+     "pos": [
+      960,
+      190
+     ],
+     "size": 110,
+     "r": 0.7,
+     "bg": [
+      240,
+      190,
+      85
+     ]
+    },
+    {
+     "type": "tableau",
+     "at": "s121+0.05",
+     "kicker": "",
+     "title": "",
+     "hauteur": 190,
+     "y": 360,
+     "taille": 76,
+     "premiere": 0.62,
+     "colonnes": [
+      "",
+      ""
+     ],
+     "lignes": [
+      {
+       "at": "s121/w:bâtir-0.2",
+       "cells": [
+        "Bâtir dans un marais",
+        "oui"
+       ]
+      },
+      {
+       "at": "s121/w:chasser-0.2",
+       "cells": [
+        "Chasser les moustiques",
+        "oui"
+       ]
+      },
+      {
+       "at": "s122",
+       "cells": [
+        "Donc l’eau, le sel, le sable",
+        "pas assez"
+       ],
+       "fort": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s123",
+   "type": "video",
+   "src": "assets/a_limite.mp4",
+   "elements": []
+  },
+  {
+   "start": "s125+1.2",
+   "type": "doc",
+   "src": "assets/r_dep.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "entourer": "s125/w:départements",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s125/w:départements",
+     "text": "Quatre départements, jusqu’au Gard",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : dépliant de la Drac Occitanie"
+    }
+   ]
+  },
+  {
+   "start": "s126-0.3",
+   "type": "video",
+   "src": "assets/a_limite.mp4",
+   "debut": 7.48,
+   "elements": []
+  },
+  {
+   "start": "s131",
+   "type": "video",
+   "src": "assets/a_fos.mp4",
+   "elements": []
+  },
+  {
+   "start": "s135",
+   "type": "video",
+   "src": "assets/a_trois.mp4",
+   "elements": []
+  },
+  {
+   "start": "s140",
+   "type": "doc",
+   "src": "assets/r_verte.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "entourer": "s141/w:coupure-0.1",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s141/w:coupure-0.1",
+     "text": "La réponse : une « coupure verte »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 74,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Parc de Camargue, dossier des 40 ans"
+    }
+   ]
+  },
+  {
+   "start": "s142",
+   "type": "video",
+   "src": "assets/a_trois.mp4",
+   "debut": 22.32,
+   "elements": []
+  },
+  {
+   "start": "s145",
+   "type": "photo",
+   "src": "assets/p_guichard.jpg",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.9,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s145/w:Olivier-0.1",
+     "text": "OLIVIER GUICHARD",
+     "pos": [
+      520,
+      560
+     ],
+     "size": 110,
+     "r": -0.7,
+     "bg": [
+      240,
+      190,
+      85
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Olivier Guichard, 1973 · MontdErve, Badzil, Wikimedia Commons, domaine public"
+    }
+   ]
+  },
+  {
+   "start": "s146-0.1",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s146-0.05",
+     "text": "UN SEUL HOMME",
+     "pos": [
+      960,
+      190
+     ],
+     "size": 110,
+     "r": 0.7,
+     "bg": [
+      240,
+      190,
+      85
+     ]
+    },
+    {
+     "type": "tableau",
+     "at": "s146-0.05",
+     "kicker": "",
+     "title": "",
+     "hauteur": 190,
+     "y": 360,
+     "taille": 76,
+     "premiere": 0.62,
+     "colonnes": [
+      "",
+      ""
+     ],
+     "lignes": [
+      {
+       "at": "s146/w:plages-0.2",
+       "cells": [
+        "À gauche : les plages",
+        "Guichard"
+       ]
+      },
+      {
+       "at": "s147/w:Fosse-0.2",
+       "cells": [
+        "À droite : Fos",
+        "Guichard"
+       ]
+      },
+      {
+       "at": "s148/w:même-0.2",
+       "cells": [
+        "Au milieu ?",
+        "…"
+       ],
+       "fort": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s149",
+   "type": "doc",
+   "src": "assets/r_six.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "entourer": "s149/w:battit-0.2",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s149/w:battit-0.2",
+     "text": "« Pendant six ans »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : B. Picon, « Pour mémoire », ministère de l’Environnement, 2017"
+    }
+   ]
+  },
+  {
+   "start": "s150",
+   "type": "doc",
+   "src": "assets/r_hors.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "entourer": "s150/w:hors-0.1",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s150/w:hors-0.1",
+     "text": "Ni plages ni usines au milieu",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : B. Picon, « Pour mémoire », ministère de l’Environnement, 2017"
+    }
+   ]
+  },
+  {
+   "start": "s151",
+   "type": "photo",
+   "src": "assets/p_taureaux.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.55
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s152/w:propriétaires-0.2",
+     "text": "LES GRANDS PROPRIÉTAIRES",
+     "pos": [
+      960,
+      880
+     ],
+     "size": 105,
+     "r": 1.4
+    },
+    {
+     "type": "source",
+     "text": "Taureaux de Camargue, Saint-Gilles · Christian Ferrer, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s153",
+   "type": "photo",
+   "src": "assets/p_feu.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.6,
+     0.6
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s153/w:bureaux-0.2",
+     "text": "LES BUREAUX DU PARC BRÛLENT",
+     "pos": [
+      960,
+      880
+     ],
+     "size": 100,
+     "r": -1,
+     "bg": [
+      226,
+      69,
+      47
+     ],
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Brûlis de rizière, image d’illustration · Ddeveze, CC BY-SA 3.0"
+    }
+   ]
+  },
+  {
+   "start": "s154",
+   "type": "doc",
+   "src": "assets/d_feu.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s154/w:fâchés-0.3",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s154/w:fâchés-0.3",
+     "text": "1979 : l’incendie des bureaux du Parc",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : INA, fresque Sudorama"
+    }
+   ]
+  },
+  {
+   "start": "s155",
+   "type": "photo",
+   "src": "assets/p_flamants.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.42,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s155/w:tenu-0.2",
+     "text": "LE VIDE A TENU",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 120,
+     "r": 1.4
+    },
+    {
+     "type": "source",
+     "text": "Flamants roses, Camargue · Giles Laurent, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s157",
+   "type": "photo",
+   "src": "assets/p_pieux.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.62
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s157/w:salant-0.3",
+     "text": "ET LE SEL ?",
+     "pos": [
+      960,
+      250
+     ],
+     "size": 120,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Étang de Vaccarès · Ddeveze, CC BY-SA 3.0"
+    }
+   ]
+  },
+  {
+   "start": "s158+0.8",
+   "type": "doc",
+   "src": "assets/r_hect.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "entourer": "s159-0.1",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s159-0.1",
+     "text": "6 000 hectares rendus à la nature",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : « Pour mémoire », ministère de l’Environnement, 2017"
+    }
+   ]
+  },
+  {
+   "start": "s160",
+   "type": "photo",
+   "src": "assets/p_vol.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s160/w:oiseaux-0.2",
+     "text": "LES OISEAUX RESTENT",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 110,
+     "r": 1.4,
+     "bg": [
+      240,
+      190,
+      85
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Flamants en vol, Camargue · Giles Laurent, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "start": "s162",
+   "type": "doc",
+   "src": "assets/r_confort.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.0,
+   "entourer": "s163/w:coupure-0.3",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s163/w:coupure-0.3",
+     "text": "Pas de démoustication jusqu’en 2006",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : synthèse du Parc de Camargue, 2011"
+    }
+   ]
+  },
+  {
+   "start": "s164",
+   "type": "video",
+   "src": "assets/a_tue.mp4",
+   "elements": []
+  },
+  {
+   "start": "s166",
+   "type": "video",
+   "src": "assets/a_vent.mp4",
+   "elements": []
+  },
+  {
+   "start": "s169-0.25",
+   "type": "doc",
+   "src": "assets/d_envahi.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "zoom_hl": 1.1,
+   "entourer": "s169+0.1",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s169+0.1",
+     "text": "La Grande-Motte, « régulièrement envahie »",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : Parasite, 2018 (en anglais)"
+    }
+   ]
+  },
+  {
+   "start": "s170+1.2",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "perso",
+     "nom": "lou",
+     "at": "s170+1.25",
+     "pos": [
+      480,
+      1090
+     ],
+     "hauteur": 760,
+     "parle": true
+    },
+    {
+     "type": "perso",
+     "nom": "globi",
+     "at": "s170+1.3",
+     "pos": [
+      1440,
+      900
+     ],
+     "hauteur": 440,
+     "phase": 1.3
+    },
+    {
+     "type": "papier",
+     "at": "s171",
+     "text": "J’AI CHERCHÉ",
+     "pos": [
+      960,
+      130
+     ],
+     "size": 120,
+     "r": -1
+    },
+    {
+     "type": "papier",
+     "at": "s172/w:aucun-0.1",
+     "text": "AUCUN PLAN TROUVÉ",
+     "pos": [
+      960,
+      310
+     ],
+     "size": 120,
+     "r": -1,
+     "bg": [
+      226,
+      69,
+      47
+     ],
+     "color": [
+      255,
+      255,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s174",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s174+0.05",
+     "text": "SURFACE DE LA COMMUNE, EN KM²",
+     "pos": [
+      960,
+      190
+     ],
+     "size": 110,
+     "r": 1.4,
+     "bg": [
+      240,
+      190,
+      85
+     ]
+    },
+    {
+     "type": "barres",
+     "at": "s174+0.05",
+     "kicker": "",
+     "title": "",
+     "items": [
+      {
+       "at": "s174/w:comparaison",
+       "value": 14,
+       "label": "La Grande-Motte",
+       "unit": "",
+       "decimals": 0,
+       "color": [
+        240,
+        190,
+        85
+       ]
+      },
+      {
+       "at": "s174/w:trentaine-0.3",
+       "value": 370,
+       "label": "Saintes-Maries-de-la-Mer",
+       "unit": "",
+       "decimals": 0,
+       "color": [
+        46,
+        120,
+        82
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s176",
+   "type": "photo",
+   "src": "assets/p_digue.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centre": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.5
+    ]
+   ],
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s176/w:digues-0.2",
+     "text": "DIGUES ET POMPES",
+     "pos": [
+      960,
+      860
+     ],
+     "size": 120,
+     "r": -0.7,
+     "bg": [
+      51,
+      70,
+      95
+     ],
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Étang de Vaccarès, 2006 · Jess & Peter, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "start": "s177",
+   "type": "doc",
+   "src": "assets/r_homme.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "entourer": "s177/w:lhomme",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s177/w:lhomme",
+     "text": "Ici, l’homme met l’eau. La nature assèche.",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 62,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : B. Picon, « Pour mémoire », ministère de l’Environnement, 2017"
+    }
+   ]
+  },
+  {
+   "start": "s178",
+   "type": "video",
+   "src": "assets/a_crues.mp4",
+   "elements": []
+  },
+  {
+   "start": "s182-0.2",
+   "type": "doc",
+   "src": "assets/r_lotis.png",
+   "largeur": 1640,
+   "hauteur": 760,
+   "dy": -85,
+   "dy_hl": -85,
+   "entourer": "s183+0.1",
+   "fixe_x": true,
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s183+0.1",
+     "text": "Les plus touchés : les zones basses",
+     "pos": [
+      960,
+      925
+     ],
+     "size": 68,
+     "r": -0.7
+    },
+    {
+     "type": "source",
+     "text": "Source : B. Picon, « Pour mémoire », ministère de l’Environnement, 2017"
+    }
+   ]
+  },
+  {
+   "start": "s184",
+   "type": "video",
+   "src": "assets/a_creux.mp4",
+   "elements": []
+  },
+  {
+   "start": "s186",
+   "type": "fond",
+   "elements": [
+    {
+     "type": "papier",
+     "at": "s186+0.05",
+     "text": "POURQUOI SI PEU DE MONDE ?",
+     "pos": [
+      960,
+      190
+     ],
+     "size": 110,
+     "r": -0.7,
+     "bg": [
+      240,
+      190,
+      85
+     ]
+    },
+    {
+     "type": "tableau",
+     "at": "s186+0.05",
+     "kicker": "",
+     "title": "",
+     "hauteur": 190,
+     "y": 360,
+     "taille": 76,
+     "premiere": 0.62,
+     "colonnes": [
+      "",
+      ""
+     ],
+     "lignes": [
+      {
+       "at": "s187/w:basse-0.1",
+       "cells": [
+        "Terre basse, salée, chère",
+        "oui"
+       ]
+      },
+      {
+       "at": "s188/w:construire-0.2",
+       "cells": [
+        "On a su construire",
+        "à côté"
+       ]
+      },
+      {
+       "at": "s189-0.3",
+       "cells": [
+        "L’État voulait un vide",
+        "ici"
+       ],
+       "fort": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "s190",
+   "type": "video",
+   "src": "assets/a_fin.mp4",
    "elements": []
   }
  ],
